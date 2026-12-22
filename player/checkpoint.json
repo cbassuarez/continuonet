@@ -1,8 +1,8 @@
 {
-  "version": "R012-study",
+  "version": "R013-study",
   "status": "held",
   "runtime": "Events",
-  "entry": "reader.answers",
+  "entry": "reader.sustain",
   "right": "reading",
   "rh_options": {
     "continuation": "selected",
@@ -11,9 +11,8 @@
     "period": false,
     "chain23": "selected",
     "mobile24": true,
-    "bar26": "open",
-    "response27": "selected",
-    "guard_approaches": true
+    "guard_approaches": true,
+    "carry28": "memory"
   },
   "compatibility_entry": "play.perform",
   "instruments": [
@@ -81,12 +80,13 @@
     "models/chains23.json": "b6edd461a40381923b9f75ac17f2ab6a85cc8fbb99399268dc3fdd343231954f",
     "models/return24.json": "5419e19066c5b73cd94f3737d1999c5d57cbf45c110b3efb0a4f601fea38e9a2",
     "models/bar26.json": "d83c4abbcac68d10b5aa4b92b9abf93e80ce8b00e56ff827b58ebb293b7402b0",
-    "models/answer27.json": "e00c08987d752dc29163fcc0133eef0bacaa48bc53b6bba16a5ba3213899bea8"
+    "models/answer27.json": "e00c08987d752dc29163fcc0133eef0bacaa48bc53b6bba16a5ba3213899bea8",
+    "models/boundary28.json": "5304689ef473feec2da6222f7cd0405eb9bbb8f0a7ffca8dc32bde3932c018d0"
   },
   "derived_from": {
-    "version": "R009-study",
-    "events": "57aab4dfb51ee3487f708fa5a616274b7c5d19bacded69ed3eb11b3e427e9125",
-    "bank": "5ad500fe2ae48b724768885028145f339ae243da823db0cebcafe65b67e77d1f"
+    "version": "R012-study",
+    "events": "7b923d292ca3e90914de3dc020b26b331c5e5b0301832ff433dade5468f14db8",
+    "bank": "017f732a7efeb740161b19f37819ffb0aed305ac862f59439218d553cdaecf69"
   },
   "training": {
     "parent": {
@@ -159,6 +159,19 @@
         "independent"
       ],
       "file": "models/answer27.json"
+    },
+    "carry28": {
+      "joins": 3454,
+      "candidate_keys": 5556,
+      "performers": 7,
+      "takes": 105,
+      "file": "models/boundary28.json",
+      "contexts": [
+        "score",
+        "current",
+        "recent",
+        "memory"
+      ]
     }
   },
   "inference_checks": {
@@ -238,7 +251,8 @@
     "option": "guard_approaches",
     "default": false,
     "experimental": true,
-    "answers": true
+    "answers": true,
+    "sustain": true
   },
   "presets": {
     "local": {
@@ -272,6 +286,19 @@
         "response27": "selected",
         "guard_approaches": true
       }
+    },
+    "sustain": {
+      "entry": "reader.sustain",
+      "options": {
+        "continuation": "selected",
+        "patterns": true,
+        "texture": "off",
+        "period": false,
+        "chain23": "selected",
+        "mobile24": true,
+        "guard_approaches": true,
+        "carry28": "memory"
+      }
     }
   },
   "local_tests": {
@@ -287,7 +314,7 @@
     "sha256": "6f52771f3886254b6de305a6b6e770a756b94e3db7de9bb6d5112aa54840db6d",
     "unchanged_weights": 55
   },
-  "parent": "R009-study",
+  "parent": "R012-study",
   "chain_checks": {
     "controls": {
       "classes": 3,
@@ -321,5 +348,27 @@
       239
     ]
   },
-  "hold_reason": "Fewer than 90% of the reference scalar runs"
+  "hold_reason": "More isolated very short notes and even groups of five than the chain reader",
+  "sustain_tests": {
+    "full": "201932872c8d1f585ffec98e4686597a0c5e282b504607377389bcc5fde05f85",
+    "masked": "1be8818d7d9c6de724ec871f3aa3953b3f3b3c253ac1389c8f9f23cd464ad038",
+    "short": "1973d41ac882324bc385e60a36117eb1dee477103c54711097d1a21d9294449b",
+    "notes": [
+      273,
+      272,
+      19
+    ],
+    "lift": [
+      28576,
+      67
+    ],
+    "attack": [
+      28806,
+      67
+    ],
+    "carry": [
+      0.1591284958172281,
+      0.23580581069701334
+    ]
+  }
 }

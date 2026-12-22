@@ -1,0 +1,22 @@
+{
+ "stages": {
+  "before-fit": [
+   "data/train.json.gz",
+   "data/dev.json.gz"
+  ],
+  "before-transfer": [
+   "data/test.json.gz",
+   "fits/omitted.json",
+   "fits/development.json",
+   "boundary28.json"
+  ]
+ },
+ "sha256": {
+  "data/train.json.gz": "63349ffd8f11469b0722fc75d900c27ec4252da6746ba701a85951ca47dcea53",
+  "data/dev.json.gz": "59006ca2d1dc1948a2ba6c2606fe81519a99621b1ae373d0965e83adf7990117",
+  "data/test.json.gz": "3a0785053297c93dcbede94045f766ea4d0e8f00a3777f6bec6b3c11f99a477c",
+  "fits/omitted.json": "2484feb20906bff890881855c18e95cc7c7fe8841fb408cd12446ec5e6c09c90",
+  "fits/development.json": "29a191b3986d0dc41f639fc33eac2fc7231d063e9e70a0cc0b8112131d5119ba",
+  "boundary28.json": "5304689ef473feec2da6222f7cd0405eb9bbb8f0a7ffca8dc32bde3932c018d0"
+ }
+}

@@ -17,6 +17,7 @@ python check_chains.py
 python check_reader.py
 python check_reentry.py
 python check_answers.py
+python check_sustain.py
 ~~~
 
 ~~~python
@@ -48,6 +49,8 @@ A colon attaches a figure to the bass, an asterisk sets duration in quarters, an
 [Key releases](pretrain/releases/README.md) includes extraction and fitting from the original ACoRD archive. The selected predictor failed the held check.
 
 [Complete bars](pretrain/bars/README.md) and [answers in a second voice](pretrain/responses/README.md) share a separate experimental path. Use `reader.answers` for this player. Hearing the last two beats changed real answers, yet the full player lost too many scalar runs in its matched test.
+
+[Holding a common note across a bass change](pretrain/carry/README.md) tests whether a previous choice to lift or carry affects another statement of the ground. Run the optional study with `reader.sustain`. Short detached notes and even groups of five increased on the second bank, so the reference stays unchanged.
 
 ## What runs here
 

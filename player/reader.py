@@ -441,7 +441,7 @@ class Player(voice20.Player):
     reading21=True
     def __init__(self,*args,continuation='selected',patterns=True,texture='off',period=False,
                  force21=None,proof21=False,guard_approaches=False,chain23=None,return24=None,intervene24=None,mobile24=False,bar26=None,
-                 response27=None,mask27=(),**kw):
+                 response27=None,mask27=(),carry28=None,mask28=None,**kw):
         super().__init__(*args,**kw)
         if continuation not in ('selected','off',*co.DIMS):raise ValueError('Unknown continuation')
         if texture not in ('off','selected','written','played'):raise ValueError('Unknown texture')
@@ -470,6 +470,16 @@ class Player(voice20.Player):
                 raise ValueError('Use reader.answers with a supported response model')
             if self.env.cycles>1:self.response27=response27
         if self.mask27 and response27!='selected':raise ValueError('Mask needs the selected model')
+        self.carry28=carry28
+        if carry28 is not None:
+            import carry28 as contacts
+            if (carry28 not in contacts.MODES or chain23!='selected' or return24 or bar26 or response27):
+                raise ValueError('Use reader.sustain with the chain player alone')
+            self.history28=()
+            self.ticket28=None
+            self.mask28=dict(mask28 or {})
+        if mask28 and carry28!='memory':
+            raise ValueError('Use the memory policy for removing one older observation')
         self.mobile24=mobile24
         if mobile24 and not chain23:raise ValueError("Rank recovery requires reader.chains")
         self.return24=return24
@@ -485,6 +495,7 @@ class Player(voice20.Player):
         if chain23:self.env.tag['reader']['chains']=chain23
         if getattr(self.env,'bar26',None):self.env.tag['reader']['bar26']=self.env.bar26
         if self.response27:self.env.tag['reader']['response27']=self.response27
+        if self.carry28:self.env.tag['reader']['carry28']=self.carry28
         if mobile24:self.env.tag['reader']['mobile24']=True
         if return24:self.env.tag['reader']['reentry']=return24
         if intervene24:self.env.tag['reader']['intervention24']=intervene24
@@ -554,6 +565,9 @@ class Player(voice20.Player):
             self.rng=np.random.default_rng([self.seed,i,1343,variant])
         project,donor,mode,seed,rare,line,probe=args
         super().segment(i,project,donor,mode,seed,rare,line,probe)
+        if self.carry28:
+            import carry28
+            carry28.commit(self,i)
         for name,value in old.items():setattr(self,name,value)
         notes,full,fresh,relative=contact_summary(self,i)
         if self.chain23:
@@ -816,6 +830,9 @@ class Player(voice20.Player):
             if not any(n['hand']=='R' and n['m']==m and n['a']<a<n['u'] for n in keys):
                 raise NoReading(i,'tie lost',m)
         self.join21=self.allow_entry(i)
+        if self.carry28 and self.join21:
+            import carry28
+            carry28.decide(self,i)
 
     def emphasis(self,i,r):
         if not self.support21:return 0.
@@ -981,6 +998,14 @@ def answers(text,bass=None,**kwargs):
     opts=dict(kwargs.pop('rh_options',None) or {})
     opts.setdefault('bar26','open')
     opts.setdefault('response27','selected')
+    opts.setdefault('mobile24',True)
+    opts.setdefault('guard_approaches',True)
+    return chains(text,bass=bass,rh_options=opts,**kwargs)
+
+def sustain(text,bass=None,**kwargs):
+    """Study optional common-tone holds in a complete performance."""
+    opts=dict(kwargs.pop('rh_options',None) or {})
+    opts.setdefault('carry28','memory')
     opts.setdefault('mobile24',True)
     opts.setdefault('guard_approaches',True)
     return chains(text,bass=bass,rh_options=opts,**kwargs)
