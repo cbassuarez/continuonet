@@ -15,6 +15,7 @@ python -m pip install -r player/requirements.txt
 cd player
 python check_chains.py
 python check_reader.py
+python check_reentry.py
 ~~~
 
 ~~~python
@@ -39,10 +40,14 @@ Path("sixths.mid").write_bytes(assess10.encode(short))
 
 A colon attaches a figure to the bass, an asterisk sets duration in quarters, and a hyphen connects figures over the same bass. The player also accepts a separate bass string. Use `instrument="organ"` for the organ treatment. The project uses A4 at 415 Hz and quarter-comma meantone. To hear that tuning with a compatible external instrument, load the [Scala scale](player/instrument/meantone415.scl) and [keyboard mapping](player/instrument/meantone415.kbm). Standard MIDI key numbers alone leave tuning to the instrument.
 
+## Optional study
+
+[Voice re-entry after two upper keys](pretrain/reentry/README.md) includes a separate inference path, fitted weights, training code, evaluations and tests. Use `reader.reentry` to try it. The reference entry point still plays the earlier readings.
+
 ## What runs here
 
 - `reader.chains` selects sounding support using actual previous contacts. `reader.local` preserves the prior local reader, and `reader.realize` includes the additional lead and historical line model.
-- The learned parameters in [the reference manifest](player/checkpoint.json) run without source datasets. `check_chains.py` and `check_reader.py` verify whole performance hashes, held tones and the earlier checkpoints.
+- The learned parameters in [the weights manifest](player/checkpoint.json) run without source datasets. `check_chains.py` and `check_reader.py` verify whole performance hashes, held tones and the earlier checkpoints.
 - [Hand assumptions](player/FINGERING.md), [line evidence](player/PERIOD-LINES.md) and [ornament timing](player/TIMING15.md) describe the provenance and limits of the component models. A successful hand search is a computational check.
 - This checkout is for MIDI inference. It omits the original recordings, scores, sample bank and local listening sessions. Older research scripts refer to the original training workspace and require the corresponding data to refit.
 

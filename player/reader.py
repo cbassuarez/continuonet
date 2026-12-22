@@ -7,7 +7,7 @@ import math
 import numpy as np
 import decisions as dc, pitch, sixth19, voices, cadence9, sequences
 import continuation as co, texture as tx
-import support23
+import support23, parts24
 import voice20, voice15, poly10, substitution15
 
 def empty():
@@ -272,6 +272,9 @@ def sample(rng,probs):
 def scheme(i,p):
     e=p.env;bo=e.board;span=bo.pattern.get(i) if p.patterns21 else None
     mass,right,end=bo.options(p,i)
+    if not mass.any() and p.mobile24:
+        rescue=parts24.mobile(p,i)
+        if rescue is not None:mass,right,end=rescue
     if not mass.any():
         raise NoReading(i,'no compatible arrival',e.path[max(i-1,0)],p.due,p.promised21)
     positions=bo.positions[i]
@@ -437,7 +440,7 @@ def select_texture(p,i,u,v,variant):
 class Player(voice20.Player):
     reading21=True
     def __init__(self,*args,continuation='selected',patterns=True,texture='off',period=False,
-                 force21=None,proof21=False,guard_approaches=False,chain23=None,**kw):
+                 force21=None,proof21=False,guard_approaches=False,chain23=None,return24=None,intervene24=None,mobile24=False,**kw):
         super().__init__(*args,**kw)
         if continuation not in ('selected','off',*co.DIMS):raise ValueError('Unknown continuation')
         if texture not in ('off','selected','written','played'):raise ValueError('Unknown texture')
@@ -447,6 +450,15 @@ class Player(voice20.Player):
             raise ValueError('Support chains require the local configuration')
         self.chain23=chain23
         self.history23=()
+        if return24 and (chain23!='selected' or return24 not in parts24.MODES):
+            raise ValueError('Use the reference chain player for the optional re-entry policy')
+        if intervene24 and not return24:
+            raise ValueError('A history intervention needs the re-entry player')
+        self.mobile24=mobile24
+        if mobile24 and not chain23:raise ValueError("Rank recovery requires reader.chains")
+        self.return24=return24
+        self.intervene24=intervene24
+        self.heard24=()
         self.model21=continuation;self.texture21=texture;self.period21=period
         self.patterns21=patterns;self.force21={int(k):v for k,v in (force21 or {}).items()}
         self.proof21=proof21;self.promised21=()
@@ -455,6 +467,9 @@ class Player(voice20.Player):
         self.env.tag['reader']=dict(continuation=continuation,texture=texture,period=period,
                                sequences=[asdict(q)for q in self.env.board.spans] if patterns else [])
         if chain23:self.env.tag['reader']['chains']=chain23
+        if mobile24:self.env.tag['reader']['mobile24']=True
+        if return24:self.env.tag['reader']['reentry']=return24
+        if intervene24:self.env.tag['reader']['intervention24']=intervene24
         self.guard_approaches=guard_approaches
         if guard_approaches:self.env.tag['reader']['guard_approaches']=True
     def prepare(self,i,protect):
@@ -476,6 +491,7 @@ class Player(voice20.Player):
             mem.micro9=copy(mem.micro9);mem.micro9.pending=list(mem.micro9.pending)
         memo={id(e):copyenv,id(self.kb.memory):mem}
         if self.chain23:memo[id(self.history23)]=self.history23
+        if self.return24:memo[id(self.heard24)]=self.heard24
         slots=self.log[:-2]
         for x in slots:memo[id(x)]=x
         for x in self.kb.notes:
@@ -524,6 +540,7 @@ class Player(voice20.Player):
         notes,full,fresh,relative=contact_summary(self,i)
         if self.chain23:
             support23.commit(self,i,kb.sec(self.b-self.a),relative,support_plan)
+        if self.return24:parts24.commit(self,i,notes)
         if self.support21 and self.texture21!='off':
             actual=tx.listen(tx.Written.slot(s),kb.sec(self.b-self.a),relative,self.support21)
             if not required(s)<={m%12 for m,x,y in notes}:
@@ -723,7 +740,10 @@ class Player(voice20.Player):
                 t=self.a+min(self.kb.ticks(.046),(self.b-self.a)//8)
                 u=self.b-min(self.kb.ticks(.076),(self.b-self.a)//6)
                 events.append((t,u,m,'R','support',True))
-        return super().project(i,events,quiet,mode)
+        projected=super().project(i,events,quiet,mode)
+        if self.return24:
+            return parts24.offer(self,i,projected,required,parallels)
+        return projected
 
     def arrange(self,i,events,quiet,mode):
         if self.period21:
@@ -903,3 +923,10 @@ def chains(text,bass=None,**kwargs):
     opts=dict(kwargs.pop('rh_options',None) or {})
     opts.setdefault('chain23','selected')
     return local(text,bass=bass,rh_options=opts,**kwargs)
+
+
+def reentry(text,bass=None,**kwargs):
+    '''R009 voice placement over the unchanged R008 chain player.'''
+    opts=dict(kwargs.pop('rh_options',None) or {})
+    opts.setdefault('return24','selected')
+    return chains(text,bass=bass,rh_options=opts,**kwargs)

@@ -1,15 +1,16 @@
 {
-  "version": "R008-study",
+  "version": "R009-study",
   "status": "held",
   "runtime": "Events",
-  "entry": "reader.chains",
+  "entry": "reader.reentry",
   "right": "reading",
   "rh_options": {
     "continuation": "selected",
     "patterns": true,
     "texture": "off",
     "period": false,
-    "chain23": "selected"
+    "chain23": "selected",
+    "return24": "selected"
   },
   "compatibility_entry": "play.perform",
   "instruments": [
@@ -74,13 +75,14 @@
     "models/continuation.json": "97b91513e211103e5b6e558b739659e48d0af3e854e7aa64bacc3bf0d6b8cbe3",
     "models/texture.json": "95e8768fe65f1c19f530c36c6dbd817cc9e1698518c2f446f23cb199b82048c9",
     "models/period_lines.json": "526b222aa5f3322f42b3467d336cda694f9fb0ead5a5dfaad65a509966f1111e",
-    "models/chains23.json": "b6edd461a40381923b9f75ac17f2ab6a85cc8fbb99399268dc3fdd343231954f"
+    "models/chains23.json": "b6edd461a40381923b9f75ac17f2ab6a85cc8fbb99399268dc3fdd343231954f",
+    "models/return24.json": "5419e19066c5b73cd94f3737d1999c5d57cbf45c110b3efb0a4f601fea38e9a2"
   },
   "derived_from": {
-    "version": "21.1",
-    "archive": "Continuo-21.1-Reader-Events.zip",
-    "sha256": "a9752ce193414b8a965e0ffd14840688f83760536afdb156738dd354c816e77d",
-    "frozen_weights": 55
+    "version": "R008-study",
+    "events": "40ed871c597d8b014d075719028a16922a9d6665721fb384d8e748561c40a88c",
+    "pretrained": "a0090b997e119b1b42b1108758aa4b48ff4c380c377c2b01f8ae4a9efb1fd774",
+    "frozen_weights": 56
   },
   "training": {
     "parent": {
@@ -117,6 +119,22 @@
         "two",
         "omit5"
       ]
+    },
+    "reentry": {
+      "timing": "ACoRD",
+      "assignment": "Written parts, see REENTRY-CREDITS.json",
+      "objective": "Weighted conditional log loss",
+      "selection": {
+        "part": "recent",
+        "vacancy": "recent",
+        "delay": "history",
+        "fullness": "recent"
+      },
+      "player_count": 7,
+      "pitch_queries": 3585,
+      "played_positions": 1375,
+      "uniquely_written_sites": 198,
+      "models": "models/return24.json"
     }
   },
   "inference_checks": {
@@ -230,7 +248,7 @@
     "sha256": "6f52771f3886254b6de305a6b6e770a756b94e3db7de9bb6d5112aa54840db6d",
     "unchanged_weights": 55
   },
-  "parent": "21.1",
+  "parent": "R008-study",
   "chain_checks": {
     "controls": {
       "classes": 3,
@@ -248,5 +266,7 @@
       "midi": "5e2a946c4a6b5ea70a45b962cb7fc875d5b7f347aebb4409ee975f4651166dbe",
       "frames": 26
     }
-  }
+  },
+  "default_entry": "reader.chains",
+  "automatic_promotion": false
 }
