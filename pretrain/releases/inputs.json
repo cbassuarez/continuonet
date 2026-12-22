@@ -1,0 +1,20 @@
+{
+  "stages": {
+    "before-fit": [
+      "data/path-train.json.gz",
+      "data/path-dev.json.gz"
+    ],
+    "before-test": [
+      "data/path-test.json.gz",
+      "bank10.json",
+      "touch25.json"
+    ]
+  },
+  "sha256": {
+    "data/path-train.json.gz": "428e47304b118c1c415affd52ff130669d3d4d3ec8806feb9b8499612a19ff4c",
+    "data/path-dev.json.gz": "e317ec8c91922d7fdbd2d2106ada609a66683d161b530ddc82c26bbeafe63bb4",
+    "data/path-test.json.gz": "625d2cc784a64390d2c86d122f805155d709de5e45b4982b47216ba7f3a628a8",
+    "bank10.json": "958ef63e9f2b6f822602fc9917ebd7783646a46a3408b618019a4e2cae26bd46",
+    "touch25.json": "c977a2568882997073d9a473817e4339654335905f277d8cdd66edba24decf57"
+  }
+}
