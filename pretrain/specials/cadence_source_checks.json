@@ -1,0 +1,210 @@
+{
+  "steps_sha256": "042ad5f488ecc1682d9e0af36365f21ae119c1f4d9683a32976be640c6959d17",
+  "nats_order": [
+    "direction",
+    "interval",
+    "register"
+  ],
+  "data": {
+    "rows": {
+      "windows": 20414,
+      "sha256": "2e2024967621b792461dd723eee51f4960e871197df21fed15d8d8936e43e7fe"
+    },
+    "other": {
+      "windows": 66568,
+      "sha256": "28dadb1c1cac7aa916a5877e94b093ec10764d4ddcf7b65de12ef52b396cbf98"
+    },
+    "crim": {
+      "windows": 21664,
+      "sha256": "e7aed56d52045ef5febd77de2f1903ec73bf71032790aef4023c6714af57a37f"
+    },
+    "peri": {
+      "windows": 1434,
+      "sha256": "9e8d021a605f31d32ec9d6f5177e881c5e9d13de923f3e4b25a938b79a570f60"
+    },
+    "dowland": {
+      "windows": 121,
+      "sha256": "e4a9753600d5773ad8f5618a9e1691146de0249a44028164b2944fa751e44982"
+    },
+    "tonal": {
+      "windows": 2376,
+      "sha256": "1ad3894e498c21a79acc72d617741180e39615cc96a43e3d2040e2bee4946475"
+    },
+    "tonal-dev": {
+      "windows": 996,
+      "sha256": "154ccb0b2723f0bfacb9d5d49fa6f279cde32105c81f0de7fb0856c219db47fb"
+    },
+    "tonal-unmarked": {
+      "windows": 1125,
+      "sha256": "a8f0565cbbb76224e8bc505dc37d039b6b211c00eb5b031c5adad5d6d75c0434"
+    },
+    "thirds": {
+      "windows": 956,
+      "sha256": "b48bc8e932c789ca442f9de3651626f9fde6f76349ae12c04a61dd4bed085c91"
+    }
+  },
+  "transfer": {
+    "crim": {
+      "all": {
+        "works": 39,
+        "voices": 53274,
+        "work_nats": [
+          1.962075,
+          1.37526,
+          1.224117
+        ],
+        "worse_than_interval": 1
+      },
+      "semitones": {
+        "works": 39,
+        "voices": 10836,
+        "work_nats": [
+          1.926201,
+          1.397476,
+          1.231896
+        ],
+        "worse_than_interval": 1
+      },
+      "descending_sixth": {
+        "works": 39,
+        "voices": 920,
+        "work_nats": [
+          1.799053,
+          1.568255,
+          1.427972
+        ],
+        "worse_than_interval": 5
+      }
+    },
+    "peri": {
+      "all": {
+        "works": 1,
+        "voices": 1324,
+        "work_nats": [
+          2.357232,
+          1.754585,
+          1.860235
+        ],
+        "worse_than_interval": 1
+      },
+      "semitones": {
+        "works": 1,
+        "voices": 152,
+        "work_nats": [
+          2.44552,
+          2.060148,
+          2.089175
+        ],
+        "worse_than_interval": 1
+      },
+      "descending_sixth": {
+        "works": 1,
+        "voices": 9,
+        "work_nats": [
+          2.303659,
+          2.284559,
+          1.847068
+        ],
+        "worse_than_interval": 0
+      }
+    },
+    "dowland": {
+      "all": {
+        "works": 1,
+        "voices": 441,
+        "work_nats": [
+          2.191315,
+          1.850237,
+          1.865543
+        ],
+        "worse_than_interval": 1
+      },
+      "semitones": {
+        "works": 1,
+        "voices": 441,
+        "work_nats": [
+          2.191315,
+          1.850237,
+          1.865543
+        ],
+        "worse_than_interval": 1
+      },
+      "descending_sixth": {
+        "works": 1,
+        "voices": 23,
+        "work_nats": [
+          2.141453,
+          1.808207,
+          1.650113
+        ],
+        "worse_than_interval": 0
+      }
+    }
+  },
+  "direct_mi": {
+    "crim": {
+      "all": {
+        "counts": {
+          "none": 124,
+          "m": 186,
+          "M": 27
+        },
+        "works": 38
+      },
+      "full_triad": {
+        "counts": {
+          "m": 66,
+          "M": 23
+        },
+        "works": 31
+      },
+      "full_fifth_proxy": {
+        "counts": {
+          "M": 6,
+          "m": 6
+        },
+        "works": 6
+      },
+      "full_fifth_before_gap": {
+        "counts": {
+          "M": 4,
+          "m": 3
+        },
+        "works": 4
+      },
+      "full_fifth_before_general_rest": {
+        "counts": {
+          "m": 1
+        },
+        "works": 1
+      }
+    },
+    "dowland": {
+      "all": {
+        "counts": {
+          "m": 6,
+          "none": 1
+        },
+        "works": 1
+      },
+      "full_triad": {
+        "counts": {
+          "m": 1
+        },
+        "works": 1
+      },
+      "full_fifth_proxy": {
+        "counts": {},
+        "works": 0
+      },
+      "full_fifth_before_gap": {
+        "counts": {},
+        "works": 0
+      },
+      "full_fifth_before_general_rest": {
+        "counts": {},
+        "works": 0
+      }
+    }
+  }
+}

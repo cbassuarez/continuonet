@@ -1,0 +1,341 @@
+{
+  "inputs": {
+    "player/checkpoint.json": "fc1799290486e3d086ea57a43297e139ce0305be11a5d1420efa47f3538f56c3",
+    "local/pretrain/round-014/player/mr06/perform.py": "507a08fc5911c17e8da10614961dc04e879451b5debd2c8c8e6bc73849655009",
+    "pretrain/specials/PLAN.md": "209b7544ea434e1c46bdad4441aaaa04f5589c8c300ceaf9edf57b4f4dce43c2",
+    "pretrain/specials/examples.json": "603c9dff2ed56b70dd95a5a4b4319d0454c27e3c0b9807fa680dd694dd6e45ff",
+    "pretrain/specials/study_bank.py": "5f088e63418e7ea748472b73173c710f9ee9605b38ab7edd11a5a24ace1be2a0",
+    "pretrain/specials/perform_study.py": "f17f638217bacc221573aea92f649cc09d988414158dfa05772e1a9fbeff71a7",
+    "pretrain/specials/tonus.py": "fd90bb8b517c06172ca398f11bc5f1fd51e13c53dc15122c17001cdf003c48ca",
+    "pretrain/specials/steps.py": "0d6a683770c0766d770dc2e119e9b2816450a6c69e87f34e744bd264b0eee0f0",
+    "pretrain/specials/fifths.py": "1d82e83c658c7c4f3256cb1a02cab6216f799c4e6664d09a2fc89b2a8e94f67f",
+    "pretrain/specials/thirds.py": "458301e9c92dc8a25678cbfde776b7491cc09d6a5026931a4ed5c0e1bfee3996",
+    "pretrain/specials/bass_turn.py": "e5440aaaa9f0cddd56b7443baaa1f74ecce389c1ad22ac82e16b60333800fb2c",
+    "pretrain/specials/steps.json": "042ad5f488ecc1682d9e0af36365f21ae119c1f4d9683a32976be640c6959d17",
+    "pretrain/specials/fifths.json": "9395b613c55034ed88e88eac387fad3d03ff70239bdb9fbf084d8ccbc5445bbc",
+    "pretrain/specials/thirds.json": "221471e7adb57a19464289abb3f6a534a120bb0e77cc778e8e85227eb951a7de",
+    "pretrain/specials/returns.json": "936f059ea707f8be47f4d4b0543ba739cac1f5a49bdbe571a80a728d7a7b9657",
+    "pretrain/specials/left/weights.json": "5868999d77603605868b24b3a136e0fa04362d6c1e2847ce6c68f10f31e7bbc7",
+    "pretrain/specials/left/clock.json": "7f86420299fbfa97dbc113da68e6fd6d36bd8ecb123d1b87c6f941849ae0091c",
+    "pretrain/specials/left/ensemble.json": "3b29e1e78244ee5f32861a05bcf0a4aba442661bd1439b59deb82d4f22da4448",
+    "pretrain/specials/left/policy.py": "2531e532ad50008ef49d7e0ec48c34d6e87203346b54848a1e7b9fe239d1d06d"
+  },
+  "initial": {
+    "perform": "843b7635422f3c3694110e6a9c09306fb01a95dce802804984c2ac05ecbcad05",
+    "tonus": "124f45431a2b6119951ea22543654ae3b8d7d79eabd05113b686c19d1e438ba2"
+  },
+  "projection_tonus": "7922c7053a653a6efbd935fc7c9142dfeb3da145ea248287ed776372d808c03f",
+  "standalone": {
+    "cases": 47,
+    "bank_sha256": "5f9f3e5afb19e604b1b69b2618ee20ea93d61d5bd6372b69c29f7e12952c56be",
+    "initial_passed": {
+      "base": 43,
+      "rules": 37,
+      "interval": 36,
+      "steps": 34,
+      "clock": 43,
+      "keyboard": 43
+    },
+    "after_projection": 44,
+    "reclassified": [
+      "dance-813",
+      "dance-814",
+      "dance-815",
+      "ninfa"
+    ],
+    "initial_losses": [
+      "hunc-a",
+      "vivace",
+      "spem",
+      "return-814",
+      "return-815",
+      "return-816",
+      "suspension",
+      "padovano-37",
+      "padovano-203"
+    ],
+    "passes": {
+      "base": 43,
+      "rules": 44,
+      "interval": 44,
+      "steps": 44,
+      "clock": 43,
+      "keyboard": 43
+    },
+    "changed_from_base": {
+      "base": 0,
+      "rules": 29,
+      "interval": 32,
+      "steps": 33,
+      "clock": 5,
+      "keyboard": 5
+    },
+    "failed": [
+      "dance-816",
+      "euridice-d2",
+      "morte-flat"
+    ],
+    "added": [
+      "dance-813"
+    ],
+    "lost": [],
+    "roles": {
+      "mi V": 23,
+      "retained-seventh V": 2,
+      "retained-seventh v": 1,
+      "mi v": 9,
+      "descending-tone V": 1,
+      "suspended-mi V": 3,
+      "descending-semitone V": 1,
+      "ascending-tone V": 1
+    },
+    "changes_vs_rules": [
+      "312",
+      "sarabanda",
+      "ave-interior",
+      "hunc-d",
+      "euridice-d1",
+      "grave",
+      "vivace",
+      "adagio-rise",
+      "adagio-fall",
+      "return-815",
+      "suspension",
+      "padovano-37",
+      "padovano-203",
+      "phinot-35",
+      "phinot-115"
+    ],
+    "changes_vs_interval": [
+      "dance-813",
+      "dance-814",
+      "312",
+      "sarabanda",
+      "ave-interior",
+      "hunc-d",
+      "euridice-d1",
+      "adagio-rise",
+      "adagio-fall",
+      "return-815",
+      "padovano-37",
+      "padovano-203",
+      "phinot-35",
+      "phinot-115"
+    ],
+    "keyboard_changes_vs_clock": [],
+    "examples": {
+      "312": {
+        "base": "709182a718b5952a6de022ccc49863b90e0edfebcb18f32eaf7c976e2107aa10",
+        "rules": "988d8087f3518ae9d97caa9ce8faba42c7dc6d46054ae4f2e5d060b23fc7d685",
+        "interval": "988d8087f3518ae9d97caa9ce8faba42c7dc6d46054ae4f2e5d060b23fc7d685",
+        "steps": "9364258e22c0a77f33360535009f5f946f9666768f896a49b1605f0f3958c766",
+        "clock": "709182a718b5952a6de022ccc49863b90e0edfebcb18f32eaf7c976e2107aa10",
+        "keyboard": "709182a718b5952a6de022ccc49863b90e0edfebcb18f32eaf7c976e2107aa10"
+      },
+      "gcf-major": {
+        "base": "deb429b11d35a80018a6aa6456dda0da6e4fafd65f5db024c6ae61253463a2df",
+        "rules": "40105afb78e2a864a27546eb68aa3ceb056e95901bb25ceadcec2cc706427bff",
+        "interval": "40105afb78e2a864a27546eb68aa3ceb056e95901bb25ceadcec2cc706427bff",
+        "steps": "40105afb78e2a864a27546eb68aa3ceb056e95901bb25ceadcec2cc706427bff",
+        "clock": "deb429b11d35a80018a6aa6456dda0da6e4fafd65f5db024c6ae61253463a2df",
+        "keyboard": "deb429b11d35a80018a6aa6456dda0da6e4fafd65f5db024c6ae61253463a2df"
+      },
+      "gcf-minor": {
+        "base": "17ba23a26f422c7e0fa0809de2e08173f3b6218b1f8db20b197f4d3fce4cc192",
+        "rules": "fbbefdd241e826e17a084724c2b6db0603a2c620f00fb2d80004c2bb6cfb62df",
+        "interval": "fbbefdd241e826e17a084724c2b6db0603a2c620f00fb2d80004c2bb6cfb62df",
+        "steps": "fbbefdd241e826e17a084724c2b6db0603a2c620f00fb2d80004c2bb6cfb62df",
+        "clock": "17ba23a26f422c7e0fa0809de2e08173f3b6218b1f8db20b197f4d3fce4cc192",
+        "keyboard": "17ba23a26f422c7e0fa0809de2e08173f3b6218b1f8db20b197f4d3fce4cc192"
+      },
+      "return-813": {
+        "base": "d4d6e854c7a9b5d4174e015429aeb4d40373b0821d3a3b41b1ed6920ff96f8ba",
+        "rules": "b3a420de3aca5b9b144837cc2d139b6a65084360e0ce4b76ad17db28104bd130",
+        "interval": "b3a420de3aca5b9b144837cc2d139b6a65084360e0ce4b76ad17db28104bd130",
+        "steps": "b3a420de3aca5b9b144837cc2d139b6a65084360e0ce4b76ad17db28104bd130",
+        "clock": "a413003b8a715adc1d83485e7f44026d8fc2f261cfbc395eefe6b4da88d84ad4",
+        "keyboard": "a413003b8a715adc1d83485e7f44026d8fc2f261cfbc395eefe6b4da88d84ad4"
+      },
+      "short-turn": {
+        "base": "f14c899f70a6056b561948dd03fae459a8f0136d940ee6a024b62b3a7c4177bc",
+        "rules": "f14c899f70a6056b561948dd03fae459a8f0136d940ee6a024b62b3a7c4177bc",
+        "interval": "f14c899f70a6056b561948dd03fae459a8f0136d940ee6a024b62b3a7c4177bc",
+        "steps": "f14c899f70a6056b561948dd03fae459a8f0136d940ee6a024b62b3a7c4177bc",
+        "clock": "bbf2ff9ac230defbbbc2d5b0142ed1ce993fe705392decf4dfcf7621a7b1138c",
+        "keyboard": "bbf2ff9ac230defbbbc2d5b0142ed1ce993fe705392decf4dfcf7621a7b1138c"
+      },
+      "plain": {
+        "base": "a0739b35de6d4e9213a245223b7a669311ec29fb9442de21183114ad4dd74c39",
+        "rules": "a0739b35de6d4e9213a245223b7a669311ec29fb9442de21183114ad4dd74c39",
+        "interval": "a0739b35de6d4e9213a245223b7a669311ec29fb9442de21183114ad4dd74c39",
+        "steps": "a0739b35de6d4e9213a245223b7a669311ec29fb9442de21183114ad4dd74c39",
+        "clock": "a0739b35de6d4e9213a245223b7a669311ec29fb9442de21183114ad4dd74c39",
+        "keyboard": "a0739b35de6d4e9213a245223b7a669311ec29fb9442de21183114ad4dd74c39"
+      }
+    },
+    "all_midi": {
+      "base": "9c49a121d21634e9f61df292a0806b36c91f7b1ffd393171af1159bdcf1af74f",
+      "rules": "97f66d772361eac79196c2e405c52bafb487c7bd6480a66c98117b366acfcf8c",
+      "interval": "d5cff6e460f555d10dd78790c9de9394ba16d4ca052188bfa94c32642f47f3f1",
+      "steps": "63f2c12bdf41458ad92746593c8997f7c872444b8e94a8bea101fb3a891f3909",
+      "clock": "47525591ed67ac967e9307c1f059c43beda56077ecf13579baba5f90e520041d",
+      "keyboard": "47525591ed67ac967e9307c1f059c43beda56077ecf13579baba5f90e520041d"
+    }
+  },
+  "mr06": {
+    "cases": 47,
+    "bank_sha256": "5f9f3e5afb19e604b1b69b2618ee20ea93d61d5bd6372b69c29f7e12952c56be",
+    "initial_passed": {
+      "base": 43,
+      "rules": 37,
+      "interval": 37,
+      "steps": 35,
+      "clock": 43,
+      "keyboard": 43
+    },
+    "after_projection": 44,
+    "reclassified": [
+      "dance-813",
+      "dance-814",
+      "dance-815",
+      "ninfa"
+    ],
+    "initial_losses": [
+      "hunc-a",
+      "spem",
+      "return-814",
+      "return-815",
+      "return-816",
+      "suspension",
+      "padovano-37",
+      "padovano-203"
+    ],
+    "passes": {
+      "base": 43,
+      "rules": 44,
+      "interval": 44,
+      "steps": 44,
+      "clock": 43,
+      "keyboard": 43
+    },
+    "changed_from_base": {
+      "base": 0,
+      "rules": 29,
+      "interval": 32,
+      "steps": 33,
+      "clock": 5,
+      "keyboard": 5
+    },
+    "failed": [
+      "dance-816",
+      "euridice-d2",
+      "morte-flat"
+    ],
+    "added": [
+      "dance-813"
+    ],
+    "lost": [],
+    "roles": {
+      "mi V": 23,
+      "retained-seventh V": 2,
+      "retained-seventh v": 1,
+      "mi v": 9,
+      "descending-tone V": 1,
+      "suspended-mi V": 3,
+      "descending-semitone V": 1,
+      "ascending-tone V": 1
+    },
+    "changes_vs_rules": [
+      "312",
+      "sarabanda",
+      "ave-interior",
+      "hunc-d",
+      "euridice-d1",
+      "grave",
+      "vivace",
+      "adagio-rise",
+      "adagio-fall",
+      "return-815",
+      "suspension",
+      "padovano-37",
+      "padovano-203",
+      "phinot-35",
+      "phinot-115"
+    ],
+    "changes_vs_interval": [
+      "dance-813",
+      "dance-814",
+      "312",
+      "sarabanda",
+      "ave-interior",
+      "hunc-d",
+      "euridice-d1",
+      "adagio-rise",
+      "adagio-fall",
+      "return-815",
+      "padovano-37",
+      "padovano-203",
+      "phinot-35",
+      "phinot-115"
+    ],
+    "keyboard_changes_vs_clock": [],
+    "examples": {
+      "312": {
+        "base": "9258f79466d4023b78b907e18b68e54f64eb5f53b024ef54cb8252025982ae05",
+        "rules": "715bb7c7df02a6bc8d977a4c31c47bea145f7ee308ec18d6e93b770977c6f5d8",
+        "interval": "715bb7c7df02a6bc8d977a4c31c47bea145f7ee308ec18d6e93b770977c6f5d8",
+        "steps": "14758c32a13724185e432dc68f4e09388b479de028aff5db2e77275caecc225f",
+        "clock": "9258f79466d4023b78b907e18b68e54f64eb5f53b024ef54cb8252025982ae05",
+        "keyboard": "9258f79466d4023b78b907e18b68e54f64eb5f53b024ef54cb8252025982ae05"
+      },
+      "gcf-major": {
+        "base": "deb429b11d35a80018a6aa6456dda0da6e4fafd65f5db024c6ae61253463a2df",
+        "rules": "40105afb78e2a864a27546eb68aa3ceb056e95901bb25ceadcec2cc706427bff",
+        "interval": "40105afb78e2a864a27546eb68aa3ceb056e95901bb25ceadcec2cc706427bff",
+        "steps": "40105afb78e2a864a27546eb68aa3ceb056e95901bb25ceadcec2cc706427bff",
+        "clock": "deb429b11d35a80018a6aa6456dda0da6e4fafd65f5db024c6ae61253463a2df",
+        "keyboard": "deb429b11d35a80018a6aa6456dda0da6e4fafd65f5db024c6ae61253463a2df"
+      },
+      "gcf-minor": {
+        "base": "17ba23a26f422c7e0fa0809de2e08173f3b6218b1f8db20b197f4d3fce4cc192",
+        "rules": "fbbefdd241e826e17a084724c2b6db0603a2c620f00fb2d80004c2bb6cfb62df",
+        "interval": "fbbefdd241e826e17a084724c2b6db0603a2c620f00fb2d80004c2bb6cfb62df",
+        "steps": "fbbefdd241e826e17a084724c2b6db0603a2c620f00fb2d80004c2bb6cfb62df",
+        "clock": "17ba23a26f422c7e0fa0809de2e08173f3b6218b1f8db20b197f4d3fce4cc192",
+        "keyboard": "17ba23a26f422c7e0fa0809de2e08173f3b6218b1f8db20b197f4d3fce4cc192"
+      },
+      "return-813": {
+        "base": "8fab68f97553c18b6bdea5d1d74d039e78793a5ae3155a6ce5aa78d177a314e8",
+        "rules": "31f788fcb1fe2182ca7cfb168ee312bc41c2141b9a45c958703cc3a25958b7ab",
+        "interval": "31f788fcb1fe2182ca7cfb168ee312bc41c2141b9a45c958703cc3a25958b7ab",
+        "steps": "31f788fcb1fe2182ca7cfb168ee312bc41c2141b9a45c958703cc3a25958b7ab",
+        "clock": "ac7e390e9f2c2c589ea18ea7a21f0b787f707e0cd74dda69fdea2344267973c1",
+        "keyboard": "ac7e390e9f2c2c589ea18ea7a21f0b787f707e0cd74dda69fdea2344267973c1"
+      },
+      "short-turn": {
+        "base": "c8217b5f7225b9874bee61c4cb5b72ab51427ab65228de08d6e2b86d7bc886f1",
+        "rules": "c8217b5f7225b9874bee61c4cb5b72ab51427ab65228de08d6e2b86d7bc886f1",
+        "interval": "c8217b5f7225b9874bee61c4cb5b72ab51427ab65228de08d6e2b86d7bc886f1",
+        "steps": "c8217b5f7225b9874bee61c4cb5b72ab51427ab65228de08d6e2b86d7bc886f1",
+        "clock": "ef56ba43e592f682dddff7b90425df421e2cf2eb87647e6b5dfe93bbc5a5a611",
+        "keyboard": "ef56ba43e592f682dddff7b90425df421e2cf2eb87647e6b5dfe93bbc5a5a611"
+      },
+      "plain": {
+        "base": "a0739b35de6d4e9213a245223b7a669311ec29fb9442de21183114ad4dd74c39",
+        "rules": "a0739b35de6d4e9213a245223b7a669311ec29fb9442de21183114ad4dd74c39",
+        "interval": "a0739b35de6d4e9213a245223b7a669311ec29fb9442de21183114ad4dd74c39",
+        "steps": "a0739b35de6d4e9213a245223b7a669311ec29fb9442de21183114ad4dd74c39",
+        "clock": "a0739b35de6d4e9213a245223b7a669311ec29fb9442de21183114ad4dd74c39",
+        "keyboard": "a0739b35de6d4e9213a245223b7a669311ec29fb9442de21183114ad4dd74c39"
+      }
+    },
+    "all_midi": {
+      "base": "a8dc9b49acf5f4689901d4280c9831db54bbc555c0c3dd7dc1765f000bccae08",
+      "rules": "5e721b1457dc4ad1fbf2b1375f4586dcb8fd41b1ac40f9497cae168ad9638484",
+      "interval": "0e28f5e658a425b7ab25ebeeca3646ec3fdebddf37e48d79fe7e47522ea04e4f",
+      "steps": "e159b29ad9c7e9d0d1d626c5d3794ec0dc9b1ed2587f0ba739da7b6fd0b58355",
+      "clock": "1b909a4db8b6d9d847d787e09c1461588e76e61f2358f02e3c8bb2637ffc207d",
+      "keyboard": "1b909a4db8b6d9d847d787e09c1461588e76e61f2358f02e3c8bb2637ffc207d"
+    }
+  }
+}

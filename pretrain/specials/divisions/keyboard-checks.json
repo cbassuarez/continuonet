@@ -1,0 +1,3111 @@
+{
+  "sha256": "ff306f0560c688031a564a22d518351dcd4fd800596d2d671975be2241a6a9de",
+  "order": [
+    "attacks",
+    "last_pulse",
+    "run",
+    "travel",
+    "turns",
+    "upper_mark",
+    "sign",
+    "grace",
+    "sign_sites",
+    "on_arrival",
+    "bass_attacks"
+  ],
+  "quality": {
+    "HC M": 317,
+    "PAC M": 188,
+    "PAC m": 156,
+    "IAC M": 101,
+    "IAC m": 73
+  },
+  "approach_by_HC": {
+    "1": 44,
+    "7": 21,
+    "2": 38,
+    "5": 12,
+    "-5": 34,
+    "-1": 31,
+    "None": 24,
+    "0": 22,
+    "-12": 32,
+    "-7": 4,
+    "-11": 5,
+    "-2": 2,
+    "12": 24,
+    "-14": 3,
+    "-10": 11,
+    "14": 1,
+    "-13": 6,
+    "10": 1,
+    "-17": 2
+  },
+  "all": {
+    "works": 79,
+    "movements": 136,
+    "cells": 136,
+    "events": [
+      293,
+      419
+    ],
+    "means": {
+      "attacks": {
+        "HC": 4.65802,
+        "tonic": 4.56608,
+        "difference": 0.09194,
+        "interval": [
+          -0.2682,
+          0.45661
+        ],
+        "equal_collection": 0.2536,
+        "higher": 35,
+        "lower": 31
+      },
+      "last_pulse": {
+        "HC": 1.74975,
+        "tonic": 1.62126,
+        "difference": 0.1285,
+        "interval": [
+          -0.09367,
+          0.3589
+        ],
+        "equal_collection": 0.14885,
+        "higher": 36,
+        "lower": 27
+      },
+      "run": {
+        "HC": 3.18054,
+        "tonic": 2.88923,
+        "difference": 0.29131,
+        "interval": [
+          -0.12412,
+          0.68398
+        ],
+        "equal_collection": -0.05228,
+        "higher": 48,
+        "lower": 26
+      },
+      "travel": {
+        "HC": 10.23118,
+        "tonic": 12.3081,
+        "difference": -2.07692,
+        "interval": [
+          -4.33372,
+          0.10186
+        ],
+        "equal_collection": 0.8586,
+        "higher": 36,
+        "lower": 41
+      },
+      "turns": {
+        "HC": 1.2338,
+        "tonic": 1.41402,
+        "difference": -0.18023,
+        "interval": [
+          -0.48096,
+          0.12824
+        ],
+        "equal_collection": 0.11057,
+        "higher": 30,
+        "lower": 40
+      },
+      "upper_mark": {
+        "HC": 0.26351,
+        "tonic": 0.27514,
+        "difference": -0.01163,
+        "interval": [
+          -0.08265,
+          0.06045
+        ],
+        "equal_collection": 0.0137,
+        "higher": 21,
+        "lower": 23
+      },
+      "sign": {
+        "HC": 0.19484,
+        "tonic": 0.23936,
+        "difference": -0.04453,
+        "interval": [
+          -0.11854,
+          0.03035
+        ],
+        "equal_collection": -0.00261,
+        "higher": 18,
+        "lower": 26
+      },
+      "grace": {
+        "HC": 0.09691,
+        "tonic": 0.06887,
+        "difference": 0.02804,
+        "interval": [
+          -0.01819,
+          0.07569
+        ],
+        "equal_collection": 0.04902,
+        "higher": 17,
+        "lower": 5
+      },
+      "sign_sites": {
+        "HC": 0.29833,
+        "tonic": 0.31321,
+        "difference": -0.01488,
+        "interval": [
+          -0.0995,
+          0.06902
+        ],
+        "equal_collection": 0.14596,
+        "higher": 21,
+        "lower": 25
+      },
+      "on_arrival": {
+        "HC": 0.22115,
+        "tonic": 0.11174,
+        "difference": 0.10942,
+        "interval": [
+          0.03313,
+          0.18472
+        ],
+        "equal_collection": -0.00822,
+        "higher": 30,
+        "lower": 12
+      },
+      "bass_attacks": {
+        "HC": 2.25508,
+        "tonic": 2.25134,
+        "difference": 0.00375,
+        "interval": [
+          -0.21647,
+          0.24163
+        ],
+        "equal_collection": -0.1497,
+        "higher": 27,
+        "lower": 35
+      }
+    },
+    "by_collection": {
+      "bach_en_fr_suites": {
+        "works": 12,
+        "differences": {
+          "attacks": 0.72282,
+          "last_pulse": 0.55767,
+          "run": 0.68234,
+          "travel": 0.33879,
+          "turns": 0.26362,
+          "upper_mark": -0.13962,
+          "sign": -0.18128,
+          "grace": 0.04167,
+          "sign_sites": -0.18327,
+          "on_arrival": 0.03932,
+          "bass_attacks": -0.67543
+        }
+      },
+      "couperin_clavecin": {
+        "works": 1,
+        "differences": {
+          "attacks": -0.41667,
+          "last_pulse": -0.70833,
+          "run": 0.20833,
+          "travel": 1.79167,
+          "turns": 0.25,
+          "upper_mark": 0.125,
+          "sign": 0.375,
+          "grace": 0.125,
+          "sign_sites": 0.75,
+          "on_arrival": -0.45833,
+          "bass_attacks": -1.375
+        }
+      },
+      "cpe_bach_keyboard": {
+        "works": 23,
+        "differences": {
+          "attacks": 0.17208,
+          "last_pulse": 0.28373,
+          "run": 0.14853,
+          "travel": -0.71596,
+          "turns": -0.04067,
+          "upper_mark": -0.0513,
+          "sign": -0.11512,
+          "grace": 0.0505,
+          "sign_sites": -0.0741,
+          "on_arrival": 0.26804,
+          "bass_attacks": 0.11278
+        }
+      },
+      "handel_keyboard": {
+        "works": 1,
+        "differences": {
+          "attacks": -0.75,
+          "last_pulse": 0.25,
+          "run": -1.875,
+          "travel": 7.375,
+          "turns": 0.5,
+          "upper_mark": 0.0,
+          "sign": 0.0,
+          "grace": 0.0,
+          "sign_sites": 0.0,
+          "on_arrival": 0.0,
+          "bass_attacks": 0.5
+        }
+      },
+      "scarlatti_sonatas": {
+        "works": 39,
+        "differences": {
+          "attacks": -0.26616,
+          "last_pulse": -0.11496,
+          "run": 0.31972,
+          "travel": -4.16467,
+          "turns": -0.45242,
+          "upper_mark": 0.03797,
+          "sign": 0.0337,
+          "grace": 0.00549,
+          "sign_sites": 0.02302,
+          "on_arrival": 0.06001,
+          "bass_attacks": 0.14066
+        }
+      },
+      "wf_bach_sonatas": {
+        "works": 3,
+        "differences": {
+          "attacks": 2.05952,
+          "last_pulse": 0.625,
+          "run": 0.20238,
+          "travel": 0.52679,
+          "turns": 0.14286,
+          "upper_mark": 0.11012,
+          "sign": -0.12798,
+          "grace": 0.07143,
+          "sign_sites": 0.36012,
+          "on_arrival": 0.04167,
+          "bass_attacks": 0.39881
+        }
+      }
+    },
+    "work_deltas": {
+      "bach_en_fr_suites/BWV806": [
+        0.92857,
+        0.57143,
+        0.21429,
+        4.57143,
+        1.42857,
+        -0.21429,
+        -0.21429,
+        0.0,
+        -0.07143,
+        0.28571,
+        0.71429
+      ],
+      "bach_en_fr_suites/BWV807": [
+        2.33333,
+        1.33333,
+        2.66667,
+        5.5,
+        0.33333,
+        -0.33333,
+        -0.83333,
+        0.5,
+        -0.83333,
+        0.0,
+        -2.33333
+      ],
+      "bach_en_fr_suites/BWV808": [
+        1.58333,
+        0.91667,
+        0.19444,
+        4.75,
+        1.30556,
+        -0.75,
+        -0.75,
+        0.0,
+        -0.91667,
+        0.16667,
+        -0.13889
+      ],
+      "bach_en_fr_suites/BWV809": [
+        0.98413,
+        0.36508,
+        0.30159,
+        -4.10317,
+        0.35714,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.5
+      ],
+      "bach_en_fr_suites/BWV810": [
+        0.91111,
+        0.17778,
+        1.32222,
+        -0.68889,
+        -0.21111,
+        -0.3,
+        -0.3,
+        0.0,
+        -0.3,
+        0.0,
+        -0.02222
+      ],
+      "bach_en_fr_suites/BWV811": [
+        0.32222,
+        1.02222,
+        0.48889,
+        -0.24444,
+        -0.02222,
+        -0.22222,
+        -0.22222,
+        0.0,
+        -0.22222,
+        0.0,
+        -0.98889
+      ],
+      "bach_en_fr_suites/BWV812": [
+        1.5,
+        1.0,
+        1.0,
+        2.6,
+        1.5,
+        0.2,
+        0.2,
+        0.0,
+        0.2,
+        0.2,
+        -0.93333
+      ],
+      "bach_en_fr_suites/BWV813": [
+        -0.25,
+        0.0,
+        -0.75,
+        2.125,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.125,
+        -1.125
+      ],
+      "bach_en_fr_suites/BWV814": [
+        -0.66667,
+        -0.33333,
+        -0.33333,
+        -3.83333,
+        -1.33333,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.16667
+      ],
+      "bach_en_fr_suites/BWV815": [
+        0.0,
+        0.0,
+        0.5,
+        -10.0,
+        -1.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.5
+      ],
+      "bach_en_fr_suites/BWV816": [
+        1.27778,
+        0.38889,
+        1.33333,
+        0.88889,
+        0.05556,
+        -0.05556,
+        -0.05556,
+        0.0,
+        -0.05556,
+        -0.05556,
+        -0.11111
+      ],
+      "bach_en_fr_suites/BWV817": [
+        -0.25,
+        1.25,
+        1.25,
+        2.5,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "couperin_clavecin/art": [
+        -0.41667,
+        -0.70833,
+        0.20833,
+        1.79167,
+        0.25,
+        0.125,
+        0.375,
+        0.125,
+        0.75,
+        -0.45833,
+        -1.375
+      ],
+      "cpe_bach_keyboard/wq112n08": [
+        -3.33333,
+        -2.66667,
+        -0.33333,
+        -32.33333,
+        -4.66667,
+        -0.66667,
+        -0.66667,
+        -0.33333,
+        -0.66667,
+        0.66667,
+        -1.0
+      ],
+      "cpe_bach_keyboard/wq119n07": [
+        4.66667,
+        2.33333,
+        0.0,
+        8.66667,
+        -0.66667,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.66667
+      ],
+      "cpe_bach_keyboard/wq50n01": [
+        0.0,
+        0.06667,
+        -0.06667,
+        0.21667,
+        -0.2,
+        -0.18333,
+        -0.59167,
+        0.05833,
+        -0.18333,
+        0.1,
+        0.3
+      ],
+      "cpe_bach_keyboard/wq50n02": [
+        0.41667,
+        0.12963,
+        0.60556,
+        0.09815,
+        -0.46296,
+        0.12778,
+        0.03889,
+        0.03519,
+        0.62778,
+        0.0463,
+        -0.42778
+      ],
+      "cpe_bach_keyboard/wq50n03": [
+        -0.20556,
+        0.05,
+        0.16111,
+        3.30556,
+        0.08889,
+        0.36111,
+        0.27778,
+        0.25,
+        0.36111,
+        0.30556,
+        0.02222
+      ],
+      "cpe_bach_keyboard/wq50n04": [
+        -3.77778,
+        -0.63889,
+        -3.5,
+        -11.77778,
+        -2.08333,
+        -0.19444,
+        -0.19444,
+        0.55556,
+        -0.19444,
+        0.05556,
+        -0.55556
+      ],
+      "cpe_bach_keyboard/wq50n05": [
+        0.70278,
+        0.11032,
+        0.39881,
+        1.14484,
+        0.50238,
+        -0.19683,
+        -0.48571,
+        0.26627,
+        -0.13016,
+        0.21667,
+        0.16905
+      ],
+      "cpe_bach_keyboard/wq50n06": [
+        -1.0,
+        0.2,
+        -1.04444,
+        -2.35556,
+        -0.33333,
+        0.08889,
+        -0.02222,
+        0.04444,
+        0.08889,
+        -0.22222,
+        0.82222
+      ],
+      "cpe_bach_keyboard/wq55n01": [
+        -0.25,
+        0.0,
+        1.75,
+        12.25,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.5
+      ],
+      "cpe_bach_keyboard/wq55n02": [
+        -0.5,
+        -0.5,
+        0.0,
+        -2.5,
+        0.0,
+        0.0,
+        -0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "cpe_bach_keyboard/wq55n03": [
+        1.0,
+        2.2,
+        -1.2,
+        8.4,
+        1.0,
+        -1.0,
+        -1.0,
+        0.0,
+        -1.0,
+        0.2,
+        -1.0
+      ],
+      "cpe_bach_keyboard/wq55n04": [
+        -0.25,
+        0.0,
+        -3.0,
+        -9.0,
+        -0.75,
+        -0.5,
+        -0.75,
+        0.25,
+        -0.5,
+        0.0,
+        0.0
+      ],
+      "cpe_bach_keyboard/wq55n06": [
+        -0.91667,
+        -0.71667,
+        1.98333,
+        -7.08333,
+        -0.51667,
+        -0.08333,
+        -0.08333,
+        0.08333,
+        -0.19444,
+        0.63333,
+        0.33333
+      ],
+      "cpe_bach_keyboard/wq56n01": [
+        0.68571,
+        0.2,
+        2.48571,
+        13.94286,
+        0.88571,
+        -0.31429,
+        -0.31429,
+        0.0,
+        -0.31429,
+        0.8,
+        -1.02857
+      ],
+      "cpe_bach_keyboard/wq56n02": [
+        1.75,
+        3.58333,
+        0.08333,
+        5.33333,
+        0.83333,
+        -0.75,
+        -0.75,
+        0.125,
+        -0.75,
+        0.0,
+        -0.91667
+      ],
+      "cpe_bach_keyboard/wq56n04": [
+        2.93333,
+        1.19167,
+        0.40833,
+        8.76667,
+        1.56667,
+        0.575,
+        0.05,
+        0.65,
+        0.575,
+        0.125,
+        -0.60833
+      ],
+      "cpe_bach_keyboard/wq56n05": [
+        1.5,
+        -0.16667,
+        -1.08333,
+        9.41667,
+        1.0,
+        0.625,
+        0.625,
+        0.0,
+        0.625,
+        0.0,
+        0.5
+      ],
+      "cpe_bach_keyboard/wq57n01": [
+        2.90909,
+        0.93939,
+        3.21212,
+        10.21212,
+        2.12121,
+        -0.63636,
+        -0.18182,
+        -0.54545,
+        -0.72727,
+        0.66667,
+        -0.33333
+      ],
+      "cpe_bach_keyboard/wq57n02": [
+        0.0,
+        1.0,
+        3.0,
+        -24.0,
+        -1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "cpe_bach_keyboard/wq57n03": [
+        0.33333,
+        -0.77778,
+        0.77778,
+        -3.55556,
+        -1.44444,
+        0.0,
+        0.0,
+        -0.44444,
+        -0.88889,
+        0.44444,
+        -0.55556
+      ],
+      "cpe_bach_keyboard/wq57n04": [
+        -0.16667,
+        -0.75,
+        -1.5,
+        -4.25,
+        -0.33333,
+        0.25,
+        0.75,
+        -0.5,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "cpe_bach_keyboard/wq57n05": [
+        -0.42857,
+        1.57143,
+        1.0,
+        3.85714,
+        2.85714,
+        0.42857,
+        0.42857,
+        0.0,
+        0.42857,
+        -0.42857,
+        0.42857
+      ],
+      "cpe_bach_keyboard/wq57n06": [
+        -2.11111,
+        -0.83333,
+        -0.72222,
+        -5.22222,
+        -0.33333,
+        -0.11111,
+        -0.27778,
+        0.16667,
+        -0.11111,
+        0.55556,
+        -0.22222
+      ],
+      "handel_keyboard/HWV430d": [
+        -0.75,
+        0.25,
+        -1.875,
+        7.375,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "scarlatti_sonatas/K001": [
+        0.0,
+        0.0,
+        2.0,
+        -0.5,
+        0.0,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0,
+        1.0
+      ],
+      "scarlatti_sonatas/K002": [
+        0.0,
+        0.0,
+        3.0,
+        -22.0,
+        -2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scarlatti_sonatas/K003": [
+        1.33333,
+        2.0,
+        2.33333,
+        2.0,
+        -0.66667,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.66667
+      ],
+      "scarlatti_sonatas/K004": [
+        0.0,
+        0.0,
+        2.0,
+        -0.66667,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.33333
+      ],
+      "scarlatti_sonatas/K007": [
+        0.5,
+        0.0,
+        1.0,
+        1.5,
+        -0.5,
+        -0.25,
+        -0.25,
+        0.0,
+        -0.25,
+        0.75,
+        -1.0
+      ],
+      "scarlatti_sonatas/K008": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scarlatti_sonatas/K009": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0,
+        -1.0
+      ],
+      "scarlatti_sonatas/K010": [
+        -1.0,
+        -0.5,
+        -0.16667,
+        -9.91667,
+        -0.58333,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        1.0
+      ],
+      "scarlatti_sonatas/K011": [
+        0.0,
+        0.33333,
+        1.33333,
+        2.0,
+        0.66667,
+        0.0,
+        0.0,
+        0.0,
+        -0.33333,
+        0.0,
+        -2.0
+      ],
+      "scarlatti_sonatas/K013": [
+        0.0,
+        0.0,
+        0.66667,
+        -3.33333,
+        -0.66667,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.16667
+      ],
+      "scarlatti_sonatas/K014": [
+        1.0,
+        1.0,
+        2.0,
+        -6.0,
+        -1.5,
+        -0.5,
+        -0.5,
+        0.0,
+        -0.5,
+        0.5,
+        2.5
+      ],
+      "scarlatti_sonatas/K017": [
+        0.71429,
+        0.0,
+        0.28571,
+        -1.83333,
+        0.0,
+        0.21429,
+        0.04762,
+        0.21429,
+        0.21429,
+        -0.14286,
+        0.28571
+      ],
+      "scarlatti_sonatas/K018": [
+        -4.0,
+        -2.0,
+        -3.0,
+        -13.8,
+        -2.4,
+        -0.2,
+        -0.2,
+        0.0,
+        -0.2,
+        -0.4,
+        4.0
+      ],
+      "scarlatti_sonatas/K019": [
+        0.75,
+        -0.25,
+        2.25,
+        -5.5,
+        -1.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.75,
+        -0.25
+      ],
+      "scarlatti_sonatas/K020": [
+        -4.0,
+        -1.5,
+        -3.5,
+        -5.5,
+        -0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5
+      ],
+      "scarlatti_sonatas/K021": [
+        -1.66667,
+        -1.11111,
+        -0.33333,
+        -15.55556,
+        -1.33333,
+        0.22222,
+        0.22222,
+        0.0,
+        0.22222,
+        0.55556,
+        0.33333
+      ],
+      "scarlatti_sonatas/K022": [
+        0.0,
+        0.0,
+        -2.16667,
+        -6.66667,
+        0.33333,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scarlatti_sonatas/K023": [
+        -1.66667,
+        -1.0,
+        -1.75,
+        -12.0,
+        -0.08333,
+        0.33333,
+        0.33333,
+        0.0,
+        0.33333,
+        0.0,
+        0.0
+      ],
+      "scarlatti_sonatas/K025": [
+        2.33333,
+        2.33333,
+        1.33333,
+        12.0,
+        2.33333,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.33333,
+        -1.33333
+      ],
+      "scarlatti_sonatas/K027": [
+        2.0,
+        1.0,
+        -4.0,
+        25.5,
+        5.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "scarlatti_sonatas/K031": [
+        -1.16667,
+        -0.16667,
+        -3.5,
+        -9.16667,
+        -1.33333,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.5,
+        0.0
+      ],
+      "scarlatti_sonatas/K032": [
+        0.0,
+        0.0,
+        -1.0,
+        17.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scarlatti_sonatas/K033": [
+        0.0,
+        0.0,
+        2.0,
+        -4.0,
+        -2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        2.0
+      ],
+      "scarlatti_sonatas/K035": [
+        -1.8,
+        -0.8,
+        1.8,
+        -27.8,
+        -0.2,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scarlatti_sonatas/K036": [
+        0.4,
+        0.2,
+        2.4,
+        -11.0,
+        -1.4,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.4
+      ],
+      "scarlatti_sonatas/K037": [
+        -1.0,
+        -1.0,
+        1.0,
+        7.0,
+        -4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scarlatti_sonatas/K039": [
+        0.5,
+        -0.25,
+        2.75,
+        -17.25,
+        -0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.25
+      ],
+      "scarlatti_sonatas/K044": [
+        0.22222,
+        0.77778,
+        1.33333,
+        0.0,
+        1.22222,
+        0.44444,
+        0.44444,
+        0.0,
+        0.44444,
+        0.44444,
+        0.0
+      ],
+      "scarlatti_sonatas/K046": [
+        -4.0,
+        -2.0,
+        -5.0,
+        -12.66667,
+        -1.66667,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.66667
+      ],
+      "scarlatti_sonatas/K047": [
+        -1.0,
+        -0.33333,
+        -2.66667,
+        -6.5,
+        -1.33333,
+        -0.16667,
+        -0.16667,
+        0.0,
+        -0.16667,
+        0.0,
+        0.0
+      ],
+      "scarlatti_sonatas/K048": [
+        2.0,
+        1.0,
+        4.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "scarlatti_sonatas/K050": [
+        -0.33333,
+        0.33333,
+        1.66667,
+        -10.25,
+        -1.41667,
+        0.33333,
+        0.33333,
+        0.0,
+        0.33333,
+        0.41667,
+        -0.33333
+      ],
+      "scarlatti_sonatas/K051": [
+        -1.0,
+        -1.0,
+        1.0,
+        -37.33333,
+        -3.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scarlatti_sonatas/K052": [
+        1.5,
+        0.33333,
+        2.33333,
+        3.16667,
+        0.66667,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.16667
+      ],
+      "scarlatti_sonatas/K053": [
+        0.25,
+        0.0,
+        1.25,
+        -1.75,
+        -0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scarlatti_sonatas/K054": [
+        0.1,
+        -0.3,
+        -1.2,
+        -2.85,
+        -0.45,
+        0.25,
+        0.25,
+        0.0,
+        0.25,
+        0.05,
+        0.45
+      ],
+      "scarlatti_sonatas/K055": [
+        0.75,
+        0.25,
+        0.75,
+        1.25,
+        0.0,
+        -0.25,
+        -0.25,
+        0.0,
+        -0.5,
+        -0.25,
+        0.0
+      ],
+      "scarlatti_sonatas/K056": [
+        -1.1,
+        -1.0,
+        0.6,
+        -1.0,
+        0.5,
+        0.05,
+        0.05,
+        0.0,
+        0.05,
+        0.0,
+        -1.35
+      ],
+      "scarlatti_sonatas/K057": [
+        -1.0,
+        -0.83333,
+        -0.33333,
+        5.0,
+        0.16667,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wf_bach_sonatas/F001": [
+        3.17857,
+        0.125,
+        2.73214,
+        1.20536,
+        0.42857,
+        0.58036,
+        -0.13393,
+        0.71429,
+        0.58036,
+        -0.375,
+        -0.42857
+      ],
+      "wf_bach_sonatas/F002": [
+        -2.0,
+        -1.0,
+        -2.125,
+        -3.625,
+        -0.75,
+        0.25,
+        0.0,
+        0.25,
+        0.75,
+        0.25,
+        1.625
+      ],
+      "wf_bach_sonatas/F003": [
+        5.0,
+        2.75,
+        0.0,
+        4.0,
+        0.75,
+        -0.5,
+        -0.25,
+        -0.75,
+        -0.25,
+        0.25,
+        0.0
+      ]
+    }
+  },
+  "PAC_only": {
+    "works": 77,
+    "movements": 129,
+    "cells": 129,
+    "events": [
+      282,
+      274
+    ],
+    "means": {
+      "attacks": {
+        "HC": 4.67418,
+        "tonic": 4.60015,
+        "difference": 0.07403,
+        "interval": [
+          -0.32953,
+          0.46576
+        ],
+        "equal_collection": 0.41621,
+        "higher": 31,
+        "lower": 30
+      },
+      "last_pulse": {
+        "HC": 1.75458,
+        "tonic": 1.57188,
+        "difference": 0.1827,
+        "interval": [
+          -0.08469,
+          0.44863
+        ],
+        "equal_collection": 0.25352,
+        "higher": 33,
+        "lower": 23
+      },
+      "run": {
+        "HC": 3.20659,
+        "tonic": 3.04045,
+        "difference": 0.16614,
+        "interval": [
+          -0.29242,
+          0.60827
+        ],
+        "equal_collection": 0.08267,
+        "higher": 41,
+        "lower": 30
+      },
+      "travel": {
+        "HC": 10.40868,
+        "tonic": 12.92527,
+        "difference": -2.51659,
+        "interval": [
+          -5.1533,
+          -0.06019
+        ],
+        "equal_collection": 1.2677,
+        "higher": 33,
+        "lower": 41
+      },
+      "turns": {
+        "HC": 1.25906,
+        "tonic": 1.46408,
+        "difference": -0.20502,
+        "interval": [
+          -0.54431,
+          0.13568
+        ],
+        "equal_collection": 0.12547,
+        "higher": 28,
+        "lower": 38
+      },
+      "upper_mark": {
+        "HC": 0.27533,
+        "tonic": 0.34541,
+        "difference": -0.07008,
+        "interval": [
+          -0.1497,
+          0.00612
+        ],
+        "equal_collection": -0.06105,
+        "higher": 16,
+        "lower": 26
+      },
+      "sign": {
+        "HC": 0.20055,
+        "tonic": 0.31782,
+        "difference": -0.11727,
+        "interval": [
+          -0.21139,
+          -0.02812
+        ],
+        "equal_collection": -0.11077,
+        "higher": 13,
+        "lower": 29
+      },
+      "grace": {
+        "HC": 0.10375,
+        "tonic": 0.07024,
+        "difference": 0.03351,
+        "interval": [
+          -0.01331,
+          0.0825
+        ],
+        "equal_collection": 0.05357,
+        "higher": 13,
+        "lower": 6
+      },
+      "sign_sites": {
+        "HC": 0.31755,
+        "tonic": 0.41222,
+        "difference": -0.09467,
+        "interval": [
+          -0.21051,
+          0.01357
+        ],
+        "equal_collection": 0.06036,
+        "higher": 17,
+        "lower": 26
+      },
+      "on_arrival": {
+        "HC": 0.23512,
+        "tonic": 0.10935,
+        "difference": 0.12577,
+        "interval": [
+          0.03775,
+          0.21188
+        ],
+        "equal_collection": 0.05153,
+        "higher": 32,
+        "lower": 8
+      },
+      "bass_attacks": {
+        "HC": 2.2669,
+        "tonic": 2.25202,
+        "difference": 0.01488,
+        "interval": [
+          -0.21296,
+          0.25543
+        ],
+        "equal_collection": -0.19215,
+        "higher": 27,
+        "lower": 27
+      }
+    },
+    "by_collection": {
+      "bach_en_fr_suites": {
+        "works": 12,
+        "differences": {
+          "attacks": 1.0372,
+          "last_pulse": 0.67014,
+          "run": 1.06217,
+          "travel": 0.75397,
+          "turns": 0.31515,
+          "upper_mark": -0.20999,
+          "sign": -0.25165,
+          "grace": 0.04167,
+          "sign_sites": -0.25364,
+          "on_arrival": 0.07242,
+          "bass_attacks": -0.50397
+        }
+      },
+      "couperin_clavecin": {
+        "works": 1,
+        "differences": {
+          "attacks": -0.625,
+          "last_pulse": -1.0,
+          "run": 0.375,
+          "travel": 2.5,
+          "turns": 0.25,
+          "upper_mark": 0.125,
+          "sign": 0.375,
+          "grace": 0.125,
+          "sign_sites": 0.75,
+          "on_arrival": -0.5,
+          "bass_attacks": -1.375
+        }
+      },
+      "cpe_bach_keyboard": {
+        "works": 23,
+        "differences": {
+          "attacks": -0.01656,
+          "last_pulse": 0.30664,
+          "run": -0.27345,
+          "travel": -2.10538,
+          "turns": -0.18371,
+          "upper_mark": -0.12429,
+          "sign": -0.2098,
+          "grace": 0.06691,
+          "sign_sites": -0.20014,
+          "on_arrival": 0.26993,
+          "bass_attacks": 0.0211
+        }
+      },
+      "handel_keyboard": {
+        "works": 1,
+        "differences": {
+          "attacks": -0.75,
+          "last_pulse": 0.25,
+          "run": -1.875,
+          "travel": 7.375,
+          "turns": 0.5,
+          "upper_mark": 0.0,
+          "sign": 0.0,
+          "grace": 0.0,
+          "sign_sites": 0.0,
+          "on_arrival": 0.0,
+          "bass_attacks": 0.5
+        }
+      },
+      "scarlatti_sonatas": {
+        "works": 37,
+        "differences": {
+          "attacks": -0.39839,
+          "last_pulse": -0.12233,
+          "run": 0.12394,
+          "travel": -4.75071,
+          "turns": -0.46197,
+          "upper_mark": 0.00965,
+          "sign": 0.00515,
+          "grace": 0.0045,
+          "sign_sites": -0.01737,
+          "on_arrival": 0.05019,
+          "bass_attacks": 0.20495
+        }
+      },
+      "wf_bach_sonatas": {
+        "works": 3,
+        "differences": {
+          "attacks": 3.25,
+          "last_pulse": 1.41667,
+          "run": 1.08333,
+          "travel": 3.83333,
+          "turns": 0.33333,
+          "upper_mark": -0.16667,
+          "sign": -0.58333,
+          "grace": 0.08333,
+          "sign_sites": 0.08333,
+          "on_arrival": 0.41667,
+          "bass_attacks": 0.0
+        }
+      }
+    }
+  },
+  "same_prior_bass_duration": {
+    "works": 69,
+    "movements": 106,
+    "cells": 111,
+    "events": [
+      191,
+      280
+    ],
+    "means": {
+      "attacks": {
+        "HC": 4.77306,
+        "tonic": 4.758,
+        "difference": 0.01506,
+        "interval": [
+          -0.43133,
+          0.43903
+        ],
+        "equal_collection": 0.4333,
+        "higher": 29,
+        "lower": 24
+      },
+      "last_pulse": {
+        "HC": 1.7778,
+        "tonic": 1.68223,
+        "difference": 0.09557,
+        "interval": [
+          -0.15509,
+          0.3382
+        ],
+        "equal_collection": 0.17417,
+        "higher": 31,
+        "lower": 21
+      },
+      "run": {
+        "HC": 3.22621,
+        "tonic": 3.01552,
+        "difference": 0.21069,
+        "interval": [
+          -0.38099,
+          0.7411
+        ],
+        "equal_collection": 0.08106,
+        "higher": 40,
+        "lower": 25
+      },
+      "travel": {
+        "HC": 10.67917,
+        "tonic": 13.52418,
+        "difference": -2.84501,
+        "interval": [
+          -5.80515,
+          -0.13825
+        ],
+        "equal_collection": 1.69549,
+        "higher": 31,
+        "lower": 35
+      },
+      "turns": {
+        "HC": 1.32848,
+        "tonic": 1.51994,
+        "difference": -0.19146,
+        "interval": [
+          -0.57711,
+          0.21051
+        ],
+        "equal_collection": 0.31356,
+        "higher": 24,
+        "lower": 30
+      },
+      "upper_mark": {
+        "HC": 0.26385,
+        "tonic": 0.28835,
+        "difference": -0.02449,
+        "interval": [
+          -0.1157,
+          0.06813
+        ],
+        "equal_collection": 0.03553,
+        "higher": 15,
+        "lower": 20
+      },
+      "sign": {
+        "HC": 0.18398,
+        "tonic": 0.25815,
+        "difference": -0.07417,
+        "interval": [
+          -0.16268,
+          0.0141
+        ],
+        "equal_collection": -0.02005,
+        "higher": 11,
+        "lower": 23
+      },
+      "grace": {
+        "HC": 0.1068,
+        "tonic": 0.06518,
+        "difference": 0.04163,
+        "interval": [
+          -0.01466,
+          0.09779
+        ],
+        "equal_collection": 0.08012,
+        "higher": 12,
+        "lower": 6
+      },
+      "sign_sites": {
+        "HC": 0.30057,
+        "tonic": 0.33786,
+        "difference": -0.03729,
+        "interval": [
+          -0.14827,
+          0.07722
+        ],
+        "equal_collection": 0.15605,
+        "higher": 15,
+        "lower": 22
+      },
+      "on_arrival": {
+        "HC": 0.19507,
+        "tonic": 0.09873,
+        "difference": 0.09634,
+        "interval": [
+          0.00805,
+          0.19058
+        ],
+        "equal_collection": -0.01225,
+        "higher": 20,
+        "lower": 11
+      },
+      "bass_attacks": {
+        "HC": 2.1633,
+        "tonic": 2.38076,
+        "difference": -0.21746,
+        "interval": [
+          -0.41227,
+          -0.01906
+        ],
+        "equal_collection": -0.11864,
+        "higher": 16,
+        "lower": 29
+      }
+    },
+    "by_collection": {
+      "bach_en_fr_suites": {
+        "works": 11,
+        "differences": {
+          "attacks": 0.87532,
+          "last_pulse": 0.62511,
+          "run": 0.90141,
+          "travel": 0.58506,
+          "turns": 0.45823,
+          "upper_mark": -0.23182,
+          "sign": -0.27727,
+          "grace": 0.04545,
+          "sign_sites": -0.28182,
+          "on_arrival": 0.06515,
+          "bass_attacks": -0.91566
+        }
+      },
+      "couperin_clavecin": {
+        "works": 1,
+        "differences": {
+          "attacks": -0.05556,
+          "last_pulse": -0.61111,
+          "run": 0.11111,
+          "travel": 2.05556,
+          "turns": 0.33333,
+          "upper_mark": 0.33333,
+          "sign": 0.33333,
+          "grace": 0.33333,
+          "sign_sites": 1.0,
+          "on_arrival": -0.61111,
+          "bass_attacks": 0.33333
+        }
+      },
+      "cpe_bach_keyboard": {
+        "works": 20,
+        "differences": {
+          "attacks": -0.40198,
+          "last_pulse": 0.08551,
+          "run": -0.58653,
+          "travel": -3.40465,
+          "turns": -0.29118,
+          "upper_mark": -0.09359,
+          "sign": -0.21498,
+          "grace": 0.10194,
+          "sign_sites": -0.13109,
+          "on_arrival": 0.21528,
+          "bass_attacks": -0.30829
+        }
+      },
+      "handel_keyboard": {
+        "works": 1,
+        "differences": {
+          "attacks": 0.0,
+          "last_pulse": 0.66667,
+          "run": -1.5,
+          "travel": 13.5,
+          "turns": 1.66667,
+          "upper_mark": 0.0,
+          "sign": 0.0,
+          "grace": 0.0,
+          "sign_sites": 0.0,
+          "on_arrival": 0.0,
+          "bass_attacks": 0.0
+        }
+      },
+      "scarlatti_sonatas": {
+        "works": 33,
+        "differences": {
+          "attacks": -0.23468,
+          "last_pulse": -0.09613,
+          "run": 0.43535,
+          "travel": -4.75051,
+          "turns": -0.45236,
+          "upper_mark": 0.05943,
+          "sign": 0.05943,
+          "grace": 0.0,
+          "sign_sites": 0.0367,
+          "on_arrival": 0.04882,
+          "bass_attacks": 0.01212
+        }
+      },
+      "wf_bach_sonatas": {
+        "works": 3,
+        "differences": {
+          "attacks": 2.41667,
+          "last_pulse": 0.375,
+          "run": 1.125,
+          "travel": 2.1875,
+          "turns": 0.16667,
+          "upper_mark": 0.14583,
+          "sign": -0.02083,
+          "grace": 0.0,
+          "sign_sites": 0.3125,
+          "on_arrival": 0.20833,
+          "bass_attacks": 0.16667
+        }
+      }
+    }
+  },
+  "at_bass": {
+    "works": 79,
+    "movements": 136,
+    "cells": 136,
+    "events": [
+      293,
+      418
+    ],
+    "means": {
+      "attacks": {
+        "HC": 4.93736,
+        "tonic": 4.64676,
+        "difference": 0.2906,
+        "interval": [
+          -0.07712,
+          0.66168
+        ],
+        "equal_collection": 0.45764,
+        "higher": 40,
+        "lower": 27
+      },
+      "last_pulse": {
+        "HC": 1.97264,
+        "tonic": 1.70117,
+        "difference": 0.27147,
+        "interval": [
+          0.03722,
+          0.51647
+        ],
+        "equal_collection": 0.21587,
+        "higher": 39,
+        "lower": 25
+      },
+      "run": {
+        "HC": 3.30116,
+        "tonic": 2.92842,
+        "difference": 0.37274,
+        "interval": [
+          -0.03709,
+          0.75748
+        ],
+        "equal_collection": 0.0454,
+        "higher": 50,
+        "lower": 24
+      },
+      "travel": {
+        "HC": 10.75551,
+        "tonic": 12.63387,
+        "difference": -1.87836,
+        "interval": [
+          -4.23447,
+          0.4231
+        ],
+        "equal_collection": 0.87656,
+        "higher": 37,
+        "lower": 40
+      },
+      "turns": {
+        "HC": 1.30122,
+        "tonic": 1.44823,
+        "difference": -0.14701,
+        "interval": [
+          -0.45874,
+          0.18025
+        ],
+        "equal_collection": 0.18759,
+        "higher": 32,
+        "lower": 39
+      },
+      "upper_mark": {
+        "HC": 0.23633,
+        "tonic": 0.27202,
+        "difference": -0.0357,
+        "interval": [
+          -0.10796,
+          0.03818
+        ],
+        "equal_collection": 0.05836,
+        "higher": 18,
+        "lower": 27
+      },
+      "sign": {
+        "HC": 0.18935,
+        "tonic": 0.24675,
+        "difference": -0.0574,
+        "interval": [
+          -0.13196,
+          0.01685
+        ],
+        "equal_collection": -0.00849,
+        "higher": 17,
+        "lower": 28
+      },
+      "grace": {
+        "HC": 0.06677,
+        "tonic": 0.05837,
+        "difference": 0.00841,
+        "interval": [
+          -0.03098,
+          0.04846
+        ],
+        "equal_collection": 0.09572,
+        "higher": 14,
+        "lower": 7
+      },
+      "sign_sites": {
+        "HC": 0.27582,
+        "tonic": 0.3101,
+        "difference": -0.03427,
+        "interval": [
+          -0.12184,
+          0.05235
+        ],
+        "equal_collection": 0.1933,
+        "higher": 19,
+        "lower": 28
+      },
+      "on_arrival": {
+        "HC": 0.19295,
+        "tonic": 0.10923,
+        "difference": 0.08373,
+        "interval": [
+          0.00862,
+          0.1589
+        ],
+        "equal_collection": -0.07963,
+        "higher": 27,
+        "lower": 14
+      },
+      "bass_attacks": {
+        "HC": 2.18722,
+        "tonic": 2.2698,
+        "difference": -0.08258,
+        "interval": [
+          -0.31005,
+          0.15971
+        ],
+        "equal_collection": -0.14143,
+        "higher": 25,
+        "lower": 39
+      }
+    },
+    "by_collection": {
+      "bach_en_fr_suites": {
+        "works": 12,
+        "differences": {
+          "attacks": 0.76171,
+          "last_pulse": 0.59841,
+          "run": 0.63604,
+          "travel": -0.24501,
+          "turns": 0.26733,
+          "upper_mark": -0.18128,
+          "sign": -0.18128,
+          "grace": 0.0,
+          "sign_sites": -0.22493,
+          "on_arrival": 0.07173,
+          "bass_attacks": -0.70274
+        }
+      },
+      "couperin_clavecin": {
+        "works": 1,
+        "differences": {
+          "attacks": 0.20833,
+          "last_pulse": -0.95833,
+          "run": 0.58333,
+          "travel": 1.79167,
+          "turns": 0.625,
+          "upper_mark": 0.5,
+          "sign": 0.375,
+          "grace": 0.5,
+          "sign_sites": 1.125,
+          "on_arrival": -0.83333,
+          "bass_attacks": -1.125
+        }
+      },
+      "cpe_bach_keyboard": {
+        "works": 23,
+        "differences": {
+          "attacks": 0.43776,
+          "last_pulse": 0.52047,
+          "run": 0.17517,
+          "travel": -0.07357,
+          "turns": 0.02498,
+          "upper_mark": -0.09954,
+          "sign": -0.13758,
+          "grace": 0.01024,
+          "sign_sites": -0.10628,
+          "on_arrival": 0.18644,
+          "bass_attacks": -0.07527
+        }
+      },
+      "handel_keyboard": {
+        "works": 1,
+        "differences": {
+          "attacks": -0.75,
+          "last_pulse": 0.25,
+          "run": -1.875,
+          "travel": 7.375,
+          "turns": 0.5,
+          "upper_mark": 0.0,
+          "sign": 0.0,
+          "grace": 0.0,
+          "sign_sites": 0.0,
+          "on_arrival": 0.0,
+          "bass_attacks": 0.5
+        }
+      },
+      "scarlatti_sonatas": {
+        "works": 39,
+        "differences": {
+          "attacks": -0.05482,
+          "last_pulse": 0.00969,
+          "run": 0.46716,
+          "travel": -3.94886,
+          "turns": -0.43462,
+          "upper_mark": 0.02088,
+          "sign": 0.02088,
+          "grace": -0.00733,
+          "sign_sites": 0.00592,
+          "on_arrival": 0.05574,
+          "bass_attacks": 0.07228
+        }
+      },
+      "wf_bach_sonatas": {
+        "works": 3,
+        "differences": {
+          "attacks": 2.14286,
+          "last_pulse": 0.875,
+          "run": 0.28571,
+          "travel": 0.36012,
+          "turns": 0.14286,
+          "upper_mark": 0.11012,
+          "sign": -0.12798,
+          "grace": 0.07143,
+          "sign_sites": 0.36012,
+          "on_arrival": 0.04167,
+          "bass_attacks": 0.48214
+        }
+      }
+    }
+  },
+  "fresh_bass": {
+    "works": 72,
+    "movements": 114,
+    "cells": 114,
+    "events": [
+      209,
+      334
+    ],
+    "means": {
+      "attacks": {
+        "HC": 4.94623,
+        "tonic": 4.60526,
+        "difference": 0.34097,
+        "interval": [
+          -0.06536,
+          0.7503
+        ],
+        "equal_collection": 0.46287,
+        "higher": 36,
+        "lower": 24
+      },
+      "last_pulse": {
+        "HC": 1.94213,
+        "tonic": 1.65203,
+        "difference": 0.2901,
+        "interval": [
+          0.03049,
+          0.57302
+        ],
+        "equal_collection": 0.34614,
+        "higher": 33,
+        "lower": 23
+      },
+      "run": {
+        "HC": 3.33641,
+        "tonic": 3.03443,
+        "difference": 0.30198,
+        "interval": [
+          -0.13364,
+          0.72981
+        ],
+        "equal_collection": -0.282,
+        "higher": 41,
+        "lower": 25
+      },
+      "travel": {
+        "HC": 10.87243,
+        "tonic": 12.29439,
+        "difference": -1.42196,
+        "interval": [
+          -3.63178,
+          0.75502
+        ],
+        "equal_collection": 0.86508,
+        "higher": 36,
+        "lower": 34
+      },
+      "turns": {
+        "HC": 1.32628,
+        "tonic": 1.44256,
+        "difference": -0.11628,
+        "interval": [
+          -0.4448,
+          0.22118
+        ],
+        "equal_collection": 0.09554,
+        "higher": 23,
+        "lower": 36
+      },
+      "upper_mark": {
+        "HC": 0.25757,
+        "tonic": 0.28588,
+        "difference": -0.0283,
+        "interval": [
+          -0.10363,
+          0.04856
+        ],
+        "equal_collection": 0.02523,
+        "higher": 18,
+        "lower": 21
+      },
+      "sign": {
+        "HC": 0.2051,
+        "tonic": 0.25818,
+        "difference": -0.05308,
+        "interval": [
+          -0.13088,
+          0.02686
+        ],
+        "equal_collection": -0.03485,
+        "higher": 14,
+        "lower": 24
+      },
+      "grace": {
+        "HC": 0.0841,
+        "tonic": 0.07364,
+        "difference": 0.01047,
+        "interval": [
+          -0.036,
+          0.05607
+        ],
+        "equal_collection": 0.04416,
+        "higher": 12,
+        "lower": 6
+      },
+      "sign_sites": {
+        "HC": 0.29929,
+        "tonic": 0.32754,
+        "difference": -0.02825,
+        "interval": [
+          -0.11582,
+          0.06235
+        ],
+        "equal_collection": 0.12957,
+        "higher": 17,
+        "lower": 24
+      },
+      "on_arrival": {
+        "HC": 0.18019,
+        "tonic": 0.11571,
+        "difference": 0.06449,
+        "interval": [
+          -0.01475,
+          0.14414
+        ],
+        "equal_collection": -0.0846,
+        "higher": 22,
+        "lower": 13
+      },
+      "bass_attacks": {
+        "HC": 2.28981,
+        "tonic": 2.29173,
+        "difference": -0.00192,
+        "interval": [
+          -0.25378,
+          0.26968
+        ],
+        "equal_collection": 0.15713,
+        "higher": 25,
+        "lower": 29
+      }
+    },
+    "by_collection": {
+      "bach_en_fr_suites": {
+        "works": 12,
+        "differences": {
+          "attacks": 0.77397,
+          "last_pulse": 0.5711,
+          "run": 0.76104,
+          "travel": 1.55916,
+          "turns": 0.32312,
+          "upper_mark": -0.16161,
+          "sign": -0.16161,
+          "grace": 0.0,
+          "sign_sites": -0.17054,
+          "on_arrival": 0.01964,
+          "bass_attacks": -0.59464
+        }
+      },
+      "couperin_clavecin": {
+        "works": 1,
+        "differences": {
+          "attacks": -0.05556,
+          "last_pulse": -0.11111,
+          "run": -1.05556,
+          "travel": -0.44444,
+          "turns": 0.0,
+          "upper_mark": 0.16667,
+          "sign": 0.16667,
+          "grace": 0.16667,
+          "sign_sites": 0.66667,
+          "on_arrival": -0.77778,
+          "bass_attacks": 0.16667
+        }
+      },
+      "cpe_bach_keyboard": {
+        "works": 21,
+        "differences": {
+          "attacks": 0.40399,
+          "last_pulse": 0.41946,
+          "run": -0.03175,
+          "travel": -1.22946,
+          "turns": -0.0135,
+          "upper_mark": -0.05826,
+          "sign": -0.09728,
+          "grace": 0.04156,
+          "sign_sites": -0.07281,
+          "on_arrival": 0.15709,
+          "bass_attacks": 0.0445
+        }
+      },
+      "handel_keyboard": {
+        "works": 1,
+        "differences": {
+          "attacks": -0.75,
+          "last_pulse": 0.25,
+          "run": -1.875,
+          "travel": 7.375,
+          "turns": 0.5,
+          "upper_mark": 0.0,
+          "sign": 0.0,
+          "grace": 0.0,
+          "sign_sites": 0.0,
+          "on_arrival": 0.0,
+          "bass_attacks": 0.5
+        }
+      },
+      "scarlatti_sonatas": {
+        "works": 34,
+        "differences": {
+          "attacks": 0.01193,
+          "last_pulse": 0.07239,
+          "run": 0.47353,
+          "travel": -3.09657,
+          "turns": -0.37925,
+          "upper_mark": 0.01111,
+          "sign": 0.01111,
+          "grace": -0.01471,
+          "sign_sites": -0.00605,
+          "on_arrival": 0.0518,
+          "bass_attacks": 0.09412
+        }
+      },
+      "wf_bach_sonatas": {
+        "works": 3,
+        "differences": {
+          "attacks": 2.39286,
+          "last_pulse": 0.875,
+          "run": 0.03571,
+          "travel": 1.02679,
+          "turns": 0.14286,
+          "upper_mark": 0.19345,
+          "sign": -0.12798,
+          "grace": 0.07143,
+          "sign_sites": 0.36012,
+          "on_arrival": 0.04167,
+          "bass_attacks": 0.73214
+        }
+      }
+    }
+  },
+  "falling_semitone": {
+    "works": 21,
+    "movements": 25,
+    "cells": 25,
+    "events": [
+      26,
+      65
+    ],
+    "means": {
+      "attacks": {
+        "HC": 4.64286,
+        "tonic": 4.46878,
+        "difference": 0.17407,
+        "interval": [
+          -1.1024,
+          1.28414
+        ],
+        "equal_collection": 0.21025,
+        "higher": 12,
+        "lower": 6
+      },
+      "last_pulse": {
+        "HC": 1.64286,
+        "tonic": 1.2328,
+        "difference": 0.41005,
+        "interval": [
+          -0.11032,
+          0.91509
+        ],
+        "equal_collection": 0.43915,
+        "higher": 11,
+        "lower": 6
+      },
+      "run": {
+        "HC": 2.90476,
+        "tonic": 3.22381,
+        "difference": -0.31905,
+        "interval": [
+          -1.58415,
+          0.87383
+        ],
+        "equal_collection": -0.27282,
+        "higher": 10,
+        "lower": 10
+      },
+      "travel": {
+        "HC": 11.66667,
+        "tonic": 8.82302,
+        "difference": 2.84365,
+        "interval": [
+          -2.01605,
+          8.26599
+        ],
+        "equal_collection": 2.7627,
+        "higher": 13,
+        "lower": 8
+      },
+      "turns": {
+        "HC": 1.61905,
+        "tonic": 0.9791,
+        "difference": 0.63995,
+        "interval": [
+          -0.15531,
+          1.50034
+        ],
+        "equal_collection": 0.65747,
+        "higher": 10,
+        "lower": 7
+      },
+      "upper_mark": {
+        "HC": 0.11905,
+        "tonic": 0.22963,
+        "difference": -0.11058,
+        "interval": [
+          -0.30582,
+          0.07275
+        ],
+        "equal_collection": -0.11323,
+        "higher": 3,
+        "lower": 5
+      },
+      "sign": {
+        "HC": 0.11905,
+        "tonic": 0.20582,
+        "difference": -0.08677,
+        "interval": [
+          -0.29524,
+          0.11432
+        ],
+        "equal_collection": -0.08942,
+        "higher": 3,
+        "lower": 5
+      },
+      "grace": {
+        "HC": 0.02381,
+        "tonic": 0.03333,
+        "difference": -0.00952,
+        "interval": [
+          -0.08095,
+          0.0619
+        ],
+        "equal_collection": -0.00952,
+        "higher": 1,
+        "lower": 2
+      },
+      "sign_sites": {
+        "HC": 0.11905,
+        "tonic": 0.27725,
+        "difference": -0.1582,
+        "interval": [
+          -0.42487,
+          0.06667
+        ],
+        "equal_collection": -0.16878,
+        "higher": 3,
+        "lower": 5
+      },
+      "on_arrival": {
+        "HC": 0.21429,
+        "tonic": 0.13122,
+        "difference": 0.08307,
+        "interval": [
+          -0.12169,
+          0.28571
+        ],
+        "equal_collection": 0.09848,
+        "higher": 5,
+        "lower": 5
+      },
+      "bass_attacks": {
+        "HC": 1.78571,
+        "tonic": 2.01746,
+        "difference": -0.23175,
+        "interval": [
+          -0.6175,
+          0.15079
+        ],
+        "equal_collection": -0.2502,
+        "higher": 6,
+        "lower": 9
+      }
+    },
+    "by_collection": {
+      "bach_en_fr_suites": {
+        "works": 6,
+        "differences": {
+          "attacks": 1.59167,
+          "last_pulse": 1.15,
+          "run": 0.50833,
+          "travel": 3.93333,
+          "turns": 1.39167,
+          "upper_mark": -0.08333,
+          "sign": -0.08333,
+          "grace": 0.0,
+          "sign_sites": -0.25,
+          "on_arrival": 0.16667,
+          "bass_attacks": -0.63333
+        }
+      },
+      "cpe_bach_keyboard": {
+        "works": 7,
+        "differences": {
+          "attacks": -1.79286,
+          "last_pulse": -0.37143,
+          "run": -0.86429,
+          "travel": -1.27857,
+          "turns": -0.44286,
+          "upper_mark": -0.22857,
+          "sign": -0.15714,
+          "grace": -0.02857,
+          "sign_sites": -0.22857,
+          "on_arrival": 0.28571,
+          "bass_attacks": 0.12857
+        }
+      },
+      "scarlatti_sonatas": {
+        "works": 8,
+        "differences": {
+          "attacks": 0.83194,
+          "last_pulse": 0.53889,
+          "run": -0.4625,
+          "travel": 5.63333,
+          "turns": 1.02361,
+          "upper_mark": -0.02778,
+          "sign": -0.02778,
+          "grace": 0.0,
+          "sign_sites": -0.02778,
+          "on_arrival": -0.15694,
+          "bass_attacks": -0.24583
+        }
+      }
+    }
+  },
+  "falling_semitone_at_bass": {
+    "works": 21,
+    "movements": 25,
+    "cells": 25,
+    "events": [
+      26,
+      65
+    ],
+    "means": {
+      "attacks": {
+        "HC": 5.16667,
+        "tonic": 4.89735,
+        "difference": 0.26931,
+        "interval": [
+          -0.99578,
+          1.3709
+        ],
+        "equal_collection": 0.30747,
+        "higher": 12,
+        "lower": 6
+      },
+      "last_pulse": {
+        "HC": 2.04762,
+        "tonic": 1.44709,
+        "difference": 0.60053,
+        "interval": [
+          0.02747,
+          1.14341
+        ],
+        "equal_collection": 0.63757,
+        "higher": 13,
+        "lower": 4
+      },
+      "run": {
+        "HC": 2.90476,
+        "tonic": 3.23571,
+        "difference": -0.33095,
+        "interval": [
+          -1.59444,
+          0.86508
+        ],
+        "equal_collection": -0.28472,
+        "higher": 10,
+        "lower": 10
+      },
+      "travel": {
+        "HC": 12.14286,
+        "tonic": 10.87063,
+        "difference": 1.27222,
+        "interval": [
+          -5.64161,
+          7.76194
+        ],
+        "equal_collection": 1.16944,
+        "higher": 13,
+        "lower": 8
+      },
+      "turns": {
+        "HC": 1.64286,
+        "tonic": 1.16958,
+        "difference": 0.47328,
+        "interval": [
+          -0.44022,
+          1.41589
+        ],
+        "equal_collection": 0.48485,
+        "higher": 11,
+        "lower": 9
+      },
+      "upper_mark": {
+        "HC": 0.09524,
+        "tonic": 0.22963,
+        "difference": -0.13439,
+        "interval": [
+          -0.32487,
+          0.04762
+        ],
+        "equal_collection": -0.13704,
+        "higher": 2,
+        "lower": 6
+      },
+      "sign": {
+        "HC": 0.09524,
+        "tonic": 0.20582,
+        "difference": -0.11058,
+        "interval": [
+          -0.30582,
+          0.07275
+        ],
+        "equal_collection": -0.11323,
+        "higher": 3,
+        "lower": 5
+      },
+      "grace": {
+        "HC": 0.02381,
+        "tonic": 0.03333,
+        "difference": -0.00952,
+        "interval": [
+          -0.08095,
+          0.0619
+        ],
+        "equal_collection": -0.00952,
+        "higher": 1,
+        "lower": 2
+      },
+      "sign_sites": {
+        "HC": 0.09524,
+        "tonic": 0.27725,
+        "difference": -0.18201,
+        "interval": [
+          -0.44392,
+          0.03836
+        ],
+        "equal_collection": -0.19259,
+        "higher": 2,
+        "lower": 6
+      },
+      "on_arrival": {
+        "HC": 0.21429,
+        "tonic": 0.10741,
+        "difference": 0.10688,
+        "interval": [
+          -0.08783,
+          0.30374
+        ],
+        "equal_collection": 0.12229,
+        "higher": 5,
+        "lower": 4
+      },
+      "bass_attacks": {
+        "HC": 1.7381,
+        "tonic": 2.02937,
+        "difference": -0.29127,
+        "interval": [
+          -0.71825,
+          0.15958
+        ],
+        "equal_collection": -0.31567,
+        "higher": 6,
+        "lower": 11
+      }
+    },
+    "by_collection": {
+      "bach_en_fr_suites": {
+        "works": 6,
+        "differences": {
+          "attacks": 1.63333,
+          "last_pulse": 1.31667,
+          "run": 0.50833,
+          "travel": 3.85,
+          "turns": 1.39167,
+          "upper_mark": -0.08333,
+          "sign": -0.08333,
+          "grace": 0.0,
+          "sign_sites": -0.25,
+          "on_arrival": 0.16667,
+          "bass_attacks": -0.75833
+        }
+      },
+      "cpe_bach_keyboard": {
+        "works": 7,
+        "differences": {
+          "attacks": -1.54286,
+          "last_pulse": 0.05714,
+          "run": -0.9,
+          "travel": -6.35,
+          "turns": -1.08571,
+          "upper_mark": -0.3,
+          "sign": -0.22857,
+          "grace": -0.02857,
+          "sign_sites": -0.3,
+          "on_arrival": 0.35714,
+          "bass_attacks": 0.05714
+        }
+      },
+      "scarlatti_sonatas": {
+        "works": 8,
+        "differences": {
+          "attacks": 0.83194,
+          "last_pulse": 0.53889,
+          "run": -0.4625,
+          "travel": 6.00833,
+          "turns": 1.14861,
+          "upper_mark": -0.02778,
+          "sign": -0.02778,
+          "grace": 0.0,
+          "sign_sites": -0.02778,
+          "on_arrival": -0.15694,
+          "bass_attacks": -0.24583
+        }
+      }
+    }
+  },
+  "minor_HC": {
+    "works": 0
+  },
+  "paired_versions": [
+    {
+      "original": "BWV806_04_Courante_II",
+      "version": "BWV806_05_Double_I",
+      "bars": [
+        [
+          3,
+          24
+        ],
+        [
+          3,
+          24
+        ]
+      ],
+      "excluded": "incomplete unique home cadence pair"
+    },
+    {
+      "original": "BWV806_04_Courante_II",
+      "version": "BWV806_06_Double_II",
+      "bars": [
+        [
+          3,
+          24
+        ],
+        [
+          3,
+          24
+        ]
+      ],
+      "counts": [
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "added": [
+        3,
+        0
+      ],
+      "HC_minus_tonic": 3,
+      "signs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "original": "BWV808_04_Sarabande",
+      "version": "BWV808_04a_Agrements_de_la_Sarabande",
+      "bars": [
+        [
+          8,
+          24
+        ],
+        [
+          8,
+          24
+        ]
+      ],
+      "counts": [
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "added": [
+        1,
+        1
+      ],
+      "HC_minus_tonic": 0,
+      "signs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "original": "BWV811_04_Sarabande",
+      "version": "BWV811_05_Double",
+      "bars": [
+        [
+          8,
+          24
+        ],
+        [
+          8,
+          24
+        ]
+      ],
+      "excluded": "incomplete unique home cadence pair"
+    },
+    {
+      "original": "hwv430d_Grobschmied_Aria",
+      "version": "hwv430d_Grobschmied_Var1",
+      "bars": [
+        [
+          7,
+          9
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "counts": [
+        [
+          8,
+          6
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "added": [
+        -1,
+        1
+      ],
+      "HC_minus_tonic": -2,
+      "signs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "hwv430d_Grobschmied_Aria",
+      "version": "hwv430d_Grobschmied_Var2",
+      "bars": [
+        [
+          7,
+          9
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "counts": [
+        [
+          8,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "added": [
+        -5,
+        0
+      ],
+      "HC_minus_tonic": -5,
+      "signs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "hwv430d_Grobschmied_Aria",
+      "version": "hwv430d_Grobschmied_Var3",
+      "bars": [
+        [
+          7,
+          9
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "excluded": "incomplete unique home cadence pair"
+    },
+    {
+      "original": "hwv430d_Grobschmied_Aria",
+      "version": "hwv430d_Grobschmied_Var4",
+      "bars": [
+        [
+          7,
+          9
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "excluded": "incomplete unique home cadence pair"
+    },
+    {
+      "original": "hwv430d_Grobschmied_Aria",
+      "version": "hwv430d_Grobschmied_Var5",
+      "bars": [
+        [
+          7,
+          9
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "counts": [
+        [
+          8,
+          6
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "added": [
+        -1,
+        1
+      ],
+      "HC_minus_tonic": -2,
+      "signs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "hwv430d_Grobschmied_Aria",
+      "version": "hwv430d_Grobschmied_Var5",
+      "bars": [
+        [
+          7,
+          9
+        ],
+        [
+          10,
+          12
+        ]
+      ],
+      "counts": [
+        [
+          8,
+          6
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "added": [
+        -1,
+        5
+      ],
+      "HC_minus_tonic": -6,
+      "signs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "additional_checks": {
+    "without_CPE": {
+      "works": 56,
+      "events": [
+        159,
+        260
+      ],
+      "attacks": {
+        "HC": 4.483,
+        "tonic": 4.42397,
+        "difference": 0.05903,
+        "interval": [
+          -0.36546,
+          0.47122
+        ],
+        "equal_collection": 0.2699,
+        "higher": 25,
+        "lower": 20
+      },
+      "upper_mark": {
+        "HC": 0.17318,
+        "tonic": 0.16852,
+        "difference": 0.00466,
+        "interval": [
+          -0.05725,
+          0.06448
+        ],
+        "equal_collection": 0.0267,
+        "higher": 13,
+        "lower": 12
+      },
+      "on_arrival": {
+        "HC": 0.1667,
+        "tonic": 0.12243,
+        "difference": 0.04427,
+        "interval": [
+          -0.03598,
+          0.12617
+        ],
+        "equal_collection": -0.06347,
+        "higher": 14,
+        "lower": 10
+      }
+    },
+    "simple_triads": {
+      "works": 73,
+      "events": [
+        274,
+        397
+      ],
+      "attacks": {
+        "HC": 4.81162,
+        "tonic": 4.57927,
+        "difference": 0.23234,
+        "interval": [
+          -0.12263,
+          0.58435
+        ],
+        "equal_collection": 0.29466,
+        "higher": 34,
+        "lower": 25
+      },
+      "upper_mark": {
+        "HC": 0.2655,
+        "tonic": 0.28474,
+        "difference": -0.01924,
+        "interval": [
+          -0.09719,
+          0.05803
+        ],
+        "equal_collection": 0.01105,
+        "higher": 19,
+        "lower": 21
+      },
+      "on_arrival": {
+        "HC": 0.22327,
+        "tonic": 0.11202,
+        "difference": 0.11126,
+        "interval": [
+          0.03699,
+          0.18883
+        ],
+        "equal_collection": -0.00979,
+        "higher": 28,
+        "lower": 10
+      }
+    },
+    "without_PAC": {
+      "works": 49,
+      "events": [
+        162,
+        145
+      ],
+      "attacks": {
+        "HC": 4.63174,
+        "tonic": 4.65777,
+        "difference": -0.02604,
+        "interval": [
+          -0.80153,
+          0.72081
+        ],
+        "equal_collection": 0.37886,
+        "higher": 22,
+        "lower": 21
+      },
+      "upper_mark": {
+        "HC": 0.26887,
+        "tonic": 0.18401,
+        "difference": 0.08486,
+        "interval": [
+          -0.03885,
+          0.2068
+        ],
+        "equal_collection": 0.03535,
+        "higher": 20,
+        "lower": 9
+      },
+      "on_arrival": {
+        "HC": 0.20011,
+        "tonic": 0.15078,
+        "difference": 0.04934,
+        "interval": [
+          -0.05547,
+          0.15415
+        ],
+        "equal_collection": -0.0683,
+        "higher": 16,
+        "lower": 10
+      }
+    },
+    "any_mark_including_landing": {
+      "HC": 0.42496,
+      "tonic": 0.37429,
+      "difference": 0.05067,
+      "interval": [
+        -0.03348,
+        0.13443
+      ],
+      "equal_collection": -0.03092,
+      "higher": 31,
+      "lower": 21
+    }
+  },
+  "decision": {
+    "all": "extra attacks not established across works and collections",
+    "falling_semitone": "extra attacks not established across works and collections",
+    "minor_HC": "insufficient independent evidence"
+  }
+}

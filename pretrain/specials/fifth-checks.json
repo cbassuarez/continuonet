@@ -1,0 +1,155 @@
+{
+  "dev": {
+    "improved": 5,
+    "labels": {
+      "HC": 19,
+      "IAC": 1,
+      "PAC": 12,
+      "unmarked": 157
+    },
+    "minor": {
+      "IAC": 1,
+      "PAC": 11,
+      "unmarked": 51
+    },
+    "n": 189,
+    "nats": [
+      0.522483,
+      0.333264,
+      0.581427
+    ],
+    "work_nats": [
+      0.511662,
+      0.371551,
+      0.574796
+    ],
+    "works": 6
+  },
+  "external": {
+    "improved": 12,
+    "labels": {
+      "EC": 1,
+      "HC": 43,
+      "IAC": 9,
+      "PAC": 43,
+      "unmarked": 457
+    },
+    "minor": {
+      "PAC": 20,
+      "unmarked": 60
+    },
+    "n": 553,
+    "nats": [
+      0.542413,
+      0.337489,
+      0.588473
+    ],
+    "work_nats": [
+      0.552535,
+      0.335644,
+      0.596237
+    ],
+    "works": 12
+  },
+  "folds": {
+    "corelli/op01n01": "test",
+    "corelli/op01n02": "dev",
+    "corelli/op01n03": "train",
+    "corelli/op01n04": "train",
+    "corelli/op01n05": "train",
+    "corelli/op01n06": "train",
+    "corelli/op01n07": "test",
+    "corelli/op01n08": "train",
+    "corelli/op01n09": "train",
+    "corelli/op01n10": "dev",
+    "corelli/op01n11": "train",
+    "corelli/op01n12": "train",
+    "couperin/art_de_toucher": "dev",
+    "peri/Euridice": "train",
+    "scarlatti/K001": "train",
+    "scarlatti/K002": "train",
+    "scarlatti/K003": "train",
+    "scarlatti/K004": "dev",
+    "scarlatti/K005": "train",
+    "scarlatti/K006": "test",
+    "scarlatti/K007": "train",
+    "scarlatti/K008": "train",
+    "scarlatti/K009": "train",
+    "scarlatti/K010": "train",
+    "scarlatti/K011": "test",
+    "scarlatti/K012": "train",
+    "scarlatti/K013": "test",
+    "scarlatti/K014": "dev",
+    "scarlatti/K017": "train",
+    "scarlatti/K018": "train",
+    "scarlatti/K019": "train",
+    "scarlatti/K020": "train",
+    "scarlatti/K021": "train",
+    "scarlatti/K022": "train",
+    "scarlatti/K023": "train",
+    "scarlatti/K025": "dev",
+    "scarlatti/K027": "train"
+  },
+  "order": [
+    "clock",
+    "approach",
+    "shuffled"
+  ],
+  "sources": {
+    "tonal-dev.jsonl": "154ccb0b2723f0bfacb9d5d49fa6f279cde32105c81f0de7fb0856c219db47fb",
+    "tonal.jsonl": "1ad3894e498c21a79acc72d617741180e39615cc96a43e3d2040e2bee4946475"
+  },
+  "test": {
+    "improved": 4,
+    "labels": {
+      "HC": 3,
+      "IAC": 1,
+      "PAC": 14,
+      "unmarked": 114
+    },
+    "minor": {
+      "PAC": 1,
+      "unmarked": 3
+    },
+    "n": 132,
+    "nats": [
+      0.475908,
+      0.334783,
+      0.496087
+    ],
+    "work_nats": [
+      0.581913,
+      0.429004,
+      0.575234
+    ],
+    "works": 5
+  },
+  "train": {
+    "improved": 24,
+    "labels": {
+      "EC": 2,
+      "HC": 93,
+      "IAC": 18,
+      "PAC": 75,
+      "unmarked": 818
+    },
+    "minor": {
+      "EC": 1,
+      "IAC": 4,
+      "PAC": 20,
+      "unmarked": 133
+    },
+    "n": 1006,
+    "nats": [
+      0.5697,
+      0.40043,
+      0.614174
+    ],
+    "work_nats": [
+      0.497325,
+      0.349851,
+      0.541162
+    ],
+    "works": 26
+  }
+}

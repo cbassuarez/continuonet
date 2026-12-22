@@ -1,0 +1,1329 @@
+{
+  "inputs": {
+    "PLAN.md": "acad0067f432254bc92102aada2666b0b546b8ed7a41667290952807f8ffead9",
+    "sources.json": "b7908b4aba4bb0766aa83f5fd7b952aa1427d9aeeac520b2531297bcebdaa194",
+    "policy.py": "2531e532ad50008ef49d7e0ec48c34d6e87203346b54848a1e7b9fe239d1d06d",
+    "extract.py": "536c5fd3666de2687e1d545e531eade7ec20ecd7d4ac23b9e64c984d361a1c08",
+    "fit.py": "c1a906814e56f45fffc72cc0bce42ce96746563561959e38232aa03cc0b38aaa"
+  },
+  "seed": 122222,
+  "corpus": "b1ec2360477897111768d91f214a6fd55d1351718ad57b77e8b927d39ea16ab8",
+  "all": {
+    "attacks": 70312,
+    "groups": 126,
+    "marked_groups": 55,
+    "files": 333,
+    "labels": {
+      "plain": 69484,
+      "trill": 559,
+      "mordent": 134,
+      "other": 40,
+      "grace": 95
+    }
+  },
+  "clock": "7f86420299fbfa97dbc113da68e6fd6d36bd8ecb123d1b87c6f941849ae0091c",
+  "keyboard": {
+    "weights": "5868999d77603605868b24b3a136e0fa04362d6c1e2847ce6c68f10f31e7bbc7",
+    "train": {
+      "attacks": 19595,
+      "groups": 45,
+      "marked_groups": 17,
+      "files": 62,
+      "labels": {
+        "plain": 19486,
+        "grace": 37,
+        "trill": 55,
+        "mordent": 17
+      }
+    },
+    "by_source": {
+      "pdmx": {
+        "attacks": 13492,
+        "groups": 19,
+        "marked_groups": 8,
+        "files": 30,
+        "labels": {
+          "plain": 13440,
+          "grace": 12,
+          "mordent": 17,
+          "trill": 23
+        }
+      },
+      "scarlatti_sonatas": {
+        "attacks": 4382,
+        "groups": 23,
+        "marked_groups": 7,
+        "files": 23,
+        "labels": {
+          "plain": 4352,
+          "trill": 30
+        }
+      },
+      "wf_bach_sonatas": {
+        "attacks": 1721,
+        "groups": 3,
+        "marked_groups": 2,
+        "files": 9,
+        "labels": {
+          "plain": 1694,
+          "grace": 25,
+          "trill": 2
+        }
+      }
+    },
+    "dev": {
+      "scarlatti_sonatas": {
+        "attacks": 4894,
+        "groups": 21,
+        "marked_groups": 4,
+        "files": 21,
+        "labels": {
+          "plain": 4855,
+          "trill": 39
+        },
+        "results": {
+          "constant": {
+            "mark": 0.038449589690968115,
+            "pooled_mark": 0.0464469974904198,
+            "predicted": 0.007777943014115829,
+            "family": 0.649084317307568,
+            "brier": 0.007905474011936016,
+            "by_work": {
+              "scarlatti_sonatas/K031": 0.007808348979409159,
+              "scarlatti_sonatas/K032": 0.007808348979409161,
+              "scarlatti_sonatas/K033": 0.031634663578147384,
+              "scarlatti_sonatas/K034": 0.007808348979409159,
+              "scarlatti_sonatas/K035": 0.007808348979409159,
+              "scarlatti_sonatas/K036": 0.0078083489794091585,
+              "scarlatti_sonatas/K037": 0.08202245644129534,
+              "scarlatti_sonatas/K039": 0.007808348979409159,
+              "scarlatti_sonatas/K040": 0.007808348979409159,
+              "scarlatti_sonatas/K044": 0.0078083489794091585,
+              "scarlatti_sonatas/K046": 0.504257668519672,
+              "scarlatti_sonatas/K047": 0.0078083489794091585,
+              "scarlatti_sonatas/K048": 0.007808348979409159,
+              "scarlatti_sonatas/K050": 0.00780834897940916,
+              "scarlatti_sonatas/K051": 0.0078083489794091585,
+              "scarlatti_sonatas/K053": 0.0078083489794091585,
+              "scarlatti_sonatas/K054": 0.007808348979409161,
+              "scarlatti_sonatas/K055": 0.007808348979409159,
+              "scarlatti_sonatas/K056": 0.0078083489794091585,
+              "scarlatti_sonatas/K057": 0.007808348979409159,
+              "scarlatti_sonatas/K059": 0.056784662321259935
+            },
+            "pairs": 2011,
+            "concordance": 0.5
+          },
+          "clock": {
+            "mark": 0.035838161731353554,
+            "pooled_mark": 0.03950495359002529,
+            "predicted": 0.010352980274004886,
+            "family": 0.41466000883836474,
+            "brier": 0.007795222236594953,
+            "by_work": {
+              "scarlatti_sonatas/K031": 0.004918304913632119,
+              "scarlatti_sonatas/K032": 0.012188269705657256,
+              "scarlatti_sonatas/K033": 0.020671699263280663,
+              "scarlatti_sonatas/K034": 0.01818652985927562,
+              "scarlatti_sonatas/K035": 0.008065131804780612,
+              "scarlatti_sonatas/K036": 0.00907927851618736,
+              "scarlatti_sonatas/K037": 0.04638470879884376,
+              "scarlatti_sonatas/K039": 0.005706710439259645,
+              "scarlatti_sonatas/K040": 0.029931074941349216,
+              "scarlatti_sonatas/K044": 0.009106360832529112,
+              "scarlatti_sonatas/K046": 0.4226020605539026,
+              "scarlatti_sonatas/K047": 0.011681379178646754,
+              "scarlatti_sonatas/K048": 0.003511488675240399,
+              "scarlatti_sonatas/K050": 0.011396575097350764,
+              "scarlatti_sonatas/K051": 0.007896346858151672,
+              "scarlatti_sonatas/K053": 0.023719016063190847,
+              "scarlatti_sonatas/K054": 0.028238582129618797,
+              "scarlatti_sonatas/K055": 0.009172490666024786,
+              "scarlatti_sonatas/K056": 0.025595925139723537,
+              "scarlatti_sonatas/K057": 0.008261904720981669,
+              "scarlatti_sonatas/K059": 0.03628755820079757
+            },
+            "pairs": 2011,
+            "concordance": 0.7543510691198408
+          },
+          "rhythm": {
+            "mark": 0.027698787805124477,
+            "pooled_mark": 0.031695292021415175,
+            "predicted": 0.008890285626362737,
+            "family": 0.3739440116576071,
+            "brier": 0.007270876345060909,
+            "by_work": {
+              "scarlatti_sonatas/K031": 0.005322013666736563,
+              "scarlatti_sonatas/K032": 0.01163072732342788,
+              "scarlatti_sonatas/K033": 0.022062097584155956,
+              "scarlatti_sonatas/K034": 0.009709498151263651,
+              "scarlatti_sonatas/K035": 0.010217123416855526,
+              "scarlatti_sonatas/K036": 0.005963904041191404,
+              "scarlatti_sonatas/K037": 0.03455850288401596,
+              "scarlatti_sonatas/K039": 0.004744987569634842,
+              "scarlatti_sonatas/K040": 0.020256099451346887,
+              "scarlatti_sonatas/K044": 0.009600523659541045,
+              "scarlatti_sonatas/K046": 0.33556013068198676,
+              "scarlatti_sonatas/K047": 0.01320565280059214,
+              "scarlatti_sonatas/K048": 0.0035942426007038153,
+              "scarlatti_sonatas/K050": 0.012428724476626159,
+              "scarlatti_sonatas/K051": 0.0070874806433546215,
+              "scarlatti_sonatas/K053": 0.014295761304070485,
+              "scarlatti_sonatas/K054": 0.00889214847692251,
+              "scarlatti_sonatas/K055": 0.007950190164023844,
+              "scarlatti_sonatas/K056": 0.013029370087596828,
+              "scarlatti_sonatas/K057": 0.006132563791061218,
+              "scarlatti_sonatas/K059": 0.025432801132505754
+            },
+            "pairs": 2011,
+            "concordance": 1.0
+          },
+          "full": {
+            "mark": 0.025766670630684406,
+            "pooled_mark": 0.03017857853375471,
+            "predicted": 0.007389372661874671,
+            "family": 0.28573647900677374,
+            "brier": 0.007005510638148937,
+            "by_work": {
+              "scarlatti_sonatas/K031": 0.0049781120963216215,
+              "scarlatti_sonatas/K032": 0.009819297074928537,
+              "scarlatti_sonatas/K033": 0.02220917097234941,
+              "scarlatti_sonatas/K034": 0.007698984003680002,
+              "scarlatti_sonatas/K035": 0.008480223831733823,
+              "scarlatti_sonatas/K036": 0.005960330443635556,
+              "scarlatti_sonatas/K037": 0.0261733122747283,
+              "scarlatti_sonatas/K039": 0.003910010344844316,
+              "scarlatti_sonatas/K040": 0.011994288916919258,
+              "scarlatti_sonatas/K044": 0.009029105813692732,
+              "scarlatti_sonatas/K046": 0.34423621282264666,
+              "scarlatti_sonatas/K047": 0.0061777655873801905,
+              "scarlatti_sonatas/K048": 0.0031121283650804104,
+              "scarlatti_sonatas/K050": 0.011367905868963666,
+              "scarlatti_sonatas/K051": 0.00618532937677165,
+              "scarlatti_sonatas/K053": 0.011607318140994919,
+              "scarlatti_sonatas/K054": 0.008001888931087327,
+              "scarlatti_sonatas/K055": 0.005312507811061663,
+              "scarlatti_sonatas/K056": 0.011570296646570468,
+              "scarlatti_sonatas/K057": 0.004441956040433914,
+              "scarlatti_sonatas/K059": 0.018833937880548147
+            },
+            "pairs": 2011,
+            "concordance": 0.9850820487319741
+          },
+          "shuffle": {
+            "mark": 0.0347873508185067,
+            "pooled_mark": 0.04080023700876913,
+            "predicted": 0.007575168307483282,
+            "family": 1.2092889991529407,
+            "brier": 0.007793077454784327,
+            "by_work": {
+              "scarlatti_sonatas/K031": 0.006015319172610278,
+              "scarlatti_sonatas/K032": 0.0118338348982768,
+              "scarlatti_sonatas/K033": 0.029025249570656296,
+              "scarlatti_sonatas/K034": 0.01049269193192329,
+              "scarlatti_sonatas/K035": 0.006737516670224164,
+              "scarlatti_sonatas/K036": 0.007396954672749078,
+              "scarlatti_sonatas/K037": 0.07559561849017071,
+              "scarlatti_sonatas/K039": 0.00652270843039886,
+              "scarlatti_sonatas/K040": 0.015210200670530402,
+              "scarlatti_sonatas/K044": 0.008612293180138458,
+              "scarlatti_sonatas/K046": 0.4230530301136744,
+              "scarlatti_sonatas/K047": 0.007446768649342107,
+              "scarlatti_sonatas/K048": 0.006140495036251336,
+              "scarlatti_sonatas/K050": 0.009067682613382234,
+              "scarlatti_sonatas/K051": 0.00693951446973398,
+              "scarlatti_sonatas/K053": 0.00771934546208552,
+              "scarlatti_sonatas/K054": 0.008006577564486203,
+              "scarlatti_sonatas/K055": 0.008442267553437688,
+              "scarlatti_sonatas/K056": 0.011215862444364804,
+              "scarlatti_sonatas/K057": 0.007559492930141811,
+              "scarlatti_sonatas/K059": 0.05750094266406231
+            },
+            "pairs": 2011,
+            "concordance": 0.9706613625062158
+          },
+          "without_pdmx": {
+            "mark": 0.03261757386036342,
+            "pooled_mark": 0.03778091682023965,
+            "predicted": 0.009807337967132734,
+            "family": 0.18084291508262532,
+            "brier": 0.007574862688211398,
+            "by_work": {
+              "scarlatti_sonatas/K031": 0.005507091262442237,
+              "scarlatti_sonatas/K032": 0.011744286742409302,
+              "scarlatti_sonatas/K033": 0.02432159681192572,
+              "scarlatti_sonatas/K034": 0.008400701770052442,
+              "scarlatti_sonatas/K035": 0.011003801564440396,
+              "scarlatti_sonatas/K036": 0.008943599729744456,
+              "scarlatti_sonatas/K037": 0.020838415213029007,
+              "scarlatti_sonatas/K039": 0.0040469880304418926,
+              "scarlatti_sonatas/K040": 0.017511475711948717,
+              "scarlatti_sonatas/K044": 0.012984227441434118,
+              "scarlatti_sonatas/K046": 0.44367300601871323,
+              "scarlatti_sonatas/K047": 0.008890181083378119,
+              "scarlatti_sonatas/K048": 0.0029770556061675195,
+              "scarlatti_sonatas/K050": 0.015543426141262253,
+              "scarlatti_sonatas/K051": 0.006962467380286495,
+              "scarlatti_sonatas/K053": 0.020083793523325608,
+              "scarlatti_sonatas/K054": 0.014106810602451968,
+              "scarlatti_sonatas/K055": 0.007741702378982432,
+              "scarlatti_sonatas/K056": 0.01565922172095161,
+              "scarlatti_sonatas/K057": 0.008646969599913209,
+              "scarlatti_sonatas/K059": 0.015382232734331341
+            },
+            "pairs": 2011,
+            "concordance": 0.9532570860268523
+          },
+          "without_scarlatti_sonatas": {
+            "mark": 0.02862971071689347,
+            "pooled_mark": 0.03318034057745793,
+            "predicted": 0.007512594077974999,
+            "family": 1.0300058928895344,
+            "brier": 0.007435091885248182,
+            "by_work": {
+              "scarlatti_sonatas/K031": 0.0056562119740279655,
+              "scarlatti_sonatas/K032": 0.00889741595223687,
+              "scarlatti_sonatas/K033": 0.02047074691074193,
+              "scarlatti_sonatas/K034": 0.010345212088215424,
+              "scarlatti_sonatas/K035": 0.008052082452205508,
+              "scarlatti_sonatas/K036": 0.008043539732130294,
+              "scarlatti_sonatas/K037": 0.042939532876694324,
+              "scarlatti_sonatas/K039": 0.004896282280588108,
+              "scarlatti_sonatas/K040": 0.014716502353330564,
+              "scarlatti_sonatas/K044": 0.007222422531265108,
+              "scarlatti_sonatas/K046": 0.36671889267774654,
+              "scarlatti_sonatas/K047": 0.007022549969056618,
+              "scarlatti_sonatas/K048": 0.003028944813558849,
+              "scarlatti_sonatas/K050": 0.009299158139479057,
+              "scarlatti_sonatas/K051": 0.007319127836182829,
+              "scarlatti_sonatas/K053": 0.011740498753412728,
+              "scarlatti_sonatas/K054": 0.011372067983908107,
+              "scarlatti_sonatas/K055": 0.004769587773871384,
+              "scarlatti_sonatas/K056": 0.014800423253947112,
+              "scarlatti_sonatas/K057": 0.004374456196600247,
+              "scarlatti_sonatas/K059": 0.02953826850556327
+            },
+            "pairs": 2011,
+            "concordance": 0.9159622078567876
+          },
+          "without_wf_bach_sonatas": {
+            "mark": 0.020429066927075405,
+            "pooled_mark": 0.02427734945783039,
+            "predicted": 0.006893231819050993,
+            "family": 0.27807428063856465,
+            "brier": 0.00630088227930389,
+            "by_work": {
+              "scarlatti_sonatas/K031": 0.004728801248022643,
+              "scarlatti_sonatas/K032": 0.009308761479579682,
+              "scarlatti_sonatas/K033": 0.023124203967417236,
+              "scarlatti_sonatas/K034": 0.005506886063398794,
+              "scarlatti_sonatas/K035": 0.00735820790461668,
+              "scarlatti_sonatas/K036": 0.0029589237147887057,
+              "scarlatti_sonatas/K037": 0.021525202325918893,
+              "scarlatti_sonatas/K039": 0.003379493791961364,
+              "scarlatti_sonatas/K040": 0.008090589500422452,
+              "scarlatti_sonatas/K044": 0.007731258648956982,
+              "scarlatti_sonatas/K046": 0.2659274210524975,
+              "scarlatti_sonatas/K047": 0.0068047725826333285,
+              "scarlatti_sonatas/K048": 0.003072551191940059,
+              "scarlatti_sonatas/K050": 0.011443496732074772,
+              "scarlatti_sonatas/K051": 0.0050546759518862935,
+              "scarlatti_sonatas/K053": 0.008678479775019819,
+              "scarlatti_sonatas/K054": 0.003579488574305049,
+              "scarlatti_sonatas/K055": 0.004535546602724083,
+              "scarlatti_sonatas/K056": 0.008583956593939348,
+              "scarlatti_sonatas/K057": 0.0028835446157126216,
+              "scarlatti_sonatas/K059": 0.014734143150767183
+            },
+            "pairs": 2011,
+            "concordance": 1.0
+          }
+        },
+        "reversals": [
+          "scarlatti_sonatas/K031",
+          "scarlatti_sonatas/K033",
+          "scarlatti_sonatas/K035"
+        ]
+      }
+    },
+    "test": {
+      "bach_en_fr_suites": {
+        "attacks": 19019,
+        "groups": 12,
+        "marked_groups": 11,
+        "files": 88,
+        "labels": {
+          "plain": 18886,
+          "trill": 87,
+          "mordent": 33,
+          "other": 13
+        },
+        "results": {
+          "constant": {
+            "mark": 0.04501072867574083,
+            "pooled_mark": 0.04171502744684435,
+            "predicted": 0.007777943014115718,
+            "family": 1.0519414362900479,
+            "brier": 0.006944720970759982,
+            "by_work": {
+              "bach_en_fr_suites/BWV806": 0.14169108101135544,
+              "bach_en_fr_suites/BWV807": 0.021447322315114443,
+              "bach_en_fr_suites/BWV808": 0.035658176784367404,
+              "bach_en_fr_suites/BWV809": 0.05665594664887665,
+              "bach_en_fr_suites/BWV810": 0.017990320883741855,
+              "bach_en_fr_suites/BWV811": 0.019463769702590002,
+              "bach_en_fr_suites/BWV812": 0.08183361647319895,
+              "bach_en_fr_suites/BWV813": 0.11281106917601418,
+              "bach_en_fr_suites/BWV814": 0.0122812779654269,
+              "bach_en_fr_suites/BWV815": 0.01737177111124985,
+              "bach_en_fr_suites/BWV816": 0.007808348979409159,
+              "bach_en_fr_suites/BWV817": 0.015116043057545152
+            },
+            "pairs": 5213,
+            "concordance": 0.5
+          },
+          "clock": {
+            "mark": 0.03611969335521146,
+            "pooled_mark": 0.0336137691433843,
+            "predicted": 0.009097936283462893,
+            "family": 1.05388425841866,
+            "brier": 0.006602681830330486,
+            "by_work": {
+              "bach_en_fr_suites/BWV806": 0.11028935777770968,
+              "bach_en_fr_suites/BWV807": 0.025070071430829805,
+              "bach_en_fr_suites/BWV808": 0.032246940184358974,
+              "bach_en_fr_suites/BWV809": 0.0389887185024019,
+              "bach_en_fr_suites/BWV810": 0.012872874748169835,
+              "bach_en_fr_suites/BWV811": 0.015247050007216897,
+              "bach_en_fr_suites/BWV812": 0.0617034209801482,
+              "bach_en_fr_suites/BWV813": 0.07900358050131345,
+              "bach_en_fr_suites/BWV814": 0.013343034430795861,
+              "bach_en_fr_suites/BWV815": 0.024003549477019343,
+              "bach_en_fr_suites/BWV816": 0.007441054671955499,
+              "bach_en_fr_suites/BWV817": 0.013226667550618078
+            },
+            "pairs": 5213,
+            "concordance": 0.48263955495875693
+          },
+          "rhythm": {
+            "mark": 0.032716097098132654,
+            "pooled_mark": 0.030457805676764482,
+            "predicted": 0.00846288749101487,
+            "family": 1.0895193327522568,
+            "brier": 0.006299432702398132,
+            "by_work": {
+              "bach_en_fr_suites/BWV806": 0.10463414624548488,
+              "bach_en_fr_suites/BWV807": 0.021971031713226032,
+              "bach_en_fr_suites/BWV808": 0.03290552069670601,
+              "bach_en_fr_suites/BWV809": 0.032962650927460764,
+              "bach_en_fr_suites/BWV810": 0.011996158797447734,
+              "bach_en_fr_suites/BWV811": 0.011988322640542162,
+              "bach_en_fr_suites/BWV812": 0.05803842492539543,
+              "bach_en_fr_suites/BWV813": 0.06708024429975108,
+              "bach_en_fr_suites/BWV814": 0.010074213095715103,
+              "bach_en_fr_suites/BWV815": 0.02371483469414149,
+              "bach_en_fr_suites/BWV816": 0.006961500469067285,
+              "bach_en_fr_suites/BWV817": 0.010266116672653872
+            },
+            "pairs": 5213,
+            "concordance": 0.614425474774602
+          },
+          "full": {
+            "mark": 0.029684532617005727,
+            "pooled_mark": 0.02739811828325098,
+            "predicted": 0.009517467632518928,
+            "family": 0.9022423959037339,
+            "brier": 0.005421989352481711,
+            "by_work": {
+              "bach_en_fr_suites/BWV806": 0.08646829343080745,
+              "bach_en_fr_suites/BWV807": 0.018295087045203873,
+              "bach_en_fr_suites/BWV808": 0.031346975907936975,
+              "bach_en_fr_suites/BWV809": 0.03172087611758553,
+              "bach_en_fr_suites/BWV810": 0.012019555555323297,
+              "bach_en_fr_suites/BWV811": 0.012135259597072937,
+              "bach_en_fr_suites/BWV812": 0.0610432328926149,
+              "bach_en_fr_suites/BWV813": 0.057441522490937744,
+              "bach_en_fr_suites/BWV814": 0.011591064495234343,
+              "bach_en_fr_suites/BWV815": 0.019551360832210537,
+              "bach_en_fr_suites/BWV816": 0.007185404043340662,
+              "bach_en_fr_suites/BWV817": 0.007415758995800469
+            },
+            "pairs": 5213,
+            "concordance": 0.8389602915787454
+          },
+          "shuffle": {
+            "mark": 0.044411784289278756,
+            "pooled_mark": 0.04098697317873344,
+            "predicted": 0.008096260447552961,
+            "family": 1.6313935243156925,
+            "brier": 0.006936559117277074,
+            "by_work": {
+              "bach_en_fr_suites/BWV806": 0.13337223743073587,
+              "bach_en_fr_suites/BWV807": 0.02138432844942632,
+              "bach_en_fr_suites/BWV808": 0.03528283468330672,
+              "bach_en_fr_suites/BWV809": 0.05867063429614851,
+              "bach_en_fr_suites/BWV810": 0.016978917330108232,
+              "bach_en_fr_suites/BWV811": 0.019038877486702393,
+              "bach_en_fr_suites/BWV812": 0.08149399128472604,
+              "bach_en_fr_suites/BWV813": 0.1125843279728236,
+              "bach_en_fr_suites/BWV814": 0.011912005756002594,
+              "bach_en_fr_suites/BWV815": 0.01930239737458224,
+              "bach_en_fr_suites/BWV816": 0.007386171161125726,
+              "bach_en_fr_suites/BWV817": 0.015534688245656885
+            },
+            "pairs": 5213,
+            "concordance": 0.6150968732016113
+          },
+          "without_pdmx": {
+            "mark": 0.03369767638966315,
+            "pooled_mark": 0.030811217387362547,
+            "predicted": 0.012839410124644957,
+            "family": 1.397415028500489,
+            "brier": 0.005956723880503827,
+            "by_work": {
+              "bach_en_fr_suites/BWV806": 0.09128260076031051,
+              "bach_en_fr_suites/BWV807": 0.023539129986371636,
+              "bach_en_fr_suites/BWV808": 0.036480254468251434,
+              "bach_en_fr_suites/BWV809": 0.03055713596472901,
+              "bach_en_fr_suites/BWV810": 0.014057192352443801,
+              "bach_en_fr_suites/BWV811": 0.013151441960935971,
+              "bach_en_fr_suites/BWV812": 0.0691647681126245,
+              "bach_en_fr_suites/BWV813": 0.05510346360320927,
+              "bach_en_fr_suites/BWV814": 0.015003001110541682,
+              "bach_en_fr_suites/BWV815": 0.034955219539450896,
+              "bach_en_fr_suites/BWV816": 0.011425848087755788,
+              "bach_en_fr_suites/BWV817": 0.009652060729333306
+            },
+            "pairs": 5213,
+            "concordance": 0.7683675426817571
+          },
+          "without_scarlatti_sonatas": {
+            "mark": 0.031716739169068454,
+            "pooled_mark": 0.02904816075154409,
+            "predicted": 0.009409272376474487,
+            "family": 1.2780012895257025,
+            "brier": 0.005868577293100178,
+            "by_work": {
+              "bach_en_fr_suites/BWV806": 0.09134517378715573,
+              "bach_en_fr_suites/BWV807": 0.019934703034257317,
+              "bach_en_fr_suites/BWV808": 0.029139866778982306,
+              "bach_en_fr_suites/BWV809": 0.033049111031079895,
+              "bach_en_fr_suites/BWV810": 0.012740848956668277,
+              "bach_en_fr_suites/BWV811": 0.01345068146692613,
+              "bach_en_fr_suites/BWV812": 0.05999865259257184,
+              "bach_en_fr_suites/BWV813": 0.07326768296391133,
+              "bach_en_fr_suites/BWV814": 0.012901935951555664,
+              "bach_en_fr_suites/BWV815": 0.01717352812513709,
+              "bach_en_fr_suites/BWV816": 0.00792850349802562,
+              "bach_en_fr_suites/BWV817": 0.009670181842550297
+            },
+            "pairs": 5213,
+            "concordance": 0.8546901975829657
+          },
+          "without_wf_bach_sonatas": {
+            "mark": 0.028667567385650208,
+            "pooled_mark": 0.026792992605729194,
+            "predicted": 0.007705193318655157,
+            "family": 0.6808288322866755,
+            "brier": 0.00550470999294167,
+            "by_work": {
+              "bach_en_fr_suites/BWV806": 0.08745379835588322,
+              "bach_en_fr_suites/BWV807": 0.015584968621187365,
+              "bach_en_fr_suites/BWV808": 0.03085023667534594,
+              "bach_en_fr_suites/BWV809": 0.036865013278319085,
+              "bach_en_fr_suites/BWV810": 0.011663419567827455,
+              "bach_en_fr_suites/BWV811": 0.0109445591840131,
+              "bach_en_fr_suites/BWV812": 0.05930294435305751,
+              "bach_en_fr_suites/BWV813": 0.057228880279689066,
+              "bach_en_fr_suites/BWV814": 0.009928019992902085,
+              "bach_en_fr_suites/BWV815": 0.014541814313378223,
+              "bach_en_fr_suites/BWV816": 0.004306160509734423,
+              "bach_en_fr_suites/BWV817": 0.005340993496465022
+            },
+            "pairs": 5213,
+            "concordance": 0.820928448110493
+          }
+        },
+        "reversals": []
+      },
+      "couperin_clavecin": {
+        "attacks": 479,
+        "groups": 1,
+        "marked_groups": 1,
+        "files": 7,
+        "labels": {
+          "plain": 449,
+          "trill": 28,
+          "mordent": 1,
+          "grace": 1
+        },
+        "results": {
+          "constant": {
+            "mark": 0.31148194109902705,
+            "pooled_mark": 0.31148194109902705,
+            "predicted": 0.007777943014115718,
+            "family": 0.7094464832748009,
+            "brier": 0.06171670395317396,
+            "by_work": {
+              "couperin_clavecin/art": 0.31148194109902705
+            },
+            "pairs": 402,
+            "concordance": 0.5
+          },
+          "clock": {
+            "mark": 0.2566206739289152,
+            "pooled_mark": 0.2566206739289152,
+            "predicted": 0.009138916276685394,
+            "family": 0.6339282382845188,
+            "brier": 0.059925518076480444,
+            "by_work": {
+              "couperin_clavecin/art": 0.2566206739289152
+            },
+            "pairs": 402,
+            "concordance": 0.5286069651741293
+          },
+          "rhythm": {
+            "mark": 0.26479068447913484,
+            "pooled_mark": 0.26479068447913484,
+            "predicted": 0.011077273830923162,
+            "family": 0.6078444139856045,
+            "brier": 0.05981472523008625,
+            "by_work": {
+              "couperin_clavecin/art": 0.26479068447913484
+            },
+            "pairs": 402,
+            "concordance": 0.6206467661691543
+          },
+          "full": {
+            "mark": 0.2864606244626774,
+            "pooled_mark": 0.2864606244626774,
+            "predicted": 0.015325333197193647,
+            "family": 0.8012756475493996,
+            "brier": 0.06261618062952878,
+            "by_work": {
+              "couperin_clavecin/art": 0.2864606244626774
+            },
+            "pairs": 402,
+            "concordance": 0.5671641791044776
+          },
+          "shuffle": {
+            "mark": 0.2984585621493042,
+            "pooled_mark": 0.2984585621493042,
+            "predicted": 0.00825272271949773,
+            "family": 0.8499194328664638,
+            "brier": 0.06131621900839107,
+            "by_work": {
+              "couperin_clavecin/art": 0.2984585621493042
+            },
+            "pairs": 402,
+            "concordance": 0.7288557213930348
+          },
+          "without_pdmx": {
+            "mark": 0.30564181112647143,
+            "pooled_mark": 0.30564181112647143,
+            "predicted": 0.016170853226004644,
+            "family": 0.6933639781342594,
+            "brier": 0.06347236529720889,
+            "by_work": {
+              "couperin_clavecin/art": 0.30564181112647143
+            },
+            "pairs": 402,
+            "concordance": 0.48507462686567165
+          },
+          "without_scarlatti_sonatas": {
+            "mark": 0.2730649457844115,
+            "pooled_mark": 0.2730649457844115,
+            "predicted": 0.012333049782761618,
+            "family": 1.5082515152551508,
+            "brier": 0.060676486686093205,
+            "by_work": {
+              "couperin_clavecin/art": 0.2730649457844115
+            },
+            "pairs": 402,
+            "concordance": 0.527363184079602
+          },
+          "without_wf_bach_sonatas": {
+            "mark": 0.29100251474871053,
+            "pooled_mark": 0.29100251474871053,
+            "predicted": 0.01735679131744905,
+            "family": 0.6221355439814554,
+            "brier": 0.0637914279283566,
+            "by_work": {
+              "couperin_clavecin/art": 0.29100251474871053
+            },
+            "pairs": 402,
+            "concordance": 0.6616915422885572
+          }
+        },
+        "reversals": [
+          "couperin_clavecin/art"
+        ]
+      },
+      "cpe_bach_keyboard": {
+        "attacks": 11188,
+        "groups": 32,
+        "marked_groups": 7,
+        "files": 64,
+        "labels": {
+          "plain": 11137,
+          "mordent": 29,
+          "trill": 17,
+          "grace": 2,
+          "other": 3
+        },
+        "results": {
+          "constant": {
+            "mark": 0.024000124881421513,
+            "pooled_mark": 0.029910727068701685,
+            "predicted": 0.007777943014115718,
+            "family": 1.4927539507400311,
+            "brier": 0.004548041071517262,
+            "by_work": {
+              "cpe_bach_keyboard/wq112n02": 0.00780834897940916,
+              "cpe_bach_keyboard/wq112n08": 0.007808348979409162,
+              "cpe_bach_keyboard/wq112n15": 0.007808348979409161,
+              "cpe_bach_keyboard/wq113n03": 0.007808348979409162,
+              "cpe_bach_keyboard/wq117n11": 0.00780834897940916,
+              "cpe_bach_keyboard/wq117n12": 0.007808348979409164,
+              "cpe_bach_keyboard/wq117n13": 0.007808348979409163,
+              "cpe_bach_keyboard/wq117n14": 0.007808348979409161,
+              "cpe_bach_keyboard/wq119n07": 0.0078083489794091585,
+              "cpe_bach_keyboard/wq50n01": 0.007808348979409159,
+              "cpe_bach_keyboard/wq50n02": 0.11200580644738692,
+              "cpe_bach_keyboard/wq50n03": 0.007808348979409159,
+              "cpe_bach_keyboard/wq50n04": 0.10585100565087155,
+              "cpe_bach_keyboard/wq50n05": 0.012994076274428652,
+              "cpe_bach_keyboard/wq50n06": 0.0078083489794091585,
+              "cpe_bach_keyboard/wq55n01": 0.00780834897940916,
+              "cpe_bach_keyboard/wq55n02": 0.03134550927476464,
+              "cpe_bach_keyboard/wq55n03": 0.0078083489794091585,
+              "cpe_bach_keyboard/wq55n04": 0.007808348979409159,
+              "cpe_bach_keyboard/wq55n05": 0.007808348979409159,
+              "cpe_bach_keyboard/wq55n06": 0.015957349014439792,
+              "cpe_bach_keyboard/wq56n01": 0.0078083489794091585,
+              "cpe_bach_keyboard/wq56n02": 0.007808348979409159,
+              "cpe_bach_keyboard/wq56n04": 0.0078083489794091585,
+              "cpe_bach_keyboard/wq56n05": 0.00780834897940916,
+              "cpe_bach_keyboard/wq56n06": 0.00780834897940916,
+              "cpe_bach_keyboard/wq57n01": 0.0078083489794091585,
+              "cpe_bach_keyboard/wq57n02": 0.007808348979409159,
+              "cpe_bach_keyboard/wq57n03": 0.0078083489794091585,
+              "cpe_bach_keyboard/wq57n04": 0.27177524123161945,
+              "cpe_bach_keyboard/wq57n05": 0.02286628382674839,
+              "cpe_bach_keyboard/wq57n06": 0.0078083489794091585
+            },
+            "pairs": 6489,
+            "concordance": 0.5
+          },
+          "clock": {
+            "mark": 0.024093561493386942,
+            "pooled_mark": 0.03025253324779163,
+            "predicted": 0.011498985839260123,
+            "family": 1.2673728310732089,
+            "brier": 0.004685599365103188,
+            "by_work": {
+              "cpe_bach_keyboard/wq112n02": 0.007626867323968255,
+              "cpe_bach_keyboard/wq112n08": 0.012577733841425942,
+              "cpe_bach_keyboard/wq112n15": 0.0015776610450376671,
+              "cpe_bach_keyboard/wq113n03": 0.010229903592700866,
+              "cpe_bach_keyboard/wq117n11": 0.01265681182055867,
+              "cpe_bach_keyboard/wq117n12": 0.0103732902327084,
+              "cpe_bach_keyboard/wq117n13": 0.007865607311908222,
+              "cpe_bach_keyboard/wq117n14": 0.00981395091428441,
+              "cpe_bach_keyboard/wq119n07": 0.015758168462233813,
+              "cpe_bach_keyboard/wq50n01": 0.011925537614973626,
+              "cpe_bach_keyboard/wq50n02": 0.11075861995420734,
+              "cpe_bach_keyboard/wq50n03": 0.010999784915697702,
+              "cpe_bach_keyboard/wq50n04": 0.10457860568230191,
+              "cpe_bach_keyboard/wq50n05": 0.021277199679048436,
+              "cpe_bach_keyboard/wq50n06": 0.015566754600670024,
+              "cpe_bach_keyboard/wq55n01": 0.014446067156501135,
+              "cpe_bach_keyboard/wq55n02": 0.030813122403972916,
+              "cpe_bach_keyboard/wq55n03": 0.0128772791434988,
+              "cpe_bach_keyboard/wq55n04": 0.00816590634033282,
+              "cpe_bach_keyboard/wq55n05": 0.01102202607162976,
+              "cpe_bach_keyboard/wq55n06": 0.02000311079467401,
+              "cpe_bach_keyboard/wq56n01": 0.007189325172262001,
+              "cpe_bach_keyboard/wq56n02": 0.009212505138808308,
+              "cpe_bach_keyboard/wq56n04": 0.012593975669087994,
+              "cpe_bach_keyboard/wq56n05": 0.009817018415514134,
+              "cpe_bach_keyboard/wq56n06": 0.011372487439084493,
+              "cpe_bach_keyboard/wq57n01": 0.00757633031736355,
+              "cpe_bach_keyboard/wq57n02": 0.010140816991465868,
+              "cpe_bach_keyboard/wq57n03": 0.011470566888925724,
+              "cpe_bach_keyboard/wq57n04": 0.20124183007915475,
+              "cpe_bach_keyboard/wq57n05": 0.01744748563121345,
+              "cpe_bach_keyboard/wq57n06": 0.012017617143167214
+            },
+            "pairs": 6489,
+            "concordance": 0.5264293419633226
+          },
+          "rhythm": {
+            "mark": 0.022824184188315617,
+            "pooled_mark": 0.02972210878352855,
+            "predicted": 0.011310052750937438,
+            "family": 1.2184137290100823,
+            "brier": 0.004780479753512736,
+            "by_work": {
+              "cpe_bach_keyboard/wq112n02": 0.005188417142294402,
+              "cpe_bach_keyboard/wq112n08": 0.012673815586364622,
+              "cpe_bach_keyboard/wq112n15": 0.0021931870737644187,
+              "cpe_bach_keyboard/wq113n03": 0.010614024866038739,
+              "cpe_bach_keyboard/wq117n11": 0.009288892625566796,
+              "cpe_bach_keyboard/wq117n12": 0.010150857783100138,
+              "cpe_bach_keyboard/wq117n13": 0.00829227792293799,
+              "cpe_bach_keyboard/wq117n14": 0.00625779043005722,
+              "cpe_bach_keyboard/wq119n07": 0.012607506550348372,
+              "cpe_bach_keyboard/wq50n01": 0.010867648418968388,
+              "cpe_bach_keyboard/wq50n02": 0.11330776917925309,
+              "cpe_bach_keyboard/wq50n03": 0.008467577583927906,
+              "cpe_bach_keyboard/wq50n04": 0.11067831524993503,
+              "cpe_bach_keyboard/wq50n05": 0.02536153822820625,
+              "cpe_bach_keyboard/wq50n06": 0.012180971726356984,
+              "cpe_bach_keyboard/wq55n01": 0.010855685084574428,
+              "cpe_bach_keyboard/wq55n02": 0.03256366817961588,
+              "cpe_bach_keyboard/wq55n03": 0.013169225860477805,
+              "cpe_bach_keyboard/wq55n04": 0.01060438951923942,
+              "cpe_bach_keyboard/wq55n05": 0.011797364633639718,
+              "cpe_bach_keyboard/wq55n06": 0.019070214844909807,
+              "cpe_bach_keyboard/wq56n01": 0.0065437668599750524,
+              "cpe_bach_keyboard/wq56n02": 0.008717773768416079,
+              "cpe_bach_keyboard/wq56n04": 0.010747429917223893,
+              "cpe_bach_keyboard/wq56n05": 0.008247225505647486,
+              "cpe_bach_keyboard/wq56n06": 0.010576311631244053,
+              "cpe_bach_keyboard/wq57n01": 0.007099506359265897,
+              "cpe_bach_keyboard/wq57n02": 0.012064831959512457,
+              "cpe_bach_keyboard/wq57n03": 0.00974998065664179,
+              "cpe_bach_keyboard/wq57n04": 0.16812121122722765,
+              "cpe_bach_keyboard/wq57n05": 0.01609526302112346,
+              "cpe_bach_keyboard/wq57n06": 0.01621945463024448
+            },
+            "pairs": 6489,
+            "concordance": 0.5500077053475112
+          },
+          "full": {
+            "mark": 0.024146727612326523,
+            "pooled_mark": 0.0331822266683176,
+            "predicted": 0.012157550354118585,
+            "family": 1.2006942910628726,
+            "brier": 0.00504416591949753,
+            "by_work": {
+              "cpe_bach_keyboard/wq112n02": 0.008895462027455305,
+              "cpe_bach_keyboard/wq112n08": 0.013892668313641278,
+              "cpe_bach_keyboard/wq112n15": 0.002495080989825706,
+              "cpe_bach_keyboard/wq113n03": 0.005523507685111108,
+              "cpe_bach_keyboard/wq117n11": 0.006497542684563544,
+              "cpe_bach_keyboard/wq117n12": 0.008783655499043036,
+              "cpe_bach_keyboard/wq117n13": 0.010332691864632702,
+              "cpe_bach_keyboard/wq117n14": 0.005460312722964334,
+              "cpe_bach_keyboard/wq119n07": 0.011102493339693018,
+              "cpe_bach_keyboard/wq50n01": 0.011763676567711016,
+              "cpe_bach_keyboard/wq50n02": 0.1497826240720012,
+              "cpe_bach_keyboard/wq50n03": 0.011292129838183344,
+              "cpe_bach_keyboard/wq50n04": 0.12770768052338982,
+              "cpe_bach_keyboard/wq50n05": 0.03346200033351398,
+              "cpe_bach_keyboard/wq50n06": 0.00869342572100588,
+              "cpe_bach_keyboard/wq55n01": 0.011190444793724096,
+              "cpe_bach_keyboard/wq55n02": 0.03563574917261723,
+              "cpe_bach_keyboard/wq55n03": 0.015479890874381032,
+              "cpe_bach_keyboard/wq55n04": 0.010325873370829384,
+              "cpe_bach_keyboard/wq55n05": 0.011407847938523723,
+              "cpe_bach_keyboard/wq55n06": 0.016767226681769606,
+              "cpe_bach_keyboard/wq56n01": 0.004596375658021234,
+              "cpe_bach_keyboard/wq56n02": 0.010188767806263429,
+              "cpe_bach_keyboard/wq56n04": 0.015276019004186887,
+              "cpe_bach_keyboard/wq56n05": 0.010354428696985763,
+              "cpe_bach_keyboard/wq56n06": 0.006268652070729741,
+              "cpe_bach_keyboard/wq57n01": 0.009912193223270907,
+              "cpe_bach_keyboard/wq57n02": 0.011540730470578476,
+              "cpe_bach_keyboard/wq57n03": 0.0060479493671938495,
+              "cpe_bach_keyboard/wq57n04": 0.1483654544218007,
+              "cpe_bach_keyboard/wq57n05": 0.01962773607743643,
+              "cpe_bach_keyboard/wq57n06": 0.014024991783400949
+            },
+            "pairs": 6489,
+            "concordance": 0.20434581599630144
+          },
+          "shuffle": {
+            "mark": 0.023973729934410156,
+            "pooled_mark": 0.03034722141542254,
+            "predicted": 0.009090321314557115,
+            "family": 1.7467064797806082,
+            "brier": 0.004559948190283309,
+            "by_work": {
+              "cpe_bach_keyboard/wq112n02": 0.008157358453522922,
+              "cpe_bach_keyboard/wq112n08": 0.00931059621533096,
+              "cpe_bach_keyboard/wq112n15": 0.004323925229402605,
+              "cpe_bach_keyboard/wq113n03": 0.00852962376892905,
+              "cpe_bach_keyboard/wq117n11": 0.008684823159416707,
+              "cpe_bach_keyboard/wq117n12": 0.007527678114958618,
+              "cpe_bach_keyboard/wq117n13": 0.006469216024152416,
+              "cpe_bach_keyboard/wq117n14": 0.005189730842106953,
+              "cpe_bach_keyboard/wq119n07": 0.009276156036460474,
+              "cpe_bach_keyboard/wq50n01": 0.009373618201074602,
+              "cpe_bach_keyboard/wq50n02": 0.11083516878490046,
+              "cpe_bach_keyboard/wq50n03": 0.00963267583457369,
+              "cpe_bach_keyboard/wq50n04": 0.11599181727103225,
+              "cpe_bach_keyboard/wq50n05": 0.014627884701859072,
+              "cpe_bach_keyboard/wq50n06": 0.011268746000165471,
+              "cpe_bach_keyboard/wq55n01": 0.010361964334219634,
+              "cpe_bach_keyboard/wq55n02": 0.03153786589346641,
+              "cpe_bach_keyboard/wq55n03": 0.009723788793763842,
+              "cpe_bach_keyboard/wq55n04": 0.008557349209784598,
+              "cpe_bach_keyboard/wq55n05": 0.008316504975633243,
+              "cpe_bach_keyboard/wq55n06": 0.01683601881312706,
+              "cpe_bach_keyboard/wq56n01": 0.009647371788427478,
+              "cpe_bach_keyboard/wq56n02": 0.009540008680767353,
+              "cpe_bach_keyboard/wq56n04": 0.010364403959462075,
+              "cpe_bach_keyboard/wq56n05": 0.008398963488674532,
+              "cpe_bach_keyboard/wq56n06": 0.01007705595426016,
+              "cpe_bach_keyboard/wq57n01": 0.007650445975283082,
+              "cpe_bach_keyboard/wq57n02": 0.008281631540586313,
+              "cpe_bach_keyboard/wq57n03": 0.009394360927969487,
+              "cpe_bach_keyboard/wq57n04": 0.23805206610227153,
+              "cpe_bach_keyboard/wq57n05": 0.023024621036015713,
+              "cpe_bach_keyboard/wq57n06": 0.008195917789526256
+            },
+            "pairs": 6489,
+            "concordance": 0.5501618122977346
+          },
+          "without_pdmx": {
+            "mark": 0.026674887942022416,
+            "pooled_mark": 0.03715032979942352,
+            "predicted": 0.0161799418145524,
+            "family": 2.2311645181526694,
+            "brier": 0.006295545623617254,
+            "by_work": {
+              "cpe_bach_keyboard/wq112n02": 0.007323398211975916,
+              "cpe_bach_keyboard/wq112n08": 0.01317696802864012,
+              "cpe_bach_keyboard/wq112n15": 0.002896798593859005,
+              "cpe_bach_keyboard/wq113n03": 0.005133332934027854,
+              "cpe_bach_keyboard/wq117n11": 0.00860859706821035,
+              "cpe_bach_keyboard/wq117n12": 0.007063755077044147,
+              "cpe_bach_keyboard/wq117n13": 0.014467798348968846,
+              "cpe_bach_keyboard/wq117n14": 0.005354634565657821,
+              "cpe_bach_keyboard/wq119n07": 0.009141365006273168,
+              "cpe_bach_keyboard/wq50n01": 0.020296355622824367,
+              "cpe_bach_keyboard/wq50n02": 0.1460923135908558,
+              "cpe_bach_keyboard/wq50n03": 0.016006297196227634,
+              "cpe_bach_keyboard/wq50n04": 0.13611446721156797,
+              "cpe_bach_keyboard/wq50n05": 0.04643566305835914,
+              "cpe_bach_keyboard/wq50n06": 0.010911413151417481,
+              "cpe_bach_keyboard/wq55n01": 0.017011271140969394,
+              "cpe_bach_keyboard/wq55n02": 0.044611621434075335,
+              "cpe_bach_keyboard/wq55n03": 0.014455534669698705,
+              "cpe_bach_keyboard/wq55n04": 0.012266295932489322,
+              "cpe_bach_keyboard/wq55n05": 0.0157956881904193,
+              "cpe_bach_keyboard/wq55n06": 0.020431278373651694,
+              "cpe_bach_keyboard/wq56n01": 0.006770068176708513,
+              "cpe_bach_keyboard/wq56n02": 0.014289655787978781,
+              "cpe_bach_keyboard/wq56n04": 0.018499541153123862,
+              "cpe_bach_keyboard/wq56n05": 0.013512533295949553,
+              "cpe_bach_keyboard/wq56n06": 0.009114582120491804,
+              "cpe_bach_keyboard/wq57n01": 0.012649747727883217,
+              "cpe_bach_keyboard/wq57n02": 0.019237436641082954,
+              "cpe_bach_keyboard/wq57n03": 0.006892732589631038,
+              "cpe_bach_keyboard/wq57n04": 0.13199791136326963,
+              "cpe_bach_keyboard/wq57n05": 0.02468981850918214,
+              "cpe_bach_keyboard/wq57n06": 0.022347539372202407
+            },
+            "pairs": 6489,
+            "concordance": 0.16304515333641548
+          },
+          "without_scarlatti_sonatas": {
+            "mark": 0.024993720602236105,
+            "pooled_mark": 0.03290751062236697,
+            "predicted": 0.011764474259587487,
+            "family": 1.4237706807646255,
+            "brier": 0.00485416053899062,
+            "by_work": {
+              "cpe_bach_keyboard/wq112n02": 0.012406239948450094,
+              "cpe_bach_keyboard/wq112n08": 0.011177462518192972,
+              "cpe_bach_keyboard/wq112n15": 0.0025982225891828664,
+              "cpe_bach_keyboard/wq113n03": 0.006693194285153798,
+              "cpe_bach_keyboard/wq117n11": 0.008831719975737937,
+              "cpe_bach_keyboard/wq117n12": 0.009046349326052168,
+              "cpe_bach_keyboard/wq117n13": 0.00924444529950407,
+              "cpe_bach_keyboard/wq117n14": 0.005228883263632678,
+              "cpe_bach_keyboard/wq119n07": 0.013945294582885561,
+              "cpe_bach_keyboard/wq50n01": 0.011214428954261326,
+              "cpe_bach_keyboard/wq50n02": 0.13957547211022073,
+              "cpe_bach_keyboard/wq50n03": 0.014040236112200783,
+              "cpe_bach_keyboard/wq50n04": 0.11488273252344368,
+              "cpe_bach_keyboard/wq50n05": 0.024751433794793127,
+              "cpe_bach_keyboard/wq50n06": 0.011905186481267994,
+              "cpe_bach_keyboard/wq55n01": 0.013909458564852038,
+              "cpe_bach_keyboard/wq55n02": 0.03218663252499907,
+              "cpe_bach_keyboard/wq55n03": 0.015141831267949234,
+              "cpe_bach_keyboard/wq55n04": 0.010300402908405172,
+              "cpe_bach_keyboard/wq55n05": 0.011282815952329444,
+              "cpe_bach_keyboard/wq55n06": 0.01528174421676541,
+              "cpe_bach_keyboard/wq56n01": 0.005306681519967333,
+              "cpe_bach_keyboard/wq56n02": 0.010850303940670408,
+              "cpe_bach_keyboard/wq56n04": 0.015048192977831063,
+              "cpe_bach_keyboard/wq56n05": 0.009842588954058623,
+              "cpe_bach_keyboard/wq56n06": 0.007456716309165838,
+              "cpe_bach_keyboard/wq57n01": 0.009445237432009502,
+              "cpe_bach_keyboard/wq57n02": 0.009414134346662693,
+              "cpe_bach_keyboard/wq57n03": 0.0072561433769172375,
+              "cpe_bach_keyboard/wq57n04": 0.1982305017528784,
+              "cpe_bach_keyboard/wq57n05": 0.022025772416037093,
+              "cpe_bach_keyboard/wq57n06": 0.011278599045076974
+            },
+            "pairs": 6489,
+            "concordance": 0.24795808290953922
+          },
+          "without_wf_bach_sonatas": {
+            "mark": 0.02328453662722785,
+            "pooled_mark": 0.032231026322143426,
+            "predicted": 0.010509790547555964,
+            "family": 1.1687258078505725,
+            "brier": 0.004945091011312857,
+            "by_work": {
+              "cpe_bach_keyboard/wq112n02": 0.007716345161023465,
+              "cpe_bach_keyboard/wq112n08": 0.02431020462700211,
+              "cpe_bach_keyboard/wq112n15": 0.0020693258447711076,
+              "cpe_bach_keyboard/wq113n03": 0.005044962412158304,
+              "cpe_bach_keyboard/wq117n11": 0.003475128671325989,
+              "cpe_bach_keyboard/wq117n12": 0.00932599617451454,
+              "cpe_bach_keyboard/wq117n13": 0.007641915272003664,
+              "cpe_bach_keyboard/wq117n14": 0.0058088810411589704,
+              "cpe_bach_keyboard/wq119n07": 0.009674352449208175,
+              "cpe_bach_keyboard/wq50n01": 0.007806217571113526,
+              "cpe_bach_keyboard/wq50n02": 0.15375584766846606,
+              "cpe_bach_keyboard/wq50n03": 0.007175944443933948,
+              "cpe_bach_keyboard/wq50n04": 0.13330685403941325,
+              "cpe_bach_keyboard/wq50n05": 0.03486914066426299,
+              "cpe_bach_keyboard/wq50n06": 0.006572707319299271,
+              "cpe_bach_keyboard/wq55n01": 0.00692079537077941,
+              "cpe_bach_keyboard/wq55n02": 0.03458387985742781,
+              "cpe_bach_keyboard/wq55n03": 0.016535215201325268,
+              "cpe_bach_keyboard/wq55n04": 0.008784653628870992,
+              "cpe_bach_keyboard/wq55n05": 0.009023969225182237,
+              "cpe_bach_keyboard/wq55n06": 0.017863385238390577,
+              "cpe_bach_keyboard/wq56n01": 0.003442096146931685,
+              "cpe_bach_keyboard/wq56n02": 0.007383425352232716,
+              "cpe_bach_keyboard/wq56n04": 0.011616963576436155,
+              "cpe_bach_keyboard/wq56n05": 0.008199294426243009,
+              "cpe_bach_keyboard/wq56n06": 0.005383607554693669,
+              "cpe_bach_keyboard/wq57n01": 0.008442446820720564,
+              "cpe_bach_keyboard/wq57n02": 0.0102160465997909,
+              "cpe_bach_keyboard/wq57n03": 0.0054220563568950966,
+              "cpe_bach_keyboard/wq57n04": 0.14074855967056957,
+              "cpe_bach_keyboard/wq57n05": 0.016987808925242,
+              "cpe_bach_keyboard/wq57n06": 0.01499714475990424
+            },
+            "pairs": 6489,
+            "concordance": 0.2508861149637849
+          }
+        },
+        "reversals": [
+          "cpe_bach_keyboard/wq112n02",
+          "cpe_bach_keyboard/wq112n08",
+          "cpe_bach_keyboard/wq112n15",
+          "cpe_bach_keyboard/wq117n13",
+          "cpe_bach_keyboard/wq50n02",
+          "cpe_bach_keyboard/wq50n03",
+          "cpe_bach_keyboard/wq50n04",
+          "cpe_bach_keyboard/wq50n05",
+          "cpe_bach_keyboard/wq55n02",
+          "cpe_bach_keyboard/wq55n03",
+          "cpe_bach_keyboard/wq55n04",
+          "cpe_bach_keyboard/wq55n05",
+          "cpe_bach_keyboard/wq56n02",
+          "cpe_bach_keyboard/wq56n04",
+          "cpe_bach_keyboard/wq56n05",
+          "cpe_bach_keyboard/wq57n01",
+          "cpe_bach_keyboard/wq57n02",
+          "cpe_bach_keyboard/wq57n05",
+          "cpe_bach_keyboard/wq57n06"
+        ]
+      }
+    },
+    "summary": {
+      "mean": {
+        "constant": {
+          "mark": 0.12683093155206313,
+          "family": 1.0847139567682933,
+          "concordance": 0.5
+        },
+        "clock": {
+          "mark": 0.10561130959250453,
+          "family": 0.9850617759254625,
+          "concordance": 0.5125586206987363
+        },
+        "rhythm": {
+          "mark": 0.1067769885885277,
+          "family": 0.9719258252493145,
+          "concordance": 0.5950266487637558
+        },
+        "full": {
+          "mark": 0.11343062823066986,
+          "family": 0.968070778172002,
+          "concordance": 0.5368234288931748
+        },
+        "shuffle": {
+          "mark": 0.12228135879099772,
+          "family": 1.4093398123209215,
+          "concordance": 0.6313714689641269
+        },
+        "without_pdmx": {
+          "mark": 0.12200479181938567,
+          "family": 1.440647841595806,
+          "concordance": 0.4721624409612814
+        },
+        "without_scarlatti_sonatas": {
+          "mark": 0.10992513518523868,
+          "family": 1.403341161848493,
+          "concordance": 0.543337154857369
+        },
+        "without_wf_bach_sonatas": {
+          "mark": 0.11431820625386285,
+          "family": 0.8238967280395677,
+          "concordance": 0.5778353684542784
+        }
+      },
+      "improved": [
+        "bach_en_fr_suites"
+      ],
+      "placement_pass": false,
+      "family_pass": true
+    }
+  },
+  "ensemble": {
+    "weights": "3b29e1e78244ee5f32861a05bcf0a4aba442661bd1439b59deb82d4f22da4448",
+    "train": {
+      "attacks": 10296,
+      "groups": 10,
+      "marked_groups": 10,
+      "files": 65,
+      "labels": {
+        "plain": 9982,
+        "mordent": 50,
+        "trill": 219,
+        "grace": 33,
+        "other": 12
+      }
+    },
+    "by_source": {
+      "couperin_concerts": {
+        "attacks": 10296,
+        "groups": 10,
+        "marked_groups": 10,
+        "files": 65,
+        "labels": {
+          "plain": 9982,
+          "mordent": 50,
+          "trill": 219,
+          "grace": 33,
+          "other": 12
+        }
+      }
+    },
+    "dev": {
+      "couperin_concerts": {
+        "attacks": 2063,
+        "groups": 2,
+        "marked_groups": 2,
+        "files": 11,
+        "labels": {
+          "plain": 1982,
+          "trill": 57,
+          "grace": 15,
+          "other": 6,
+          "mordent": 3
+        },
+        "results": {
+          "constant": {
+            "mark": 0.18986994811179975,
+            "pooled_mark": 0.1660001827778746,
+            "predicted": 0.03398442292847881,
+            "family": 0.9428515753134799,
+            "brier": 0.03774947492596321,
+            "by_work": {
+              "couperin_concerts/c11": 0.09884716459259903,
+              "couperin_concerts/c12": 0.2808927316310005
+            },
+            "pairs": 4785,
+            "concordance": 0.5
+          },
+          "clock": {
+            "mark": 0.16715730072307725,
+            "pooled_mark": 0.14894695901906901,
+            "predicted": 0.040072680860218646,
+            "family": 1.031552992281918,
+            "brier": 0.036034624797445895,
+            "by_work": {
+              "couperin_concerts/c11": 0.09771564649873528,
+              "couperin_concerts/c12": 0.2365989549474192
+            },
+            "pairs": 4785,
+            "concordance": 0.6234064785788924
+          },
+          "rhythm": {
+            "mark": 0.16144325631678602,
+            "pooled_mark": 0.1442148913073318,
+            "predicted": 0.04091367570521409,
+            "family": 1.0096493251650158,
+            "brier": 0.03506432549169581,
+            "by_work": {
+              "couperin_concerts/c11": 0.095746182352823,
+              "couperin_concerts/c12": 0.227140330280749
+            },
+            "pairs": 4785,
+            "concordance": 0.6665621734587251
+          },
+          "full": {
+            "mark": 0.1486302005487241,
+            "pooled_mark": 0.13121885872950007,
+            "predicted": 0.04179893518991229,
+            "family": 0.6117108873532513,
+            "brier": 0.03209543669886591,
+            "by_work": {
+              "couperin_concerts/c11": 0.08223537952643355,
+              "couperin_concerts/c12": 0.21502502157101466
+            },
+            "pairs": 4785,
+            "concordance": 0.7442006269592476
+          },
+          "shuffle": {
+            "mark": 0.18770669028133413,
+            "pooled_mark": 0.16393414607017281,
+            "predicted": 0.03416353566001429,
+            "family": 0.9636746520809789,
+            "brier": 0.03758232475726697,
+            "by_work": {
+              "couperin_concerts/c11": 0.09705464091418861,
+              "couperin_concerts/c12": 0.2783587396484796
+            },
+            "pairs": 4785,
+            "concordance": 0.6639498432601881
+          }
+        },
+        "reversals": []
+      }
+    },
+    "test": {
+      "couperin_concerts": {
+        "attacks": 2778,
+        "groups": 3,
+        "marked_groups": 3,
+        "files": 15,
+        "labels": {
+          "plain": 2707,
+          "trill": 57,
+          "other": 6,
+          "grace": 7,
+          "mordent": 1
+        },
+        "results": {
+          "constant": {
+            "mark": 0.13069492970581395,
+            "pooled_mark": 0.12012489333029985,
+            "predicted": 0.03398442292847892,
+            "family": 0.5955933575655127,
+            "brier": 0.024975751636827075,
+            "by_work": {
+              "couperin_concerts/c13": 0.2545015803384069,
+              "couperin_concerts/c14": 0.06645415469959298,
+              "couperin_concerts/parnasse": 0.07112905407944191
+            },
+            "pairs": 4968,
+            "concordance": 0.5
+          },
+          "clock": {
+            "mark": 0.12449398363849999,
+            "pooled_mark": 0.11419504624984837,
+            "predicted": 0.02676088857613934,
+            "family": 0.5394089117834975,
+            "brier": 0.02467148738435262,
+            "by_work": {
+              "couperin_concerts/c13": 0.24524584879022698,
+              "couperin_concerts/c14": 0.06178598788278597,
+              "couperin_concerts/parnasse": 0.06645011424248701
+            },
+            "pairs": 4968,
+            "concordance": 0.6280193236714976
+          },
+          "rhythm": {
+            "mark": 0.12135315783783641,
+            "pooled_mark": 0.11110918257794142,
+            "predicted": 0.027495277134712004,
+            "family": 0.493328908814688,
+            "brier": 0.024499039046605088,
+            "by_work": {
+              "couperin_concerts/c13": 0.23926740129274487,
+              "couperin_concerts/c14": 0.06106877471531543,
+              "couperin_concerts/parnasse": 0.06372329750544899
+            },
+            "pairs": 4968,
+            "concordance": 0.6495571658615137
+          },
+          "full": {
+            "mark": 0.10452603530661066,
+            "pooled_mark": 0.09657937196002249,
+            "predicted": 0.026810777614188708,
+            "family": 0.374933674724496,
+            "brier": 0.02292426612192099,
+            "by_work": {
+              "couperin_concerts/c13": 0.20007198920272443,
+              "couperin_concerts/c14": 0.053879579725160484,
+              "couperin_concerts/parnasse": 0.0596265369919471
+            },
+            "pairs": 4968,
+            "concordance": 0.813305152979066
+          },
+          "shuffle": {
+            "mark": 0.1257169612763033,
+            "pooled_mark": 0.11576200545674221,
+            "predicted": 0.030902568511228523,
+            "family": 0.6742518028107211,
+            "brier": 0.02479407249784991,
+            "by_work": {
+              "couperin_concerts/c13": 0.24427232448711775,
+              "couperin_concerts/c14": 0.06335411490318875,
+              "couperin_concerts/parnasse": 0.0695244444386034
+            },
+            "pairs": 4968,
+            "concordance": 0.667975040257649
+          }
+        },
+        "reversals": []
+      }
+    },
+    "summary": {
+      "mean": {
+        "constant": {
+          "mark": 0.13069492970581395,
+          "family": 0.5955933575655127,
+          "concordance": 0.5
+        },
+        "clock": {
+          "mark": 0.12449398363849999,
+          "family": 0.5394089117834975,
+          "concordance": 0.6280193236714976
+        },
+        "rhythm": {
+          "mark": 0.12135315783783641,
+          "family": 0.493328908814688,
+          "concordance": 0.6495571658615137
+        },
+        "full": {
+          "mark": 0.10452603530661066,
+          "family": 0.374933674724496,
+          "concordance": 0.813305152979066
+        },
+        "shuffle": {
+          "mark": 0.1257169612763033,
+          "family": 0.6742518028107211,
+          "concordance": 0.667975040257649
+        }
+      },
+      "improved": [
+        "couperin_concerts"
+      ],
+      "placement_pass": true,
+      "family_pass": true
+    }
+  }
+}

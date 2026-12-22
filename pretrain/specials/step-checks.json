@@ -1,0 +1,707 @@
+{
+  "counts": {
+    "dev": {
+      "excluded": 1193,
+      "other.jsonl": 10351,
+      "rows.jsonl": 3404,
+      "voices": 27615
+    },
+    "test": {
+      "excluded": 1080,
+      "other.jsonl": 9461,
+      "rows.jsonl": 2765,
+      "voices": 24169
+    },
+    "train": {
+      "excluded": 5105,
+      "other.jsonl": 46756,
+      "rows.jsonl": 14245,
+      "voices": 121301
+    }
+  },
+  "development": {
+    "-1": {
+      "improved_vs_interval": 55,
+      "nats": [
+        1.879644,
+        1.549292,
+        1.407872,
+        1.382857,
+        1.382857,
+        2.047125
+      ],
+      "voices": 3526,
+      "works": 63,
+      "worse_vs_interval": 8
+    },
+    "-2": {
+      "improved_vs_interval": 60,
+      "nats": [
+        1.975597,
+        1.466067,
+        1.289173,
+        1.238397,
+        1.238397,
+        2.025195
+      ],
+      "voices": 7621,
+      "works": 63,
+      "worse_vs_interval": 3
+    },
+    "-5": {
+      "improved_vs_interval": 44,
+      "nats": [
+        2.009595,
+        1.393025,
+        1.33219,
+        1.357204,
+        1.357204,
+        2.307983
+      ],
+      "voices": 1549,
+      "works": 58,
+      "worse_vs_interval": 14
+    },
+    "-7": {
+      "improved_vs_interval": 33,
+      "nats": [
+        1.906533,
+        1.112939,
+        1.144519,
+        1.170654,
+        1.170654,
+        2.138607
+      ],
+      "voices": 1917,
+      "works": 55,
+      "worse_vs_interval": 22
+    },
+    "1": {
+      "improved_vs_interval": 50,
+      "nats": [
+        1.846339,
+        1.272373,
+        1.199737,
+        1.16097,
+        1.16097,
+        1.99471
+      ],
+      "voices": 2948,
+      "works": 61,
+      "worse_vs_interval": 11
+    },
+    "2": {
+      "improved_vs_interval": 59,
+      "nats": [
+        2.032478,
+        1.601587,
+        1.474694,
+        1.43546,
+        1.43546,
+        2.073929
+      ],
+      "voices": 7046,
+      "works": 63,
+      "worse_vs_interval": 4
+    },
+    "5": {
+      "improved_vs_interval": 44,
+      "nats": [
+        2.111489,
+        1.540811,
+        1.48289,
+        1.45084,
+        1.45084,
+        2.478615
+      ],
+      "voices": 1735,
+      "works": 57,
+      "worse_vs_interval": 13
+    },
+    "7": {
+      "improved_vs_interval": 42,
+      "nats": [
+        2.076272,
+        1.614201,
+        1.512454,
+        1.479675,
+        1.479675,
+        2.377866
+      ],
+      "voices": 1273,
+      "works": 55,
+      "worse_vs_interval": 13
+    },
+    "all": {
+      "improved_vs_interval": 58,
+      "nats": [
+        1.951437,
+        1.448566,
+        1.329905,
+        1.295447,
+        1.295447,
+        2.082574
+      ],
+      "voices": 27615,
+      "works": 64,
+      "worse_vs_interval": 6
+    },
+    "corelli": {
+      "improved_vs_interval": 1,
+      "nats": [
+        2.145493,
+        1.623421,
+        1.615775,
+        1.632939,
+        1.632939,
+        2.41434
+      ],
+      "voices": 1053,
+      "works": 2,
+      "worse_vs_interval": 1
+    },
+    "corelli_semitones": {
+      "improved_vs_interval": 1,
+      "nats": [
+        2.239169,
+        1.880005,
+        1.879413,
+        1.87142,
+        1.87142,
+        2.421607
+      ],
+      "voices": 273,
+      "works": 2,
+      "worse_vs_interval": 1
+    },
+    "frescobaldi": {
+      "improved_vs_interval": 1,
+      "nats": [
+        1.848338,
+        1.498658,
+        1.427264,
+        1.442561,
+        1.442561,
+        1.936993
+      ],
+      "voices": 1989,
+      "works": 1,
+      "worse_vs_interval": 0
+    },
+    "frescobaldi_semitones": {
+      "improved_vs_interval": 1,
+      "nats": [
+        1.837047,
+        1.450095,
+        1.414345,
+        1.445346,
+        1.445346,
+        1.957956
+      ],
+      "voices": 698,
+      "works": 1,
+      "worse_vs_interval": 0
+    },
+    "jrp": {
+      "improved_vs_interval": 52,
+      "nats": [
+        1.935049,
+        1.446877,
+        1.307029,
+        1.261189,
+        1.261189,
+        2.042732
+      ],
+      "voices": 21718,
+      "works": 52,
+      "worse_vs_interval": 0
+    },
+    "jrp_semitones": {
+      "improved_vs_interval": 48,
+      "nats": [
+        1.816181,
+        1.422182,
+        1.287071,
+        1.24767,
+        1.24767,
+        1.967537
+      ],
+      "voices": 4835,
+      "works": 52,
+      "worse_vs_interval": 4
+    },
+    "mi_opportunities": {
+      "binary_brier": [
+        0.21058,
+        0.19684,
+        0.178067,
+        0.176271,
+        0.176271,
+        0.212894
+      ],
+      "improved_vs_interval": 41,
+      "nats": [
+        1.735951,
+        1.663755,
+        1.417449,
+        1.41384,
+        1.41384,
+        1.819535
+      ],
+      "voices": 691,
+      "whole_step_to_octave": 186,
+      "works": 54,
+      "worse_vs_interval": 13
+    },
+    "monteverdi": {
+      "improved_vs_interval": 1,
+      "nats": [
+        2.026655,
+        1.433074,
+        1.395956,
+        1.411351,
+        1.411351,
+        2.229881
+      ],
+      "voices": 1692,
+      "works": 2,
+      "worse_vs_interval": 1
+    },
+    "monteverdi_semitones": {
+      "improved_vs_interval": 1,
+      "nats": [
+        1.975336,
+        1.461685,
+        1.43915,
+        1.46572,
+        1.46572,
+        2.185749
+      ],
+      "voices": 398,
+      "works": 2,
+      "worse_vs_interval": 1
+    },
+    "schutz": {
+      "improved_vs_interval": 2,
+      "nats": [
+        1.924528,
+        1.36704,
+        1.323997,
+        1.346887,
+        1.346887,
+        2.176216
+      ],
+      "voices": 716,
+      "works": 4,
+      "worse_vs_interval": 2
+    },
+    "schutz_semitones": {
+      "improved_vs_interval": 3,
+      "nats": [
+        2.19487,
+        1.659626,
+        1.535689,
+        1.545084,
+        1.545084,
+        2.15307
+      ],
+      "voices": 178,
+      "works": 4,
+      "worse_vs_interval": 1
+    },
+    "seils": {
+      "improved_vs_interval": 1,
+      "nats": [
+        2.126221,
+        1.463587,
+        1.467229,
+        1.469362,
+        1.469362,
+        2.37746
+      ],
+      "voices": 447,
+      "works": 3,
+      "worse_vs_interval": 2
+    },
+    "seils_semitones": {
+      "improved_vs_interval": 1,
+      "nats": [
+        2.054243,
+        1.280258,
+        1.414395,
+        1.4391,
+        1.4391,
+        2.441519
+      ],
+      "voices": 92,
+      "works": 3,
+      "worse_vs_interval": 2
+    },
+    "semitones": {
+      "improved_vs_interval": 55,
+      "nats": [
+        1.869527,
+        1.446347,
+        1.33383,
+        1.304627,
+        1.304627,
+        2.02221
+      ],
+      "voices": 6474,
+      "works": 64,
+      "worse_vs_interval": 9
+    }
+  },
+  "inputs": {
+    "other.jsonl": "28dadb1c1cac7aa916a5877e94b093ec10764d4ddcf7b65de12ef52b396cbf98",
+    "rows.jsonl": "2e2024967621b792461dd723eee51f4960e871197df21fed15d8d8936e43e7fe"
+  },
+  "model_sha256": "042ad5f488ecc1682d9e0af36365f21ae119c1f4d9683a32976be640c6959d17",
+  "order": [
+    "direction",
+    "interval",
+    "rhythm",
+    "register",
+    "selected",
+    "shuffled"
+  ],
+  "selected": "register",
+  "test": {
+    "-1": {
+      "improved_vs_interval": 54,
+      "nats": [
+        1.759672,
+        1.42441,
+        1.244214,
+        1.213019,
+        1.213019,
+        1.932687
+      ],
+      "voices": 2732,
+      "works": 63,
+      "worse_vs_interval": 9
+    },
+    "-2": {
+      "improved_vs_interval": 57,
+      "nats": [
+        1.939006,
+        1.42054,
+        1.24299,
+        1.207883,
+        1.207883,
+        2.002011
+      ],
+      "voices": 6489,
+      "works": 63,
+      "worse_vs_interval": 6
+    },
+    "-5": {
+      "improved_vs_interval": 39,
+      "nats": [
+        1.941199,
+        1.242306,
+        1.19311,
+        1.18085,
+        1.18085,
+        2.216608
+      ],
+      "voices": 1493,
+      "works": 58,
+      "worse_vs_interval": 19
+    },
+    "-7": {
+      "improved_vs_interval": 33,
+      "nats": [
+        1.969222,
+        1.09375,
+        1.061226,
+        1.065103,
+        1.065103,
+        2.17975
+      ],
+      "voices": 1989,
+      "works": 50,
+      "worse_vs_interval": 17
+    },
+    "1": {
+      "improved_vs_interval": 53,
+      "nats": [
+        1.910488,
+        1.411546,
+        1.271964,
+        1.216205,
+        1.216205,
+        2.073593
+      ],
+      "voices": 2337,
+      "works": 62,
+      "worse_vs_interval": 9
+    },
+    "2": {
+      "improved_vs_interval": 53,
+      "nats": [
+        2.027037,
+        1.627909,
+        1.534111,
+        1.492149,
+        1.492149,
+        2.064881
+      ],
+      "voices": 6199,
+      "works": 63,
+      "worse_vs_interval": 10
+    },
+    "5": {
+      "improved_vs_interval": 46,
+      "nats": [
+        2.066548,
+        1.672972,
+        1.574676,
+        1.516042,
+        1.516042,
+        2.413712
+      ],
+      "voices": 1716,
+      "works": 57,
+      "worse_vs_interval": 11
+    },
+    "7": {
+      "improved_vs_interval": 41,
+      "nats": [
+        2.009926,
+        1.485555,
+        1.363091,
+        1.317001,
+        1.317001,
+        2.3206
+      ],
+      "voices": 1214,
+      "works": 51,
+      "worse_vs_interval": 10
+    },
+    "all": {
+      "improved_vs_interval": 58,
+      "nats": [
+        1.938422,
+        1.428079,
+        1.282608,
+        1.250727,
+        1.250727,
+        2.067858
+      ],
+      "voices": 24169,
+      "works": 64,
+      "worse_vs_interval": 6
+    },
+    "corelli": {
+      "improved_vs_interval": 1,
+      "nats": [
+        2.015397,
+        1.517318,
+        1.481213,
+        1.496893,
+        1.496893,
+        2.193971
+      ],
+      "voices": 1096,
+      "works": 2,
+      "worse_vs_interval": 1
+    },
+    "corelli_semitones": {
+      "improved_vs_interval": 1,
+      "nats": [
+        1.853054,
+        1.399114,
+        1.358981,
+        1.356155,
+        1.356155,
+        2.073096
+      ],
+      "voices": 298,
+      "works": 2,
+      "worse_vs_interval": 1
+    },
+    "frescobaldi": {
+      "improved_vs_interval": 1,
+      "nats": [
+        1.703864,
+        1.278329,
+        1.187112,
+        1.17646,
+        1.17646,
+        1.791514
+      ],
+      "voices": 507,
+      "works": 1,
+      "worse_vs_interval": 0
+    },
+    "frescobaldi_semitones": {
+      "improved_vs_interval": 1,
+      "nats": [
+        1.629139,
+        1.254607,
+        1.227777,
+        1.233212,
+        1.233212,
+        1.730146
+      ],
+      "voices": 138,
+      "works": 1,
+      "worse_vs_interval": 0
+    },
+    "jrp": {
+      "improved_vs_interval": 52,
+      "nats": [
+        1.905598,
+        1.413239,
+        1.246327,
+        1.198944,
+        1.198944,
+        2.025262
+      ],
+      "voices": 21015,
+      "works": 52,
+      "worse_vs_interval": 0
+    },
+    "jrp_semitones": {
+      "improved_vs_interval": 49,
+      "nats": [
+        1.783952,
+        1.40201,
+        1.202281,
+        1.143184,
+        1.143184,
+        1.965198
+      ],
+      "voices": 4308,
+      "works": 52,
+      "worse_vs_interval": 3
+    },
+    "mi_opportunities": {
+      "binary_brier": [
+        0.173938,
+        0.171422,
+        0.156709,
+        0.153121,
+        0.153121,
+        0.176757
+      ],
+      "improved_vs_interval": 42,
+      "nats": [
+        1.738607,
+        1.600394,
+        1.433657,
+        1.439431,
+        1.439431,
+        1.883721
+      ],
+      "voices": 614,
+      "whole_step_to_octave": 133,
+      "works": 60,
+      "worse_vs_interval": 18
+    },
+    "monteverdi": {
+      "improved_vs_interval": 2,
+      "nats": [
+        1.831175,
+        1.44712,
+        1.365872,
+        1.372682,
+        1.372682,
+        1.97777
+      ],
+      "voices": 325,
+      "works": 2,
+      "worse_vs_interval": 0
+    },
+    "monteverdi_semitones": {
+      "improved_vs_interval": 2,
+      "nats": [
+        1.706943,
+        1.42024,
+        1.352307,
+        1.355949,
+        1.355949,
+        1.854238
+      ],
+      "voices": 87,
+      "works": 2,
+      "worse_vs_interval": 0
+    },
+    "schutz": {
+      "improved_vs_interval": 2,
+      "nats": [
+        2.413588,
+        1.700935,
+        1.606676,
+        1.684608,
+        1.684608,
+        2.56997
+      ],
+      "voices": 602,
+      "works": 4,
+      "worse_vs_interval": 2
+    },
+    "schutz_semitones": {
+      "improved_vs_interval": 2,
+      "nats": [
+        2.618615,
+        1.795888,
+        1.697991,
+        1.809101,
+        1.809101,
+        2.73035
+      ],
+      "voices": 111,
+      "works": 4,
+      "worse_vs_interval": 2
+    },
+    "seils": {
+      "improved_vs_interval": 0,
+      "nats": [
+        1.972186,
+        1.299215,
+        1.323309,
+        1.349131,
+        1.349131,
+        2.204801
+      ],
+      "voices": 624,
+      "works": 3,
+      "worse_vs_interval": 3
+    },
+    "seils_semitones": {
+      "improved_vs_interval": 1,
+      "nats": [
+        1.950295,
+        1.335764,
+        1.354195,
+        1.37497,
+        1.37497,
+        2.041635
+      ],
+      "voices": 127,
+      "works": 3,
+      "worse_vs_interval": 2
+    },
+    "semitones": {
+      "improved_vs_interval": 56,
+      "nats": [
+        1.84125,
+        1.421698,
+        1.250367,
+        1.21038,
+        1.21038,
+        2.012835
+      ],
+      "voices": 5069,
+      "works": 64,
+      "worse_vs_interval": 8
+    }
+  },
+  "work_counts": {
+    "dev": 64,
+    "test": 64,
+    "train": 247
+  }
+}

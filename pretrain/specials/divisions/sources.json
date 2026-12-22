@@ -1,0 +1,391 @@
+{
+  "scope": "Source readings, not training votes. See SOURCES.md. No inferred performed rhythms.",
+  "sources": {
+    "ortiz": {
+      "title": "Diego Ortiz, Rome 1553, book I, Cadenze in E la, leaf 16r, PDF p. 30",
+      "url": "https://s9.imslp.org/files/imglnks/usimg/8/85/IMSLP58549-PMLP120083-ortiz.pdf#page=30",
+      "sha256": "6f06cae7065c102eb70228675d1f53165a33c6a3f72dae2ef71f7828ea4de5ff",
+      "concordance": "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=159673&itemId=28788#page=71"
+    },
+    "rognoni": {
+      "title": "Francesco Rognoni, Selva de varii passaggi, Milan 1620, I, Avvertimenti 4 and 7",
+      "url": "https://s9.imslp.org/files/imglnks/usimg/1/1d/IMSLP412834-PMLP669263-Rognoni_Selva_Libro_1.pdf#page=3",
+      "sha256": "651e9e62bff20ec0ac86568e643cce0442f663aba45a652f248cf4a96933b74e"
+    },
+    "quantz": {
+      "title": "Johann Joachim Quantz, Versuch, 1780, XV §§30–34, plate XXI, figs. 5–9, PDF p. 371",
+      "url": "https://archive.org/details/johannjoachimqua00quan/page/n370/mode/1up",
+      "sha256": "d59177c84fe0c5666676cbe5267c114259ddd2086612ade78359bd00a995c19a",
+      "earlier_text": "https://de.wikisource.org/wiki/Versuch_einer_Anweisung_die_Fl%C3%B6te_traversiere_zu_spielen/XV._Hauptst%C3%BCck"
+    },
+    "keyboard": {
+      "title": "Viadana (1602) and Agazzari (1607), transcribed in Keyboard Accompaniment in Italy Around 1600, p. 131, nn. 104–105",
+      "url": "https://www.forschung.schola-cantorum-basiliensis.ch/dam/jcr%3A4c34cff1-be77-4a28-a71b-83a3fced72ae/Keyboard%20Accompaniment%20Italy%201600.pdf#page=131"
+    },
+    "corelli": {
+      "title": "Arcangelo Corelli, op. 1. DCML notes and editorial harmonic analysis",
+      "url": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/",
+      "credit": "See ../EXAMPLES.md for edition, annotation and license."
+    }
+  },
+  "patterns": [
+    {
+      "source": "ortiz",
+      "example": "plain",
+      "scope": "One semibreve immediately before the concluding E. Weights in sixteenths of a semibreve.",
+      "notes": [
+        "E5",
+        "D5"
+      ],
+      "weights": [
+        8,
+        8
+      ],
+      "arrival": "E5",
+      "bass": null
+    },
+    {
+      "source": "ortiz",
+      "example": 1,
+      "scope": "One semibreve immediately before the concluding E. Weights in sixteenths of a semibreve.",
+      "notes": [
+        "D5",
+        "E5",
+        "C5",
+        "D5"
+      ],
+      "weights": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "arrival": "E5",
+      "bass": null
+    },
+    {
+      "source": "ortiz",
+      "example": 3,
+      "scope": "One semibreve immediately before the concluding E. Weights in sixteenths of a semibreve.",
+      "notes": [
+        "E5",
+        "D5",
+        "C5",
+        "D5",
+        "E5",
+        "F5",
+        "D5"
+      ],
+      "weights": [
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "arrival": "E5",
+      "bass": null
+    },
+    {
+      "source": "ortiz",
+      "example": 4,
+      "scope": "One semibreve immediately before the concluding E. Weights in sixteenths of a semibreve.",
+      "notes": [
+        "D5",
+        "E5",
+        "D5",
+        "E5",
+        "D5",
+        "C5",
+        "D5"
+      ],
+      "weights": [
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "arrival": "E5",
+      "bass": null
+    },
+    {
+      "source": "ortiz",
+      "example": 6,
+      "scope": "One semibreve immediately before the concluding E. Weights in sixteenths of a semibreve.",
+      "notes": [
+        "D5",
+        "E5",
+        "D5"
+      ],
+      "weights": [
+        4,
+        8,
+        4
+      ],
+      "arrival": "E5",
+      "bass": null
+    },
+    {
+      "source": "ortiz",
+      "example": 7,
+      "scope": "One semibreve immediately before the concluding E. Weights in sixteenths of a semibreve.",
+      "notes": [
+        "D5",
+        "E5",
+        "D5",
+        "E5",
+        "D5",
+        "C5",
+        "D5"
+      ],
+      "weights": [
+        4,
+        6,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "arrival": "E5",
+      "bass": null
+    },
+    {
+      "source": "quantz",
+      "example": 8,
+      "scope": "Written solo outline only. No inferred durations, trill strokes or continuo.",
+      "prepared": "D5",
+      "notes": [
+        "D5",
+        "Eb4",
+        "G4",
+        "Bb4",
+        "D5",
+        "Eb5",
+        "G5",
+        "Bb5",
+        "A5",
+        "G5",
+        "F5",
+        "Eb5",
+        "D5",
+        "C5"
+      ],
+      "grace_indices_zero_based": [
+        8,
+        10,
+        12
+      ],
+      "trill_index_zero_based": 13,
+      "arrival": "D5",
+      "labels_zero_based": {
+        "a": 6,
+        "b": 7,
+        "c": 9
+      }
+    },
+    {
+      "source": "corelli",
+      "example": "op01n08c m. 7",
+      "scope": "Two quarters before q26. Duration unit is one sixteenth note. First G5 continues a tie.",
+      "bass": "Ab3",
+      "arrival_bass": "G3",
+      "parts": [
+        {
+          "staff": 2,
+          "notes": [
+            "G5",
+            "Ab5",
+            "G5",
+            "F5"
+          ],
+          "weights": [
+            2,
+            1,
+            1,
+            4
+          ],
+          "held_in": true,
+          "arrival": "G5"
+        },
+        {
+          "staff": 1,
+          "notes": [
+            "C5",
+            "D5",
+            "C5"
+          ],
+          "weights": [
+            6,
+            1,
+            1
+          ],
+          "held_in": false,
+          "arrival": "B4"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "method": "Distinct upper-staff attack times strictly between q−2 and q, staves 1 and 2 combined. Exclude tied continuations. Selected Corelli movements only.",
+    "rows": [
+      {
+        "movement": "op01n08c",
+        "measure": 3,
+        "q": 10,
+        "label": "i|PAC}{",
+        "upper_attack_q_relative": [
+          -1.5,
+          -1.0,
+          -0.5
+        ],
+        "count": 3,
+        "notes": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/notes/op01n08c.notes.tsv#L21-L31",
+        "analysis": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/harmonies/op01n08c.harmonies.tsv#L13"
+      },
+      {
+        "movement": "op01n08c",
+        "measure": 6,
+        "q": 20,
+        "label": "i|PAC}{",
+        "upper_attack_q_relative": [
+          -1.0
+        ],
+        "count": 1,
+        "notes": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/notes/op01n08c.notes.tsv#L59-L69",
+        "analysis": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/harmonies/op01n08c.harmonies.tsv#L26"
+      },
+      {
+        "movement": "op01n08c",
+        "measure": 7,
+        "q": 26,
+        "label": "V|HC}{",
+        "upper_attack_q_relative": [
+          -1.5,
+          -1.25,
+          -1.0,
+          -0.5,
+          -0.25
+        ],
+        "count": 5,
+        "notes": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/notes/op01n08c.notes.tsv#L84-L96",
+        "analysis": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/harmonies/op01n08c.harmonies.tsv#L32"
+      },
+      {
+        "movement": "op01n08c",
+        "measure": 24,
+        "q": 92,
+        "label": "i|PAC}{",
+        "upper_attack_q_relative": [
+          -1.5,
+          -1.0,
+          -0.25
+        ],
+        "count": 3,
+        "notes": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/notes/op01n08c.notes.tsv#L378-L396",
+        "analysis": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/harmonies/op01n08c.harmonies.tsv#L107"
+      },
+      {
+        "movement": "op01n08c",
+        "measure": 26,
+        "q": 102,
+        "label": "i|PAC",
+        "upper_attack_q_relative": [
+          -1.0
+        ],
+        "count": 1,
+        "notes": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/notes/op01n08c.notes.tsv#L418-L429",
+        "analysis": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/harmonies/op01n08c.harmonies.tsv#L116"
+      },
+      {
+        "movement": "op01n08c",
+        "measure": 27,
+        "q": 106,
+        "label": "i|PAC}",
+        "upper_attack_q_relative": [
+          -1.0
+        ],
+        "count": 1,
+        "notes": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/notes/op01n08c.notes.tsv#L435-L445",
+        "analysis": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/harmonies/op01n08c.harmonies.tsv#L120"
+      },
+      {
+        "movement": "op01n08a",
+        "measure": 4,
+        "q": 12,
+        "label": "V|HC}",
+        "upper_attack_q_relative": [
+          -1.0
+        ],
+        "count": 1,
+        "notes": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/notes/op01n08a.notes.tsv#L40-L47",
+        "analysis": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/harmonies/op01n08a.harmonies.tsv#L14"
+      },
+      {
+        "movement": "op01n08a",
+        "measure": 16,
+        "q": 60,
+        "label": "i|PAC}",
+        "upper_attack_q_relative": [
+          -1.0
+        ],
+        "count": 1,
+        "notes": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/notes/op01n08a.notes.tsv#L190-L197",
+        "analysis": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/harmonies/op01n08a.harmonies.tsv#L57"
+      },
+      {
+        "movement": "op01n02c",
+        "measure": 4,
+        "q": 9,
+        "label": "V|HC}",
+        "upper_attack_q_relative": [
+          -1.5,
+          -1.0,
+          -0.5
+        ],
+        "count": 3,
+        "notes": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/notes/op01n02c.notes.tsv#L22-L31",
+        "analysis": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/harmonies/op01n02c.harmonies.tsv#L6"
+      },
+      {
+        "movement": "op01n02c",
+        "measure": 8,
+        "q": 21,
+        "label": "V|HC}",
+        "upper_attack_q_relative": [],
+        "count": 0,
+        "notes": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/notes/op01n02c.notes.tsv#L52-L59",
+        "analysis": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/harmonies/op01n02c.harmonies.tsv#L12"
+      },
+      {
+        "movement": "op01n02c",
+        "measure": 24,
+        "q": 69,
+        "label": "i|PAC}{",
+        "upper_attack_q_relative": [
+          -0.5
+        ],
+        "count": 1,
+        "notes": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/notes/op01n02c.notes.tsv#L187-L195",
+        "analysis": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/harmonies/op01n02c.harmonies.tsv#L55"
+      },
+      {
+        "movement": "op01n02c",
+        "measure": 29,
+        "q": 84,
+        "label": "i|PAC}",
+        "upper_attack_q_relative": [
+          -0.5
+        ],
+        "count": 1,
+        "notes": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/notes/op01n02c.notes.tsv#L228-L236",
+        "analysis": "https://github.com/DCMLab/corelli/blob/57d37305a31d3ff7e4be298edb1f6d0eb010447d/harmonies/op01n02c.harmonies.tsv#L68"
+      }
+    ]
+  }
+}
