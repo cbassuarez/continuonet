@@ -1,0 +1,252 @@
+{
+  "version": "R008-study",
+  "status": "held",
+  "runtime": "Events",
+  "entry": "reader.chains",
+  "right": "reading",
+  "rh_options": {
+    "continuation": "selected",
+    "patterns": true,
+    "texture": "off",
+    "period": false,
+    "chain23": "selected"
+  },
+  "compatibility_entry": "play.perform",
+  "instruments": [
+    "harpsichord",
+    "organ"
+  ],
+  "reference_hz": 415,
+  "temperament": "quarter-comma meantone",
+  "weights": {
+    "models/actions.json": "1509dd29ccb9decaf223800d6b96803e109471ab1b215a9c9da06dd89ff063f5",
+    "models/beats14.json": "934b0770f113880a588ee015d6cb5a2f369f24b170bda23bf272014eb7002a87",
+    "models/beats15.json": "8ef29d4b3ec3dec180e2a975917d6f82a504cb4f3feb54b6b4544a5dd924816a",
+    "models/breath13.json": "f92978d0d8c087e0d62986cad3f9b8e7868cd62f98a58cbd223992a45d3177c5",
+    "models/cadence11.json": "fe891dd27564d4c45e8c39ec912571f7075d7b7110cf5538599f4d0da20841c8",
+    "models/calibration9.json": "3859216192855432bf981ac8fb97b4e77e3dfd105c08d2cabf9f24e542bf4d14",
+    "models/decoration9.json": "190303938c2bebd63890253b92449f9ab689e866ea007f93b6501c124fb6fb3e",
+    "models/dense.npz": "6a5e0bf123a1b6f2ee409887d8aeb1d10e2949236807e9c2e5a8ade2de1d474b",
+    "models/division12.json": "92f5dc3881cdadd6ed06ff947e07beecefcb49a73c8520b50bad0758256daf74",
+    "models/evidence10.json": "b35e3085310711cd26fefe6bb346168cc31be9d293dd31ce4c873cfa0c7333fd",
+    "models/feather13.json": "7910d4ab539c234b34d46200b2d174954647a4e836b3cfd5aa0ebdb711f31898",
+    "models/figura10.json": "19f17523bf4c37d6f6787b2d471563844dd5185f0a21425e50c82aa4a3d23cfa",
+    "models/flourish11.json": "4a19e284d562f671a3d10b69bbdb84fd9a6796a0cde2545e36e46b26a24ee1d1",
+    "models/full.npz": "66f2bd61a9c5cd928c761f7d9f04ec90905ce59648a80006a251b2fd514b14c5",
+    "models/gait12.json": "5faa20326d2fcf5df846d0e97410ec009f3dc48e4af9bb02cdc418bf28b43d9f",
+    "models/groups15.json": "bc4ceb4bc16684d1ee6e5279e0bcfa5ac6979726529c52915070866d2bc72c22",
+    "models/history.npz": "1e3640d284531c5ee1ae9fe1f4c2f4ea0bfe5dc6e36f448ea07798e6f25a968b",
+    "models/inflect13.json": "2250754eac9adf5cbf196c12d21c294f7ec5c63929dabc15b100ac00df5950de",
+    "models/interaction11.json": "406a1f15fd24a1f5e0b5c0fae2c9a7152bb7b3ed2eddeeb3d33308c917269543",
+    "models/late11.json": "b435562cdb0dc51da68567d9c8af147b9f482211b2b7e101cf56bda02d85c09e",
+    "models/longform.json": "31f321bac583777323561634238631381518afab74b3c8212e8c3bd094a5624a",
+    "models/meter12.json": "b0aacfcbe6e879aab38e816928765a17907ae23ca6f2065fbf4ab729b92d074c",
+    "models/motion.json": "a52ad9d12c31fe2ee2610a0b5a96d7adc70cc1199e03853ec1ba4cb57808d2af",
+    "models/opportunity20.json": "872f68f29cd7d16243a144982072b8e3a78152d1221d8c61d34ddb0e8165671a",
+    "models/ornament11.json": "9fb9594b152597709a9aeaf09f137ce870a5bb1ec3b6cc29dc95a99622528851",
+    "models/player11.json": "880098ee1869c89c13703eac2835c28e09e84645063658a20183fd5d15105b1a",
+    "models/policy12.json": "4a584190c7d2d309ab6cc26e3b9bed5f995aad03e0305f2e81e47e62a23238f4",
+    "models/policy13.json": "98d8c848da1a866e5d65c3ae8c60fadf51833110073f72c5384a6ab05374b3d8",
+    "models/policy14.json": "99e77f514af206639ab3e5fdba500195779136648d1629f7c3a5fe97ce830638",
+    "models/policy15.json": "7c9fd89bc9f8d45156e71860458818b5244e77261eb25b6ec81b65fce0a2f18f",
+    "models/profiles.npz": "cebc25d86017a4b5ec3022f19dac6c52d97437581c090c5ee03bdbcfd1db9949",
+    "models/pulse20.json": "6c2ab67e372479d4b23810995e2e56a0283bf6ba35a696122c3d98e89b884e31",
+    "models/pulse9.json": "820bb17269120e1421fd3d5ac1d794cbecafd8178d08e3b1334adc86ea3df32e",
+    "models/recall.npz": "e13b703d0050eb12f80444453535c705c23095a54c09a431ab017f8a271e521d",
+    "models/reinforced.npz": "e6e556a24e4989632d73913350325c99e038c456634dae2a41345e789ba19f00",
+    "models/rhythm.json": "24cd2979d026d50c89bf35c2c283e996b90318c43de01f2ad001290663e24528",
+    "models/route14.json": "e1d76dab98a5ff2e842424b35410394e7e3df6e3a6b43bf5db868cea8cfe1ef2",
+    "models/scale13.json": "aa48d1dfa77cf11a19f283b86f2c6391612dd3c77636f42ed3892d2a638d4b15",
+    "models/signs20.json": "60821a21d4b34898e72baca7d776fe784dfe56344a696b5cfd3f39b30e193bd8",
+    "models/sixth19.json": "89cef3de7a8426332bed3d04ceb63eb936644e3d93f83d4ee2427621b8756eae",
+    "models/space12.json": "5cc6ee889d3c47e09398dd69d9172d6e86ce0429f00dc710307c027d85f2dc2c",
+    "models/strands.json": "7947abf740ae80503420f758cf7aba8367b019255a4008a501ba5dd80c3e84e6",
+    "models/support10.json": "93ed64cb4534c54a81cfbf2c47294eee333798c1eac093c3956f704cbcac95c0",
+    "models/tempo12.json": "b892561f9f99824bc7d7f8abd489db4e4345c6f98c23050354d08ee3489f221c",
+    "models/touch.json": "54ec0d3e66b829d40779c347a5b9f6bc48e1fe462c5a680398ccbe497d84c9f6",
+    "models/touches.json": "2f2b07f297c821ad515b4fe1c7dd8b73d52c3725101115f63c1cd8d94d1832fd",
+    "models/update9.npz": "a597f436b6f7afed6211c63b7560205fb815088abca97b65babe0a439fda526e",
+    "models/variation.npz": "30e253822da73e0131cf950eb15f90bd0ffd3346b23a72f848f22bc07b4a31bf",
+    "models/weave10.json": "c48faa28d6b71fdb4bc5a14c2dc783577d6029962cabcc28ac0d10e094f5a160",
+    "results/pitch.json": "bb1e8205f280546277d9d27e66283350df81a502545ebcfba02da721401eb3cd",
+    "studies/repeats/tavern/context9.npz": "bf3e0485460a1d453a2fd827812b31530ee38d3ae6b133831e85e1ba3cbb1244",
+    "studies/repeats/tavern/dense.npz": "566e4f33d99dac301bb658d37311b1f9a04d6e5ad44419aafa39be778654a3fb",
+    "models/continuation.json": "97b91513e211103e5b6e558b739659e48d0af3e854e7aa64bacc3bf0d6b8cbe3",
+    "models/texture.json": "95e8768fe65f1c19f530c36c6dbd817cc9e1698518c2f446f23cb199b82048c9",
+    "models/period_lines.json": "526b222aa5f3322f42b3467d336cda694f9fb0ead5a5dfaad65a509966f1111e",
+    "models/chains23.json": "b6edd461a40381923b9f75ac17f2ab6a85cc8fbb99399268dc3fdd343231954f"
+  },
+  "derived_from": {
+    "version": "21.1",
+    "archive": "Continuo-21.1-Reader-Events.zip",
+    "sha256": "a9752ce193414b8a965e0ffd14840688f83760536afdb156738dd354c816e77d",
+    "frozen_weights": 55
+  },
+  "training": {
+    "parent": {
+      "printed_positions": 13439,
+      "performed_windows": 8081,
+      "harpsichord_gestures": 1841
+    },
+    "continuations": 9367,
+    "keyboard_proxy": {
+      "count": 8909,
+      "cue": 7786,
+      "lead": 648
+    },
+    "period": {
+      "parts": 1824,
+      "inner_parts": 1118,
+      "score_files": 712,
+      "groups": 482,
+      "windows": 255184,
+      "inner_windows": 162023,
+      "templates": 927
+    },
+    "supports": {
+      "source": "ACoRD",
+      "players": 7,
+      "locations": 190,
+      "eligible": 4031,
+      "calibration": 1401,
+      "transfer": 1568,
+      "objective": "work and player balanced masked log loss",
+      "weights": "models/chains23.json",
+      "labels": [
+        "three",
+        "two",
+        "omit5"
+      ]
+    }
+  },
+  "inference_checks": {
+    "six figures": {
+      "period_lines": 2,
+      "steps": 6,
+      "notes": 27,
+      "voices": [
+        2,
+        3
+      ],
+      "midi": "c5a1dade76dbd4db53edcf997fdba0b861b27350f425fb0165bc39c2d21f61e4"
+    },
+    "alternating": {
+      "period_lines": 2,
+      "steps": 8,
+      "notes": 32,
+      "voices": [
+        2,
+        3
+      ],
+      "midi": "79b5ee1be5cce573ce1e858ea382f2a99843fce95d9af20bda32c61c5a5f651e"
+    },
+    "sixths": {
+      "period_lines": 0,
+      "steps": 6,
+      "notes": 30,
+      "voices": [
+        2,
+        3
+      ],
+      "midi": "b076aa16dd80690201ea83762a20dad395f0fac8761ffe80c0160499e4b9910e"
+    },
+    "organ ground": {
+      "period_lines": 4,
+      "steps": 26,
+      "notes": 138,
+      "voices": [
+        2,
+        3
+      ],
+      "midi": "9cb23afb3583f4a9904710e324b4ea650c1f611a62e0cd60bcd7612af3f535ba"
+    },
+    "inner": {
+      "period_lines": 2,
+      "steps": 8,
+      "notes": 41,
+      "voices": [
+        2,
+        3
+      ],
+      "midi": "7e23af84258ad80917bdd8e058498781b842f738082348e1c73e5dc56a41b0da"
+    },
+    "rising ninths": {
+      "period_lines": 0,
+      "steps": 9,
+      "notes": 26,
+      "voices": [
+        2,
+        3
+      ],
+      "midi": "f60101d378e86a1d78b64c34d0a89e3c8686c91648326f6b9a0113e02338e0cc"
+    },
+    "sevenths": {
+      "period_lines": 0,
+      "steps": 11,
+      "notes": 36,
+      "voices": [
+        2,
+        3
+      ],
+      "midi": "fa086fa802a9cce5caebb4393204561717471c7d209b1fd540f35f93c38c2771"
+    }
+  },
+  "approaches": {
+    "inspection": "reader.approaches",
+    "option": "guard_approaches",
+    "default": false,
+    "experimental": true
+  },
+  "presets": {
+    "local": {
+      "entry": "reader.local",
+      "options": {
+        "continuation": "selected",
+        "patterns": true,
+        "texture": "off",
+        "period": false
+      }
+    },
+    "integrated": {
+      "entry": "reader.realize",
+      "options": {
+        "continuation": "selected",
+        "texture": "selected",
+        "period": true,
+        "patterns": true
+      }
+    }
+  },
+  "local_tests": {
+    "local_F": "94f58c0ec71593a7ab266dd8b0d40758009d0c7dc49cdb69cde7818b330c8584",
+    "local_Gm": "482cb92eadfe70296aa53a623be8bd8062e47f2ac06a06169a49a5e00cec8a46",
+    "integrated_Gm": "9c1a568f35b71a6c2e9b3bb3bd4c61a790090e36ca05626d3d83ce6f719ee69c",
+    "rank_change_without_guard": "d826061077a6db07979400c7bf566a3de8605b9542442b683b6645c8466a3089",
+    "guarded_major": "a189283402c321b1f68231c431391acc149df1e7b50f82509bce53dbea226ff8"
+  },
+  "previous_release": {
+    "version": "21",
+    "file": "Continuo-21-Reader-Events.zip",
+    "sha256": "6f52771f3886254b6de305a6b6e770a756b94e3db7de9bb6d5112aa54840db6d",
+    "unchanged_weights": 55
+  },
+  "parent": "21.1",
+  "chain_checks": {
+    "controls": {
+      "classes": 3,
+      "explicit": true,
+      "with_interference": true,
+      "dyads": 30
+    },
+    "chain": {
+      "notes": 308,
+      "midi": "af0beadf27bb3bf7eb8b89adaca26abc26724001dd2d5911e3820e57b288e8d0",
+      "frames": 49
+    },
+    "prepared": {
+      "notes": 176,
+      "midi": "5e2a946c4a6b5ea70a45b962cb7fc875d5b7f347aebb4409ee975f4651166dbe",
+      "frames": 26
+    }
+  }
+}

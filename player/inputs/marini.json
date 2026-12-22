@@ -1,0 +1,26 @@
+{
+  "composer": "Biagio Marini",
+  "piece": "Passacalio à 3. & à 4.",
+  "source": "Per ogni sorte d'istromento musicale, Op. XXII, Libro terzo, Venice, Francesco Magni, 1655, Basso Continuo part, printed p. 26, lines 1–4",
+  "url": "https://vmirror.imslp.org/files/imglnks/usimg/4/41/IMSLP418198-PMLP322777-Marini_Op_22_D.pdf#page=26",
+  "method": "Read directly from the printed bass. No transposition or rhythmic reduction.",
+  "fields": ["pitch_midi", "onset_quarters", "duration_quarters"],
+  "notation": "F4 clef, one flat, C for the introduction, 3/2 for the Prima parte. Both the E flat and C sharp in the cycle are bass accidentals.",
+  "introduction": {
+    "events": [[55,0,6],[54,6,2],[55,8,1],[53,9,1],[51,10,1],[50,11,1],[48,12,4],[50,16,4]],
+    "printed_figures": [{"onset_quarters":12,"mark":"♭6"},{"onset_quarters":16,"mark":"♯"}],
+    "following_rest_quarters": 4
+  },
+  "cycle_quarters": 24,
+  "pickup_quarters": 2,
+  "modern_3_2_bar_starts_quarters": [2,8,14,20],
+  "first_statement": {
+    "events": [[55,0,2],[53,2,2],[50,4,4],[51,8,2],[48,10,4],[49,14,2],[50,16,2],[38,18,2],[43,20,4]],
+    "printed_figures": []
+  },
+  "second_statement": {
+    "events": [[55,0,2],[53,2,2],[50,4,4],[51,8,2],[48,10,4],[49,14,2],[50,16,4],[43,20,4]],
+    "printed_figures": []
+  },
+  "context": "Treat the G3 before the first full 3/2 measure as the pickup. The first statement drops from D3 to D2. The next retains D3 over both minims. The printed part groups two modern 3/2 bars at a time here. The repeat dots at line 4 enclose the Prima parte as a section. A one-cell loop is an extraction. The 5–6 figures later in the part belong to different material."
+}

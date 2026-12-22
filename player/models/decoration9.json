@@ -1,0 +1,67 @@
+{
+ "coefficients": [
+  -2.9877294923407245,
+  1.017618377553209,
+  -1.133060233338661,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "center": -3.5061875902266397,
+ "bound": 0.6,
+ "features": [
+  "intercept",
+  "log_estimated_time",
+  "time_over_0.70s",
+  "downbeat",
+  "incoming_step",
+  "incoming_fourth_fifth",
+  "outgoing_step",
+  "bass_repeated",
+  "dominant_bass_motion",
+  "leading_tone_to_next_bass",
+  "arrival_after_dominant",
+  "next_held_bass_resolution",
+  "shared_classes",
+  "sixth",
+  "seventh_or_suspension"
+ ],
+ "duration_scale": 1.0,
+ "context_scale": 1.0,
+ "training": [
+  1,
+  2,
+  3
+ ],
+ "default": "time_only",
+ "experimental_context": {
+  "coefficients": [
+   -3.2197221092732033,
+   0.9249524710356202,
+   -1.1066841716921256,
+   0.2512838796028557,
+   -0.23426826397675335,
+   -0.16691321336868933,
+   0.029005387433996173,
+   0.1002261554988827,
+   0.21929385777625393,
+   0.37972378285284114,
+   -0.024567416113026177,
+   0.028275097059318285,
+   0.16488252461002953,
+   -0.09089409114745577,
+   0.39529438158506225
+  ],
+  "center": -3.5608850365299416,
+  "bound": 0.6
+ }
+}

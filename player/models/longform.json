@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "axes": [
+    "log2_attack_rate",
+    "log2_mean_sounding_keys",
+    "mean_attack_pitch",
+    "chord_fraction"
+  ],
+  "features": [
+    "step_rate",
+    "step_fullness",
+    "step_register",
+    "step_chord_share",
+    "rate_drift",
+    "fullness_drift",
+    "rate_arch",
+    "fullness_arch",
+    "rate_fullness_separation",
+    "step_vs_span",
+    "return_distance"
+  ],
+  "grouping_quarters": {
+    "unison": 0.055,
+    "max_spread": 0.4,
+    "max_gap": 0.22,
+    "min_overlap": 0.09
+  },
+  "scope": "Small written-score proxy, 3 works, 37 sections, 34 transitions. No measured improvised playing.",
+  "changes": "Segmented written notes, merged overlapping unisons, clustered attacks, fitted moments of within-score movement.",
+  "works": {
+    "bwv582": "Mutopia 741, Urs Metzger, public domain. 21 statements before fugue.",
+    "hwv430d": "DCML Handel keyboard, DOI 10.5281/zenodo.14996996, von Bülow edition. Aria and 5 variations.",
+    "couperin3": "DCML Concerts Royaux, DOI 10.5281/zenodo.15027239. Chaconne légère, 10 unequal episodes and refrain sections."
+  },
+  "credits": "DCML data by Johannes Hentschel, Yannis Rammos, Markus Neuwirth and Martin Rohrmeier.",
+  "terms": "CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/ for derived model and measurements.",
+  "sources": {
+    "bwv582.mid": "https://www.mutopiaproject.org/ftp/BachJS/BWV582/bwv582/bwv582.mid",
+    "bwv582.ly": "https://www.mutopiaproject.org/ftp/BachJS/BWV582/bwv582/bwv582.ly",
+    "handel.zip": "https://codeload.github.com/DCMLab/handel_keyboard/zip/d3b42765e0d2457b6abb1bdb3e8dd622db61b084",
+    "couperin.zip": "https://codeload.github.com/DCMLab/couperin_concerts/zip/49efcdd24c39d48bf009d60f8aa3bbc1a1d9713a"
+  },
+  "sha256": {
+    "scores.zip": "c87fcbdd7f721662b2050af9252e18aa7ba1f908a0c407a5f125d0c20536459c",
+    "measure.py": "3ca1665eb2e2df53e8fa63593e8dc7a73625e42a18d721ea11d80ccc8769fe70",
+    "series.json": "5635f37a99a669fcedf2e46e25275564d25b582bf73291b2ca89ade2b7a4f225"
+  },
+  "fit": {
+    "units": [
+      0.38043039727707734,
+      0.4342625366758907,
+      3.9372859975849175,
+      0.2147400943695607
+    ],
+    "mean": [
+      0.6012015338887092,
+      0.5640825256580418,
+      0.7244875411311176,
+      0.7232877366434282,
+      1.4756597175426813,
+      -0.14642878201122558,
+      0.6563703852959204,
+      -0.1665971614400081,
+      0.9791846686388763,
+      0.7454369495116054,
+      0.6502857944424506
+    ],
+    "sd": [
+      0.33251388023736517,
+      0.4883447867674501,
+      0.3562625354263501,
+      0.5186087625844205,
+      1.3461945168247023,
+      0.5040593115160314,
+      0.6281435835988048,
+      0.5642957331129695,
+      0.48308747856299733,
+      0.2513999391236725,
+      0.43401831091150705
+    ],
+    "small": 0.44392283004700434,
+    "large": 1.1036631351252046
+  }
+}
