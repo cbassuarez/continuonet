@@ -16,6 +16,7 @@ cd player
 python check_chains.py
 python check_reader.py
 python check_reentry.py
+python check_answers.py
 ~~~
 
 ~~~python
@@ -40,9 +41,13 @@ Path("sixths.mid").write_bytes(assess10.encode(short))
 
 A colon attaches a figure to the bass, an asterisk sets duration in quarters, and a hyphen connects figures over the same bass. The player also accepts a separate bass string. Use `instrument="organ"` for the organ treatment. The project uses A4 at 415 Hz and quarter-comma meantone. To hear that tuning with a compatible external instrument, load the [Scala scale](player/instrument/meantone415.scl) and [keyboard mapping](player/instrument/meantone415.kbm). Standard MIDI key numbers alone leave tuning to the instrument.
 
-## Optional study
+## Optional studies
 
 [Voice re-entry after two upper keys](pretrain/reentry/README.md) includes a separate inference path, fitted weights, training code, evaluations and tests. Use `reader.reentry` to try it. The reference entry point still plays the earlier readings.
+
+[Key releases](pretrain/releases/README.md) includes extraction and fitting from the original ACoRD archive. The selected predictor failed the held check.
+
+[Complete bars](pretrain/bars/README.md) and [answers in a second voice](pretrain/responses/README.md) share a separate experimental path. Use `reader.answers` for this player. Hearing the last two beats changed real answers, yet the full player lost too many scalar runs in its matched test.
 
 ## What runs here
 

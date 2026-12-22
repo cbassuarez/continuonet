@@ -440,7 +440,8 @@ def select_texture(p,i,u,v,variant):
 class Player(voice20.Player):
     reading21=True
     def __init__(self,*args,continuation='selected',patterns=True,texture='off',period=False,
-                 force21=None,proof21=False,guard_approaches=False,chain23=None,return24=None,intervene24=None,mobile24=False,**kw):
+                 force21=None,proof21=False,guard_approaches=False,chain23=None,return24=None,intervene24=None,mobile24=False,bar26=None,
+                 response27=None,mask27=(),**kw):
         super().__init__(*args,**kw)
         if continuation not in ('selected','off',*co.DIMS):raise ValueError('Unknown continuation')
         if texture not in ('off','selected','written','played'):raise ValueError('Unknown texture')
@@ -454,6 +455,21 @@ class Player(voice20.Player):
             raise ValueError('Use the reference chain player for the optional re-entry policy')
         if intervene24 and not return24:
             raise ValueError('A history intervention needs the re-entry player')
+        if bar26 is not None:
+            import passage26
+            if not chain23 or return24 or bar26 not in passage26.MODES:
+                raise ValueError('Use the chain player alone with a supported bar model')
+            if self.env.cycles>1:
+                if self.env.meter not in (3,4):raise ValueError('Measured returns support three or four quarters')
+                self.env.bar26=bar26
+        self.response27=None
+        self.mask27=frozenset(mask27)
+        if response27 is not None:
+            import joint27
+            if response27 not in joint27.MODES or chain23!='selected' or bar26!='open':
+                raise ValueError('Use reader.answers with a supported response model')
+            if self.env.cycles>1:self.response27=response27
+        if self.mask27 and response27!='selected':raise ValueError('Mask needs the selected model')
         self.mobile24=mobile24
         if mobile24 and not chain23:raise ValueError("Rank recovery requires reader.chains")
         self.return24=return24
@@ -467,6 +483,8 @@ class Player(voice20.Player):
         self.env.tag['reader']=dict(continuation=continuation,texture=texture,period=period,
                                sequences=[asdict(q)for q in self.env.board.spans] if patterns else [])
         if chain23:self.env.tag['reader']['chains']=chain23
+        if getattr(self.env,'bar26',None):self.env.tag['reader']['bar26']=self.env.bar26
+        if self.response27:self.env.tag['reader']['response27']=self.response27
         if mobile24:self.env.tag['reader']['mobile24']=True
         if return24:self.env.tag['reader']['reentry']=return24
         if intervene24:self.env.tag['reader']['intervention24']=intervene24
@@ -746,14 +764,24 @@ class Player(voice20.Player):
         return projected
 
     def arrange(self,i,events,quiet,mode):
+        if getattr(self.env,'bar26',None) and self.kb.memory.spare(i):
+            self.log[-1]['space26']=True
+            return events
+        if (getattr(self.env,'bar26',None) in ('local','unheard','pulse','layered')
+                and any(h=='R' and z=='strand' for _,_,m,h,z,_ in events)):
+            self.log[-1]['one_line26']=True
+            return events
         if self.period21:
             import partlines
             proposal=partlines.realize(self,i,events,quiet)
             if proposal is not None:return proposal
+        if self.response27:
+            import joint27
+            joint27.evidence(self,i,events,quiet)
         return super().arrange(i,events,quiet,mode)
 
     def support(self,i,events,quiet):
-        if self.log[-1].get('period'):return events
+        if self.log[-1].get('period') or self.log[-1].get('one_line26') or self.log[-1].get('space26'):return events
         return super().support(i,events,quiet)
 
     def check_landings(self,i):
@@ -800,10 +828,26 @@ class Player(voice20.Player):
         prob=self.detail21['lead_prob'][j]
         return math.log1p(prob+int(m==self.lead21))
 
+    def decide(self,i,head,base,x):
+        if self.response27 and head==0 and len(base)==2:
+            import joint27
+            base=joint27.gate(self,base,None)
+        return super().decide(i,head,base,x)
+
+    def bias13(self,i,base,cands):
+        z=super().bias13(i,base,cands)
+        if self.response27:
+            import joint27
+            z=joint27.gate(self,z,cands)
+        return z
+
     def mass13(self,i,masses,cands):
         z=super().mass13(i,masses,cands)
         if self.support21:
             for j,q in enumerate(cands):z[j]+=self.emphasis(i,q['rank'])
+        if self.response27:
+            import joint27
+            z=joint27.rank(self,z,cands)
         return z
 
     def decide14(self,i,head,base,features):
@@ -929,4 +973,14 @@ def reentry(text,bass=None,**kwargs):
     '''R009 voice placement over the unchanged R008 chain player.'''
     opts=dict(kwargs.pop('rh_options',None) or {})
     opts.setdefault('return24','selected')
+    return chains(text,bass=bass,rh_options=opts,**kwargs)
+
+
+def answers(text,bass=None,**kwargs):
+    '''Study two responses to a moving line over measured repeats.'''
+    opts=dict(kwargs.pop('rh_options',None) or {})
+    opts.setdefault('bar26','open')
+    opts.setdefault('response27','selected')
+    opts.setdefault('mobile24',True)
+    opts.setdefault('guard_approaches',True)
     return chains(text,bass=bass,rh_options=opts,**kwargs)

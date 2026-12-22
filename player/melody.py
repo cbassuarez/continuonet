@@ -44,6 +44,8 @@ def line_events(s,grip,kb,t,d,free,active,fixed,allowed_low,reserved,future,line
             if on and kb.sec(a-on[-1])<.088:continue
             if kb.sec(d-a)<.088:continue
             on.append(a);src.append(p);gate.append(b)
+        if getattr(kb.memory,'period26',False) and (len(on)!=len(line) or on and on[0]):
+            continue
         if len(on)<2:continue
         if start or home in enter:on[0]=0
         if home in leave and start and not safe:continue

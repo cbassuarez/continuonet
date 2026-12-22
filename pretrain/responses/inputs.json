@@ -1,0 +1,24 @@
+{
+  "stages": {
+    "before-fit": [
+      "data/train.json.gz",
+      "data/dev.json.gz",
+      "data/sonatas.json.gz"
+    ],
+    "before-transfer": [
+      "data/test.json.gz",
+      "fits/all.json.gz",
+      "fits/pick.json",
+      "answer27.json"
+    ]
+  },
+  "sha256": {
+    "data/train.json.gz": "1145f1829e6c57a21acba33cbf3bd2898e115e75eee7a633e5ff10dbb0564731",
+    "data/dev.json.gz": "78e5d44528b14abef22d4f682bb55b879841343c43dd09bc7ef685ea709ab1ef",
+    "data/sonatas.json.gz": "3200d81a5eb596c7ca24a9474f9bced681e4c400a48dc9072f27803c73213228",
+    "data/test.json.gz": "c746bf14c5b83292e8d83de4cd8b79b7c58d33006405fd92c570eae3c6a172c4",
+    "fits/all.json.gz": "92a8b0169b79a14184d28598f23ddc1c354d68f7b157b831a7296256e4461126",
+    "fits/pick.json": "10cdab9e3175e6c0edcbc7f4b18ebca924204b28c964f9ca8b401750db406942",
+    "answer27.json": "e00c08987d752dc29163fcc0133eef0bacaa48bc53b6bba16a5ba3213899bea8"
+  }
+}

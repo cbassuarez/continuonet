@@ -1,0 +1,4799 @@
+{
+ "work": "First supporting pitch change in written polyphony",
+ "changes": "Joined ties, clock alignment, grouped voices, within-bass motion classes and regularized parameter estimates. No performance audio used as a label.",
+ "source_ledger": "See REENTRY-CREDITS.json, corpus/scarlatti_sonatas, movement, and BAR-CREDITS.json. Retain the individual credits and terms in SOURCES.md.",
+ "files": {
+  "MXL/4119786": {
+   "split": "train",
+   "ordered_pairs": 30,
+   "credit": "BAR-CREDITS.json#4119786"
+  },
+  "MXL/4152591": {
+   "split": "train",
+   "ordered_pairs": 61,
+   "credit": "BAR-CREDITS.json#4152591"
+  },
+  "MXL/4809396": {
+   "split": "train",
+   "ordered_pairs": 25,
+   "credit": "BAR-CREDITS.json#4809396"
+  },
+  "MXL/5135981": {
+   "split": "train",
+   "ordered_pairs": 108,
+   "credit": "BAR-CREDITS.json#5135981"
+  },
+  "MXL/5377550": {
+   "split": "train",
+   "ordered_pairs": 82,
+   "credit": "BAR-CREDITS.json#5377550"
+  },
+  "MXL/5540620": {
+   "split": "train",
+   "ordered_pairs": 39,
+   "credit": "BAR-CREDITS.json#5540620"
+  },
+  "MXL/5604350": {
+   "split": "train",
+   "ordered_pairs": 43,
+   "credit": "BAR-CREDITS.json#5604350"
+  },
+  "MXL/5635537": {
+   "split": "train",
+   "ordered_pairs": 8,
+   "credit": "BAR-CREDITS.json#5635537"
+  },
+  "MXL/5702951": {
+   "split": "train",
+   "ordered_pairs": 14,
+   "credit": "BAR-CREDITS.json#5702951"
+  },
+  "MXL/5907783": {
+   "split": "train",
+   "ordered_pairs": 81,
+   "credit": "BAR-CREDITS.json#5907783"
+  },
+  "corelli/notes/op01n01a.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 20,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n01a.notes.tsv"
+  },
+  "corelli/notes/op01n01b.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 60,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n01b.notes.tsv"
+  },
+  "corelli/notes/op01n01c.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 19,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n01c.notes.tsv"
+  },
+  "corelli/notes/op01n01d.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 62,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n01d.notes.tsv"
+  },
+  "corelli/notes/op01n02a.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 25,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n02a.notes.tsv"
+  },
+  "corelli/notes/op01n02b.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 59,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n02b.notes.tsv"
+  },
+  "corelli/notes/op01n02c.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 18,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n02c.notes.tsv"
+  },
+  "corelli/notes/op01n02d.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 50,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n02d.notes.tsv"
+  },
+  "corelli/notes/op01n03a.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 39,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n03a.notes.tsv"
+  },
+  "corelli/notes/op01n03b.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 101,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n03b.notes.tsv"
+  },
+  "corelli/notes/op01n03c.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 10,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n03c.notes.tsv"
+  },
+  "corelli/notes/op01n03d.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 66,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n03d.notes.tsv"
+  },
+  "corelli/notes/op01n04a.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 15,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n04a.notes.tsv"
+  },
+  "corelli/notes/op01n04b.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 16,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n04b.notes.tsv"
+  },
+  "corelli/notes/op01n04c.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 38,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n04c.notes.tsv"
+  },
+  "corelli/notes/op01n04d.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 51,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n04d.notes.tsv"
+  },
+  "corelli/notes/op01n05a.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 39,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n05a.notes.tsv"
+  },
+  "corelli/notes/op01n05b.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 77,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n05b.notes.tsv"
+  },
+  "corelli/notes/op01n05c.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 5,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n05c.notes.tsv"
+  },
+  "corelli/notes/op01n05d.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 57,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n05d.notes.tsv"
+  },
+  "corelli/notes/op01n06a.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 16,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n06a.notes.tsv"
+  },
+  "corelli/notes/op01n06b.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 87,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n06b.notes.tsv"
+  },
+  "corelli/notes/op01n06c.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 53,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n06c.notes.tsv"
+  },
+  "corelli/notes/op01n06d.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 43,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n06d.notes.tsv"
+  },
+  "corelli/notes/op01n07a.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 79,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n07a.notes.tsv"
+  },
+  "corelli/notes/op01n07b.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 14,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n07b.notes.tsv"
+  },
+  "corelli/notes/op01n07c.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 63,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n07c.notes.tsv"
+  },
+  "corelli/notes/op01n08a.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 15,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n08a.notes.tsv"
+  },
+  "corelli/notes/op01n08b.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 28,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n08b.notes.tsv"
+  },
+  "corelli/notes/op01n08c.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 60,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n08c.notes.tsv"
+  },
+  "corelli/notes/op01n08d.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 8,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n08d.notes.tsv"
+  },
+  "corelli/notes/op01n09a.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 18,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n09a.notes.tsv"
+  },
+  "corelli/notes/op01n09b.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 57,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n09b.notes.tsv"
+  },
+  "corelli/notes/op01n09c.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 7,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n09c.notes.tsv"
+  },
+  "corelli/notes/op01n09d.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 15,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n09d.notes.tsv"
+  },
+  "corelli/notes/op01n10a.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 13,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n10a.notes.tsv"
+  },
+  "corelli/notes/op01n10b.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 36,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n10b.notes.tsv"
+  },
+  "corelli/notes/op01n10c.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 40,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n10c.notes.tsv"
+  },
+  "corelli/notes/op01n10d.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 14,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n10d.notes.tsv"
+  },
+  "corelli/notes/op01n10e.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 44,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n10e.notes.tsv"
+  },
+  "corelli/notes/op01n11a.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 33,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n11a.notes.tsv"
+  },
+  "corelli/notes/op01n11b.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 67,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n11b.notes.tsv"
+  },
+  "corelli/notes/op01n11c.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 16,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n11c.notes.tsv"
+  },
+  "corelli/notes/op01n11d.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 11,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n11d.notes.tsv"
+  },
+  "corelli/notes/op01n12a.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 6,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n12a.notes.tsv"
+  },
+  "corelli/notes/op01n12b.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 1,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n12b.notes.tsv"
+  },
+  "corelli/notes/op01n12c.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 15,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n12c.notes.tsv"
+  },
+  "corelli/notes/op01n12d.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 107,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op01n12d.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.01_Toccata_avanti_la_Messa_della_Domenica.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 37,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.01_Toccata_avanti_la_Messa_della_Domenica.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.02_Kyrie_della_domenica.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 20,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.02_Kyrie_della_domenica.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.03_Kyrie,_Tema_A.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 12,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.03_Kyrie,_Tema_A.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.04_Christe,_Tema_B.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 7,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.04_Christe,_Tema_B.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.05_Christe,_Tema_B,_alio_modo.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 12,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.05_Christe,_Tema_B,_alio_modo.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.06_Christe,_Tema_B,_alio_modo_II.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 13,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.06_Christe,_Tema_B,_alio_modo_II.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.08_Kyrie,_Tema_C.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 5,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.08_Kyrie,_Tema_C.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.09_Kyrie,_Tema_D,_alio_modo_I.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 16,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.09_Kyrie,_Tema_D,_alio_modo_I.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.11_Kyrie_ultimo.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 29,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.11_Kyrie_ultimo.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.12_Kyrie,_Tema_D,_alio_modo_III.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 25,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.12_Kyrie,_Tema_D,_alio_modo_III.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.13_Kyrie,_Tema_D,_alio_modo_IV.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 4,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.13_Kyrie,_Tema_D,_alio_modo_IV.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.14_Canzon_dopo_l’Epistola.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 35,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.14_Canzon_dopo_l’Epistola.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.15_Recercar_dopo_il_Credo.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 68,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.15_Recercar_dopo_il_Credo.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.16_Toccata_cromaticha_per_l’elevatione.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 107,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.16_Toccata_cromaticha_per_l’elevatione.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.17_Canzon_post_il_Comune.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 80,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.17_Canzon_post_il_Comune.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.18_Toccata_avanti_la_Messa_delli_Apostoli.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 51,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.18_Toccata_avanti_la_Messa_delli_Apostoli.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.19_Kyrie,_Tema_E_1.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 35,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.19_Kyrie,_Tema_E_1.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.20_Kyrie,_Tema_E_2.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 33,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.20_Kyrie,_Tema_E_2.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.21_Kyrie,_Tema_E_3.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.21_Kyrie,_Tema_E_3.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.22_Christe,_Tema_F_1.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 24,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.22_Christe,_Tema_F_1.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.23_Christe,_Tema_F_2.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 13,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.23_Christe,_Tema_F_2.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.24_Kyrie,_Tema_G_1.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 11,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.24_Kyrie,_Tema_G_1.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.25_Kyrie,_Tema_G_2.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 12,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.25_Kyrie,_Tema_G_2.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.26_Kyrie,_Tema_H.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 19,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.26_Kyrie,_Tema_H.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.27_Canzon_dopo_l'Epistola.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 100,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.27_Canzon_dopo_l'Epistola.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.28_Toccata_avanti_il_Recercar.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 25,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.28_Toccata_avanti_il_Recercar.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.29_Recercar_cromaticho_post_il_Credo.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 84,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.29_Recercar_cromaticho_post_il_Credo.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.30_Alto_recercar.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 125,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.30_Alto_recercar.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.31_Toccata_per_l'Elevatione.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 76,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.31_Toccata_per_l'Elevatione.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.32_Recercar_con_obligo_del_Basso_come_appare.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 106,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.32_Recercar_con_obligo_del_Basso_come_appare.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.33_Canzon_quarti_toni_dopo_il_post_Comune.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 81,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.33_Canzon_quarti_toni_dopo_il_post_Comune.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.46_Bergamasca.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 141,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.46_Bergamasca.notes.tsv"
+  },
+  "jrp/Agr/Agr1001a-Missa_In_myne_zin-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 193,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Agr/Agr1001a-Missa_In_myne_zin-Gloria.krn"
+  },
+  "jrp/Agr/Agr1001b-Missa_In_myne_zin-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 226,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Agr/Agr1001b-Missa_In_myne_zin-Credo.krn"
+  },
+  "jrp/Agr/Agr1001d-Missa_In_myne_zin-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 143,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Agr/Agr1001d-Missa_In_myne_zin-Agnus.krn"
+  },
+  "jrp/Agr/Agr1004b-Missa_Malheur_me_bat-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 137,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Agr/Agr1004b-Missa_Malheur_me_bat-Gloria.krn"
+  },
+  "jrp/Agr/Agr1004c-Missa_Malheur_me_bat-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 196,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Agr/Agr1004c-Missa_Malheur_me_bat-Credo.krn"
+  },
+  "jrp/Agr/Agr1004d-Missa_Malheur_me_bat-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 63,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Agr/Agr1004d-Missa_Malheur_me_bat-Sanctus.krn"
+  },
+  "jrp/Agr/Agr1004e-Missa_Malheur_me_bat-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 103,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Agr/Agr1004e-Missa_Malheur_me_bat-Agnus.krn"
+  },
+  "jrp/Agr/Agr3051-Tout_a_par_moy_I.krn": {
+   "split": "train",
+   "ordered_pairs": 46,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Agr/Agr3051-Tout_a_par_moy_I.krn"
+  },
+  "jrp/Bru/Bru1011c-Missa_Pro_defunctis-Dies_irae-Sequence.krn": {
+   "split": "train",
+   "ordered_pairs": 160,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bru/Bru1011c-Missa_Pro_defunctis-Dies_irae-Sequence.krn"
+  },
+  "jrp/Das/Das1002a-Missa_Preter_rerum_seriem-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 62,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Das/Das1002a-Missa_Preter_rerum_seriem-Kyrie.krn"
+  },
+  "jrp/Das/Das1002b-Missa_Preter_rerum_seriem-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 137,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Das/Das1002b-Missa_Preter_rerum_seriem-Gloria.krn"
+  },
+  "jrp/Das/Das1002d-Missa_Preter_rerum_seriem-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 72,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Das/Das1002d-Missa_Preter_rerum_seriem-Sanctus.krn"
+  },
+  "jrp/Das/Das1002e-Missa_Preter_rerum_seriem-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 55,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Das/Das1002e-Missa_Preter_rerum_seriem-Agnus.krn"
+  },
+  "jrp/Duf/Duf1002a-Missa_Ave_regina_celorum-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 32,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf1002a-Missa_Ave_regina_celorum-Kyrie.krn"
+  },
+  "jrp/Duf/Duf1002d-Missa_Ave_regina_celorum-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 33,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf1002d-Missa_Ave_regina_celorum-Sanctus.krn"
+  },
+  "jrp/Duf/Duf1002e-Missa_Ave_regina_celorum-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 9,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf1002e-Missa_Ave_regina_celorum-Agnus.krn"
+  },
+  "jrp/Duf/Duf1003a-Missa_Ecce_ancilla_domini-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 19,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf1003a-Missa_Ecce_ancilla_domini-Kyrie.krn"
+  },
+  "jrp/Duf/Duf1003c-Missa_Ecce_ancilla_domini-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 11,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf1003c-Missa_Ecce_ancilla_domini-Credo.krn"
+  },
+  "jrp/Duf/Duf1003d-Missa_Ecce_ancilla_domini-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 75,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf1003d-Missa_Ecce_ancilla_domini-Sanctus.krn"
+  },
+  "jrp/Duf/Duf1004b-Missa_Lhomme_arme-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 59,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf1004b-Missa_Lhomme_arme-Gloria.krn"
+  },
+  "jrp/Duf/Duf1004d-Missa_Lhomme_arme-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 50,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf1004d-Missa_Lhomme_arme-Sanctus.krn"
+  },
+  "jrp/Duf/Duf1004e-Missa_Lhomme_arme-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 68,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf1004e-Missa_Lhomme_arme-Agnus.krn"
+  },
+  "jrp/Duf/Duf1005d-Missa_Se_la_face_ay_pale-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 44,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf1005d-Missa_Se_la_face_ay_pale-Sanctus.krn"
+  },
+  "jrp/Duf/Duf1005e-Missa_Se_la_face_ay_pale-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 48,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf1005e-Missa_Se_la_face_ay_pale-Agnus.krn"
+  },
+  "jrp/Duf/Duf2027b-Ave_maris_stella_verse_2__Sumens_illud_ave-hymn.krn": {
+   "split": "train",
+   "ordered_pairs": 12,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf2027b-Ave_maris_stella_verse_2__Sumens_illud_ave-hymn.krn"
+  },
+  "jrp/Duf/Duf3007.2-Craindre_vous_vueil_doulce_dame_de_pris.krn": {
+   "split": "train",
+   "ordered_pairs": 6,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf3007.2-Craindre_vous_vueil_doulce_dame_de_pris.krn"
+  },
+  "jrp/Duf/Duf3014-Resvellies_vous_et_faites_chiere_lye--ballade.krn": {
+   "split": "train",
+   "ordered_pairs": 27,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf3014-Resvellies_vous_et_faites_chiere_lye--ballade.krn"
+  },
+  "jrp/Duf/Duf3016-Adieu_ces_bons_vins_de_Lannoys.krn": {
+   "split": "train",
+   "ordered_pairs": 7,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf3016-Adieu_ces_bons_vins_de_Lannoys.krn"
+  },
+  "jrp/Duf/Duf3017-Adieu_mamour_adieu_ma_joye.krn": {
+   "split": "train",
+   "ordered_pairs": 20,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf3017-Adieu_mamour_adieu_ma_joye.krn"
+  },
+  "jrp/Duf/Duf3018-Adyeu_quitte_le_demeurant.krn": {
+   "split": "train",
+   "ordered_pairs": 20,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf3018-Adyeu_quitte_le_demeurant.krn"
+  },
+  "jrp/Duf/Duf3022-Belle_vueillez_moy_vengier.krn": {
+   "split": "train",
+   "ordered_pairs": 7,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf3022-Belle_vueillez_moy_vengier.krn"
+  },
+  "jrp/Duf/Duf3025-Bon_jour_bon_mois_bon_an_et_bonne_estraine.krn": {
+   "split": "train",
+   "ordered_pairs": 2,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf3025-Bon_jour_bon_mois_bon_an_et_bonne_estraine.krn"
+  },
+  "jrp/Duf/Duf3067-Puisque_vous_estez_campieur.krn": {
+   "split": "train",
+   "ordered_pairs": 6,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf3067-Puisque_vous_estez_campieur.krn"
+  },
+  "jrp/Duf/Duf3069-Resvelons_nous_resvelons_amoureux__Alons_en_bien_tos_au_may.krn": {
+   "split": "train",
+   "ordered_pairs": 4,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf3069-Resvelons_nous_resvelons_amoureux__Alons_en_bien_tos_au_may.krn"
+  },
+  "jrp/Duf/Duf3077-Helas_mon_dueil_a_ce_cop_sui_je_mort.krn": {
+   "split": "train",
+   "ordered_pairs": 11,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Duf/Duf3077-Helas_mon_dueil_a_ce_cop_sui_je_mort.krn"
+  },
+  "jrp/Fry/Fry2002-O_florens_rosa.krn": {
+   "split": "train",
+   "ordered_pairs": 9,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Fry/Fry2002-O_florens_rosa.krn"
+  },
+  "jrp/Fva/Fva1001a-Missa_Ave_Maria-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 36,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Fva/Fva1001a-Missa_Ave_Maria-Kyrie.krn"
+  },
+  "jrp/Fva/Fva1001b-Missa_Ave_Maria-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 62,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Fva/Fva1001b-Missa_Ave_Maria-Gloria.krn"
+  },
+  "jrp/Fva/Fva1001c-Missa_Ave_Maria-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 113,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Fva/Fva1001c-Missa_Ave_Maria-Credo.krn"
+  },
+  "jrp/Fva/Fva1001d-Missa_Ave_Maria-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 48,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Fva/Fva1001d-Missa_Ave_Maria-Sanctus.krn"
+  },
+  "jrp/Fva/Fva1001e-Missa_Ave_Maria-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 33,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Fva/Fva1001e-Missa_Ave_Maria-Agnus.krn"
+  },
+  "jrp/Isa/Isa1039-Credo_II.krn": {
+   "split": "train",
+   "ordered_pairs": 206,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Isa/Isa1039-Credo_II.krn"
+  },
+  "jrp/Isa/Isa1040-Credo_III.krn": {
+   "split": "train",
+   "ordered_pairs": 229,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Isa/Isa1040-Credo_III.krn"
+  },
+  "jrp/Isa/Isa1041-Credo_IV.krn": {
+   "split": "train",
+   "ordered_pairs": 112,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Isa/Isa1041-Credo_IV.krn"
+  },
+  "jrp/Isa/Isa3002-Alla_battaglia.krn": {
+   "split": "train",
+   "ordered_pairs": 149,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Isa/Isa3002-Alla_battaglia.krn"
+  },
+  "jrp/Jap/Jap3001-Amours_amours_amours.krn": {
+   "split": "train",
+   "ordered_pairs": 52,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3001-Amours_amours_amours.krn"
+  },
+  "jrp/Jap/Jap3002-Amours_fait_moult_tant__Il_est_de_bonne_heure_ne__Tant_que_nostre_argent_dura.krn": {
+   "split": "train",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3002-Amours_fait_moult_tant__Il_est_de_bonne_heure_ne__Tant_que_nostre_argent_dura.krn"
+  },
+  "jrp/Jap/Jap3003-Cela_sans_plus_ne_souffi_pas.krn": {
+   "split": "train",
+   "ordered_pairs": 18,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3003-Cela_sans_plus_ne_souffi_pas.krn"
+  },
+  "jrp/Jap/Jap3004-De_tous_biens_plaine.krn": {
+   "split": "train",
+   "ordered_pairs": 67,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3004-De_tous_biens_plaine.krn"
+  },
+  "jrp/Jap/Jap3005-Et_qui_la_dira__Dieu_gard_celle.krn": {
+   "split": "train",
+   "ordered_pairs": 27,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3005-Et_qui_la_dira__Dieu_gard_celle.krn"
+  },
+  "jrp/Jap/Jap3007-Fortuna_dun_gran_tempo.krn": {
+   "split": "train",
+   "ordered_pairs": 62,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3007-Fortuna_dun_gran_tempo.krn"
+  },
+  "jrp/Jap/Jap3008-Hellas_quelle_est_a_mon_gre.krn": {
+   "split": "train",
+   "ordered_pairs": 37,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3008-Hellas_quelle_est_a_mon_gre.krn"
+  },
+  "jrp/Jap/Jap3009-Il_est_de_bonne_heure_ne__Lhomme_arme.krn": {
+   "split": "train",
+   "ordered_pairs": 14,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3009-Il_est_de_bonne_heure_ne__Lhomme_arme.krn"
+  },
+  "jrp/Jap/Jap3010-Jay_bien_nori.krn": {
+   "split": "train",
+   "ordered_pairs": 9,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3010-Jay_bien_nori.krn"
+  },
+  "jrp/Jap/Jap3011-Jay_pris_amours_I.krn": {
+   "split": "train",
+   "ordered_pairs": 77,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3011-Jay_pris_amours_I.krn"
+  },
+  "jrp/Jap/Jap3012-Jay_pris_amours_II.krn": {
+   "split": "train",
+   "ordered_pairs": 55,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3012-Jay_pris_amours_II.krn"
+  },
+  "jrp/Jap/Jap3013-Je_cuide__De_tous_biens_plaine.krn": {
+   "split": "train",
+   "ordered_pairs": 51,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3013-Je_cuide__De_tous_biens_plaine.krn"
+  },
+  "jrp/Jap/Jap3014-Loier_mi_fault.krn": {
+   "split": "train",
+   "ordered_pairs": 12,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3014-Loier_mi_fault.krn"
+  },
+  "jrp/Jap/Jap3015-Nenciozza_mia.krn": {
+   "split": "train",
+   "ordered_pairs": 21,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3015-Nenciozza_mia.krn"
+  },
+  "jrp/Jap/Jap3016-Pour_passer_temps.krn": {
+   "split": "train",
+   "ordered_pairs": 7,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3016-Pour_passer_temps.krn"
+  },
+  "jrp/Jap/Jap3017-Prestes_le_moy.krn": {
+   "split": "train",
+   "ordered_pairs": 80,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3017-Prestes_le_moy.krn"
+  },
+  "jrp/Jap/Jap3018-Si_congie_pris.krn": {
+   "split": "train",
+   "ordered_pairs": 36,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3018-Si_congie_pris.krn"
+  },
+  "jrp/Jap/Jap3019-Tmeiskin.krn": {
+   "split": "train",
+   "ordered_pairs": 9,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3019-Tmeiskin.krn"
+  },
+  "jrp/Jap/Jap3020-Tan_bien_mi_son_pensada.krn": {
+   "split": "train",
+   "ordered_pairs": 38,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3020-Tan_bien_mi_son_pensada.krn"
+  },
+  "jrp/Jap/Jap3021-Trois_filles_estoient.krn": {
+   "split": "train",
+   "ordered_pairs": 1,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3021-Trois_filles_estoient.krn"
+  },
+  "jrp/Jap/Jap3022-Vray_dieu_damours__Sancte_Iohanes_baptista__Ora_pro_nobis.krn": {
+   "split": "train",
+   "ordered_pairs": 12,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jap/Jap3022-Vray_dieu_damours__Sancte_Iohanes_baptista__Ora_pro_nobis.krn"
+  },
+  "jrp/Jos/Jos0301a-Missa_Ave_maris_stella-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 36,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0301a-Missa_Ave_maris_stella-Kyrie.krn"
+  },
+  "jrp/Jos/Jos0301b-Missa_Ave_maris_stella-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 70,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0301b-Missa_Ave_maris_stella-Gloria.krn"
+  },
+  "jrp/Jos/Jos0301c-Missa_Ave_maris_stella-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 117,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0301c-Missa_Ave_maris_stella-Credo.krn"
+  },
+  "jrp/Jos/Jos0301d-Missa_Ave_maris_stella-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 50,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0301d-Missa_Ave_maris_stella-Sanctus.krn"
+  },
+  "jrp/Jos/Jos0301e-Missa_Ave_maris_stella-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 61,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0301e-Missa_Ave_maris_stella-Agnus.krn"
+  },
+  "jrp/Jos/Jos0303a-Missa_De_beata_virgine-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 40,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0303a-Missa_De_beata_virgine-Kyrie.krn"
+  },
+  "jrp/Jos/Jos0303b-Missa_De_beata_virgine-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 175,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0303b-Missa_De_beata_virgine-Gloria.krn"
+  },
+  "jrp/Jos/Jos0303c-Missa_De_beata_virgine-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 254,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0303c-Missa_De_beata_virgine-Credo.krn"
+  },
+  "jrp/Jos/Jos0303d-Missa_De_beata_virgine-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 125,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0303d-Missa_De_beata_virgine-Sanctus.krn"
+  },
+  "jrp/Jos/Jos0303e-Missa_De_beata_virgine-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 87,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0303e-Missa_De_beata_virgine-Agnus.krn"
+  },
+  "jrp/Jos/Jos0403a-Missa_Pange_lingua-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 54,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0403a-Missa_Pange_lingua-Kyrie.krn"
+  },
+  "jrp/Jos/Jos0403b-Missa_Pange_lingua-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 57,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0403b-Missa_Pange_lingua-Gloria.krn"
+  },
+  "jrp/Jos/Jos0403c-Missa_Pange_lingua-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 102,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0403c-Missa_Pange_lingua-Credo.krn"
+  },
+  "jrp/Jos/Jos0403d-Missa_Pange_lingua-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 27,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0403d-Missa_Pange_lingua-Sanctus.krn"
+  },
+  "jrp/Jos/Jos0403e-Missa_Pange_lingua-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 80,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0403e-Missa_Pange_lingua-Agnus.krn"
+  },
+  "jrp/Jos/Jos0501a-Missa_Lami_Baudichon-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 22,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0501a-Missa_Lami_Baudichon-Kyrie.krn"
+  },
+  "jrp/Jos/Jos0501c-Missa_Lami_Baudichon-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 63,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0501c-Missa_Lami_Baudichon-Credo.krn"
+  },
+  "jrp/Jos/Jos0602a-Missa_Lhomme_arme_sexti_toni-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 27,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0602a-Missa_Lhomme_arme_sexti_toni-Kyrie.krn"
+  },
+  "jrp/Jos/Jos0602b-Missa_Lhomme_arme_sexti_toni-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 73,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0602b-Missa_Lhomme_arme_sexti_toni-Gloria.krn"
+  },
+  "jrp/Jos/Jos0602d-Missa_Lhomme_arme_sexti_toni-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 9,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0602d-Missa_Lhomme_arme_sexti_toni-Sanctus.krn"
+  },
+  "jrp/Jos/Jos0602e-Missa_Lhomme_arme_sexti_toni-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 7,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0602e-Missa_Lhomme_arme_sexti_toni-Agnus.krn"
+  },
+  "jrp/Jos/Jos0603a-Missa_Lhomme_arme_super_voces_musicales-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 49,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0603a-Missa_Lhomme_arme_super_voces_musicales-Kyrie.krn"
+  },
+  "jrp/Jos/Jos0603b-Missa_Lhomme_arme_super_voces_musicales-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 119,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0603b-Missa_Lhomme_arme_super_voces_musicales-Gloria.krn"
+  },
+  "jrp/Jos/Jos0603c-Missa_Lhomme_arme_super_voces_musicales-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 139,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0603c-Missa_Lhomme_arme_super_voces_musicales-Credo.krn"
+  },
+  "jrp/Jos/Jos0603e-Missa_Lhomme_arme_super_voces_musicales-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 72,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0603e-Missa_Lhomme_arme_super_voces_musicales-Agnus.krn"
+  },
+  "jrp/Jos/Jos0703a-Missa_Dung_aultre_amer-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 24,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0703a-Missa_Dung_aultre_amer-Kyrie.krn"
+  },
+  "jrp/Jos/Jos0703c.b-Missa_Dung_aultre_amer-Credo--Jena_31.krn": {
+   "split": "train",
+   "ordered_pairs": 41,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0703c.b-Missa_Dung_aultre_amer-Credo--Jena_31.krn"
+  },
+  "jrp/Jos/Jos0703d-Missa_Dung_aultre_amer-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 9,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0703d-Missa_Dung_aultre_amer-Sanctus.krn"
+  },
+  "jrp/Jos/Jos0703e-Missa_Dung_aultre_amer-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 31,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0703e-Missa_Dung_aultre_amer-Agnus.krn"
+  },
+  "jrp/Jos/Jos0801b-Missa_Faisant_regretz-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 36,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0801b-Missa_Faisant_regretz-Gloria.krn"
+  },
+  "jrp/Jos/Jos0801c-Missa_Faisant_regretz-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 141,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0801c-Missa_Faisant_regretz-Credo.krn"
+  },
+  "jrp/Jos/Jos0801d-Missa_Faisant_regretz-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 66,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0801d-Missa_Faisant_regretz-Sanctus.krn"
+  },
+  "jrp/Jos/Jos0801e-Missa_Faisant_regretz-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 52,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0801e-Missa_Faisant_regretz-Agnus.krn"
+  },
+  "jrp/Jos/Jos0802b-Missa_Fortuna_desperata-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 161,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0802b-Missa_Fortuna_desperata-Gloria.krn"
+  },
+  "jrp/Jos/Jos0802d-Missa_Fortuna_desperata-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 98,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0802d-Missa_Fortuna_desperata-Sanctus.krn"
+  },
+  "jrp/Jos/Jos0802e-Missa_Fortuna_desperata-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 29,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0802e-Missa_Fortuna_desperata-Agnus.krn"
+  },
+  "jrp/Jos/Jos0901a-Missa_Malheur_me_bat-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 68,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0901a-Missa_Malheur_me_bat-Kyrie.krn"
+  },
+  "jrp/Jos/Jos0901b-Missa_Malheur_me_bat-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 71,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0901b-Missa_Malheur_me_bat-Gloria.krn"
+  },
+  "jrp/Jos/Jos0901c-Missa_Malheur_me_bat-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 186,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0901c-Missa_Malheur_me_bat-Credo.krn"
+  },
+  "jrp/Jos/Jos0901d-Missa_Malheur_me_bat-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 107,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0901d-Missa_Malheur_me_bat-Sanctus.krn"
+  },
+  "jrp/Jos/Jos0901e-Missa_Malheur_me_bat-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 30,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos0901e-Missa_Malheur_me_bat-Agnus.krn"
+  },
+  "jrp/Jos/Jos1101a-Missa_Hercules_dux_Ferrarie-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 40,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1101a-Missa_Hercules_dux_Ferrarie-Kyrie.krn"
+  },
+  "jrp/Jos/Jos1101b-Missa_Hercules_dux_Ferrarie-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 58,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1101b-Missa_Hercules_dux_Ferrarie-Gloria.krn"
+  },
+  "jrp/Jos/Jos1101c-Missa_Hercules_dux_Ferrarie-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 78,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1101c-Missa_Hercules_dux_Ferrarie-Credo.krn"
+  },
+  "jrp/Jos/Jos1101d-Missa_Hercules_dux_Ferrarie-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 46,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1101d-Missa_Hercules_dux_Ferrarie-Sanctus.krn"
+  },
+  "jrp/Jos/Jos1101e-Missa_Hercules_dux_Ferrarie-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 33,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1101e-Missa_Hercules_dux_Ferrarie-Agnus.krn"
+  },
+  "jrp/Jos/Jos1102a-Missa_La_sol_fa_re_mi-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 45,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1102a-Missa_La_sol_fa_re_mi-Kyrie.krn"
+  },
+  "jrp/Jos/Jos1102b-Missa_La_sol_fa_re_mi-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 85,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1102b-Missa_La_sol_fa_re_mi-Gloria.krn"
+  },
+  "jrp/Jos/Jos1102d-Missa_La_sol_fa_re_mi-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 113,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1102d-Missa_La_sol_fa_re_mi-Sanctus.krn"
+  },
+  "jrp/Jos/Jos1102e-Missa_La_sol_fa_re_mi-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 51,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1102e-Missa_La_sol_fa_re_mi-Agnus.krn"
+  },
+  "jrp/Jos/Jos1202a-Missa_Sine_nomine-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 40,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1202a-Missa_Sine_nomine-Kyrie.krn"
+  },
+  "jrp/Jos/Jos1202b-Missa_Sine_nomine-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 87,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1202b-Missa_Sine_nomine-Gloria.krn"
+  },
+  "jrp/Jos/Jos1202c-Missa_Sine_nomine-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 149,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1202c-Missa_Sine_nomine-Credo.krn"
+  },
+  "jrp/Jos/Jos1202d-Missa_Sine_nomine-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 30,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1202d-Missa_Sine_nomine-Sanctus.krn"
+  },
+  "jrp/Jos/Jos1202e-Missa_Sine_nomine-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 103,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1202e-Missa_Sine_nomine-Agnus.krn"
+  },
+  "jrp/Jos/Jos1304-Credo_Quarti_toni.krn": {
+   "split": "train",
+   "ordered_pairs": 88,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1304-Credo_Quarti_toni.krn"
+  },
+  "jrp/Jos/Jos1306-Credo_Vilayge_II.krn": {
+   "split": "train",
+   "ordered_pairs": 106,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1306-Credo_Vilayge_II.krn"
+  },
+  "jrp/Jos/Jos1309-Sanctus_De_passione.krn": {
+   "split": "train",
+   "ordered_pairs": 45,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1309-Sanctus_De_passione.krn"
+  },
+  "jrp/Jos/Jos1406-Ecce_tu_pulchra_es.krn": {
+   "split": "train",
+   "ordered_pairs": 38,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1406-Ecce_tu_pulchra_es.krn"
+  },
+  "jrp/Jos/Jos1513-De_profundis_clamavi.krn": {
+   "split": "train",
+   "ordered_pairs": 35,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1513-De_profundis_clamavi.krn"
+  },
+  "jrp/Jos/Jos1606-Domine_ne_in_furore.krn": {
+   "split": "train",
+   "ordered_pairs": 121,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1606-Domine_ne_in_furore.krn"
+  },
+  "jrp/Jos/Jos1610-Domine_non_secundum_peccata.krn": {
+   "split": "train",
+   "ordered_pairs": 70,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1610-Domine_non_secundum_peccata.krn"
+  },
+  "jrp/Jos/Jos1704-In_exitu_Israel_de_Egypto.krn": {
+   "split": "train",
+   "ordered_pairs": 116,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1704-In_exitu_Israel_de_Egypto.krn"
+  },
+  "jrp/Jos/Jos1714-Memor_esto_verbi_tui.krn": {
+   "split": "train",
+   "ordered_pairs": 51,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1714-Memor_esto_verbi_tui.krn"
+  },
+  "jrp/Jos/Jos1803-Miserere_mei_deus.krn": {
+   "split": "train",
+   "ordered_pairs": 117,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1803-Miserere_mei_deus.krn"
+  },
+  "jrp/Jos/Jos1807-Qui_habitat_in_adjutorio_altissimi.krn": {
+   "split": "train",
+   "ordered_pairs": 151,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1807-Qui_habitat_in_adjutorio_altissimi.krn"
+  },
+  "jrp/Jos/Jos1903-Factum_est_autem.krn": {
+   "split": "train",
+   "ordered_pairs": 225,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1903-Factum_est_autem.krn"
+  },
+  "jrp/Jos/Jos1904-Homo_quidam_fecit_cenam.krn": {
+   "split": "train",
+   "ordered_pairs": 47,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1904-Homo_quidam_fecit_cenam.krn"
+  },
+  "jrp/Jos/Jos1908-In_principio_erat_verbum.krn": {
+   "split": "train",
+   "ordered_pairs": 73,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1908-In_principio_erat_verbum.krn"
+  },
+  "jrp/Jos/Jos1913-Liber_generationis.krn": {
+   "split": "train",
+   "ordered_pairs": 178,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos1913-Liber_generationis.krn"
+  },
+  "jrp/Jos/Jos2001-Magnificat_Tertii_toni.krn": {
+   "split": "train",
+   "ordered_pairs": 109,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2001-Magnificat_Tertii_toni.krn"
+  },
+  "jrp/Jos/Jos2009-Pater_noster.krn": {
+   "split": "train",
+   "ordered_pairs": 73,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2009-Pater_noster.krn"
+  },
+  "jrp/Jos/Jos2102-Ave_verum_corpus.krn": {
+   "split": "train",
+   "ordered_pairs": 28,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2102-Ave_verum_corpus.krn"
+  },
+  "jrp/Jos/Jos2107-O_admirabile_commercium.krn": {
+   "split": "train",
+   "ordered_pairs": 128,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2107-O_admirabile_commercium.krn"
+  },
+  "jrp/Jos/Jos2203-Qui_velatus.krn": {
+   "split": "train",
+   "ordered_pairs": 70,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2203-Qui_velatus.krn"
+  },
+  "jrp/Jos/Jos2205-Tu_solus_qui_facis_mirabilia.krn": {
+   "split": "train",
+   "ordered_pairs": 1,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2205-Tu_solus_qui_facis_mirabilia.krn"
+  },
+  "jrp/Jos/Jos2206-Victimae_paschali_laudes__Dung_aultre_amer.krn": {
+   "split": "train",
+   "ordered_pairs": 32,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2206-Victimae_paschali_laudes__Dung_aultre_amer.krn"
+  },
+  "jrp/Jos/Jos2306-Ave_Maria_..._virgo_serena.krn": {
+   "split": "train",
+   "ordered_pairs": 69,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2306-Ave_Maria_..._virgo_serena.krn"
+  },
+  "jrp/Jos/Jos2309-Ave_maris_stella_verse_4__Monstra_te_esse_matrem.krn": {
+   "split": "train",
+   "ordered_pairs": 14,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2309-Ave_maris_stella_verse_4__Monstra_te_esse_matrem.krn"
+  },
+  "jrp/Jos/Jos2313-Benedicta_es_celorum.krn": {
+   "split": "train",
+   "ordered_pairs": 89,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2313-Benedicta_es_celorum.krn"
+  },
+  "jrp/Jos/Jos2402-Gaude_virgo.krn": {
+   "split": "train",
+   "ordered_pairs": 75,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2402-Gaude_virgo.krn"
+  },
+  "jrp/Jos/Jos2403-Illibata_dei_virgo.krn": {
+   "split": "train",
+   "ordered_pairs": 40,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2403-Illibata_dei_virgo.krn"
+  },
+  "jrp/Jos/Jos2404-Inviolata_integra_et_casta_es.krn": {
+   "split": "train",
+   "ordered_pairs": 123,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2404-Inviolata_integra_et_casta_es.krn"
+  },
+  "jrp/Jos/Jos2409-O_virgo_prudentissima.krn": {
+   "split": "train",
+   "ordered_pairs": 78,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2409-O_virgo_prudentissima.krn"
+  },
+  "jrp/Jos/Jos2411-Preter_rerum_seriem.krn": {
+   "split": "train",
+   "ordered_pairs": 41,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2411-Preter_rerum_seriem.krn"
+  },
+  "jrp/Jos/Jos2504-Salve_regina.krn": {
+   "split": "train",
+   "ordered_pairs": 194,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2504-Salve_regina.krn"
+  },
+  "jrp/Jos/Jos2505-Salve_regina.krn": {
+   "split": "train",
+   "ordered_pairs": 92,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2505-Salve_regina.krn"
+  },
+  "jrp/Jos/Jos2509-Stabat_mater__Comme_femme.krn": {
+   "split": "train",
+   "ordered_pairs": 83,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2509-Stabat_mater__Comme_femme.krn"
+  },
+  "jrp/Jos/Jos2510-Ut_Phebi_radiis__Ut_re_mi_fa_sol_la.krn": {
+   "split": "train",
+   "ordered_pairs": 2,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2510-Ut_Phebi_radiis__Ut_re_mi_fa_sol_la.krn"
+  },
+  "jrp/Jos/Jos2514-Vultum_tuum_deprecabuntur.krn": {
+   "split": "train",
+   "ordered_pairs": 89,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2514-Vultum_tuum_deprecabuntur.krn"
+  },
+  "jrp/Jos/Jos2607-Honor_decus_imperium.krn": {
+   "split": "train",
+   "ordered_pairs": 42,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2607-Honor_decus_imperium.krn"
+  },
+  "jrp/Jos/Jos2701-A_la_mort__Monstra_te_esse_matrem.krn": {
+   "split": "train",
+   "ordered_pairs": 4,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2701-A_la_mort__Monstra_te_esse_matrem.krn"
+  },
+  "jrp/Jos/Jos2703-Cela_sans_plus.krn": {
+   "split": "train",
+   "ordered_pairs": 9,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2703-Cela_sans_plus.krn"
+  },
+  "jrp/Jos/Jos2705-Ce_povre_mendiant__Pauper_sum_ego.krn": {
+   "split": "train",
+   "ordered_pairs": 7,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2705-Ce_povre_mendiant__Pauper_sum_ego.krn"
+  },
+  "jrp/Jos/Jos2706-De_tous_biens_plaine.krn": {
+   "split": "train",
+   "ordered_pairs": 9,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2706-De_tous_biens_plaine.krn"
+  },
+  "jrp/Jos/Jos2707-En_lombre_dung_buissonnet.krn": {
+   "split": "train",
+   "ordered_pairs": 27,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2707-En_lombre_dung_buissonnet.krn"
+  },
+  "jrp/Jos/Jos2708-Entree_suis_en_grant_pensee.krn": {
+   "split": "train",
+   "ordered_pairs": 28,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2708-Entree_suis_en_grant_pensee.krn"
+  },
+  "jrp/Jos/Jos2712-Fortuna_dun_gran_tempo.krn": {
+   "split": "train",
+   "ordered_pairs": 14,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2712-Fortuna_dun_gran_tempo.krn"
+  },
+  "jrp/Jos/Jos2715-Ile_fantazies_de_Joskin.krn": {
+   "split": "train",
+   "ordered_pairs": 17,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2715-Ile_fantazies_de_Joskin.krn"
+  },
+  "jrp/Jos/Jos2719-Je_nose_plus.krn": {
+   "split": "train",
+   "ordered_pairs": 5,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2719-Je_nose_plus.krn"
+  },
+  "jrp/Jos/Jos2721-La_Bernardina.krn": {
+   "split": "train",
+   "ordered_pairs": 16,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2721-La_Bernardina.krn"
+  },
+  "jrp/Jos/Jos2722-La_plus_des_plus.krn": {
+   "split": "train",
+   "ordered_pairs": 30,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2722-La_plus_des_plus.krn"
+  },
+  "jrp/Jos/Jos2734-Si_jay_perdu_mon_amy.krn": {
+   "split": "train",
+   "ordered_pairs": 17,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2734-Si_jay_perdu_mon_amy.krn"
+  },
+  "jrp/Jos/Jos2801-A_lheure.krn": {
+   "split": "train",
+   "ordered_pairs": 21,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2801-A_lheure.krn"
+  },
+  "jrp/Jos/Jos2803-Adieu_mes_amours.krn": {
+   "split": "train",
+   "ordered_pairs": 58,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2803-Adieu_mes_amours.krn"
+  },
+  "jrp/Jos/Jos2804-Baisiez_moy.krn": {
+   "split": "train",
+   "ordered_pairs": 6,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2804-Baisiez_moy.krn"
+  },
+  "jrp/Jos/Jos2806-Bergerette_savoysienne.krn": {
+   "split": "train",
+   "ordered_pairs": 32,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2806-Bergerette_savoysienne.krn"
+  },
+  "jrp/Jos/Jos2807-Comment_peult_avoir_joye.krn": {
+   "split": "train",
+   "ordered_pairs": 60,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2807-Comment_peult_avoir_joye.krn"
+  },
+  "jrp/Jos/Jos2809-De_tous_biens_plaine.krn": {
+   "split": "train",
+   "ordered_pairs": 4,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2809-De_tous_biens_plaine.krn"
+  },
+  "jrp/Jos/Jos2814-Entre_je_suis.krn": {
+   "split": "train",
+   "ordered_pairs": 29,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2814-Entre_je_suis.krn"
+  },
+  "jrp/Jos/Jos2820-Je_sey_bien_dire.krn": {
+   "split": "train",
+   "ordered_pairs": 20,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2820-Je_sey_bien_dire.krn"
+  },
+  "jrp/Jos/Jos2822-Le_villain.krn": {
+   "split": "train",
+   "ordered_pairs": 42,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2822-Le_villain.krn"
+  },
+  "jrp/Jos/Jos2828-Plus_nulz_regrets.krn": {
+   "split": "train",
+   "ordered_pairs": 53,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2828-Plus_nulz_regrets.krn"
+  },
+  "jrp/Jos/Jos2829-Qui_belles_amours.krn": {
+   "split": "train",
+   "ordered_pairs": 26,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2829-Qui_belles_amours.krn"
+  },
+  "jrp/Jos/Jos2830-Scaramella.krn": {
+   "split": "train",
+   "ordered_pairs": 4,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2830-Scaramella.krn"
+  },
+  "jrp/Jos/Jos2835-Une_musque_de_Biscaye.krn": {
+   "split": "train",
+   "ordered_pairs": 48,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2835-Une_musque_de_Biscaye.krn"
+  },
+  "jrp/Jos/Jos2836-Vive_le_roy.krn": {
+   "split": "train",
+   "ordered_pairs": 1,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2836-Vive_le_roy.krn"
+  },
+  "jrp/Jos/Jos2902-Cueur_langoreulx.krn": {
+   "split": "train",
+   "ordered_pairs": 49,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2902-Cueur_langoreulx.krn"
+  },
+  "jrp/Jos/Jos2905-Du_mien_amant.krn": {
+   "split": "train",
+   "ordered_pairs": 26,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2905-Du_mien_amant.krn"
+  },
+  "jrp/Jos/Jos2907-Faulte_dargent.krn": {
+   "split": "train",
+   "ordered_pairs": 84,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2907-Faulte_dargent.krn"
+  },
+  "jrp/Jos/Jos2908-Incessament_livre.krn": {
+   "split": "train",
+   "ordered_pairs": 32,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2908-Incessament_livre.krn"
+  },
+  "jrp/Jos/Jos2918-Nymphes_des_bois__Requiem.krn": {
+   "split": "train",
+   "ordered_pairs": 13,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2918-Nymphes_des_bois__Requiem.krn"
+  },
+  "jrp/Jos/Jos2919-Parfons_regretz.krn": {
+   "split": "train",
+   "ordered_pairs": 21,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2919-Parfons_regretz.krn"
+  },
+  "jrp/Jos/Jos2920-Pleine_de_dueil.krn": {
+   "split": "train",
+   "ordered_pairs": 11,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2920-Pleine_de_dueil.krn"
+  },
+  "jrp/Jos/Jos2921-Plusieurs_regretz.krn": {
+   "split": "train",
+   "ordered_pairs": 72,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos2921-Plusieurs_regretz.krn"
+  },
+  "jrp/Jos/Jos3006-Nimphes_nappes__Circumdederunt_me.krn": {
+   "split": "train",
+   "ordered_pairs": 25,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos3006-Nimphes_nappes__Circumdederunt_me.krn"
+  },
+  "jrp/Jos/Jos3007-Petite_camusette.krn": {
+   "split": "train",
+   "ordered_pairs": 22,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos3007-Petite_camusette.krn"
+  },
+  "jrp/Jos/Jos3010-Se_congie_prens.krn": {
+   "split": "train",
+   "ordered_pairs": 93,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos3010-Se_congie_prens.krn"
+  },
+  "jrp/Jos/Jos3013-Vous_larez.krn": {
+   "split": "train",
+   "ordered_pairs": 36,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Jos/Jos3013-Vous_larez.krn"
+  },
+  "jrp/Mar/Mar1001a-Missa_Cela_sans_plus-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 39,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1001a-Missa_Cela_sans_plus-Kyrie.krn"
+  },
+  "jrp/Mar/Mar1001b-Missa_Cela_sans_plus-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 104,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1001b-Missa_Cela_sans_plus-Gloria.krn"
+  },
+  "jrp/Mar/Mar1001c-Missa_Cela_sans_plus-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 176,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1001c-Missa_Cela_sans_plus-Credo.krn"
+  },
+  "jrp/Mar/Mar1001d-Missa_Cela_sans_plus-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 84,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1001d-Missa_Cela_sans_plus-Sanctus.krn"
+  },
+  "jrp/Mar/Mar1001e-Missa_Cela_sans_plus-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 74,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1001e-Missa_Cela_sans_plus-Agnus.krn"
+  },
+  "jrp/Mar/Mar1002a-Missa_Coda_di_pavon-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 59,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1002a-Missa_Coda_di_pavon-Kyrie.krn"
+  },
+  "jrp/Mar/Mar1002b-Missa_Coda_di_pavon-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 59,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1002b-Missa_Coda_di_pavon-Gloria.krn"
+  },
+  "jrp/Mar/Mar1002c-Missa_Coda_di_pavon-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 85,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1002c-Missa_Coda_di_pavon-Credo.krn"
+  },
+  "jrp/Mar/Mar1002d-Missa_Coda_di_pavon-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 35,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1002d-Missa_Coda_di_pavon-Sanctus.krn"
+  },
+  "jrp/Mar/Mar1002e-Missa_Coda_di_pavon-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 73,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1002e-Missa_Coda_di_pavon-Agnus.krn"
+  },
+  "jrp/Mar/Mar1003a-Missa_Cucu-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 19,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1003a-Missa_Cucu-Kyrie.krn"
+  },
+  "jrp/Mar/Mar1003b-Missa_Cucu-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 66,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1003b-Missa_Cucu-Gloria.krn"
+  },
+  "jrp/Mar/Mar1003e-Missa_Cucu-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 75,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1003e-Missa_Cucu-Agnus.krn"
+  },
+  "jrp/Mar/Mar1004a-Missa_Dio_te_salvi_Gotterello-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 73,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1004a-Missa_Dio_te_salvi_Gotterello-Kyrie.krn"
+  },
+  "jrp/Mar/Mar1004b-Missa_Dio_te_salvi_Gotterello-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 99,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1004b-Missa_Dio_te_salvi_Gotterello-Gloria.krn"
+  },
+  "jrp/Mar/Mar1004c-Missa_Dio_te_salvi_Gotterello-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 107,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1004c-Missa_Dio_te_salvi_Gotterello-Credo.krn"
+  },
+  "jrp/Mar/Mar1004d-Missa_Dio_te_salvi_Gotterello-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 39,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1004d-Missa_Dio_te_salvi_Gotterello-Sanctus.krn"
+  },
+  "jrp/Mar/Mar1004e-Missa_Dio_te_salvi_Gotterello-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 41,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1004e-Missa_Dio_te_salvi_Gotterello-Agnus.krn"
+  },
+  "jrp/Mar/Mar1006a-Missa_Ferialis-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 19,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1006a-Missa_Ferialis-Kyrie.krn"
+  },
+  "jrp/Mar/Mar1006b-Missa_Ferialis-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 100,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1006b-Missa_Ferialis-Sanctus.krn"
+  },
+  "jrp/Mar/Mar1006c-Missa_Ferialis-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 82,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1006c-Missa_Ferialis-Agnus.krn"
+  },
+  "jrp/Mar/Mar1007a-Missa_In_feuers_hitz-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 1,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1007a-Missa_In_feuers_hitz-Kyrie.krn"
+  },
+  "jrp/Mar/Mar1007b-Missa_In_feuers_hitz-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 12,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1007b-Missa_In_feuers_hitz-Gloria.krn"
+  },
+  "jrp/Mar/Mar1007c-Missa_In_feuers_hitz-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 10,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1007c-Missa_In_feuers_hitz-Credo.krn"
+  },
+  "jrp/Mar/Mar1007d-Missa_In_feuers_hitz-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 7,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1007d-Missa_In_feuers_hitz-Sanctus.krn"
+  },
+  "jrp/Mar/Mar1007e-Missa_In_feuers_hitz-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 10,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1007e-Missa_In_feuers_hitz-Agnus.krn"
+  },
+  "jrp/Mar/Mar1009c-Missa_La_Martinella-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 181,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1009c-Missa_La_Martinella-Credo.krn"
+  },
+  "jrp/Mar/Mar1009d-Missa_La_Martinella-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 164,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1009d-Missa_La_Martinella-Sanctus.krn"
+  },
+  "jrp/Mar/Mar1010a-Missa_Ma_bouche_rit-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 82,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1010a-Missa_Ma_bouche_rit-Kyrie.krn"
+  },
+  "jrp/Mar/Mar1010b-Missa_Ma_bouche_rit-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 72,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1010b-Missa_Ma_bouche_rit-Gloria.krn"
+  },
+  "jrp/Mar/Mar1010c-Missa_Ma_bouche_rit-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 74,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1010c-Missa_Ma_bouche_rit-Credo.krn"
+  },
+  "jrp/Mar/Mar1010d-Missa_Ma_bouche_rit-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 87,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1010d-Missa_Ma_bouche_rit-Sanctus.krn"
+  },
+  "jrp/Mar/Mar1010e-Missa_Ma_bouche_rit-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 45,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar1010e-Missa_Ma_bouche_rit-Agnus.krn"
+  },
+  "jrp/Mar/Mar2003-Audi_benigne_conditor.krn": {
+   "split": "train",
+   "ordered_pairs": 35,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2003-Audi_benigne_conditor.krn"
+  },
+  "jrp/Mar/Mar2004-Aures_ad_nostras.krn": {
+   "split": "train",
+   "ordered_pairs": 31,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2004-Aures_ad_nostras.krn"
+  },
+  "jrp/Mar/Mar2005-Ave_decus_virginale.krn": {
+   "split": "train",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2005-Ave_decus_virginale.krn"
+  },
+  "jrp/Mar/Mar2006-Ave_maris_stella.krn": {
+   "split": "train",
+   "ordered_pairs": 36,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2006-Ave_maris_stella.krn"
+  },
+  "jrp/Mar/Mar2009-Benedictus_dominus_deus_Israel.krn": {
+   "split": "train",
+   "ordered_pairs": 24,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2009-Benedictus_dominus_deus_Israel.krn"
+  },
+  "jrp/Mar/Mar2012-Confitebimur_tibi_deus.krn": {
+   "split": "train",
+   "ordered_pairs": 18,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2012-Confitebimur_tibi_deus.krn"
+  },
+  "jrp/Mar/Mar2016-Conserva_me_domine.krn": {
+   "split": "train",
+   "ordered_pairs": 28,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2016-Conserva_me_domine.krn"
+  },
+  "jrp/Mar/Mar2018-Cum_invocarem.krn": {
+   "split": "train",
+   "ordered_pairs": 20,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2018-Cum_invocarem.krn"
+  },
+  "jrp/Mar/Mar2019-Da_pacem_domine.krn": {
+   "split": "train",
+   "ordered_pairs": 33,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2019-Da_pacem_domine.krn"
+  },
+  "jrp/Mar/Mar2021-Deus_in_adjutorium.krn": {
+   "split": "train",
+   "ordered_pairs": 19,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2021-Deus_in_adjutorium.krn"
+  },
+  "jrp/Mar/Mar2022-Deus_in_nomine_tuo.krn": {
+   "split": "train",
+   "ordered_pairs": 12,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2022-Deus_in_nomine_tuo.krn"
+  },
+  "jrp/Mar/Mar2023-Deus_tuorum_militum_I.krn": {
+   "split": "train",
+   "ordered_pairs": 29,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2023-Deus_tuorum_militum_I.krn"
+  },
+  "jrp/Mar/Mar2034-Domine_exaudi_orationem_meam.krn": {
+   "split": "train",
+   "ordered_pairs": 28,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2034-Domine_exaudi_orationem_meam.krn"
+  },
+  "jrp/Mar/Mar2036-Domine_non_secundum.krn": {
+   "split": "train",
+   "ordered_pairs": 69,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2036-Domine_non_secundum.krn"
+  },
+  "jrp/Mar/Mar2038-Domine_quis_habitabit.krn": {
+   "split": "train",
+   "ordered_pairs": 16,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2038-Domine_quis_habitabit.krn"
+  },
+  "jrp/Mar/Mar2040-Domini_est_terra.krn": {
+   "split": "train",
+   "ordered_pairs": 18,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2040-Domini_est_terra.krn"
+  },
+  "jrp/Mar/Mar2047-Exaltabo_te_domine.krn": {
+   "split": "train",
+   "ordered_pairs": 30,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2047-Exaltabo_te_domine.krn"
+  },
+  "jrp/Mar/Mar2049-Exultet_celum_laudibus.krn": {
+   "split": "train",
+   "ordered_pairs": 48,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2049-Exultet_celum_laudibus.krn"
+  },
+  "jrp/Mar/Mar2054-Iste_confessor.krn": {
+   "split": "train",
+   "ordered_pairs": 27,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2054-Iste_confessor.krn"
+  },
+  "jrp/Mar/Mar2055-Jesu_corona_virginum.krn": {
+   "split": "train",
+   "ordered_pairs": 26,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2055-Jesu_corona_virginum.krn"
+  },
+  "jrp/Mar/Mar2057-Judica_me_deus.krn": {
+   "split": "train",
+   "ordered_pairs": 12,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2057-Judica_me_deus.krn"
+  },
+  "jrp/Mar/Mar2075-Miserere_mei_deus.krn": {
+   "split": "train",
+   "ordered_pairs": 87,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2075-Miserere_mei_deus.krn"
+  },
+  "jrp/Mar/Mar2078-Notus_in_Judea_deus.krn": {
+   "split": "train",
+   "ordered_pairs": 47,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2078-Notus_in_Judea_deus.krn"
+  },
+  "jrp/Mar/Mar2079-O_beate_Sebastiane.krn": {
+   "split": "train",
+   "ordered_pairs": 71,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2079-O_beate_Sebastiane.krn"
+  },
+  "jrp/Mar/Mar2080-O_intemerata.krn": {
+   "split": "train",
+   "ordered_pairs": 1,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2080-O_intemerata.krn"
+  },
+  "jrp/Mar/Mar2082-Quare_fremuerunt_gentes.krn": {
+   "split": "train",
+   "ordered_pairs": 43,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2082-Quare_fremuerunt_gentes.krn"
+  },
+  "jrp/Mar/Mar2087-Sanctorum_meritis.krn": {
+   "split": "train",
+   "ordered_pairs": 31,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2087-Sanctorum_meritis.krn"
+  },
+  "jrp/Mar/Mar2091-Vexilla_regis.krn": {
+   "split": "train",
+   "ordered_pairs": 38,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2091-Vexilla_regis.krn"
+  },
+  "jrp/Mar/Mar2097-Deus_tuorum_militum_II.krn": {
+   "split": "train",
+   "ordered_pairs": 69,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar2097-Deus_tuorum_militum_II.krn"
+  },
+  "jrp/Mar/Mar3001-Biaulx_parle_tousjours.krn": {
+   "split": "train",
+   "ordered_pairs": 26,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3001-Biaulx_parle_tousjours.krn"
+  },
+  "jrp/Mar/Mar3003-De_la_bonne_chiere.krn": {
+   "split": "train",
+   "ordered_pairs": 18,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3003-De_la_bonne_chiere.krn"
+  },
+  "jrp/Mar/Mar3004.a-Des_biens_damours.krn": {
+   "split": "train",
+   "ordered_pairs": 34,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3004.a-Des_biens_damours.krn"
+  },
+  "jrp/Mar/Mar3005-Fault_il_que_heur_soye.krn": {
+   "split": "train",
+   "ordered_pairs": 56,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3005-Fault_il_que_heur_soye.krn"
+  },
+  "jrp/Mar/Mar3006-Fortuna_desperata.krn": {
+   "split": "train",
+   "ordered_pairs": 56,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3006-Fortuna_desperata.krn"
+  },
+  "jrp/Mar/Mar3007-Fortuna_dun_gran_tempo.krn": {
+   "split": "train",
+   "ordered_pairs": 15,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3007-Fortuna_dun_gran_tempo.krn"
+  },
+  "jrp/Mar/Mar3008-Fuga_ad_quatuor.krn": {
+   "split": "train",
+   "ordered_pairs": 53,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3008-Fuga_ad_quatuor.krn"
+  },
+  "jrp/Mar/Mar3009-Fuge_la_morie.krn": {
+   "split": "train",
+   "ordered_pairs": 27,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3009-Fuge_la_morie.krn"
+  },
+  "jrp/Mar/Mar3011-Il_est_tel.krn": {
+   "split": "train",
+   "ordered_pairs": 26,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3011-Il_est_tel.krn"
+  },
+  "jrp/Mar/Mar3012-Il_est_tousjours.krn": {
+   "split": "train",
+   "ordered_pairs": 20,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3012-Il_est_tousjours.krn"
+  },
+  "jrp/Mar/Mar3014-Je_remerchi_dieu.krn": {
+   "split": "train",
+   "ordered_pairs": 37,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3014-Je_remerchi_dieu.krn"
+  },
+  "jrp/Mar/Mar3015-Jespoir_mieulx.krn": {
+   "split": "train",
+   "ordered_pairs": 30,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3015-Jespoir_mieulx.krn"
+  },
+  "jrp/Mar/Mar3016-La_fleur_de_biaulte.krn": {
+   "split": "train",
+   "ordered_pairs": 71,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3016-La_fleur_de_biaulte.krn"
+  },
+  "jrp/Mar/Mar3017-La_Martinella.krn": {
+   "split": "train",
+   "ordered_pairs": 20,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3017-La_Martinella.krn"
+  },
+  "jrp/Mar/Mar3019-Le_pouverte.krn": {
+   "split": "train",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3019-Le_pouverte.krn"
+  },
+  "jrp/Mar/Mar3020-Nenciozza_mia.krn": {
+   "split": "train",
+   "ordered_pairs": 17,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3020-Nenciozza_mia.krn"
+  },
+  "jrp/Mar/Mar3021-Non_per_la.krn": {
+   "split": "train",
+   "ordered_pairs": 22,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3021-Non_per_la.krn"
+  },
+  "jrp/Mar/Mar3032-Textless_I_Fa_mi_re_ut_re.krn": {
+   "split": "train",
+   "ordered_pairs": 18,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3032-Textless_I_Fa_mi_re_ut_re.krn"
+  },
+  "jrp/Mar/Mar3042-Jay_pris_amours_II.krn": {
+   "split": "train",
+   "ordered_pairs": 28,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Mar/Mar3042-Jay_pris_amours_II.krn"
+  },
+  "jrp/Ort/Ort1001a-Missa_Dominicalis-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 74,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1001a-Missa_Dominicalis-Kyrie.krn"
+  },
+  "jrp/Ort/Ort1001b-Missa_Dominicalis-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 174,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1001b-Missa_Dominicalis-Gloria.krn"
+  },
+  "jrp/Ort/Ort1001c-Missa_Dominicalis-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 214,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1001c-Missa_Dominicalis-Credo.krn"
+  },
+  "jrp/Ort/Ort1001d-Missa_Dominicalis-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 82,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1001d-Missa_Dominicalis-Sanctus.krn"
+  },
+  "jrp/Ort/Ort1001e-Missa_Dominicalis-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 88,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1001e-Missa_Dominicalis-Agnus.krn"
+  },
+  "jrp/Ort/Ort1002b-Missa_Jay_pris_amours-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 66,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1002b-Missa_Jay_pris_amours-Gloria.krn"
+  },
+  "jrp/Ort/Ort1002c-Missa_Jay_pris_amours-Credo-first_setting.krn": {
+   "split": "train",
+   "ordered_pairs": 201,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1002c-Missa_Jay_pris_amours-Credo-first_setting.krn"
+  },
+  "jrp/Ort/Ort1002c.b-Missa_Jay_pris_amours-Credo-second_setting.krn": {
+   "split": "train",
+   "ordered_pairs": 113,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1002c.b-Missa_Jay_pris_amours-Credo-second_setting.krn"
+  },
+  "jrp/Ort/Ort1002d-Missa_Jay_pris_amours-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 92,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1002d-Missa_Jay_pris_amours-Sanctus.krn"
+  },
+  "jrp/Ort/Ort1002e-Missa_Jay_pris_amours-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 137,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1002e-Missa_Jay_pris_amours-Agnus.krn"
+  },
+  "jrp/Ort/Ort1003a-Missa_La_belle_se_siet-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 117,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1003a-Missa_La_belle_se_siet-Kyrie.krn"
+  },
+  "jrp/Ort/Ort1003b-Missa_La_belle_se_siet-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 43,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1003b-Missa_La_belle_se_siet-Gloria.krn"
+  },
+  "jrp/Ort/Ort1003c-Missa_La_belle_se_siet-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 107,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1003c-Missa_La_belle_se_siet-Credo.krn"
+  },
+  "jrp/Ort/Ort1003d-Missa_La_belle_se_siet-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 84,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1003d-Missa_La_belle_se_siet-Sanctus.krn"
+  },
+  "jrp/Ort/Ort1003e-Missa_La_belle_se_siet-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 188,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1003e-Missa_La_belle_se_siet-Agnus.krn"
+  },
+  "jrp/Ort/Ort1005b-Missa_Mi_mi-Gloria-Missa_Petite_camusette.krn": {
+   "split": "train",
+   "ordered_pairs": 78,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1005b-Missa_Mi_mi-Gloria-Missa_Petite_camusette.krn"
+  },
+  "jrp/Ort/Ort1005c-Missa_Mi_mi-Credo-Missa_Petite_camusette.krn": {
+   "split": "train",
+   "ordered_pairs": 207,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1005c-Missa_Mi_mi-Credo-Missa_Petite_camusette.krn"
+  },
+  "jrp/Ort/Ort1005d-Missa_Mi_mi-Sanctus-Missa_Petite_camusette.krn": {
+   "split": "train",
+   "ordered_pairs": 114,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1005d-Missa_Mi_mi-Sanctus-Missa_Petite_camusette.krn"
+  },
+  "jrp/Ort/Ort1005e-Missa_Mi_mi-Agnus-Missa_Petite_camusette.krn": {
+   "split": "train",
+   "ordered_pairs": 54,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1005e-Missa_Mi_mi-Agnus-Missa_Petite_camusette.krn"
+  },
+  "jrp/Ort/Ort1006a-Missa_Ad_fugam-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 94,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1006a-Missa_Ad_fugam-Kyrie.krn"
+  },
+  "jrp/Ort/Ort1006b-Missa_Ad_fugam-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 164,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1006b-Missa_Ad_fugam-Gloria.krn"
+  },
+  "jrp/Ort/Ort1006c-Missa_Ad_fugam-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 200,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1006c-Missa_Ad_fugam-Credo.krn"
+  },
+  "jrp/Ort/Ort1006d-Missa_Ad_fugam-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 123,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1006d-Missa_Ad_fugam-Sanctus.krn"
+  },
+  "jrp/Ort/Ort1006e-Missa_Ad_fugam-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 84,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1006e-Missa_Ad_fugam-Agnus.krn"
+  },
+  "jrp/Ort/Ort1007-Kyrie_De_beata_virgine.krn": {
+   "split": "train",
+   "ordered_pairs": 66,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort1007-Kyrie_De_beata_virgine.krn"
+  },
+  "jrp/Ort/Ort2001-Ave_Maria_gratia_plena.krn": {
+   "split": "train",
+   "ordered_pairs": 40,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort2001-Ave_Maria_gratia_plena.krn"
+  },
+  "jrp/Ort/Ort2002-Ave_Maria_mater_gratie.krn": {
+   "split": "train",
+   "ordered_pairs": 112,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort2002-Ave_Maria_mater_gratie.krn"
+  },
+  "jrp/Ort/Ort2004-Domine_non_secundum_peccata_nostra.krn": {
+   "split": "train",
+   "ordered_pairs": 68,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort2004-Domine_non_secundum_peccata_nostra.krn"
+  },
+  "jrp/Ort/Ort2005-Lamentatio_Jeremie_prophete.krn": {
+   "split": "train",
+   "ordered_pairs": 20,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort2005-Lamentatio_Jeremie_prophete.krn"
+  },
+  "jrp/Ort/Ort2006-Lucis_creator_optime.krn": {
+   "split": "train",
+   "ordered_pairs": 74,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort2006-Lucis_creator_optime.krn"
+  },
+  "jrp/Ort/Ort2007-Ut_queant_laxis.krn": {
+   "split": "train",
+   "ordered_pairs": 26,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort2007-Ut_queant_laxis.krn"
+  },
+  "jrp/Ort/Ort2010-Descendi_in_ortum_meum.krn": {
+   "split": "train",
+   "ordered_pairs": 43,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort2010-Descendi_in_ortum_meum.krn"
+  },
+  "jrp/Ort/Ort3001-Dung_aultre_amer.krn": {
+   "split": "train",
+   "ordered_pairs": 26,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort3001-Dung_aultre_amer.krn"
+  },
+  "jrp/Ort/Ort3002-Dulces_exuvie.krn": {
+   "split": "train",
+   "ordered_pairs": 33,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort3002-Dulces_exuvie.krn"
+  },
+  "jrp/Ort/Ort3004-Fors_seulement.krn": {
+   "split": "train",
+   "ordered_pairs": 27,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort3004-Fors_seulement.krn"
+  },
+  "jrp/Ort/Ort3005-Je_ne_suis_poinct.krn": {
+   "split": "train",
+   "ordered_pairs": 35,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort3005-Je_ne_suis_poinct.krn"
+  },
+  "jrp/Ort/Ort3006-La_mi_la_sol.krn": {
+   "split": "train",
+   "ordered_pairs": 91,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort3006-La_mi_la_sol.krn"
+  },
+  "jrp/Ort/Ort3008-Si_jay_perdu_mon_amy.krn": {
+   "split": "train",
+   "ordered_pairs": 54,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort3008-Si_jay_perdu_mon_amy.krn"
+  },
+  "jrp/Ort/Ort3009-Venus_tu_ma_pris.krn": {
+   "split": "train",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Ort/Ort3009-Venus_tu_ma_pris.krn"
+  },
+  "jrp/Pip/Pip1004a-Missa_Fors_seulement-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 44,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Pip/Pip1004a-Missa_Fors_seulement-Kyrie.krn"
+  },
+  "jrp/Pip/Pip1004b-Missa_Fors_seulement-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 33,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Pip/Pip1004b-Missa_Fors_seulement-Gloria.krn"
+  },
+  "jrp/Pip/Pip1004c-Missa_Fors_seulement-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 81,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Pip/Pip1004c-Missa_Fors_seulement-Credo.krn"
+  },
+  "jrp/Pip/Pip1004d-Missa_Fors_seulement-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 56,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Pip/Pip1004d-Missa_Fors_seulement-Sanctus.krn"
+  },
+  "jrp/Pip/Pip1004e-Missa_Fors_seulement-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 61,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Pip/Pip1004e-Missa_Fors_seulement-Agnus.krn"
+  },
+  "jrp/Rue/Rue1001b-Missa_Alleluia-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 153,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1001b-Missa_Alleluia-Gloria.krn"
+  },
+  "jrp/Rue/Rue1002a-Missa_Almana-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 94,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1002a-Missa_Almana-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1002b-Missa_Almana-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 78,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1002b-Missa_Almana-Gloria.krn"
+  },
+  "jrp/Rue/Rue1002c-Missa_Almana-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 119,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1002c-Missa_Almana-Credo.krn"
+  },
+  "jrp/Rue/Rue1002d-Missa_Almana-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 91,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1002d-Missa_Almana-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1002e-Missa_Almana-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 113,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1002e-Missa_Almana-Agnus.krn"
+  },
+  "jrp/Rue/Rue1003a-Missa_Assumpta_est_Maria-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 74,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1003a-Missa_Assumpta_est_Maria-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1003b-Missa_Assumpta_est_Maria-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 98,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1003b-Missa_Assumpta_est_Maria-Gloria.krn"
+  },
+  "jrp/Rue/Rue1004b-Missa_Ave_Maria-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 92,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1004b-Missa_Ave_Maria-Gloria.krn"
+  },
+  "jrp/Rue/Rue1004d-Missa_Ave_Maria-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 121,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1004d-Missa_Ave_Maria-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1004e-Missa_Ave_Maria-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 111,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1004e-Missa_Ave_Maria-Agnus.krn"
+  },
+  "jrp/Rue/Rue1005a-Missa_Ave_sanctissima_Maria-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 26,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1005a-Missa_Ave_sanctissima_Maria-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1005b-Missa_Ave_sanctissima_Maria-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 63,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1005b-Missa_Ave_sanctissima_Maria-Gloria.krn"
+  },
+  "jrp/Rue/Rue1005c-Missa_Ave_sanctissima_Maria-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 53,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1005c-Missa_Ave_sanctissima_Maria-Credo.krn"
+  },
+  "jrp/Rue/Rue1005d-Missa_Ave_sanctissima_Maria-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 42,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1005d-Missa_Ave_sanctissima_Maria-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1005e-Missa_Ave_sanctissima_Maria-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 49,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1005e-Missa_Ave_sanctissima_Maria-Agnus.krn"
+  },
+  "jrp/Rue/Rue1005f-Missa_Ave_sanctissima_Maria-Loco_Deo_Gratias.krn": {
+   "split": "train",
+   "ordered_pairs": 13,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1005f-Missa_Ave_sanctissima_Maria-Loco_Deo_Gratias.krn"
+  },
+  "jrp/Rue/Rue1006a-Missa_Conceptio_tua-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 131,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1006a-Missa_Conceptio_tua-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1006b-Missa_Conceptio_tua-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 123,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1006b-Missa_Conceptio_tua-Gloria.krn"
+  },
+  "jrp/Rue/Rue1006c-Missa_Conceptio_tua-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 172,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1006c-Missa_Conceptio_tua-Credo.krn"
+  },
+  "jrp/Rue/Rue1006e-Missa_Conceptio_tua-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 68,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1006e-Missa_Conceptio_tua-Agnus.krn"
+  },
+  "jrp/Rue/Rue1008a-Missa_De_beata_virgine-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 90,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1008a-Missa_De_beata_virgine-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1008b-Missa_De_beata_virgine-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 58,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1008b-Missa_De_beata_virgine-Gloria.krn"
+  },
+  "jrp/Rue/Rue1008c-Missa_De_beata_virgine-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 19,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1008c-Missa_De_beata_virgine-Credo.krn"
+  },
+  "jrp/Rue/Rue1008d-Missa_De_beata_virgine-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 101,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1008d-Missa_De_beata_virgine-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1008e-Missa_De_beata_virgine-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 100,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1008e-Missa_De_beata_virgine-Agnus.krn"
+  },
+  "jrp/Rue/Rue1009b-Missa_De_feria-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 106,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1009b-Missa_De_feria-Gloria.krn"
+  },
+  "jrp/Rue/Rue1009c-Missa_De_feria-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 165,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1009c-Missa_De_feria-Credo.krn"
+  },
+  "jrp/Rue/Rue1009d-Missa_De_feria-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 86,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1009d-Missa_De_feria-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1009e-Missa_De_feria-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 54,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1009e-Missa_De_feria-Agnus.krn"
+  },
+  "jrp/Rue/Rue1011a-Missa_De_sancta_cruce-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 108,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1011a-Missa_De_sancta_cruce-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1011b-Missa_De_sancta_cruce-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 121,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1011b-Missa_De_sancta_cruce-Gloria.krn"
+  },
+  "jrp/Rue/Rue1011c-Missa_De_sancta_cruce-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 225,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1011c-Missa_De_sancta_cruce-Credo.krn"
+  },
+  "jrp/Rue/Rue1011d-Missa_De_sancta_cruce-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 187,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1011d-Missa_De_sancta_cruce-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1011e-Missa_De_sancta_cruce-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 83,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1011e-Missa_De_sancta_cruce-Agnus.krn"
+  },
+  "jrp/Rue/Rue1012b-Missa_De_Sancto_Antonio-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 119,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1012b-Missa_De_Sancto_Antonio-Gloria.krn"
+  },
+  "jrp/Rue/Rue1012c-Missa_De_Sancto_Antonio-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 116,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1012c-Missa_De_Sancto_Antonio-Credo.krn"
+  },
+  "jrp/Rue/Rue1012d-Missa_De_Sancto_Antonio-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 98,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1012d-Missa_De_Sancto_Antonio-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1012e-Missa_De_Sancto_Antonio-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 115,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1012e-Missa_De_Sancto_Antonio-Agnus.krn"
+  },
+  "jrp/Rue/Rue1013a-Missa_De_Sancto_Job-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 72,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1013a-Missa_De_Sancto_Job-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1013b-Missa_De_Sancto_Job-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 96,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1013b-Missa_De_Sancto_Job-Gloria.krn"
+  },
+  "jrp/Rue/Rue1013c-Missa_De_Sancto_Job-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 138,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1013c-Missa_De_Sancto_Job-Credo.krn"
+  },
+  "jrp/Rue/Rue1013d-Missa_De_Sancto_Job-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 66,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1013d-Missa_De_Sancto_Job-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1013e-Missa_De_Sancto_Job-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 60,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1013e-Missa_De_Sancto_Job-Agnus.krn"
+  },
+  "jrp/Rue/Rue1014c-Missa_de_septem_doloribus-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 152,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1014c-Missa_de_septem_doloribus-Credo.krn"
+  },
+  "jrp/Rue/Rue1014e-Missa_de_septem_doloribus-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 56,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1014e-Missa_de_septem_doloribus-Agnus.krn"
+  },
+  "jrp/Rue/Rue1015a-Missa_De_virginibus-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 125,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1015a-Missa_De_virginibus-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1015b-Missa_De_virginibus-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 110,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1015b-Missa_De_virginibus-Gloria.krn"
+  },
+  "jrp/Rue/Rue1015c-Missa_De_virginibus-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 130,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1015c-Missa_De_virginibus-Credo.krn"
+  },
+  "jrp/Rue/Rue1015d-Missa_De_virginibus-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 63,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1015d-Missa_De_virginibus-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1015e-Missa_De_virginibus-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 66,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1015e-Missa_De_virginibus-Agnus.krn"
+  },
+  "jrp/Rue/Rue1016a-Missa_Incessament-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 66,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1016a-Missa_Incessament-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1016b-Missa_Incessament-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 59,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1016b-Missa_Incessament-Gloria.krn"
+  },
+  "jrp/Rue/Rue1016c-Missa_Incessament-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 112,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1016c-Missa_Incessament-Credo.krn"
+  },
+  "jrp/Rue/Rue1016d-Missa_Incessament-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 46,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1016d-Missa_Incessament-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1016e-Missa_Incessament-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 68,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1016e-Missa_Incessament-Agnus.krn"
+  },
+  "jrp/Rue/Rue1017a-Missa_Inviolata-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 89,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1017a-Missa_Inviolata-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1017b-Missa_Inviolata-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 147,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1017b-Missa_Inviolata-Gloria.krn"
+  },
+  "jrp/Rue/Rue1017c-Missa_Inviolata-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 152,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1017c-Missa_Inviolata-Credo.krn"
+  },
+  "jrp/Rue/Rue1017d-Missa_Inviolata-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 86,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1017d-Missa_Inviolata-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1017e-Missa_Inviolata-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 136,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1017e-Missa_Inviolata-Agnus.krn"
+  },
+  "jrp/Rue/Rue1018a-Missa_Ista_est_speciosa-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 68,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1018a-Missa_Ista_est_speciosa-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1018b-Missa_Ista_est_speciosa-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 112,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1018b-Missa_Ista_est_speciosa-Gloria.krn"
+  },
+  "jrp/Rue/Rue1018d-Missa_Ista_est_speciosa-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 122,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1018d-Missa_Ista_est_speciosa-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1018e-Missa_Ista_est_speciosa-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 111,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1018e-Missa_Ista_est_speciosa-Agnus.krn"
+  },
+  "jrp/Rue/Rue1020a-Missa_Nunca_fue_pena_mayor-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 85,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1020a-Missa_Nunca_fue_pena_mayor-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1020b-Missa_Nunca_fue_pena_mayor-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 104,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1020b-Missa_Nunca_fue_pena_mayor-Gloria.krn"
+  },
+  "jrp/Rue/Rue1020c-Missa_Nunca_fue_pena_mayor-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 131,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1020c-Missa_Nunca_fue_pena_mayor-Credo.krn"
+  },
+  "jrp/Rue/Rue1020d-Missa_Nunca_fue_pena_mayor-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 90,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1020d-Missa_Nunca_fue_pena_mayor-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1020e-Missa_Nunca_fue_pena_mayor-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 31,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1020e-Missa_Nunca_fue_pena_mayor-Agnus.krn"
+  },
+  "jrp/Rue/Rue1021a-Missa_O_gloriosa_domina-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 123,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1021a-Missa_O_gloriosa_domina-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1021e-Missa_O_gloriosa_domina-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 106,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1021e-Missa_O_gloriosa_domina-Agnus.krn"
+  },
+  "jrp/Rue/Rue1022a-Missa_O_salutaris_hostia-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 34,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1022a-Missa_O_salutaris_hostia-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1022b-Missa_O_salutaris_hostia-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 34,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1022b-Missa_O_salutaris_hostia-Gloria.krn"
+  },
+  "jrp/Rue/Rue1022c-Missa_O_salutaris_hostia-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 55,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1022c-Missa_O_salutaris_hostia-Credo.krn"
+  },
+  "jrp/Rue/Rue1022d-Missa_O_salutaris_hostia-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 37,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1022d-Missa_O_salutaris_hostia-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1022e-Missa_O_salutaris_hostia-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 28,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1022e-Missa_O_salutaris_hostia-Agnus.krn"
+  },
+  "jrp/Rue/Rue1023a-Missa_Pascale-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 107,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1023a-Missa_Pascale-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1023b-Missa_Pascale-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 107,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1023b-Missa_Pascale-Gloria.krn"
+  },
+  "jrp/Rue/Rue1023c-Missa_Pascale-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 134,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1023c-Missa_Pascale-Credo.krn"
+  },
+  "jrp/Rue/Rue1023d-Missa_Pascale-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 122,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1023d-Missa_Pascale-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1023e-Missa_Pascale-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 120,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1023e-Missa_Pascale-Agnus.krn"
+  },
+  "jrp/Rue/Rue1024a-Missa_Pro_fidelibus_defunctis-Introit.krn": {
+   "split": "train",
+   "ordered_pairs": 32,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1024a-Missa_Pro_fidelibus_defunctis-Introit.krn"
+  },
+  "jrp/Rue/Rue1024b-Missa_Pro_fidelibus_defunctis-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 3,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1024b-Missa_Pro_fidelibus_defunctis-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1024c-Missa_Pro_fidelibus_defunctis-Tractus.krn": {
+   "split": "train",
+   "ordered_pairs": 12,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1024c-Missa_Pro_fidelibus_defunctis-Tractus.krn"
+  },
+  "jrp/Rue/Rue1024d-Missa_Pro_fidelibus_defunctis-Offertorium.krn": {
+   "split": "train",
+   "ordered_pairs": 18,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1024d-Missa_Pro_fidelibus_defunctis-Offertorium.krn"
+  },
+  "jrp/Rue/Rue1024f-Missa_Pro_fidelibus_defunctis-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 8,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1024f-Missa_Pro_fidelibus_defunctis-Agnus.krn"
+  },
+  "jrp/Rue/Rue1024g.b-Missa_Pro_fidelibus_defunctis-Communio_II.krn": {
+   "split": "train",
+   "ordered_pairs": 8,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1024g.b-Missa_Pro_fidelibus_defunctis-Communio_II.krn"
+  },
+  "jrp/Rue/Rue1025b-Missa_Puer_natus_est_nobis-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 96,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1025b-Missa_Puer_natus_est_nobis-Gloria.krn"
+  },
+  "jrp/Rue/Rue1025d-Missa_Puer_natus_est_nobis-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 75,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1025d-Missa_Puer_natus_est_nobis-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1025e-Missa_Puer_natus_est_nobis-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 60,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1025e-Missa_Puer_natus_est_nobis-Agnus.krn"
+  },
+  "jrp/Rue/Rue1026a-Missa_Sancta_Dei_genitrix-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 45,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1026a-Missa_Sancta_Dei_genitrix-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1026e-Missa_Sancta_Dei_genitrix-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 54,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1026e-Missa_Sancta_Dei_genitrix-Agnus.krn"
+  },
+  "jrp/Rue/Rue1028a-Missa_Sine_nomine_I-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 57,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1028a-Missa_Sine_nomine_I-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1028b-Missa_Sine_nomine_I-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 74,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1028b-Missa_Sine_nomine_I-Gloria.krn"
+  },
+  "jrp/Rue/Rue1028c-Missa_Sine_nomine_I-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 141,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1028c-Missa_Sine_nomine_I-Credo.krn"
+  },
+  "jrp/Rue/Rue1028d-Missa_Sine_nomine_I-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 102,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1028d-Missa_Sine_nomine_I-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1028e-Missa_Sine_nomine_I-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 87,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1028e-Missa_Sine_nomine_I-Agnus.krn"
+  },
+  "jrp/Rue/Rue1030a-Missa_Tandernaken-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 28,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1030a-Missa_Tandernaken-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1030b-Missa_Tandernaken-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 7,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1030b-Missa_Tandernaken-Gloria.krn"
+  },
+  "jrp/Rue/Rue1030c-Missa_Tandernaken-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 32,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1030c-Missa_Tandernaken-Credo.krn"
+  },
+  "jrp/Rue/Rue1030d-Missa_Tandernaken-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 57,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1030d-Missa_Tandernaken-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1030e-Missa_Tandernaken-Agnus.krn": {
+   "split": "train",
+   "ordered_pairs": 38,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1030e-Missa_Tandernaken-Agnus.krn"
+  },
+  "jrp/Rue/Rue1031a-Missa_Tous_les_regretz-Kyrie.krn": {
+   "split": "train",
+   "ordered_pairs": 62,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1031a-Missa_Tous_les_regretz-Kyrie.krn"
+  },
+  "jrp/Rue/Rue1031b-Missa_Tous_les_regretz-Gloria.krn": {
+   "split": "train",
+   "ordered_pairs": 80,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1031b-Missa_Tous_les_regretz-Gloria.krn"
+  },
+  "jrp/Rue/Rue1031c-Missa_Tous_les_regretz-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 183,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1031c-Missa_Tous_les_regretz-Credo.krn"
+  },
+  "jrp/Rue/Rue1031d-Missa_Tous_les_regretz-Sanctus.krn": {
+   "split": "train",
+   "ordered_pairs": 102,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1031d-Missa_Tous_les_regretz-Sanctus.krn"
+  },
+  "jrp/Rue/Rue1032-Kyrie_In_festo_pasche.krn": {
+   "split": "train",
+   "ordered_pairs": 135,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1032-Kyrie_In_festo_pasche.krn"
+  },
+  "jrp/Rue/Rue1033-Credo.krn": {
+   "split": "train",
+   "ordered_pairs": 54,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1033-Credo.krn"
+  },
+  "jrp/Rue/Rue1034-Credo_Sex_vocum.krn": {
+   "split": "train",
+   "ordered_pairs": 210,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1034-Credo_Sex_vocum.krn"
+  },
+  "jrp/Rue/Rue1037-Credo_Lamour_de_moy.krn": {
+   "split": "train",
+   "ordered_pairs": 145,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue1037-Credo_Lamour_de_moy.krn"
+  },
+  "jrp/Rue/Rue2001-Ave_regina_celorum.krn": {
+   "split": "train",
+   "ordered_pairs": 54,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2001-Ave_regina_celorum.krn"
+  },
+  "jrp/Rue/Rue2002-Considera_Israel.krn": {
+   "split": "train",
+   "ordered_pairs": 189,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2002-Considera_Israel.krn"
+  },
+  "jrp/Rue/Rue2003-Da_pacem_Domine.krn": {
+   "split": "train",
+   "ordered_pairs": 58,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2003-Da_pacem_Domine.krn"
+  },
+  "jrp/Rue/Rue2004-Delicta_iuventutis.krn": {
+   "split": "train",
+   "ordered_pairs": 89,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2004-Delicta_iuventutis.krn"
+  },
+  "jrp/Rue/Rue2006-Lauda_anima_mea_dominum.krn": {
+   "split": "train",
+   "ordered_pairs": 115,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2006-Lauda_anima_mea_dominum.krn"
+  },
+  "jrp/Rue/Rue2007-Laudate_dominum.krn": {
+   "split": "train",
+   "ordered_pairs": 51,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2007-Laudate_dominum.krn"
+  },
+  "jrp/Rue/Rue2009-Magnificat_Secundi_toni.krn": {
+   "split": "train",
+   "ordered_pairs": 118,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2009-Magnificat_Secundi_toni.krn"
+  },
+  "jrp/Rue/Rue2010-Magnificat_Quarti_toni.krn": {
+   "split": "train",
+   "ordered_pairs": 156,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2010-Magnificat_Quarti_toni.krn"
+  },
+  "jrp/Rue/Rue2014-Magnificat_Octavi_toni.krn": {
+   "split": "train",
+   "ordered_pairs": 85,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2014-Magnificat_Octavi_toni.krn"
+  },
+  "jrp/Rue/Rue2015-O_domine_Jesu_Christe.krn": {
+   "split": "train",
+   "ordered_pairs": 62,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2015-O_domine_Jesu_Christe.krn"
+  },
+  "jrp/Rue/Rue2017-Pater_de_celis_deus.krn": {
+   "split": "train",
+   "ordered_pairs": 210,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2017-Pater_de_celis_deus.krn"
+  },
+  "jrp/Rue/Rue2018-Quis_dabit_pacem.krn": {
+   "split": "train",
+   "ordered_pairs": 52,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2018-Quis_dabit_pacem.krn"
+  },
+  "jrp/Rue/Rue2019-Regina_celi.krn": {
+   "split": "train",
+   "ordered_pairs": 53,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2019-Regina_celi.krn"
+  },
+  "jrp/Rue/Rue2021-Salve_regina_I.krn": {
+   "split": "train",
+   "ordered_pairs": 78,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2021-Salve_regina_I.krn"
+  },
+  "jrp/Rue/Rue2022-Salve_regina_II.krn": {
+   "split": "train",
+   "ordered_pairs": 137,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2022-Salve_regina_II.krn"
+  },
+  "jrp/Rue/Rue2024-Salve_regina_IV.krn": {
+   "split": "train",
+   "ordered_pairs": 131,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2024-Salve_regina_IV.krn"
+  },
+  "jrp/Rue/Rue2026-Salve_regina_VI.krn": {
+   "split": "train",
+   "ordered_pairs": 110,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue2026-Salve_regina_VI.krn"
+  },
+  "jrp/Rue/Rue3001-A_vous_non_autre.krn": {
+   "split": "train",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue3001-A_vous_non_autre.krn"
+  },
+  "jrp/Rue/Rue3002-Autant_en_emporte_le_vent.krn": {
+   "split": "train",
+   "ordered_pairs": 38,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue3002-Autant_en_emporte_le_vent.krn"
+  },
+  "jrp/Rue/Rue3003-Ce_nest_pas_jeu.krn": {
+   "split": "train",
+   "ordered_pairs": 18,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue3003-Ce_nest_pas_jeu.krn"
+  },
+  "jrp/Rue/Rue3006-De_loeil_de_la_fille_du_roy.krn": {
+   "split": "train",
+   "ordered_pairs": 60,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue3006-De_loeil_de_la_fille_du_roy.krn"
+  },
+  "jrp/Rue/Rue3011-Il_est_bien_heureux.krn": {
+   "split": "train",
+   "ordered_pairs": 51,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue3011-Il_est_bien_heureux.krn"
+  },
+  "jrp/Rue/Rue3012-Il_viendra_le_jour_desire.krn": {
+   "split": "train",
+   "ordered_pairs": 60,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue3012-Il_viendra_le_jour_desire.krn"
+  },
+  "jrp/Rue/Rue3015-Mijn_hert_altijt_heeft_verlanghen.krn": {
+   "split": "train",
+   "ordered_pairs": 44,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue3015-Mijn_hert_altijt_heeft_verlanghen.krn"
+  },
+  "jrp/Rue/Rue3017-Pour_ce_que_le_suis.krn": {
+   "split": "train",
+   "ordered_pairs": 31,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue3017-Pour_ce_que_le_suis.krn"
+  },
+  "jrp/Rue/Rue3019-Pourquoy_tant.krn": {
+   "split": "train",
+   "ordered_pairs": 47,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue3019-Pourquoy_tant.krn"
+  },
+  "jrp/Rue/Rue3020-Pour_ung_jamais.krn": {
+   "split": "train",
+   "ordered_pairs": 27,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue3020-Pour_ung_jamais.krn"
+  },
+  "jrp/Rue/Rue3022-Tous_les_regretz.krn": {
+   "split": "train",
+   "ordered_pairs": 57,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue3022-Tous_les_regretz.krn"
+  },
+  "jrp/Rue/Rue3023-Tous_nobles_coeurs.krn": {
+   "split": "train",
+   "ordered_pairs": 37,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue3023-Tous_nobles_coeurs.krn"
+  },
+  "jrp/Rue/Rue3024-Trop_plus_secret.krn": {
+   "split": "train",
+   "ordered_pairs": 38,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Rue/Rue3024-Trop_plus_secret.krn"
+  },
+  "kleine_geistliche_konzerte/notes/op08n05swv286_Der_Herr_ist_gross.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 46,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n05swv286_Der_Herr_ist_gross.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n06swv287_O_lieber_Herre_Gott.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 70,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n06swv287_O_lieber_Herre_Gott.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n07swv288_Ihr_Heiligen,_lobsinget_dem_Herren.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 20,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n07swv288_Ihr_Heiligen,_lobsinget_dem_Herren.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n08swv289_Erhöre_mich,_wenn_ich_rufe.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 31,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n08swv289_Erhöre_mich,_wenn_ich_rufe.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n09swv290_Wohl_dem,_der_nicht_wandelt_im_Rat_der_Gottlosen.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 44,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n09swv290_Wohl_dem,_der_nicht_wandelt_im_Rat_der_Gottlosen.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n10swv291_Schaffe_in_mir,_Gott,_ein_reines_Herz.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 10,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n10swv291_Schaffe_in_mir,_Gott,_ein_reines_Herz.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n12swv293_Lobet_den_Herren,_der_zu_Zion_wohnet.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 38,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n12swv293_Lobet_den_Herren,_der_zu_Zion_wohnet.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n13swv294_Eins_bitte_ich_vom_Herren.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 24,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n13swv294_Eins_bitte_ich_vom_Herren.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n14swv295_O_hilf,_Christe_Gottes_Sohn.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 25,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n14swv295_O_hilf,_Christe_Gottes_Sohn.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n15swv296_Fürchte_dich_nicht.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 11,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n15swv296_Fürchte_dich_nicht.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n16swv297_O_Herr_hilf.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 73,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n16swv297_O_Herr_hilf.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n18swv299_Die_Gottseligkeit_ist_zu_allen_Dingen_nütz.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 8,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n18swv299_Die_Gottseligkeit_ist_zu_allen_Dingen_nütz.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n19swv300_Himmel_und_Erde_vergehen.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 3,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n19swv300_Himmel_und_Erde_vergehen.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n20swv301_Nun_komm_der_Heiden_Heiland.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 3,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n20swv301_Nun_komm_der_Heiden_Heiland.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n21swv302_Ein_Kind_ist_uns_geboren.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 33,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n21swv302_Ein_Kind_ist_uns_geboren.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n22swv303_Wir_glauben_all_an_einen_Gott.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 4,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n22swv303_Wir_glauben_all_an_einen_Gott.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n23swv304_Siehe,_mein_Fürsprecher_im_Himmel.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 3,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n23swv304_Siehe,_mein_Fürsprecher_im_Himmel.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op08n24swv305_Ich_hab_mein_Sach_Gott_heimgestellt.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 38,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op08n24swv305_Ich_hab_mein_Sach_Gott_heimgestellt.notes.tsv"
+  },
+  "monteverdi_madrigals/notes/4-19.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 31,
+   "credit": "REENTRY-CREDITS.json#movement/files/monteverdi_madrigals/notes/4-19.notes.tsv"
+  },
+  "monteverdi_madrigals/notes/5-01.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 49,
+   "credit": "REENTRY-CREDITS.json#movement/files/monteverdi_madrigals/notes/5-01.notes.tsv"
+  },
+  "monteverdi_madrigals/notes/5-03.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 39,
+   "credit": "REENTRY-CREDITS.json#movement/files/monteverdi_madrigals/notes/5-03.notes.tsv"
+  },
+  "monteverdi_madrigals/notes/5-04a.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 41,
+   "credit": "REENTRY-CREDITS.json#movement/files/monteverdi_madrigals/notes/5-04a.notes.tsv"
+  },
+  "monteverdi_madrigals/notes/5-04c.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 39,
+   "credit": "REENTRY-CREDITS.json#movement/files/monteverdi_madrigals/notes/5-04c.notes.tsv"
+  },
+  "monteverdi_madrigals/notes/5-04d.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 52,
+   "credit": "REENTRY-CREDITS.json#movement/files/monteverdi_madrigals/notes/5-04d.notes.tsv"
+  },
+  "monteverdi_madrigals/notes/5-04e.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 34,
+   "credit": "REENTRY-CREDITS.json#movement/files/monteverdi_madrigals/notes/5-04e.notes.tsv"
+  },
+  "monteverdi_madrigals/notes/5-05b.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 6,
+   "credit": "REENTRY-CREDITS.json#movement/files/monteverdi_madrigals/notes/5-05b.notes.tsv"
+  },
+  "monteverdi_madrigals/notes/5-05c.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 93,
+   "credit": "REENTRY-CREDITS.json#movement/files/monteverdi_madrigals/notes/5-05c.notes.tsv"
+  },
+  "monteverdi_madrigals/notes/5-08.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 61,
+   "credit": "REENTRY-CREDITS.json#movement/files/monteverdi_madrigals/notes/5-08.notes.tsv"
+  },
+  "monteverdi_madrigals/notes/5-09.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 82,
+   "credit": "REENTRY-CREDITS.json#movement/files/monteverdi_madrigals/notes/5-09.notes.tsv"
+  },
+  "monteverdi_madrigals/notes/5-11.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/monteverdi_madrigals/notes/5-11.notes.tsv"
+  },
+  "monteverdi_madrigals/notes/9-12.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 1,
+   "credit": "REENTRY-CREDITS.json#movement/files/monteverdi_madrigals/notes/9-12.notes.tsv"
+  },
+  "monteverdi_madrigals/notes/laudate_pueri_dominum.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 319,
+   "credit": "REENTRY-CREDITS.json#movement/files/monteverdi_madrigals/notes/laudate_pueri_dominum.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K001.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 6,
+   "credit": "sonatas#scarlatti_sonatas/notes/K001.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K003.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 11,
+   "credit": "sonatas#scarlatti_sonatas/notes/K003.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K004.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 38,
+   "credit": "sonatas#scarlatti_sonatas/notes/K004.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K005.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 30,
+   "credit": "sonatas#scarlatti_sonatas/notes/K005.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K006.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 9,
+   "credit": "sonatas#scarlatti_sonatas/notes/K006.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K007.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 8,
+   "credit": "sonatas#scarlatti_sonatas/notes/K007.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K008.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 130,
+   "credit": "sonatas#scarlatti_sonatas/notes/K008.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K009.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 37,
+   "credit": "sonatas#scarlatti_sonatas/notes/K009.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K010.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 7,
+   "credit": "sonatas#scarlatti_sonatas/notes/K010.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K011.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 10,
+   "credit": "sonatas#scarlatti_sonatas/notes/K011.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K012.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 47,
+   "credit": "sonatas#scarlatti_sonatas/notes/K012.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K013.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 2,
+   "credit": "sonatas#scarlatti_sonatas/notes/K013.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K017.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 42,
+   "credit": "sonatas#scarlatti_sonatas/notes/K017.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K018.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 153,
+   "credit": "sonatas#scarlatti_sonatas/notes/K018.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K019.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 21,
+   "credit": "sonatas#scarlatti_sonatas/notes/K019.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K020.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 2,
+   "credit": "sonatas#scarlatti_sonatas/notes/K020.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K021.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 20,
+   "credit": "sonatas#scarlatti_sonatas/notes/K021.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K022.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 18,
+   "credit": "sonatas#scarlatti_sonatas/notes/K022.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K023.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 21,
+   "credit": "sonatas#scarlatti_sonatas/notes/K023.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K025.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 52,
+   "credit": "sonatas#scarlatti_sonatas/notes/K025.notes.tsv"
+  },
+  "scarlatti_sonatas/notes/K027.notes.tsv": {
+   "split": "train",
+   "ordered_pairs": 30,
+   "credit": "sonatas#scarlatti_sonatas/notes/K027.notes.tsv"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Alberti/alberti_dalmio_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 62,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Alberti/alberti_dalmio_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Bardi/bardi_lauroohi_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 55,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Bardi/bardi_lauroohi_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Belli/belli_amorcon_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 20,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Belli/belli_amorcon_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Correggio/correggio_mentreil_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 107,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Correggio/correggio_mentreil_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/DaLocca/dalocca_perose_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 87,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/DaLocca/dalocca_perose_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Eremita/eremita_merpur_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 46,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Eremita/eremita_merpur_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Fiorino/fiorino_delanima_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 69,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Fiorino/fiorino_delanima_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Gabrielli/gabrielli_oinprimavera_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 76,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Gabrielli/gabrielli_oinprimavera_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Giovannelli/giovannelli_nelfoco_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 19,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Giovannelli/giovannelli_nelfoco_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Ingegneri/ingegneri_gianon_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 109,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Ingegneri/ingegneri_gianon_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Isnardi/isnardi_apiedun_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 79,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Isnardi/isnardi_apiedun_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Manara/manara_chiama_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 97,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Manara/manara_chiama_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Massaino/massaino_lafiamma_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 66,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Massaino/massaino_lafiamma_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Mileville/mileville_tramille_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 60,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Mileville/mileville_tramille_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Mosto/mosto_seccoe_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 71,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Mosto/mosto_seccoe_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Perue/perue_seitu_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 21,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Perue/perue_seitu_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Porta/porta_lopensai_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 54,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Porta/porta_lopensai_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Spontone/spontone_tamai_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 101,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Spontone/spontone_tamai_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Stabile/stabile_fullauro_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 43,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Stabile/stabile_fullauro_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Zoilo/zoilo_invano_mn.krn": {
+   "split": "train",
+   "ordered_pairs": 22,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Zoilo/zoilo_invano_mn.krn"
+  },
+  "MXL/5791793": {
+   "split": "dev",
+   "ordered_pairs": 10,
+   "credit": "BAR-CREDITS.json#5791793"
+  },
+  "MXL/5810915": {
+   "split": "dev",
+   "ordered_pairs": 195,
+   "credit": "BAR-CREDITS.json#5810915"
+  },
+  "MXL/5933209": {
+   "split": "dev",
+   "ordered_pairs": 129,
+   "credit": "BAR-CREDITS.json#5933209"
+  },
+  "MXL/5943073": {
+   "split": "dev",
+   "ordered_pairs": 8,
+   "credit": "BAR-CREDITS.json#5943073"
+  },
+  "MXL/5948737": {
+   "split": "dev",
+   "ordered_pairs": 14,
+   "credit": "BAR-CREDITS.json#5948737"
+  },
+  "MXL/5949997": {
+   "split": "dev",
+   "ordered_pairs": 9,
+   "credit": "BAR-CREDITS.json#5949997"
+  },
+  "MXL/5951987": {
+   "split": "dev",
+   "ordered_pairs": 23,
+   "credit": "BAR-CREDITS.json#5951987"
+  },
+  "MXL/5954695": {
+   "split": "dev",
+   "ordered_pairs": 19,
+   "credit": "BAR-CREDITS.json#5954695"
+  },
+  "corelli/notes/op03n01a.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n01a.notes.tsv"
+  },
+  "corelli/notes/op03n01b.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 70,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n01b.notes.tsv"
+  },
+  "corelli/notes/op03n01c.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 53,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n01c.notes.tsv"
+  },
+  "corelli/notes/op03n01d.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 36,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n01d.notes.tsv"
+  },
+  "corelli/notes/op03n02a.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 8,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n02a.notes.tsv"
+  },
+  "corelli/notes/op03n02b.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 39,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n02b.notes.tsv"
+  },
+  "corelli/notes/op03n02c.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 35,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n02c.notes.tsv"
+  },
+  "corelli/notes/op03n02d.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 36,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n02d.notes.tsv"
+  },
+  "corelli/notes/op03n03a.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n03a.notes.tsv"
+  },
+  "corelli/notes/op03n03b.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 38,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n03b.notes.tsv"
+  },
+  "corelli/notes/op03n03c.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 52,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n03c.notes.tsv"
+  },
+  "corelli/notes/op03n03d.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 66,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n03d.notes.tsv"
+  },
+  "corelli/notes/op03n04a.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 47,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n04a.notes.tsv"
+  },
+  "corelli/notes/op03n04b.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 39,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n04b.notes.tsv"
+  },
+  "corelli/notes/op03n04c.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 39,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n04c.notes.tsv"
+  },
+  "corelli/notes/op03n04d.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 46,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n04d.notes.tsv"
+  },
+  "corelli/notes/op03n05a.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 29,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n05a.notes.tsv"
+  },
+  "corelli/notes/op03n05b.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 90,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n05b.notes.tsv"
+  },
+  "corelli/notes/op03n05c.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 24,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n05c.notes.tsv"
+  },
+  "corelli/notes/op03n05d.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 59,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n05d.notes.tsv"
+  },
+  "corelli/notes/op03n06a.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 49,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n06a.notes.tsv"
+  },
+  "corelli/notes/op03n06b.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 22,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n06b.notes.tsv"
+  },
+  "corelli/notes/op03n06c.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 52,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n06c.notes.tsv"
+  },
+  "corelli/notes/op03n06d.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 27,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n06d.notes.tsv"
+  },
+  "corelli/notes/op03n07a.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 28,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n07a.notes.tsv"
+  },
+  "corelli/notes/op03n07b.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n07b.notes.tsv"
+  },
+  "corelli/notes/op03n07c.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 31,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n07c.notes.tsv"
+  },
+  "corelli/notes/op03n07d.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 24,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n07d.notes.tsv"
+  },
+  "corelli/notes/op03n08a.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 37,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n08a.notes.tsv"
+  },
+  "corelli/notes/op03n08b.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 75,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n08b.notes.tsv"
+  },
+  "corelli/notes/op03n08c.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 11,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n08c.notes.tsv"
+  },
+  "corelli/notes/op03n08d.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 67,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n08d.notes.tsv"
+  },
+  "corelli/notes/op03n09a.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 21,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n09a.notes.tsv"
+  },
+  "corelli/notes/op03n09b.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 34,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n09b.notes.tsv"
+  },
+  "corelli/notes/op03n09c.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 24,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n09c.notes.tsv"
+  },
+  "corelli/notes/op03n09d.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 19,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n09d.notes.tsv"
+  },
+  "corelli/notes/op03n10a.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 14,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n10a.notes.tsv"
+  },
+  "corelli/notes/op03n10b.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 31,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n10b.notes.tsv"
+  },
+  "corelli/notes/op03n10c.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 5,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n10c.notes.tsv"
+  },
+  "corelli/notes/op03n10d.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 60,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n10d.notes.tsv"
+  },
+  "corelli/notes/op03n11a.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 31,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n11a.notes.tsv"
+  },
+  "corelli/notes/op03n11b.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 33,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n11b.notes.tsv"
+  },
+  "corelli/notes/op03n11c.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 20,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n11c.notes.tsv"
+  },
+  "corelli/notes/op03n11d.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 13,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n11d.notes.tsv"
+  },
+  "corelli/notes/op03n12a.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 4,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n12a.notes.tsv"
+  },
+  "corelli/notes/op03n12c.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 9,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n12c.notes.tsv"
+  },
+  "corelli/notes/op03n12e.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 17,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n12e.notes.tsv"
+  },
+  "corelli/notes/op03n12f.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 54,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n12f.notes.tsv"
+  },
+  "corelli/notes/op03n12g.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 35,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op03n12g.notes.tsv"
+  },
+  "frescobaldi_fiori_musicali/notes/12.47_Capriccio_sopra_la_Girolmeta.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 93,
+   "credit": "REENTRY-CREDITS.json#movement/files/frescobaldi_fiori_musicali/notes/12.47_Capriccio_sopra_la_Girolmeta.notes.tsv"
+  },
+  "jrp/Bus/Bus1001a-Missa_Lhomme_arme-Kyrie.krn": {
+   "split": "dev",
+   "ordered_pairs": 39,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus1001a-Missa_Lhomme_arme-Kyrie.krn"
+  },
+  "jrp/Bus/Bus1001b-Missa_Lhomme_arme-Gloria.krn": {
+   "split": "dev",
+   "ordered_pairs": 114,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus1001b-Missa_Lhomme_arme-Gloria.krn"
+  },
+  "jrp/Bus/Bus1001c-Missa_Lhomme_arme-Credo.krn": {
+   "split": "dev",
+   "ordered_pairs": 111,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus1001c-Missa_Lhomme_arme-Credo.krn"
+  },
+  "jrp/Bus/Bus1001d-Missa_Lhomme_arme-Sanctus.krn": {
+   "split": "dev",
+   "ordered_pairs": 87,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus1001d-Missa_Lhomme_arme-Sanctus.krn"
+  },
+  "jrp/Bus/Bus1001e-Missa_Lhomme_arme-Agnus.krn": {
+   "split": "dev",
+   "ordered_pairs": 32,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus1001e-Missa_Lhomme_arme-Agnus.krn"
+  },
+  "jrp/Bus/Bus2003-Anima_mea_liquefacta_est__Stirips_Jesse.krn": {
+   "split": "dev",
+   "ordered_pairs": 21,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus2003-Anima_mea_liquefacta_est__Stirips_Jesse.krn"
+  },
+  "jrp/Bus/Bus2004-Anthoni_usque_limina.krn": {
+   "split": "dev",
+   "ordered_pairs": 84,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus2004-Anthoni_usque_limina.krn"
+  },
+  "jrp/Bus/Bus2007-In_hydraulis.krn": {
+   "split": "dev",
+   "ordered_pairs": 65,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus2007-In_hydraulis.krn"
+  },
+  "jrp/Bus/Bus3001-Acordes_moy.krn": {
+   "split": "dev",
+   "ordered_pairs": 35,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3001-Acordes_moy.krn"
+  },
+  "jrp/Bus/Bus3002-Advegne_que_venir_pourra.krn": {
+   "split": "dev",
+   "ordered_pairs": 11,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3002-Advegne_que_venir_pourra.krn"
+  },
+  "jrp/Bus/Bus3003-Amors_nous_traite__Je_men_voy.krn": {
+   "split": "dev",
+   "ordered_pairs": 20,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3003-Amors_nous_traite__Je_men_voy.krn"
+  },
+  "jrp/Bus/Bus3004-A_qui_vens_tu_tes_coquilles.krn": {
+   "split": "dev",
+   "ordered_pairs": 16,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3004-A_qui_vens_tu_tes_coquilles.krn"
+  },
+  "jrp/Bus/Bus3006-A_une_dame.krn": {
+   "split": "dev",
+   "ordered_pairs": 30,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3006-A_une_dame.krn"
+  },
+  "jrp/Bus/Bus3007-Au_povre_par_necessite.krn": {
+   "split": "dev",
+   "ordered_pairs": 9,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3007-Au_povre_par_necessite.krn"
+  },
+  "jrp/Bus/Bus3008-A_vous_sans_aultre.krn": {
+   "split": "dev",
+   "ordered_pairs": 8,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3008-A_vous_sans_aultre.krn"
+  },
+  "jrp/Bus/Bus3009-Bel_Acueil_le_sergent_dAmours.krn": {
+   "split": "dev",
+   "ordered_pairs": 9,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3009-Bel_Acueil_le_sergent_dAmours.krn"
+  },
+  "jrp/Bus/Bus3010-Bone_chere.krn": {
+   "split": "dev",
+   "ordered_pairs": 19,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3010-Bone_chere.krn"
+  },
+  "jrp/Bus/Bus3011-Ce_nest_pas_moy.krn": {
+   "split": "dev",
+   "ordered_pairs": 7,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3011-Ce_nest_pas_moy.krn"
+  },
+  "jrp/Bus/Bus3012-Cest_bien_malheur.krn": {
+   "split": "dev",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3012-Cest_bien_malheur.krn"
+  },
+  "jrp/Bus/Bus3013-Cest_vous_en_qui_jay_esperance.krn": {
+   "split": "dev",
+   "ordered_pairs": 16,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3013-Cest_vous_en_qui_jay_esperance.krn"
+  },
+  "jrp/Bus/Bus3015-Con_tutta_gentileca.krn": {
+   "split": "dev",
+   "ordered_pairs": 30,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3015-Con_tutta_gentileca.krn"
+  },
+  "jrp/Bus/Bus3016-Corps_digne__Dieu_quel_mariage.krn": {
+   "split": "dev",
+   "ordered_pairs": 19,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3016-Corps_digne__Dieu_quel_mariage.krn"
+  },
+  "jrp/Bus/Bus3017-En_soustenant_vostre_querelle.krn": {
+   "split": "dev",
+   "ordered_pairs": 11,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3017-En_soustenant_vostre_querelle.krn"
+  },
+  "jrp/Bus/Bus3018-En_tous_les_lieux.krn": {
+   "split": "dev",
+   "ordered_pairs": 70,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3018-En_tous_les_lieux.krn"
+  },
+  "jrp/Bus/Bus3019-En_voyant_sa_dame.krn": {
+   "split": "dev",
+   "ordered_pairs": 24,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3019-En_voyant_sa_dame.krn"
+  },
+  "jrp/Bus/Bus3020-Estil_merchy.krn": {
+   "split": "dev",
+   "ordered_pairs": 16,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3020-Estil_merchy.krn"
+  },
+  "jrp/Bus/Bus3021-Faites_de_moy.krn": {
+   "split": "dev",
+   "ordered_pairs": 13,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3021-Faites_de_moy.krn"
+  },
+  "jrp/Bus/Bus3022-Faulx_mesdisans.krn": {
+   "split": "dev",
+   "ordered_pairs": 46,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3022-Faulx_mesdisans.krn"
+  },
+  "jrp/Bus/Bus3023-Ha_que_ville_I.krn": {
+   "split": "dev",
+   "ordered_pairs": 25,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3023-Ha_que_ville_I.krn"
+  },
+  "jrp/Bus/Bus3024-Ha_que_ville_II.krn": {
+   "split": "dev",
+   "ordered_pairs": 7,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3024-Ha_que_ville_II.krn"
+  },
+  "jrp/Bus/Bus3025-In_myne_zynn.krn": {
+   "split": "dev",
+   "ordered_pairs": 33,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3025-In_myne_zynn.krn"
+  },
+  "jrp/Bus/Bus3026-Ja_que_li_ne_si_attende.krn": {
+   "split": "dev",
+   "ordered_pairs": 41,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3026-Ja_que_li_ne_si_attende.krn"
+  },
+  "jrp/Bus/Bus3027-Jay_mains_de_biens.krn": {
+   "split": "dev",
+   "ordered_pairs": 20,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3027-Jay_mains_de_biens.krn"
+  },
+  "jrp/Bus/Bus3028-Je_mesbais_de_vous.krn": {
+   "split": "dev",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3028-Je_mesbais_de_vous.krn"
+  },
+  "jrp/Bus/Bus3029-Je_ne_demande_aultre_degre.krn": {
+   "split": "dev",
+   "ordered_pairs": 21,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3029-Je_ne_demande_aultre_degre.krn"
+  },
+  "jrp/Bus/Bus3032-Joye_me_fuit.krn": {
+   "split": "dev",
+   "ordered_pairs": 9,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3032-Joye_me_fuit.krn"
+  },
+  "jrp/Bus/Bus3034-Lautrier_la_pieca.krn": {
+   "split": "dev",
+   "ordered_pairs": 12,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3034-Lautrier_la_pieca.krn"
+  },
+  "jrp/Bus/Bus3035-Lautrier_que_passa.krn": {
+   "split": "dev",
+   "ordered_pairs": 37,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3035-Lautrier_que_passa.krn"
+  },
+  "jrp/Bus/Bus3036-Le_corps_sen_va.krn": {
+   "split": "dev",
+   "ordered_pairs": 21,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3036-Le_corps_sen_va.krn"
+  },
+  "jrp/Bus/Bus3037-Le_monde_est_tel.krn": {
+   "split": "dev",
+   "ordered_pairs": 26,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3037-Le_monde_est_tel.krn"
+  },
+  "jrp/Bus/Bus3038-Ma_demoiselle_ma_maistresse.krn": {
+   "split": "dev",
+   "ordered_pairs": 14,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3038-Ma_demoiselle_ma_maistresse.krn"
+  },
+  "jrp/Bus/Bus3040-Ma_plus_quassez.krn": {
+   "split": "dev",
+   "ordered_pairs": 22,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3040-Ma_plus_quassez.krn"
+  },
+  "jrp/Bus/Bus3041-Ma_tres_souveraine_princesse.krn": {
+   "split": "dev",
+   "ordered_pairs": 16,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3041-Ma_tres_souveraine_princesse.krn"
+  },
+  "jrp/Bus/Bus3042-Ma_vostre_cueur.krn": {
+   "split": "dev",
+   "ordered_pairs": 42,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3042-Ma_vostre_cueur.krn"
+  },
+  "jrp/Bus/Bus3043-Mon_mignault__Gracieuse_plaisante_muniere.krn": {
+   "split": "dev",
+   "ordered_pairs": 18,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3043-Mon_mignault__Gracieuse_plaisante_muniere.krn"
+  },
+  "jrp/Bus/Bus3044-Mon_seul_et_cele_souvenir.krn": {
+   "split": "dev",
+   "ordered_pairs": 14,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3044-Mon_seul_et_cele_souvenir.krn"
+  },
+  "jrp/Bus/Bus3045-O_Fortune_trop_tu_es_dure.krn": {
+   "split": "dev",
+   "ordered_pairs": 26,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3045-O_Fortune_trop_tu_es_dure.krn"
+  },
+  "jrp/Bus/Bus3046-On_a_grant_mal__On_est_bien_malade.krn": {
+   "split": "dev",
+   "ordered_pairs": 19,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3046-On_a_grant_mal__On_est_bien_malade.krn"
+  },
+  "jrp/Bus/Bus3048-Pucellotte_que_dieu_vous_gart.krn": {
+   "split": "dev",
+   "ordered_pairs": 19,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3048-Pucellotte_que_dieu_vous_gart.krn"
+  },
+  "jrp/Bus/Bus3049-Quant_jay_au_cueur.krn": {
+   "split": "dev",
+   "ordered_pairs": 40,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3049-Quant_jay_au_cueur.krn"
+  },
+  "jrp/Bus/Bus3050-Quant_vous_me_ferez.krn": {
+   "split": "dev",
+   "ordered_pairs": 14,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3050-Quant_vous_me_ferez.krn"
+  },
+  "jrp/Bus/Bus3051-Quelque_pauvre_homme_I.krn": {
+   "split": "dev",
+   "ordered_pairs": 28,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3051-Quelque_pauvre_homme_I.krn"
+  },
+  "jrp/Bus/Bus3052-Quelque_pauvre_homme_II.krn": {
+   "split": "dev",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3052-Quelque_pauvre_homme_II.krn"
+  },
+  "jrp/Bus/Bus3054-Seule_a_par_moy.krn": {
+   "split": "dev",
+   "ordered_pairs": 31,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3054-Seule_a_par_moy.krn"
+  },
+  "jrp/Bus/Bus3055-Soudainement_mon_cueur_a_pris.krn": {
+   "split": "dev",
+   "ordered_pairs": 16,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3055-Soudainement_mon_cueur_a_pris.krn"
+  },
+  "jrp/Bus/Bus3056-Terrible_dame.krn": {
+   "split": "dev",
+   "ordered_pairs": 13,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3056-Terrible_dame.krn"
+  },
+  "jrp/Bus/Bus3057-Une_filleresse_destouppes__Sil_y_a_compagnon__Vostre_amour.krn": {
+   "split": "dev",
+   "ordered_pairs": 13,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3057-Une_filleresse_destouppes__Sil_y_a_compagnon__Vostre_amour.krn"
+  },
+  "jrp/Bus/Bus3058-Ung_grand_povre_homme.krn": {
+   "split": "dev",
+   "ordered_pairs": 32,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3058-Ung_grand_povre_homme.krn"
+  },
+  "jrp/Bus/Bus3059-Ung_que_plus_tous_I.krn": {
+   "split": "dev",
+   "ordered_pairs": 16,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3059-Ung_que_plus_tous_I.krn"
+  },
+  "jrp/Bus/Bus3061-Vous_marchez__Marionnette.krn": {
+   "split": "dev",
+   "ordered_pairs": 41,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3061-Vous_marchez__Marionnette.krn"
+  },
+  "jrp/Bus/Bus3062-Vostre_gracieuse_acointance.krn": {
+   "split": "dev",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Bus/Bus3062-Vostre_gracieuse_acointance.krn"
+  },
+  "jrp/Obr/Obr1001a-Missa_Adieu_mes_amours-Kyrie.krn": {
+   "split": "dev",
+   "ordered_pairs": 79,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Obr/Obr1001a-Missa_Adieu_mes_amours-Kyrie.krn"
+  },
+  "jrp/Obr/Obr1001c-Missa_Adieu_mes_amours-Credo.krn": {
+   "split": "dev",
+   "ordered_pairs": 138,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Obr/Obr1001c-Missa_Adieu_mes_amours-Credo.krn"
+  },
+  "jrp/Obr/Obr1001d-Missa_Adieu_mes_amours-Sanctus.krn": {
+   "split": "dev",
+   "ordered_pairs": 119,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Obr/Obr1001d-Missa_Adieu_mes_amours-Sanctus.krn"
+  },
+  "jrp/Obr/Obr1001e-Missa_Adieu_mes_amours-Agnus.krn": {
+   "split": "dev",
+   "ordered_pairs": 31,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Obr/Obr1001e-Missa_Adieu_mes_amours-Agnus.krn"
+  },
+  "jrp/Obr/Obr1002a-Missa_Ave_regina_celorum-Kyrie.krn": {
+   "split": "dev",
+   "ordered_pairs": 95,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Obr/Obr1002a-Missa_Ave_regina_celorum-Kyrie.krn"
+  },
+  "jrp/Obr/Obr1002b-Missa_Ave_regina_celorum-Gloria.krn": {
+   "split": "dev",
+   "ordered_pairs": 124,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Obr/Obr1002b-Missa_Ave_regina_celorum-Gloria.krn"
+  },
+  "jrp/Obr/Obr1002c-Missa_Ave_regina_celorum-Credo.krn": {
+   "split": "dev",
+   "ordered_pairs": 184,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Obr/Obr1002c-Missa_Ave_regina_celorum-Credo.krn"
+  },
+  "jrp/Obr/Obr1002d-Missa_Ave_regina_celorum-Sanctus.krn": {
+   "split": "dev",
+   "ordered_pairs": 133,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Obr/Obr1002d-Missa_Ave_regina_celorum-Sanctus.krn"
+  },
+  "jrp/Obr/Obr1002e-Missa_Ave_regina_celorum-Agnus.krn": {
+   "split": "dev",
+   "ordered_pairs": 132,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Obr/Obr1002e-Missa_Ave_regina_celorum-Agnus.krn"
+  },
+  "jrp/Obr/Obr1007a-Missa_De_Sancto_Martino-Kyrie.krn": {
+   "split": "dev",
+   "ordered_pairs": 28,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Obr/Obr1007a-Missa_De_Sancto_Martino-Kyrie.krn"
+  },
+  "jrp/Obr/Obr2010-Factor_orbis__Veni_domine.krn": {
+   "split": "dev",
+   "ordered_pairs": 226,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Obr/Obr2010-Factor_orbis__Veni_domine.krn"
+  },
+  "jrp/Obr/Obr2012-Inter_preclarissimas_virtutes.krn": {
+   "split": "dev",
+   "ordered_pairs": 93,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Obr/Obr2012-Inter_preclarissimas_virtutes.krn"
+  },
+  "jrp/Obr/Obr2018-Mille_quingentis__Requiem.krn": {
+   "split": "dev",
+   "ordered_pairs": 131,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Obr/Obr2018-Mille_quingentis__Requiem.krn"
+  },
+  "jrp/Obr/Obr2028-Salve_crux.krn": {
+   "split": "dev",
+   "ordered_pairs": 248,
+   "credit": "REENTRY-CREDITS.json#movement/files/jrp/Obr/Obr2028-Salve_crux.krn"
+  },
+  "monteverdi_madrigals/notes/3-09.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 24,
+   "credit": "REENTRY-CREDITS.json#movement/files/monteverdi_madrigals/notes/3-09.notes.tsv"
+  },
+  "monteverdi_madrigals/notes/6-01a.notes.tsv": {
+   "split": "dev",
+   "ordered_pairs": 45,
+   "credit": "REENTRY-CREDITS.json#movement/files/monteverdi_madrigals/notes/6-01a.notes.tsv"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Fronti/fronti_comehor_mn.krn": {
+   "split": "dev",
+   "ordered_pairs": 45,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Fronti/fronti_comehor_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Luzzaschi/luzzaschi_sellauro_mn.krn": {
+   "split": "dev",
+   "ordered_pairs": 64,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Luzzaschi/luzzaschi_sellauro_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Macque/macque_goditipur_mn.krn": {
+   "split": "dev",
+   "ordered_pairs": 35,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Macque/macque_goditipur_mn.krn"
+  },
+  "seils/SEILSdataset/SEILS_with_annotations/Pigna/pigna_giustodis_mn.krn": {
+   "split": "dev",
+   "ordered_pairs": 78,
+   "credit": "REENTRY-CREDITS.json#movement/files/seils/SEILSdataset/SEILS_with_annotations/Pigna/pigna_giustodis_mn.krn"
+  },
+  "MXL/5135608": {
+   "split": "test",
+   "ordered_pairs": 96,
+   "credit": "BAR-CREDITS.json#5135608"
+  },
+  "MXL/5368380": {
+   "split": "test",
+   "ordered_pairs": 146,
+   "credit": "BAR-CREDITS.json#5368380"
+  },
+  "MXL/5609869": {
+   "split": "test",
+   "ordered_pairs": 29,
+   "credit": "BAR-CREDITS.json#5609869"
+  },
+  "MXL/5917354": {
+   "split": "test",
+   "ordered_pairs": 206,
+   "credit": "BAR-CREDITS.json#5917354"
+  },
+  "MXL/5966202": {
+   "split": "test",
+   "ordered_pairs": 3,
+   "credit": "BAR-CREDITS.json#5966202"
+  },
+  "MXL/5967817": {
+   "split": "test",
+   "ordered_pairs": 3,
+   "credit": "BAR-CREDITS.json#5967817"
+  },
+  "MXL/5969016": {
+   "split": "test",
+   "ordered_pairs": 31,
+   "credit": "BAR-CREDITS.json#5969016"
+  },
+  "MXL/5969465": {
+   "split": "test",
+   "ordered_pairs": 1,
+   "credit": "BAR-CREDITS.json#5969465"
+  },
+  "bach_en_fr_suites/notes/BWV806_02_Allemande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 67,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV806_02_Allemande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV806_03_Courante_I.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 17,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV806_03_Courante_I.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV806_04_Courante_II.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 32,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV806_04_Courante_II.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV806_05_Double_I.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 8,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV806_05_Double_I.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV806_06_Double_II.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 1,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV806_06_Double_II.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV806_07_Sarabande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 67,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV806_07_Sarabande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV807_01_Prelude.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 56,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV807_01_Prelude.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV807_02_Allemande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 16,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV807_02_Allemande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV807_03_Courante.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 7,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV807_03_Courante.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV807_04_Sarabande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 65,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV807_04_Sarabande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV807_04a_Agrements_de_la_Sarabande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 64,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV807_04a_Agrements_de_la_Sarabande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV807_06_Bourree_II.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 25,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV807_06_Bourree_II.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV808_03_Courante.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 12,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV808_03_Courante.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV808_04_Sarabande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 8,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV808_04_Sarabande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV808_04a_Agrements_de_la_Sarabande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 8,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV808_04a_Agrements_de_la_Sarabande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV808_07_Gigue.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 6,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV808_07_Gigue.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV809_01_Prelude.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 46,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV809_01_Prelude.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV809_02_Allemande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 46,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV809_02_Allemande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV809_03_Courante.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 5,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV809_03_Courante.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV809_04_Sarabande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 33,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV809_04_Sarabande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV809_06_Menuett_II.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 1,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV809_06_Menuett_II.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV809_07_Gigue.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 1,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV809_07_Gigue.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV810_01_Prelude.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 66,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV810_01_Prelude.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV810_02_Allemande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 3,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV810_02_Allemande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV810_03_Courante.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 11,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV810_03_Courante.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV810_04_Sarabande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 47,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV810_04_Sarabande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV810_06_Passepied_II.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 17,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV810_06_Passepied_II.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV810_07_Gigue.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 47,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV810_07_Gigue.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV811_01_Prelude.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 137,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV811_01_Prelude.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV811_02_Allemande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 33,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV811_02_Allemande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV811_03_Courante.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 5,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV811_03_Courante.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV811_04_Sarabande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 39,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV811_04_Sarabande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV811_05_Double.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 29,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV811_05_Double.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV811_06_Gavotte_I.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 40,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV811_06_Gavotte_I.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV812_01_Allemande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 42,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV812_01_Allemande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV812_02_Courante.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 33,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV812_02_Courante.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV812_03_Sarabande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 77,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV812_03_Sarabande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV812_04_Menuett_I.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 12,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV812_04_Menuett_I.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV812_05_Menuett_II.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 33,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV812_05_Menuett_II.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV812_06_Gigue.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 13,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV812_06_Gigue.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV813_01_Allemande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 52,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV813_01_Allemande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV813_02_Courante.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 2,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV813_02_Courante.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV813_03_Sarabande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 2,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV813_03_Sarabande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV814_02_Courante.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 11,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV814_02_Courante.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV814_03_Sarabande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 25,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV814_03_Sarabande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV814_04_Gavotte.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 10,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV814_04_Gavotte.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV814_06_Trio.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 22,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV814_06_Trio.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV815_01_Allemande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 44,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV815_01_Allemande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV815_03_Sarabande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 5,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV815_03_Sarabande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV815_07_Gigue.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 3,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV815_07_Gigue.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV816_01_Allemande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 20,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV816_01_Allemande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV816_02_Courante.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 2,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV816_02_Courante.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV816_03_Sarabande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 4,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV816_03_Sarabande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV816_04_Gavotte.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 11,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV816_04_Gavotte.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV816_06_Loure.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 14,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV816_06_Loure.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV816_07_Gigue.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 28,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV816_07_Gigue.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV817_03_Sarabande.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 26,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV817_03_Sarabande.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV817_04_Gavotte.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 14,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV817_04_Gavotte.notes.tsv"
+  },
+  "bach_en_fr_suites/notes/BWV817_08_Menuett.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 1,
+   "credit": "REENTRY-CREDITS.json#movement/files/bach_en_fr_suites/notes/BWV817_08_Menuett.notes.tsv"
+  },
+  "corelli/notes/op04n01a.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n01a.notes.tsv"
+  },
+  "corelli/notes/op04n01b.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 44,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n01b.notes.tsv"
+  },
+  "corelli/notes/op04n01c.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 1,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n01c.notes.tsv"
+  },
+  "corelli/notes/op04n02a.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 10,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n02a.notes.tsv"
+  },
+  "corelli/notes/op04n02b.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 21,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n02b.notes.tsv"
+  },
+  "corelli/notes/op04n02d.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 36,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n02d.notes.tsv"
+  },
+  "corelli/notes/op04n03a.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 19,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n03a.notes.tsv"
+  },
+  "corelli/notes/op04n03b.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 85,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n03b.notes.tsv"
+  },
+  "corelli/notes/op04n03c.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 5,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n03c.notes.tsv"
+  },
+  "corelli/notes/op04n03d.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 13,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n03d.notes.tsv"
+  },
+  "corelli/notes/op04n04a.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 9,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n04a.notes.tsv"
+  },
+  "corelli/notes/op04n04b.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 46,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n04b.notes.tsv"
+  },
+  "corelli/notes/op04n04c.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 9,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n04c.notes.tsv"
+  },
+  "corelli/notes/op04n04d.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 50,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n04d.notes.tsv"
+  },
+  "corelli/notes/op04n05a.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 16,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n05a.notes.tsv"
+  },
+  "corelli/notes/op04n05b.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 11,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n05b.notes.tsv"
+  },
+  "corelli/notes/op04n05c.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 31,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n05c.notes.tsv"
+  },
+  "corelli/notes/op04n05d.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 19,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n05d.notes.tsv"
+  },
+  "corelli/notes/op04n06a.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 1,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n06a.notes.tsv"
+  },
+  "corelli/notes/op04n06b.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 25,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n06b.notes.tsv"
+  },
+  "corelli/notes/op04n06c.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 6,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n06c.notes.tsv"
+  },
+  "corelli/notes/op04n06d.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 57,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n06d.notes.tsv"
+  },
+  "corelli/notes/op04n06e.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 7,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n06e.notes.tsv"
+  },
+  "corelli/notes/op04n06f.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 37,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n06f.notes.tsv"
+  },
+  "corelli/notes/op04n06g.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 54,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n06g.notes.tsv"
+  },
+  "corelli/notes/op04n07a.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n07a.notes.tsv"
+  },
+  "corelli/notes/op04n07b.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 29,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n07b.notes.tsv"
+  },
+  "corelli/notes/op04n07d.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 4,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n07d.notes.tsv"
+  },
+  "corelli/notes/op04n07e.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 51,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n07e.notes.tsv"
+  },
+  "corelli/notes/op04n08a.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 22,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n08a.notes.tsv"
+  },
+  "corelli/notes/op04n08b.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 2,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n08b.notes.tsv"
+  },
+  "corelli/notes/op04n09a.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 21,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n09a.notes.tsv"
+  },
+  "corelli/notes/op04n09b.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 53,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n09b.notes.tsv"
+  },
+  "corelli/notes/op04n09c.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 22,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n09c.notes.tsv"
+  },
+  "corelli/notes/op04n09d.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 31,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n09d.notes.tsv"
+  },
+  "corelli/notes/op04n10b.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 54,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n10b.notes.tsv"
+  },
+  "corelli/notes/op04n10c.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 2,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n10c.notes.tsv"
+  },
+  "corelli/notes/op04n10d.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 14,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n10d.notes.tsv"
+  },
+  "corelli/notes/op04n10e.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 30,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n10e.notes.tsv"
+  },
+  "corelli/notes/op04n11a.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 8,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n11a.notes.tsv"
+  },
+  "corelli/notes/op04n11b.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 27,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n11b.notes.tsv"
+  },
+  "corelli/notes/op04n11c.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 1,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n11c.notes.tsv"
+  },
+  "corelli/notes/op04n12a.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 17,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n12a.notes.tsv"
+  },
+  "corelli/notes/op04n12b.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 66,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n12b.notes.tsv"
+  },
+  "corelli/notes/op04n12c.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 27,
+   "credit": "REENTRY-CREDITS.json#movement/files/corelli/notes/op04n12c.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n06swv311_Habe_deine_Lust_an_dem_Herren.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 84,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n06swv311_Habe_deine_Lust_an_dem_Herren.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n07swv312_Herr,_ich_hoffe_darauf.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 49,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n07swv312_Herr,_ich_hoffe_darauf.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n08swv313_Bone_Jesu,_verbum_Patris.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 123,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n08swv313_Bone_Jesu,_verbum_Patris.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n09swv314_Verbum_caro_factum.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 61,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n09swv314_Verbum_caro_factum.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n10swv315_Hodie_Christus_natus_est.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 40,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n10swv315_Hodie_Christus_natus_est.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n12swv317_Meister,_wir_haben_die_ganze_Nacht_gearbeitet.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 18,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n12swv317_Meister,_wir_haben_die_ganze_Nacht_gearbeitet.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n13swv318_Die_Furcht_des_Herren.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 19,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n13swv318_Die_Furcht_des_Herren.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n15swv320_Ich_bin_jung_gewesen_und_bin_alt_worden.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 2,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n15swv320_Ich_bin_jung_gewesen_und_bin_alt_worden.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n16swv321_Herr,_wenn_ich_nur_dich.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 99,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n16swv321_Herr,_wenn_ich_nur_dich.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n17swv322_Rorate,_rorate_coeli.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 33,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n17swv322_Rorate,_rorate_coeli.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n18swv323_Joseph,_du_Sohn_David.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 9,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n18swv323_Joseph,_du_Sohn_David.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n19swv324_Ich_bin_die_Auferstehung.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 34,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n19swv324_Ich_bin_die_Auferstehung.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n20swv325_Die_Seele_Christi_heilige_mich.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 1,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n20swv325_Die_Seele_Christi_heilige_mich.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n21swv326_Ich_ruf_zu_dir,_Herr_Jesu_Christ.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 44,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n21swv326_Ich_ruf_zu_dir,_Herr_Jesu_Christ.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n22swv327_Allein_Gott_in_der_Höh.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 23,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n22swv327_Allein_Gott_in_der_Höh.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n23swv328_Veni,_Sancte_Spiritus.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 72,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n23swv328_Veni,_Sancte_Spiritus.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n24swv329_Ist_Gott_für_uns.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 24,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n24swv329_Ist_Gott_für_uns.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n25swv330_Wer_will_uns_scheiden_von_der_Liebe_Gottes.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 26,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n25swv330_Wer_will_uns_scheiden_von_der_Liebe_Gottes.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n26swv331_Die_Stimm_des_Herren_gehet_auf_den_Wassern.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 9,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n26swv331_Die_Stimm_des_Herren_gehet_auf_den_Wassern.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n27swv332_Jubilate_Deo_omnis_terra.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 94,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n27swv332_Jubilate_Deo_omnis_terra.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n30swv335_Was_betrübst_du_dich,_meine_Seele.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 96,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n30swv335_Was_betrübst_du_dich,_meine_Seele.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n31swv336_Quemadmodum_desiderat_cervus.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 47,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n31swv336_Quemadmodum_desiderat_cervus.notes.tsv"
+  },
+  "kleine_geistliche_konzerte/notes/op09n32swv337_Aufer_immensam.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 21,
+   "credit": "REENTRY-CREDITS.json#movement/files/kleine_geistliche_konzerte/notes/op09n32swv337_Aufer_immensam.notes.tsv"
+  },
+  "sweelinck_keyboard/notes/SwWV258_fantasia_cromatica.notes.tsv": {
+   "split": "test",
+   "ordered_pairs": 233,
+   "credit": "REENTRY-CREDITS.json#movement/files/sweelinck_keyboard/notes/SwWV258_fantasia_cromatica.notes.tsv"
+  }
+ },
+ "sonatas": {
+  "scarlatti_sonatas/notes/K001.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K001.notes.tsv",
+   "group": "K001",
+   "author": "Domenico Scarlatti",
+   "sha256": "133c2b84e0a6bba06e0aed36420a24d72b6000f3234e20ddcc3d0b9611ceffce",
+   "credits": {
+    "annotators": "unknown (0.0.0), Davor Krkljus (2.3.0)",
+    "reviewers": "DK, JH",
+    "workTitle": "Sonata",
+    "source": "http://musescore.com/user/32231854/scores/6325165",
+    "title_text": "Sonata, K.1",
+    "typesetter": "https://musescore.com/pongpob_c_"
+   }
+  },
+  "scarlatti_sonatas/notes/K003.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K003.notes.tsv",
+   "group": "K003",
+   "author": "Domenico Scarlatti",
+   "sha256": "2e44846b9cc2c07e9b562980e45576fb98d7a8290ccc3a863f9d642f83e61e49",
+   "credits": {
+    "annotators": "unknown (0.0.0), Davor Krkljus (2.3.0)",
+    "reviewers": "DK, JH",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.3",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K004.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K004.notes.tsv",
+   "group": "K004",
+   "author": "Domenico Scarlatti",
+   "sha256": "6e4fd6d2254dab65281d6e1f302452de6216fb495ae3e23bb7517c4370759cce",
+   "credits": {
+    "annotators": "unknown (0.0.0), Ehsan Mohagheghi Fard (2.3.0)",
+    "reviewers": "EMF, JH",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.4",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K005.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K005.notes.tsv",
+   "group": "K005",
+   "author": "Domenico Scarlatti",
+   "sha256": "4b200dfb4aecb171af25ea570fb9d8751545de00baab20004fcfdcd12d476e6f",
+   "credits": {
+    "annotators": "unknown (0.0.0), Sylvie Tran (2.3.0)",
+    "reviewers": "ST, JH",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.5",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K006.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K006.notes.tsv",
+   "group": "K006",
+   "author": "Domenico Scarlatti",
+   "sha256": "7d4d32c3c576e734dda270361b646e1ac27c3ebcb0c9237537fd0320dbf2f633",
+   "credits": {
+    "annotators": "unknown (0.0.0), Ehsan Mohagheghi Fard (2.3.0)",
+    "reviewers": "EMF, JH",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.6",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K007.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K007.notes.tsv",
+   "group": "K007",
+   "author": "Domenico Scarlatti",
+   "sha256": "a9215ed1ebc37dd475969e16f48bcb4351752b3321f758cc91f9c0a9e38eb766",
+   "credits": {
+    "annotators": "unknown (0.0.0), Davor Krkljus (2.3.0)",
+    "reviewers": "DK, AB",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.7",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K008.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K008.notes.tsv",
+   "group": "K008",
+   "author": "Domenico Scarlatti",
+   "sha256": "15670cd05f0d50cd2dd92d24db627520cf2e4c7fb2f1c520a29da3d6ebe063d6",
+   "credits": {
+    "annotators": "unknown, Sylvie Tran (2.3.0)",
+    "reviewers": "ST, AB",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.8",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K009.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K009.notes.tsv",
+   "group": "K009",
+   "author": "Domenico Scarlatti",
+   "sha256": "0922b282a07331fe7219042aab956857b3707e8d7c8b3f4f2ba366e2c836b434",
+   "credits": {
+    "annotators": "unknown (0.0.0), Sylvie Tran (2.3.0)",
+    "reviewers": "ST, JH",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.9",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K010.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K010.notes.tsv",
+   "group": "K010",
+   "author": "Domenico Scarlatti",
+   "sha256": "05e59e8b83c9cc01cfd2fbd36b02cdedcb756cead8c21ce061ba87dcc0c339a6",
+   "credits": {
+    "annotators": "unknown (0.0.0), Davor Krkljus (2.3.0)",
+    "reviewers": "DK, ST",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.10",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K011.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K011.notes.tsv",
+   "group": "K011",
+   "author": "Domenico Scarlatti",
+   "sha256": "66902d056e9fdd0f91aae9094a61d1aa54cf9da5418806bf467fda6daea9e35c",
+   "credits": {
+    "annotators": "unknown, Adrian Nagel (2.3.0)",
+    "reviewers": "DK",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.11",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K012.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K012.notes.tsv",
+   "group": "K012",
+   "author": "Domenico Scarlatti",
+   "sha256": "de2fa261fa4e7f5e11fd29b07cde3d759f0cdb7c2ebbc195f3f0def80ed36961",
+   "credits": {
+    "annotators": "unknown, Adrian Nagel (2.3.0)",
+    "reviewers": "DK",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.12",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K013.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K013.notes.tsv",
+   "group": "K013",
+   "author": "Domenico Scarlatti",
+   "sha256": "4a1804c1dc7bb3c8bf1a5409017b3ab8f44721eb46c037485b5dc1b68ddf260f",
+   "credits": {
+    "annotators": "unknown (0.0.0), Davor Krkljus (2.3.0)",
+    "reviewers": "DK",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.13",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K017.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K017.notes.tsv",
+   "group": "K017",
+   "author": "Domenico Scarlatti",
+   "sha256": "47826e73f8404742e48b8c44c931535690dbfeacae9871dcab024068ccd848b4",
+   "credits": {
+    "annotators": "unknown (0.0.0), Davor Krkljus (2.3.0)",
+    "reviewers": "DK, AB",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.17",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K018.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K018.notes.tsv",
+   "group": "K018",
+   "author": "Domenico Scarlatti",
+   "sha256": "d501725186d6a673f81cf0da6135e2e4a8f9cd496bc8ecf427575a4e0d8904b4",
+   "credits": {
+    "annotators": "unknown (0.0.0), Davor Krkljus (2.3.0)",
+    "reviewers": "DK, ST",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.18",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K019.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K019.notes.tsv",
+   "group": "K019",
+   "author": "Domenico Scarlatti",
+   "sha256": "aa96f96ab4c50f5d4379bdc5b675763957e7e482fc8201e681b75367f9c21346",
+   "credits": {
+    "annotators": "unknown (0.0.0), Davor Krkljus (2.3.0)",
+    "reviewers": "DK",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.19",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K020.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K020.notes.tsv",
+   "group": "K020",
+   "author": "Domenico Scarlatti",
+   "sha256": "b6d39d3ce0fb2192505a753d1c09739d271dd4c7c4f6f0c784373dc5024343d7",
+   "credits": {
+    "annotators": "unknown (0.0.0), Davor Krkljus (2.3.0)",
+    "reviewers": "DK, ST",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.20",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K021.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K021.notes.tsv",
+   "group": "K021",
+   "author": "Domenico Scarlatti",
+   "sha256": "9f7867808962c85350c4f93c769b5af74453440fc0fd9401b9a986052e628d1b",
+   "credits": {
+    "annotators": "unknown (0.0.0), Davor Krkljus (2.3.0)",
+    "reviewers": "DK, ST",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.21",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K022.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K022.notes.tsv",
+   "group": "K022",
+   "author": "Domenico Scarlatti",
+   "sha256": "f6ce96f80aa393050447bba7e8989e61d92d03df994c02ceda11eae80a5b32fd",
+   "credits": {
+    "annotators": "unknown (0.0.0), Davor Krkljus (2.3.0)",
+    "reviewers": "DK, ST",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.22",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K023.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K023.notes.tsv",
+   "group": "K023",
+   "author": "Domenico Scarlatti",
+   "sha256": "6f05b191e8d107fa185cdeaa4efb86929257e3abaa4a39b81f60f1a1f7c06ec8",
+   "credits": {
+    "annotators": "unknown (0.0.0), Davor Krkljus (2.3.0)",
+    "reviewers": "DK, ST",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.23",
+    "typesetter": "Johannes Hentschel"
+   }
+  },
+  "scarlatti_sonatas/notes/K025.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K025.notes.tsv",
+   "group": "K025",
+   "author": "Domenico Scarlatti",
+   "sha256": "dab03eac9592a6e98a72caacff9dd7ee7e761007fadca2260eb795a6b8e6f031",
+   "credits": {
+    "annotators": "unknown (0.0.0), Davor Krkljus (2.3.0)",
+    "reviewers": "DK, ST",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.25",
+    "typesetter": "Tom Schreyer"
+   }
+  },
+  "scarlatti_sonatas/notes/K027.notes.tsv": {
+   "source": "scarlatti_sonatas",
+   "file": "notes/K027.notes.tsv",
+   "group": "K027",
+   "author": "Domenico Scarlatti",
+   "sha256": "1b0353162af83a8a2db2758bc4a2f44a444f81120a4518fa03b8fabb21e123b0",
+   "credits": {
+    "annotators": "unknown (0.0.0), Davor Krkljus (2.3.0)",
+    "reviewers": "DK, ST",
+    "workTitle": "Sonata",
+    "title_text": "Sonata, K.27",
+    "typesetter": "Tom Schreyer"
+   }
+  }
+ }
+}

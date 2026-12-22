@@ -1,0 +1,20 @@
+{
+  "stages": {
+    "before-fit": [
+      "data/train-bars.json.gz",
+      "data/dev-bars.json.gz"
+    ],
+    "before-test": [
+      "data/test-bars.json.gz",
+      "fits/models.json.gz",
+      "fits/selection.json"
+    ]
+  },
+  "sha256": {
+    "data/train-bars.json.gz": "02d2e4f3de1c800e922afd6ea9f5d867777531e40ca55f67b43a9ac47e973f5a",
+    "data/dev-bars.json.gz": "2f3516967e4e69c6f343f64f193a3f96c09a60784e6164223e89404316c2e277",
+    "data/test-bars.json.gz": "8b28c0f0b74b4d290f0d244ead3343f00a5f0cfa54f57e2115784d058b306375",
+    "fits/models.json.gz": "3c7b89609872c60158e2f8ef62d44f6f5da0079522907012d6c9f0b6f3d37fec",
+    "fits/selection.json": "e835d42f4b7e393dbf5b14d1f4f3138850adbd3a629e9e77f6253a726d25fc4e"
+  }
+}

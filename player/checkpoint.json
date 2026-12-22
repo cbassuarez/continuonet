@@ -1,8 +1,8 @@
 {
-  "version": "R009-study",
+  "version": "R012-study",
   "status": "held",
   "runtime": "Events",
-  "entry": "reader.reentry",
+  "entry": "reader.answers",
   "right": "reading",
   "rh_options": {
     "continuation": "selected",
@@ -10,7 +10,10 @@
     "texture": "off",
     "period": false,
     "chain23": "selected",
-    "return24": "selected"
+    "mobile24": true,
+    "bar26": "open",
+    "response27": "selected",
+    "guard_approaches": true
   },
   "compatibility_entry": "play.perform",
   "instruments": [
@@ -76,13 +79,14 @@
     "models/texture.json": "95e8768fe65f1c19f530c36c6dbd817cc9e1698518c2f446f23cb199b82048c9",
     "models/period_lines.json": "526b222aa5f3322f42b3467d336cda694f9fb0ead5a5dfaad65a509966f1111e",
     "models/chains23.json": "b6edd461a40381923b9f75ac17f2ab6a85cc8fbb99399268dc3fdd343231954f",
-    "models/return24.json": "5419e19066c5b73cd94f3737d1999c5d57cbf45c110b3efb0a4f601fea38e9a2"
+    "models/return24.json": "5419e19066c5b73cd94f3737d1999c5d57cbf45c110b3efb0a4f601fea38e9a2",
+    "models/bar26.json": "d83c4abbcac68d10b5aa4b92b9abf93e80ce8b00e56ff827b58ebb293b7402b0",
+    "models/answer27.json": "e00c08987d752dc29163fcc0133eef0bacaa48bc53b6bba16a5ba3213899bea8"
   },
   "derived_from": {
-    "version": "R008-study",
-    "events": "40ed871c597d8b014d075719028a16922a9d6665721fb384d8e748561c40a88c",
-    "pretrained": "a0090b997e119b1b42b1108758aa4b48ff4c380c377c2b01f8ae4a9efb1fd774",
-    "frozen_weights": 56
+    "version": "R009-study",
+    "events": "57aab4dfb51ee3487f708fa5a616274b7c5d19bacded69ed3eb11b3e427e9125",
+    "bank": "5ad500fe2ae48b724768885028145f339ae243da823db0cebcafe65b67e77d1f"
   },
   "training": {
     "parent": {
@@ -135,6 +139,26 @@
       "played_positions": 1375,
       "uniquely_written_sites": 198,
       "models": "models/return24.json"
+    },
+    "bar26": {
+      "source_bars": 2682,
+      "beat_targets": 9297,
+      "contours": 942,
+      "history": "preceding bar only",
+      "file": "models/bar26.json"
+    },
+    "answer27": {
+      "examples": 38725,
+      "spans": 20658,
+      "files": 624,
+      "groups": 363,
+      "feature": "context",
+      "classes": [
+        "stay",
+        "together",
+        "independent"
+      ],
+      "file": "models/answer27.json"
     }
   },
   "inference_checks": {
@@ -213,7 +237,8 @@
     "inspection": "reader.approaches",
     "option": "guard_approaches",
     "default": false,
-    "experimental": true
+    "experimental": true,
+    "answers": true
   },
   "presets": {
     "local": {
@@ -233,6 +258,20 @@
         "period": true,
         "patterns": true
       }
+    },
+    "answers": {
+      "entry": "reader.answers",
+      "options": {
+        "continuation": "selected",
+        "patterns": true,
+        "texture": "off",
+        "period": false,
+        "chain23": "selected",
+        "mobile24": true,
+        "bar26": "open",
+        "response27": "selected",
+        "guard_approaches": true
+      }
     }
   },
   "local_tests": {
@@ -248,7 +287,7 @@
     "sha256": "6f52771f3886254b6de305a6b6e770a756b94e3db7de9bb6d5112aa54840db6d",
     "unchanged_weights": 55
   },
-  "parent": "R008-study",
+  "parent": "R009-study",
   "chain_checks": {
     "controls": {
       "classes": 3,
@@ -268,5 +307,19 @@
     }
   },
   "default_entry": "reader.chains",
-  "automatic_promotion": false
+  "automatic_promotion": false,
+  "answer_tests": {
+    "sixths": "65b1bd239dadf91828dfde7d53a6de989caae56ebc4151fa7244718a725bbfe7",
+    "full": "739096c62540bf1c557dbb11c39b918efa6e4903c5e3805694db45a5ba8aa443",
+    "masked": "be7591af7c28ff7a3ad7b666864684624aab4efd47715ea23b6ed772f48cfd32",
+    "first_new_attack": [
+      11801,
+      62
+    ],
+    "notes": [
+      246,
+      239
+    ]
+  },
+  "hold_reason": "Fewer than 90% of the reference scalar runs"
 }

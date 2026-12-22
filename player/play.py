@@ -249,6 +249,7 @@ def project_slot(env,i,kb,donor,mode,rng,rare,line,probe=False):
             kb.count['ornaments']+=1
             break
     events+=strand
+    if getattr(env,'bar26',None) and mode=='divide' and kb.memory.spare(i):mode='spread'
     if special is None and mode=='divide' and len(free)>=2 and duration>=.48 and not final:
         # Break the chord over the beat. Inherit rank order and intervals
         # from the donor when its attacks really were separated in time.
@@ -423,6 +424,9 @@ def _run(env,seed,params,trace=None,probe=-1,forced_rare=-1,history='played',det
         kb.right=Player(env,kb,seed,right,**(rh_options or {}))
     import performer9
     controller=performer9.Player if memory in performer9.MODES else variation.Player
+    if getattr(env,'bar26',None):
+        import passage26
+        controller=passage26.Player
     kb.memory=controller(env,seed if choice_seed is None else choice_seed,memory,timing,adjustment,memory_trace,edit)
     acts=[];measure=[];log=[];bankrows=[]
     previous=np.zeros(18);older=np.zeros(18);total=np.zeros(18)
@@ -452,7 +456,7 @@ def _run(env,seed,params,trace=None,probe=-1,forced_rare=-1,history='played',det
             density=book['center'][profile,0]
             base=np.array([1.15, .16, -.21+.4*density, -.76+.7*density])
             style,style_logits=choose(base,f,strand_noise[j],'strand',params,trace)
-            strand=strands.line(style-1,env.qlen,np.random.default_rng(strand_seeds[j])) if style else []
+            strand=strands.line(style-1,env.qlen,np.random.default_rng(strand_seeds[j])) if style and not getattr(kb.memory,"period26",False) else []
             strand=kb.memory.compose(j,style,strand,strand_seeds[j])
             voicing8.refine(env,kb,j,strand,seed,protect)
             local=[(tick(a+j*env.qlen),tick(b+j*env.qlen),p) for a,b,p in strand]
@@ -611,6 +615,6 @@ def perform(text,bass=None,key='C',meter=3,bpm=78,passes=1,instrument='harpsicho
     if audit['misses']:raise ValueError(('projection missed',audit['misses'][:1]))
     return dict(**env.tag,**({'fingering':kb.witness} if hasattr(kb,'witness') else {}),right=requested,cadence_pairs=kb.cad.log if kb.cad else [],
         registration=kb.cad.registration if kb.cad else dict(rank='8',from_event=0),voicelines=kb.right.log if kb.right else [],bass=[[e['b'],e['on'],e['d'],1] for e in env.score],policy=policy,
-        history=history,actions=notes,plans=env.markers,forget=forget,memory=kb.memory.log,recall=memory,timing_mode=timing,trajectory=trajectory,events=raw,
+        history=history,actions=notes,plans=env.markers,forget=forget,memory=kb.memory.log,recall=getattr(env,"bar26",memory),timing_mode=timing,trajectory=trajectory,events=raw,
         structure=[dict(**asdict(s),voicing=u) for s,u in zip(env.sl,env.path)],
         cadential=cadence9.describe(env) if env.guarded else {},counterpoint=env.cp,corrections=dict(kb.count),length=env.markers[-1]['end'])
