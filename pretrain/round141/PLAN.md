@@ -1,0 +1,9 @@
+# Let the arrival speak before returning to it
+
+I want the listener to hear where the bass has arrived. The other hand can give the chord another breath as its sound fades. I would leave the bass where it is, keep every preparation, and come back to more than one free key in a long space. If I am already playing a line, leave it alone.
+
+The twenty R139 bass families are now exposed. Among 22 long spans with more than three seconds below the direct-key threshold, 16 are half or evaded arrivals. Twelve of those are plain. One additional evaded arrival at 2.994 seconds was inspected because of a trial refusal. A guard originally meant to preserve cadential gestures withholds sound even when the gesture is just an initial chord.
+
+Preserve the first solution and the R128 and R140 trials on ordinary hosts. Offer a single extra hand reading only for an interior half or evaded arrival with no movement after placement, at least a full measure, a substantial dry tail and more than one free finger. Preserve the opening chord, any mandated entry, departure or transfer, every other attack and release, the local third, tempo, register and following grip. Use the existing grouped hand policy and learned timing. No newly invented pitches. Reject an unprovable proposal entirely. Leave the organ, explicit omissions, unset or zero amounts, protected gestures, dance sections, terminal phrases and unreached preview out. Measure the actual first release and last pluck. Separately investigate a movement whose landing has only one free finger.
+
+Test unrevised controls and the R139 stress set. Then test different approaches and new long arrivals with a separate set of keys, tempi and meters. Keep the V and v arrivals distinct. Exclude recordings, private reviews, and the post-training trials. An estimate of direct-key life tests the disappearance of sound. It is not a listening preference.

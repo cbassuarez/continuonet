@@ -1,0 +1,1620 @@
+{
+ "cadences": {
+  "further": {
+   "requests": "b6471a792ebd3150e3e0caa99b20b76c757c50ec0155a4b5c7bc36a9f502db1c",
+   "rounds": {
+    "142": {
+     "actual": 31,
+     "byThird": {
+      "V": 16,
+      "v": 15
+     },
+     "contacts": 6270,
+     "keys": "dcca5b1bb679bf1ef633c00c7293791c7eb63478a2a57ed6c8ce59d1718937fb"
+    },
+    "148": {
+     "actual": 33,
+     "against142": {
+      "after": {
+       "added": 12,
+       "contacts": 120,
+       "edgeCount": 4,
+       "inside": 16,
+       "medianAttackMs": 44.66,
+       "medianReleaseMs": 318.41,
+       "medianToDecayMs": 4111.84,
+       "onApproach": 0,
+       "returningRoot": 2,
+       "weakMs": 51.85
+      },
+      "before": {
+       "added": 0,
+       "contacts": 97,
+       "inside": 4,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 4398.29
+      },
+      "count": 2,
+      "gained": 2,
+      "lost": 0,
+      "others": {},
+      "weakRiseMs": -1982.75
+     },
+     "byThird": {
+      "V": 17,
+      "v": 16
+     },
+     "contacts": 6293,
+     "keys": "edb7144b527be7b518b9df71f55c7a37e28adefbb8499df5e04aa04ed45ed887"
+    }
+   },
+   "tested": 96
+  },
+  "guard": {
+   "requests": "3f55610c2d8f179fce19e4474447b4a438cd48eecbffb23485b4302fee018327",
+   "rounds": {
+    "142": {
+     "actual": 63,
+     "byThird": {
+      "V": 28,
+      "v": 35
+     },
+     "contacts": 9340,
+     "keys": "0ae4ece7fa8778803240a17dfc39f5f746707ce04544a51f175be2452e8ac96b"
+    },
+    "144": {
+     "actual": 63,
+     "against142": {
+      "after": {
+       "added": 0,
+       "contacts": 0,
+       "inside": 0,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 0
+      },
+      "before": {
+       "added": 0,
+       "contacts": 0,
+       "inside": 0,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 0
+      },
+      "count": 0,
+      "gained": 0,
+      "lost": 0,
+      "others": {},
+      "weakRiseMs": 0
+     },
+     "byThird": {
+      "V": 28,
+      "v": 35
+     },
+     "contacts": 9340,
+     "keys": "0ae4ece7fa8778803240a17dfc39f5f746707ce04544a51f175be2452e8ac96b"
+    },
+    "146": {
+     "actual": 63,
+     "against142": {
+      "after": {
+       "added": 0,
+       "contacts": 0,
+       "inside": 0,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 0
+      },
+      "before": {
+       "added": 0,
+       "contacts": 0,
+       "inside": 0,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 0
+      },
+      "count": 0,
+      "gained": 0,
+      "lost": 0,
+      "others": {},
+      "weakRiseMs": 0
+     },
+     "byThird": {
+      "V": 28,
+      "v": 35
+     },
+     "contacts": 9340,
+     "keys": "0ae4ece7fa8778803240a17dfc39f5f746707ce04544a51f175be2452e8ac96b"
+    },
+    "148": {
+     "actual": 63,
+     "against142": {
+      "after": {
+       "added": 0,
+       "contacts": 0,
+       "inside": 0,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 0
+      },
+      "before": {
+       "added": 0,
+       "contacts": 0,
+       "inside": 0,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 0
+      },
+      "count": 0,
+      "gained": 0,
+      "lost": 0,
+      "others": {},
+      "weakRiseMs": 0
+     },
+     "byThird": {
+      "V": 28,
+      "v": 35
+     },
+     "contacts": 9340,
+     "keys": "0ae4ece7fa8778803240a17dfc39f5f746707ce04544a51f175be2452e8ac96b"
+    }
+   },
+   "tested": 108
+  },
+  "later": {
+   "against146": {
+    "after": {
+     "added": 41,
+     "contacts": 530,
+     "edgeCount": 14,
+     "inside": 55,
+     "medianAttackMs": 31.11,
+     "medianReleaseMs": 391.21,
+     "medianToDecayMs": 1325.49,
+     "onApproach": 3,
+     "returningRoot": 7,
+     "weakMs": 583.79
+    },
+    "before": {
+     "added": 35,
+     "contacts": 524,
+     "edgeCount": 14,
+     "inside": 49,
+     "medianAttackMs": 31.11,
+     "medianReleaseMs": 391.21,
+     "medianToDecayMs": 1325.49,
+     "onApproach": 3,
+     "returningRoot": 0,
+     "weakMs": 2717.75
+    },
+    "count": 7,
+    "gained": 0,
+    "lost": 0,
+    "others": {},
+    "weakRiseMs": 0.0
+   },
+   "backoff": {
+    "after": {
+     "added": 5,
+     "contacts": 59,
+     "edgeCount": 2,
+     "inside": 7,
+     "medianAttackMs": 46.23,
+     "medianReleaseMs": 174.6,
+     "medianToDecayMs": 752.66,
+     "onApproach": 3,
+     "returningRoot": 0,
+     "weakMs": 138.67
+    },
+    "before": {
+     "added": 4,
+     "contacts": 56,
+     "edgeCount": 2,
+     "inside": 7,
+     "medianAttackMs": 44.91,
+     "medianReleaseMs": 836.4,
+     "medianToDecayMs": 2376.45,
+     "onApproach": 0,
+     "returningRoot": 0,
+     "weakMs": 1.32
+    },
+    "count": 1,
+    "gained": 1,
+    "lost": 0,
+    "others": {},
+    "weakRiseMs": 137.35
+   },
+   "requests": "fa7bdb73657c8c473619158afc8de108f06f9cdb4db2654a5e3f06cb888e39bb",
+   "rounds": {
+    "142": {
+     "actual": 57,
+     "byThird": {
+      "V": 27,
+      "v": 30
+     },
+     "contacts": 10882,
+     "keys": "10102c0d7cf21a088bdc11edbd374447d6e9709dc0e5623631b6df32d303f059"
+    },
+    "144": {
+     "actual": 67,
+     "against142": {
+      "after": {
+       "added": 32,
+       "contacts": 725,
+       "edgeCount": 20,
+       "inside": 52,
+       "medianAttackMs": 37.81,
+       "medianReleaseMs": 417.41,
+       "medianToDecayMs": 1198.88,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 13954.27
+      },
+      "before": {
+       "added": 0,
+       "contacts": 689,
+       "edgeCount": 6,
+       "inside": 32,
+       "medianAttackMs": 104.6,
+       "medianReleaseMs": 312.96,
+       "medianToDecayMs": 312.96,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 38109.21
+      },
+      "count": 10,
+      "gained": 10,
+      "lost": 0,
+      "others": {},
+      "weakRiseMs": 163.77
+     },
+     "byThird": {
+      "V": 32,
+      "v": 35
+     },
+     "contacts": 10918,
+     "keys": "b122cdbebb9c2aa3bb3a38d162d203fb0abc0442f9fda30d762f9c3091746fe9"
+    },
+    "145": {
+     "actual": 69,
+     "against142": {
+      "after": {
+       "added": 40,
+       "contacts": 812,
+       "edgeCount": 24,
+       "inside": 64,
+       "medianAttackMs": 26.56,
+       "medianReleaseMs": 352.08,
+       "medianToDecayMs": 1320.26,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 13369.11
+      },
+      "before": {
+       "added": 8,
+       "contacts": 778,
+       "edgeCount": 10,
+       "inside": 42,
+       "medianAttackMs": 59.58,
+       "medianReleaseMs": 781.49,
+       "medianToDecayMs": 1984.53,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 38717.27
+      },
+      "count": 12,
+      "gained": 12,
+      "lost": 0,
+      "others": {},
+      "weakRiseMs": 139.99
+     },
+     "byThird": {
+      "V": 32,
+      "v": 37
+     },
+     "contacts": 10916,
+     "keys": "0c1e24836f1f10a2156890812f95da9a0d55e7f01531a2a8d028e2ee7764e709"
+    },
+    "146": {
+     "actual": 69,
+     "against142": {
+      "after": {
+       "added": 40,
+       "contacts": 818,
+       "edgeCount": 24,
+       "inside": 64,
+       "medianAttackMs": 25.3,
+       "medianReleaseMs": 352.08,
+       "medianToDecayMs": 1077.49,
+       "onApproach": 6,
+       "returningRoot": 0,
+       "weakMs": 13365.15
+      },
+      "before": {
+       "added": 8,
+       "contacts": 778,
+       "edgeCount": 10,
+       "inside": 42,
+       "medianAttackMs": 59.58,
+       "medianReleaseMs": 781.49,
+       "medianToDecayMs": 1984.53,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 38717.27
+      },
+      "count": 12,
+      "gained": 12,
+      "lost": 0,
+      "others": {},
+      "weakRiseMs": 137.35
+     },
+     "byThird": {
+      "V": 32,
+      "v": 37
+     },
+     "contacts": 10922,
+     "keys": "0b7f5d31be69bc7f5396484c40ca62befa1a2d7d39e6521f4ab1d6d4eda00baf"
+    },
+    "147": {
+     "actual": 68,
+     "against142": {
+      "after": {
+       "added": 41,
+       "contacts": 765,
+       "edgeCount": 22,
+       "inside": 63,
+       "medianAttackMs": 25.3,
+       "medianReleaseMs": 391.21,
+       "medianToDecayMs": 1077.49,
+       "onApproach": 3,
+       "returningRoot": 7,
+       "weakMs": 11092.52
+      },
+      "before": {
+       "added": 4,
+       "contacts": 722,
+       "edgeCount": 8,
+       "inside": 35,
+       "medianAttackMs": 82.16,
+       "medianReleaseMs": 547.23,
+       "medianToDecayMs": 1148.74,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 38715.95
+      },
+      "count": 11,
+      "gained": 11,
+      "lost": 0,
+      "others": {},
+      "weakRiseMs": 35.69
+     },
+     "byThird": {
+      "V": 32,
+      "v": 36
+     },
+     "contacts": 10925,
+     "keys": "5a5bdcb05caf2b8f597f1332fc89b0aa7a37a60fb506091ef9c1bf40326edfbd"
+    },
+    "148": {
+     "actual": 69,
+     "against142": {
+      "after": {
+       "added": 46,
+       "contacts": 824,
+       "edgeCount": 24,
+       "inside": 70,
+       "medianAttackMs": 25.3,
+       "medianReleaseMs": 352.08,
+       "medianToDecayMs": 1077.49,
+       "onApproach": 6,
+       "returningRoot": 7,
+       "weakMs": 11231.19
+      },
+      "before": {
+       "added": 8,
+       "contacts": 778,
+       "edgeCount": 10,
+       "inside": 42,
+       "medianAttackMs": 59.58,
+       "medianReleaseMs": 781.49,
+       "medianToDecayMs": 1984.53,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 38717.27
+      },
+      "count": 12,
+      "gained": 12,
+      "lost": 0,
+      "others": {},
+      "weakRiseMs": 137.35
+     },
+     "byThird": {
+      "V": 32,
+      "v": 37
+     },
+     "contacts": 10928,
+     "keys": "9e71ab0fb10d828eac1dbf6051b6ab07e4f1b89a9683e7f89f31fe95b07b917c"
+    }
+   },
+   "tested": 144
+  },
+  "transfer": {
+   "against146": {
+    "after": {
+     "added": 64,
+     "contacts": 536,
+     "edgeCount": 12,
+     "inside": 76,
+     "medianAttackMs": 68.38,
+     "medianReleaseMs": 175.06,
+     "medianToDecayMs": 175.5,
+     "onApproach": 25,
+     "returningRoot": 6,
+     "weakMs": 1887.83
+    },
+    "before": {
+     "added": 65,
+     "contacts": 537,
+     "edgeCount": 12,
+     "inside": 77,
+     "medianAttackMs": 68.38,
+     "medianReleaseMs": 175.06,
+     "medianToDecayMs": 175.5,
+     "onApproach": 25,
+     "returningRoot": 0,
+     "weakMs": 2317.69
+    },
+    "count": 6,
+    "gained": 0,
+    "lost": 0,
+    "others": {},
+    "weakRiseMs": 0.0
+   },
+   "backoff": {
+    "after": {
+     "added": 0,
+     "contacts": 0,
+     "inside": 0,
+     "onApproach": 0,
+     "returningRoot": 0,
+     "weakMs": 0
+    },
+    "before": {
+     "added": 0,
+     "contacts": 0,
+     "inside": 0,
+     "onApproach": 0,
+     "returningRoot": 0,
+     "weakMs": 0
+    },
+    "count": 0,
+    "gained": 0,
+    "lost": 0,
+    "others": {},
+    "weakRiseMs": 0
+   },
+   "requests": "a76df8120fae826898123ae94ae1aaf19895da1785d682f0dc00b7ea77e1e1c7",
+   "rounds": {
+    "142": {
+     "actual": 36,
+     "byThird": {
+      "V": 17,
+      "v": 19
+     },
+     "contacts": 6551,
+     "keys": "aabfdfafa64e24e07c59ef6d383bec656e89d2c92f432df34702bdb91cd99657"
+    },
+    "143": {
+     "actual": 64,
+     "against142": {
+      "after": {
+       "added": 58,
+       "contacts": 1902,
+       "inside": 120,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 78307.39
+      },
+      "before": {
+       "added": 64,
+       "contacts": 2070,
+       "edgeCount": 34,
+       "inside": 232,
+       "medianAttackMs": 23.55,
+       "medianReleaseMs": 466.5,
+       "medianToDecayMs": 1370.37,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 60409.27
+      },
+      "count": 28,
+      "gained": 28,
+      "lost": 0,
+      "others": {
+       "clock": 1,
+       "gestures": 8,
+       "lower": 2,
+       "prefix": 1
+      },
+      "weakRiseMs": 3536.87
+     },
+     "byThird": {
+      "V": 33,
+      "v": 31
+     },
+     "contacts": 6383,
+     "keys": "7708ce5cdd8e33775cf49a024e2f747a273bcec4b55e4aaf703e4f06b59e4aae"
+    },
+    "144": {
+     "actual": 45,
+     "against142": {
+      "after": {
+       "added": 32,
+       "contacts": 685,
+       "edgeCount": 18,
+       "inside": 50,
+       "medianAttackMs": 39.14,
+       "medianReleaseMs": 708.8,
+       "medianToDecayMs": 2135.67,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 29543.71
+      },
+      "before": {
+       "added": 34,
+       "contacts": 696,
+       "edgeCount": 4,
+       "inside": 59,
+       "medianAttackMs": 23.55,
+       "medianReleaseMs": 234.18,
+       "medianToDecayMs": 1259.99,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 35774.48
+      },
+      "count": 9,
+      "gained": 9,
+      "lost": 0,
+      "others": {},
+      "weakRiseMs": 170.2
+     },
+     "byThird": {
+      "V": 21,
+      "v": 24
+     },
+     "contacts": 6540,
+     "keys": "df4e60f88472f91faec90adae22c1769c00fb2ea15fcba832d827eabe40f91eb"
+    },
+    "145": {
+     "actual": 48,
+     "against142": {
+      "after": {
+       "added": 65,
+       "contacts": 888,
+       "edgeCount": 24,
+       "inside": 89,
+       "medianAttackMs": 39.74,
+       "medianReleaseMs": 175.24,
+       "medianToDecayMs": 2225.36,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 27668.54
+      },
+      "before": {
+       "added": 61,
+       "contacts": 893,
+       "edgeCount": 6,
+       "inside": 93,
+       "medianAttackMs": 43.31,
+       "medianReleaseMs": 543.51,
+       "medianToDecayMs": 1982.82,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 38904.89
+      },
+      "count": 12,
+      "gained": 12,
+      "lost": 0,
+      "others": {},
+      "weakRiseMs": 80.15
+     },
+     "byThird": {
+      "V": 23,
+      "v": 25
+     },
+     "contacts": 6546,
+     "keys": "b538a9c987dcbfb5b1db3517baaf0604bd8ed9c63a3dbd9aec0f9d72e64a00d0"
+    },
+    "146": {
+     "actual": 48,
+     "against142": {
+      "after": {
+       "added": 65,
+       "contacts": 927,
+       "edgeCount": 24,
+       "inside": 89,
+       "medianAttackMs": 39.74,
+       "medianReleaseMs": 175.24,
+       "medianToDecayMs": 175.5,
+       "onApproach": 37,
+       "returningRoot": 0,
+       "weakMs": 27663.05
+      },
+      "before": {
+       "added": 61,
+       "contacts": 893,
+       "edgeCount": 6,
+       "inside": 93,
+       "medianAttackMs": 43.31,
+       "medianReleaseMs": 543.51,
+       "medianToDecayMs": 1982.82,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 38904.89
+      },
+      "count": 12,
+      "gained": 12,
+      "lost": 0,
+      "others": {},
+      "weakRiseMs": 80.15
+     },
+     "byThird": {
+      "V": 23,
+      "v": 25
+     },
+     "contacts": 6585,
+     "keys": "766a7b8a2decdf192965e47f2dddaad0439bde616fb0841e22eb3b8f70fa8914"
+    },
+    "147": {
+     "actual": 48,
+     "against142": {
+      "after": {
+       "added": 64,
+       "contacts": 926,
+       "edgeCount": 24,
+       "inside": 88,
+       "medianAttackMs": 39.74,
+       "medianReleaseMs": 175.24,
+       "medianToDecayMs": 175.5,
+       "onApproach": 37,
+       "returningRoot": 6,
+       "weakMs": 27233.19
+      },
+      "before": {
+       "added": 61,
+       "contacts": 893,
+       "edgeCount": 6,
+       "inside": 93,
+       "medianAttackMs": 43.31,
+       "medianReleaseMs": 543.51,
+       "medianToDecayMs": 1982.82,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 38904.89
+      },
+      "count": 12,
+      "gained": 12,
+      "lost": 0,
+      "others": {},
+      "weakRiseMs": 80.15
+     },
+     "byThird": {
+      "V": 23,
+      "v": 25
+     },
+     "contacts": 6584,
+     "keys": "94e3e0012675811d7a83be1c122c219a0db82894bdc8892c7249ff5b272b2a67"
+    },
+    "148": {
+     "actual": 48,
+     "against142": {
+      "after": {
+       "added": 64,
+       "contacts": 926,
+       "edgeCount": 24,
+       "inside": 88,
+       "medianAttackMs": 39.74,
+       "medianReleaseMs": 175.24,
+       "medianToDecayMs": 175.5,
+       "onApproach": 37,
+       "returningRoot": 6,
+       "weakMs": 27233.19
+      },
+      "before": {
+       "added": 61,
+       "contacts": 893,
+       "edgeCount": 6,
+       "inside": 93,
+       "medianAttackMs": 43.31,
+       "medianReleaseMs": 543.51,
+       "medianToDecayMs": 1982.82,
+       "onApproach": 0,
+       "returningRoot": 0,
+       "weakMs": 38904.89
+      },
+      "count": 12,
+      "gained": 12,
+      "lost": 0,
+      "others": {},
+      "weakRiseMs": 80.15
+     },
+     "byThird": {
+      "V": 23,
+      "v": 25
+     },
+     "contacts": 6584,
+     "keys": "94e3e0012675811d7a83be1c122c219a0db82894bdc8892c7249ff5b272b2a67"
+    }
+   },
+   "tested": 96
+  }
+ },
+ "early": {
+  "139": {
+   "changed": {},
+   "counts": {
+    "reported": {
+     "changed": 0,
+     "contacts": 965,
+     "lifted": 0,
+     "valid": 13
+    }
+   },
+   "reported": [
+    {
+     "lifts": 0,
+     "name": "moving-4049644-25",
+     "offMs": [
+      5948.86,
+      5948.86
+     ],
+     "reason": {
+      "attempts": 1,
+      "candidates": 1,
+      "changedGrip": 1,
+      "planned": 1
+     }
+    },
+    {
+     "lifts": 0,
+     "name": "moving-2486810-25",
+     "offMs": [
+      7610.99,
+      7610.99
+     ],
+     "reason": {
+      "attempts": 1,
+      "candidates": 1,
+      "changedGrip": 1,
+      "planned": 1
+     }
+    },
+    {
+     "lifts": 0,
+     "name": "moving-2486810-50",
+     "offMs": [
+      7611.92,
+      7611.92
+     ],
+     "reason": {
+      "attempts": 1,
+      "candidates": 1,
+      "changedGrip": 1,
+      "planned": 1
+     }
+    },
+    {
+     "lifts": 0,
+     "name": "moving-2486810-75",
+     "offMs": [
+      7613.18,
+      7613.18
+     ],
+     "reason": {
+      "attempts": 1,
+      "candidates": 1,
+      "changedGrip": 1,
+      "planned": 1
+     }
+    }
+   ],
+   "requests": "8fe1cab45e878bcf2960171097e26e15d80129c750fd205aa236a79fd183392f",
+   "source": "dfe22b043463453d7393745dc387f773ae9f340e4bd201327ed39167de3a2680",
+   "total": {
+    "contacts": 965,
+    "valid": 13
+   }
+  },
+  "140": {
+   "changed": {
+    "other": {
+     "count": 4,
+     "longestMs": [
+      3297.11,
+      146.62
+     ],
+     "strictlyBetter": 4,
+     "uncoveredSeconds": [
+      11.531,
+      0.641
+     ]
+    },
+    "reported": {
+     "count": 4,
+     "longestMs": [
+      7507.68,
+      145.69
+     ],
+     "strictlyBetter": 4,
+     "uncoveredSeconds": [
+      28.785,
+      1.009
+     ]
+    }
+   },
+   "counts": {
+    "controls": {
+     "changed": 0,
+     "contacts": 2855,
+     "invalid": 15,
+     "lifted": 0,
+     "valid": 61
+    },
+    "explicit": {
+     "changed": 0,
+     "contacts": 847,
+     "lifted": 0,
+     "valid": 15
+    },
+    "families": {
+     "changed": 0,
+     "contacts": 12145,
+     "lifted": 0,
+     "valid": 160
+    },
+    "known": {
+     "changed": 0,
+     "contacts": 2246,
+     "duplicate": 4,
+     "lifted": 0,
+     "valid": 28
+    },
+    "late": {
+     "changed": 0,
+     "contacts": 7674,
+     "duplicate": 8,
+     "lifted": 0,
+     "valid": 88
+    },
+    "long": {
+     "changed": 0,
+     "contacts": 2768,
+     "lifted": 0,
+     "valid": 60
+    },
+    "meter": {
+     "changed": 0,
+     "contacts": 2530,
+     "lifted": 0,
+     "valid": 56
+    },
+    "other": {
+     "changed": 4,
+     "contacts": 8560,
+     "lifted": 19,
+     "valid": 96
+    },
+    "reported": {
+     "changed": 4,
+     "contacts": 1001,
+     "lifted": 36,
+     "valid": 13
+    }
+   },
+   "reported": [
+    {
+     "lifts": 8,
+     "name": "moving-4049644-25",
+     "offMs": [
+      5948.86,
+      255.15
+     ],
+     "reason": {
+      "attempts": 1,
+      "candidates": 1,
+      "planned": 1
+     }
+    },
+    {
+     "lifts": 8,
+     "name": "moving-2486810-25",
+     "offMs": [
+      7610.99,
+      251.14
+     ],
+     "reason": {
+      "attempts": 1,
+      "candidates": 1,
+      "planned": 1
+     }
+    },
+    {
+     "lifts": 8,
+     "name": "moving-2486810-50",
+     "offMs": [
+      7611.92,
+      251.16
+     ],
+     "reason": {
+      "attempts": 1,
+      "candidates": 1,
+      "planned": 1
+     }
+    },
+    {
+     "lifts": 12,
+     "name": "moving-2486810-75",
+     "offMs": [
+      7613.18,
+      251.2
+     ],
+     "reason": {
+      "attempts": 1,
+      "candidates": 1,
+      "planned": 1
+     }
+    }
+   ],
+   "requests": "b683a591c38830bd67ba9b054f668c0113744e7c98241c6417d7e9657fb5c99a",
+   "source": "251dce1e72186d74deb2be154ec9df449c8d84793b65d6e50d2d79087cfc49c7",
+   "total": {
+    "changed": 8,
+    "contacts": 40626,
+    "duplicate": 12,
+    "invalid": 15,
+    "lifted": 55,
+    "valid": 577
+   }
+  },
+  "141": {
+   "changed": {
+    "direct-V": {
+     "count": 12,
+     "longestMs": [
+      9649.91,
+      1428.6
+     ],
+     "strictlyBetter": 12,
+     "uncoveredSeconds": [
+      62.977,
+      5.809
+     ]
+    },
+    "direct-v": {
+     "count": 15,
+     "longestMs": [
+      9773.9,
+      1905.56
+     ],
+     "strictlyBetter": 15,
+     "uncoveredSeconds": [
+      72.521,
+      6.496
+     ]
+    },
+    "evaded-VI": {
+     "count": 13,
+     "longestMs": [
+      10315.84,
+      1498.21
+     ],
+     "strictlyBetter": 13,
+     "uncoveredSeconds": [
+      50.759,
+      4.652
+     ]
+    },
+    "families": {
+     "count": 10,
+     "longestMs": [
+      8258.29,
+      2260.99
+     ],
+     "strictlyBetter": 9,
+     "uncoveredSeconds": [
+      46.013,
+      13.381
+     ]
+    },
+    "other": {
+     "count": 4,
+     "longestMs": [
+      3297.11,
+      146.62
+     ],
+     "strictlyBetter": 4,
+     "uncoveredSeconds": [
+      11.531,
+      0.641
+     ]
+    },
+    "reported": {
+     "count": 4,
+     "longestMs": [
+      7507.68,
+      145.69
+     ],
+     "strictlyBetter": 4,
+     "uncoveredSeconds": [
+      28.785,
+      1.009
+     ]
+    },
+    "retained-V": {
+     "count": 11,
+     "longestMs": [
+      12484.67,
+      2803.17
+     ],
+     "strictlyBetter": 11,
+     "uncoveredSeconds": [
+      54.872,
+      10.426
+     ]
+    },
+    "retained-v": {
+     "count": 8,
+     "longestMs": [
+      9880.03,
+      1996.17
+     ],
+     "strictlyBetter": 8,
+     "uncoveredSeconds": [
+      46.687,
+      7.436
+     ]
+    }
+   },
+   "counts": {
+    "controls": {
+     "changed": 0,
+     "contacts": 2855,
+     "invalid": 15,
+     "lifted": 0,
+     "valid": 61
+    },
+    "explicit": {
+     "changed": 0,
+     "contacts": 847,
+     "lifted": 0,
+     "valid": 15
+    },
+    "families": {
+     "changed": 10,
+     "contacts": 12202,
+     "lifted": 57,
+     "valid": 160
+    },
+    "known": {
+     "changed": 0,
+     "contacts": 2246,
+     "duplicate": 4,
+     "lifted": 0,
+     "valid": 28
+    },
+    "late": {
+     "changed": 0,
+     "contacts": 7674,
+     "duplicate": 8,
+     "lifted": 0,
+     "valid": 88
+    },
+    "long": {
+     "changed": 0,
+     "contacts": 2768,
+     "lifted": 0,
+     "valid": 60
+    },
+    "meter": {
+     "changed": 0,
+     "contacts": 2530,
+     "lifted": 0,
+     "valid": 56
+    },
+    "other": {
+     "changed": 4,
+     "contacts": 8560,
+     "lifted": 19,
+     "valid": 96
+    },
+    "reported": {
+     "changed": 4,
+     "contacts": 1001,
+     "lifted": 36,
+     "valid": 13
+    },
+    "transfer": {
+     "changed": 59,
+     "contacts": 23164,
+     "lifted": 346,
+     "valid": 336
+    }
+   },
+   "reported": [
+    {
+     "lifts": 8,
+     "name": "moving-4049644-25",
+     "offMs": [
+      5948.86,
+      255.15
+     ],
+     "reason": {
+      "attempts": 1,
+      "candidates": 1,
+      "planned": 1
+     }
+    },
+    {
+     "lifts": 8,
+     "name": "moving-2486810-25",
+     "offMs": [
+      7610.99,
+      251.14
+     ],
+     "reason": {
+      "attempts": 1,
+      "candidates": 1,
+      "planned": 1
+     }
+    },
+    {
+     "lifts": 8,
+     "name": "moving-2486810-50",
+     "offMs": [
+      7611.92,
+      251.16
+     ],
+     "reason": {
+      "attempts": 1,
+      "candidates": 1,
+      "planned": 1
+     }
+    },
+    {
+     "lifts": 12,
+     "name": "moving-2486810-75",
+     "offMs": [
+      7613.18,
+      251.2
+     ],
+     "reason": {
+      "attempts": 1,
+      "candidates": 1,
+      "planned": 1
+     }
+    }
+   ],
+   "requests": "6f98815169e171a86a99420e4e6f86017057ee12f44581fbeadc56744efb9b3c",
+   "source": "c579bfdc5ff8f7222c7cd77a1d08456ef01974f54d528d7bf54c72783dc33d87",
+   "total": {
+    "changed": 77,
+    "contacts": 63847,
+    "duplicate": 12,
+    "invalid": 15,
+    "lifted": 458,
+    "valid": 913
+   }
+  },
+  "142": {
+   "changed": {
+    "direct-V": {
+     "count": 12,
+     "longestMs": [
+      9649.91,
+      1428.6
+     ],
+     "strictlyBetter": 12,
+     "uncoveredSeconds": [
+      62.977,
+      5.809
+     ]
+    },
+    "direct-v": {
+     "count": 15,
+     "longestMs": [
+      9773.9,
+      1905.56
+     ],
+     "strictlyBetter": 15,
+     "uncoveredSeconds": [
+      72.521,
+      6.496
+     ]
+    },
+    "evaded-VI": {
+     "count": 13,
+     "longestMs": [
+      10315.84,
+      1498.21
+     ],
+     "strictlyBetter": 13,
+     "uncoveredSeconds": [
+      50.759,
+      4.652
+     ]
+    },
+    "families": {
+     "count": 10,
+     "longestMs": [
+      8258.29,
+      2260.99
+     ],
+     "strictlyBetter": 9,
+     "uncoveredSeconds": [
+      46.013,
+      13.381
+     ]
+    },
+    "other": {
+     "count": 4,
+     "longestMs": [
+      3297.11,
+      146.62
+     ],
+     "strictlyBetter": 4,
+     "uncoveredSeconds": [
+      11.531,
+      0.641
+     ]
+    },
+    "reported": {
+     "count": 4,
+     "longestMs": [
+      7507.68,
+      145.69
+     ],
+     "strictlyBetter": 4,
+     "uncoveredSeconds": [
+      28.785,
+      1.009
+     ]
+    },
+    "retained-V": {
+     "count": 11,
+     "longestMs": [
+      12484.67,
+      2803.17
+     ],
+     "strictlyBetter": 11,
+     "uncoveredSeconds": [
+      54.872,
+      10.426
+     ]
+    },
+    "retained-v": {
+     "count": 8,
+     "longestMs": [
+      9880.03,
+      1996.17
+     ],
+     "strictlyBetter": 8,
+     "uncoveredSeconds": [
+      46.687,
+      7.436
+     ]
+    },
+    "sixth-V": {
+     "count": 15,
+     "longestMs": [
+      9477.75,
+      1853.07
+     ],
+     "strictlyBetter": 15,
+     "uncoveredSeconds": [
+      69.534,
+      11.418
+     ]
+    },
+    "sixth-v": {
+     "count": 14,
+     "longestMs": [
+      9652.75,
+      1985.06
+     ],
+     "strictlyBetter": 13,
+     "uncoveredSeconds": [
+      68.05,
+      7.526
+     ]
+    }
+   },
+   "counts": {
+    "controls": {
+     "changed": 0,
+     "contacts": 2855,
+     "invalid": 15,
+     "lifted": 0,
+     "valid": 61
+    },
+    "explicit": {
+     "changed": 0,
+     "contacts": 847,
+     "lifted": 0,
+     "valid": 15
+    },
+    "families": {
+     "changed": 10,
+     "contacts": 12202,
+     "lifted": 57,
+     "valid": 160
+    },
+    "known": {
+     "changed": 0,
+     "contacts": 2246,
+     "duplicate": 4,
+     "lifted": 0,
+     "valid": 28
+    },
+    "late": {
+     "changed": 0,
+     "contacts": 7674,
+     "duplicate": 8,
+     "lifted": 0,
+     "valid": 88
+    },
+    "long": {
+     "changed": 0,
+     "contacts": 2768,
+     "lifted": 0,
+     "valid": 60
+    },
+    "meter": {
+     "changed": 0,
+     "contacts": 2530,
+     "lifted": 0,
+     "valid": 56
+    },
+    "other": {
+     "changed": 4,
+     "contacts": 8560,
+     "lifted": 19,
+     "valid": 96
+    },
+    "reported": {
+     "changed": 4,
+     "contacts": 1001,
+     "lifted": 36,
+     "valid": 13
+    },
+    "transfer": {
+     "changed": 88,
+     "contacts": 23335,
+     "lifted": 517,
+     "valid": 336
+    }
+   },
+   "reported": [
+    {
+     "lifts": 8,
+     "name": "moving-4049644-25",
+     "offMs": [
+      5948.86,
+      255.15
+     ],
+     "reason": {
+      "attempts": 1,
+      "candidates": 1,
+      "planned": 1
+     }
+    },
+    {
+     "lifts": 8,
+     "name": "moving-2486810-25",
+     "offMs": [
+      7610.99,
+      251.14
+     ],
+     "reason": {
+      "attempts": 1,
+      "candidates": 1,
+      "planned": 1
+     }
+    },
+    {
+     "lifts": 8,
+     "name": "moving-2486810-50",
+     "offMs": [
+      7611.92,
+      251.16
+     ],
+     "reason": {
+      "attempts": 1,
+      "candidates": 1,
+      "planned": 1
+     }
+    },
+    {
+     "lifts": 12,
+     "name": "moving-2486810-75",
+     "offMs": [
+      7613.18,
+      251.2
+     ],
+     "reason": {
+      "attempts": 1,
+      "candidates": 1,
+      "planned": 1
+     }
+    }
+   ],
+   "requests": "bbe0876734c6a6afe4aceb4c2c540eb163fc50806bbe89e008a5610fa53af3d3",
+   "source": "c0a5b64d12c4fe8396174aa7a34a1f7321b192b877615a631bdaa8584b4eefd8",
+   "total": {
+    "changed": 106,
+    "contacts": 64018,
+    "duplicate": 12,
+    "invalid": 15,
+    "lifted": 629,
+    "valid": 913
+   }
+  }
+ },
+ "elsewhere": [
+  {
+   "at": [
+    [
+     3,
+     [
+      "half"
+     ],
+     11
+    ]
+   ],
+   "clock": "4f3fda6e2684dd30627a8cff6a2d0ccb22f4c1ac9f80d7ede13276e4f81cbc71",
+   "config": "140c720faf0b93aad373be9698581f4743fb46a3ff660ac62d4e6e84e16cd352",
+   "contacts": 92,
+   "extra": 11,
+   "id": [
+    "Romanesca",
+    13,
+    "open",
+    1.0
+   ],
+   "keys": "1b2af3bab91f2a38badba877c19bd2ce9ac2922535b29e2b515c4b63184b83de",
+   "left": "f3f34dec6ade43b434403f3067706f9a77b0e98c7e3222d5a1b5d76f93f91003",
+   "midi": "5fc4463483876fbf1827d8fe19f6e183c3233a797ac7e6bd41d4b186a19d618b",
+   "panel": "dev",
+   "without": "99ec949c6308c76cde92642516d0603d5c1d951555489b8721457ab8b1bc66b9"
+  },
+  {
+   "at": [
+    [
+     3,
+     [
+      "half"
+     ],
+     12
+    ]
+   ],
+   "clock": "a3f1f85465e5e852dcee740c8227c4ee9967cd508278abd003e045749e5d5a5a",
+   "config": "571a29b82df000016b89a998385f6d89915b876c490394f5caa361ab952e0b40",
+   "contacts": 89,
+   "extra": 12,
+   "id": [
+    "Romanesca",
+    14,
+    "open",
+    1.0
+   ],
+   "keys": "90edf28d498dcf1ab6c828d1d475454c18f2000e89b14dbe85daee31ffbe8798",
+   "left": "b994913c430d413e2524796af55e50013f2b0006521344e8fa2cf2c4e4896916",
+   "midi": "bbf1fc4edb4a44001385f07acdd4465432ed4474f2419dbea4be7b1c4f824238",
+   "panel": "dev",
+   "without": "54a1b5a2a89629e92324841b28a1a89341070e4602c37a0208df3a3444f63247"
+  },
+  {
+   "at": [
+    [
+     3,
+     [
+      "half"
+     ],
+     6
+    ]
+   ],
+   "clock": "114555a94e21fe516cbbc4049e81e8521eac7579aef39149cb103f6b3ab10b23",
+   "config": "3e3279025fa5a7f6546060ac8ac3a08da6bc6b5660e453896ca7cfd1f6fb9f8a",
+   "contacts": 76,
+   "extra": 6,
+   "id": [
+    "Romanesca",
+    15,
+    "open",
+    1.0
+   ],
+   "keys": "468aecec89a66893a339944d639994c036ba54a38667a83dd091567677b0a633",
+   "left": "2a1f591bd213f76e4a2292ee03deebbe7e56aafcc09b47f2bae25b40f5a66a27",
+   "midi": "6b38527799abe8b51e6f318c19ff675b29b0a532e4cf37467e3111c1c9e8ed3c",
+   "panel": "dev",
+   "without": "049ca653155fd31de7860117b097950f0a0a74173f745c1f404251fe5198f347"
+  },
+  {
+   "at": [
+    [
+     12,
+     [
+      "half"
+     ],
+     8
+    ],
+    [
+     21,
+     [
+      "half"
+     ],
+     8
+    ]
+   ],
+   "clock": "aa3d108a22bb2e0129e6093bba4a041ed93d7c9271b118168480dbf73427689e",
+   "config": "0d7dde208e21512c9494797524517ec7d25d9d5f870966e6a23908cd50bf72f4",
+   "contacts": 283,
+   "extra": 16,
+   "id": [
+    "Romanesca multiple",
+    17,
+    "open",
+    1
+   ],
+   "keys": "6145187dee547c17891397871bb257e190cf9632fb9d3ffd7808ef351a8ef187",
+   "left": "d91677cb5e22128dfc32900d5b549b505657a9fb2cddf7e1c310ae3b43f04116",
+   "midi": "cf2c380284b7522f369abf5a34c999923ca82050783f121f422dd13a31a42e8c",
+   "panel": "dev",
+   "without": "995542a87ce751ccade7810e0a61e212dee3dabbbe0967d0d842c1d9de6a0817"
+  },
+  {
+   "at": [
+    [
+     4,
+     [
+      "half"
+     ],
+     4
+    ]
+   ],
+   "clock": "fff6ba8295e4dcbad9f6ff4ab75c37a67823a2338aa9bd0c76e29a1ec6b503e7",
+   "config": "2d8f72e383fa572fe7b5dee8644f49359554023600cc3d79cc35718baca7d9bd",
+   "contacts": 87,
+   "extra": 4,
+   "id": [
+    "Thirds",
+    7,
+    "open",
+    1.0
+   ],
+   "keys": "e6a33b00a21872ac4d21505e7b0cdc280088d0569494910352f9b857ec046d32",
+   "left": "4fa5e3b23da4eb0a9c4332a4f2f8ea950b32e642dde052d9864eea722940a571",
+   "midi": "38ef9ae39a5c41de037a3c85492217ca1c8de066bb4e414c34967ceea8075d48",
+   "panel": "draw",
+   "without": "f348885c1b43ff0d037b82e34408a780ad7ac735bec769be16d7fe354aa3f16f"
+  }
+ ],
+ "live": {
+  "146": {
+   "cases": 13,
+   "changed": 4,
+   "files": 24,
+   "played": 1032,
+   "routes": 578,
+   "witness": 201
+  },
+  "148": {
+   "cases": 2,
+   "changed": 2,
+   "files": 5,
+   "played": 283,
+   "routes": 580,
+   "witness": 37
+  }
+ }
+}

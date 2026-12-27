@@ -1,0 +1,73 @@
+{
+  "session": "2b5c01121f8e73e814b246590d0dd3775ca72f3cfa8829f2943c96f9f776dc6f",
+  "checkpoint": "57241faa420fff6162ab0dab564425b1226a3865a14f59c48ce46bc1d6a14c2b",
+  "sr": 44100,
+  "windows": [
+    {
+      "label": "held-major",
+      "start": 20.615876999999998,
+      "stop": 38.26881699999999,
+      "change": {
+        "first": 25.27668934240363,
+        "rms": 0.05034615591465892,
+        "relative": 0.8398602100691944
+      },
+      "earlier": {
+        "first": null,
+        "rms": 4.3338923367344515e-7,
+        "relative": 0.000006371476290740629
+      },
+      "arrival": 21.515876999999996,
+      "returns": [
+        3.8650908489583315,
+        5.392507255208333,
+        8.381879364583334,
+        11.890573052083333
+      ]
+    },
+    {
+      "label": "held-minor",
+      "start": 20.615876999999998,
+      "stop": 35.838288999999996,
+      "change": {
+        "first": 25.275555555555556,
+        "rms": 0.050408428278842336,
+        "relative": 0.8359108718860365
+      },
+      "earlier": {
+        "first": null,
+        "rms": 4.3242659462740603e-7,
+        "relative": 0.000006373124495662597
+      },
+      "arrival": 21.515876999999996,
+      "returns": [
+        3.864172663541666,
+        5.391434984375,
+        8.38004358125,
+        11.889762041666664
+      ]
+    }
+  ],
+  "files": {
+    "continuonet-r148-held-major-pair": {
+      "duration": 36.106,
+      "sha256": "8aabef867e551a40c1c263e3d60427ca73e280ad74a216ff1d019d93f465f317"
+    },
+    "continuonet-r148-held-major": {
+      "duration": 24.731,
+      "sha256": "48fd0e707c33c2da0519b0e6a99ad0a3c4fbed88b4a899cf8091526c782756b0"
+    },
+    "continuonet-r148-held-minor-pair": {
+      "duration": 31.245,
+      "sha256": "cd014aa803bb9d8ec66307cec5833183ee9e6b52fe5d2b10b8fe0f6075daedcf"
+    },
+    "continuonet-r148-held-minor": {
+      "duration": 22.301,
+      "sha256": "63c1c4a0ac5ba8a1d2c80f490fdea7971950108a26b7a9661eb08aeedec9660d"
+    },
+    "continuonet-r148-held": {
+      "duration": 47.852,
+      "sha256": "0d4ae8dc035df429e9b6b0265837782a3bddc934238f033abd0f410668420771"
+    }
+  }
+}

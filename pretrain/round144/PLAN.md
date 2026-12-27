@@ -1,0 +1,7 @@
+# Hear the whole clause
+
+I can hear a well-formed chord and still lose the performance that led into it. R143 repaired 28 of 60 unfulfilled seventh approaches on the full development panel, but the number of new upper attacks over the changed fifths fell from 232 to 120 and the estimated weak tail rose from 60 to 78 seconds. Two complete readings changed their left hand after the local proof, one also its clock and prefix. Keep that candidate offline.
+
+I want to play my same approach and ending with a different connection. Use the native completed reading as a first rehearsal. Only when a literal internal seventh failed it, allow one other full rehearsal at the same seed. Prefer its earlier exit plan and let the two moving keys sound close to the change. A percentage release leaves too much space on such a slow beat. Keep a little room for travel in seconds. Do not move a protected release, touch a committed event, or override a subsequent physical rejection.
+
+Test the two *finished* readings. Require the same starting hands, bass, meter, timing, prior directed steps and ornaments outside the joint. Require every new movement and the written third to be heard. Restore the original if the offer discards a running gesture, retires support on the long arrival or adds a substantial dry gap. Include the new 144 internal references and the 108 exclusions, and treat the previous 96 explicitly as development. Listen only after the schedule passes.

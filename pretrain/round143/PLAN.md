@@ -1,0 +1,9 @@
+# Let a seventh stay down through the fifth
+
+In C minor, I want to feel G stay beneath the same finger as C goes to B natural or B flat and F falls to D over the bass semitone. The second sonority can last a long time. I want the two free fingers to be able to answer there. I still need to be able to play my later leading note and my last cadence in the register I had planned.
+
+R142 already treats the rising whole step over a sixth separately. In the literal 7/6/3 example the sampled register can instead displace all three voices. A first probe using the closing planner on the internal phrase fixed the immediate chord but erased a scheduled B3–C4 five slots later. Keep the refusal. Test a new rehearsal inside the ordinary reader.
+
+* Only consider a written minor-key 7/6/3 and complete 8/5/3 on a strong internal half, a semitone down to degree five, at least one measure on that chord. Use the existing quality and line proof. Exclude projected, inferred, explicit bypass and already covered boundaries. No change to the historical phrase classifier, the terminal planner, the clock or the bass.
+* Preserve every actual directed step at its rank through the end. Offer the earlier continuation from the original plan after the pair, in the ordinary two-grip search. Recheck the graph, pitches, timing, all earlier fingers, hand travel and the following close. A failed offer restores the entire original reading.
+* Count verified common contacts, both directed steps and the written third in decoded MIDI. Measure loss as well as recovery of harmonic support on the arrival. A common key must stay down across the change and cannot be selected for a retake. Compare the existing full 96, both thirds, failures and negative cases. Check a new set with different approaches and continuations before choosing what to expose for listening. Keep study assignments, fixed masks, active movement and zero amount separate.

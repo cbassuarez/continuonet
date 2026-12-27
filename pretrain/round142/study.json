@@ -1,0 +1,710 @@
+{
+ "139": {
+  "changed": {},
+  "counts": {
+   "reported": {
+    "changed": 0,
+    "contacts": 965,
+    "lifted": 0,
+    "valid": 13
+   }
+  },
+  "reported": [
+   {
+    "lifts": 0,
+    "name": "moving-4049644-25",
+    "offMs": [
+     5948.86,
+     5948.86
+    ],
+    "reason": {
+     "attempts": 1,
+     "candidates": 1,
+     "changedGrip": 1,
+     "planned": 1
+    }
+   },
+   {
+    "lifts": 0,
+    "name": "moving-2486810-25",
+    "offMs": [
+     7610.99,
+     7610.99
+    ],
+    "reason": {
+     "attempts": 1,
+     "candidates": 1,
+     "changedGrip": 1,
+     "planned": 1
+    }
+   },
+   {
+    "lifts": 0,
+    "name": "moving-2486810-50",
+    "offMs": [
+     7611.92,
+     7611.92
+    ],
+    "reason": {
+     "attempts": 1,
+     "candidates": 1,
+     "changedGrip": 1,
+     "planned": 1
+    }
+   },
+   {
+    "lifts": 0,
+    "name": "moving-2486810-75",
+    "offMs": [
+     7613.18,
+     7613.18
+    ],
+    "reason": {
+     "attempts": 1,
+     "candidates": 1,
+     "changedGrip": 1,
+     "planned": 1
+    }
+   }
+  ],
+  "requests": "8fe1cab45e878bcf2960171097e26e15d80129c750fd205aa236a79fd183392f",
+  "source": "dfe22b043463453d7393745dc387f773ae9f340e4bd201327ed39167de3a2680",
+  "total": {
+   "contacts": 965,
+   "valid": 13
+  }
+ },
+ "140": {
+  "changed": {
+   "other": {
+    "count": 4,
+    "longestMs": [
+     3297.11,
+     146.62
+    ],
+    "strictlyBetter": 4,
+    "uncoveredSeconds": [
+     11.531,
+     0.641
+    ]
+   },
+   "reported": {
+    "count": 4,
+    "longestMs": [
+     7507.68,
+     145.69
+    ],
+    "strictlyBetter": 4,
+    "uncoveredSeconds": [
+     28.785,
+     1.009
+    ]
+   }
+  },
+  "counts": {
+   "controls": {
+    "changed": 0,
+    "contacts": 2855,
+    "invalid": 15,
+    "lifted": 0,
+    "valid": 61
+   },
+   "explicit": {
+    "changed": 0,
+    "contacts": 847,
+    "lifted": 0,
+    "valid": 15
+   },
+   "families": {
+    "changed": 0,
+    "contacts": 12145,
+    "lifted": 0,
+    "valid": 160
+   },
+   "known": {
+    "changed": 0,
+    "contacts": 2246,
+    "duplicate": 4,
+    "lifted": 0,
+    "valid": 28
+   },
+   "late": {
+    "changed": 0,
+    "contacts": 7674,
+    "duplicate": 8,
+    "lifted": 0,
+    "valid": 88
+   },
+   "long": {
+    "changed": 0,
+    "contacts": 2768,
+    "lifted": 0,
+    "valid": 60
+   },
+   "meter": {
+    "changed": 0,
+    "contacts": 2530,
+    "lifted": 0,
+    "valid": 56
+   },
+   "other": {
+    "changed": 4,
+    "contacts": 8560,
+    "lifted": 19,
+    "valid": 96
+   },
+   "reported": {
+    "changed": 4,
+    "contacts": 1001,
+    "lifted": 36,
+    "valid": 13
+   }
+  },
+  "reported": [
+   {
+    "lifts": 8,
+    "name": "moving-4049644-25",
+    "offMs": [
+     5948.86,
+     255.15
+    ],
+    "reason": {
+     "attempts": 1,
+     "candidates": 1,
+     "planned": 1
+    }
+   },
+   {
+    "lifts": 8,
+    "name": "moving-2486810-25",
+    "offMs": [
+     7610.99,
+     251.14
+    ],
+    "reason": {
+     "attempts": 1,
+     "candidates": 1,
+     "planned": 1
+    }
+   },
+   {
+    "lifts": 8,
+    "name": "moving-2486810-50",
+    "offMs": [
+     7611.92,
+     251.16
+    ],
+    "reason": {
+     "attempts": 1,
+     "candidates": 1,
+     "planned": 1
+    }
+   },
+   {
+    "lifts": 12,
+    "name": "moving-2486810-75",
+    "offMs": [
+     7613.18,
+     251.2
+    ],
+    "reason": {
+     "attempts": 1,
+     "candidates": 1,
+     "planned": 1
+    }
+   }
+  ],
+  "requests": "b683a591c38830bd67ba9b054f668c0113744e7c98241c6417d7e9657fb5c99a",
+  "source": "251dce1e72186d74deb2be154ec9df449c8d84793b65d6e50d2d79087cfc49c7",
+  "total": {
+   "changed": 8,
+   "contacts": 40626,
+   "duplicate": 12,
+   "invalid": 15,
+   "lifted": 55,
+   "valid": 577
+  }
+ },
+ "141": {
+  "changed": {
+   "direct-V": {
+    "count": 12,
+    "longestMs": [
+     9649.91,
+     1428.6
+    ],
+    "strictlyBetter": 12,
+    "uncoveredSeconds": [
+     62.977,
+     5.809
+    ]
+   },
+   "direct-v": {
+    "count": 15,
+    "longestMs": [
+     9773.9,
+     1905.56
+    ],
+    "strictlyBetter": 15,
+    "uncoveredSeconds": [
+     72.521,
+     6.496
+    ]
+   },
+   "evaded-VI": {
+    "count": 13,
+    "longestMs": [
+     10315.84,
+     1498.21
+    ],
+    "strictlyBetter": 13,
+    "uncoveredSeconds": [
+     50.759,
+     4.652
+    ]
+   },
+   "families": {
+    "count": 10,
+    "longestMs": [
+     8258.29,
+     2260.99
+    ],
+    "strictlyBetter": 9,
+    "uncoveredSeconds": [
+     46.013,
+     13.381
+    ]
+   },
+   "other": {
+    "count": 4,
+    "longestMs": [
+     3297.11,
+     146.62
+    ],
+    "strictlyBetter": 4,
+    "uncoveredSeconds": [
+     11.531,
+     0.641
+    ]
+   },
+   "reported": {
+    "count": 4,
+    "longestMs": [
+     7507.68,
+     145.69
+    ],
+    "strictlyBetter": 4,
+    "uncoveredSeconds": [
+     28.785,
+     1.009
+    ]
+   },
+   "retained-V": {
+    "count": 11,
+    "longestMs": [
+     12484.67,
+     2803.17
+    ],
+    "strictlyBetter": 11,
+    "uncoveredSeconds": [
+     54.872,
+     10.426
+    ]
+   },
+   "retained-v": {
+    "count": 8,
+    "longestMs": [
+     9880.03,
+     1996.17
+    ],
+    "strictlyBetter": 8,
+    "uncoveredSeconds": [
+     46.687,
+     7.436
+    ]
+   }
+  },
+  "counts": {
+   "controls": {
+    "changed": 0,
+    "contacts": 2855,
+    "invalid": 15,
+    "lifted": 0,
+    "valid": 61
+   },
+   "explicit": {
+    "changed": 0,
+    "contacts": 847,
+    "lifted": 0,
+    "valid": 15
+   },
+   "families": {
+    "changed": 10,
+    "contacts": 12202,
+    "lifted": 57,
+    "valid": 160
+   },
+   "known": {
+    "changed": 0,
+    "contacts": 2246,
+    "duplicate": 4,
+    "lifted": 0,
+    "valid": 28
+   },
+   "late": {
+    "changed": 0,
+    "contacts": 7674,
+    "duplicate": 8,
+    "lifted": 0,
+    "valid": 88
+   },
+   "long": {
+    "changed": 0,
+    "contacts": 2768,
+    "lifted": 0,
+    "valid": 60
+   },
+   "meter": {
+    "changed": 0,
+    "contacts": 2530,
+    "lifted": 0,
+    "valid": 56
+   },
+   "other": {
+    "changed": 4,
+    "contacts": 8560,
+    "lifted": 19,
+    "valid": 96
+   },
+   "reported": {
+    "changed": 4,
+    "contacts": 1001,
+    "lifted": 36,
+    "valid": 13
+   },
+   "transfer": {
+    "changed": 59,
+    "contacts": 23164,
+    "lifted": 346,
+    "valid": 336
+   }
+  },
+  "reported": [
+   {
+    "lifts": 8,
+    "name": "moving-4049644-25",
+    "offMs": [
+     5948.86,
+     255.15
+    ],
+    "reason": {
+     "attempts": 1,
+     "candidates": 1,
+     "planned": 1
+    }
+   },
+   {
+    "lifts": 8,
+    "name": "moving-2486810-25",
+    "offMs": [
+     7610.99,
+     251.14
+    ],
+    "reason": {
+     "attempts": 1,
+     "candidates": 1,
+     "planned": 1
+    }
+   },
+   {
+    "lifts": 8,
+    "name": "moving-2486810-50",
+    "offMs": [
+     7611.92,
+     251.16
+    ],
+    "reason": {
+     "attempts": 1,
+     "candidates": 1,
+     "planned": 1
+    }
+   },
+   {
+    "lifts": 12,
+    "name": "moving-2486810-75",
+    "offMs": [
+     7613.18,
+     251.2
+    ],
+    "reason": {
+     "attempts": 1,
+     "candidates": 1,
+     "planned": 1
+    }
+   }
+  ],
+  "requests": "6f98815169e171a86a99420e4e6f86017057ee12f44581fbeadc56744efb9b3c",
+  "source": "c579bfdc5ff8f7222c7cd77a1d08456ef01974f54d528d7bf54c72783dc33d87",
+  "total": {
+   "changed": 77,
+   "contacts": 63847,
+   "duplicate": 12,
+   "invalid": 15,
+   "lifted": 458,
+   "valid": 913
+  }
+ },
+ "142": {
+  "changed": {
+   "direct-V": {
+    "count": 12,
+    "longestMs": [
+     9649.91,
+     1428.6
+    ],
+    "strictlyBetter": 12,
+    "uncoveredSeconds": [
+     62.977,
+     5.809
+    ]
+   },
+   "direct-v": {
+    "count": 15,
+    "longestMs": [
+     9773.9,
+     1905.56
+    ],
+    "strictlyBetter": 15,
+    "uncoveredSeconds": [
+     72.521,
+     6.496
+    ]
+   },
+   "evaded-VI": {
+    "count": 13,
+    "longestMs": [
+     10315.84,
+     1498.21
+    ],
+    "strictlyBetter": 13,
+    "uncoveredSeconds": [
+     50.759,
+     4.652
+    ]
+   },
+   "families": {
+    "count": 10,
+    "longestMs": [
+     8258.29,
+     2260.99
+    ],
+    "strictlyBetter": 9,
+    "uncoveredSeconds": [
+     46.013,
+     13.381
+    ]
+   },
+   "other": {
+    "count": 4,
+    "longestMs": [
+     3297.11,
+     146.62
+    ],
+    "strictlyBetter": 4,
+    "uncoveredSeconds": [
+     11.531,
+     0.641
+    ]
+   },
+   "reported": {
+    "count": 4,
+    "longestMs": [
+     7507.68,
+     145.69
+    ],
+    "strictlyBetter": 4,
+    "uncoveredSeconds": [
+     28.785,
+     1.009
+    ]
+   },
+   "retained-V": {
+    "count": 11,
+    "longestMs": [
+     12484.67,
+     2803.17
+    ],
+    "strictlyBetter": 11,
+    "uncoveredSeconds": [
+     54.872,
+     10.426
+    ]
+   },
+   "retained-v": {
+    "count": 8,
+    "longestMs": [
+     9880.03,
+     1996.17
+    ],
+    "strictlyBetter": 8,
+    "uncoveredSeconds": [
+     46.687,
+     7.436
+    ]
+   },
+   "sixth-V": {
+    "count": 15,
+    "longestMs": [
+     9477.75,
+     1853.07
+    ],
+    "strictlyBetter": 15,
+    "uncoveredSeconds": [
+     69.534,
+     11.418
+    ]
+   },
+   "sixth-v": {
+    "count": 14,
+    "longestMs": [
+     9652.75,
+     1985.06
+    ],
+    "strictlyBetter": 13,
+    "uncoveredSeconds": [
+     68.05,
+     7.526
+    ]
+   }
+  },
+  "counts": {
+   "controls": {
+    "changed": 0,
+    "contacts": 2855,
+    "invalid": 15,
+    "lifted": 0,
+    "valid": 61
+   },
+   "explicit": {
+    "changed": 0,
+    "contacts": 847,
+    "lifted": 0,
+    "valid": 15
+   },
+   "families": {
+    "changed": 10,
+    "contacts": 12202,
+    "lifted": 57,
+    "valid": 160
+   },
+   "known": {
+    "changed": 0,
+    "contacts": 2246,
+    "duplicate": 4,
+    "lifted": 0,
+    "valid": 28
+   },
+   "late": {
+    "changed": 0,
+    "contacts": 7674,
+    "duplicate": 8,
+    "lifted": 0,
+    "valid": 88
+   },
+   "long": {
+    "changed": 0,
+    "contacts": 2768,
+    "lifted": 0,
+    "valid": 60
+   },
+   "meter": {
+    "changed": 0,
+    "contacts": 2530,
+    "lifted": 0,
+    "valid": 56
+   },
+   "other": {
+    "changed": 4,
+    "contacts": 8560,
+    "lifted": 19,
+    "valid": 96
+   },
+   "reported": {
+    "changed": 4,
+    "contacts": 1001,
+    "lifted": 36,
+    "valid": 13
+   },
+   "transfer": {
+    "changed": 88,
+    "contacts": 23335,
+    "lifted": 517,
+    "valid": 336
+   }
+  },
+  "reported": [
+   {
+    "lifts": 8,
+    "name": "moving-4049644-25",
+    "offMs": [
+     5948.86,
+     255.15
+    ],
+    "reason": {
+     "attempts": 1,
+     "candidates": 1,
+     "planned": 1
+    }
+   },
+   {
+    "lifts": 8,
+    "name": "moving-2486810-25",
+    "offMs": [
+     7610.99,
+     251.14
+    ],
+    "reason": {
+     "attempts": 1,
+     "candidates": 1,
+     "planned": 1
+    }
+   },
+   {
+    "lifts": 8,
+    "name": "moving-2486810-50",
+    "offMs": [
+     7611.92,
+     251.16
+    ],
+    "reason": {
+     "attempts": 1,
+     "candidates": 1,
+     "planned": 1
+    }
+   },
+   {
+    "lifts": 12,
+    "name": "moving-2486810-75",
+    "offMs": [
+     7613.18,
+     251.2
+    ],
+    "reason": {
+     "attempts": 1,
+     "candidates": 1,
+     "planned": 1
+    }
+   }
+  ],
+  "requests": "bbe0876734c6a6afe4aceb4c2c540eb163fc50806bbe89e008a5610fa53af3d3",
+  "source": "c0a5b64d12c4fe8396174aa7a34a1f7321b192b877615a631bdaa8584b4eefd8",
+  "total": {
+   "changed": 106,
+   "contacts": 64018,
+   "duplicate": 12,
+   "invalid": 15,
+   "lifted": 629,
+   "valid": 913
+  }
+ }
+}

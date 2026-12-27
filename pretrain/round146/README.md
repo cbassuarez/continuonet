@@ -1,0 +1,7 @@
+# Renew the moving voices while the seventh waits
+
+Give the two moving keys an opportunity to sound again ahead of their resolution if the instrument would fade. A long reserved 7/6/3, no competing line or tie and two available contacts are required. The same timing, allocation, keybed and whole-hand checks apply. In the two comparisons this produced 37 and 6 approach attacks on six and two readings respectively. On the first twelve changed readings, median estimated silence in a moving voice before the change fell from 2225 to 176 ms. On the other twelve it fell from 1320 to 1077 ms.
+
+The 13 listening examples include both thirds, the step from the sixth, four releases on the actual ending and all five five-D settings. Only the two held and two stepped examples differ from R138. The ending examples deliberately show existing behavior. The final upper hand had two, four, twelve and twelve attacks including its initial placement. [takes146.py](takes146.py) records the choices and [audio.mjs](audio.mjs) renders each example through the unchanged site sampler.
+
+For the five-D comparison only, render each pitch class separately through the release samples and room. In 100 ms windows every 25 ms, A was above −55 dBFS and over 12 dB stronger than D for 0, 1750, 975, 525 and 2400 ms respectively. The longest runs were 0, 950, 525, 475 and 700 ms. These are solo-render balances, not an audibility or preference threshold. Florid still needs care. No supplied performance was sampled or used in fitting.

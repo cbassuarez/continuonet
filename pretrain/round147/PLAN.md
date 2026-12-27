@@ -1,0 +1,5 @@
+# Let the carried G speak again
+
+The R146 demonstration makes the descent audible but after the arrival I hear a long exchange between two upper notes. A real G holds between the chords, then the pluck fades. There is no further need to tie that key if neither the next voice nor the hand has asked it to stay. I want to be able to tell G major from a third and fifth hovering above a missing root.
+
+Test a change in when the held seventh becomes available. Keep it from its original onset until both moving voices have arrived, the first fifth of the new chord has passed and the direct sample has faded. Only an internal, fully written, already reserved pair is eligible. No change to the fee for choosing a pitch, the placement clock, bass, score, organ, zero, earlier commitments or continuous holds into the next chord. Use the normal timing and grip proofs. Inspect whether the extra freedom reaches the performance, breaks excessive repetition and supports the chord. Compare the 96 and 144 against R146, audit controls, and listen with the same sampler before advancing.
