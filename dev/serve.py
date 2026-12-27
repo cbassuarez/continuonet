@@ -195,6 +195,10 @@ def snapshot(site, player, temp, native=False, fetch=False, whole=False):
         edit(files, 'parts.js', "'player.zip': [2320701, 2320701]", f"'player.zip': [{size}, {size}]")
     edit(files, 'parts.js', repr(CDN), "new URL('./runtime/', import.meta.url).href")
     edit(files, 'index.html', '<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>', '')
+    if (player/'r115/upbeat115.py').is_file():
+        from upbeat import notation
+        notation(files, edit)
+        info['upbeat']=True
     original = {k:files[k] for k in ('index.html','staff.js','take.js','audio.js','players.js')}
     edit(files, 'index.html', '<title>', '<title>Local · ')
     edit(files, 'index.html', '<a href="/labs">labs</a>',

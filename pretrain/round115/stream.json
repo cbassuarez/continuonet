@@ -1,0 +1,54 @@
+{
+ "checkpoint": "bf8c2b1df795830da075fd8fea47635bf7f2da3b51318bccd9b4d7d8a299d1d1",
+ "session": "b5a639357be0cc5bc722f6f8d46a823a333461313f66368ade5ca7da9e801037",
+ "layout": {
+  "head": 3,
+  "text": "G2*1 | C3*2 F3*1 G2*1 | C3*3",
+  "old": 1,
+  "modern": 1,
+  "reset": 0,
+  "tail": {
+   "text": "G2*1 | C3*2 F3*1 G2*1 | C3*3",
+   "finish": "G2*1"
+  },
+  "plain": 3
+ },
+ "sent": [
+  {
+   "body": "G2*1 | C3*2 F3*1 G2*1 | C3*3",
+   "tail": "G2*1 C3*2",
+   "seed": 619766,
+   "passes": 1,
+   "keep": 5
+  },
+  {
+   "body": "G2*1 | C3*2 F3*1 G2*1 | C3*3",
+   "tail": "G2*1 C3*2",
+   "seed": 312216,
+   "passes": 1,
+   "keep": 5,
+   "prior": "7ff4c52fb6dc5e53bea4ee71db9edf82656763612c2db194fed525582a7d446f"
+  }
+ ],
+ "got": [
+  {
+   "midi": "aab36a2e0395ad7eeabacb760d12239ef1d979904ba0ee100dcc7de3156a8ecf",
+   "seed": 619766,
+   "phase": 2880,
+   "words": 3,
+   "digest": "7ff4c52fb6dc5e53bea4ee71db9edf82656763612c2db194fed525582a7d446f",
+   "uses": 1,
+   "pause": 0
+  },
+  {
+   "midi": "f6f75f632d24922472b4fa1c98d52e863773455872a3b9d2147e07a4823e8699",
+   "seed": 312216,
+   "phase": 2880,
+   "words": 7,
+   "digest": "154c8087246cfde5ec725a46fc5f2fd97db7e0a459e0b0bf387a488c685b5e83",
+   "uses": 2,
+   "pause": 0
+  }
+ ],
+ "errors": []
+}

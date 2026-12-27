@@ -4,8 +4,9 @@ A research player for figured bass. Give it a short sequence or a ground with re
 
 The project is in development. The reproducible reference here is the R008 study of two-note grips. The right hand can keep a complete harmony with just two keys above the bass, omit an implicit fifth or admit a third key. Some inputs can still raise `reader.NoReading`. The audible style of repeated material and the treatment of key releases remain open questions.
 
-The [local research player](pretrain/round114/README.md) is R114. [Play locally](http://127.0.0.1:8831/labs/continuonet/) or [run the server](dev/README.md). The site's original UI and Python use one reader. A passaggio can move between harmonies and come to rest at an internal cadence. The reader can reserve the voice leading into the next clause and remember the last eight bars of pulse activity. The historical instructions below still reproduce R008.
+The [local research player](pretrain/round115/README.md) is R115. [Play locally](http://127.0.0.1:8832/labs/continuonet/) or [run the server](dev/README.md). The site's original UI and Python use one reader. A passaggio can move between harmonies and come to rest at an internal cadence. The reader can reserve the voice leading into the next clause and remember the last eight bars of pulse activity. The historical instructions below still reproduce R008.
 
+* [Hear the pickup return in phase](http://127.0.0.1:8832/listen/source-r115-eighth). [R115](pretrain/round115/README.md) checks a pulse split across a repeat.
 * [Follow a line through six bass notes](http://127.0.0.1:8831/listen/source-r114-moving) or [hear it give way in E minor](local/round114/continuonet-r114-cadence-full.wav). [R112](pretrain/round112/README.md) tests recent activity and [R114](pretrain/round114/README.md) checks both hands.
 * [Hear full-section arpeggiando](local/round107/continuonet-r107-folia.wav), [compare two returns after 16 identical chords](pretrain/round106/README.md) and [listen for the bass hand](pretrain/round104/README.md). [R110](pretrain/round110/README.md) brings the compact recurrent pulse model into measured divisions.
 
