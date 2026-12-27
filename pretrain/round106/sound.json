@@ -1,0 +1,106 @@
+{
+  "session": "1a282b99c125305dcfecc84dd36af63a8a13993d4c370ef051fd250d6514e29d",
+  "checkpoint": "b395658cc482612826ba34b9c4537402be464838eadf007b580c975fecbf8577",
+  "sr": 44100,
+  "windows": [
+    {
+      "name": "early",
+      "at": 30.216984,
+      "cue": 27.520808000000002,
+      "duration": 40.353792,
+      "shared": 90
+    },
+    {
+      "name": "late",
+      "at": 30.321865999999996,
+      "cue": 27.61969,
+      "duration": 40.433386,
+      "shared": 90
+    },
+    {
+      "name": "italian",
+      "runs": [
+        [
+          0,
+          6,
+          0,
+          11251.926,
+          127
+        ]
+      ],
+      "changes": [
+        {
+          "first": 7.385827664399093,
+          "rms": 0.06806418050872125,
+          "relative": 0.6580578205516392
+        }
+      ]
+    },
+    {
+      "name": "folia",
+      "runs": [
+        [
+          0,
+          1,
+          0,
+          2281.119,
+          25
+        ],
+        [
+          3,
+          7,
+          7103.691,
+          14063.655,
+          79
+        ]
+      ],
+      "changes": [
+        {
+          "first": 0.07981859410430839,
+          "rms": 0.1035188979490724,
+          "relative": 1.073511609550093
+        },
+        {
+          "first": 7.103696145124717,
+          "rms": 0.13433139604859043,
+          "relative": 1.3843412643037194
+        }
+      ]
+    }
+  ],
+  "files": {
+    "continuonet-r106-early": {
+      "duration": 41.004,
+      "sha256": "bb05cf36530956a14a6ccd14caf09377e77d872a64ace35cbf3fc43e6f88549a"
+    },
+    "continuonet-r106-late": {
+      "duration": 41.083,
+      "sha256": "fc2ea1a87753b3d7396a1f2b2d5e4478da641e2bf6761e555c0bbbf80357a7f2"
+    },
+    "continuonet-r106-return": {
+      "duration": 27.647,
+      "sha256": "b5d3e5d39e8a2ca7fe79ceb49108a27804155a1911139a8caae503cba27210dd"
+    },
+    "continuonet-r106-italian": {
+      "duration": 16.883,
+      "sha256": "9e41560566e31370c95818d56ba20bc31f5125d9e619dfcf24956c8f54b73712"
+    },
+    "continuonet-r106-folia": {
+      "duration": 38.606,
+      "sha256": "4c2d8071b983263fe5f24523ee535ebae227ffc5bac5d3e4b20c7463f056d8f5"
+    }
+  },
+  "roundoff": 3.552713678800501e-15,
+  "control": {
+    "unchanged": {
+      "first": null,
+      "rms": 4.6830341613512736e-7,
+      "relative": 0.000005729899440223565
+    },
+    "returnDelta": {
+      "first": 22.147029478458048,
+      "rms": 0.11884807896399774,
+      "relative": 1.24185346605301
+    }
+  }
+}

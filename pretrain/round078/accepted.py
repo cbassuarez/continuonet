@@ -16,7 +16,7 @@ previous = read(D.parent/'round071/accepted.json')
 intermediate=read(D.parent/'round072/candidate.json')
 assert prior['passed'] and prior['player']['archive'] == read(D.parent/'round058/accepted.json')['parent'] and previous['archive']==intermediate['parent']
 assert read(D.parent/'round073/candidate.json')['parent']==intermediate['after_sha256']
-assert spec['parent'] in [read(f)['after_sha256']for f in D.parent.glob('round0*/candidate.json')if f.parent<D and f.parent.name>='round075']
+assert spec['parent'] in [read(f)['after_sha256']for f in D.parent.glob('round[0-9][0-9][0-9]/candidate.json')if f.parent<D and f.parent.name>='round075']
 cases, palette = fixtures()
 capture.check(L/D.name/spec['source'], version, spec['after_sha256'])
 import reader, keyaudit, substitution15

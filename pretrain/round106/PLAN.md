@@ -1,0 +1,7 @@
+# A gesture with a destination
+
+> I want to give one statement or a recognizable part of it to arpeggiando. Let me go on with that character through several harmonies, keep the clock free, yield to an obligation, and take up the same figure again where the hands are free. Let me come out of it at a cadence. On the next return let what I did influence what I choose. A local brush or one broken chord can still stand on its own.
+
+Use the full written statement, the return of an opening over a new cadence, and the first strong division within a long strain as possible bounds. Compare coverage before and after preserving the original obligations. Include a single free run on an uninterrupted ground, a split one across a phrase, a denied one, an explicit short request and a repeated ground across the streaming cut. Count all notes and physical contacts, how much of the section is actually in motion and how much time it occupies. Treat broken spans, unplayed proposals, scattered fragments and a label without attacks as failures.
+
+Hold out new transpositions, new ground lengths and new seeds after development. Use only verifiable generated history, including withheld and displaced history controls. Compare ordinary and dense settings, bar position and tempo independently of motion speed. Check cuts and multiple complete statements, an explicit ending, and a silent setting. The rate and the minimum length are editorial priors. No new performance sources or recording labels enter this study.
