@@ -84,7 +84,7 @@ try{
     }
     assert.ok(max<1e-8,[id,max].join(' '));
     r.maxSeconds=max;
-    if(bank.cases[id].witness){
+    if(bank.cases[id].witness?.length){
       const notes=bank.cases[id].witness;
       await page.waitForFunction(n=>window.keys.some(([m,a])=>m===n[0]&&Math.abs(a-n[1])<1e-7),
           {timeout:125000},notes.at(-1));
