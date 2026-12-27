@@ -1,0 +1,21 @@
+# Between the first and the second half of a run
+
+```text
+I want a moving part to continue through a change of bass when its figure still has something to say, while letting it arrive and thin out before a cadence. On the descending D-minor ground, I could take the motion across the C and let the F over B-flat begin to settle. I could also wait on the upper keys and let the new bass enter alone. At the arrival on A any obligatory third still has to speak. The choice belongs to more than one chord.
+
+Teach the player from complete written lower spans in the screened local two-staff editions, including spans with one chord, a tied note or nothing. At the new attack, use written duration, meter, lower motion into and away from the note and only the earlier upper attacks. Test whether remembering an earlier run helps beyond the available time, bass and preceding number of attacks. Hold out whole work families and composers. If past movement merely rewards the number of notes or stops helping across writers, keep that claim out of the player. Let me hear the same actual ground at a fixed seed, with the exposed upper line and the full bass. Judge the length of the gesture, not the number of ornaments.
+```
+
+## Decisions to separate
+
+1. **Continue the line.** A connected three-key rise or fall across onset groups is audible even when the highest sounding key stays still. A repeated shake, a wide broken chord and three repeated chords can be just as busy. A previous count and a previous duration are the cheap rival. Compare to them first. Coincidences between voices can make an apparent line. Check elapsed spacing and a stricter same-written-voice diagnostic.
+2. **Change the moving voice.** The next statement could hand the same motion to an inner part. Printed voices can cross or be renumbered, while a release can expose a different upper note without a new strike. Keep rank and same-key ownership as a separate physical question. No inferred fingering labels from a printed staff.
+3. **Leave the passage.** Withdrawal, a turn and the start of a new figure can all reduce the count of fresh keys. A shorter written value or a rest in the lower staff could explain the difference. Test approach and landing by issued contact and duration. A written bass leap alone does not identify a cadence. Reserve named cadence claims for the figured reader and historical evidence.
+
+## Unit and controls
+
+Start with the first choice. Use the [R098 source ledger](../round098/editions.json), [R074 credits](../round074/credits.json) and [earlier exclusions](../round098/PLAN.md). Respect the frozen fit, work, composer and later-check groups. Use only screened public-domain and CC0 editions already in the project. Exclude partial bars, repeats at a cut, meter changes, hidden and cue bars, and reset at any such break. No unfolded repeats. No user recording, listening study, style tag, audio timing, external phrase or transposed copy.
+
+Take one observation per distinct onset on the lower staff where the newly struck key is at the current floor. Stop at the next such onset or a gap in bass support. The first attack after a rest has no previous line. Count simultaneous upper notes once for density and keep all of them when detecting a step. A line requires three consecutive groups linked by two nonzero steps of one or two semitones in the same direction. Disallow a path carried only by successive full chords. Do not bridge an intervening rest longer than a pulse. Inspect disagreements with the same-voice restriction. No pitch sequence is retained in training rows. Look separately at spans of at least a pulse and the subset with three or more upper attacks. Use a scalar onset classifier, an activity baseline, previous movement and longer history. Include non-entries in the main loss. Evaluate by group, report source reversals and calibration, lock before checking the later editions.
+
+The keyboard corpus favors Bach and Scarlatti. This tests the continuity of a written surface. It cannot decide the ideal duration of a continuo solo, give a passacaglia a fixed stroke or establish the speed of a free trill. [The historical reading](../round102/README.md) motivates earlier exits and transfers between voices. It supplies no training labels.

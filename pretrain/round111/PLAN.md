@@ -1,0 +1,5 @@
+# Spend the time on the musical choice
+
+> I would like to try several ways out of the same held chord without paying again for identical fingerings. Can I recognize which contacts have already passed every possible travel bound and compare the player with a full replay?
+
+Profile the complete one-reader requests, including the awkward end of the stock panel. Retain independent physical verification. Use a conservative bound on finger travel and a bounded cache only for deterministic immutable calculations that recur. Keep the complete voice and hand history, proposal order, random draws, label decisions, all notes and their evidence, substitutions, timing and the carried state. Test changed tempos, the longest legal leap, same-key reuse, crossing and deliberate corruptions against the previous checker. Time equal requests in both orders after warming each reader. Compare the actual schedules, provenance, plans and hand assignments. A musical or physical disagreement rules out the speedup. No change to the score language, helpers in the browser or model weights.
