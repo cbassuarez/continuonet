@@ -1,0 +1,5 @@
+# A seventh that started one harmony earlier
+
+A key I touched on the beat before the seventh can still be down at the approach. I can wait before releasing that one finger. The pressure on its neighbours needs to stay as it was. A key I have let go is a different case.
+
+In the first R148 trace 19 of 65 unfinished or reconsidered connections from the new four-family comparison were refused for earlier action. Some have only this one later lift. Try the R039 extension contract at this internal cadence, only after R028's exact match fails for earlier action. It has to be the same physical root, same hand, same finger, same attack, unchanged earlier duration through one fifth of the approach, held past a fifth of the arrival. Re-prove that on the two finished readings including all substitutions and on the scheduled actions. No previous stream and no other changes before the approach. No fallback to an earlier boundary. I will check every previously correct reading, later space, ornament and movement obligations, both thirds and the controls. A longer pressed key need not give more sound. Keep that test separate.

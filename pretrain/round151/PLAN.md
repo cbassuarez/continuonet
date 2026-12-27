@@ -1,0 +1,7 @@
+# After bringing a moving line to rest
+
+In the diruta reading I played a turn into D with the third and fifth still in my other fingers. The D lands on the G bass. I want that D to keep its full value as the answer. If the G was sounding even before the seventh, it will already have faded. Once I have stayed on the arrival, I can give the hand that key back for an answer with the free B. Test both qualities.
+
+Keep earlier ordinary eligibility. A newly eligible bound resolution needs a strict 7/6/3 appointment, the previous bind leading into the actual rank on the exact tick, just that entered finger, a still-depressed root originating before the approach and a further free finger. Keep the resolution down to the original release. Always require the full physical witness, the arrival, at least a fifth of its duration and 960 ms before the first root lift, expiry of the installed sample, the identical other releases and attacks after reversing the lifts, and the same R149 open key proof on both native performances. Reject a trial with fewer than two genuinely available keys across the window. Preserve the same override and backoff behavior as before.
+
+Compare R150 first. Count changed contacts and estimated uncovered time, including the worst declines. Test explicit masks. If this recovers any sound, add a disjoint diagnostic with ties and the other side of the cadence. No recording data or learned changes.

@@ -9,7 +9,11 @@ sys.path[:0]=[str(D),str(P/'round139')]
 from listen139 import run,samples,digest,verify
 
 def jobs(tag):
-    if tag=='transfer':
+    if tag=='unseen':
+        sys.path.insert(0,str(P/'round152'))
+        from unseen152 import tests
+        yield from tests()
+    elif tag=='transfer':
         for x in samples(tag):
             if x[0].startswith('retained-'):yield x
     elif tag=='further':
@@ -89,11 +93,21 @@ def assess(c,w):
             assert t==min(on for on,n in retakes if n==k)
             assert any(at==t and m==k for at,stop,m,h in upper)
             assert a<x and x+(y-x)//5<u<t<y and ms(u)-ms(a)>=level[k]-2
-            assert ms(u)-ms(x)>950 and a>=lo
+            assert ms(u)-ms(x)>950
+            if a<lo:
+                earlier=log['continued149']
+                assert (earlier['tick'],earlier['pitch'],earlier['end'])==(a,k,u)
+                assert lo+(x-lo)//5<earlier['original']<=x
+            rank=p['voicelines'][i].get('prior')
+            if rank:
+                assert all(n!=rank[1]for _,n in retakes)
+                assert any(t==x and n==rank[1] and b>x+(y-x)//5 for t,b,n,_ in upper)
         else:assert all(m!=common[0][2]for t,m in retakes)
         if front:
             assert all(m!=common[0][2]and lo<=t<x and any(t==a and k==m for a,b,k,h in upper)for t,m in front)
-    return dict(summary,front=front,renewed=renewed,quality=quality,common=common,degree=target['degree'],actual=actual,
+    depart=p['voicelines'][i+1].get('entrance152')if i+1<len(slots)else None
+    if depart:assert all(any(a==t and k==m and h==2 for a,b,k,h in ns)for m,t in depart)
+    return dict(summary,front=front,renewed=renewed,depart=depart,quality=quality,common=common,degree=target['degree'],actual=actual,
                 why=why,faults=row['faults'],atJoin=hits,lines=lines,wrong=wrong,third=third,
                 duration=round(ms(y)-ms(x),2),weak=round(sum(gaps),2),max=round(max(gaps),2),
                 attacks=len(starts),retakes=len(retakes),window=window,edges=edges,

@@ -1,0 +1,918 @@
+{
+ "checkpoint": "469bcc3bb45ed1275a48c92839caf63318eb38e41a5e6ece2911131a73622322",
+ "cases": {
+  "source-r152-answer-major": {
+   "label": "answer-major",
+   "ordinary": true,
+   "seed": 161360,
+   "events": 13,
+   "instrument": "harpsichord",
+   "contacts": 58,
+   "seconds": 37.746247999999994,
+   "sha256": "7223955d33e7c454e4fdffda965b0d28d07f0e6ec640535def23c61ce3ebba25",
+   "start": 8.100684,
+   "arrival": 12.544591999999998,
+   "stop": 20.650831999999998,
+   "end": 23.083645999999998,
+   "clock": "7cde26c92007bcde8329fdac031520674ad843562e535fa6b5da8b7c569e2822",
+   "lower": "b28f21b1e939b87b948c3f1e1fe4f99e4fd28b038c617eceec01310cdf0b116d",
+   "held": {
+    "tick": 5760,
+    "end": 14342,
+    "pitch": 55,
+    "track": 2,
+    "hand": "R",
+    "finger": 1
+   },
+   "bound": [
+    11520,
+    18278,
+    62,
+    2
+   ],
+   "depart": [
+    [
+     19245,
+     21120,
+     60,
+     2
+    ],
+    [
+     19255,
+     21120,
+     68,
+     2
+    ],
+    [
+     19258,
+     22810,
+     65,
+     2
+    ]
+   ],
+   "right": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    24,
+    25,
+    27,
+    28,
+    29,
+    31,
+    33,
+    34,
+    35,
+    37,
+    38,
+    39,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    54,
+    56,
+    57
+   ],
+   "witness": [
+    [
+     59,
+     14.069789499999999,
+     17.1476275,
+     0
+    ],
+    [
+     55,
+     15.623485499999997,
+     19.1383005,
+     0
+    ],
+    [
+     59,
+     17.271120999999997,
+     20.420733,
+     0
+    ],
+    [
+     55,
+     19.219573999999998,
+     19.677660999999997,
+     0
+    ]
+   ],
+   "cancel": "1d9d587bd80182bdb9753110e12a9066f541ef2c116ce09763b220b000f19429"
+  },
+  "source-r152-answer-minor": {
+   "label": "answer-minor",
+   "ordinary": true,
+   "seed": 161360,
+   "events": 13,
+   "instrument": "harpsichord",
+   "contacts": 59,
+   "seconds": 37.758522,
+   "sha256": "c29eaa6bab7c1563fb5f208a59e134c57b56f89611ff8dfef2604610b40465db",
+   "start": 8.100684,
+   "arrival": 12.544591999999998,
+   "stop": 20.661871999999995,
+   "end": 23.094685999999996,
+   "clock": "9cfa8754fa720beb32e365c6cd4d5240aa25d360e5efecda8ec8c081dcfb5e12",
+   "lower": "b28f21b1e939b87b948c3f1e1fe4f99e4fd28b038c617eceec01310cdf0b116d",
+   "held": {
+    "tick": 5760,
+    "end": 14340,
+    "pitch": 55,
+    "track": 2,
+    "hand": "R",
+    "finger": 1
+   },
+   "bound": [
+    11520,
+    18278,
+    58,
+    2
+   ],
+   "depart": [
+    [
+     19246,
+     21120,
+     60,
+     2
+    ],
+    [
+     19253,
+     22810,
+     65,
+     2
+    ],
+    [
+     19256,
+     21120,
+     68,
+     2
+    ]
+   ],
+   "right": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29,
+    30,
+    32,
+    34,
+    35,
+    36,
+    38,
+    39,
+    40,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    55,
+    57,
+    58
+   ],
+   "witness": [
+    [
+     62,
+     14.070809749999999,
+     17.147554812499997,
+     0
+    ],
+    [
+     55,
+     15.624507874999997,
+     19.138825062499997,
+     0
+    ],
+    [
+     62,
+     17.271216499999998,
+     20.431459625,
+     0
+    ],
+    [
+     55,
+     19.220209249999996,
+     19.687375624999998,
+     0
+    ]
+   ],
+   "cancel": "f7604522886682d4d221b79c0045a2ef5aa52e02c3e69ab53e0948ecd17a3261"
+  },
+  "source-r152-after-major": {
+   "label": "after-major",
+   "ordinary": true,
+   "seed": 166133,
+   "events": 13,
+   "instrument": "harpsichord",
+   "contacts": 55,
+   "seconds": 29.15178,
+   "sha256": "e80e7b81a2b79b244dfc42fe04c149bec9ed2a22953f3e3c8e22531ff196925d",
+   "start": 6.154810499999999,
+   "arrival": 9.5172645,
+   "stop": 15.9190425,
+   "end": 17.5305555,
+   "clock": "d199c3e84fe309918d759475230ec561232a5223cd81338b80c77df01fdaad69",
+   "lower": "7e50ffed94ce8257e067b3d64629ef73655a2e5c48ffae9ea57a6614327561ac",
+   "held": {
+    "tick": 4347,
+    "end": 10271,
+    "pitch": 71,
+    "track": 2,
+    "hand": "R",
+    "finger": 1
+   },
+   "bound": null,
+   "depart": [
+    [
+     14437,
+     15401,
+     76,
+     2
+    ],
+    [
+     14461,
+     15483,
+     81,
+     2
+    ],
+    [
+     14497,
+     15552,
+     84,
+     2
+    ]
+   ],
+   "right": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    34,
+    36,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    50,
+    51,
+    52,
+    53
+   ],
+   "witness": [
+    [
+     71,
+     11.430017961458333,
+     14.313040901041667,
+     0
+    ],
+    [
+     78,
+     12.518097937499999,
+     15.688978603124998,
+     0
+    ],
+    [
+     71,
+     14.43196281875,
+     15.656747429166666,
+     0
+    ],
+    [
+     75,
+     14.43196281875,
+     15.688978603124998,
+     0
+    ]
+   ],
+   "cancel": "8b22bbdf61f2ad070518d03d05bff7e8bc5e26debebd3ec28080ba9703aa212f"
+  },
+  "source-r152-after-minor": {
+   "label": "after-minor",
+   "ordinary": true,
+   "seed": 166133,
+   "events": 13,
+   "instrument": "harpsichord",
+   "contacts": 55,
+   "seconds": 29.1293925,
+   "sha256": "0550aa2ec8066d109a26d7be43fa50adde02e4b2ed5a394686d9f7ae22b1a680",
+   "start": 6.154810499999999,
+   "arrival": 9.5172645,
+   "stop": 15.8867865,
+   "end": 17.504352,
+   "clock": "e0af555ddb2e70925c6ece07c843cf90d22e8dbabadc6a41f5d2e892719c6cdd",
+   "lower": "7e50ffed94ce8257e067b3d64629ef73655a2e5c48ffae9ea57a6614327561ac",
+   "held": {
+    "tick": 4347,
+    "end": 10279,
+    "pitch": 71,
+    "track": 2,
+    "hand": "R",
+    "finger": 1
+   },
+   "bound": null,
+   "depart": [
+    [
+     14452,
+     15401,
+     76,
+     2
+    ],
+    [
+     14457,
+     15483,
+     81,
+     2
+    ],
+    [
+     14496,
+     15552,
+     84,
+     2
+    ]
+   ],
+   "right": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    34,
+    36,
+    38,
+    39,
+    40,
+    41,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    50,
+    51,
+    52,
+    53
+   ],
+   "witness": [
+    [
+     71,
+     11.430332739583333,
+     14.313204936458334,
+     0
+    ],
+    [
+     78,
+     12.519565234375,
+     15.656775983333333,
+     0
+    ],
+    [
+     71,
+     14.432633473958333,
+     15.625813029166666,
+     0
+    ],
+    [
+     74,
+     14.432633473958333,
+     15.656775983333333,
+     0
+    ]
+   ],
+   "cancel": "4604e4ee7db9508e9dc8e782b37332af335cf05c63b7b03416de9cad93fd2fae"
+  },
+  "source-r152-full-major": {
+   "label": "full-major",
+   "ordinary": true,
+   "seed": 161342,
+   "events": 13,
+   "instrument": "harpsichord",
+   "contacts": 69,
+   "seconds": 52.061988,
+   "sha256": "715540a6d675e943eb6d7b9a3ac1dde9c2657074700360a9745cd9bb9b175e61",
+   "start": 10.933487999999999,
+   "arrival": 16.572551999999998,
+   "stop": 28.571928,
+   "end": 31.730955,
+   "clock": "5eed7df84b26bfd04874e4f1c3cd7d9f4f55c5451f6cee11746185914b9b7599",
+   "lower": "d4043898921338b6edb5443839374303296e787ab07d04ce7a61331fd19fbcc0",
+   "held": {
+    "tick": 11520,
+    "end": 20430,
+    "pitch": 67,
+    "track": 2,
+    "hand": "R",
+    "finger": 5
+   },
+   "bound": null,
+   "depart": [
+    [
+     28884,
+     31460,
+     72,
+     2
+    ],
+    [
+     28886,
+     31104,
+     68,
+     2
+    ],
+    [
+     28888,
+     31276,
+     65,
+     2
+    ]
+   ],
+   "right": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    46,
+    47,
+    48,
+    50,
+    51,
+    52,
+    54,
+    55,
+    57,
+    58,
+    59,
+    61,
+    62,
+    63,
+    65,
+    66,
+    67
+   ],
+   "witness": [
+    [
+     62,
+     17.412091675,
+     18.4943270625,
+     0
+    ],
+    [
+     59,
+     18.5255754375,
+     19.902587162499998,
+     0
+    ],
+    [
+     62,
+     18.6005715375,
+     21.9295650875,
+     0
+    ],
+    [
+     67,
+     19.9671671375,
+     20.9608654625,
+     0
+    ],
+    [
+     59,
+     20.021330987499997,
+     22.528492274999998,
+     0
+    ],
+    [
+     67,
+     21.088983799999998,
+     22.586822575,
+     0
+    ],
+    [
+     62,
+     22.011852474999998,
+     24.524221824999998,
+     0
+    ],
+    [
+     59,
+     22.646194487499997,
+     23.688848599999996,
+     0
+    ],
+    [
+     67,
+     22.7024415625,
+     23.826341449999997,
+     0
+    ],
+    [
+     59,
+     23.790926624999997,
+     25.091900637499997,
+     0
+    ],
+    [
+     67,
+     23.9461268875,
+     25.113774499999998,
+     0
+    ],
+    [
+     62,
+     24.642965649999997,
+     26.851184149999998,
+     0
+    ],
+    [
+     67,
+     25.217935749999995,
+     26.129346687499996,
+     0
+    ],
+    [
+     59,
+     25.217935749999995,
+     27.324076225,
+     0
+    ],
+    [
+     67,
+     26.2418408375,
+     27.132419524999996,
+     0
+    ],
+    [
+     62,
+     26.938679599999997,
+     27.966751137499998,
+     0
+    ],
+    [
+     59,
+     27.408446837499998,
+     28.341731637499997,
+     0
+    ],
+    [
+     62,
+     28.0959110875,
+     28.341731637499997,
+     0
+    ]
+   ],
+   "cancel": "c0889b7280708462c17105f671002abbd9045e680b83dfa812fab4333ff522e1"
+  },
+  "source-r152-full-minor": {
+   "label": "full-minor",
+   "ordinary": true,
+   "seed": 161342,
+   "events": 13,
+   "instrument": "harpsichord",
+   "contacts": 70,
+   "seconds": 51.16703700000001,
+   "sha256": "1af5ad4ce51b606eb985bc6bf6592a7cecddfdb82916a1a7b902da84f35b0f39",
+   "start": 10.933487999999999,
+   "arrival": 16.572551999999998,
+   "stop": 28.51146,
+   "end": 31.670487,
+   "clock": "df9bf689f71232acc3833c59fe4b140d1201b4e8b5397f071dcd3f567029af78",
+   "lower": "d4043898921338b6edb5443839374303296e787ab07d04ce7a61331fd19fbcc0",
+   "held": {
+    "tick": 11520,
+    "end": 20446,
+    "pitch": 67,
+    "track": 2,
+    "hand": "R",
+    "finger": 5
+   },
+   "bound": null,
+   "depart": [
+    [
+     28884,
+     31460,
+     72,
+     2
+    ],
+    [
+     28885,
+     31276,
+     65,
+     2
+    ],
+    [
+     28886,
+     31104,
+     68,
+     2
+    ]
+   ],
+   "right": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    45,
+    46,
+    47,
+    49,
+    50,
+    51,
+    53,
+    54,
+    56,
+    57,
+    58,
+    60,
+    61,
+    62,
+    64,
+    65,
+    66,
+    68,
+    69
+   ],
+   "witness": [
+    [
+     62,
+     17.413042832291666,
+     18.495006369791664,
+     0
+    ],
+    [
+     58,
+     18.526097276041664,
+     19.902388059375,
+     0
+    ],
+    [
+     62,
+     18.60175181458333,
+     21.929515146874998,
+     0
+    ],
+    [
+     67,
+     19.96664259895833,
+     20.96155159895833,
+     0
+    ],
+    [
+     58,
+     20.020533503124998,
+     22.530606001041665,
+     0
+    ],
+    [
+     67,
+     21.089024314583334,
+     22.588642359374997,
+     0
+    ],
+    [
+     62,
+     22.01242423020833,
+     24.526642182291667,
+     0
+    ],
+    [
+     58,
+     22.64771508125,
+     23.690296804166664,
+     0
+    ],
+    [
+     67,
+     22.703678712499997,
+     23.82813315520833,
+     0
+    ],
+    [
+     58,
+     23.792896794791663,
+     25.092496676041666,
+     0
+    ],
+    [
+     67,
+     23.948351326041664,
+     25.114260310416665,
+     0
+    ],
+    [
+     62,
+     24.644787626041662,
+     26.852241969791663,
+     0
+    ],
+    [
+     67,
+     25.218933028125,
+     26.129896581249994,
+     0
+    ],
+    [
+     58,
+     25.218933028125,
+     27.324823744791665,
+     0
+    ],
+    [
+     67,
+     26.242860207291667,
+     27.079205585416666,
+     0
+    ],
+    [
+     62,
+     26.94033287083333,
+     28.28138729375,
+     0
+    ],
+    [
+     58,
+     27.40980555520833,
+     28.28138729375,
+     0
+    ]
+   ],
+   "cancel": "baa8f171cbdd27f377d9dd4c75d6a856bee6d88d7983e7a5a7fa5eac4c2a967c"
+  }
+ },
+ "matched": [],
+ "fragments": {
+  "source-r152-answer-major": "k=Cm&m=4%2F4&n=1&s=161360&b=C3*2+F2%3A6*2+%7C+Bb2*2+Eb3*2+%7C+Ab2%3A763*4+%7C+G2%3A85n3*8+%7C+F2*2+Bb2*2+%7C+Eb3*2+F2*2+%7C+G2%3A85n3*2+C3*2+%7C+C3*4&i=harpsichord&q=58&t=micro&r=italian&c=key&g=air&e=0.25&p=AQENALMD6gKrA4wD-QbVDOcD2gOjA_oCswOmA_06MADfAjwP9AIzAcwCNwTdAimfA-gCNQKVBTgFuAI-BIoGLt8ChwM6AIgGM6sDiQM3ANkOPxryAizyAs0GQQifBDwCzAZDuwRuQYkBaj-IAR8rI8oMPgCTCzsIkwI7qQLoBDe3Ar8FO8kC9gQ3hgNcKZ4C4wM8DNsDRALZA0EB-gYu2APXAz4DnwMz1wOgA0YAowM_AqEDQxa3AimLA-oCQQ_fAk0A3wJEB7YCK-QCggI7ALMDPgPHAkMCE0QZFUMbFEQaFUMbFUQbFUMbFkQcFkMc_QQw1wGKAzwA9AI_CLYJMJ4DnAZDCpgGPAaMBg",
+  "source-r152-answer-minor": "k=Cm&m=4%2F4&n=1&s=161360&b=C3*2+F2%3A6*2+%7C+Bb2*2+Eb3*2+%7C+Ab2%3A763*4+%7C+G2%3A853*8+%7C+F2*2+Bb2*2+%7C+Eb3*2+F2*2+%7C+G2%3A85n3*2+C3*2+%7C+C3*4&i=harpsichord&q=58&t=micro&r=italian&c=key&g=air&e=0.25&p=AQENALMD6gKrA4wD-QbXDOcD2wOiA_oCtAOmA4A7MADfAjwP9AIzAcwCNwTdAimfA-gCNQKVBTgFuAI-BIoGLt8ChwM6AIgGM6sDiQM3ANkOPxryAizyAs0GQQjOBjwEvQU-ygUgPCQlOjEhOCogKyTMDDoAlAs-BpUCPqsC6AQ3twK_BT7JAvgEN4YDXSmgAuQDPAzbA0EC-wZEAdgDLtgD2AM-A58DM9gDnwNGAKIDPwGhA0MWuAIpiwPqAkEP3wJNAN8CRAe3AivkAoMCOwC0Az4ExgJDARREGhRDGhREGhVDGxVEGxZDHBVEGxZDHP4EMNgBiQM8APMCPwe3CTCfA5wGQwmYBjwHiwY",
+  "source-r152-after-major": "k=Em&m=6%2F8&n=1&s=166133&b=E3*1.5+A2%3A6*1.5+%7C+D3*1.5+G3*1.5+%7C+C3%3A763*3+%7C+B2%3A85%233*6+%7C+A2*1.5+D3*1.5+%7C+G3*1.5+A2*1.5+%7C+B2%3A85%233*1.5+E3*1.5+%7C+E3*3&i=harpsichord&q=58&t=micro&r=mixed&c=key&g=air&e=0.25&p=AQENALcClQK-AsUCoAWBCsICnALJAtEC3ALEAsYtNAC0AkMAhgJMA5wCRwKWAi2yApMCQgamBEgK5AFOBr0EMv8BpgI3vgKOAk8A4wFKBcACRwHKCjC_AoEFUQecAkwflQJRlALmAkwY2wFM8wFbL1vuCUsGuwdOBbYER_QCwQRO2gH6BEf-AvUBSwD8AS2qArgCTAjYAVEF5QFUCewBMqwCgQJKAOEEThfjAVEoxwE33QG3Ak8AogJTF5sCLbICmgJIBcICUQXCAVMUDlQQowIvowLdAUsA3AJTBc8KTwMUThUNTxEUThWUAjSZArMCTAD4B08HIk4kDU8QvQc0iQK3BQ",
+  "source-r152-after-minor": "k=Em&m=6%2F8&n=1&s=166133&b=E3*1.5+A2%3A6*1.5+%7C+D3*1.5+G3*1.5+%7C+C3%3A763*3+%7C+B2%3A853*6+%7C+A2*1.5+D3*1.5+%7C+G3*1.5+A2*1.5+%7C+B2%3A85%233*1.5+E3*1.5+%7C+E3*3&i=harpsichord&q=58&t=micro&r=mixed&c=key&g=air&e=0.25&p=AQENALcClQK-AsUCoAX6CcQCnQLJAtEC2wLFAsItNAC0AkMAhgJMA5wCRwKWAi2yApMCQgamBEgK5AFOBr0EMv8BpgI3vgKOAk8A4wFKBcACRwHKCjC_AoEFUQecAkwflQJRlALmAkwY2wFM8wFbL1voCUoGuwdOBbYER_QCwQRO2gHzBEf_Au4BSgD0AS2iAroCTAzVAVEB5wFUCe0BMq4CgQJKAOIEThfjAVEoxwE33gG2Ak8AoQJTF5sCLbICmQJIBMMCUQXDAVMVDlQQowIvowLcAUsA2wJTBM8KTwQUThUNTxAVThWVAjSZArQCTAD4B08IIU4kDE8PvQc0igK3BQ",
+  "source-r152-full-major": "k=Cm&m=3%2F2&n=1&s=161342&b=C3*3+F2%3A6*3+%7C+Bb2*3+Eb3*3+%7C+Ab2%3A763*6+%7C+G2%3A85n3*12+%7C+F2*3+Bb2*3+%7C+Eb3*3+F2*3+%7C+G2%3A85n3*3+C3*3+%7C+C3*6&i=harpsichord&q=67&t=micro&r=spanish&c=key&g=air&e=0.75&p=AQENALQEnwSbBJ0E6AjfEvgEyQSkBI8E6AS0BKxRMACeBDwGvQM3AIcEPwS5AymqBIADOAWuAz4PugdBINUCLusDlwQ6BrIIQQeSAzOOBIMEPwmzAkMLnQMsiQTgCEMA-A08Ap8BQQPzAzywAY4BPKMBtwFBugGyBDwPhQI8lgKVATykAWkrjQGsETsE9AI-CoUBPpkB2QE73wGUAj4PmgVDkQLHATsL9gND1gGrAj64AfcDO3_RAUML4QE72gGEAkMf6gE-jAG5AztzpQNDALYBQ8wBsgE-jAHNATteugE-iQExKV_0BEgTtQREAOcDQQGMBC7kBOQCQQCDBEYG5whKAsEEM8EEkwRDCZsESwyPBCmPBIsETQuEBEQC9QNIAIIEK4IE5ARHAOgESgL_A0MH4gMw3wSSBEgA7A0_B-UNSwfeDTCmBL4J",
+  "source-r152-full-minor": "k=Cm&m=3%2F2&n=1&s=161342&b=C3*3+F2%3A6*3+%7C+Bb2*3+Eb3*3+%7C+Ab2%3A763*6+%7C+G2%3A853*12+%7C+F2*3+Bb2*3+%7C+Eb3*3+F2*3+%7C+G2%3A85n3*3+C3*3+%7C+C3*6&i=harpsichord&q=67&t=micro&r=spanish&c=key&g=air&e=0.75&p=AQENALQEnwSbBJ0E6AjTEvgEyQSkBI8E6AS0BPlPMACeBDwGvQM3AIcEPwS5AymqBIADOAWuAz4PugdBINUCLusDlwQ6BrIIQQeSAzOOBIMEPwmzAkMLnQMsiQTgCEMA-A08Ap8BQQPzAzywAY4BPKMBtwFBugGyBDwPhQI8lgKVATykAWkrjQGhEToE9AI-CoYBPpoB2AE63gGTAj4PmgVDkQLHAToL9gND1gGsAj64AfcDOoAB0AFDC-EBOtoBgwJDH-kBPosBuQM6c6UDQwC2AUPNAacBPosBjAI6Xq4BKdwB9ARIE7UEQQCMBEQA5wMu5QTkAkEAgwRGBucISgLBBDPBBJMEQwmbBEsMjwQpjwSKBE0LhAREAvUDSACCBCuCBOMERwDoBEoC_wNDBJAEMOIEkgRIAMgMPwe9A0sGtgMwpwSZCD8AmwhLC5YI"
+ }
+}

@@ -1,0 +1,5 @@
+# Let the next hand keep its entrance
+
+An answer on a long fifth changes the way I listen to my next grip. Sometimes that only changes which of three fingers in a small spread gets there twenty milliseconds earlier. A legitimate change of timing can still disqualify the answer. I want to keep the original spread as an option, with its own complete travel and finger checks, only on an otherwise identical departure.
+
+Use the solved onset ticks of a short right-hand spread as a proposal before the next chord is committed. Require the same pitches in the same register and the same planned right-hand role. Leave a movement, preparation, obligation, bass, grace and all later slots alone. A returning seventh still needs its complete proof, including R127's cancellation across the whole reading. Keep the first accepted schedules when a spread is already unchanged. No tolerance on the final schedule. Compare against R151 and R148. Audit any decline in coverage, timing, approach or bass. No fits.
