@@ -1,0 +1,9 @@
+# R093 · Wait for the last chord key
+
+[Hear the opening twice](../../local/round093/continuonet-r093-opening.wav) · [Full D minor comparison](../../local/round093/continuonet-r093-hold-major.wav) · [First local player](http://127.0.0.1:8824/listen/source-r093-hold-major) · [Later bounded version](../round095/README.md)
+
+The second reading gives B♭ time to speak between the G and its lower neighbor. B♭ to F grows from 37.8 to 120.5 ms. The reader estimates movement speed from the end of the spread while keeping the full physical attack intervals in history. It subsequently carries D across the bar and plays E–F–E–D on top. That line keeps its pitches and order. Its timing can still respond to the earlier hand.
+
+[The trial](spread93.py) runs after the chord has been placed. Accept only if all three original contacts and every supporting key survive the schedule, the trial preserves the proposed times and the hand solver accepts. A simultaneous block, later counterpoint entry, handoff, straight setting, repeated shake or unrelated line cannot open space. The [opening slide](http://127.0.0.1:8824/listen/source-r093-slide) exposed an independent refusal at seed 926799. A lift at the first F preceded the last note of the slide. The [reservation change](build.py) keeps the original mandatory overlap through the final attack. All original checks still run.
+
+The [pressure test](spacing92.json) opened eight of twelve crowded cases and recovered the slide. Four stayed tight. The [later timing audit](audit95.json) caught a 264 ms displacement of a bass attack in one case. Prefer [R095](../round095/README.md) for new work. All [488 links](routes.json) remain available. The [fresh scheduler](fresh.json) matched all eight local examples and the [prior comparison](fresh089.json) matched all seven playable older ones.

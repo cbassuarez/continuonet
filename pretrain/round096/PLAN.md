@@ -1,0 +1,9 @@
+# How much of a short neighbor does the principal hold?
+
+> I want the model to give a returning finger time to lift while another voice continues to sound, without extending an attack into a heavier chord by accident. Keep the finger, bass and harmonic direction. Compare the span and releases of the short alternations already screened in R092, including unaccompanied ones. Check the actual scheduled attacks and releases against R095 and the untouched R089. If simultaneous support is too scarce, do not train a support coefficient. Retain a changed articulation only if it is physically and musically plausible, the later ending is stable and it does not move the other voices.
+
+1. Predict silence before the neighbor from the support under it. Fewer active keys could explain an apparent change. Count fully held pitches, distinct from a nearby onset, before fitting. An extended rest may break a figure apart.
+2. Keep the existing release offset from the neighbor. This is R095. It preserves connection but can swell the first note when the right hand is already full.
+3. Let a separate, already held voice carry the sound under a brief lift. Check the actual other two keys. A staggered yet detached attack must not be treated as ringing support. Compare with unchanged upper duration and require that neither the original duration nor support be lost.
+
+Test only (2) and (3) on the three development examples with a resolution at entry. Leave both D minor listening examples, 926145 and the untouched controls alone. Check action choice, real-time bass attacks *and releases*, duration, fingering and hand validity. Also test the long paired cases and all affected regression examples. A late change of chord should not be hidden by changing what the model remembers. No new source, seed, UI option or inference path.

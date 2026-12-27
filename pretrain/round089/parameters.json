@@ -1,0 +1,74 @@
+{
+ "reader": "089",
+ "archive": "63e6ac66255e2861f29f42db0af1da5812b9e7b4e9f2a139fd2aee16ed1e749f",
+ "baseline": "2c2e8fd74fc8ef95bef729862f22bb7afedb4ff98d5d25d24adad91b520e16cb",
+ "earlier": 35259,
+ "assets": {
+  "r056/pulse56.json": {
+   "sha256": "ae9b34d9f36d7192379084ce5b0a71d47161976663d6d51d4fb171b785b76df5",
+   "fields": {
+    "matrix": 380
+   },
+   "fit": 380
+  },
+  "r060/motor.json": {
+   "sha256": "13cba203a74c114168845df7e9d3dfd747d4761af1308718acc77e4678fd1577",
+   "fields": {
+    "pooledByte": 1,
+    "paceByte": 2
+   },
+   "fit": 3
+  },
+  "r062/group62.json": {
+   "sha256": "c7c6f882f895bfea692f2d89be123ef118a30023f08f374a353d6cd16fe761d1",
+   "fields": {
+    "codes": 30
+   },
+   "fit": 30
+  },
+  "r064/line64.json": {
+   "sha256": "2a89d7ecbeb1f8b4af62122e71e8361e0875c8633cd1e36bceb3c885747f7693",
+   "fields": {
+    "params.U.q": 256,
+    "params.V.q": 48,
+    "params.W.q": 192,
+    "params.a.q": 3,
+    "params.b.q": 16
+   },
+   "fit": 515
+  },
+  "r065/onset65.json": {
+   "sha256": "304bd18c5f135c641ee0c24d693f3f4313437aa5e7f3821a1bd72bdc838f9846",
+   "fields": {
+    "join.codes": 2,
+    "triple.codes": 2
+   },
+   "fit": 4
+  },
+  "r066/ring66.json": {
+   "sha256": "5b89088b45b0f4ab385b323f9727109636d3092c99960ac3c22222d236e8e288",
+   "fields": {
+    "q": 7
+   },
+   "fit": 7
+  },
+  "r071/phrase70.json": {
+   "sha256": "f6944bf426778809f14962db4e53deae4a3d63c1e5e4bcac5bcd7e551c51863d",
+   "fields": {
+    "weights": 24
+   },
+   "fit": 24
+  },
+  "r071/recent71.json": {
+   "sha256": "4863717f0c64fb595c47e99ee78984f2d248b0e6d72b80e742621eec92de84e3",
+   "fields": {
+    "weights": 20
+   },
+   "fit": 20
+  }
+ },
+ "additional": 983,
+ "slots": 36242,
+ "additionalEmpiricalProbabilities": 24,
+ "definition": "Stored predictor coefficients, biases and policy arrays including alternate fits. Quantization codes count once. Excludes scales, explicit lookup distributions, exemplars, sample data and constants in code."
+}

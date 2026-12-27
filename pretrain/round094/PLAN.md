@@ -1,0 +1,5 @@
+# A sustained resolution can coexist with a moving middle voice
+
+The R093 enriched test retained four short spaces. Three have an already struck resolution, firmly down before the principal of the moving three-note figure. Their supporting pitch enters before the neighbor. The remaining example sends a second accompanying note into the gap after the neighbor. Respect that counterpoint. Do not reorder notes to chase a statistic.
+
+Recognize a resolution at the slot boundary which precedes the principal and stays down through the return at the trial bed. Keep its exact scheduled pitch, attack and stop. No resolution can itself act as an excuse to retime a figure. Use the same means, release and attack tests, hand solver, score and playback checks. Treat R092's later set as development after the previous comparison. The change should leave both D minor listening examples, the resolved slide and the apparent false alarm identical to R093. Check every changed seed for a change to a protected pitch, the mandatory step, the bass or the closing choice.

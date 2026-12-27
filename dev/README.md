@@ -1,17 +1,17 @@
 # ContinuoNet on loopback
 
-[Open R089](http://127.0.0.1:8823/labs/continuonet/) for the ordinary player or [its diagnostics](http://127.0.0.1:8823/debug/) for development. Both load the same archive through the site's original WebAssembly worker. The [local transport](sequence.py) sends the hand from the winning request, its projected notes and the next cut to the same reader. The page hosts no musical policy. There is no native endpoint on this port. The [model instructions](../pretrain/round089/README.md) also work without a browser.
+[Open R095](http://127.0.0.1:8825/labs/continuonet/) for the ordinary player or [its diagnostics](http://127.0.0.1:8825/debug/) for development. Both load the same archive through the site's original WebAssembly worker. The [local transport](sequence.py) sends the hand from the winning request, its projected notes and the next cut to the same reader. The page hosts no musical policy. There is no native endpoint on this port. The [model instructions](../pretrain/round095/README.md) also work without a browser.
 
 ## Run the research model
 
 With the existing local archives and saved performances, use the following command from the repository root.
 
 ~~~sh
-.venv/bin/python -B dev/serve.py --whole --port 8823 \
-  --player local/round089/player-b4283d6045db --takes local/round089/links.json
+.venv/bin/python -B dev/serve.py --whole --port 8825 \
+  --player local/round095/player-bcd0512ed938 --takes local/round095/links.json
 ~~~
 
-[Hear the return to D](../pretrain/round089/README.md) on 8823. This checkpoint includes 480 links. The previous half-cadence checkpoint on 8822 includes 467.
+[Hear the opening](../pretrain/round095/README.md) on 8825. This checkpoint includes 500 links. The [earlier turn](../pretrain/round093/README.md) on 8824 has 488. [R089](../pretrain/round089/README.md) on 8823 has 480.
 
 [Hear a brush reverse twice inside a roll](../pretrain/round069/README.md) on 8818. The archive includes 430 links.
 
