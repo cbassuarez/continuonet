@@ -1,0 +1,1864 @@
+{
+ "code": "68ab7e7580a6f4ffe3dc940b91f97fd443d4123bacb860f53fc613472fc1ef3e",
+ "input": "d9f0196dda33178b9a3a29fd99ec2103267722b2a6dd3da2b1b498b0ae704d75",
+ "findings": {
+  "post16": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.0638095,
+       "aux": 0.3868535,
+       "brier": 0.4825984,
+       "accuracy": 0.6589675,
+       "calibration": 0.0962091
+      },
+      "micro": {
+       "loss": 1.0296379,
+       "aux": 0.4055893,
+       "brier": 0.4702187,
+       "accuracy": 0.6654626,
+       "calibration": 0.0202805
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.5184295,
+       "aux": 0.4452859,
+       "brier": 0.2155881,
+       "accuracy": 0.8855556,
+       "calibration": 0.250552
+      },
+      "micro": {
+       "loss": 0.4358752,
+       "aux": 0.4160182,
+       "brier": 0.1683986,
+       "accuracy": 0.9153846,
+       "calibration": 0.1441579
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.833961,
+       "aux": 0.3750576,
+       "brier": 0.8031921,
+       "accuracy": 0.3366176,
+       "calibration": 0.2051414
+      },
+      "micro": {
+       "loss": 1.7108304,
+       "aux": 0.3665996,
+       "brier": 0.7463548,
+       "accuracy": 0.3984674,
+       "calibration": 0.1676782
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.2280627,
+       "aux": 0.4119114,
+       "brier": 0.5296574,
+       "accuracy": 0.6277778,
+       "calibration": 0.348443
+      },
+      "micro": {
+       "loss": 1.0561875,
+       "aux": 0.3871923,
+       "brier": 0.4636752,
+       "accuracy": 0.6666667,
+       "calibration": 0.2225359
+      }
+     }
+    }
+   },
+   "top": 0,
+   "different": {
+    "work": 0,
+    "composer": 0
+   },
+   "tv": {
+    "work": 7.08e-05,
+    "composer": 0.0001078
+   },
+   "errors": [],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 0,
+    "stepGradient": 33280,
+    "scaleBytes": 0
+   },
+   "payload": 22404,
+   "packed": 16640,
+   "method": "float"
+  },
+  "post8": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.063842,
+       "aux": 0.3868767,
+       "brier": 0.4825565,
+       "accuracy": 0.6589675,
+       "calibration": 0.0967132
+      },
+      "micro": {
+       "loss": 1.029579,
+       "aux": 0.4055575,
+       "brier": 0.4701189,
+       "accuracy": 0.6654626,
+       "calibration": 0.0202659
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.5177827,
+       "aux": 0.4447095,
+       "brier": 0.2149028,
+       "accuracy": 0.8855556,
+       "calibration": 0.2548776
+      },
+      "micro": {
+       "loss": 0.4364633,
+       "aux": 0.4158028,
+       "brier": 0.1682484,
+       "accuracy": 0.9153846,
+       "calibration": 0.1414874
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.834235,
+       "aux": 0.3751009,
+       "brier": 0.8029393,
+       "accuracy": 0.3389023,
+       "calibration": 0.199178
+      },
+      "micro": {
+       "loss": 1.7112911,
+       "aux": 0.3666555,
+       "brier": 0.7461682,
+       "accuracy": 0.4022988,
+       "calibration": 0.1635128
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.2273133,
+       "aux": 0.4120462,
+       "brier": 0.5295894,
+       "accuracy": 0.6277778,
+       "calibration": 0.3479938
+      },
+      "micro": {
+       "loss": 1.0548827,
+       "aux": 0.3869704,
+       "brier": 0.4633329,
+       "accuracy": 0.6666667,
+       "calibration": 0.2219783
+      }
+     }
+    }
+   },
+   "top": 7,
+   "different": {
+    "work": 2,
+    "composer": 5
+   },
+   "tv": {
+    "work": 0.002364,
+    "composer": 0.0026047
+   },
+   "errors": [],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 0,
+    "stepGradient": 33280,
+    "scaleBytes": 0
+   },
+   "payload": 12547,
+   "packed": 9200,
+   "method": "float"
+  },
+  "post4": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.0748812,
+       "aux": 0.3882308,
+       "brier": 0.4850903,
+       "accuracy": 0.6571214,
+       "calibration": 0.0995626
+      },
+      "micro": {
+       "loss": 1.0414183,
+       "aux": 0.4080348,
+       "brier": 0.4730873,
+       "accuracy": 0.6642585,
+       "calibration": 0.0196235
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.506457,
+       "aux": 0.4380755,
+       "brier": 0.206563,
+       "accuracy": 0.8855556,
+       "calibration": 0.2479135
+      },
+      "micro": {
+       "loss": 0.4423825,
+       "aux": 0.4244529,
+       "brier": 0.1677668,
+       "accuracy": 0.9153846,
+       "calibration": 0.1746333
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.8441577,
+       "aux": 0.3760884,
+       "brier": 0.8068169,
+       "accuracy": 0.3371824,
+       "calibration": 0.2039869
+      },
+      "micro": {
+       "loss": 1.7176196,
+       "aux": 0.3676795,
+       "brier": 0.7491361,
+       "accuracy": 0.4022988,
+       "calibration": 0.1641147
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.2945151,
+       "aux": 0.4171723,
+       "brier": 0.5475213,
+       "accuracy": 0.6277778,
+       "calibration": 0.3370249
+      },
+      "micro": {
+       "loss": 1.0967116,
+       "aux": 0.3958953,
+       "brier": 0.4715095,
+       "accuracy": 0.6666667,
+       "calibration": 0.2298853
+      }
+     }
+    }
+   },
+   "top": 199,
+   "different": {
+    "work": 139,
+    "composer": 60
+   },
+   "tv": {
+    "work": 0.0353984,
+    "composer": 0.039319
+   },
+   "errors": [
+    "loss",
+    "brier",
+    "choice"
+   ],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 0,
+    "stepGradient": 33280,
+    "scaleBytes": 0
+   },
+   "payload": 7059,
+   "packed": 5080,
+   "method": "float"
+  },
+  "float": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.0638228,
+       "aux": 0.3868493,
+       "brier": 0.4826007,
+       "accuracy": 0.6589675,
+       "calibration": 0.0960755
+      },
+      "micro": {
+       "loss": 1.0296485,
+       "aux": 0.405586,
+       "brier": 0.470221,
+       "accuracy": 0.6654626,
+       "calibration": 0.0202669
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.5184582,
+       "aux": 0.4452914,
+       "brier": 0.2156025,
+       "accuracy": 0.8855556,
+       "calibration": 0.2505564
+      },
+      "micro": {
+       "loss": 0.4358866,
+       "aux": 0.4160186,
+       "brier": 0.1684011,
+       "accuracy": 0.9153846,
+       "calibration": 0.1441496
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.8339959,
+       "aux": 0.3750502,
+       "brier": 0.8031977,
+       "accuracy": 0.3366176,
+       "calibration": 0.2029096
+      },
+      "micro": {
+       "loss": 1.7108524,
+       "aux": 0.3665922,
+       "brier": 0.7463547,
+       "accuracy": 0.3984674,
+       "calibration": 0.1676643
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.2280783,
+       "aux": 0.411936,
+       "brier": 0.5296805,
+       "accuracy": 0.6277778,
+       "calibration": 0.3484435
+      },
+      "micro": {
+       "loss": 1.056216,
+       "aux": 0.3872114,
+       "brier": 0.4637046,
+       "accuracy": 0.6666667,
+       "calibration": 0.2225439
+      }
+     }
+    }
+   },
+   "top": 0,
+   "different": {
+    "work": 0,
+    "composer": 0
+   },
+   "tv": {
+    "work": 0.0,
+    "composer": 0.0
+   },
+   "errors": [],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 0,
+    "stepGradient": 33280,
+    "scaleBytes": 0
+   },
+   "payload": 44588,
+   "packed": 33280,
+   "method": "float"
+  },
+  "double": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.0638228,
+       "aux": 0.3868493,
+       "brier": 0.4826007,
+       "accuracy": 0.6589675,
+       "calibration": 0.0960755
+      },
+      "micro": {
+       "loss": 1.0296485,
+       "aux": 0.405586,
+       "brier": 0.470221,
+       "accuracy": 0.6654626,
+       "calibration": 0.0202669
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.5184582,
+       "aux": 0.4452914,
+       "brier": 0.2156025,
+       "accuracy": 0.8855556,
+       "calibration": 0.2505564
+      },
+      "micro": {
+       "loss": 0.4358865,
+       "aux": 0.4160186,
+       "brier": 0.1684011,
+       "accuracy": 0.9153846,
+       "calibration": 0.1441496
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.833996,
+       "aux": 0.3750503,
+       "brier": 0.8031977,
+       "accuracy": 0.3366176,
+       "calibration": 0.2029096
+      },
+      "micro": {
+       "loss": 1.7108524,
+       "aux": 0.3665922,
+       "brier": 0.7463547,
+       "accuracy": 0.3984674,
+       "calibration": 0.1676643
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.2280782,
+       "aux": 0.411936,
+       "brier": 0.5296806,
+       "accuracy": 0.6277778,
+       "calibration": 0.3484435
+      },
+      "micro": {
+       "loss": 1.0562159,
+       "aux": 0.3872113,
+       "brier": 0.4637047,
+       "accuracy": 0.6666667,
+       "calibration": 0.222544
+      }
+     }
+    }
+   },
+   "top": 0,
+   "different": {
+    "work": 0,
+    "composer": 0
+   },
+   "tv": {
+    "work": 1e-07,
+    "composer": 2e-07
+   },
+   "errors": [],
+   "memory": {
+    "inferenceArrays": 66560,
+    "hidden": 256,
+    "master": 66560,
+    "adam": 133120,
+    "errorCache": 0,
+    "stepGradient": 66560,
+    "scaleBytes": 0
+   },
+   "payload": 88964,
+   "packed": 66560,
+   "method": "double"
+  },
+  "mix": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.0638236,
+       "aux": 0.3868481,
+       "brier": 0.4826065,
+       "accuracy": 0.6589675,
+       "calibration": 0.0963579
+      },
+      "micro": {
+       "loss": 1.0296574,
+       "aux": 0.4055878,
+       "brier": 0.4702282,
+       "accuracy": 0.6654626,
+       "calibration": 0.0202566
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.518512,
+       "aux": 0.4452907,
+       "brier": 0.2156389,
+       "accuracy": 0.8855556,
+       "calibration": 0.2505881
+      },
+      "micro": {
+       "loss": 0.435896,
+       "aux": 0.4160351,
+       "brier": 0.1684125,
+       "accuracy": 0.9153846,
+       "calibration": 0.1441494
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.8339934,
+       "aux": 0.3750471,
+       "brier": 0.8032033,
+       "accuracy": 0.3366176,
+       "calibration": 0.2051416
+      },
+      "micro": {
+       "loss": 1.7108469,
+       "aux": 0.3665903,
+       "brier": 0.7463638,
+       "accuracy": 0.3984674,
+       "calibration": 0.1676847
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.2281474,
+       "aux": 0.411923,
+       "brier": 0.5296852,
+       "accuracy": 0.6277778,
+       "calibration": 0.3484533
+      },
+      "micro": {
+       "loss": 1.0562535,
+       "aux": 0.387206,
+       "brier": 0.4637008,
+       "accuracy": 0.6666667,
+       "calibration": 0.2225536
+      }
+     }
+    }
+   },
+   "top": 0,
+   "different": {
+    "work": 0,
+    "composer": 0
+   },
+   "tv": {
+    "work": 0.0001106,
+    "composer": 0.0001363
+   },
+   "errors": [],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 0,
+    "stepGradient": 33280,
+    "scaleBytes": 0
+   },
+   "payload": 22404,
+   "packed": 16640,
+   "method": "mix"
+  },
+  "weight8": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.0641168,
+       "aux": 0.3869871,
+       "brier": 0.4827494,
+       "accuracy": 0.6586063,
+       "calibration": 0.0971503
+      },
+      "micro": {
+       "loss": 1.029917,
+       "aux": 0.4056831,
+       "brier": 0.4703958,
+       "accuracy": 0.6656632,
+       "calibration": 0.0210494
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.5202852,
+       "aux": 0.4462901,
+       "brier": 0.2171832,
+       "accuracy": 0.8855556,
+       "calibration": 0.2574037
+      },
+      "micro": {
+       "loss": 0.4376199,
+       "aux": 0.4174095,
+       "brier": 0.169614,
+       "accuracy": 0.9153846,
+       "calibration": 0.1451113
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.8332958,
+       "aux": 0.3749656,
+       "brier": 0.8031104,
+       "accuracy": 0.3380309,
+       "calibration": 0.2059691
+      },
+      "micro": {
+       "loss": 1.7098381,
+       "aux": 0.366777,
+       "brier": 0.7461051,
+       "accuracy": 0.3994253,
+       "calibration": 0.1667317
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.246015,
+       "aux": 0.414165,
+       "brier": 0.5322379,
+       "accuracy": 0.6277778,
+       "calibration": 0.3490248
+      },
+      "micro": {
+       "loss": 1.0690994,
+       "aux": 0.3887157,
+       "brier": 0.4656937,
+       "accuracy": 0.6666667,
+       "calibration": 0.222719
+      }
+     }
+    }
+   },
+   "top": 26,
+   "different": {
+    "work": 20,
+    "composer": 6
+   },
+   "tv": {
+    "work": 0.0044017,
+    "composer": 0.0053868
+   },
+   "errors": [],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 0,
+    "stepGradient": 33280,
+    "scaleBytes": 0
+   },
+   "payload": 12547,
+   "packed": 9200,
+   "method": "weight8"
+  },
+  "weight4": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.070245,
+       "aux": 0.3900257,
+       "brier": 0.4858837,
+       "accuracy": 0.6606417,
+       "calibration": 0.0982916
+      },
+      "micro": {
+       "loss": 1.0358086,
+       "aux": 0.408088,
+       "brier": 0.4734414,
+       "accuracy": 0.6650612,
+       "calibration": 0.0240418
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.5655994,
+       "aux": 0.4691058,
+       "brier": 0.2469458,
+       "accuracy": 0.8633333,
+       "calibration": 0.2746101
+      },
+      "micro": {
+       "loss": 0.4487869,
+       "aux": 0.4318358,
+       "brier": 0.1773049,
+       "accuracy": 0.9076923,
+       "calibration": 0.1412892
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.8241424,
+       "aux": 0.3759136,
+       "brier": 0.802348,
+       "accuracy": 0.3351309,
+       "calibration": 0.2065142
+      },
+      "micro": {
+       "loss": 1.695296,
+       "aux": 0.3680072,
+       "brier": 0.7440446,
+       "accuracy": 0.3936782,
+       "calibration": 0.1742852
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.2408868,
+       "aux": 0.4352472,
+       "brier": 0.5326162,
+       "accuracy": 0.6277778,
+       "calibration": 0.3564733
+      },
+      "micro": {
+       "loss": 1.0622655,
+       "aux": 0.4041192,
+       "brier": 0.4657508,
+       "accuracy": 0.6666667,
+       "calibration": 0.2238184
+      }
+     }
+    }
+   },
+   "top": 289,
+   "different": {
+    "work": 188,
+    "composer": 101
+   },
+   "tv": {
+    "work": 0.0424065,
+    "composer": 0.057631
+   },
+   "errors": [
+    "loss",
+    "aux",
+    "brier",
+    "choice"
+   ],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 0,
+    "stepGradient": 33280,
+    "scaleBytes": 0
+   },
+   "payload": 7059,
+   "packed": 5080,
+   "method": "weight4"
+  },
+  "grad8": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.0635592,
+       "aux": 0.3867907,
+       "brier": 0.4823933,
+       "accuracy": 0.6593272,
+       "calibration": 0.0950857
+      },
+      "micro": {
+       "loss": 1.029468,
+       "aux": 0.4054847,
+       "brier": 0.4700583,
+       "accuracy": 0.6658639,
+       "calibration": 0.0206206
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.5190439,
+       "aux": 0.4453483,
+       "brier": 0.2160866,
+       "accuracy": 0.8855556,
+       "calibration": 0.2562966
+      },
+      "micro": {
+       "loss": 0.4364403,
+       "aux": 0.416024,
+       "brier": 0.1687118,
+       "accuracy": 0.9153846,
+       "calibration": 0.144486
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.833975,
+       "aux": 0.3750829,
+       "brier": 0.8028374,
+       "accuracy": 0.3387884,
+       "calibration": 0.1994548
+      },
+      "micro": {
+       "loss": 1.7106697,
+       "aux": 0.3666634,
+       "brier": 0.7459424,
+       "accuracy": 0.4003831,
+       "calibration": 0.1658945
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.2304134,
+       "aux": 0.4130034,
+       "brier": 0.529544,
+       "accuracy": 0.6277778,
+       "calibration": 0.3485143
+      },
+      "micro": {
+       "loss": 1.057656,
+       "aux": 0.3879601,
+       "brier": 0.463649,
+       "accuracy": 0.6666667,
+       "calibration": 0.2225104
+      }
+     }
+    }
+   },
+   "top": 19,
+   "different": {
+    "work": 12,
+    "composer": 7
+   },
+   "tv": {
+    "work": 0.0022426,
+    "composer": 0.0030604
+   },
+   "errors": [],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 0,
+    "stepGradient": 8320,
+    "scaleBytes": 648
+   },
+   "payload": 44588,
+   "packed": 33280,
+   "method": "grad8"
+  },
+  "grad8Post8": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.0641095,
+       "aux": 0.3867936,
+       "brier": 0.4825369,
+       "accuracy": 0.6597982,
+       "calibration": 0.0967547
+      },
+      "micro": {
+       "loss": 1.0300813,
+       "aux": 0.4054645,
+       "brier": 0.4702585,
+       "accuracy": 0.6662653,
+       "calibration": 0.0213871
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.5205428,
+       "aux": 0.445085,
+       "brier": 0.2168981,
+       "accuracy": 0.8855556,
+       "calibration": 0.2695209
+      },
+      "micro": {
+       "loss": 0.4373733,
+       "aux": 0.4162047,
+       "brier": 0.1691395,
+       "accuracy": 0.9153846,
+       "calibration": 0.1420258
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.8340925,
+       "aux": 0.375198,
+       "brier": 0.8026493,
+       "accuracy": 0.3373733,
+       "calibration": 0.2039819
+      },
+      "micro": {
+       "loss": 1.7108127,
+       "aux": 0.3666829,
+       "brier": 0.7456597,
+       "accuracy": 0.3984674,
+       "calibration": 0.1673469
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.2265799,
+       "aux": 0.4122593,
+       "brier": 0.5289534,
+       "accuracy": 0.6277778,
+       "calibration": 0.3480302
+      },
+      "micro": {
+       "loss": 1.0551768,
+       "aux": 0.3874163,
+       "brier": 0.46321,
+       "accuracy": 0.6666667,
+       "calibration": 0.2224841
+      }
+     }
+    }
+   },
+   "top": 20,
+   "different": {
+    "work": 14,
+    "composer": 6
+   },
+   "tv": {
+    "work": 0.0032522,
+    "composer": 0.0040869
+   },
+   "errors": [],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 0,
+    "stepGradient": 8320,
+    "scaleBytes": 648
+   },
+   "payload": 12547,
+   "packed": 9200,
+   "method": "grad8"
+  },
+  "grad4": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.0672327,
+       "aux": 0.3870612,
+       "brier": 0.4832199,
+       "accuracy": 0.6551027,
+       "calibration": 0.0962789
+      },
+      "micro": {
+       "loss": 1.0314266,
+       "aux": 0.405679,
+       "brier": 0.4703561,
+       "accuracy": 0.6640578,
+       "calibration": 0.0182848
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.5235498,
+       "aux": 0.4478146,
+       "brier": 0.218842,
+       "accuracy": 0.8855556,
+       "calibration": 0.2604224
+      },
+      "micro": {
+       "loss": 0.4370833,
+       "aux": 0.4153224,
+       "brier": 0.1699392,
+       "accuracy": 0.9153846,
+       "calibration": 0.1408059
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.8443181,
+       "aux": 0.3738473,
+       "brier": 0.8063545,
+       "accuracy": 0.3346346,
+       "calibration": 0.2006328
+      },
+      "micro": {
+       "loss": 1.7223574,
+       "aux": 0.3655734,
+       "brier": 0.7503867,
+       "accuracy": 0.3975096,
+       "calibration": 0.1671735
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.209862,
+       "aux": 0.4134913,
+       "brier": 0.5317375,
+       "accuracy": 0.6277778,
+       "calibration": 0.3902589
+      },
+      "micro": {
+       "loss": 1.0387998,
+       "aux": 0.3887043,
+       "brier": 0.4637566,
+       "accuracy": 0.6666667,
+       "calibration": 0.2212796
+      }
+     }
+    }
+   },
+   "top": 149,
+   "different": {
+    "work": 102,
+    "composer": 47
+   },
+   "tv": {
+    "work": 0.0224511,
+    "composer": 0.0323673
+   },
+   "errors": [
+    "loss",
+    "brier",
+    "choice"
+   ],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 0,
+    "stepGradient": 4160,
+    "scaleBytes": 648
+   },
+   "payload": 44588,
+   "packed": 33280,
+   "method": "grad4"
+  },
+  "grad4Post8": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.0672255,
+       "aux": 0.3871456,
+       "brier": 0.4831693,
+       "accuracy": 0.6557486,
+       "calibration": 0.0989956
+      },
+      "micro": {
+       "loss": 1.0314226,
+       "aux": 0.4057576,
+       "brier": 0.470308,
+       "accuracy": 0.6646599,
+       "calibration": 0.0193625
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.5225392,
+       "aux": 0.4475714,
+       "brier": 0.2182329,
+       "accuracy": 0.8855556,
+       "calibration": 0.2603805
+      },
+      "micro": {
+       "loss": 0.436903,
+       "aux": 0.4152336,
+       "brier": 0.16989,
+       "accuracy": 0.9153846,
+       "calibration": 0.1414942
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.84291,
+       "aux": 0.3740138,
+       "brier": 0.8058231,
+       "accuracy": 0.3367833,
+       "calibration": 0.19945
+      },
+      "micro": {
+       "loss": 1.7209617,
+       "aux": 0.3657475,
+       "brier": 0.7499899,
+       "accuracy": 0.3975096,
+       "calibration": 0.166463
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.208154,
+       "aux": 0.4142409,
+       "brier": 0.5320962,
+       "accuracy": 0.6277778,
+       "calibration": 0.3908681
+      },
+      "micro": {
+       "loss": 1.038648,
+       "aux": 0.3895909,
+       "brier": 0.4643179,
+       "accuracy": 0.6666667,
+       "calibration": 0.2224705
+      }
+     }
+    }
+   },
+   "top": 148,
+   "different": {
+    "work": 102,
+    "composer": 46
+   },
+   "tv": {
+    "work": 0.0223037,
+    "composer": 0.032503
+   },
+   "errors": [
+    "loss",
+    "choice"
+   ],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 0,
+    "stepGradient": 4160,
+    "scaleBytes": 648
+   },
+   "payload": 12547,
+   "packed": 9200,
+   "method": "grad4"
+  },
+  "recover4": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.0657439,
+       "aux": 0.3865174,
+       "brier": 0.4831038,
+       "accuracy": 0.6568431,
+       "calibration": 0.1020884
+      },
+      "micro": {
+       "loss": 1.0308588,
+       "aux": 0.4055584,
+       "brier": 0.4703106,
+       "accuracy": 0.6652619,
+       "calibration": 0.0215184
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.5179945,
+       "aux": 0.4470479,
+       "brier": 0.215629,
+       "accuracy": 0.8633333,
+       "calibration": 0.2319405
+      },
+      "micro": {
+       "loss": 0.4353033,
+       "aux": 0.4166991,
+       "brier": 0.1690344,
+       "accuracy": 0.9076923,
+       "calibration": 0.1371845
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.8326801,
+       "aux": 0.3748941,
+       "brier": 0.8021122,
+       "accuracy": 0.3457538,
+       "calibration": 0.1971901
+      },
+      "micro": {
+       "loss": 1.7100619,
+       "aux": 0.3660474,
+       "brier": 0.7456368,
+       "accuracy": 0.4032567,
+       "calibration": 0.1599009
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.1895101,
+       "aux": 0.4160986,
+       "brier": 0.527444,
+       "accuracy": 0.6277778,
+       "calibration": 0.3891284
+      },
+      "micro": {
+       "loss": 1.0269841,
+       "aux": 0.387099,
+       "brier": 0.4623911,
+       "accuracy": 0.6666667,
+       "calibration": 0.2553319
+      }
+     }
+    }
+   },
+   "top": 119,
+   "different": {
+    "work": 76,
+    "composer": 43
+   },
+   "tv": {
+    "work": 0.0177473,
+    "composer": 0.0265842
+   },
+   "errors": [
+    "choice"
+   ],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 33280,
+    "stepGradient": 4160,
+    "scaleBytes": 648
+   },
+   "payload": 44588,
+   "packed": 33280,
+   "method": "recover4"
+  },
+  "recover4Post8": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.065533,
+       "aux": 0.3864332,
+       "brier": 0.4830459,
+       "accuracy": 0.657012,
+       "calibration": 0.099542
+      },
+      "micro": {
+       "loss": 1.0306232,
+       "aux": 0.4055396,
+       "brier": 0.4702526,
+       "accuracy": 0.6652619,
+       "calibration": 0.0213006
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.5196135,
+       "aux": 0.4480135,
+       "brier": 0.216542,
+       "accuracy": 0.8633333,
+       "calibration": 0.2322668
+      },
+      "micro": {
+       "loss": 0.4359433,
+       "aux": 0.4169514,
+       "brier": 0.1693905,
+       "accuracy": 0.9076923,
+       "calibration": 0.1369399
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.8324275,
+       "aux": 0.3746992,
+       "brier": 0.8021116,
+       "accuracy": 0.3448766,
+       "calibration": 0.1997717
+      },
+      "micro": {
+       "loss": 1.709905,
+       "aux": 0.3659446,
+       "brier": 0.7457072,
+       "accuracy": 0.4022988,
+       "calibration": 0.1613102
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.1894981,
+       "aux": 0.4160406,
+       "brier": 0.5281694,
+       "accuracy": 0.6277778,
+       "calibration": 0.3893927
+      },
+      "micro": {
+       "loss": 1.0269581,
+       "aux": 0.3873474,
+       "brier": 0.4630238,
+       "accuracy": 0.6666667,
+       "calibration": 0.2550802
+      }
+     }
+    }
+   },
+   "top": 119,
+   "different": {
+    "work": 77,
+    "composer": 42
+   },
+   "tv": {
+    "work": 0.0178834,
+    "composer": 0.0266307
+   },
+   "errors": [
+    "choice"
+   ],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 33280,
+    "stepGradient": 4160,
+    "scaleBytes": 648
+   },
+   "payload": 12547,
+   "packed": 9200,
+   "method": "recover4"
+  },
+  "through8": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.0638763,
+       "aux": 0.3868319,
+       "brier": 0.4825912,
+       "accuracy": 0.6594312,
+       "calibration": 0.096181
+      },
+      "micro": {
+       "loss": 1.0296468,
+       "aux": 0.4055741,
+       "brier": 0.4702013,
+       "accuracy": 0.6658639,
+       "calibration": 0.0206132
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.5178443,
+       "aux": 0.4451499,
+       "brier": 0.2152364,
+       "accuracy": 0.8855556,
+       "calibration": 0.2648755
+      },
+      "micro": {
+       "loss": 0.4357698,
+       "aux": 0.4159099,
+       "brier": 0.1683246,
+       "accuracy": 0.9153846,
+       "calibration": 0.1441833
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.8343735,
+       "aux": 0.3750347,
+       "brier": 0.8032949,
+       "accuracy": 0.337598,
+       "calibration": 0.2004819
+      },
+      "micro": {
+       "loss": 1.711372,
+       "aux": 0.3665611,
+       "brier": 0.7464579,
+       "accuracy": 0.3994253,
+       "calibration": 0.1666438
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.2277745,
+       "aux": 0.411819,
+       "brier": 0.5295625,
+       "accuracy": 0.6277778,
+       "calibration": 0.3480319
+      },
+      "micro": {
+       "loss": 1.0561446,
+       "aux": 0.3871678,
+       "brier": 0.4636335,
+       "accuracy": 0.6666667,
+       "calibration": 0.2223217
+      }
+     }
+    }
+   },
+   "top": 5,
+   "different": {
+    "work": 4,
+    "composer": 1
+   },
+   "tv": {
+    "work": 0.0008378,
+    "composer": 0.0011195
+   },
+   "errors": [],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 0,
+    "stepGradient": 33280,
+    "scaleBytes": 0
+   },
+   "payload": 44588,
+   "packed": 33280,
+   "method": "through8"
+  },
+  "through8Post8": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.064553,
+       "aux": 0.38687,
+       "brier": 0.4826914,
+       "accuracy": 0.6585457,
+       "calibration": 0.0969727
+      },
+      "micro": {
+       "loss": 1.0300877,
+       "aux": 0.4055427,
+       "brier": 0.4702403,
+       "accuracy": 0.6652619,
+       "calibration": 0.0205907
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.5155051,
+       "aux": 0.4448097,
+       "brier": 0.2136283,
+       "accuracy": 0.8855556,
+       "calibration": 0.2638997
+      },
+      "micro": {
+       "loss": 0.4352034,
+       "aux": 0.4158223,
+       "brier": 0.167532,
+       "accuracy": 0.9153846,
+       "calibration": 0.1539617
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.8350546,
+       "aux": 0.3752169,
+       "brier": 0.8031538,
+       "accuracy": 0.3377994,
+       "calibration": 0.1959539
+      },
+      "micro": {
+       "loss": 1.7119525,
+       "aux": 0.3667352,
+       "brier": 0.7464181,
+       "accuracy": 0.4022988,
+       "calibration": 0.1630567
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.2284461,
+       "aux": 0.41113,
+       "brier": 0.5303999,
+       "accuracy": 0.6277778,
+       "calibration": 0.3483277
+      },
+      "micro": {
+       "loss": 1.0557592,
+       "aux": 0.3865199,
+       "brier": 0.4638455,
+       "accuracy": 0.6666667,
+       "calibration": 0.2223368
+      }
+     }
+    }
+   },
+   "top": 18,
+   "different": {
+    "work": 10,
+    "composer": 8
+   },
+   "tv": {
+    "work": 0.0023302,
+    "composer": 0.0029846
+   },
+   "errors": [],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 0,
+    "stepGradient": 33280,
+    "scaleBytes": 0
+   },
+   "payload": 12547,
+   "packed": 9200,
+   "method": "through8"
+  },
+  "joint8": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.0642381,
+       "aux": 0.3870185,
+       "brier": 0.4825817,
+       "accuracy": 0.6593168,
+       "calibration": 0.0973919
+      },
+      "micro": {
+       "loss": 1.0300075,
+       "aux": 0.4057199,
+       "brier": 0.4701937,
+       "accuracy": 0.6660646,
+       "calibration": 0.0214278
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.5243524,
+       "aux": 0.4468351,
+       "brier": 0.2198109,
+       "accuracy": 0.8855556,
+       "calibration": 0.2574626
+      },
+      "micro": {
+       "loss": 0.4392045,
+       "aux": 0.4173221,
+       "brier": 0.1705113,
+       "accuracy": 0.9153846,
+       "calibration": 0.142174
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.8328672,
+       "aux": 0.3751331,
+       "brier": 0.8026077,
+       "accuracy": 0.3351672,
+       "calibration": 0.2085165
+      },
+      "micro": {
+       "loss": 1.7097017,
+       "aux": 0.3669175,
+       "brier": 0.7458533,
+       "accuracy": 0.3965517,
+       "calibration": 0.1690339
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.2341056,
+       "aux": 0.4143696,
+       "brier": 0.5302494,
+       "accuracy": 0.6277778,
+       "calibration": 0.3489358
+      },
+      "micro": {
+       "loss": 1.0612019,
+       "aux": 0.3894718,
+       "brier": 0.4644944,
+       "accuracy": 0.6666667,
+       "calibration": 0.2230551
+      }
+     }
+    }
+   },
+   "top": 30,
+   "different": {
+    "work": 22,
+    "composer": 8
+   },
+   "tv": {
+    "work": 0.0050706,
+    "composer": 0.0060945
+   },
+   "errors": [],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 0,
+    "stepGradient": 8320,
+    "scaleBytes": 648
+   },
+   "payload": 12547,
+   "packed": 9200,
+   "method": "joint8"
+  },
+  "all8": {
+   "scores": {
+    "work": {
+     "all": {
+      "n": 4983,
+      "groups": 20,
+      "macro": {
+       "loss": 1.0641573,
+       "aux": 0.3870944,
+       "brier": 0.4826929,
+       "accuracy": 0.6591362,
+       "calibration": 0.0970455
+      },
+      "micro": {
+       "loss": 1.0299657,
+       "aux": 0.4058348,
+       "brier": 0.4702861,
+       "accuracy": 0.6658639,
+       "calibration": 0.0215863
+      }
+     },
+     "steady": {
+      "n": 130,
+      "groups": 15,
+      "macro": {
+       "loss": 0.5206651,
+       "aux": 0.44599,
+       "brier": 0.2176237,
+       "accuracy": 0.8855556,
+       "calibration": 0.25132
+      },
+      "micro": {
+       "loss": 0.4376418,
+       "aux": 0.4173343,
+       "brier": 0.1697587,
+       "accuracy": 0.9153846,
+       "calibration": 0.1415422
+      }
+     }
+    },
+    "composer": {
+     "all": {
+      "n": 1044,
+      "groups": 10,
+      "macro": {
+       "loss": 1.8337544,
+       "aux": 0.3748715,
+       "brier": 0.8023993,
+       "accuracy": 0.3348314,
+       "calibration": 0.2072821
+      },
+      "micro": {
+       "loss": 1.7109179,
+       "aux": 0.3666352,
+       "brier": 0.7455103,
+       "accuracy": 0.3965517,
+       "calibration": 0.1686741
+      }
+     },
+     "steady": {
+      "n": 21,
+      "groups": 5,
+      "macro": {
+       "loss": 1.2366899,
+       "aux": 0.4141689,
+       "brier": 0.529682,
+       "accuracy": 0.6277778,
+       "calibration": 0.3488389
+      },
+      "micro": {
+       "loss": 1.0627557,
+       "aux": 0.3889306,
+       "brier": 0.4638396,
+       "accuracy": 0.6666667,
+       "calibration": 0.2232421
+      }
+     }
+    }
+   },
+   "top": 32,
+   "different": {
+    "work": 24,
+    "composer": 8
+   },
+   "tv": {
+    "work": 0.0055699,
+    "composer": 0.0061974
+   },
+   "errors": [],
+   "memory": {
+    "inferenceArrays": 33280,
+    "hidden": 128,
+    "master": 33280,
+    "adam": 66560,
+    "errorCache": 0,
+    "stepGradient": 8320,
+    "scaleBytes": 648
+   },
+   "payload": 12547,
+   "packed": 9200,
+   "method": "all8"
+  }
+ },
+ "selected": "post8",
+ "weights": "b087913c4db309a1c63a9b8fbca790d701b1dff3cf45869c5c73df1cd57a4ef9"
+}

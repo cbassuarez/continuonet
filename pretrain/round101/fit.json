@@ -1,0 +1,560 @@
+{
+ "code": "b75cf2a908b6a5b4a01898d8cad089625e926dd96adad66d828c0e7bd8218470",
+ "sample": "d6e17f6110c60ba57d958e714f714fe70c9c5ce856f381b1c7ac78fc00a6c522",
+ "prior": "81585065d8c4a54445606c7142d514bdc42806ffbfdc61be5f507d0163a77896",
+ "support": {
+  "fit": {
+   "n": 7991,
+   "groups": 21,
+   "steady": 1472,
+   "steadyGroups": 14,
+   "streams": 385
+  },
+  "dev": {
+   "n": 1200,
+   "groups": 7,
+   "steady": 0,
+   "steadyGroups": 0,
+   "streams": 117
+  },
+  "smaller": {
+   "n": 6744,
+   "groups": 18,
+   "steady": 1244,
+   "steadyGroups": 12,
+   "streams": 342
+  },
+  "player": {
+   "n": 1247,
+   "groups": 3,
+   "steady": 228,
+   "steadyGroups": 2,
+   "streams": 43
+  }
+ },
+ "models": {
+  "uniform": {
+   "fit": {
+    "loss": 2.3978953,
+    "aux": 0.6931472,
+    "brier": 0.9090909,
+    "accuracy": 0.0113609,
+    "calibration": 0.0795482
+   },
+   "dev": {
+    "loss": 2.3978953,
+    "aux": 0.6931472,
+    "brier": 0.9090909,
+    "accuracy": 0.0064097,
+    "calibration": 0.0844994
+   },
+   "player": {
+    "loss": 2.3978953,
+    "aux": 0.6931472,
+    "brier": 0.9090909,
+    "accuracy": 0.0017545,
+    "calibration": 0.0891546
+   }
+  },
+  "empirical": {
+   "fit": {
+    "loss": 2.059418,
+    "aux": 0.6352327,
+    "brier": 0.852119,
+    "accuracy": 0.2390797,
+    "calibration": 0.0807816
+   },
+   "dev": {
+    "loss": 2.2714585,
+    "aux": 0.6405292,
+    "brier": 0.8944898,
+    "accuracy": 0.1442451,
+    "calibration": 0.1157391
+   },
+   "player": {
+    "loss": 2.204342,
+    "aux": 0.6148888,
+    "brier": 0.8737369,
+    "accuracy": 0.259907,
+    "calibration": 0.1470964
+   }
+  },
+  "frozen": {
+   "fit": {
+    "loss": 2.6087467,
+    "aux": 0.7937451,
+    "brier": 0.9670815,
+    "accuracy": 0.1987857,
+    "calibration": 0.2427613
+   },
+   "dev": {
+    "loss": 2.5991259,
+    "aux": 0.7209038,
+    "brier": 0.9920399,
+    "accuracy": 0.1532603,
+    "calibration": 0.2758523
+   },
+   "player": {
+    "loss": 2.4832122,
+    "aux": 0.7335623,
+    "brier": 0.9468659,
+    "accuracy": 0.2179264,
+    "calibration": 0.2151396
+   }
+  },
+  "bass-8": {
+   "fit": {
+    "loss": 1.9372619,
+    "aux": 0.6057277,
+    "brier": 0.8202419,
+    "accuracy": 0.2935402,
+    "calibration": 0.0965123
+   },
+   "dev": {
+    "loss": 2.2804318,
+    "aux": 0.6301242,
+    "brier": 0.8907716,
+    "accuracy": 0.1661901,
+    "calibration": 0.0994422
+   },
+   "objective": 2.568387,
+   "parameters": 384,
+   "player": {
+    "loss": 2.1506308,
+    "aux": 0.5737887,
+    "brier": 0.8572168,
+    "accuracy": 0.1875493,
+    "calibration": 0.0945247
+   }
+  },
+  "bass-24": {
+   "fit": {
+    "loss": 1.8315931,
+    "aux": 0.5812862,
+    "brier": 0.7987836,
+    "accuracy": 0.3051094,
+    "calibration": 0.0811811
+   },
+   "dev": {
+    "loss": 2.3508818,
+    "aux": 0.6559359,
+    "brier": 0.9142366,
+    "accuracy": 0.1540665,
+    "calibration": 0.1335705
+   },
+   "objective": 2.4197414,
+   "parameters": 384,
+   "player": {
+    "loss": 1.9306933,
+    "aux": 0.5613229,
+    "brier": 0.8362936,
+    "accuracy": 0.2305211,
+    "calibration": 0.1043785
+   }
+  },
+  "bass-48": {
+   "fit": {
+    "loss": 1.7989292,
+    "aux": 0.5742858,
+    "brier": 0.7930719,
+    "accuracy": 0.3105717,
+    "calibration": 0.0866619
+   },
+   "dev": {
+    "loss": 2.4111701,
+    "aux": 0.6659751,
+    "brier": 0.9304467,
+    "accuracy": 0.1233291,
+    "calibration": 0.1375164
+   },
+   "objective": 2.3802943,
+   "parameters": 384,
+   "player": {
+    "loss": 1.9185814,
+    "aux": 0.5517069,
+    "brier": 0.8324319,
+    "accuracy": 0.2231216,
+    "calibration": 0.0946176
+   }
+  },
+  "history-8": {
+   "fit": {
+    "loss": 1.7957103,
+    "aux": 0.5740971,
+    "brier": 0.784486,
+    "accuracy": 0.3393616,
+    "calibration": 0.0780313
+   },
+   "dev": {
+    "loss": 2.1512831,
+    "aux": 0.5811869,
+    "brier": 0.8652972,
+    "accuracy": 0.2507369,
+    "calibration": 0.0921456
+   },
+   "objective": 2.3992915,
+   "parameters": 1152,
+   "player": {
+    "loss": 2.0406412,
+    "aux": 0.5378923,
+    "brier": 0.8389315,
+    "accuracy": 0.2771127,
+    "calibration": 0.06761
+   }
+  },
+  "history-24": {
+   "fit": {
+    "loss": 1.6688149,
+    "aux": 0.5318876,
+    "brier": 0.7517117,
+    "accuracy": 0.3783711,
+    "calibration": 0.0695756
+   },
+   "dev": {
+    "loss": 2.1222941,
+    "aux": 0.5595797,
+    "brier": 0.8729591,
+    "accuracy": 0.2097704,
+    "calibration": 0.1220004
+   },
+   "objective": 2.2143099,
+   "parameters": 1152,
+   "player": {
+    "loss": 1.7906753,
+    "aux": 0.5198354,
+    "brier": 0.7973175,
+    "accuracy": 0.315703,
+    "calibration": 0.0789716
+   }
+  },
+  "history-48": {
+   "fit": {
+    "loss": 1.6127425,
+    "aux": 0.5069406,
+    "brier": 0.7349433,
+    "accuracy": 0.3973712,
+    "calibration": 0.0719064
+   },
+   "dev": {
+    "loss": 2.2036012,
+    "aux": 0.5504321,
+    "brier": 0.897811,
+    "accuracy": 0.2115389,
+    "calibration": 0.127885
+   },
+   "objective": 2.1342788,
+   "parameters": 1152,
+   "player": {
+    "loss": 1.8056331,
+    "aux": 0.5035607,
+    "brier": 0.7970885,
+    "accuracy": 0.3186428,
+    "calibration": 0.0821687
+   }
+  },
+  "bias-8": {
+   "fit": {
+    "loss": 2.5609037,
+    "aux": 0.783524,
+    "brier": 0.9626275,
+    "accuracy": 0.2051621,
+    "calibration": 0.236719
+   },
+   "dev": {
+    "loss": 2.5884405,
+    "aux": 0.7092772,
+    "brier": 0.9966624,
+    "accuracy": 0.1582114,
+    "calibration": 0.2775294
+   },
+   "objective": 3.3916526,
+   "parameters": 8320,
+   "player": {
+    "loss": 2.4411019,
+    "aux": 0.7246375,
+    "brier": 0.9427161,
+    "accuracy": 0.2255604,
+    "calibration": 0.2054876
+   }
+  },
+  "bias-24": {
+   "fit": {
+    "loss": 2.489338,
+    "aux": 0.7675981,
+    "brier": 0.9583311,
+    "accuracy": 0.2109749,
+    "calibration": 0.2410824
+   },
+   "dev": {
+    "loss": 2.5836561,
+    "aux": 0.6909657,
+    "brier": 1.0072578,
+    "accuracy": 0.1585681,
+    "calibration": 0.2848251
+   },
+   "objective": 3.3018236,
+   "parameters": 8320,
+   "player": {
+    "loss": 2.3811621,
+    "aux": 0.7111648,
+    "brier": 0.939025,
+    "accuracy": 0.2342936,
+    "calibration": 0.2084254
+   }
+  },
+  "bias-48": {
+   "fit": {
+    "loss": 2.4283406,
+    "aux": 0.7517234,
+    "brier": 0.9569392,
+    "accuracy": 0.2249029,
+    "calibration": 0.242248
+   },
+   "dev": {
+    "loss": 2.5839345,
+    "aux": 0.6746805,
+    "brier": 1.0181684,
+    "accuracy": 0.1588016,
+    "calibration": 0.2972301
+   },
+   "objective": 3.2229235,
+   "parameters": 8320,
+   "player": {
+    "loss": 2.341822,
+    "aux": 0.6983455,
+    "brier": 0.9400801,
+    "accuracy": 0.2327396,
+    "calibration": 0.2229274
+   }
+  },
+  "readout-8": {
+   "fit": {
+    "loss": 2.1055145,
+    "aux": 0.6282526,
+    "brier": 0.8869956,
+    "accuracy": 0.2587462,
+    "calibration": 0.1825105
+   },
+   "dev": {
+    "loss": 2.4405842,
+    "aux": 0.604291,
+    "brier": 0.9703998,
+    "accuracy": 0.1521115,
+    "calibration": 0.23371
+   },
+   "objective": 2.8214669,
+   "parameters": 8320,
+   "player": {
+    "loss": 2.1578529,
+    "aux": 0.5935954,
+    "brier": 0.9071694,
+    "accuracy": 0.2340748,
+    "calibration": 0.1966911
+   }
+  },
+  "readout-24": {
+   "fit": {
+    "loss": 1.7444911,
+    "aux": 0.5496557,
+    "brier": 0.7751768,
+    "accuracy": 0.3481784,
+    "calibration": 0.0728309
+   },
+   "dev": {
+    "loss": 2.2429628,
+    "aux": 0.5600183,
+    "brier": 0.9131597,
+    "accuracy": 0.1845231,
+    "calibration": 0.1985806
+   },
+   "objective": 2.3444483,
+   "parameters": 8320,
+   "player": {
+    "loss": 1.7553312,
+    "aux": 0.5370999,
+    "brier": 0.7832603,
+    "accuracy": 0.3371352,
+    "calibration": 0.0513788
+   }
+  },
+  "readout-48": {
+   "fit": {
+    "loss": 1.6279896,
+    "aux": 0.5137794,
+    "brier": 0.7399058,
+    "accuracy": 0.3922108,
+    "calibration": 0.0700076
+   },
+   "dev": {
+    "loss": 2.1751337,
+    "aux": 0.5481515,
+    "brier": 0.8950007,
+    "accuracy": 0.213586,
+    "calibration": 0.1213592
+   },
+   "objective": 2.1856325,
+   "parameters": 8320,
+   "player": {
+    "loss": 1.7760377,
+    "aux": 0.5115059,
+    "brier": 0.7863841,
+    "accuracy": 0.3390274,
+    "calibration": 0.0744464
+   }
+  },
+  "full-8": {
+   "fit": {
+    "loss": 2.187112,
+    "aux": 0.6826169,
+    "brier": 0.9133821,
+    "accuracy": 0.2373431,
+    "calibration": 0.2078157
+   },
+   "dev": {
+    "loss": 2.5006692,
+    "aux": 0.6381994,
+    "brier": 0.9835494,
+    "accuracy": 0.1703691,
+    "calibration": 0.239263
+   },
+   "objective": 2.9460244,
+   "parameters": 8320,
+   "player": {
+    "loss": 2.1869584,
+    "aux": 0.6436962,
+    "brier": 0.9174873,
+    "accuracy": 0.2488756,
+    "calibration": 0.2062632
+   }
+  },
+  "full-24": {
+   "fit": {
+    "loss": 1.9234455,
+    "aux": 0.6096196,
+    "brier": 0.8402943,
+    "accuracy": 0.2764871,
+    "calibration": 0.1236007
+   },
+   "dev": {
+    "loss": 2.252047,
+    "aux": 0.5871267,
+    "brier": 0.9297838,
+    "accuracy": 0.1682699,
+    "calibration": 0.1879976
+   },
+   "objective": 2.5834835,
+   "parameters": 8320,
+   "player": {
+    "loss": 1.9309923,
+    "aux": 0.5753636,
+    "brier": 0.8476842,
+    "accuracy": 0.261646,
+    "calibration": 0.1243587
+   }
+  },
+  "full-48": {
+   "fit": {
+    "loss": 1.7588502,
+    "aux": 0.572256,
+    "brier": 0.7857918,
+    "accuracy": 0.3432208,
+    "calibration": 0.0790851
+   },
+   "dev": {
+    "loss": 2.1697792,
+    "aux": 0.5680756,
+    "brier": 0.901398,
+    "accuracy": 0.2093061,
+    "calibration": 0.174017
+   },
+   "objective": 2.3741884,
+   "parameters": 8320,
+   "player": {
+    "loss": 1.810886,
+    "aux": 0.5453749,
+    "brier": 0.8051255,
+    "accuracy": 0.304714,
+    "calibration": 0.0795716
+   }
+  },
+  "scratch-8": {
+   "fit": {
+    "loss": 1.7940348,
+    "aux": 0.5847614,
+    "brier": 0.7877055,
+    "accuracy": 0.3312596,
+    "calibration": 0.0657755
+   },
+   "dev": {
+    "loss": 2.0740091,
+    "aux": 0.5866591,
+    "brier": 0.8510747,
+    "accuracy": 0.2614636,
+    "calibration": 0.1052382
+   },
+   "objective": 2.4227455,
+   "parameters": 8320,
+   "player": {
+    "loss": 1.8389441,
+    "aux": 0.5366478,
+    "brier": 0.8075478,
+    "accuracy": 0.2802601,
+    "calibration": 0.0701624
+   }
+  },
+  "scratch-24": {
+   "fit": {
+    "loss": 1.6368366,
+    "aux": 0.5375376,
+    "brier": 0.7426778,
+    "accuracy": 0.393462,
+    "calibration": 0.0753827
+   },
+   "dev": {
+    "loss": 2.0305457,
+    "aux": 0.5573942,
+    "brier": 0.8455415,
+    "accuracy": 0.3017787,
+    "calibration": 0.157297
+   },
+   "objective": 2.2069449,
+   "parameters": 8320,
+   "player": {
+    "loss": 1.7483982,
+    "aux": 0.5199673,
+    "brier": 0.7844024,
+    "accuracy": 0.3301188,
+    "calibration": 0.0667698
+   }
+  },
+  "scratch-48": {
+   "fit": {
+    "loss": 1.5296483,
+    "aux": 0.4961207,
+    "brier": 0.7073668,
+    "accuracy": 0.4367773,
+    "calibration": 0.0797011
+   },
+   "dev": {
+    "loss": 2.0909774,
+    "aux": 0.5276537,
+    "brier": 0.8692764,
+    "accuracy": 0.2691719,
+    "calibration": 0.1801609
+   },
+   "objective": 2.062243,
+   "parameters": 8320,
+   "player": {
+    "loss": 1.7278093,
+    "aux": 0.4937422,
+    "brier": 0.7813484,
+    "accuracy": 0.3416378,
+    "calibration": 0.0796474
+   }
+  }
+ },
+ "within": [
+  "scratch-24"
+ ],
+ "winner": "scratch-24"
+}

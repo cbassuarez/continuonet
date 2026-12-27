@@ -1,0 +1,772 @@
+{
+ "code": "3ee99f1436d54ad47b552c94d80bd5c4596c5494f66a0c5659a66ccdd172e868",
+ "selection": "2219264f00294122a3a8a42271e645e74d992ede02cb33a49c15b5bb1704a82e",
+ "codec": "ce981a30162c50afd9a96d3354085e4a37a29258a334f43f11cc5aa248f207a1",
+ "gradient": "bdf35768570f50fb6c6a92881b14e848306ab0c5c49a23db91a9fae8f27fc64f",
+ "panels": {
+  "loss": 0.003,
+  "aux": 0.003,
+  "brier": 0.003,
+  "calibration": 0.01
+ },
+ "checks": {
+  "post32": {
+   "raw": 33280,
+   "payload": 44588,
+   "pin": "ae1576804622e415a322601b35433c0d151a533f5ef1fffda8b7542524b7e024",
+   "changes": {
+    "work": {
+     "top": 0,
+     "n": 4983,
+     "meanTv": 0.0
+    },
+    "composer": {
+     "top": 0,
+     "n": 1044,
+     "meanTv": 0.0
+    },
+    "live": {
+     "top": 0,
+     "n": 1200,
+     "meanTv": 0.0
+    }
+   },
+   "scores": {
+    "work": {
+     "loss": 1.129404,
+     "aux": 0.4001292,
+     "brier": 0.5064414,
+     "accuracy": 0.6328372,
+     "calibration": 0.0957897
+    },
+    "composer": {
+     "loss": 1.7956645,
+     "aux": 0.4006642,
+     "brier": 0.7880723,
+     "accuracy": 0.3418249,
+     "calibration": 0.1978022
+    },
+    "live": {
+     "loss": 2.1352608,
+     "aux": 0.5553864,
+     "brier": 0.8837749,
+     "accuracy": 0.1994312,
+     "calibration": 0.154225
+    }
+   },
+   "top": 0,
+   "rejected": [],
+   "training": null
+  },
+  "post16": {
+   "raw": 16640,
+   "payload": 22404,
+   "pin": "938d0266ef7718c440df7d8e059cc6025875568cda62b1715d5fd29892e254bc",
+   "changes": {
+    "work": {
+     "top": 0,
+     "n": 4983,
+     "meanTv": 0.0001049
+    },
+    "composer": {
+     "top": 0,
+     "n": 1044,
+     "meanTv": 9.83e-05
+    },
+    "live": {
+     "top": 0,
+     "n": 1200,
+     "meanTv": 8.72e-05
+    }
+   },
+   "scores": {
+    "work": {
+     "loss": 1.1293926,
+     "aux": 0.4001322,
+     "brier": 0.5064332,
+     "accuracy": 0.6328372,
+     "calibration": 0.0959435
+    },
+    "composer": {
+     "loss": 1.7956588,
+     "aux": 0.4006715,
+     "brier": 0.7880618,
+     "accuracy": 0.3418249,
+     "calibration": 0.1977931
+    },
+    "live": {
+     "loss": 2.1352601,
+     "aux": 0.5553796,
+     "brier": 0.8837731,
+     "accuracy": 0.1994312,
+     "calibration": 0.1542174
+    }
+   },
+   "top": 0,
+   "rejected": [],
+   "training": null
+  },
+  "post8": {
+   "raw": 9200,
+   "payload": 12547,
+   "pin": "3f126e5620ad216909a6681022d74290f41acc45cb8609f0063f0bf5c4f15ba4",
+   "changes": {
+    "work": {
+     "top": 12,
+     "n": 4983,
+     "meanTv": 0.0023441
+    },
+    "composer": {
+     "top": 5,
+     "n": 1044,
+     "meanTv": 0.002131
+    },
+    "live": {
+     "top": 6,
+     "n": 1200,
+     "meanTv": 0.0020914
+    }
+   },
+   "scores": {
+    "work": {
+     "loss": 1.129311,
+     "aux": 0.3999693,
+     "brier": 0.5062588,
+     "accuracy": 0.6330835,
+     "calibration": 0.0967518
+    },
+    "composer": {
+     "loss": 1.7964749,
+     "aux": 0.4009829,
+     "brier": 0.7882854,
+     "accuracy": 0.3406344,
+     "calibration": 0.2005653
+    },
+    "live": {
+     "loss": 2.136151,
+     "aux": 0.5553166,
+     "brier": 0.8840244,
+     "accuracy": 0.1974711,
+     "calibration": 0.1563174
+    }
+   },
+   "top": 23,
+   "rejected": [],
+   "training": null
+  },
+  "post4": {
+   "raw": 5080,
+   "payload": 7059,
+   "pin": "5ab87e122dbcfb0db442af58280228f4e084376516966b1ba8f5725c8917dc6d",
+   "changes": {
+    "work": {
+     "top": 210,
+     "n": 4983,
+     "meanTv": 0.0435924
+    },
+    "composer": {
+     "top": 62,
+     "n": 1044,
+     "meanTv": 0.0364654
+    },
+    "live": {
+     "top": 137,
+     "n": 1200,
+     "meanTv": 0.0510901
+    }
+   },
+   "scores": {
+    "work": {
+     "loss": 1.141561,
+     "aux": 0.4030192,
+     "brier": 0.5104556,
+     "accuracy": 0.6318452,
+     "calibration": 0.1006279
+    },
+    "composer": {
+     "loss": 1.7936707,
+     "aux": 0.4021964,
+     "brier": 0.7887885,
+     "accuracy": 0.345567,
+     "calibration": 0.2148863
+    },
+    "live": {
+     "loss": 2.16743,
+     "aux": 0.5586056,
+     "brier": 0.8919809,
+     "accuracy": 0.1874367,
+     "calibration": 0.1796552
+    }
+   },
+   "top": 409,
+   "rejected": [
+    "loss",
+    "aux",
+    "brier",
+    "calibration",
+    "choice"
+   ],
+   "training": null
+  },
+  "fourD": {
+   "raw": 8632,
+   "payload": 11802,
+   "pin": "7e4153c7e040b6e0ce3b8c5a1d6055a018ba636be386ab14ed172d84b3fb122e",
+   "changes": {
+    "work": {
+     "top": 115,
+     "n": 4983,
+     "meanTv": 0.022961
+    },
+    "composer": {
+     "top": 50,
+     "n": 1044,
+     "meanTv": 0.0222591
+    },
+    "live": {
+     "top": 90,
+     "n": 1200,
+     "meanTv": 0.0306513
+    }
+   },
+   "scores": {
+    "work": {
+     "loss": 1.1306139,
+     "aux": 0.400156,
+     "brier": 0.5065625,
+     "accuracy": 0.6334007,
+     "calibration": 0.0995119
+    },
+    "composer": {
+     "loss": 1.7958748,
+     "aux": 0.4011989,
+     "brier": 0.7880752,
+     "accuracy": 0.3333239,
+     "calibration": 0.2011613
+    },
+    "live": {
+     "loss": 2.1431479,
+     "aux": 0.5542446,
+     "brier": 0.8874397,
+     "accuracy": 0.1929733,
+     "calibration": 0.1658055
+    }
+   },
+   "top": 255,
+   "rejected": [
+    "loss",
+    "brier",
+    "calibration",
+    "choice"
+   ],
+   "training": null
+  },
+  "fourV": {
+   "raw": 8944,
+   "payload": 12218,
+   "pin": "acfb5eaedc4819ece2094ee48607b13ae91628e436fa52568ca567766eadbe3e",
+   "changes": {
+    "work": {
+     "top": 131,
+     "n": 4983,
+     "meanTv": 0.0262181
+    },
+    "composer": {
+     "top": 43,
+     "n": 1044,
+     "meanTv": 0.0258297
+    },
+    "live": {
+     "top": 100,
+     "n": 1200,
+     "meanTv": 0.0366698
+    }
+   },
+   "scores": {
+    "work": {
+     "loss": 1.1344496,
+     "aux": 0.4012916,
+     "brier": 0.5092105,
+     "accuracy": 0.6308075,
+     "calibration": 0.0959675
+    },
+    "composer": {
+     "loss": 1.8012233,
+     "aux": 0.4018701,
+     "brier": 0.79264,
+     "accuracy": 0.3359691,
+     "calibration": 0.2116161
+    },
+    "live": {
+     "loss": 2.1560577,
+     "aux": 0.5564842,
+     "brier": 0.8902389,
+     "accuracy": 0.1930751,
+     "calibration": 0.1721978
+    }
+   },
+   "top": 274,
+   "rejected": [
+    "loss",
+    "brier",
+    "calibration",
+    "choice"
+   ],
+   "training": null
+  },
+  "fourU": {
+   "raw": 6928,
+   "payload": 9530,
+   "pin": "676fdadf478c42631e54fe7af9bd2475ec48159f0f495f36c031b159e32a2494",
+   "changes": {
+    "work": {
+     "top": 141,
+     "n": 4983,
+     "meanTv": 0.0269394
+    },
+    "composer": {
+     "top": 40,
+     "n": 1044,
+     "meanTv": 0.0269721
+    },
+    "live": {
+     "top": 73,
+     "n": 1200,
+     "meanTv": 0.0313947
+    }
+   },
+   "scores": {
+    "work": {
+     "loss": 1.1339658,
+     "aux": 0.400501,
+     "brier": 0.5070131,
+     "accuracy": 0.6354071,
+     "calibration": 0.0996024
+    },
+    "composer": {
+     "loss": 1.7929932,
+     "aux": 0.4006129,
+     "brier": 0.7854666,
+     "accuracy": 0.3469245,
+     "calibration": 0.2049484
+    },
+    "live": {
+     "loss": 2.1411378,
+     "aux": 0.5565938,
+     "brier": 0.8824147,
+     "accuracy": 0.19751,
+     "calibration": 0.1537373
+    }
+   },
+   "top": 254,
+   "rejected": [
+    "loss",
+    "choice"
+   ],
+   "training": null
+  },
+  "fourW": {
+   "raw": 8176,
+   "payload": 11194,
+   "pin": "8fac2de6435e77e79ed52cb4ccf11bf07e27f95c5a69b9b82db976afb86f57f5",
+   "changes": {
+    "work": {
+     "top": 60,
+     "n": 4983,
+     "meanTv": 0.0133172
+    },
+    "composer": {
+     "top": 19,
+     "n": 1044,
+     "meanTv": 0.0157339
+    },
+    "live": {
+     "top": 40,
+     "n": 1200,
+     "meanTv": 0.0138259
+    }
+   },
+   "scores": {
+    "work": {
+     "loss": 1.1320924,
+     "aux": 0.400439,
+     "brier": 0.5070542,
+     "accuracy": 0.6341874,
+     "calibration": 0.1014205
+    },
+    "composer": {
+     "loss": 1.7955323,
+     "aux": 0.4008755,
+     "brier": 0.7883319,
+     "accuracy": 0.3391277,
+     "calibration": 0.1952272
+    },
+    "live": {
+     "loss": 2.13649,
+     "aux": 0.5566756,
+     "brier": 0.8843535,
+     "accuracy": 0.2002767,
+     "calibration": 0.1536567
+    }
+   },
+   "top": 119,
+   "rejected": [
+    "choice"
+   ],
+   "training": null
+  },
+  "grad8": {
+   "raw": 9200,
+   "payload": 12547,
+   "pin": "b9ea6a20513938795ff4c322e6d3d8535db8f6284678d724b5923453bd571587",
+   "changes": {
+    "work": {
+     "top": 13,
+     "n": 4983,
+     "meanTv": 0.0031341
+    },
+    "composer": {
+     "top": 5,
+     "n": 1044,
+     "meanTv": 0.0033523
+    },
+    "live": {
+     "top": 8,
+     "n": 1200,
+     "meanTv": 0.0034024
+    }
+   },
+   "scores": {
+    "work": {
+     "loss": 1.1297221,
+     "aux": 0.4000799,
+     "brier": 0.5066604,
+     "accuracy": 0.6336147,
+     "calibration": 0.0965163
+    },
+    "composer": {
+     "loss": 1.7957213,
+     "aux": 0.4002784,
+     "brier": 0.7880669,
+     "accuracy": 0.3376739,
+     "calibration": 0.1988802
+    },
+    "live": {
+     "loss": 2.1377781,
+     "aux": 0.5553458,
+     "brier": 0.8844232,
+     "accuracy": 0.1994686,
+     "calibration": 0.1549051
+    }
+   },
+   "top": 26,
+   "rejected": [],
+   "training": {
+    "grad": 8
+   }
+  },
+  "grad8Float": {
+   "raw": 33280,
+   "payload": 44588,
+   "pin": "f3530f9620808dfe1960545f112404044486d90e46ed7da112115b5478cf2fbb",
+   "changes": {
+    "work": {
+     "top": 13,
+     "n": 4983,
+     "meanTv": 0.0021254
+    },
+    "composer": {
+     "top": 4,
+     "n": 1044,
+     "meanTv": 0.0021676
+    },
+    "live": {
+     "top": 5,
+     "n": 1200,
+     "meanTv": 0.0022748
+    }
+   },
+   "scores": {
+    "work": {
+     "loss": 1.1295731,
+     "aux": 0.4001224,
+     "brier": 0.5066352,
+     "accuracy": 0.6330226,
+     "calibration": 0.0954928
+    },
+    "composer": {
+     "loss": 1.7955611,
+     "aux": 0.4006182,
+     "brier": 0.7881565,
+     "accuracy": 0.3397572,
+     "calibration": 0.1974526
+    },
+    "live": {
+     "loss": 2.1365716,
+     "aux": 0.555506,
+     "brier": 0.8840603,
+     "accuracy": 0.1987938,
+     "calibration": 0.1552184
+    }
+   },
+   "top": 22,
+   "rejected": [],
+   "training": {
+    "grad": 8
+   }
+  },
+  "through8": {
+   "raw": 9200,
+   "payload": 12547,
+   "pin": "9cf64bf2cba00eb7e0aa7e307fb789e1662c03d28de0c3040ec08dc90bb558b3",
+   "changes": {
+    "work": {
+     "top": 12,
+     "n": 4983,
+     "meanTv": 0.0023052
+    },
+    "composer": {
+     "top": 7,
+     "n": 1044,
+     "meanTv": 0.0023759
+    },
+    "live": {
+     "top": 4,
+     "n": 1200,
+     "meanTv": 0.002018
+    }
+   },
+   "scores": {
+    "work": {
+     "loss": 1.1295138,
+     "aux": 0.3999756,
+     "brier": 0.506344,
+     "accuracy": 0.6330611,
+     "calibration": 0.0961819
+    },
+    "composer": {
+     "loss": 1.7962017,
+     "aux": 0.400975,
+     "brier": 0.7882206,
+     "accuracy": 0.3401997,
+     "calibration": 0.2008536
+    },
+    "live": {
+     "loss": 2.1356819,
+     "aux": 0.5553395,
+     "brier": 0.8838932,
+     "accuracy": 0.1981325,
+     "calibration": 0.1560287
+    }
+   },
+   "top": 23,
+   "rejected": [],
+   "training": {
+    "recur": 8
+   }
+  },
+  "through8Float": {
+   "raw": 33280,
+   "payload": 44588,
+   "pin": "5d83825f0b5407a7ae6006efe34346ff9d75c7fa70c953ff143d84cce0e5dfb6",
+   "changes": {
+    "work": {
+     "top": 2,
+     "n": 4983,
+     "meanTv": 0.0002525
+    },
+    "composer": {
+     "top": 1,
+     "n": 1044,
+     "meanTv": 0.0002602
+    },
+    "live": {
+     "top": 1,
+     "n": 1200,
+     "meanTv": 0.0002792
+    }
+   },
+   "scores": {
+    "work": {
+     "loss": 1.1294315,
+     "aux": 0.4001398,
+     "brier": 0.5064477,
+     "accuracy": 0.6328567,
+     "calibration": 0.0959182
+    },
+    "composer": {
+     "loss": 1.7957462,
+     "aux": 0.4006627,
+     "brier": 0.788101,
+     "accuracy": 0.3406344,
+     "calibration": 0.1990139
+    },
+    "live": {
+     "loss": 2.1353058,
+     "aux": 0.5553943,
+     "brier": 0.8838013,
+     "accuracy": 0.1987818,
+     "calibration": 0.1549086
+    }
+   },
+   "top": 4,
+   "rejected": [],
+   "training": {
+    "recur": 8
+   }
+  },
+  "aware8": {
+   "raw": 9200,
+   "payload": 12547,
+   "pin": "4f9e9ad53edbc2047fa6dcf42f3e152b330cc30abdf8c4e9f9a0d12c739285e3",
+   "changes": {
+    "work": {
+     "top": 12,
+     "n": 4983,
+     "meanTv": 0.0037988
+    },
+    "composer": {
+     "top": 2,
+     "n": 1044,
+     "meanTv": 0.0044074
+    },
+    "live": {
+     "top": 16,
+     "n": 1200,
+     "meanTv": 0.0054909
+    }
+   },
+   "scores": {
+    "work": {
+     "loss": 1.129826,
+     "aux": 0.3999857,
+     "brier": 0.5065203,
+     "accuracy": 0.6329537,
+     "calibration": 0.0940418
+    },
+    "composer": {
+     "loss": 1.7932816,
+     "aux": 0.4010315,
+     "brier": 0.7873054,
+     "accuracy": 0.3418249,
+     "calibration": 0.1994564
+    },
+    "live": {
+     "loss": 2.1341078,
+     "aux": 0.5556693,
+     "brier": 0.8833397,
+     "accuracy": 0.2000805,
+     "calibration": 0.1532653
+    }
+   },
+   "top": 30,
+   "rejected": [],
+   "training": {
+    "weight": 8
+   }
+  },
+  "both8": {
+   "raw": 9200,
+   "payload": 12547,
+   "pin": "e4c4bc29cbc8f107993018fbc7057c161ea8b1e3b36c407293a2723439344e96",
+   "changes": {
+    "work": {
+     "top": 22,
+     "n": 4983,
+     "meanTv": 0.0043662
+    },
+    "composer": {
+     "top": 6,
+     "n": 1044,
+     "meanTv": 0.0047967
+    },
+    "live": {
+     "top": 9,
+     "n": 1200,
+     "meanTv": 0.0044303
+    }
+   },
+   "scores": {
+    "work": {
+     "loss": 1.1296384,
+     "aux": 0.4001799,
+     "brier": 0.5066164,
+     "accuracy": 0.6316359,
+     "calibration": 0.0949507
+    },
+    "composer": {
+     "loss": 1.7950626,
+     "aux": 0.400922,
+     "brier": 0.7877311,
+     "accuracy": 0.3405148,
+     "calibration": 0.201225
+    },
+    "live": {
+     "loss": 2.1342958,
+     "aux": 0.5549404,
+     "brier": 0.8833244,
+     "accuracy": 0.2000805,
+     "calibration": 0.1531886
+    }
+   },
+   "top": 37,
+   "rejected": [],
+   "training": {
+    "grad": 8,
+    "recur": 8,
+    "weight": 8
+   }
+  },
+  "mix": {
+   "raw": 16640,
+   "payload": 22404,
+   "pin": "ff01ade3c1547a56f39b90e7511897930b98b4314998eb5f349c377ed6f54596",
+   "changes": {
+    "work": {
+     "top": 4,
+     "n": 4983,
+     "meanTv": 0.0006574
+    },
+    "composer": {
+     "top": 2,
+     "n": 1044,
+     "meanTv": 0.0008182
+    },
+    "live": {
+     "top": 1,
+     "n": 1200,
+     "meanTv": 0.0007225
+    }
+   },
+   "scores": {
+    "work": {
+     "loss": 1.1294186,
+     "aux": 0.4000881,
+     "brier": 0.5064502,
+     "accuracy": 0.6332953,
+     "calibration": 0.0956323
+    },
+    "composer": {
+     "loss": 1.7952766,
+     "aux": 0.4006428,
+     "brier": 0.7879381,
+     "accuracy": 0.3406344,
+     "calibration": 0.2009895
+    },
+    "live": {
+     "loss": 2.1356534,
+     "aux": 0.5554132,
+     "brier": 0.8838873,
+     "accuracy": 0.1994312,
+     "calibration": 0.154264
+    }
+   },
+   "top": 7,
+   "rejected": [],
+   "training": {
+    "weight": 16
+   }
+  }
+ },
+ "winner": "post8"
+}

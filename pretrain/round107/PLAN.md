@@ -1,0 +1,5 @@
+# Keep the held part and let the others move
+
+> I can be playing a whole passage in broken chords and still need to hold a leading note or answer a figure on time. Let me place the grip, let the free fingers move around the one that must stay, and let them return in time for the next little turn. Do not break an owed note to keep the motion going. A breath at the close is useful too.
+
+Measure the R106 cases, concentrating first on the gap heard in the Folia. Keep the original onset, final release and approach to an upcoming moving part. The new motor has to work inside the chord in real time with a verified hand, only on a decided section. Preserve counterpoint, ties, bass and committed arrivals. Require actual keys for every claim. Count added contacts and elapsed duration separately from a full moving grip. Check how many continuous proposals were displaced and protect gestures outside the same decision. Cap repeated automatic repairs and measure the longest search. Explicit studies are controls. New conditions here are interpretive, independent of the recordings. Check untouched scores after developing the policy.

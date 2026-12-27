@@ -1,0 +1,914 @@
+{
+ "source": "d111cb1971d59d1fc77985d0104afd533a559e831bb006643c8081c6585f428c",
+ "lock": "81585065d8c4a54445606c7142d514bdc42806ffbfdc61be5f507d0163a77896",
+ "inputs": "48d2b3e632a6e8ef5bee7cd9760a884a06cfb3e6b00d1dd841982267633dd40a",
+ "cases": {
+  "n": 1636,
+  "groups": 8,
+  "steady": 189,
+  "steadyGroups": 6,
+  "streams": 32
+ },
+ "groups": {
+  "chambonnieres/collection": {
+   "n": 106,
+   "steady": 15,
+   "strict": false,
+   "ce": {
+    "constant": 2.3154211,
+    "9801-meter": 2.4574444,
+    "9801-bass": 2.7171835,
+    "9801-last": 2.3432897,
+    "9801-history": 2.2615191,
+    "9801-short": 1.9413869,
+    "9801-long": 2.1067938,
+    "displace": 2.1824442,
+    "shuffle": 2.4229572,
+    "reset": 2.1421217
+   }
+  },
+  "froberger/FbWV655": {
+   "n": 84,
+   "steady": 15,
+   "strict": false,
+   "ce": {
+    "constant": 2.5969674,
+    "9801-meter": 2.121449,
+    "9801-bass": 1.9588778,
+    "9801-last": 1.8849659,
+    "9801-history": 1.4923025,
+    "9801-short": 1.4922379,
+    "9801-long": 1.5653784,
+    "displace": 1.6941733,
+    "shuffle": 2.0822342,
+    "reset": 1.6179259
+   }
+  },
+  "galuppi/andante": {
+   "n": 108,
+   "steady": 0,
+   "strict": true,
+   "ce": {
+    "constant": 2.8306178,
+    "9801-meter": 0.9299473,
+    "9801-bass": 0.8197276,
+    "9801-last": 0.7241346,
+    "9801-history": 0.7236156,
+    "9801-short": 0.6758114,
+    "9801-long": 0.7292289,
+    "displace": 0.7353596,
+    "shuffle": 0.7102546,
+    "reset": 1.0039648
+   }
+  },
+  "handel/HWV607": {
+   "n": 312,
+   "steady": 15,
+   "strict": false,
+   "ce": {
+    "constant": 1.6210536,
+    "9801-meter": 1.8672778,
+    "9801-bass": 1.9307947,
+    "9801-last": 1.2239832,
+    "9801-history": 1.0327444,
+    "9801-short": 0.8544941,
+    "9801-long": 0.8079801,
+    "displace": 0.8109014,
+    "shuffle": 0.979698,
+    "reset": 1.3612575
+   }
+  },
+  "krebs/bourree-Am": {
+   "n": 62,
+   "steady": 1,
+   "strict": true,
+   "ce": {
+    "constant": 2.1173764,
+    "9801-meter": 1.9524188,
+    "9801-bass": 1.8682544,
+    "9801-last": 1.610004,
+    "9801-history": 1.6552722,
+    "9801-short": 1.7880733,
+    "9801-long": 1.66769,
+    "displace": 1.7026101,
+    "shuffle": 1.6074669,
+    "reset": 1.8216793
+   }
+  },
+  "purcell/ground682": {
+   "n": 124,
+   "steady": 3,
+   "strict": true,
+   "ce": {
+    "constant": 2.6469098,
+    "9801-meter": 2.6273804,
+    "9801-bass": 2.6962045,
+    "9801-last": 2.5932709,
+    "9801-history": 2.4282862,
+    "9801-short": 2.335792,
+    "9801-long": 2.3665181,
+    "displace": 2.3900748,
+    "shuffle": 2.6176672,
+    "reset": 2.2276289
+   }
+  },
+  "seixas/sonata24": {
+   "n": 196,
+   "steady": 0,
+   "strict": false,
+   "ce": {
+    "constant": 1.4378242,
+    "9801-meter": 1.1958374,
+    "9801-bass": 1.4122994,
+    "9801-last": 0.6475444,
+    "9801-history": 0.5421734,
+    "9801-short": 0.5450836,
+    "9801-long": 0.5419494,
+    "displace": 0.545237,
+    "shuffle": 0.712359,
+    "reset": 0.5703013
+   }
+  },
+  "stanley/Op6": {
+   "n": 644,
+   "steady": 140,
+   "strict": true,
+   "ce": {
+    "constant": 2.5927649,
+    "9801-meter": 2.8382061,
+    "9801-bass": 3.0467221,
+    "9801-last": 2.0388632,
+    "9801-history": 1.679888,
+    "9801-short": 1.4128988,
+    "9801-long": 1.3383549,
+    "displace": 1.3600989,
+    "shuffle": 1.6454229,
+    "reset": 1.616196
+   }
+  }
+ },
+ "check": {
+  "constant": {
+   "all": {
+    "n": 1636,
+    "groups": 8,
+    "macro": {
+     "loss": 2.2698669,
+     "aux": 0.4707765,
+     "brier": 0.8936177,
+     "accuracy": 0.1363316,
+     "calibration": 0.2226578
+    },
+    "micro": {
+     "loss": 2.2531196,
+     "aux": 0.4871723,
+     "brier": 0.8883495,
+     "accuracy": 0.1570905,
+     "calibration": 0.1121604
+    }
+   },
+   "steady": {
+    "n": 189,
+    "groups": 6,
+    "macro": {
+     "loss": 2.6714284,
+     "aux": 0.5717055,
+     "brier": 0.9769495,
+     "accuracy": 0.1257937,
+     "calibration": 0.2537069
+    },
+    "micro": {
+     "loss": 2.6460969,
+     "aux": 0.4812911,
+     "brier": 0.9645282,
+     "accuracy": 0.0740741,
+     "calibration": 0.1951768
+    }
+   }
+  },
+  "9801-meter": {
+   "all": {
+    "n": 1636,
+    "groups": 8,
+    "macro": {
+     "loss": 1.9987451,
+     "aux": 0.4922673,
+     "brier": 0.8019103,
+     "accuracy": 0.3309153,
+     "calibration": 0.2787559
+    },
+    "micro": {
+     "loss": 2.2192847,
+     "aux": 0.5026136,
+     "brier": 0.8759801,
+     "accuracy": 0.2084352,
+     "calibration": 0.2032585
+    }
+   },
+   "steady": {
+    "n": 189,
+    "groups": 6,
+    "macro": {
+     "loss": 2.8224022,
+     "aux": 0.5846674,
+     "brier": 1.0504691,
+     "accuracy": 0.0444445,
+     "calibration": 0.3353388
+    },
+    "micro": {
+     "loss": 2.9010758,
+     "aux": 0.5114937,
+     "brier": 1.052061,
+     "accuracy": 0.021164,
+     "calibration": 0.3558629
+    }
+   }
+  },
+  "9801-bass": {
+   "all": {
+    "n": 1636,
+    "groups": 8,
+    "macro": {
+     "loss": 2.056258,
+     "aux": 0.4831368,
+     "brier": 0.8077259,
+     "accuracy": 0.32534,
+     "calibration": 0.2356905
+    },
+    "micro": {
+     "loss": 2.3426446,
+     "aux": 0.4997314,
+     "brier": 0.9000735,
+     "accuracy": 0.2084352,
+     "calibration": 0.1892277
+    }
+   },
+   "steady": {
+    "n": 189,
+    "groups": 6,
+    "macro": {
+     "loss": 2.7120725,
+     "aux": 0.5592214,
+     "brier": 1.012032,
+     "accuracy": 0.0444444,
+     "calibration": 0.318966
+    },
+    "micro": {
+     "loss": 2.8846711,
+     "aux": 0.5070625,
+     "brier": 1.0338603,
+     "accuracy": 0.021164,
+     "calibration": 0.3485051
+    }
+   }
+  },
+  "9801-last": {
+   "all": {
+    "n": 1636,
+    "groups": 8,
+    "macro": {
+     "loss": 1.633257,
+     "aux": 0.374852,
+     "brier": 0.6671858,
+     "accuracy": 0.4710924,
+     "calibration": 0.1930782
+    },
+    "micro": {
+     "loss": 1.6675719,
+     "aux": 0.4049662,
+     "brier": 0.6987197,
+     "accuracy": 0.4150367,
+     "calibration": 0.1000854
+    }
+   },
+   "steady": {
+    "n": 189,
+    "groups": 6,
+    "macro": {
+     "loss": 2.130998,
+     "aux": 0.4806294,
+     "brier": 0.8368468,
+     "accuracy": 0.4392857,
+     "calibration": 0.4271789
+    },
+    "micro": {
+     "loss": 1.9661178,
+     "aux": 0.4332124,
+     "brier": 0.8233147,
+     "accuracy": 0.3015873,
+     "calibration": 0.21574
+    }
+   }
+  },
+  "9801-history": {
+   "all": {
+    "n": 1636,
+    "groups": 8,
+    "macro": {
+     "loss": 1.4769752,
+     "aux": 0.3488342,
+     "brier": 0.6131328,
+     "accuracy": 0.5447407,
+     "calibration": 0.1831845
+    },
+    "micro": {
+     "loss": 1.440886,
+     "aux": 0.3774207,
+     "brier": 0.6101196,
+     "accuracy": 0.5635697,
+     "calibration": 0.051121
+    }
+   },
+   "steady": {
+    "n": 189,
+    "groups": 6,
+    "macro": {
+     "loss": 2.2380134,
+     "aux": 0.5132941,
+     "brier": 0.8657854,
+     "accuracy": 0.481746,
+     "calibration": 0.4450659
+    },
+    "micro": {
+     "loss": 1.9736974,
+     "aux": 0.4321238,
+     "brier": 0.8352201,
+     "accuracy": 0.4021164,
+     "calibration": 0.201622
+    }
+   }
+  },
+  "9801-short": {
+   "all": {
+    "n": 1636,
+    "groups": 8,
+    "macro": {
+     "loss": 1.3807223,
+     "aux": 0.3581997,
+     "brier": 0.5839245,
+     "accuracy": 0.5624006,
+     "calibration": 0.1420855
+    },
+    "micro": {
+     "loss": 1.2762633,
+     "aux": 0.3855684,
+     "brier": 0.5468308,
+     "accuracy": 0.5984108,
+     "calibration": 0.0285363
+    }
+   },
+   "steady": {
+    "n": 189,
+    "groups": 6,
+    "macro": {
+     "loss": 2.1879067,
+     "aux": 0.5274344,
+     "brier": 0.8699688,
+     "accuracy": 0.4468254,
+     "calibration": 0.3936778
+    },
+    "micro": {
+     "loss": 1.8585166,
+     "aux": 0.4443562,
+     "brier": 0.7945132,
+     "accuracy": 0.4444444,
+     "calibration": 0.1954188
+    }
+   }
+  },
+  "9801-long": {
+   "all": {
+    "n": 1636,
+    "groups": 8,
+    "macro": {
+     "loss": 1.3904867,
+     "aux": 0.3548562,
+     "brier": 0.5813391,
+     "accuracy": 0.5685819,
+     "calibration": 0.1327111
+    },
+    "micro": {
+     "loss": 1.2534389,
+     "aux": 0.3808232,
+     "brier": 0.5450372,
+     "accuracy": 0.5996333,
+     "calibration": 0.0694085
+    }
+   },
+   "steady": {
+    "n": 189,
+    "groups": 6,
+    "macro": {
+     "loss": 2.1875349,
+     "aux": 0.5204232,
+     "brier": 0.8278122,
+     "accuracy": 0.4900794,
+     "calibration": 0.4104464
+    },
+    "micro": {
+     "loss": 1.9208438,
+     "aux": 0.4353435,
+     "brier": 0.809858,
+     "accuracy": 0.4391534,
+     "calibration": 0.2750817
+    }
+   }
+  },
+  "displace": {
+   "all": {
+    "n": 1636,
+    "groups": 8,
+    "macro": {
+     "loss": 1.4276124,
+     "aux": 0.3629547,
+     "brier": 0.5961289,
+     "accuracy": 0.548185,
+     "calibration": 0.1388639
+    },
+    "micro": {
+     "loss": 1.2779773,
+     "aux": 0.3914974,
+     "brier": 0.5565472,
+     "accuracy": 0.5837408,
+     "calibration": 0.076432
+    }
+   },
+   "steady": {
+    "n": 189,
+    "groups": 6,
+    "macro": {
+     "loss": 2.1361059,
+     "aux": 0.5098873,
+     "brier": 0.8158478,
+     "accuracy": 0.4753968,
+     "calibration": 0.3817206
+    },
+    "micro": {
+     "loss": 1.8020592,
+     "aux": 0.4354476,
+     "brier": 0.7581492,
+     "accuracy": 0.4179894,
+     "calibration": 0.2082279
+    }
+   }
+  },
+  "shuffle": {
+   "all": {
+    "n": 1636,
+    "groups": 8,
+    "macro": {
+     "loss": 1.5972575,
+     "aux": 0.4012983,
+     "brier": 0.666861,
+     "accuracy": 0.4933758,
+     "calibration": 0.1851177
+    },
+    "micro": {
+     "loss": 1.4900017,
+     "aux": 0.4399841,
+     "brier": 0.6344412,
+     "accuracy": 0.5360636,
+     "calibration": 0.1211497
+    }
+   },
+   "steady": {
+    "n": 189,
+    "groups": 6,
+    "macro": {
+     "loss": 2.2096185,
+     "aux": 0.5675022,
+     "brier": 0.916252,
+     "accuracy": 0.2702381,
+     "calibration": 0.3932469
+    },
+    "micro": {
+     "loss": 2.1889674,
+     "aux": 0.4956032,
+     "brier": 0.8380724,
+     "accuracy": 0.3862434,
+     "calibration": 0.2434902
+    }
+   }
+  },
+  "reset": {
+   "all": {
+    "n": 1636,
+    "groups": 8,
+    "macro": {
+     "loss": 1.5451344,
+     "aux": 0.3580891,
+     "brier": 0.6496113,
+     "accuracy": 0.5001989,
+     "calibration": 0.177414
+    },
+    "micro": {
+     "loss": 1.4901532,
+     "aux": 0.3906651,
+     "brier": 0.6476934,
+     "accuracy": 0.5055012,
+     "calibration": 0.0642779
+    }
+   },
+   "steady": {
+    "n": 189,
+    "groups": 6,
+    "macro": {
+     "loss": 2.192008,
+     "aux": 0.5089489,
+     "brier": 0.8896045,
+     "accuracy": 0.381746,
+     "calibration": 0.4096685
+    },
+    "micro": {
+     "loss": 1.9108228,
+     "aux": 0.4417134,
+     "brier": 0.8509263,
+     "accuracy": 0.3756614,
+     "calibration": 0.2092412
+    }
+   }
+  }
+ },
+ "strict": {
+  "constant": {
+   "all": {
+    "n": 938,
+    "groups": 4,
+    "macro": {
+     "loss": 2.5469172,
+     "aux": 0.3869747,
+     "brier": 0.9585124,
+     "accuracy": 0.0570026,
+     "calibration": 0.2122483
+    },
+    "micro": {
+     "loss": 2.5958864,
+     "aux": 0.4381683,
+     "brier": 0.9676913,
+     "accuracy": 0.0351812,
+     "calibration": 0.2340696
+    }
+   },
+   "steady": {
+    "n": 144,
+    "groups": 3,
+    "macro": {
+     "loss": 3.0371161,
+     "aux": 0.5028198,
+     "brier": 1.0528594,
+     "accuracy": 0.0071429,
+     "calibration": 0.262108
+    },
+    "micro": {
+     "loss": 2.7524582,
+     "aux": 0.4315098,
+     "brier": 0.9843685,
+     "accuracy": 0.0208333,
+     "calibration": 0.2484175
+    }
+   }
+  },
+  "9801-meter": {
+   "all": {
+    "n": 938,
+    "groups": 4,
+    "macro": {
+     "loss": 2.0869881,
+     "aux": 0.4363816,
+     "brier": 0.7959148,
+     "accuracy": 0.3348268,
+     "calibration": 0.2533176
+    },
+    "micro": {
+     "loss": 2.5320727,
+     "aux": 0.4733352,
+     "brier": 0.9365242,
+     "accuracy": 0.141791,
+     "calibration": 0.309174
+    }
+   },
+   "steady": {
+    "n": 144,
+    "groups": 3,
+    "macro": {
+     "loss": 3.180077,
+     "aux": 0.5298114,
+     "brier": 1.1270636,
+     "accuracy": 0.0,
+     "calibration": 0.3747178
+    },
+    "micro": {
+     "loss": 3.0374346,
+     "aux": 0.4714845,
+     "brier": 1.0764943,
+     "accuracy": 0.0,
+     "calibration": 0.3745827
+    }
+   }
+  },
+  "9801-bass": {
+   "all": {
+    "n": 938,
+    "groups": 4,
+    "macro": {
+     "loss": 2.1077272,
+     "aux": 0.432841,
+     "brier": 0.7799614,
+     "accuracy": 0.3444441,
+     "calibration": 0.215255
+    },
+    "micro": {
+     "loss": 2.6660776,
+     "aux": 0.4725114,
+     "brier": 0.9484701,
+     "accuracy": 0.1481876,
+     "calibration": 0.2798278
+    }
+   },
+   "steady": {
+    "n": 144,
+    "groups": 3,
+    "macro": {
+     "loss": 2.7547472,
+     "aux": 0.5111794,
+     "brier": 1.061139,
+     "accuracy": 0.0,
+     "calibration": 0.3795939
+    },
+    "micro": {
+     "loss": 2.951944,
+     "aux": 0.4757498,
+     "brier": 1.0560276,
+     "accuracy": 0.0,
+     "calibration": 0.3766824
+    }
+   }
+  },
+  "9801-last": {
+   "all": {
+    "n": 938,
+    "groups": 4,
+    "macro": {
+     "loss": 1.7415682,
+     "aux": 0.3304907,
+     "brier": 0.705014,
+     "accuracy": 0.4138333,
+     "calibration": 0.1816888
+    },
+    "micro": {
+     "loss": 1.932431,
+     "aux": 0.3913989,
+     "brier": 0.8062359,
+     "accuracy": 0.2803838,
+     "calibration": 0.1953403
+    }
+   },
+   "steady": {
+    "n": 144,
+    "groups": 3,
+    "macro": {
+     "loss": 2.3549102,
+     "aux": 0.4912408,
+     "brier": 0.9528803,
+     "accuracy": 0.4119048,
+     "calibration": 0.5303085
+    },
+    "micro": {
+     "loss": 1.9845653,
+     "aux": 0.4217107,
+     "brier": 0.8553464,
+     "accuracy": 0.25,
+     "calibration": 0.2626461
+    }
+   }
+  },
+  "9801-history": {
+   "all": {
+    "n": 938,
+    "groups": 4,
+    "macro": {
+     "loss": 1.6217655,
+     "aux": 0.3012,
+     "brier": 0.6649766,
+     "accuracy": 0.5042567,
+     "calibration": 0.192149
+    },
+    "micro": {
+     "loss": 1.6670925,
+     "aux": 0.3597235,
+     "brier": 0.6981053,
+     "accuracy": 0.5042644,
+     "calibration": 0.1155339
+    }
+   },
+   "steady": {
+    "n": 144,
+    "groups": 3,
+    "macro": {
+     "loss": 2.4310987,
+     "aux": 0.5377099,
+     "brier": 0.9814641,
+     "accuracy": 0.452381,
+     "calibration": 0.5313981
+    },
+    "micro": {
+     "loss": 1.9514378,
+     "aux": 0.414388,
+     "brier": 0.8618181,
+     "accuracy": 0.3680556,
+     "calibration": 0.2294451
+    }
+   }
+  },
+  "9801-short": {
+   "all": {
+    "n": 938,
+    "groups": 4,
+    "macro": {
+     "loss": 1.5531439,
+     "aux": 0.316247,
+     "brier": 0.6420998,
+     "accuracy": 0.5276094,
+     "calibration": 0.1578364
+    },
+    "micro": {
+     "loss": 1.4748328,
+     "aux": 0.3733791,
+     "brier": 0.6147263,
+     "accuracy": 0.554371,
+     "calibration": 0.0652755
+    }
+   },
+   "steady": {
+    "n": 144,
+    "groups": 3,
+    "macro": {
+     "loss": 2.384139,
+     "aux": 0.5684318,
+     "brier": 0.9914065,
+     "accuracy": 0.3603175,
+     "calibration": 0.5008703
+    },
+    "micro": {
+     "loss": 1.8169048,
+     "aux": 0.431206,
+     "brier": 0.8088826,
+     "accuracy": 0.4166667,
+     "calibration": 0.2078716
+    }
+   }
+  },
+  "9801-long": {
+   "all": {
+    "n": 938,
+    "groups": 4,
+    "macro": {
+     "loss": 1.525448,
+     "aux": 0.3070819,
+     "brier": 0.6315827,
+     "accuracy": 0.5152446,
+     "calibration": 0.1432615
+    },
+    "micro": {
+     "loss": 1.4259086,
+     "aux": 0.3644322,
+     "brier": 0.6140682,
+     "accuracy": 0.5426439,
+     "calibration": 0.1100412
+    }
+   },
+   "steady": {
+    "n": 144,
+    "groups": 3,
+    "macro": {
+     "loss": 2.2227982,
+     "aux": 0.5426885,
+     "brier": 0.909837,
+     "accuracy": 0.4690476,
+     "calibration": 0.5050246
+    },
+    "micro": {
+     "loss": 1.8485226,
+     "aux": 0.415714,
+     "brier": 0.8298801,
+     "accuracy": 0.4166667,
+     "calibration": 0.3019748
+    }
+   }
+  },
+  "displace": {
+   "all": {
+    "n": 938,
+    "groups": 4,
+    "macro": {
+     "loss": 1.5470358,
+     "aux": 0.3143082,
+     "brier": 0.6442084,
+     "accuracy": 0.5081067,
+     "calibration": 0.1478296
+    },
+    "micro": {
+     "loss": 1.4469655,
+     "aux": 0.3752729,
+     "brier": 0.6273539,
+     "accuracy": 0.531983,
+     "calibration": 0.1109305
+    }
+   },
+   "steady": {
+    "n": 144,
+    "groups": 3,
+    "macro": {
+     "loss": 2.2279672,
+     "aux": 0.536768,
+     "brier": 0.9058249,
+     "accuracy": 0.4619048,
+     "calibration": 0.4883298
+    },
+    "micro": {
+     "loss": 1.7263762,
+     "aux": 0.4205854,
+     "brier": 0.7682363,
+     "accuracy": 0.3958333,
+     "calibration": 0.2290638
+    }
+   }
+  },
+  "shuffle": {
+   "all": {
+    "n": 938,
+    "groups": 4,
+    "macro": {
+     "loss": 1.6452029,
+     "aux": 0.3381519,
+     "brier": 0.6836658,
+     "accuracy": 0.4870062,
+     "calibration": 0.1830414
+    },
+    "micro": {
+     "loss": 1.6637671,
+     "aux": 0.4265804,
+     "brier": 0.6882686,
+     "accuracy": 0.5021322,
+     "calibration": 0.1407417
+    }
+   },
+   "steady": {
+    "n": 144,
+    "groups": 3,
+    "macro": {
+     "loss": 1.6689769,
+     "aux": 0.4472461,
+     "brier": 0.8505417,
+     "accuracy": 0.2515873,
+     "calibration": 0.4184832
+    },
+    "micro": {
+     "loss": 2.0135634,
+     "aux": 0.4355547,
+     "brier": 0.7931068,
+     "accuracy": 0.4166667,
+     "calibration": 0.2144362
+    }
+   }
+  },
+  "reset": {
+   "all": {
+    "n": 938,
+    "groups": 4,
+    "macro": {
+     "loss": 1.6673672,
+     "aux": 0.310616,
+     "brier": 0.6994119,
+     "accuracy": 0.4360117,
+     "calibration": 0.1948499
+    },
+    "micro": {
+     "loss": 1.6401157,
+     "aux": 0.3762943,
+     "brier": 0.7157529,
+     "accuracy": 0.4275053,
+     "calibration": 0.0922606
+    }
+   },
+   "steady": {
+    "n": 144,
+    "groups": 3,
+    "macro": {
+     "loss": 2.3246295,
+     "aux": 0.5495707,
+     "brier": 0.9821316,
+     "accuracy": 0.3412699,
+     "calibration": 0.4910956
+    },
+    "micro": {
+     "loss": 1.8643966,
+     "aux": 0.4333966,
+     "brier": 0.867754,
+     "accuracy": 0.3611111,
+     "calibration": 0.2510607
+    }
+   }
+  }
+ }
+}

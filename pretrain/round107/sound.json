@@ -1,0 +1,108 @@
+{
+  "session": "383757b09240329d8c8a6e36805431cf8f3880887eb926a170ab31d826e22cb0",
+  "checkpoint": "c178a56ad4efaa1d3fe5a578dbb7ba415283431dcb011e2b13f64cfa1f69f170",
+  "sr": 44100,
+  "windows": [
+    {
+      "label": "control",
+      "check": {
+        "first": null,
+        "rms": 5.880776556639681e-7,
+        "relative": 0.000005660724847286865
+      }
+    },
+    {
+      "label": "step",
+      "begin": 0.9638383333333334,
+      "end": 4.621037040625,
+      "moved": {
+        "first": 1.3913151927437641,
+        "rms": 0.05270433229769942,
+        "relative": 0.5827163265006903
+      },
+      "before": {
+        "first": null,
+        "rms": 5.067949857659707e-7,
+        "relative": 0.0000051261890843666475
+      },
+      "struck": {
+        "first": 1.4461678004535148,
+        "rms": 0.05696621280787721,
+        "relative": 0.6739068261280647
+      },
+      "fixed": []
+    },
+    {
+      "label": "folia",
+      "begin": 0.99157536875,
+      "end": 5.341040778125,
+      "moved": {
+        "first": 1.446077097505669,
+        "rms": 0.06564651911274165,
+        "relative": 0.6831061589669257
+      },
+      "before": {
+        "first": null,
+        "rms": 5.746514991562618e-7,
+        "relative": 0.000006023470821979454
+      },
+      "struck": {
+        "first": 1.446077097505669,
+        "rms": 0.06659656106136974,
+        "relative": 0.6905805447083636
+      },
+      "fixed": [
+        {
+          "first": 1.44,
+          "rms": 0.022206146723305824,
+          "relative": 0.21791435152007768
+        }
+      ]
+    },
+    {
+      "label": "chaconne",
+      "begin": 1.72293845625,
+      "end": 5.298615692708333,
+      "moved": {
+        "first": 1.4461451247165533,
+        "rms": 0.04710716753059408,
+        "relative": 0.49666731352181054
+      },
+      "before": {
+        "first": null,
+        "rms": 6.467489241928042e-7,
+        "relative": 0.0000066446976614352834
+      },
+      "struck": {
+        "first": 1.4461451247165533,
+        "rms": 0.05117875722009438,
+        "relative": 0.5496293083336606
+      },
+      "fixed": [
+        {
+          "first": 1.44,
+          "rms": 0.033119009844787904,
+          "relative": 0.31556815065460864
+        }
+      ]
+    }
+  ],
+  "files": {
+    "continuonet-r107-step": {
+      "duration": 7.834,
+      "sha256": "e512ca4a00916cbe39861898178ef1a641178a5f862b98b0894a67ecec23aba8"
+    },
+    "continuonet-r107-folia": {
+      "duration": 9.219,
+      "sha256": "a97d10a8efd549bf4f26aa2867a78280d29dabe314cda34206e0bf3a8c5d56bf"
+    },
+    "continuonet-r107-folia-whole": {
+      "duration": 38.513,
+      "sha256": "84dff3b964043436aab2add7c3eb4420f6f3f126fc92cd71ec5414dd356207ba"
+    },
+    "continuonet-r107-chaconne": {
+      "duration": 7.671,
+      "sha256": "11228baf2d0de0d756bc89311e518e1da7dee7c7a266ccbe751dfa6ede79a6bb"
+    }
+  }
+}

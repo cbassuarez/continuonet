@@ -1,0 +1,3215 @@
+{
+ "input": "ec78b48851ab9e59226b74d55a5d21754040cfea2fb43fcddcca0a4394952529",
+ "choice": "20aa2b2ef3215b271c0acc144c3a150aeabbdfed4d08a6201f31e6605280dfd0",
+ "pack": "b087913c4db309a1c63a9b8fbca790d701b1dff3cf45869c5c73df1cd57a4ef9",
+ "protocol": "c5df582eb182387dd95fefb8936176214e6511ef68103666769307ab5e64f175",
+ "code": "bdbf345f234bab04157480e121334453c8d4c68fda7195c6d21770a60916e9bc",
+ "grouping": {
+  "35": {
+   "all": {
+    "n": 2880,
+    "sets": 144,
+    "observed": {
+     "unequalThree": 216,
+     "many": 544,
+     "single": 549,
+     "lateEntry": 401,
+     "carried": 576,
+     "earlyPair": 213,
+     "evenPair": 87,
+     "four": 215,
+     "latePair": 56,
+     "thirds": 23
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.9345618,
+      "aux": 0.8255288,
+      "brier": 1.0007138,
+      "accuracy": 0.0290381,
+      "calibration": 0.2406399
+     },
+     "meter": {
+      "loss": 2.9959315,
+      "aux": 0.8491484,
+      "brier": 1.0585444,
+      "accuracy": 0.0456758,
+      "calibration": 0.3272744
+     },
+     "bass": {
+      "loss": 3.0855195,
+      "aux": 0.8434166,
+      "brier": 1.0940859,
+      "accuracy": 0.0409787,
+      "calibration": 0.3649048
+     },
+     "last": {
+      "loss": 2.7925106,
+      "aux": 0.7041239,
+      "brier": 0.9670422,
+      "accuracy": 0.1967368,
+      "calibration": 0.2826868
+     },
+     "history": {
+      "loss": 2.7765582,
+      "aux": 0.6977996,
+      "brier": 0.9649226,
+      "accuracy": 0.2125611,
+      "calibration": 0.2868705
+     },
+     "long": {
+      "loss": 2.5063609,
+      "aux": 0.6823998,
+      "brier": 0.9251328,
+      "accuracy": 0.2434253,
+      "calibration": 0.2855158
+     },
+     "byte": {
+      "loss": 2.5069462,
+      "aux": 0.6823222,
+      "brier": 0.9252656,
+      "accuracy": 0.2414304,
+      "calibration": 0.2847241
+     },
+     "shuffle": {
+      "loss": 2.674842,
+      "aux": 0.6923279,
+      "brier": 0.962001,
+      "accuracy": 0.2127347,
+      "calibration": 0.3076927
+     },
+     "displace": {
+      "loss": 2.4915667,
+      "aux": 0.6836992,
+      "brier": 0.9214628,
+      "accuracy": 0.2345936,
+      "calibration": 0.28407
+     },
+     "reset": {
+      "loss": 2.5388768,
+      "aux": 0.6795648,
+      "brier": 0.9274733,
+      "accuracy": 0.2107784,
+      "calibration": 0.2570184
+     }
+    },
+    "disagreements": 12
+   },
+   "steady": {
+    "n": 1056,
+    "sets": 128,
+    "observed": {
+     "carried": 456,
+     "lateEntry": 278,
+     "many": 122,
+     "single": 62,
+     "unequalThree": 28,
+     "latePair": 9,
+     "earlyPair": 10,
+     "four": 62,
+     "evenPair": 22,
+     "thirds": 7
+    },
+    "scores": {
+     "constant": {
+      "loss": 3.0319674,
+      "aux": 0.9008147,
+      "brier": 1.0489242,
+      "accuracy": 0.0149582,
+      "calibration": 0.2557674
+     },
+     "meter": {
+      "loss": 3.0482308,
+      "aux": 0.9642968,
+      "brier": 1.0901566,
+      "accuracy": 0.0213993,
+      "calibration": 0.3568867
+     },
+     "bass": {
+      "loss": 2.6391457,
+      "aux": 0.8900147,
+      "brier": 1.0765114,
+      "accuracy": 0.0233525,
+      "calibration": 0.4053833
+     },
+     "last": {
+      "loss": 2.2637345,
+      "aux": 0.8078964,
+      "brier": 0.8491367,
+      "accuracy": 0.335971,
+      "calibration": 0.3541442
+     },
+     "history": {
+      "loss": 2.2407258,
+      "aux": 0.8204319,
+      "brier": 0.8392574,
+      "accuracy": 0.3565571,
+      "calibration": 0.3484969
+     },
+     "long": {
+      "loss": 2.0426164,
+      "aux": 0.7867678,
+      "brier": 0.7959487,
+      "accuracy": 0.3701932,
+      "calibration": 0.345742
+     },
+     "byte": {
+      "loss": 2.0433323,
+      "aux": 0.7861747,
+      "brier": 0.7959848,
+      "accuracy": 0.3701932,
+      "calibration": 0.346691
+     },
+     "shuffle": {
+      "loss": 2.4472226,
+      "aux": 0.8409236,
+      "brier": 0.8594025,
+      "accuracy": 0.3395548,
+      "calibration": 0.3480947
+     },
+     "displace": {
+      "loss": 1.9038762,
+      "aux": 0.7977361,
+      "brier": 0.7404705,
+      "accuracy": 0.4397341,
+      "calibration": 0.343475
+     },
+     "reset": {
+      "loss": 2.115644,
+      "aux": 0.7991489,
+      "brier": 0.8312257,
+      "accuracy": 0.3119553,
+      "calibration": 0.3438704
+     }
+    },
+    "disagreements": 4
+   },
+   "division": {
+    "n": 812,
+    "sets": 126,
+    "observed": {
+     "many": 322,
+     "lateEntry": 216,
+     "four": 97,
+     "unequalThree": 54,
+     "earlyPair": 18,
+     "carried": 19,
+     "latePair": 10,
+     "thirds": 10,
+     "single": 55,
+     "evenPair": 11
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.6295069,
+      "aux": 0.9404065,
+      "brier": 0.9921242,
+      "accuracy": 0.0101285,
+      "calibration": 0.2601396
+     },
+     "meter": {
+      "loss": 2.5914792,
+      "aux": 0.9719716,
+      "brier": 1.0192999,
+      "accuracy": 0.0592246,
+      "calibration": 0.3339744
+     },
+     "bass": {
+      "loss": 3.0422576,
+      "aux": 0.9695984,
+      "brier": 1.1089863,
+      "accuracy": 0.0421674,
+      "calibration": 0.3842999
+     },
+     "last": {
+      "loss": 2.9217755,
+      "aux": 0.7868136,
+      "brier": 1.030109,
+      "accuracy": 0.1654594,
+      "calibration": 0.3787006
+     },
+     "history": {
+      "loss": 2.8306479,
+      "aux": 0.7707759,
+      "brier": 1.0029617,
+      "accuracy": 0.1842392,
+      "calibration": 0.3721935
+     },
+     "long": {
+      "loss": 2.7007581,
+      "aux": 0.7727883,
+      "brier": 0.9918253,
+      "accuracy": 0.1999177,
+      "calibration": 0.3796566
+     },
+     "byte": {
+      "loss": 2.7015781,
+      "aux": 0.773148,
+      "brier": 0.991781,
+      "accuracy": 0.1917098,
+      "calibration": 0.3800081
+     },
+     "shuffle": {
+      "loss": 2.9254524,
+      "aux": 0.7830678,
+      "brier": 1.0619213,
+      "accuracy": 0.1437312,
+      "calibration": 0.3927594
+     },
+     "displace": {
+      "loss": 2.6603142,
+      "aux": 0.7675969,
+      "brier": 0.9899706,
+      "accuracy": 0.1976947,
+      "calibration": 0.38451
+     },
+     "reset": {
+      "loss": 2.7435795,
+      "aux": 0.7666249,
+      "brier": 1.0002989,
+      "accuracy": 0.177987,
+      "calibration": 0.3544746
+     }
+    },
+    "disagreements": 5
+   },
+   "base": {
+    "n": 1679,
+    "sets": 144,
+    "observed": {
+     "unequalThree": 94,
+     "single": 454,
+     "carried": 528,
+     "earlyPair": 182,
+     "evenPair": 69,
+     "four": 74,
+     "latePair": 43,
+     "lateEntry": 125,
+     "many": 100,
+     "thirds": 10
+    },
+    "scores": {
+     "constant": {
+      "loss": 3.0988316,
+      "aux": 0.77094,
+      "brier": 1.0038209,
+      "accuracy": 0.0409526,
+      "calibration": 0.229767
+     },
+     "meter": {
+      "loss": 3.2220051,
+      "aux": 0.7996621,
+      "brier": 1.0797856,
+      "accuracy": 0.0406596,
+      "calibration": 0.3332924
+     },
+     "bass": {
+      "loss": 3.1329553,
+      "aux": 0.791372,
+      "brier": 1.089623,
+      "accuracy": 0.0413068,
+      "calibration": 0.3730646
+     },
+     "last": {
+      "loss": 2.7705725,
+      "aux": 0.6866403,
+      "brier": 0.9357547,
+      "accuracy": 0.2205798,
+      "calibration": 0.3053212
+     },
+     "history": {
+      "loss": 2.8342151,
+      "aux": 0.7005037,
+      "brier": 0.9556533,
+      "accuracy": 0.2301974,
+      "calibration": 0.3161673
+     },
+     "long": {
+      "loss": 2.4584346,
+      "aux": 0.6786928,
+      "brier": 0.9006298,
+      "accuracy": 0.2692323,
+      "calibration": 0.3239842
+     },
+     "byte": {
+      "loss": 2.4592151,
+      "aux": 0.6783655,
+      "brier": 0.9009686,
+      "accuracy": 0.2683023,
+      "calibration": 0.3239611
+     },
+     "shuffle": {
+      "loss": 2.6545384,
+      "aux": 0.6957225,
+      "brier": 0.9435974,
+      "accuracy": 0.223522,
+      "calibration": 0.332827
+     },
+     "displace": {
+      "loss": 2.4429371,
+      "aux": 0.6842803,
+      "brier": 0.8950365,
+      "accuracy": 0.2564721,
+      "calibration": 0.3079656
+     },
+     "reset": {
+      "loss": 2.4568112,
+      "aux": 0.6653862,
+      "brier": 0.8873937,
+      "accuracy": 0.2394713,
+      "calibration": 0.279244
+     }
+    },
+    "disagreements": 6
+   },
+   "divisionFirst": {
+    "n": 533,
+    "sets": 126,
+    "observed": {
+     "many": 258,
+     "lateEntry": 58,
+     "four": 62,
+     "unequalThree": 41,
+     "earlyPair": 17,
+     "carried": 18,
+     "thirds": 5,
+     "single": 54,
+     "evenPair": 11,
+     "latePair": 9
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.7108262,
+      "aux": 0.8838927,
+      "brier": 0.9911064,
+      "accuracy": 0.0184051,
+      "calibration": 0.2578213
+     },
+     "meter": {
+      "loss": 2.6989754,
+      "aux": 0.9151135,
+      "brier": 1.0260507,
+      "accuracy": 0.0726883,
+      "calibration": 0.3432109
+     },
+     "bass": {
+      "loss": 2.8814568,
+      "aux": 0.9396501,
+      "brier": 1.0832088,
+      "accuracy": 0.0419123,
+      "calibration": 0.3764931
+     },
+     "last": {
+      "loss": 2.6587564,
+      "aux": 0.7603455,
+      "brier": 0.9760816,
+      "accuracy": 0.1731799,
+      "calibration": 0.353379
+     },
+     "history": {
+      "loss": 2.5840481,
+      "aux": 0.7433006,
+      "brier": 0.9571435,
+      "accuracy": 0.1971057,
+      "calibration": 0.3620044
+     },
+     "long": {
+      "loss": 2.4375261,
+      "aux": 0.7351121,
+      "brier": 0.9254046,
+      "accuracy": 0.2271167,
+      "calibration": 0.3581736
+     },
+     "byte": {
+      "loss": 2.4373355,
+      "aux": 0.73541,
+      "brier": 0.9251195,
+      "accuracy": 0.2192904,
+      "calibration": 0.3608627
+     },
+     "shuffle": {
+      "loss": 2.6403657,
+      "aux": 0.75181,
+      "brier": 0.977909,
+      "accuracy": 0.1814411,
+      "calibration": 0.372094
+     },
+     "displace": {
+      "loss": 2.4181181,
+      "aux": 0.7299237,
+      "brier": 0.9259828,
+      "accuracy": 0.2242699,
+      "calibration": 0.3664564
+     },
+     "reset": {
+      "loss": 2.5387964,
+      "aux": 0.7375727,
+      "brier": 0.9504162,
+      "accuracy": 0.1934744,
+      "calibration": 0.3497561
+     }
+    },
+    "disagreements": 4
+   },
+   "change": {
+    "n": 1824,
+    "sets": 144,
+    "observed": {
+     "unequalThree": 188,
+     "many": 422,
+     "single": 487,
+     "lateEntry": 123,
+     "carried": 120,
+     "earlyPair": 203,
+     "evenPair": 65,
+     "four": 153,
+     "latePair": 47,
+     "thirds": 16
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.9620197,
+      "aux": 0.8074253,
+      "brier": 0.9852606,
+      "accuracy": 0.0347307,
+      "calibration": 0.2345202
+     },
+     "meter": {
+      "loss": 3.0300533,
+      "aux": 0.8319797,
+      "brier": 1.0461708,
+      "accuracy": 0.0555073,
+      "calibration": 0.3151426
+     },
+     "bass": {
+      "loss": 3.2584767,
+      "aux": 0.8537577,
+      "brier": 1.1032249,
+      "accuracy": 0.0470566,
+      "calibration": 0.3487956
+     },
+     "last": {
+      "loss": 3.0274272,
+      "aux": 0.6981368,
+      "brier": 1.0252602,
+      "accuracy": 0.1202399,
+      "calibration": 0.3038263
+     },
+     "history": {
+      "loss": 3.0430998,
+      "aux": 0.6974083,
+      "brier": 1.0316709,
+      "accuracy": 0.1373031,
+      "calibration": 0.3346749
+     },
+     "long": {
+      "loss": 2.7225601,
+      "aux": 0.6847635,
+      "brier": 0.984883,
+      "accuracy": 0.176984,
+      "calibration": 0.3221636
+     },
+     "byte": {
+      "loss": 2.7225585,
+      "aux": 0.6848755,
+      "brier": 0.9849868,
+      "accuracy": 0.175682,
+      "calibration": 0.3220615
+     },
+     "shuffle": {
+      "loss": 2.7603001,
+      "aux": 0.6798546,
+      "brier": 0.9887403,
+      "accuracy": 0.1726494,
+      "calibration": 0.3288307
+     },
+     "displace": {
+      "loss": 2.7249681,
+      "aux": 0.685874,
+      "brier": 0.9905758,
+      "accuracy": 0.160125,
+      "calibration": 0.3270443
+     },
+     "reset": {
+      "loss": 2.7555465,
+      "aux": 0.6760522,
+      "brier": 0.9847386,
+      "accuracy": 0.1369684,
+      "calibration": 0.2872679
+     }
+    },
+    "disagreements": 8
+   },
+   "12/8": {
+    "n": 640,
+    "sets": 24,
+    "observed": {
+     "many": 138,
+     "lateEntry": 104,
+     "single": 91,
+     "carried": 160,
+     "unequalThree": 34,
+     "thirds": 12,
+     "four": 29,
+     "earlyPair": 54,
+     "latePair": 15,
+     "evenPair": 3
+    },
+    "scores": {
+     "constant": {
+      "loss": 3.1313212,
+      "aux": 0.780967,
+      "brier": 1.0343647,
+      "accuracy": 0.0037616,
+      "calibration": 0.2654893
+     },
+     "meter": {
+      "loss": 2.8167035,
+      "aux": 0.7491548,
+      "brier": 0.9755803,
+      "accuracy": 0.0212963,
+      "calibration": 0.2344158
+     },
+     "bass": {
+      "loss": 2.9527532,
+      "aux": 0.7278784,
+      "brier": 1.0635685,
+      "accuracy": 0.0224537,
+      "calibration": 0.381347
+     },
+     "last": {
+      "loss": 2.6926512,
+      "aux": 0.6434503,
+      "brier": 0.9100902,
+      "accuracy": 0.2853588,
+      "calibration": 0.2807302
+     },
+     "history": {
+      "loss": 2.5763146,
+      "aux": 0.5923156,
+      "brier": 0.8646301,
+      "accuracy": 0.3203125,
+      "calibration": 0.2356446
+     },
+     "long": {
+      "loss": 2.4397631,
+      "aux": 0.5974293,
+      "brier": 0.860433,
+      "accuracy": 0.3139757,
+      "calibration": 0.2664939
+     },
+     "byte": {
+      "loss": 2.4411629,
+      "aux": 0.5974311,
+      "brier": 0.8609715,
+      "accuracy": 0.316059,
+      "calibration": 0.2650486
+     },
+     "shuffle": {
+      "loss": 2.8690222,
+      "aux": 0.653916,
+      "brier": 1.0081954,
+      "accuracy": 0.2167245,
+      "calibration": 0.3542958
+     },
+     "displace": {
+      "loss": 2.5628482,
+      "aux": 0.6165769,
+      "brier": 0.9148621,
+      "accuracy": 0.2799479,
+      "calibration": 0.2970466
+     },
+     "reset": {
+      "loss": 2.3923729,
+      "aux": 0.6033236,
+      "brier": 0.8467346,
+      "accuracy": 0.3173322,
+      "calibration": 0.2138747
+     }
+    },
+    "disagreements": 2
+   },
+   "2/4": {
+    "n": 320,
+    "sets": 24,
+    "observed": {
+     "unequalThree": 37,
+     "many": 81,
+     "single": 70,
+     "lateEntry": 21,
+     "carried": 40,
+     "earlyPair": 31,
+     "evenPair": 10,
+     "four": 26,
+     "latePair": 4
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.9602127,
+      "aux": 0.8508625,
+      "brier": 0.9955766,
+      "accuracy": 0.0318866,
+      "calibration": 0.2373643
+     },
+     "meter": {
+      "loss": 3.2341089,
+      "aux": 0.8128915,
+      "brier": 1.086007,
+      "accuracy": 0.0748264,
+      "calibration": 0.3293955
+     },
+     "bass": {
+      "loss": 3.3561904,
+      "aux": 0.8237529,
+      "brier": 1.0826205,
+      "accuracy": 0.0582176,
+      "calibration": 0.258983
+     },
+     "last": {
+      "loss": 2.9738024,
+      "aux": 0.7365892,
+      "brier": 1.0191639,
+      "accuracy": 0.1039931,
+      "calibration": 0.2814868
+     },
+     "history": {
+      "loss": 3.0741143,
+      "aux": 0.7851802,
+      "brier": 1.0524914,
+      "accuracy": 0.1278356,
+      "calibration": 0.3462142
+     },
+     "long": {
+      "loss": 2.6771837,
+      "aux": 0.775583,
+      "brier": 0.9939008,
+      "accuracy": 0.1512731,
+      "calibration": 0.3108171
+     },
+     "byte": {
+      "loss": 2.6767744,
+      "aux": 0.7755615,
+      "brier": 0.9936957,
+      "accuracy": 0.1418982,
+      "calibration": 0.3088249
+     },
+     "shuffle": {
+      "loss": 2.6440039,
+      "aux": 0.7357405,
+      "brier": 0.9580648,
+      "accuracy": 0.1581597,
+      "calibration": 0.3008687
+     },
+     "displace": {
+      "loss": 2.6111686,
+      "aux": 0.7753655,
+      "brier": 0.9768988,
+      "accuracy": 0.136169,
+      "calibration": 0.2894363
+     },
+     "reset": {
+      "loss": 2.766252,
+      "aux": 0.7450122,
+      "brier": 1.007945,
+      "accuracy": 0.1462384,
+      "calibration": 0.3090085
+     }
+    },
+    "disagreements": 2
+   },
+   "3/2": {
+    "n": 480,
+    "sets": 24,
+    "observed": {
+     "many": 90,
+     "unequalThree": 33,
+     "latePair": 10,
+     "lateEntry": 75,
+     "single": 104,
+     "carried": 98,
+     "four": 31,
+     "earlyPair": 25,
+     "evenPair": 14
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.8369043,
+      "aux": 0.8112433,
+      "brier": 1.0005953,
+      "accuracy": 0.0243055,
+      "calibration": 0.2449453
+     },
+     "meter": {
+      "loss": 2.8507149,
+      "aux": 0.9689591,
+      "brier": 1.0042199,
+      "accuracy": 0.0243055,
+      "calibration": 0.2853276
+     },
+     "bass": {
+      "loss": 2.8248559,
+      "aux": 0.9619142,
+      "brier": 1.0384718,
+      "accuracy": 0.0243055,
+      "calibration": 0.3535115
+     },
+     "last": {
+      "loss": 2.6358148,
+      "aux": 0.7396914,
+      "brier": 0.9508163,
+      "accuracy": 0.1762731,
+      "calibration": 0.2918639
+     },
+     "history": {
+      "loss": 2.5861439,
+      "aux": 0.7117477,
+      "brier": 0.9501438,
+      "accuracy": 0.2016589,
+      "calibration": 0.2749145
+     },
+     "long": {
+      "loss": 2.3504801,
+      "aux": 0.688595,
+      "brier": 0.9201821,
+      "accuracy": 0.2186343,
+      "calibration": 0.2721634
+     },
+     "byte": {
+      "loss": 2.3506281,
+      "aux": 0.6884923,
+      "brier": 0.9201771,
+      "accuracy": 0.2201775,
+      "calibration": 0.2720708
+     },
+     "shuffle": {
+      "loss": 2.5972427,
+      "aux": 0.7175168,
+      "brier": 0.927805,
+      "accuracy": 0.2404707,
+      "calibration": 0.2608076
+     },
+     "displace": {
+      "loss": 2.2818143,
+      "aux": 0.6803293,
+      "brier": 0.8866997,
+      "accuracy": 0.2424768,
+      "calibration": 0.2690032
+     },
+     "reset": {
+      "loss": 2.4377909,
+      "aux": 0.6908004,
+      "brier": 0.9268516,
+      "accuracy": 0.1716049,
+      "calibration": 0.2544321
+     }
+    },
+    "disagreements": 3
+   },
+   "3/4": {
+    "n": 480,
+    "sets": 24,
+    "observed": {
+     "earlyPair": 44,
+     "lateEntry": 84,
+     "single": 86,
+     "carried": 88,
+     "latePair": 8,
+     "unequalThree": 38,
+     "many": 65,
+     "four": 40,
+     "thirds": 6,
+     "evenPair": 21
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.9672941,
+      "aux": 0.8169286,
+      "brier": 0.9946521,
+      "accuracy": 0.044483,
+      "calibration": 0.2247679
+     },
+     "meter": {
+      "loss": 2.9609227,
+      "aux": 0.9430728,
+      "brier": 1.0330487,
+      "accuracy": 0.044483,
+      "calibration": 0.2779248
+     },
+     "bass": {
+      "loss": 3.0654446,
+      "aux": 0.9426507,
+      "brier": 1.0364407,
+      "accuracy": 0.0493441,
+      "calibration": 0.3097992
+     },
+     "last": {
+      "loss": 3.0335178,
+      "aux": 0.715601,
+      "brier": 0.9998039,
+      "accuracy": 0.1684413,
+      "calibration": 0.2771077
+     },
+     "history": {
+      "loss": 3.0099064,
+      "aux": 0.689239,
+      "brier": 1.0061188,
+      "accuracy": 0.163696,
+      "calibration": 0.2819706
+     },
+     "long": {
+      "loss": 2.7152294,
+      "aux": 0.6645774,
+      "brier": 0.9590751,
+      "accuracy": 0.2047068,
+      "calibration": 0.2776177
+     },
+     "byte": {
+      "loss": 2.7158792,
+      "aux": 0.6644353,
+      "brier": 0.9591129,
+      "accuracy": 0.2047068,
+      "calibration": 0.2732756
+     },
+     "shuffle": {
+      "loss": 2.7779341,
+      "aux": 0.6726026,
+      "brier": 0.9705569,
+      "accuracy": 0.2104167,
+      "calibration": 0.3010803
+     },
+     "displace": {
+      "loss": 2.6515761,
+      "aux": 0.6577981,
+      "brier": 0.9379207,
+      "accuracy": 0.1991127,
+      "calibration": 0.2749327
+     },
+     "reset": {
+      "loss": 2.761214,
+      "aux": 0.6677364,
+      "brier": 0.9672191,
+      "accuracy": 0.1692515,
+      "calibration": 0.2541511
+     }
+    },
+    "disagreements": 0
+   },
+   "4/4": {
+    "n": 640,
+    "sets": 24,
+    "observed": {
+     "many": 59,
+     "unequalThree": 52,
+     "single": 125,
+     "carried": 159,
+     "four": 65,
+     "lateEntry": 94,
+     "evenPair": 34,
+     "latePair": 11,
+     "earlyPair": 39,
+     "thirds": 2
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.8354757,
+      "aux": 0.7828765,
+      "brier": 0.9815894,
+      "accuracy": 0.0531829,
+      "calibration": 0.2186304
+     },
+     "meter": {
+      "loss": 2.7927647,
+      "aux": 0.746049,
+      "brier": 1.0017935,
+      "accuracy": 0.0935185,
+      "calibration": 0.2751854
+     },
+     "bass": {
+      "loss": 2.7443997,
+      "aux": 0.7273429,
+      "brier": 0.9885631,
+      "accuracy": 0.0759259,
+      "calibration": 0.2458668
+     },
+     "last": {
+      "loss": 2.5837562,
+      "aux": 0.628613,
+      "brier": 0.9238237,
+      "accuracy": 0.2515046,
+      "calibration": 0.2796045
+     },
+     "history": {
+      "loss": 2.5358428,
+      "aux": 0.5818259,
+      "brier": 0.9051127,
+      "accuracy": 0.2600116,
+      "calibration": 0.2662896
+     },
+     "long": {
+      "loss": 2.2937262,
+      "aux": 0.5723402,
+      "brier": 0.8711234,
+      "accuracy": 0.311603,
+      "calibration": 0.2595157
+     },
+     "byte": {
+      "loss": 2.2937924,
+      "aux": 0.5723907,
+      "brier": 0.8712408,
+      "accuracy": 0.3129051,
+      "calibration": 0.2617647
+     },
+     "shuffle": {
+      "loss": 2.5485012,
+      "aux": 0.6057726,
+      "brier": 0.9434169,
+      "accuracy": 0.2484375,
+      "calibration": 0.2998775
+     },
+     "displace": {
+      "loss": 2.2946468,
+      "aux": 0.5832523,
+      "brier": 0.8747724,
+      "accuracy": 0.2976563,
+      "calibration": 0.2695129
+     },
+     "reset": {
+      "loss": 2.2967373,
+      "aux": 0.5723521,
+      "brier": 0.8665808,
+      "accuracy": 0.2722222,
+      "calibration": 0.2375848
+     }
+    },
+    "disagreements": 3
+   },
+   "6/8": {
+    "n": 320,
+    "sets": 24,
+    "observed": {
+     "single": 73,
+     "many": 111,
+     "earlyPair": 20,
+     "latePair": 8,
+     "lateEntry": 23,
+     "four": 24,
+     "unequalThree": 22,
+     "carried": 31,
+     "evenPair": 5,
+     "thirds": 3
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.8761628,
+      "aux": 0.9102946,
+      "brier": 0.997505,
+      "accuracy": 0.0166088,
+      "calibration": 0.2526421
+     },
+     "meter": {
+      "loss": 3.3203745,
+      "aux": 0.8747632,
+      "brier": 1.2506167,
+      "accuracy": 0.015625,
+      "calibration": 0.5613973
+     },
+     "bass": {
+      "loss": 3.5694733,
+      "aux": 0.8769605,
+      "brier": 1.354851,
+      "accuracy": 0.015625,
+      "calibration": 0.6399216
+     },
+     "last": {
+      "loss": 2.8355211,
+      "aux": 0.7607987,
+      "brier": 0.9985552,
+      "accuracy": 0.1948495,
+      "calibration": 0.285328
+     },
+     "history": {
+      "loss": 2.877027,
+      "aux": 0.826489,
+      "brier": 1.0110388,
+      "accuracy": 0.2018519,
+      "calibration": 0.3161897
+     },
+     "long": {
+      "loss": 2.5617831,
+      "aux": 0.7958739,
+      "brier": 0.9460823,
+      "accuracy": 0.2603588,
+      "calibration": 0.3264872
+     },
+     "byte": {
+      "loss": 2.5634399,
+      "aux": 0.7956225,
+      "brier": 0.9463953,
+      "accuracy": 0.2528356,
+      "calibration": 0.3273602
+     },
+     "shuffle": {
+      "loss": 2.6123478,
+      "aux": 0.768419,
+      "brier": 0.963967,
+      "accuracy": 0.2021991,
+      "calibration": 0.3292261
+     },
+     "displace": {
+      "loss": 2.5473466,
+      "aux": 0.7888728,
+      "brier": 0.9376231,
+      "accuracy": 0.2521991,
+      "calibration": 0.3044882
+     },
+     "reset": {
+      "loss": 2.5788939,
+      "aux": 0.7981639,
+      "brier": 0.9495085,
+      "accuracy": 0.1880208,
+      "calibration": 0.2730592
+     }
+    },
+    "disagreements": 2
+   }
+  },
+  "60": {
+   "all": {
+    "n": 2880,
+    "sets": 144,
+    "observed": {
+     "unequalThree": 212,
+     "many": 500,
+     "single": 610,
+     "lateEntry": 401,
+     "carried": 576,
+     "four": 221,
+     "evenPair": 103,
+     "earlyPair": 167,
+     "thirds": 27,
+     "latePair": 63
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.8369814,
+      "aux": 0.841848,
+      "brier": 0.9920167,
+      "accuracy": 0.0340101,
+      "calibration": 0.2363623
+     },
+     "meter": {
+      "loss": 2.9245578,
+      "aux": 0.8657062,
+      "brier": 1.052817,
+      "accuracy": 0.0456276,
+      "calibration": 0.3285644
+     },
+     "bass": {
+      "loss": 3.0121997,
+      "aux": 0.8607566,
+      "brier": 1.0883762,
+      "accuracy": 0.0455745,
+      "calibration": 0.3621957
+     },
+     "last": {
+      "loss": 2.6604851,
+      "aux": 0.7140632,
+      "brier": 0.9430608,
+      "accuracy": 0.2202787,
+      "calibration": 0.2747065
+     },
+     "history": {
+      "loss": 2.6632848,
+      "aux": 0.7106344,
+      "brier": 0.9479198,
+      "accuracy": 0.2298708,
+      "calibration": 0.2897836
+     },
+     "long": {
+      "loss": 2.4119062,
+      "aux": 0.6945836,
+      "brier": 0.9058423,
+      "accuracy": 0.2598685,
+      "calibration": 0.2705354
+     },
+     "byte": {
+      "loss": 2.4126883,
+      "aux": 0.6945193,
+      "brier": 0.9060198,
+      "accuracy": 0.2591178,
+      "calibration": 0.2703158
+     },
+     "shuffle": {
+      "loss": 2.5817675,
+      "aux": 0.7084226,
+      "brier": 0.9436597,
+      "accuracy": 0.2357864,
+      "calibration": 0.3051848
+     },
+     "displace": {
+      "loss": 2.3913699,
+      "aux": 0.6975634,
+      "brier": 0.8985763,
+      "accuracy": 0.2586179,
+      "calibration": 0.2746842
+     },
+     "reset": {
+      "loss": 2.4349708,
+      "aux": 0.6923279,
+      "brier": 0.9079764,
+      "accuracy": 0.2233764,
+      "calibration": 0.2546692
+     }
+    },
+    "disagreements": 13
+   },
+   "steady": {
+    "n": 1056,
+    "sets": 128,
+    "observed": {
+     "carried": 456,
+     "lateEntry": 278,
+     "many": 115,
+     "single": 62,
+     "unequalThree": 33,
+     "latePair": 9,
+     "earlyPair": 10,
+     "four": 64,
+     "evenPair": 22,
+     "thirds": 7
+    },
+    "scores": {
+     "constant": {
+      "loss": 3.0301284,
+      "aux": 0.9056488,
+      "brier": 1.0484572,
+      "accuracy": 0.0149582,
+      "calibration": 0.2557674
+     },
+     "meter": {
+      "loss": 3.0471209,
+      "aux": 0.9695764,
+      "brier": 1.0893532,
+      "accuracy": 0.0225207,
+      "calibration": 0.3565964
+     },
+     "bass": {
+      "loss": 2.6369065,
+      "aux": 0.8953922,
+      "brier": 1.0756486,
+      "accuracy": 0.0244739,
+      "calibration": 0.4050728
+     },
+     "last": {
+      "loss": 2.1881002,
+      "aux": 0.8151599,
+      "brier": 0.8146959,
+      "accuracy": 0.3850139,
+      "calibration": 0.353282
+     },
+     "history": {
+      "loss": 2.1820511,
+      "aux": 0.8280469,
+      "brier": 0.8187794,
+      "accuracy": 0.3724684,
+      "calibration": 0.3502602
+     },
+     "long": {
+      "loss": 2.0110526,
+      "aux": 0.7958267,
+      "brier": 0.7793458,
+      "accuracy": 0.3867795,
+      "calibration": 0.3450705
+     },
+     "byte": {
+      "loss": 2.0116648,
+      "aux": 0.7951641,
+      "brier": 0.7793217,
+      "accuracy": 0.3862912,
+      "calibration": 0.3454552
+     },
+     "shuffle": {
+      "loss": 2.4677606,
+      "aux": 0.8712844,
+      "brier": 0.8686746,
+      "accuracy": 0.3432684,
+      "calibration": 0.3635205
+     },
+     "displace": {
+      "loss": 1.8846376,
+      "aux": 0.8120976,
+      "brier": 0.7240229,
+      "accuracy": 0.4818498,
+      "calibration": 0.348808
+     },
+     "reset": {
+      "loss": 2.0590665,
+      "aux": 0.8027837,
+      "brier": 0.8112556,
+      "accuracy": 0.3171571,
+      "calibration": 0.3457641
+     }
+    },
+    "disagreements": 5
+   },
+   "division": {
+    "n": 812,
+    "sets": 126,
+    "observed": {
+     "many": 300,
+     "four": 103,
+     "lateEntry": 216,
+     "thirds": 13,
+     "unequalThree": 61,
+     "earlyPair": 15,
+     "carried": 19,
+     "evenPair": 15,
+     "latePair": 11,
+     "single": 59
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.5885037,
+      "aux": 0.9623482,
+      "brier": 0.9845152,
+      "accuracy": 0.0134826,
+      "calibration": 0.2567855
+     },
+     "meter": {
+      "loss": 2.5545827,
+      "aux": 0.9946684,
+      "brier": 1.0101484,
+      "accuracy": 0.0671044,
+      "calibration": 0.3384167
+     },
+     "bass": {
+      "loss": 3.0008076,
+      "aux": 0.9937518,
+      "brier": 1.1002785,
+      "accuracy": 0.0478049,
+      "calibration": 0.382315
+     },
+     "last": {
+      "loss": 2.8674086,
+      "aux": 0.7943485,
+      "brier": 1.0186886,
+      "accuracy": 0.1815369,
+      "calibration": 0.3828583
+     },
+     "history": {
+      "loss": 2.7757479,
+      "aux": 0.7767305,
+      "brier": 0.9886524,
+      "accuracy": 0.1903873,
+      "calibration": 0.3634232
+     },
+     "long": {
+      "loss": 2.6764771,
+      "aux": 0.7760087,
+      "brier": 0.9793232,
+      "accuracy": 0.2069057,
+      "calibration": 0.3798643
+     },
+     "byte": {
+      "loss": 2.6770859,
+      "aux": 0.7764295,
+      "brier": 0.9792767,
+      "accuracy": 0.2066853,
+      "calibration": 0.3791587
+     },
+     "shuffle": {
+      "loss": 2.956833,
+      "aux": 0.7973653,
+      "brier": 1.0636682,
+      "accuracy": 0.1459399,
+      "calibration": 0.4079939
+     },
+     "displace": {
+      "loss": 2.6422577,
+      "aux": 0.7705148,
+      "brier": 0.9780213,
+      "accuracy": 0.2058538,
+      "calibration": 0.3865501
+     },
+     "reset": {
+      "loss": 2.6864272,
+      "aux": 0.7752908,
+      "brier": 0.9852225,
+      "accuracy": 0.1883108,
+      "calibration": 0.3550869
+     }
+    },
+    "disagreements": 6
+   },
+   "base": {
+    "n": 1679,
+    "sets": 144,
+    "observed": {
+     "unequalThree": 74,
+     "single": 508,
+     "carried": 528,
+     "evenPair": 81,
+     "earlyPair": 140,
+     "latePair": 48,
+     "lateEntry": 125,
+     "four": 74,
+     "many": 90,
+     "thirds": 11
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.9437339,
+      "aux": 0.7799448,
+      "brier": 0.9914988,
+      "accuracy": 0.0486724,
+      "calibration": 0.2245679
+     },
+     "meter": {
+      "loss": 3.1040776,
+      "aux": 0.808664,
+      "brier": 1.0724704,
+      "accuracy": 0.0390814,
+      "calibration": 0.3355976
+     },
+     "bass": {
+      "loss": 3.0113549,
+      "aux": 0.8004049,
+      "brier": 1.0821298,
+      "accuracy": 0.0469295,
+      "calibration": 0.3700307
+     },
+     "last": {
+      "loss": 2.5685208,
+      "aux": 0.6994319,
+      "brier": 0.9019721,
+      "accuracy": 0.2509825,
+      "calibration": 0.2948771
+     },
+     "history": {
+      "loss": 2.6545267,
+      "aux": 0.718508,
+      "brier": 0.9313655,
+      "accuracy": 0.2532509,
+      "calibration": 0.3199689
+     },
+     "long": {
+      "loss": 2.2947883,
+      "aux": 0.6969413,
+      "brier": 0.869044,
+      "accuracy": 0.2894128,
+      "calibration": 0.3050989
+     },
+     "byte": {
+      "loss": 2.2958227,
+      "aux": 0.6966057,
+      "brier": 0.8694349,
+      "accuracy": 0.2884589,
+      "calibration": 0.3053704
+     },
+     "shuffle": {
+      "loss": 2.4793048,
+      "aux": 0.7153907,
+      "brier": 0.9115351,
+      "accuracy": 0.2531893,
+      "calibration": 0.3306333
+     },
+     "displace": {
+      "loss": 2.2714603,
+      "aux": 0.7050018,
+      "brier": 0.8587172,
+      "accuracy": 0.292903,
+      "calibration": 0.2975884
+     },
+     "reset": {
+      "loss": 2.3016101,
+      "aux": 0.681608,
+      "brier": 0.859562,
+      "accuracy": 0.2589368,
+      "calibration": 0.2773055
+     }
+    },
+    "disagreements": 6
+   },
+   "divisionFirst": {
+    "n": 533,
+    "sets": 126,
+    "observed": {
+     "many": 241,
+     "four": 65,
+     "lateEntry": 58,
+     "thirds": 8,
+     "unequalThree": 46,
+     "earlyPair": 14,
+     "carried": 18,
+     "evenPair": 15,
+     "single": 58,
+     "latePair": 10
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.6535493,
+      "aux": 0.9062277,
+      "brier": 0.9820273,
+      "accuracy": 0.0248299,
+      "calibration": 0.2563096
+     },
+     "meter": {
+      "loss": 2.653517,
+      "aux": 0.9383194,
+      "brier": 1.01768,
+      "accuracy": 0.0744079,
+      "calibration": 0.3440206
+     },
+     "bass": {
+      "loss": 2.8330058,
+      "aux": 0.9646808,
+      "brier": 1.0754868,
+      "accuracy": 0.0440728,
+      "calibration": 0.376321
+     },
+     "last": {
+      "loss": 2.5860228,
+      "aux": 0.7741742,
+      "brier": 0.9644979,
+      "accuracy": 0.1943376,
+      "calibration": 0.3610543
+     },
+     "history": {
+      "loss": 2.4995228,
+      "aux": 0.7484887,
+      "brier": 0.9418331,
+      "accuracy": 0.2041449,
+      "calibration": 0.3618715
+     },
+     "long": {
+      "loss": 2.3909412,
+      "aux": 0.7391128,
+      "brier": 0.9129032,
+      "accuracy": 0.238275,
+      "calibration": 0.3690846
+     },
+     "byte": {
+      "loss": 2.3908152,
+      "aux": 0.7394708,
+      "brier": 0.912692,
+      "accuracy": 0.238527,
+      "calibration": 0.3683334
+     },
+     "shuffle": {
+      "loss": 2.6495989,
+      "aux": 0.762901,
+      "brier": 0.9800328,
+      "accuracy": 0.1792775,
+      "calibration": 0.3912247
+     },
+     "displace": {
+      "loss": 2.3727644,
+      "aux": 0.7337825,
+      "brier": 0.9112607,
+      "accuracy": 0.237894,
+      "calibration": 0.3702661
+     },
+     "reset": {
+      "loss": 2.4681873,
+      "aux": 0.7483673,
+      "brier": 0.9356279,
+      "accuracy": 0.2070988,
+      "calibration": 0.3558362
+     }
+    },
+    "disagreements": 5
+   },
+   "change": {
+    "n": 1824,
+    "sets": 144,
+    "observed": {
+     "unequalThree": 179,
+     "many": 385,
+     "single": 548,
+     "lateEntry": 123,
+     "carried": 120,
+     "four": 157,
+     "evenPair": 81,
+     "earlyPair": 157,
+     "thirds": 20,
+     "latePair": 54
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.814295,
+      "aux": 0.8281718,
+      "brier": 0.9721017,
+      "accuracy": 0.0421461,
+      "calibration": 0.2294636
+     },
+     "meter": {
+      "loss": 2.9210706,
+      "aux": 0.8528257,
+      "brier": 1.0373651,
+      "accuracy": 0.0554875,
+      "calibration": 0.3178064
+     },
+     "bass": {
+      "loss": 3.1459241,
+      "aux": 0.8756145,
+      "brier": 1.0947451,
+      "accuracy": 0.0528379,
+      "calibration": 0.3447877
+     },
+     "last": {
+      "loss": 2.860633,
+      "aux": 0.7108367,
+      "brier": 1.0034067,
+      "accuracy": 0.1380662,
+      "calibration": 0.2978555
+     },
+     "history": {
+      "loss": 2.8911069,
+      "aux": 0.7117844,
+      "brier": 1.0136311,
+      "accuracy": 0.1564372,
+      "calibration": 0.3283409
+     },
+     "long": {
+      "loss": 2.5898189,
+      "aux": 0.6989029,
+      "brier": 0.9618636,
+      "accuracy": 0.1991762,
+      "calibration": 0.3060362
+     },
+     "byte": {
+      "loss": 2.590221,
+      "aux": 0.6990703,
+      "brier": 0.9620631,
+      "accuracy": 0.1990797,
+      "calibration": 0.3048429
+     },
+     "shuffle": {
+      "loss": 2.6149634,
+      "aux": 0.6925054,
+      "brier": 0.9612025,
+      "accuracy": 0.2030938,
+      "calibration": 0.3191652
+     },
+     "displace": {
+      "loss": 2.5834086,
+      "aux": 0.7007529,
+      "brier": 0.9633099,
+      "accuracy": 0.1869809,
+      "calibration": 0.3172895
+     },
+     "reset": {
+      "loss": 2.6220236,
+      "aux": 0.6933413,
+      "brier": 0.9636215,
+      "accuracy": 0.1504913,
+      "calibration": 0.280332
+     }
+    },
+    "disagreements": 8
+   },
+   "12/8": {
+    "n": 640,
+    "sets": 24,
+    "observed": {
+     "many": 134,
+     "lateEntry": 104,
+     "single": 94,
+     "carried": 160,
+     "unequalThree": 33,
+     "thirds": 12,
+     "four": 29,
+     "earlyPair": 53,
+     "latePair": 18,
+     "evenPair": 3
+    },
+    "scores": {
+     "constant": {
+      "loss": 3.1168277,
+      "aux": 0.7938398,
+      "brier": 1.0329013,
+      "accuracy": 0.0037616,
+      "calibration": 0.2654893
+     },
+     "meter": {
+      "loss": 2.808766,
+      "aux": 0.7608723,
+      "brier": 0.9751954,
+      "accuracy": 0.0212963,
+      "calibration": 0.2344158
+     },
+     "bass": {
+      "loss": 2.9471675,
+      "aux": 0.7402603,
+      "brier": 1.063568,
+      "accuracy": 0.0224537,
+      "calibration": 0.381347
+     },
+     "last": {
+      "loss": 2.6435979,
+      "aux": 0.6565313,
+      "brier": 0.8936193,
+      "accuracy": 0.3021412,
+      "calibration": 0.2721733
+     },
+     "history": {
+      "loss": 2.5229704,
+      "aux": 0.6024705,
+      "brier": 0.8492439,
+      "accuracy": 0.3348958,
+      "calibration": 0.2355067
+     },
+     "long": {
+      "loss": 2.3861322,
+      "aux": 0.6081127,
+      "brier": 0.847061,
+      "accuracy": 0.3275174,
+      "calibration": 0.2583981
+     },
+     "byte": {
+      "loss": 2.3876837,
+      "aux": 0.6081288,
+      "brier": 0.8476007,
+      "accuracy": 0.3275174,
+      "calibration": 0.259499
+     },
+     "shuffle": {
+      "loss": 2.8364533,
+      "aux": 0.6692462,
+      "brier": 0.9959785,
+      "accuracy": 0.2220486,
+      "calibration": 0.3487177
+     },
+     "displace": {
+      "loss": 2.5101304,
+      "aux": 0.6300185,
+      "brier": 0.9033373,
+      "accuracy": 0.2881655,
+      "calibration": 0.2855023
+     },
+     "reset": {
+      "loss": 2.3493601,
+      "aux": 0.6141888,
+      "brier": 0.835329,
+      "accuracy": 0.3238715,
+      "calibration": 0.2162889
+     }
+    },
+    "disagreements": 1
+   },
+   "2/4": {
+    "n": 320,
+    "sets": 24,
+    "observed": {
+     "unequalThree": 36,
+     "many": 74,
+     "single": 82,
+     "lateEntry": 21,
+     "carried": 40,
+     "four": 23,
+     "evenPair": 15,
+     "earlyPair": 24,
+     "thirds": 1,
+     "latePair": 4
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.8505956,
+      "aux": 0.8737848,
+      "brier": 0.9848817,
+      "accuracy": 0.0458912,
+      "calibration": 0.2233597
+     },
+     "meter": {
+      "loss": 3.1692671,
+      "aux": 0.8388518,
+      "brier": 1.0852877,
+      "accuracy": 0.064757,
+      "calibration": 0.3347491
+     },
+     "bass": {
+      "loss": 3.2760754,
+      "aux": 0.8508224,
+      "brier": 1.077629,
+      "accuracy": 0.0704861,
+      "calibration": 0.2524268
+     },
+     "last": {
+      "loss": 2.8223601,
+      "aux": 0.7532844,
+      "brier": 0.996986,
+      "accuracy": 0.1234954,
+      "calibration": 0.2840242
+     },
+     "history": {
+      "loss": 2.9519802,
+      "aux": 0.8132632,
+      "brier": 1.0450362,
+      "accuracy": 0.1359954,
+      "calibration": 0.355652
+     },
+     "long": {
+      "loss": 2.5595891,
+      "aux": 0.7972525,
+      "brier": 0.9712834,
+      "accuracy": 0.1742477,
+      "calibration": 0.2920832
+     },
+     "byte": {
+      "loss": 2.5598549,
+      "aux": 0.7971972,
+      "brier": 0.9712995,
+      "accuracy": 0.1742477,
+      "calibration": 0.290899
+     },
+     "shuffle": {
+      "loss": 2.5090985,
+      "aux": 0.7623243,
+      "brier": 0.9290709,
+      "accuracy": 0.2079861,
+      "calibration": 0.2852771
+     },
+     "displace": {
+      "loss": 2.4805626,
+      "aux": 0.7989505,
+      "brier": 0.9485012,
+      "accuracy": 0.1585069,
+      "calibration": 0.2844547
+     },
+     "reset": {
+      "loss": 2.6352284,
+      "aux": 0.7671827,
+      "brier": 0.9829501,
+      "accuracy": 0.1623843,
+      "calibration": 0.2933053
+     }
+    },
+    "disagreements": 0
+   },
+   "3/2": {
+    "n": 480,
+    "sets": 24,
+    "observed": {
+     "many": 90,
+     "unequalThree": 36,
+     "latePair": 10,
+     "lateEntry": 75,
+     "single": 107,
+     "carried": 98,
+     "four": 28,
+     "evenPair": 14,
+     "earlyPair": 22
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.8015584,
+      "aux": 0.8250753,
+      "brier": 0.9999365,
+      "accuracy": 0.0243055,
+      "calibration": 0.2449453
+     },
+     "meter": {
+      "loss": 2.8200654,
+      "aux": 0.9795065,
+      "brier": 1.0038414,
+      "accuracy": 0.0243055,
+      "calibration": 0.2853276
+     },
+     "bass": {
+      "loss": 2.7988036,
+      "aux": 0.9727529,
+      "brier": 1.0384543,
+      "accuracy": 0.0243055,
+      "calibration": 0.3535115
+     },
+     "last": {
+      "loss": 2.5943241,
+      "aux": 0.744815,
+      "brier": 0.9443878,
+      "accuracy": 0.1859954,
+      "calibration": 0.2890529
+     },
+     "history": {
+      "loss": 2.5398818,
+      "aux": 0.724622,
+      "brier": 0.941547,
+      "accuracy": 0.2056713,
+      "calibration": 0.2773381
+     },
+     "long": {
+      "loss": 2.3224032,
+      "aux": 0.6990823,
+      "brier": 0.9141079,
+      "accuracy": 0.2124614,
+      "calibration": 0.2673573
+     },
+     "byte": {
+      "loss": 2.3224892,
+      "aux": 0.6989953,
+      "brier": 0.9140847,
+      "accuracy": 0.2124614,
+      "calibration": 0.2660589
+     },
+     "shuffle": {
+      "loss": 2.5724307,
+      "aux": 0.7257008,
+      "brier": 0.9253908,
+      "accuracy": 0.2453704,
+      "calibration": 0.267863
+     },
+     "displace": {
+      "loss": 2.2522232,
+      "aux": 0.68932,
+      "brier": 0.8788846,
+      "accuracy": 0.262963,
+      "calibration": 0.263117
+     },
+     "reset": {
+      "loss": 2.3981628,
+      "aux": 0.7043047,
+      "brier": 0.9201621,
+      "accuracy": 0.1562114,
+      "calibration": 0.2608668
+     }
+    },
+    "disagreements": 2
+   },
+   "3/4": {
+    "n": 480,
+    "sets": 24,
+    "observed": {
+     "earlyPair": 26,
+     "lateEntry": 84,
+     "single": 107,
+     "carried": 88,
+     "latePair": 8,
+     "evenPair": 25,
+     "many": 47,
+     "unequalThree": 36,
+     "thirds": 6,
+     "four": 53
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.7215683,
+      "aux": 0.8336035,
+      "brier": 0.9692954,
+      "accuracy": 0.0508488,
+      "calibration": 0.2184021
+     },
+     "meter": {
+      "loss": 2.7528315,
+      "aux": 0.9637487,
+      "brier": 1.0085716,
+      "accuracy": 0.0508488,
+      "calibration": 0.2726479
+     },
+     "bass": {
+      "loss": 2.8455137,
+      "aux": 0.9644063,
+      "brier": 1.0163985,
+      "accuracy": 0.0557099,
+      "calibration": 0.3034335
+     },
+     "last": {
+      "loss": 2.7717657,
+      "aux": 0.727448,
+      "brier": 0.9666807,
+      "accuracy": 0.209375,
+      "calibration": 0.2682711
+     },
+     "history": {
+      "loss": 2.8400455,
+      "aux": 0.7109957,
+      "brier": 0.9968359,
+      "accuracy": 0.1740741,
+      "calibration": 0.3016937
+     },
+     "long": {
+      "loss": 2.5625877,
+      "aux": 0.6853393,
+      "brier": 0.94021,
+      "accuracy": 0.2177855,
+      "calibration": 0.261243
+     },
+     "byte": {
+      "loss": 2.5633533,
+      "aux": 0.6851887,
+      "brier": 0.9403844,
+      "accuracy": 0.2221065,
+      "calibration": 0.2605386
+     },
+     "shuffle": {
+      "loss": 2.5903566,
+      "aux": 0.689295,
+      "brier": 0.9467968,
+      "accuracy": 0.2374614,
+      "calibration": 0.3063461
+     },
+     "displace": {
+      "loss": 2.4752644,
+      "aux": 0.6792149,
+      "brier": 0.9019892,
+      "accuracy": 0.2383102,
+      "calibration": 0.2657208
+     },
+     "reset": {
+      "loss": 2.5829193,
+      "aux": 0.6878742,
+      "brier": 0.9474659,
+      "accuracy": 0.170679,
+      "calibration": 0.2605293
+     }
+    },
+    "disagreements": 3
+   },
+   "4/4": {
+    "n": 640,
+    "sets": 24,
+    "observed": {
+     "many": 46,
+     "unequalThree": 50,
+     "single": 143,
+     "carried": 159,
+     "four": 65,
+     "lateEntry": 94,
+     "evenPair": 41,
+     "latePair": 12,
+     "earlyPair": 25,
+     "thirds": 5
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.7184038,
+      "aux": 0.7944098,
+      "brier": 0.9701507,
+      "accuracy": 0.0626447,
+      "calibration": 0.2133353
+     },
+     "meter": {
+      "loss": 2.7149963,
+      "aux": 0.7583954,
+      "brier": 0.9938987,
+      "accuracy": 0.0969329,
+      "calibration": 0.2828487
+     },
+     "bass": {
+      "loss": 2.6548113,
+      "aux": 0.7398197,
+      "brier": 0.9793722,
+      "accuracy": 0.0848669,
+      "calibration": 0.2425336
+     },
+     "last": {
+      "loss": 2.4034662,
+      "aux": 0.6401795,
+      "brier": 0.8777401,
+      "accuracy": 0.2925637,
+      "calibration": 0.2667261
+     },
+     "history": {
+      "loss": 2.3506881,
+      "aux": 0.5918585,
+      "brier": 0.8630261,
+      "accuracy": 0.2978588,
+      "calibration": 0.2524967
+     },
+     "long": {
+      "loss": 2.1656126,
+      "aux": 0.5823126,
+      "brier": 0.8335827,
+      "accuracy": 0.3466435,
+      "calibration": 0.249121
+     },
+     "byte": {
+      "loss": 2.1657876,
+      "aux": 0.5823939,
+      "brier": 0.8336423,
+      "accuracy": 0.3453414,
+      "calibration": 0.2491239
+     },
+     "shuffle": {
+      "loss": 2.4440476,
+      "aux": 0.624013,
+      "brier": 0.9217088,
+      "accuracy": 0.2772569,
+      "calibration": 0.2916353
+     },
+     "displace": {
+      "loss": 2.1773385,
+      "aux": 0.5956543,
+      "brier": 0.8419436,
+      "accuracy": 0.3274306,
+      "calibration": 0.2448377
+     },
+     "reset": {
+      "loss": 2.1463687,
+      "aux": 0.5813841,
+      "brier": 0.8301738,
+      "accuracy": 0.3164641,
+      "calibration": 0.2182412
+     }
+    },
+    "disagreements": 4
+   },
+   "6/8": {
+    "n": 320,
+    "sets": 24,
+    "observed": {
+     "single": 77,
+     "many": 109,
+     "latePair": 11,
+     "lateEntry": 23,
+     "four": 23,
+     "unequalThree": 21,
+     "carried": 31,
+     "earlyPair": 17,
+     "evenPair": 5,
+     "thirds": 3
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.8129346,
+      "aux": 0.9303748,
+      "brier": 0.9949344,
+      "accuracy": 0.0166088,
+      "calibration": 0.2526421
+     },
+     "meter": {
+      "loss": 3.2814205,
+      "aux": 0.8928627,
+      "brier": 1.2501069,
+      "accuracy": 0.015625,
+      "calibration": 0.5613973
+     },
+     "bass": {
+      "loss": 3.5508265,
+      "aux": 0.8964778,
+      "brier": 1.3548351,
+      "accuracy": 0.015625,
+      "calibration": 0.6399216
+     },
+     "last": {
+      "loss": 2.7273965,
+      "aux": 0.7621212,
+      "brier": 0.9789509,
+      "accuracy": 0.2081019,
+      "calibration": 0.2679914
+     },
+     "history": {
+      "loss": 2.7741429,
+      "aux": 0.8205965,
+      "brier": 0.9918298,
+      "accuracy": 0.2307292,
+      "calibration": 0.3160147
+     },
+     "long": {
+      "loss": 2.4751123,
+      "aux": 0.7954022,
+      "brier": 0.9288086,
+      "accuracy": 0.2805556,
+      "calibration": 0.2950101
+     },
+     "byte": {
+      "loss": 2.476961,
+      "aux": 0.7952116,
+      "brier": 0.9291071,
+      "accuracy": 0.2730324,
+      "calibration": 0.2957751
+     },
+     "shuffle": {
+      "loss": 2.5382185,
+      "aux": 0.7799562,
+      "brier": 0.9430125,
+      "accuracy": 0.2245949,
+      "calibration": 0.3312696
+     },
+     "displace": {
+      "loss": 2.4527006,
+      "aux": 0.7922224,
+      "brier": 0.9168019,
+      "accuracy": 0.276331,
+      "calibration": 0.3044729
+     },
+     "reset": {
+      "loss": 2.4977857,
+      "aux": 0.7990328,
+      "brier": 0.9317777,
+      "accuracy": 0.2106482,
+      "calibration": 0.2787837
+     }
+    },
+    "disagreements": 3
+   }
+  },
+  "90": {
+   "all": {
+    "n": 2880,
+    "sets": 144,
+    "observed": {
+     "earlyPair": 119,
+     "many": 430,
+     "single": 666,
+     "lateEntry": 401,
+     "carried": 576,
+     "unequalThree": 234,
+     "four": 252,
+     "evenPair": 106,
+     "thirds": 30,
+     "latePair": 66
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.7427451,
+      "aux": 0.8565248,
+      "brier": 0.9830774,
+      "accuracy": 0.0351289,
+      "calibration": 0.2352435
+     },
+     "meter": {
+      "loss": 2.853455,
+      "aux": 0.8795094,
+      "brier": 1.0443656,
+      "accuracy": 0.050942,
+      "calibration": 0.322946
+     },
+     "bass": {
+      "loss": 2.9384978,
+      "aux": 0.8750958,
+      "brier": 1.0812985,
+      "accuracy": 0.0495097,
+      "calibration": 0.3579892
+     },
+     "last": {
+      "loss": 2.5411462,
+      "aux": 0.7160311,
+      "brier": 0.9234487,
+      "accuracy": 0.2372299,
+      "calibration": 0.2713309
+     },
+     "history": {
+      "loss": 2.5470997,
+      "aux": 0.7183725,
+      "brier": 0.9329624,
+      "accuracy": 0.2382909,
+      "calibration": 0.2873322
+     },
+     "long": {
+      "loss": 2.3156581,
+      "aux": 0.7023599,
+      "brier": 0.8898405,
+      "accuracy": 0.2696213,
+      "calibration": 0.264385
+     },
+     "byte": {
+      "loss": 2.3166648,
+      "aux": 0.7023214,
+      "brier": 0.8900954,
+      "accuracy": 0.2698672,
+      "calibration": 0.2632254
+     },
+     "shuffle": {
+      "loss": 2.50429,
+      "aux": 0.7147878,
+      "brier": 0.9346661,
+      "accuracy": 0.2421023,
+      "calibration": 0.3007336
+     },
+     "displace": {
+      "loss": 2.2987569,
+      "aux": 0.7039627,
+      "brier": 0.8813803,
+      "accuracy": 0.2677067,
+      "calibration": 0.2708173
+     },
+     "reset": {
+      "loss": 2.3314696,
+      "aux": 0.6995734,
+      "brier": 0.8933589,
+      "accuracy": 0.2280703,
+      "calibration": 0.2574028
+     }
+    },
+    "disagreements": 14
+   },
+   "steady": {
+    "n": 1056,
+    "sets": 128,
+    "observed": {
+     "carried": 456,
+     "lateEntry": 278,
+     "many": 100,
+     "single": 62,
+     "unequalThree": 40,
+     "latePair": 9,
+     "earlyPair": 10,
+     "four": 71,
+     "evenPair": 23,
+     "thirds": 7
+    },
+    "scores": {
+     "constant": {
+      "loss": 3.0253249,
+      "aux": 0.9179717,
+      "brier": 1.0472286,
+      "accuracy": 0.0153694,
+      "calibration": 0.2553563
+     },
+     "meter": {
+      "loss": 3.0468982,
+      "aux": 0.9823885,
+      "brier": 1.0878969,
+      "accuracy": 0.0256303,
+      "calibration": 0.3522727
+     },
+     "bass": {
+      "loss": 2.6340816,
+      "aux": 0.9086697,
+      "brier": 1.0736704,
+      "accuracy": 0.0275835,
+      "calibration": 0.4007601
+     },
+     "last": {
+      "loss": 2.0258732,
+      "aux": 0.844204,
+      "brier": 0.7437936,
+      "accuracy": 0.4654046,
+      "calibration": 0.3459262
+     },
+     "history": {
+      "loss": 2.0407889,
+      "aux": 0.8484831,
+      "brier": 0.7763666,
+      "accuracy": 0.4208382,
+      "calibration": 0.3558089
+     },
+     "long": {
+      "loss": 1.8890743,
+      "aux": 0.8193691,
+      "brier": 0.7367313,
+      "accuracy": 0.4465266,
+      "calibration": 0.3449757
+     },
+     "byte": {
+      "loss": 1.8897026,
+      "aux": 0.8186561,
+      "brier": 0.7367111,
+      "accuracy": 0.4460383,
+      "calibration": 0.3449447
+     },
+     "shuffle": {
+      "loss": 2.4653737,
+      "aux": 0.8973619,
+      "brier": 0.8744477,
+      "accuracy": 0.3325116,
+      "calibration": 0.3646346
+     },
+     "displace": {
+      "loss": 1.7913393,
+      "aux": 0.8352302,
+      "brier": 0.6843415,
+      "accuracy": 0.4935829,
+      "calibration": 0.3354601
+     },
+     "reset": {
+      "loss": 1.9328302,
+      "aux": 0.8204345,
+      "brier": 0.7814006,
+      "accuracy": 0.3126802,
+      "calibration": 0.3471871
+     }
+    },
+    "disagreements": 5
+   },
+   "division": {
+    "n": 812,
+    "sets": 126,
+    "observed": {
+     "many": 268,
+     "four": 117,
+     "lateEntry": 216,
+     "thirds": 16,
+     "unequalThree": 75,
+     "earlyPair": 11,
+     "carried": 19,
+     "evenPair": 16,
+     "latePair": 11,
+     "single": 63
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.5374342,
+      "aux": 0.9933739,
+      "brier": 0.9743988,
+      "accuracy": 0.014144,
+      "calibration": 0.2571413
+     },
+     "meter": {
+      "loss": 2.5069565,
+      "aux": 1.0265174,
+      "brier": 0.9974436,
+      "accuracy": 0.0823161,
+      "calibration": 0.3387096
+     },
+     "bass": {
+      "loss": 2.9508918,
+      "aux": 1.026939,
+      "brier": 1.0898609,
+      "accuracy": 0.0520377,
+      "calibration": 0.377555
+     },
+     "last": {
+      "loss": 2.8330615,
+      "aux": 0.7866132,
+      "brier": 1.0146991,
+      "accuracy": 0.1765853,
+      "calibration": 0.3818753
+     },
+     "history": {
+      "loss": 2.7521612,
+      "aux": 0.7767108,
+      "brier": 0.9904375,
+      "accuracy": 0.1914321,
+      "calibration": 0.3647121
+     },
+     "long": {
+      "loss": 2.6780813,
+      "aux": 0.777255,
+      "brier": 0.9813196,
+      "accuracy": 0.2007413,
+      "calibration": 0.3767181
+     },
+     "byte": {
+      "loss": 2.6788837,
+      "aux": 0.777783,
+      "brier": 0.9813554,
+      "accuracy": 0.2007413,
+      "calibration": 0.3765966
+     },
+     "shuffle": {
+      "loss": 2.9639626,
+      "aux": 0.799563,
+      "brier": 1.0719458,
+      "accuracy": 0.1333529,
+      "calibration": 0.4090652
+     },
+     "displace": {
+      "loss": 2.6540112,
+      "aux": 0.7708645,
+      "brier": 0.9817981,
+      "accuracy": 0.2007101,
+      "calibration": 0.3749982
+     },
+     "reset": {
+      "loss": 2.662839,
+      "aux": 0.7782785,
+      "brier": 0.981742,
+      "accuracy": 0.1933394,
+      "calibration": 0.3499178
+     }
+    },
+    "disagreements": 6
+   },
+   "base": {
+    "n": 1679,
+    "sets": 144,
+    "observed": {
+     "earlyPair": 96,
+     "single": 559,
+     "carried": 528,
+     "evenPair": 83,
+     "unequalThree": 70,
+     "latePair": 49,
+     "lateEntry": 125,
+     "four": 75,
+     "many": 83,
+     "thirds": 11
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.8252946,
+      "aux": 0.7860157,
+      "brier": 0.9842373,
+      "accuracy": 0.0496369,
+      "calibration": 0.2237218
+     },
+     "meter": {
+      "loss": 3.0129061,
+      "aux": 0.8139463,
+      "brier": 1.0665197,
+      "accuracy": 0.0395899,
+      "calibration": 0.3355965
+     },
+     "bass": {
+      "loss": 2.9186281,
+      "aux": 0.8057475,
+      "brier": 1.0775587,
+      "accuracy": 0.0471224,
+      "calibration": 0.3698378
+     },
+     "last": {
+      "loss": 2.3994924,
+      "aux": 0.7049789,
+      "brier": 0.8732714,
+      "accuracy": 0.2803864,
+      "calibration": 0.2853012
+     },
+     "history": {
+      "loss": 2.4873899,
+      "aux": 0.7342061,
+      "brier": 0.9090905,
+      "accuracy": 0.2660699,
+      "calibration": 0.317481
+     },
+     "long": {
+      "loss": 2.147532,
+      "aux": 0.712534,
+      "brier": 0.8433962,
+      "accuracy": 0.3076339,
+      "calibration": 0.2989313
+     },
+     "byte": {
+      "loss": 2.1488191,
+      "aux": 0.712159,
+      "brier": 0.8438761,
+      "accuracy": 0.307672,
+      "calibration": 0.3004027
+     },
+     "shuffle": {
+      "loss": 2.3522319,
+      "aux": 0.727947,
+      "brier": 0.8922279,
+      "accuracy": 0.2715956,
+      "calibration": 0.3272083
+     },
+     "displace": {
+      "loss": 2.1261319,
+      "aux": 0.7188267,
+      "brier": 0.8299162,
+      "accuracy": 0.3101079,
+      "calibration": 0.2936721
+     },
+     "reset": {
+      "loss": 2.1572626,
+      "aux": 0.6937534,
+      "brier": 0.8391981,
+      "accuracy": 0.2657486,
+      "calibration": 0.2841833
+     }
+    },
+    "disagreements": 6
+   },
+   "divisionFirst": {
+    "n": 533,
+    "sets": 126,
+    "observed": {
+     "many": 216,
+     "four": 79,
+     "lateEntry": 58,
+     "thirds": 11,
+     "unequalThree": 54,
+     "earlyPair": 10,
+     "carried": 18,
+     "evenPair": 15,
+     "single": 62,
+     "latePair": 10
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.583892,
+      "aux": 0.9252121,
+      "brier": 0.9689471,
+      "accuracy": 0.0248299,
+      "calibration": 0.2563096
+     },
+     "meter": {
+      "loss": 2.593465,
+      "aux": 0.9589385,
+      "brier": 1.0050739,
+      "accuracy": 0.085519,
+      "calibration": 0.3414964
+     },
+     "bass": {
+      "loss": 2.7711082,
+      "aux": 0.9865918,
+      "brier": 1.065533,
+      "accuracy": 0.0469829,
+      "calibration": 0.3719314
+     },
+     "last": {
+      "loss": 2.5429548,
+      "aux": 0.7722808,
+      "brier": 0.9591909,
+      "accuracy": 0.182962,
+      "calibration": 0.3559275
+     },
+     "history": {
+      "loss": 2.4713567,
+      "aux": 0.749956,
+      "brier": 0.9441122,
+      "accuracy": 0.2014361,
+      "calibration": 0.3648474
+     },
+     "long": {
+      "loss": 2.3852569,
+      "aux": 0.7403181,
+      "brier": 0.9127089,
+      "accuracy": 0.2299572,
+      "calibration": 0.3650685
+     },
+     "byte": {
+      "loss": 2.3853233,
+      "aux": 0.7406976,
+      "brier": 0.9126301,
+      "accuracy": 0.2299572,
+      "calibration": 0.3644993
+     },
+     "shuffle": {
+      "loss": 2.6353929,
+      "aux": 0.7668443,
+      "brier": 0.9824729,
+      "accuracy": 0.1679866,
+      "calibration": 0.3823683
+     },
+     "displace": {
+      "loss": 2.379456,
+      "aux": 0.7342815,
+      "brier": 0.9145973,
+      "accuracy": 0.2324707,
+      "calibration": 0.3563926
+     },
+     "reset": {
+      "loss": 2.4440745,
+      "aux": 0.7522202,
+      "brier": 0.9315982,
+      "accuracy": 0.2107899,
+      "calibration": 0.3500738
+     }
+    },
+    "disagreements": 5
+   },
+   "change": {
+    "n": 1824,
+    "sets": 144,
+    "observed": {
+     "earlyPair": 109,
+     "many": 330,
+     "single": 604,
+     "lateEntry": 123,
+     "carried": 120,
+     "unequalThree": 194,
+     "four": 181,
+     "evenPair": 83,
+     "thirds": 23,
+     "latePair": 57
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.6646616,
+      "aux": 0.8417345,
+      "brier": 0.9590689,
+      "accuracy": 0.0437857,
+      "calibration": 0.228714
+     },
+     "meter": {
+      "loss": 2.8060735,
+      "aux": 0.8651825,
+      "brier": 1.0259623,
+      "accuracy": 0.0595299,
+      "calibration": 0.3126029
+     },
+     "bass": {
+      "loss": 3.0282256,
+      "aux": 0.8884491,
+      "brier": 1.0857606,
+      "accuracy": 0.0563045,
+      "calibration": 0.3413212
+     },
+     "last": {
+      "loss": 2.7089718,
+      "aux": 0.7106513,
+      "brier": 0.9896944,
+      "accuracy": 0.1422108,
+      "calibration": 0.300291
+     },
+     "history": {
+      "loss": 2.7293177,
+      "aux": 0.7150178,
+      "brier": 0.9977466,
+      "accuracy": 0.1648767,
+      "calibration": 0.3301574
+     },
+     "long": {
+      "loss": 2.4493589,
+      "aux": 0.7028035,
+      "brier": 0.9411462,
+      "accuracy": 0.2077631,
+      "calibration": 0.3019436
+     },
+     "byte": {
+      "loss": 2.4501164,
+      "aux": 0.7030098,
+      "brier": 0.9414597,
+      "accuracy": 0.2085347,
+      "calibration": 0.3005954
+     },
+     "shuffle": {
+      "loss": 2.4852618,
+      "aux": 0.6935572,
+      "brier": 0.9439015,
+      "accuracy": 0.2146508,
+      "calibration": 0.3147717
+     },
+     "displace": {
+      "loss": 2.4550808,
+      "aux": 0.7041588,
+      "brier": 0.9462049,
+      "accuracy": 0.1937863,
+      "calibration": 0.3074905
+     },
+     "reset": {
+      "loss": 2.4799052,
+      "aux": 0.6989798,
+      "brier": 0.9455463,
+      "accuracy": 0.1614725,
+      "calibration": 0.2774782
+     }
+    },
+    "disagreements": 9
+   },
+   "12/8": {
+    "n": 640,
+    "sets": 24,
+    "observed": {
+     "many": 127,
+     "lateEntry": 104,
+     "single": 107,
+     "carried": 160,
+     "unequalThree": 35,
+     "thirds": 12,
+     "four": 32,
+     "earlyPair": 41,
+     "latePair": 19,
+     "evenPair": 3
+    },
+    "scores": {
+     "constant": {
+      "loss": 3.0167526,
+      "aux": 0.8128011,
+      "brier": 1.0256275,
+      "accuracy": 0.0037616,
+      "calibration": 0.2654893
+     },
+     "meter": {
+      "loss": 2.7399238,
+      "aux": 0.7791445,
+      "brier": 0.9712957,
+      "accuracy": 0.0212963,
+      "calibration": 0.2344158
+     },
+     "bass": {
+      "loss": 2.8801304,
+      "aux": 0.7601055,
+      "brier": 1.0608695,
+      "accuracy": 0.0224537,
+      "calibration": 0.381347
+     },
+     "last": {
+      "loss": 2.5377571,
+      "aux": 0.6523326,
+      "brier": 0.8757903,
+      "accuracy": 0.3095486,
+      "calibration": 0.2725779
+     },
+     "history": {
+      "loss": 2.4068231,
+      "aux": 0.608895,
+      "brier": 0.8321069,
+      "accuracy": 0.3298611,
+      "calibration": 0.2435817
+     },
+     "long": {
+      "loss": 2.2920117,
+      "aux": 0.6110659,
+      "brier": 0.8345872,
+      "accuracy": 0.3411458,
+      "calibration": 0.2456293
+     },
+     "byte": {
+      "loss": 2.293711,
+      "aux": 0.6110767,
+      "brier": 0.835111,
+      "accuracy": 0.3411458,
+      "calibration": 0.2455661
+     },
+     "shuffle": {
+      "loss": 2.7688279,
+      "aux": 0.6878243,
+      "brier": 0.9928422,
+      "accuracy": 0.230787,
+      "calibration": 0.3430988
+     },
+     "displace": {
+      "loss": 2.4247666,
+      "aux": 0.6328415,
+      "brier": 0.8856841,
+      "accuracy": 0.3063657,
+      "calibration": 0.2912527
+     },
+     "reset": {
+      "loss": 2.2440533,
+      "aux": 0.6160524,
+      "brier": 0.8208988,
+      "accuracy": 0.3201389,
+      "calibration": 0.2106696
+     }
+    },
+    "disagreements": 3
+   },
+   "2/4": {
+    "n": 320,
+    "sets": 24,
+    "observed": {
+     "earlyPair": 23,
+     "many": 61,
+     "single": 86,
+     "lateEntry": 21,
+     "carried": 40,
+     "unequalThree": 38,
+     "four": 31,
+     "evenPair": 15,
+     "thirds": 1,
+     "latePair": 4
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.8097839,
+      "aux": 0.887152,
+      "brier": 0.9757992,
+      "accuracy": 0.0458912,
+      "calibration": 0.2233597
+     },
+     "meter": {
+      "loss": 3.1090658,
+      "aux": 0.8518004,
+      "brier": 1.0698079,
+      "accuracy": 0.082581,
+      "calibration": 0.325089
+     },
+     "bass": {
+      "loss": 3.2179702,
+      "aux": 0.8635423,
+      "brier": 1.0662709,
+      "accuracy": 0.0758681,
+      "calibration": 0.2470448
+     },
+     "last": {
+      "loss": 2.74607,
+      "aux": 0.7534443,
+      "brier": 0.983698,
+      "accuracy": 0.1289931,
+      "calibration": 0.2828997
+     },
+     "history": {
+      "loss": 2.8861075,
+      "aux": 0.8145323,
+      "brier": 1.0368114,
+      "accuracy": 0.1384838,
+      "calibration": 0.3614986
+     },
+     "long": {
+      "loss": 2.5128969,
+      "aux": 0.8001027,
+      "brier": 0.9641115,
+      "accuracy": 0.1725116,
+      "calibration": 0.28016
+     },
+     "byte": {
+      "loss": 2.513355,
+      "aux": 0.8000791,
+      "brier": 0.9641823,
+      "accuracy": 0.1725116,
+      "calibration": 0.2784535
+     },
+     "shuffle": {
+      "loss": 2.4721138,
+      "aux": 0.7629685,
+      "brier": 0.9250056,
+      "accuracy": 0.2094329,
+      "calibration": 0.2870323
+     },
+     "displace": {
+      "loss": 2.4322618,
+      "aux": 0.8008751,
+      "brier": 0.9381882,
+      "accuracy": 0.1742477,
+      "calibration": 0.2735324
+     },
+     "reset": {
+      "loss": 2.5810012,
+      "aux": 0.7704113,
+      "brier": 0.9726728,
+      "accuracy": 0.1741319,
+      "calibration": 0.2943513
+     }
+    },
+    "disagreements": 1
+   },
+   "3/2": {
+    "n": 480,
+    "sets": 24,
+    "observed": {
+     "many": 85,
+     "unequalThree": 38,
+     "latePair": 10,
+     "lateEntry": 75,
+     "single": 113,
+     "carried": 98,
+     "four": 31,
+     "earlyPair": 16,
+     "evenPair": 14
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.7571232,
+      "aux": 0.8353121,
+      "brier": 0.9962225,
+      "accuracy": 0.0243055,
+      "calibration": 0.2449453
+     },
+     "meter": {
+      "loss": 2.7887256,
+      "aux": 0.9891926,
+      "brier": 1.0023551,
+      "accuracy": 0.0243055,
+      "calibration": 0.2853276
+     },
+     "bass": {
+      "loss": 2.7665793,
+      "aux": 0.9826276,
+      "brier": 1.0368367,
+      "accuracy": 0.0243055,
+      "calibration": 0.3535115
+     },
+     "last": {
+      "loss": 2.5231835,
+      "aux": 0.7456258,
+      "brier": 0.9325132,
+      "accuracy": 0.2015046,
+      "calibration": 0.2789477
+     },
+     "history": {
+      "loss": 2.4738211,
+      "aux": 0.730461,
+      "brier": 0.9314534,
+      "accuracy": 0.218287,
+      "calibration": 0.2695143
+     },
+     "long": {
+      "loss": 2.2755483,
+      "aux": 0.7058927,
+      "brier": 0.9023493,
+      "accuracy": 0.2230324,
+      "calibration": 0.2625304
+     },
+     "byte": {
+      "loss": 2.2757348,
+      "aux": 0.7058173,
+      "brier": 0.9023852,
+      "accuracy": 0.2230324,
+      "calibration": 0.2606949
+     },
+     "shuffle": {
+      "loss": 2.5412876,
+      "aux": 0.7293728,
+      "brier": 0.9192382,
+      "accuracy": 0.2405478,
+      "calibration": 0.2716174
+     },
+     "displace": {
+      "loss": 2.2016215,
+      "aux": 0.6992129,
+      "brier": 0.8657559,
+      "accuracy": 0.2650077,
+      "calibration": 0.2578943
+     },
+     "reset": {
+      "loss": 2.3424415,
+      "aux": 0.7106822,
+      "brier": 0.9124581,
+      "accuracy": 0.1703704,
+      "calibration": 0.2601828
+     }
+    },
+    "disagreements": 2
+   },
+   "3/4": {
+    "n": 480,
+    "sets": 24,
+    "observed": {
+     "earlyPair": 14,
+     "lateEntry": 84,
+     "single": 119,
+     "carried": 88,
+     "latePair": 10,
+     "evenPair": 26,
+     "many": 29,
+     "unequalThree": 41,
+     "four": 61,
+     "thirds": 8
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.5686812,
+      "aux": 0.8444596,
+      "brier": 0.9541387,
+      "accuracy": 0.054321,
+      "calibration": 0.2149299
+     },
+     "meter": {
+      "loss": 2.6336685,
+      "aux": 0.9755775,
+      "brier": 0.9958048,
+      "accuracy": 0.054321,
+      "calibration": 0.2691757
+     },
+     "bass": {
+      "loss": 2.7176791,
+      "aux": 0.9761989,
+      "brier": 1.00545,
+      "accuracy": 0.0591821,
+      "calibration": 0.2999612
+     },
+     "last": {
+      "loss": 2.6096991,
+      "aux": 0.7304671,
+      "brier": 0.9485242,
+      "accuracy": 0.2412037,
+      "calibration": 0.2762094
+     },
+     "history": {
+      "loss": 2.6830502,
+      "aux": 0.7200597,
+      "brier": 0.9841914,
+      "accuracy": 0.1835648,
+      "calibration": 0.3085282
+     },
+     "long": {
+      "loss": 2.4360863,
+      "aux": 0.6956343,
+      "brier": 0.9246545,
+      "accuracy": 0.2317901,
+      "calibration": 0.2707087
+     },
+     "byte": {
+      "loss": 2.4370346,
+      "aux": 0.6955136,
+      "brier": 0.9249784,
+      "accuracy": 0.2345679,
+      "calibration": 0.2698402
+     },
+     "shuffle": {
+      "loss": 2.4896444,
+      "aux": 0.6932558,
+      "brier": 0.9393182,
+      "accuracy": 0.2479167,
+      "calibration": 0.3162053
+     },
+     "displace": {
+      "loss": 2.3525841,
+      "aux": 0.6888264,
+      "brier": 0.8867465,
+      "accuracy": 0.2550926,
+      "calibration": 0.2667064
+     },
+     "reset": {
+      "loss": 2.4430345,
+      "aux": 0.6974142,
+      "brier": 0.9314,
+      "accuracy": 0.177392,
+      "calibration": 0.268314
+     }
+    },
+    "disagreements": 3
+   },
+   "4/4": {
+    "n": 640,
+    "sets": 24,
+    "observed": {
+     "four": 75,
+     "unequalThree": 56,
+     "single": 154,
+     "carried": 159,
+     "lateEntry": 94,
+     "evenPair": 43,
+     "latePair": 12,
+     "many": 27,
+     "earlyPair": 15,
+     "thirds": 5
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.6174543,
+      "aux": 0.8081218,
+      "brier": 0.959068,
+      "accuracy": 0.0658854,
+      "calibration": 0.2100946
+     },
+     "meter": {
+      "loss": 2.6359359,
+      "aux": 0.7711274,
+      "brier": 0.9815479,
+      "accuracy": 0.1052083,
+      "calibration": 0.2645851
+     },
+     "bass": {
+      "loss": 2.5655938,
+      "aux": 0.7525053,
+      "brier": 0.9676427,
+      "accuracy": 0.097309,
+      "calibration": 0.228464
+     },
+     "last": {
+      "loss": 2.2720287,
+      "aux": 0.643533,
+      "brier": 0.8578565,
+      "accuracy": 0.3165509,
+      "calibration": 0.2528541
+     },
+     "history": {
+      "loss": 2.2214966,
+      "aux": 0.605999,
+      "brier": 0.8454055,
+      "accuracy": 0.3103009,
+      "calibration": 0.2509187
+     },
+     "long": {
+      "loss": 2.0483392,
+      "aux": 0.5951595,
+      "brier": 0.8151626,
+      "accuracy": 0.3644097,
+      "calibration": 0.2417101
+     },
+     "byte": {
+      "loss": 2.0489251,
+      "aux": 0.5952415,
+      "brier": 0.8153088,
+      "accuracy": 0.3631076,
+      "calibration": 0.2397491
+     },
+     "shuffle": {
+      "loss": 2.3492044,
+      "aux": 0.6364977,
+      "brier": 0.9094498,
+      "accuracy": 0.2809896,
+      "calibration": 0.2775601
+     },
+     "displace": {
+      "loss": 2.0621881,
+      "aux": 0.6045213,
+      "brier": 0.8208835,
+      "accuracy": 0.3405382,
+      "calibration": 0.2472982
+     },
+     "reset": {
+      "loss": 2.029955,
+      "aux": 0.5914169,
+      "brier": 0.81235,
+      "accuracy": 0.3199074,
+      "calibration": 0.221544
+     }
+    },
+    "disagreements": 5
+   },
+   "6/8": {
+    "n": 320,
+    "sets": 24,
+    "observed": {
+     "single": 87,
+     "many": 101,
+     "unequalThree": 26,
+     "latePair": 11,
+     "lateEntry": 23,
+     "four": 22,
+     "carried": 31,
+     "earlyPair": 10,
+     "evenPair": 5,
+     "thirds": 4
+    },
+    "scores": {
+     "constant": {
+      "loss": 2.6866751,
+      "aux": 0.9513024,
+      "brier": 0.9876088,
+      "accuracy": 0.0166088,
+      "calibration": 0.2526421
+     },
+     "meter": {
+      "loss": 3.2134103,
+      "aux": 0.9102141,
+      "brier": 1.2453823,
+      "accuracy": 0.0179398,
+      "calibration": 0.5590825
+     },
+     "bass": {
+      "loss": 3.483034,
+      "aux": 0.9155949,
+      "brier": 1.3507213,
+      "accuracy": 0.0179398,
+      "calibration": 0.6376068
+     },
+     "last": {
+      "loss": 2.5581389,
+      "aux": 0.7707837,
+      "brier": 0.9423102,
+      "accuracy": 0.2255787,
+      "calibration": 0.264497
+     },
+     "history": {
+      "loss": 2.6112997,
+      "aux": 0.8302878,
+      "brier": 0.9678057,
+      "accuracy": 0.2492477,
+      "calibration": 0.2899518
+     },
+     "long": {
+      "loss": 2.3290663,
+      "aux": 0.8063044,
+      "brier": 0.8981776,
+      "accuracy": 0.284838,
+      "calibration": 0.2855715
+     },
+     "byte": {
+      "loss": 2.3312285,
+      "aux": 0.8062001,
+      "brier": 0.8986067,
+      "accuracy": 0.284838,
+      "calibration": 0.2850488
+     },
+     "shuffle": {
+      "loss": 2.4046619,
+      "aux": 0.7788079,
+      "brier": 0.9221425,
+      "accuracy": 0.2429398,
+      "calibration": 0.3088875
+     },
+     "displace": {
+      "loss": 2.3191194,
+      "aux": 0.7974987,
+      "brier": 0.8910236,
+      "accuracy": 0.2649884,
+      "calibration": 0.28822
+     },
+     "reset": {
+      "loss": 2.3483322,
+      "aux": 0.8114633,
+      "brier": 0.9103737,
+      "accuracy": 0.2064815,
+      "calibration": 0.2893547
+     }
+    },
+    "disagreements": 0
+   }
+  }
+ }
+}

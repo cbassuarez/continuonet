@@ -1,0 +1,586 @@
+{
+ "reference": "81585065d8c4a54445606c7142d514bdc42806ffbfdc61be5f507d0163a77896",
+ "frozen": "442a475cedb0828a86a1d5801ea5c515ba1ed9dd894855caed7f05250bda2dd6",
+ "methods": {
+  "codec99.py": "ce981a30162c50afd9a96d3354085e4a37a29258a334f43f11cc5aa248f207a1",
+  "train99.py": "ef94e60873c2906f037304ba2114a1232667c19dd89dacc0b3148684e6bf6593",
+  "gradient99.py": "bdf35768570f50fb6c6a92881b14e848306ab0c5c49a23db91a9fae8f27fc64f"
+ },
+ "variants": {
+  "post16": {
+   "sha256": "19c46d950908d990400d3cf84b0fdeed9ad0786f1e27b395c2255a6d2c50bdf9",
+   "codec": 16,
+   "raw": 16640,
+   "payload": 22404,
+   "maxAbs": 0.000473619,
+   "training": "float"
+  },
+  "post8": {
+   "sha256": "b087913c4db309a1c63a9b8fbca790d701b1dff3cf45869c5c73df1cd57a4ef9",
+   "codec": 8,
+   "raw": 9200,
+   "payload": 12547,
+   "maxAbs": 0.003729932,
+   "training": "float"
+  },
+  "post4": {
+   "sha256": "69eb358fc62b17c84c5c9b5ceca5137f6beb5eb9272e6d20734b274d735211bd",
+   "codec": 4,
+   "raw": 5080,
+   "payload": 7059,
+   "maxAbs": 0.068512417,
+   "training": "float"
+  },
+  "float": {
+   "sha256": "8584ddc824f150b9761b7e287ec286c62bde5316e00711f4c2db314e83686e87",
+   "codec": 32,
+   "raw": 33280,
+   "payload": 44588,
+   "maxAbs": 0.0,
+   "config": {},
+   "curve": [
+    {
+     "epoch": 1,
+     "objective": 3.1655636,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 8,
+     "objective": 1.896385,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 16,
+     "objective": 1.618179,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 32,
+     "objective": 1.4299353,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 48,
+     "objective": 1.349324,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 64,
+     "objective": 1.3078153,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 80,
+     "objective": 1.2939872,
+     "relativeGradientChange": null
+    }
+   ]
+  },
+  "double": {
+   "sha256": "a7c7a2d75208f2b892e0e44285d617d5e17a544ff70b1f8c6906da8ea165c797",
+   "codec": 64,
+   "raw": 66560,
+   "payload": 88964,
+   "maxAbs": 0.0,
+   "config": {
+    "master": 64
+   },
+   "curve": [
+    {
+     "epoch": 1,
+     "objective": 3.1655636,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 8,
+     "objective": 1.8963851,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 16,
+     "objective": 1.6181789,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 32,
+     "objective": 1.4299352,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 48,
+     "objective": 1.3493241,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 64,
+     "objective": 1.3078153,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 80,
+     "objective": 1.2939869,
+     "relativeGradientChange": null
+    }
+   ]
+  },
+  "mix": {
+   "sha256": "04a0af9012f3ea0274f377c865396b097e34fde6fbf482bd2fa06cbf477e738d",
+   "codec": 16,
+   "raw": 16640,
+   "payload": 22404,
+   "maxAbs": 0.000482917,
+   "config": {
+    "wbits": 16
+   },
+   "curve": [
+    {
+     "epoch": 1,
+     "objective": 3.1656041,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 8,
+     "objective": 1.8964257,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 16,
+     "objective": 1.6181722,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 32,
+     "objective": 1.4299471,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 48,
+     "objective": 1.3493346,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 64,
+     "objective": 1.3078364,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 80,
+     "objective": 1.2940035,
+     "relativeGradientChange": null
+    }
+   ]
+  },
+  "weight8": {
+   "sha256": "6bd20e56fb3d365f9beccfc3902dacaad24efe2b07c769b3853c3cb2c7cee9f2",
+   "codec": 8,
+   "raw": 9200,
+   "payload": 12547,
+   "maxAbs": 0.003660083,
+   "config": {
+    "wbits": 8
+   },
+   "curve": [
+    {
+     "epoch": 1,
+     "objective": 3.1661401,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 8,
+     "objective": 1.9005742,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 16,
+     "objective": 1.6192635,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 32,
+     "objective": 1.4312475,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 48,
+     "objective": 1.3504766,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 64,
+     "objective": 1.3089741,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 80,
+     "objective": 1.2951629,
+     "relativeGradientChange": null
+    }
+   ]
+  },
+  "weight4": {
+   "sha256": "4177d32e75eab3f4d5277d6797dd8c388c216c67e36b53cdfee608e324864c42",
+   "codec": 4,
+   "raw": 5080,
+   "payload": 7059,
+   "maxAbs": 0.070376754,
+   "config": {
+    "wbits": 4
+   },
+   "curve": [
+    {
+     "epoch": 1,
+     "objective": 3.181205,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 8,
+     "objective": 1.9275004,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 16,
+     "objective": 1.6320847,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 32,
+     "objective": 1.4546974,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 48,
+     "objective": 1.3727612,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 64,
+     "objective": 1.3266995,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 80,
+     "objective": 1.3148911,
+     "relativeGradientChange": null
+    }
+   ]
+  },
+  "grad8": {
+   "sha256": "0daea6aa18c5a479b67f2ce13372b84074e09f41450895e39631152b25ecb660",
+   "codec": 32,
+   "raw": 33280,
+   "payload": 44588,
+   "maxAbs": 0.0,
+   "config": {
+    "gbits": 8
+   },
+   "curve": [
+    {
+     "epoch": 1,
+     "objective": 3.1655636,
+     "relativeGradientChange": 0.006027
+    },
+    {
+     "epoch": 8,
+     "objective": 1.8978692,
+     "relativeGradientChange": 0.006041
+    },
+    {
+     "epoch": 16,
+     "objective": 1.6185901,
+     "relativeGradientChange": 0.006316
+    },
+    {
+     "epoch": 32,
+     "objective": 1.4300561,
+     "relativeGradientChange": 0.006429
+    },
+    {
+     "epoch": 48,
+     "objective": 1.3494661,
+     "relativeGradientChange": 0.007455
+    },
+    {
+     "epoch": 64,
+     "objective": 1.3080187,
+     "relativeGradientChange": 0.007824
+    },
+    {
+     "epoch": 80,
+     "objective": 1.2942135,
+     "relativeGradientChange": 0.007317
+    }
+   ]
+  },
+  "grad8Post8": {
+   "sha256": "08de91069c5b2bef381f0273b9a3c52c48b9efc45722fa38b9869e722f72f314",
+   "codec": 8,
+   "raw": 9200,
+   "payload": 12547,
+   "maxAbs": 0.003811523,
+   "training": "grad8"
+  },
+  "grad4": {
+   "sha256": "67895a98e3a9c3beb2ffdb28ed83e43c54e390458e6c7d8d2524ada48a09721d",
+   "codec": 32,
+   "raw": 33280,
+   "payload": 44588,
+   "maxAbs": 0.0,
+   "config": {
+    "gbits": 4
+   },
+   "curve": [
+    {
+     "epoch": 1,
+     "objective": 3.1655636,
+     "relativeGradientChange": 0.103821
+    },
+    {
+     "epoch": 8,
+     "objective": 1.903652,
+     "relativeGradientChange": 0.117677
+    },
+    {
+     "epoch": 16,
+     "objective": 1.6272743,
+     "relativeGradientChange": 0.109705
+    },
+    {
+     "epoch": 32,
+     "objective": 1.4330994,
+     "relativeGradientChange": 0.121701
+    },
+    {
+     "epoch": 48,
+     "objective": 1.3511766,
+     "relativeGradientChange": 0.131433
+    },
+    {
+     "epoch": 64,
+     "objective": 1.3084344,
+     "relativeGradientChange": 0.133403
+    },
+    {
+     "epoch": 80,
+     "objective": 1.2941701,
+     "relativeGradientChange": 0.133059
+    }
+   ]
+  },
+  "grad4Post8": {
+   "sha256": "136882623da530a986ab6f1f1d029609d4035ab59d19a8e1fe5d38f1d3ac8f4b",
+   "codec": 8,
+   "raw": 9200,
+   "payload": 12547,
+   "maxAbs": 0.003901541,
+   "training": "grad4"
+  },
+  "recover4": {
+   "sha256": "87331ebf2ff31d9864c0506b43aed1ce7e7beec94140aa75febf86e11371b62d",
+   "codec": 32,
+   "raw": 33280,
+   "payload": 44588,
+   "maxAbs": 0.0,
+   "config": {
+    "gbits": 4,
+    "feedback": true
+   },
+   "curve": [
+    {
+     "epoch": 1,
+     "objective": 3.1655636,
+     "relativeGradientChange": 0.103821
+    },
+    {
+     "epoch": 8,
+     "objective": 1.9133422,
+     "relativeGradientChange": 0.169113
+    },
+    {
+     "epoch": 16,
+     "objective": 1.6338763,
+     "relativeGradientChange": 0.155768
+    },
+    {
+     "epoch": 32,
+     "objective": 1.4385839,
+     "relativeGradientChange": 0.164696
+    },
+    {
+     "epoch": 48,
+     "objective": 1.3549761,
+     "relativeGradientChange": 0.20082
+    },
+    {
+     "epoch": 64,
+     "objective": 1.3120654,
+     "relativeGradientChange": 0.19823
+    },
+    {
+     "epoch": 80,
+     "objective": 1.2978435,
+     "relativeGradientChange": 0.188665
+    }
+   ]
+  },
+  "recover4Post8": {
+   "sha256": "1380a42146bfd84b7db6198799c5bbe47e79275d1198e887405897c155341fea",
+   "codec": 8,
+   "raw": 9200,
+   "payload": 12547,
+   "maxAbs": 0.004014008,
+   "training": "recover4"
+  },
+  "through8": {
+   "sha256": "37e1a08ad8d1a13a092fa4b189f21e1e999f95571751ff160425ac41badc17c8",
+   "codec": 32,
+   "raw": 33280,
+   "payload": 44588,
+   "maxAbs": 0.0,
+   "config": {
+    "hbits": 8
+   },
+   "curve": [
+    {
+     "epoch": 1,
+     "objective": 3.1655636,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 8,
+     "objective": 1.8956863,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 16,
+     "objective": 1.6179932,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 32,
+     "objective": 1.4296864,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 48,
+     "objective": 1.3491266,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 64,
+     "objective": 1.3076047,
+     "relativeGradientChange": null
+    },
+    {
+     "epoch": 80,
+     "objective": 1.2937783,
+     "relativeGradientChange": null
+    }
+   ]
+  },
+  "through8Post8": {
+   "sha256": "c15167ea42f4255aebebd4e25f107d3cca287a048181fcf6293452d5ac120f82",
+   "codec": 8,
+   "raw": 9200,
+   "payload": 12547,
+   "maxAbs": 0.003570378,
+   "training": "through8"
+  },
+  "joint8": {
+   "sha256": "eeb022bf31265c5c1318c5712e5e27b184c33c2ddedeb554f9a1b4bf2433d3a9",
+   "codec": 8,
+   "raw": 9200,
+   "payload": 12547,
+   "maxAbs": 0.004029647,
+   "config": {
+    "wbits": 8,
+    "gbits": 8
+   },
+   "curve": [
+    {
+     "epoch": 1,
+     "objective": 3.1661401,
+     "relativeGradientChange": 0.006005
+    },
+    {
+     "epoch": 8,
+     "objective": 1.9011474,
+     "relativeGradientChange": 0.005875
+    },
+    {
+     "epoch": 16,
+     "objective": 1.6194855,
+     "relativeGradientChange": 0.006299
+    },
+    {
+     "epoch": 32,
+     "objective": 1.4312536,
+     "relativeGradientChange": 0.006209
+    },
+    {
+     "epoch": 48,
+     "objective": 1.3504797,
+     "relativeGradientChange": 0.007767
+    },
+    {
+     "epoch": 64,
+     "objective": 1.3091961,
+     "relativeGradientChange": 0.007134
+    },
+    {
+     "epoch": 80,
+     "objective": 1.2954527,
+     "relativeGradientChange": 0.007081
+    }
+   ]
+  },
+  "all8": {
+   "sha256": "b3da4cb670aa76e67aa18779b0a829d4e068d24c66649cb5c43296a3a0e4ff60",
+   "codec": 8,
+   "raw": 9200,
+   "payload": 12547,
+   "maxAbs": 0.003957562,
+   "config": {
+    "wbits": 8,
+    "gbits": 8,
+    "hbits": 8
+   },
+   "curve": [
+    {
+     "epoch": 1,
+     "objective": 3.1661401,
+     "relativeGradientChange": 0.006003
+    },
+    {
+     "epoch": 8,
+     "objective": 1.9013107,
+     "relativeGradientChange": 0.005937
+    },
+    {
+     "epoch": 16,
+     "objective": 1.6192514,
+     "relativeGradientChange": 0.006342
+    },
+    {
+     "epoch": 32,
+     "objective": 1.4314252,
+     "relativeGradientChange": 0.006338
+    },
+    {
+     "epoch": 48,
+     "objective": 1.3504721,
+     "relativeGradientChange": 0.007555
+    },
+    {
+     "epoch": 64,
+     "objective": 1.3091192,
+     "relativeGradientChange": 0.007613
+    },
+    {
+     "epoch": 80,
+     "objective": 1.2953516,
+     "relativeGradientChange": 0.007223
+    }
+   ]
+  }
+ }
+}

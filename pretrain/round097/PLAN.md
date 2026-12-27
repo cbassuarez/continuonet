@@ -1,0 +1,7 @@
+# Can an ordinary listener hear a change of dance?
+
+> I want a ground with its meter, tempo, school, instrument, key, seed and bass held fixed to support different readings as a chaconne, passacaille and sicilienne. Find out where the title reaches the current hands. Distinguish a change to the pulse, repeated chord, shape of a gesture, articulation and a fortuitous change of donor. Keep wrong-meter requests as controls. If a setting changes only the label, call it silent.
+
+Use the R095 four-way sets. All pass through the ordinary reader with no directed stroke, upper study, reset, predetermined ending or genre-dependent seed. Count each shared request once. Report same audio inputs, onset and release shifts, different notes and finger movements independently. Test exact rendered sameness from verified contacts, tempo, instrument and key. Do not infer recognition from nonidentical event lists.
+
+Before any new fit, locate where style affects an actual decision and the number of eligible choices it can reach. The priority system can affect placement. R025 and R033 also contain controlled experiments. Do not switch a controlled demo on as a substitute for evidence. A style condition has to compete with meter, current bass duration, hand occupancy and history. Continue to exclude both listening references. Treat every prior title result as development evidence. Keep R074 exclusions and any independent check intact.

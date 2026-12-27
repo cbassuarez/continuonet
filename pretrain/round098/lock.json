@@ -1,0 +1,24 @@
+{
+ "code": "bdcb3e35d799aa567d34e6ffa0ee8e0bc58869d4b66fff0ea9d76865e771472d",
+ "choice": "20aa2b2ef3215b271c0acc144c3a150aeabbdfed4d08a6201f31e6605280dfd0",
+ "prediction": "9801-long",
+ "weights": "20c14ef5bf186e02e54b26bcc71fd2d13d48895d9aae72d86263f58c7f6cba9b",
+ "parameters": 8320,
+ "baselines": [
+  "9801-meter",
+  "9801-bass",
+  "9801-last",
+  "9801-history",
+  "9801-short"
+ ],
+ "controls": [
+  "displace",
+  "shuffle",
+  "reset"
+ ],
+ "checks": [
+  "check",
+  "strict"
+ ],
+ "rule": "Same frozen rhythm and auxiliary losses, by work, overall and on held basses. No refit on transfer."
+}
