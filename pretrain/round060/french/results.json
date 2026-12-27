@@ -1,0 +1,1107 @@
+{
+ "pins": {
+  "find60.py": "a6e75e64d59bc488644747895606fae4c75d445f47a39ae8be8206fc341b4663",
+  "passages.py": "4fa69fd02a536c9f5d18aee50824753906835399acd6df3099ef4f7bf47ed5ca",
+  "validate.py": "aa54f32e178c9975389e1bbdbe2e8eb2bd3e90319fc5f2a58b2af6c5ca850620",
+  "LOCK.md": "9ab649be0b1afdd28fa5d802f9db7cd2e942939c9fa725e3a09563d7e129f0d2"
+ },
+ "stats": {
+  "development": {
+   "tracks": 10,
+   "maximal": 26,
+   "tentative": 5,
+   "strict": 1,
+   "strict_high": 0,
+   "tracks_with_strict": 1,
+   "timing": {
+    "hit": 202,
+    "eligible": 258,
+    "shifted": 623,
+    "raw_fraction": 0.7829,
+    "shifted_fraction": 0.4025
+   }
+  },
+  "Colin Booth": {
+   "tracks": 6,
+   "maximal": 21,
+   "tentative": 3,
+   "strict": 1,
+   "strict_high": 0,
+   "tracks_with_strict": 1,
+   "timing": {
+    "hit": 167,
+    "eligible": 217,
+    "shifted": 542,
+    "raw_fraction": 0.7696,
+    "shifted_fraction": 0.4163
+   }
+  },
+  "Steve Wiberg": {
+   "tracks": 4,
+   "maximal": 5,
+   "tentative": 2,
+   "strict": 0,
+   "strict_high": 0,
+   "tracks_with_strict": 0,
+   "timing": {
+    "hit": 35,
+    "eligible": 41,
+    "shifted": 81,
+    "raw_fraction": 0.8537,
+    "shifted_fraction": 0.3293
+   }
+  },
+  "held": {
+   "tracks": 27,
+   "maximal": 18,
+   "tentative": 2,
+   "strict": 0,
+   "strict_high": 0,
+   "tracks_with_strict": 0,
+   "timing": {
+    "hit": 141,
+    "eligible": 175,
+    "shifted": 423,
+    "raw_fraction": 0.8057,
+    "shifted_fraction": 0.4029
+   }
+  },
+  "Fernando De Luca": {
+   "tracks": 25,
+   "maximal": 13,
+   "tentative": 0,
+   "strict": 0,
+   "strict_high": 0,
+   "tracks_with_strict": 0,
+   "timing": {
+    "hit": 93,
+    "eligible": 124,
+    "shifted": 302,
+    "raw_fraction": 0.75,
+    "shifted_fraction": 0.4059
+   }
+  },
+  "Richard Siegel": {
+   "tracks": 2,
+   "maximal": 5,
+   "tentative": 2,
+   "strict": 0,
+   "strict_high": 0,
+   "tracks_with_strict": 0,
+   "timing": {
+    "hit": 48,
+    "eligible": 51,
+    "shifted": 121,
+    "raw_fraction": 0.9412,
+    "shifted_fraction": 0.3954
+   }
+  }
+ },
+ "tracks": {
+  "i15_68080": {
+   "player": "Steve Wiberg",
+   "work": "Pièces de clavecin, Prélude",
+   "composer": "Jean-Henri d’Anglebert",
+   "license": "CC BY-NC-SA 3.0",
+   "url": "https://imslp.org/wiki/Pieces_de_Clavessin_%28Anglebert%2C_Jean-Henri_d%27%29",
+   "sha256": "182cf95bf35dc5c75775262d97cac4dc6abb44dc6a78836378b22410126d709f",
+   "analyzed_s": 155.298,
+   "harmonic_maximal": 1,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 8,
+    "hit": 7,
+    "shifted": 21
+   },
+   "group": "development"
+  },
+  "i15_68081": {
+   "player": "Steve Wiberg",
+   "work": "Pièces de clavecin, Chaconne en rondeau",
+   "composer": "Jean-Henri d’Anglebert",
+   "license": "CC BY-NC-SA 3.0",
+   "url": "https://imslp.org/wiki/Pieces_de_Clavessin_%28Anglebert%2C_Jean-Henri_d%27%29",
+   "sha256": "dac52a8815388757101e012c0795569a463c822bd56ee5769d8541323d13ee13",
+   "analyzed_s": 228.415,
+   "harmonic_maximal": 3,
+   "tentative": [
+    {
+     "harmonic": {
+      "lo": 156.458,
+      "hi": 157.468,
+      "n": 8,
+      "span": 13,
+      "typical_ms": 110,
+      "lines": 2
+     },
+     "from_s": 156.458,
+     "to_s": 157.468,
+     "duration_s": 1.01,
+     "median_ms": 110.0,
+     "quartile_ms": [
+      107.5,
+      192.5
+     ],
+     "cv": 0.386,
+     "thirds_ms": [
+      110.0,
+      142.5,
+      217.5
+     ],
+     "up_ms": 145.0,
+     "down_ms": 110.0,
+     "upward": 1,
+     "downward": 1,
+     "matched18": 7,
+     "matched25": 7,
+     "extra": 1,
+     "median_abs_error_ms": 6.0,
+     "independent": true,
+     "strict": false,
+     "probable": true,
+     "isolated": 3,
+     "persist": 1
+    }
+   ],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 24,
+    "hit": 19,
+    "shifted": 38
+   },
+   "group": "development"
+  },
+  "i15_68082": {
+   "player": "Steve Wiberg",
+   "work": "Pièces de clavecin, Gigue",
+   "composer": "Jean-Henri d’Anglebert",
+   "license": "CC BY-NC-SA 3.0",
+   "url": "https://imslp.org/wiki/Pieces_de_Clavessin_%28Anglebert%2C_Jean-Henri_d%27%29",
+   "sha256": "0c8f4ebfd649ff00311c26ea9eebfa49f181102ac9da1f9c87074f56a7eb1690",
+   "analyzed_s": 88.059,
+   "harmonic_maximal": 1,
+   "tentative": [
+    {
+     "harmonic": {
+      "lo": 69.882,
+      "hi": 70.658,
+      "n": 9,
+      "span": 15,
+      "typical_ms": 72,
+      "lines": 3
+     },
+     "from_s": 69.864,
+     "to_s": 70.65,
+     "duration_s": 0.786,
+     "median_ms": 77.0,
+     "quartile_ms": [
+      67.0,
+      113.0
+     ],
+     "cv": 0.545,
+     "thirds_ms": [
+      70.0,
+      170.0,
+      87.0
+     ],
+     "up_ms": 64.0,
+     "down_ms": 125.0,
+     "upward": 1,
+     "downward": 2,
+     "matched18": 6,
+     "matched25": 9,
+     "extra": 1,
+     "median_abs_error_ms": 11.1,
+     "independent": true,
+     "strict": false,
+     "probable": true,
+     "isolated": 2,
+     "persist": 2
+    }
+   ],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 9,
+    "hit": 9,
+    "shifted": 22
+   },
+   "group": "development"
+  },
+  "i15_68083": {
+   "player": "Steve Wiberg",
+   "work": "La d’Héricourt",
+   "composer": "Claude-Bénigne Balbastre",
+   "license": "CC BY-NC-SA 3.0",
+   "url": "https://imslp.org/wiki/Pi%C3%A8ces_de_clavecin_%28Balbastre%2C_Claude-B%C3%A9nigne%29",
+   "sha256": "3a73bda0604da2baa1110d4b9d16b6b0e3fc5de46e391c4f633fea9d4a30cc68",
+   "analyzed_s": 175.412,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "development"
+  },
+  "m15_cbooth-louiscouperin_01": {
+   "player": "Colin Booth",
+   "work": "Prelude in D Major (Louis Couperin)",
+   "album": "Louis Couperin Harpsichord Music",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-louiscouperin/",
+   "sha256": "f9141bfc4bb9a6ad18c2dc852e744e9bd35b55b5c425d3df5a672647770759bb",
+   "analyzed_s": 181.879,
+   "harmonic_maximal": 2,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 18,
+    "hit": 12,
+    "shifted": 52
+   },
+   "group": "development"
+  },
+  "m15_cbooth-louiscouperin_09": {
+   "player": "Colin Booth",
+   "work": "Prelude (Louis Couperin)",
+   "album": "Louis Couperin Harpsichord Music",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-louiscouperin/",
+   "sha256": "e228b295487542ced5abcb19485708a4c8139eee2c78410959ede282d6ad3d7c",
+   "analyzed_s": 46.101,
+   "harmonic_maximal": 2,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 17,
+    "hit": 12,
+    "shifted": 43
+   },
+   "group": "development"
+  },
+  "m15_cbooth-louiscouperin_15": {
+   "player": "Colin Booth",
+   "work": "Prelude in G Minor (Louis Couperin)",
+   "album": "Louis Couperin Harpsichord Music",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-louiscouperin/",
+   "sha256": "094447e3a7c9e83cb963c4198fce5a940ed95144e662132293451c610e180b1b",
+   "analyzed_s": 95.612,
+   "harmonic_maximal": 1,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 9,
+    "hit": 7,
+    "shifted": 18
+   },
+   "group": "development"
+  },
+  "m15_cbooth-louiscouperin_16": {
+   "player": "Colin Booth",
+   "work": "Prelude in C Major (Louis Couperin)",
+   "album": "Louis Couperin Harpsichord Music",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-louiscouperin/",
+   "sha256": "a14cca3e887d73ec8e57fa9f26bab02f4b58a734c9b8514435e0c06ad85e7dd9",
+   "analyzed_s": 125.972,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "development"
+  },
+  "m15_cbooth-louiscouperin_17": {
+   "player": "Colin Booth",
+   "work": "Prelude a l'Imitation de Mr Froberger (Louis Couperin)",
+   "album": "Louis Couperin Harpsichord Music",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-louiscouperin/",
+   "sha256": "77e5a3c78bc9d425b60afd069d9b50db2e9d938aa21c3ec7ea0b3e14fdb8d467",
+   "analyzed_s": 419.722,
+   "harmonic_maximal": 12,
+   "tentative": [
+    {
+     "harmonic": {
+      "lo": 4.418,
+      "hi": 6.798,
+      "n": 17,
+      "span": 29,
+      "typical_ms": 152,
+      "lines": 5
+     },
+     "from_s": 4.428,
+     "to_s": 6.804,
+     "duration_s": 2.376,
+     "median_ms": 145.0,
+     "quartile_ms": [
+      129.5,
+      171.5
+     ],
+     "cv": 0.201,
+     "thirds_ms": [
+      149.0,
+      136.0,
+      166.0
+     ],
+     "up_ms": 122.0,
+     "down_ms": 154.0,
+     "upward": 2,
+     "downward": 3,
+     "matched18": 15,
+     "matched25": 17,
+     "extra": 4,
+     "median_abs_error_ms": 6.0,
+     "independent": true,
+     "strict": false,
+     "probable": true,
+     "isolated": 11,
+     "persist": 11
+    },
+    {
+     "harmonic": {
+      "lo": 400.862,
+      "hi": 402.542,
+      "n": 14,
+      "span": 19,
+      "typical_ms": 135,
+      "lines": 3
+     },
+     "from_s": 400.863,
+     "to_s": 402.543,
+     "duration_s": 1.68,
+     "median_ms": 135.0,
+     "quartile_ms": [
+      75.0,
+      190.0
+     ],
+     "cv": 0.436,
+     "thirds_ms": [
+      195.0,
+      97.5,
+      62.5
+     ],
+     "up_ms": 155.0,
+     "down_ms": 125.0,
+     "upward": 2,
+     "downward": 1,
+     "matched18": 11,
+     "matched25": 12,
+     "extra": 3,
+     "median_abs_error_ms": 9.0,
+     "independent": true,
+     "strict": false,
+     "probable": true,
+     "isolated": 4,
+     "persist": 4
+    },
+    {
+     "harmonic": {
+      "lo": 161.382,
+      "hi": 162.602,
+      "n": 9,
+      "span": 34,
+      "typical_ms": 185,
+      "lines": 2
+     },
+     "from_s": 161.382,
+     "to_s": 162.602,
+     "duration_s": 1.22,
+     "median_ms": 185.0,
+     "quartile_ms": [
+      92.5,
+      191.3
+     ],
+     "cv": 0.39,
+     "thirds_ms": [
+      185.0,
+      185.0,
+      85.0
+     ],
+     "up_ms": 185.0,
+     "down_ms": 185.0,
+     "upward": 1,
+     "downward": 1,
+     "matched18": 8,
+     "matched25": 8,
+     "extra": 2,
+     "median_abs_error_ms": 8.0,
+     "independent": true,
+     "strict": false,
+     "probable": true,
+     "isolated": 5,
+     "persist": 4
+    }
+   ],
+   "strict": [
+    {
+     "harmonic": {
+      "lo": 5.138,
+      "hi": 6.602,
+      "n": 11,
+      "span": 14,
+      "typical_ms": 152,
+      "lines": 3
+     },
+     "from_s": 5.138,
+     "to_s": 6.62,
+     "duration_s": 1.482,
+     "median_ms": 143.0,
+     "quartile_ms": [
+      133.0,
+      169.0
+     ],
+     "cv": 0.146,
+     "thirds_ms": [
+      153.0,
+      132.0,
+      166.0
+     ],
+     "up_ms": 129.0,
+     "down_ms": 156.0,
+     "upward": 1,
+     "downward": 2,
+     "matched18": 10,
+     "matched25": 11,
+     "extra": 0,
+     "median_abs_error_ms": 5.0,
+     "independent": true,
+     "strict": true,
+     "probable": true,
+     "isolated": 6,
+     "persist": 6
+    }
+   ],
+   "strict_high": [],
+   "timing": {
+    "eligible": 128,
+    "hit": 101,
+    "shifted": 322
+   },
+   "group": "development"
+  },
+  "m15_cbooth-louiscouperin_22": {
+   "player": "Colin Booth",
+   "work": "Prelude (Louis Couperin)",
+   "album": "Louis Couperin Harpsichord Music",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-louiscouperin/",
+   "sha256": "0f6b291df4b18dff80b40204fbd054758754be3232ae90f24661caef553a7863",
+   "analyzed_s": 157.553,
+   "harmonic_maximal": 4,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 45,
+    "hit": 35,
+    "shifted": 107
+   },
+   "group": "development"
+  },
+  "i15_553611": {
+   "player": "Richard Siegel",
+   "work": "RCT 2, Musette",
+   "composer": "Jean-Philippe Rameau",
+   "license": "CC BY-SA 4.0",
+   "url": "https://imslp.org/wiki/Suite_in_E_minor_%28Rameau%2C_Jean-Philippe%29",
+   "sha256": "666d401c08e4291e01e04e7c4ce44af92a35f2cee9f281687aaec88a752212d2",
+   "analyzed_s": 152.694,
+   "harmonic_maximal": 3,
+   "tentative": [
+    {
+     "harmonic": {
+      "lo": 116.018,
+      "hi": 117.558,
+      "n": 11,
+      "span": 22,
+      "typical_ms": 180,
+      "lines": 3
+     },
+     "from_s": 116.019,
+     "to_s": 117.555,
+     "duration_s": 1.536,
+     "median_ms": 175.0,
+     "quartile_ms": [
+      107.5,
+      194.0
+     ],
+     "cv": 0.319,
+     "thirds_ms": [
+      92.0,
+      160.0,
+      194.0
+     ],
+     "up_ms": 162.0,
+     "down_ms": 175.0,
+     "upward": 1,
+     "downward": 2,
+     "matched18": 11,
+     "matched25": 11,
+     "extra": 1,
+     "median_abs_error_ms": 2.1,
+     "independent": true,
+     "strict": false,
+     "probable": true,
+     "isolated": 8,
+     "persist": 5
+    }
+   ],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 29,
+    "hit": 26,
+    "shifted": 71
+   },
+   "group": "held"
+  },
+  "i15_553612": {
+   "player": "Richard Siegel",
+   "work": "RCT 2, Tambourin",
+   "composer": "Jean-Philippe Rameau",
+   "license": "CC BY-SA 4.0",
+   "url": "https://imslp.org/wiki/Suite_in_E_minor_%28Rameau%2C_Jean-Philippe%29",
+   "sha256": "69af40b6771c03725a169e36c02010759c831a4140592f11d1fe6ef322a10be6",
+   "analyzed_s": 64.653,
+   "harmonic_maximal": 2,
+   "tentative": [
+    {
+     "harmonic": {
+      "lo": 52.742,
+      "hi": 53.872,
+      "n": 11,
+      "span": 13,
+      "typical_ms": 112,
+      "lines": 3
+     },
+     "from_s": 52.743,
+     "to_s": 53.859,
+     "duration_s": 1.116,
+     "median_ms": 110.0,
+     "quartile_ms": [
+      100.0,
+      123.5
+     ],
+     "cv": 0.124,
+     "thirds_ms": [
+      111.0,
+      106.0,
+      114.0
+     ],
+     "up_ms": 104.0,
+     "down_ms": 114.0,
+     "upward": 1,
+     "downward": 2,
+     "matched18": 10,
+     "matched25": 11,
+     "extra": 1,
+     "median_abs_error_ms": 2.0,
+     "independent": true,
+     "strict": false,
+     "probable": true,
+     "isolated": 10,
+     "persist": 9
+    }
+   ],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 22,
+    "hit": 22,
+    "shifted": 50
+   },
+   "group": "held"
+  },
+  "i15_fc01": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Premier Concert: 01 - Prélude",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "7fdff41621f534bff5d7345fb830ecabccf2b9f98e9df8350f7e18b3ef681ad4",
+   "analyzed_s": 134.719,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "held"
+  },
+  "i15_fc02": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Premier Concert: 02 - Allemande",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "b290592abb1426e6f205cf22f00c782e1451f917ac7852581edd151467969c9d",
+   "analyzed_s": 122.108,
+   "harmonic_maximal": 1,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 8,
+    "hit": 7,
+    "shifted": 20
+   },
+   "group": "held"
+  },
+  "i15_fc03": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Premier Concert: 03 - Sarabande",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "1b2604b79e2c11371bc09fa492b4a38d6eda7b5ed1c67d94313b94f869fd5418",
+   "analyzed_s": 139.533,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "held"
+  },
+  "i15_fc04": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Premier Concert: 04 - Gavotte",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "b7fc86a8a30b5a125c325de496f5d22d7468557165036ad7182b5863f3e86cb6",
+   "analyzed_s": 51.738,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "held"
+  },
+  "i15_fc05": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Premier Concert: 05 - Gigue",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "b94bbb5b965d62c49f6ee441075b47e2f0b7153269299b27b74f9ea4b6298223",
+   "analyzed_s": 66.711,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "held"
+  },
+  "i15_fc06": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Premier Concert: 06 - Menuet en Trio",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "e6dc5def4dea2476ee11d35ddda8fa2159506e71fc1a0074ba34286dfe4a451f",
+   "analyzed_s": 147.058,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "held"
+  },
+  "i15_fc07": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Second Concert: 01 - Prélude",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "e430921a4d8601e0da1b3433b1932239808fb1c85ac030b659ed3f3c5cffb1ed",
+   "analyzed_s": 76.981,
+   "harmonic_maximal": 1,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 8,
+    "hit": 8,
+    "shifted": 19
+   },
+   "group": "held"
+  },
+  "i15_fc08": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Second Concert: 02 - Allemande Fuguée",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "d769994b539fa6bfb32a1db105e7b4710593a2f64d4e9f076280fb273a300622",
+   "analyzed_s": 127.514,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "held"
+  },
+  "i15_fc09": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Second Concert: 03 - Air Tendre",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "e5dcc410f7c9255a139d68ecf0dbf077d8f5d9488467126324d29491ada6c755",
+   "analyzed_s": 166.271,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "held"
+  },
+  "i15_fc10": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Second Concert: 04 - Air Contrefugué",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "9da7d18962ce0fe6cdfb23d0beeb97dfd452a7732bc0de28662516f953f35c28",
+   "analyzed_s": 157.78,
+   "harmonic_maximal": 1,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 9,
+    "hit": 7,
+    "shifted": 20
+   },
+   "group": "held"
+  },
+  "i15_fc11": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Second Concert: 05 - Échos",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "0588fa0381ee356bacc15846e718f56d3070e993983eda6e1cedba2689fcb82b",
+   "analyzed_s": 212.458,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "held"
+  },
+  "i15_fc12": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Troisième Concert: 01 - Prélude",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "97ab19c688faa67f5521b235601d0c102ed4de068fb7520fcc432233b88edded",
+   "analyzed_s": 92.242,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "held"
+  },
+  "i15_fc13": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Troisième Concert: 02 - Allemande",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "b81ee92461639db93067dd65d11a44bf0d8de8866e22d5c838cf52a643c1fbb5",
+   "analyzed_s": 126.416,
+   "harmonic_maximal": 2,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 22,
+    "hit": 17,
+    "shifted": 67
+   },
+   "group": "held"
+  },
+  "i15_fc14": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Troisième Concert: 03 - Courante",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "6bcb723a4c2635b8aca56416ba26149ddcd490364ce864e655c14ec52fdb9ea7",
+   "analyzed_s": 142.909,
+   "harmonic_maximal": 1,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 8,
+    "hit": 7,
+    "shifted": 19
+   },
+   "group": "held"
+  },
+  "i15_fc15": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Troisième Concert: 04 - Sarabande grave",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "70d3e367d795a86e22e03c07ed1cbe38196fb64b9b74b262d336fbfe4f5dbe33",
+   "analyzed_s": 152.164,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "held"
+  },
+  "i15_fc16": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Troisième Concert: 05 - Gavotte",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "162fa6fd622d782ccbd6816485375583354471f48c3e2c4aca84b496eabfcc3d",
+   "analyzed_s": 100.191,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "held"
+  },
+  "i15_fc17": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Troisième Concert: 06 - Muzette",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "06e578f8deb3ee917886384a3aa671ba1fa7c90d057b1a968de17c3cbc57b8c1",
+   "analyzed_s": 199.429,
+   "harmonic_maximal": 3,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 28,
+    "hit": 19,
+    "shifted": 68
+   },
+   "group": "held"
+  },
+  "i15_fc18": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Troisième Concert: 07 - Chaconne Légère",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "7889b4b3363bf99e8ca4eb7cce363b18c0725eec67d458f76a327a48bfd42629",
+   "analyzed_s": 195.924,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "held"
+  },
+  "i15_fc19": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Quatrième Concert: 01 - Prélude",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "b4fdea5b4007f074f431c0adbab53fd92254c4ddcc75ae4d94f464c4da464436",
+   "analyzed_s": 86.774,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "held"
+  },
+  "i15_fc20": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Quatrième Concert: 02 - Allemande",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "8264e4da98913a5cf515e85d13d14736d8aeb9912fd101208433270d819db018",
+   "analyzed_s": 94.335,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "held"
+  },
+  "i15_fc21": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Quatrième Concert: 03 - Courante Françoise",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "1181845ac6dba9fd3ace448548e6d7deda1dd0d46f107cb64720bb27035c9ed3",
+   "analyzed_s": 112.316,
+   "harmonic_maximal": 1,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 17,
+    "hit": 13,
+    "shifted": 30
+   },
+   "group": "held"
+  },
+  "i15_fc22": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Quatrième Concert: 04 - Courante à L'italiéne",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "1fd344e25052d34d1b3cb07f15f76fab388820f477ebbedf0befdc3b8cb3fa38",
+   "analyzed_s": 173.335,
+   "harmonic_maximal": 1,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 8,
+    "hit": 6,
+    "shifted": 29
+   },
+   "group": "held"
+  },
+  "i15_fc23": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Quatrième Concert: 05 - Sarabande",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "e4b8e93896279c60656bb41b2a3546e942e8267ffe4349c56b370bf3e79545d1",
+   "analyzed_s": 139.655,
+   "harmonic_maximal": 1,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 8,
+    "hit": 5,
+    "shifted": 14
+   },
+   "group": "held"
+  },
+  "i15_fc24": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Quatrième Concert: 06 - Rigaudon",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "bf75bf8b8b02b9e76111e867fa780dce3acd8e947172012626c65a4d6c95cdcc",
+   "analyzed_s": 109.703,
+   "harmonic_maximal": 0,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 0,
+    "hit": 0,
+    "shifted": 0
+   },
+   "group": "held"
+  },
+  "i15_fc25": {
+   "player": "Fernando De Luca",
+   "work": "Concerts Royaux: Quatrième Concert: 07 - Forlane",
+   "composer": "François Couperin",
+   "license": "CC BY 3.0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "sha256": "f7f7cba0d5e17a2bdca9891d3eba25a0901cc2b9468a65b9374fdfe33101d896",
+   "analyzed_s": 244.39,
+   "harmonic_maximal": 1,
+   "tentative": [],
+   "strict": [],
+   "strict_high": [],
+   "timing": {
+    "eligible": 8,
+    "hit": 4,
+    "shifted": 16
+   },
+   "group": "held"
+  }
+ }
+}

@@ -1,0 +1,123 @@
+{
+  "R008": {
+    "bytes": 2320701,
+    "host_paths": [],
+    "inflated": 9698815,
+    "members": 191,
+    "sha256": "1db03ce80c5d94d5602e846010b8ab3be66b2eb5ebf87982d95d3fef430c4db1",
+    "types": {
+      "": 1,
+      ".json": 53,
+      ".md": 2,
+      ".npz": 9,
+      ".py": 125,
+      ".txt": 1
+    }
+  },
+  "R052": {
+    "bytes": 2876595,
+    "host_paths": [],
+    "inflated": 12225120,
+    "manifest": "1b2a8b9c5ff365e130c173dfd7f357f60e95899e64d7e6f5b9415363ee8bceef",
+    "members": 346,
+    "sha256": "d55947013383656b8ec7a313bf415c9368e129406f836074bf081ef2af088cbf",
+    "types": {
+      "": 1,
+      ".bin": 1,
+      ".json": 92,
+      ".kbm": 1,
+      ".md": 29,
+      ".npz": 12,
+      ".py": 206,
+      ".scl": 1,
+      ".txt": 3
+    }
+  },
+  "brotli": "brotli 1.2.1",
+  "comparison": {
+    "added": 160,
+    "changed": [
+      "gait12.py",
+      "play.py",
+      "pulse9.py",
+      "reader.py",
+      "voice14.py",
+      "voice15.py",
+      "voice20.py"
+    ],
+    "identical": 179,
+    "removed": [
+      "check_answers.py",
+      "check_chains.py",
+      "check_reader.py",
+      "check_reentry.py",
+      "check_sustain.py"
+    ]
+  },
+  "compression": {
+    "best_per_entry": {
+      "bytes": 2804369,
+      "saving": 72226,
+      "sha256": "d094cfc60d5e84af20c37b21d46fffbb5072e502484154094dffd3c1656483d2"
+    },
+    "deflate6": {
+      "bytes": 2876595,
+      "saving": 0,
+      "sha256": "d55947013383656b8ec7a313bf415c9368e129406f836074bf081ef2af088cbf"
+    },
+    "deflate9": {
+      "bytes": 2804496,
+      "saving": 72099,
+      "sha256": "83bec0033de63b2f7625ddf751d8322105b0e7dbe560b3c9510a1bdbe46f8dc9"
+    },
+    "stored": {
+      "bytes": 12262582,
+      "saving": -9385987,
+      "sha256": "50276289afebb0b92be34f3fe916c7a9d237001f72fce41e6d99d76bdd914e96"
+    }
+  },
+  "external_encoding": {
+    "original_br11": {
+      "bytes": 2854464,
+      "decoded": 2876595,
+      "saving": 22131,
+      "sha256": "6874a81fdd347ffe69dac7a68623dcf295274b3f89908b38959304fa883e4a4c"
+    },
+    "original_br6": {
+      "bytes": 2858119,
+      "decoded": 2876595,
+      "saving": 18476,
+      "sha256": "5a37d3a876b031e864e57941029e36797df9a9a508e0b031e520d8c3a3a312bb"
+    },
+    "stored_br11": {
+      "bytes": 2055529,
+      "decoded": 12262582,
+      "saving": 821066,
+      "sha256": "9cd84e0f07e9c35baa572b8570ee003781cb39a30345a4ff857838046428e9fe"
+    },
+    "stored_br6": {
+      "bytes": 2543737,
+      "decoded": 12262582,
+      "saving": 332858,
+      "sha256": "ae6380f2c02d99b28352624e144fc2baf7142573168d7219b23b678aad726cda"
+    },
+    "stored_br9": {
+      "bytes": 2443638,
+      "decoded": 12262582,
+      "saving": 432957,
+      "sha256": "c69270d44231a528ed4694bfefe049198c789e064a178ace696a571e57791968"
+    }
+  },
+  "site_build": {
+    "build_script": "148ff93e4ca2a1b867ba4d5e197404479ad1410a3d6a3f499933577b039c21ac",
+    "examples": [
+      "exercises.json",
+      "r025/opening/touch25.py",
+      "r052/manifest.json",
+      "r052/roll52.py"
+    ],
+    "omitted": 141,
+    "omitted_python": 68
+  },
+  "zlib": "1.2.12"
+}

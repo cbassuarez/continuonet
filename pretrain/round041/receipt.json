@@ -1,0 +1,116 @@
+{
+ "checkpoint": {
+  "site": "53e7827f480f9160ea9df88c0819a414d0725220",
+  "ui": "fb01970f71ff323a0fa2a21dc4e5e79996bdd954f2e4d039e15263d7abc03d8e",
+  "bridge": "28be51686cae6023cebb21f7822f6516610686de816a8305076689cc49c74b25",
+  "release": "1db03ce80c5d94d5602e846010b8ab3be66b2eb5ebf87982d95d3fef430c4db1",
+  "source": "player-724c04d7e33e",
+  "checkout": "b91624af0f989cd78ee338aed4b63bd7dbe67fb5",
+  "entry": "reader.chains",
+  "engine": "Pyodide v314.0.8",
+  "members": 332,
+  "model": "363939e17388e1240a1f0259dd7a4b97d9613a18022becb326f0eeeb5b0f1dd3",
+  "checkpoint": "724c04d7e33ef35ab7bddfa85c2849a9fffcba3986fda6ab5f33b573497f9313",
+  "wholeScoreLimit": 32,
+  "transportBridge": "ec75a9ad81cfc508ba8f3feaacbdc5714da73fd0973fe0a7115cf9f584a80611",
+  "session": "57595ac9034340eb5a80ca9d990b1867de14acf025e14ccc2c6175feff03ccc5"
+ },
+ "comparisons": 4,
+ "contacts": 904,
+ "historical_links": 194,
+ "original_seed": true,
+ "retry": "same change as R040",
+ "exposed": {
+  "requests": 384,
+  "played": 17,
+  "adjusted": 3,
+  "ranks": 3,
+  "families": 7,
+  "next_window": 5,
+  "next_signs": 7,
+  "next_lift": 6,
+  "memory_midi": 0,
+  "min_joint": 162.534375,
+  "min_final": 100.3525
+ },
+ "transfer": {
+  "requests": 128,
+  "designs": 16,
+  "played": 5,
+  "extra": 14,
+  "unchanged_r039": 123,
+  "timing_only_same_midi": 128,
+  "timing_only_same_fingers": 128,
+  "timing_only_same_actions": 128,
+  "timing_only_same_offers": 128,
+  "timing_only_same_route": 128,
+  "same_midi_r040": 126,
+  "same_fingers_r040": 126,
+  "complete": 111,
+  "complete_joins": 295,
+  "written_joins": 320,
+  "corrected_rank": 1,
+  "corrected_family": 3,
+  "labels": {
+   "upper": 3,
+   "line": 1,
+   "trill": 1
+  },
+  "shift_delta": [
+   7,
+   18
+  ],
+  "retimed_vs_r039": 14,
+  "max_later_vs_r039_ms": 19.242,
+  "retimed_vs_r040": 0,
+  "max_later_vs_r040_ms": 0,
+  "previous_selection_changed": []
+ },
+ "strict_timing": true,
+ "continuity": {
+  "first": {
+   "attempted": 22,
+   "verified": 22,
+   "declined": 0,
+   "contacts": 885
+  },
+  "finish": {
+   "attempted": 22,
+   "verified": 22,
+   "declined": 0,
+   "contacts": 2173
+  },
+  "full": {
+   "attempted": 22,
+   "verified": 22,
+   "declined": 0,
+   "contacts": 2165
+  }
+ },
+ "tamper": 112,
+ "repeat": 5,
+ "hashes": {
+  "PLAN.md": "de033fb57cbb1a9c3bd9fea8ae3965f43e8c22a243727da9382e456d5687b1c5",
+  "build.py": "e52502938f9515c6ebc02929c1352104b0dbed2171aaa8ded48f6f067063996e",
+  "listen41.py": "766804ae3c1694fe67dab604c571fc178102c4468ee04b94e811b7fcf441f7c7",
+  "checks.json": "815352fb0f33000f07d47fc89ace2845464c1feabfde489cd1894cc0505c852f",
+  "comparison.py": "d27c64c690d5f14da225a0f29f04b968739673a0668058ac457435da8b4fd9b8",
+  "comparison.json": "2f0fd929b0f8ecdd6c71c9e161cbd83f3210d017eb6a16bcf950886d8781424c",
+  "continuity.py": "cb0e75ab6a008e8bff7493a174d8774ba8a56adadee67e224836bd02fc243b55",
+  "continuity.json": "76201a6441ac3bbcb446d170a91e206375b6e41f00d02c706017f055abc0cbf3",
+  "auditions.py": "4ac65820c17053096d82f66d1e0303c84bbefcc24adc1c598999e5da60a2b657",
+  "links.mjs": "ab94e0ea5e1a2de04d89f24fbeebfcdaa080201513925124dd2d7b74220116ee",
+  "routes.mjs": "524a8cfe401b471c1462232f637bd9653bba10d38a19a26eacded9db6552ba02",
+  "receipt.py": "00a8c16a9a3bb382e07ae39388c8ccbfc7ba206c121c41fb926dd755e026b0d4",
+  "guard/results.json": "62bafd1e5d26e09ac30835d2f7be97215568c5815245756ae9384e33cb6985ed",
+  "transfer/results.json": "ae48b8cec0c58e045a7696e38a8699d4686cbcb3f26a68795fa650af383d69f7",
+  "accepted.json": "378395299343d4f69311b622bb5921a08da9a0c2137f7b26e81ac4b34863fa72",
+  "parity.json": "b5e5fcfa51bb2315adc53753c81d95e89ffcf561c8e47cc26eb64b4b24098fd8",
+  "takes.json": "e44e3c177eedaa2573cd733b71ed8d3f3c264c51230f48dcb6e0435407bffea6",
+  "worker.json": "a6f075c10aff9f6274930cb654db6e1f7426ba396c1b398528ec94bd80c2c4c0",
+  "routes.json": "5346a3630c07f8e935fbafe7ef30cc635f3237091706a018413ea221958666c6",
+  "sound.json": "f0346dbeacf799ef8bde20814068b6e87695412013f83661b083aceb7d2b4872",
+  "excerpts.json": "9346c104c91718047cd98e895a018317bf9af479b2f927709f26b92634d02480",
+  "excerpts.mjs": "b3c01f41713afb83ce4f0c0d44dcd16c4e01db744eb6ccac09e6cbee05928b54"
+ }
+}

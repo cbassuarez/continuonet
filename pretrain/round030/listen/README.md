@@ -1,0 +1,9 @@
+# Checking both moments in the browser
+
+Run `node pretrain/round030/listen/check.mjs PORT` with the local R030 snapshot running, its saved links enabled and the matching native source file under `local/round030/takes-player-<first 12 checkpoint characters>`. The script tests each listed `memoryPairs` comparison. It writes `results.json` here and exits unsuccessfully if any comparison fails.
+
+1. [Replay](verify.mjs) the exact requests in order through one browser worker. Begin with no previous hand and give each later job the immediately preceding response. Reconstruct kept contacts using each cut, complete releases up to the cut and the measured pause. Check the result against the physical witness at 960 ticks per quarter, the native schedule and the saved link. The link codec rounds to 5 ms. Require matching serialized notes and the expected rounded times.
+2. Require identical intervening attacks, releases, finger assignments, transfers, clock, intervening MIDI and the same incoming observation features except the cue bit. Require a changed measured correction and a different set of right-hand pitches attacked at the target. Confirm the difference remains in the saved take.
+3. [Render](check.mjs) both windows from the decoded link through the site's own sampler at 44.1 kHz. Each begins on the preceding bass attack and includes only new strikes from that event and the measured event. This isolates the later comparison from decay of the earlier gesture. The checks use three serial renders on each side and the stereo samplewise median. Require RMS above 0.0001 on both sides and in the preceding window, prefix difference below 0.00001 through 20 ms before the event, and contrast peak above 0.001 and 100 times the largest deviation from a side's median. Keep all raw prefix peaks.
+
+These are checks on selected examples and the actual sample signal. The window renders omit older tails and give no evidence of listener preference.

@@ -1,0 +1,906 @@
+{
+  "instruments": {
+    "manifest_ids": 100,
+    "missing_calls_67_69_71": {
+      "harpsichord": 621,
+      "organ4": 61,
+      "organ8": 517,
+      "release": 621
+    },
+    "old_verified": {
+      "cache_paths": 65,
+      "decoded_pcm_matches": 100,
+      "flac_entries": 5918,
+      "git_blob_verified": 100,
+      "independent_takes_per_slot": 1,
+      "recorded_velocity_layers_per_slot": 1,
+      "stream_ids": 100
+    },
+    "panel_R024": {
+      "contacts": 4827,
+      "layers": {
+        "harpsichord": {
+          "contacts": 2579,
+          "distinct_recordings": 24,
+          "pitches": 35,
+          "range": [
+            36,
+            84
+          ],
+          "root_delta": {
+            "0": 1265,
+            "1": 1314
+          },
+          "top_missing": [
+            [
+              71,
+              224
+            ],
+            [
+              69,
+              215
+            ],
+            [
+              67,
+              182
+            ],
+            [
+              79,
+              170
+            ],
+            [
+              65,
+              113
+            ],
+            [
+              55,
+              84
+            ]
+          ]
+        },
+        "organ4": {
+          "contacts": 224,
+          "distinct_recordings": 16,
+          "fallback": 9,
+          "fallback_by_pitch": [
+            [
+              52,
+              5
+            ],
+            [
+              77,
+              1
+            ],
+            [
+              50,
+              1
+            ],
+            [
+              57,
+              1
+            ],
+            [
+              54,
+              1
+            ]
+          ],
+          "looped_before_join": 14,
+          "pitches": 21,
+          "range": [
+            50,
+            81
+          ],
+          "recorded_tails": 215,
+          "root_delta": {
+            "0": 118,
+            "1": 106
+          },
+          "short": 119,
+          "top_missing": [
+            [
+              67,
+              22
+            ],
+            [
+              71,
+              21
+            ],
+            [
+              69,
+              18
+            ],
+            [
+              65,
+              10
+            ],
+            [
+              59,
+              10
+            ],
+            [
+              79,
+              7
+            ]
+          ]
+        },
+        "organ8": {
+          "contacts": 2248,
+          "distinct_recordings": 24,
+          "fallback": 92,
+          "fallback_by_pitch": [
+            [
+              65,
+              32
+            ],
+            [
+              64,
+              31
+            ],
+            [
+              59,
+              7
+            ],
+            [
+              52,
+              5
+            ],
+            [
+              55,
+              4
+            ],
+            [
+              58,
+              4
+            ]
+          ],
+          "looped_before_join": 65,
+          "pitches": 35,
+          "range": [
+            36,
+            84
+          ],
+          "recorded_tails": 2156,
+          "root_delta": {
+            "0": 1097,
+            "1": 1151
+          },
+          "short": 1022,
+          "top_missing": [
+            [
+              69,
+              184
+            ],
+            [
+              67,
+              181
+            ],
+            [
+              71,
+              152
+            ],
+            [
+              79,
+              124
+            ],
+            [
+              65,
+              106
+            ],
+            [
+              55,
+              87
+            ]
+          ]
+        },
+        "release": {
+          "contacts": 2579,
+          "distinct_recordings": 24,
+          "pitches": 35,
+          "range": [
+            36,
+            84
+          ],
+          "root_delta": {
+            "-1": 11,
+            "0": 1288,
+            "1": 1280
+          },
+          "top_missing": [
+            [
+              71,
+              224
+            ],
+            [
+              69,
+              215
+            ],
+            [
+              67,
+              182
+            ],
+            [
+              79,
+              170
+            ],
+            [
+              65,
+              113
+            ],
+            [
+              55,
+              84
+            ]
+          ]
+        }
+      },
+      "mapping_keys": 51,
+      "replayed": 96
+    },
+    "unique_roots": {
+      "harpsichord": 25,
+      "organ4": 25,
+      "organ8": 25,
+      "release": 25
+    }
+  },
+  "performance": {
+    "mobile_R023_R024": {
+      "first_family": {
+        "double": 7,
+        "return": 14,
+        "shake": 6,
+        "single": 102
+      },
+      "hit_sites": 91,
+      "hits": 129,
+      "late": 33,
+      "median_attacks": 2,
+      "median_start": 0.14461,
+      "n": 14752,
+      "players": 6,
+      "sites": 457
+    },
+    "ninth_R021": {
+      "manual_rows": 28,
+      "places": 4,
+      "players": 7,
+      "rows": 140,
+      "takes": 70,
+      "works": 2
+    },
+    "players": 7,
+    "splits": {
+      "dev": {
+        "joins_R022_R024": {
+          "full": 64,
+          "full_breath": 9,
+          "near": 1874,
+          "thin": 122,
+          "thin_breath": 66
+        },
+        "players": 7,
+        "practice_R023": {
+          "pairs": 1355,
+          "positive": 17,
+          "ranked_takes": 10,
+          "spans": 2591,
+          "takes": 35
+        },
+        "return_R025": {
+          "lags": {
+            "16": null,
+            "8": null
+          },
+          "n": 375,
+          "pairs": 15
+        },
+        "support_R008": {
+          "locations": 69,
+          "n": 1401,
+          "omit5": 66,
+          "three": 1091,
+          "two": 244
+        },
+        "takes": 35,
+        "three_key_R022_R025": {
+          "compact": 638,
+          "down": 1,
+          "irregular": 24,
+          "up": 245
+        },
+        "two_key_R025": {
+          "all": {
+            "compact": 257,
+            "down": 9,
+            "up": 155
+          },
+          "free": {
+            "compact": 83,
+            "up": 33
+          },
+          "inner": {
+            "compact": 27,
+            "up": 2
+          },
+          "released": {
+            "compact": 7,
+            "up": 8
+          }
+        },
+        "two_key_takes": 32,
+        "works": [
+          "4"
+        ]
+      },
+      "test": {
+        "joins_R022_R024": {
+          "full": 44,
+          "full_breath": 33,
+          "near": 3163,
+          "thin": 123,
+          "thin_breath": 78
+        },
+        "players": 7,
+        "practice_R023": {
+          "pairs": 4560,
+          "positive": 41,
+          "ranked_takes": 14,
+          "spans": 3853,
+          "takes": 35
+        },
+        "return_R025": {
+          "lags": {
+            "16": {
+              "n": 62,
+              "pairs": 2,
+              "players": 7,
+              "works": 1
+            },
+            "8": null
+          },
+          "n": 824,
+          "pairs": 30
+        },
+        "support_R008": {
+          "locations": 80,
+          "n": 1568,
+          "omit5": 87,
+          "three": 1106,
+          "two": 375
+        },
+        "takes": 35,
+        "three_key_R022_R025": {
+          "compact": 1069,
+          "down": 5,
+          "irregular": 46,
+          "up": 243
+        },
+        "two_key_R025": {
+          "all": {
+            "compact": 424,
+            "down": 10,
+            "up": 154
+          },
+          "free": {
+            "compact": 184,
+            "down": 3,
+            "up": 45
+          },
+          "inner": {
+            "compact": 81,
+            "up": 1
+          },
+          "released": {
+            "compact": 12,
+            "up": 3
+          }
+        },
+        "two_key_takes": 34,
+        "works": [
+          "5"
+        ]
+      },
+      "train": {
+        "joins_R022_R024": {
+          "full": 68,
+          "full_breath": 66,
+          "near": 6490,
+          "thin": 169,
+          "thin_breath": 154
+        },
+        "players": 7,
+        "practice_R023": {
+          "pairs": 5753,
+          "positive": 71,
+          "ranked_takes": 36,
+          "spans": 8308,
+          "takes": 105
+        },
+        "return_R025": {
+          "lags": {
+            "16": {
+              "n": 131,
+              "pairs": 5,
+              "players": 7,
+              "works": 2
+            },
+            "8": {
+              "n": 168,
+              "pairs": 6,
+              "players": 7,
+              "works": 3
+            }
+          },
+          "n": 2688,
+          "pairs": 95
+        },
+        "support_R008": {
+          "locations": 190,
+          "n": 4031,
+          "omit5": 223,
+          "three": 3230,
+          "two": 578
+        },
+        "takes": 105,
+        "three_key_R022_R025": {
+          "compact": 2675,
+          "down": 6,
+          "irregular": 93,
+          "up": 661
+        },
+        "two_key_R025": {
+          "all": {
+            "compact": 802,
+            "down": 24,
+            "up": 278
+          },
+          "free": {
+            "compact": 320,
+            "down": 4,
+            "up": 79
+          },
+          "inner": {
+            "compact": 80,
+            "down": 2,
+            "up": 6
+          },
+          "released": {
+            "compact": 15,
+            "down": 2,
+            "up": 18
+          }
+        },
+        "two_key_takes": 99,
+        "works": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    "takes": 175
+  },
+  "scores": {
+    "dances_R025": {
+      "aliases": 4,
+      "external": {
+        "attributions": 1,
+        "bars": 590,
+        "groups": 15,
+        "ids_in_earlier_bar_credits": 0,
+        "labels": {
+          "C": 2,
+          "G": 2,
+          "S": 2,
+          "control": 9
+        },
+        "meter_membership": {
+          "C 3/8": 2,
+          "G 6/8": 2,
+          "S 12/8": 2,
+          "control 3/4": 9
+        },
+        "reported_unique": 394
+      },
+      "portable_exemplars": 18,
+      "retained": {
+        "attributions": 16,
+        "bars": 4530,
+        "groups": 53,
+        "ids_in_earlier_bar_credits": 7,
+        "labels": {
+          "A": 2,
+          "C": 12,
+          "G": 20,
+          "P": 5,
+          "S": 5,
+          "control": 9
+        },
+        "meter_membership": {
+          "A 4/4": 2,
+          "C 3/4": 10,
+          "C 3/8": 2,
+          "C 9/8": 2,
+          "G 12/16": 2,
+          "G 12/8": 5,
+          "G 2/2": 1,
+          "G 3/8": 2,
+          "G 4/4": 1,
+          "G 6/4": 1,
+          "G 6/8": 7,
+          "G 9/16": 1,
+          "P 3/2": 1,
+          "P 3/4": 3,
+          "P 4/4": 1,
+          "S 12/8": 3,
+          "S 6/8": 2,
+          "control 3/4": 9
+        },
+        "reported_unique": 2212
+      },
+      "reviewed": 57,
+      "training": {
+        "attributions": 14,
+        "bars": 3894,
+        "groups": 36,
+        "ids_in_earlier_bar_credits": 7,
+        "labels": {
+          "C": 10,
+          "G": 18,
+          "P": 5,
+          "S": 3
+        },
+        "meter_membership": {
+          "C 3/4": 10,
+          "C 9/8": 2,
+          "G 12/16": 2,
+          "G 12/8": 5,
+          "G 2/2": 1,
+          "G 3/8": 2,
+          "G 4/4": 1,
+          "G 6/4": 1,
+          "G 6/8": 5,
+          "G 9/16": 1,
+          "P 3/2": 1,
+          "P 3/4": 3,
+          "P 4/4": 1,
+          "S 12/8": 1,
+          "S 6/8": 2
+        },
+        "reported_unique": 1779
+      }
+    },
+    "keyboard_R024": {
+      "kept": 143,
+      "parts": {
+        "external_lower": {
+          "attacks": 3139,
+          "files": 36,
+          "groups": 4,
+          "labels": {
+            "grace": 1,
+            "mordent": 5,
+            "other": 8,
+            "plain": 3100,
+            "trill": 25
+          }
+        },
+        "external_upper": {
+          "attacks": 3506,
+          "files": 34,
+          "groups": 4,
+          "labels": {
+            "grace": 45,
+            "mordent": 32,
+            "other": 50,
+            "plain": 3258,
+            "trill": 121
+          }
+        },
+        "fresh_lower": {
+          "attacks": 3502,
+          "files": 23,
+          "groups": 23,
+          "labels": {
+            "plain": 3496,
+            "trill": 6
+          }
+        },
+        "train_lower": {
+          "attacks": 50653,
+          "files": 84,
+          "groups": 84,
+          "labels": {
+            "grace": 7,
+            "mordent": 4,
+            "plain": 50633,
+            "trill": 9
+          }
+        },
+        "train_upper": {
+          "attacks": 49889,
+          "files": 84,
+          "groups": 84,
+          "labels": {
+            "grace": 186,
+            "mordent": 11,
+            "other": 2,
+            "plain": 49567,
+            "trill": 123
+          }
+        }
+      },
+      "reviewed": 361
+    }
+  },
+  "vocabulary": {
+    "audio_reports_R022": {
+      "all_core": 5761,
+      "artist_names": 22,
+      "new_to_project": 0,
+      "training_core": {
+        "artists": 13,
+        "exact_previous_train": 1217,
+        "rows": 3614,
+        "tracks": 386,
+        "unique": 3614
+      },
+      "unique_track_hashes": 697,
+      "unique_v20_sources": 695
+    },
+    "beats15": {
+      "acoustic": {
+        "groups": 2801,
+        "names": 20
+      },
+      "midi": {
+        "groups": 85,
+        "names": 4
+      }
+    },
+    "clock01": 346,
+    "contours04": 13,
+    "division12": {
+      "donor_tags": 8,
+      "reflected": 0,
+      "signed_patterns": 2014,
+      "stored": 3832,
+      "with_relative_timing": 3106
+    },
+    "flourish11": {
+      "donor_tags": 8,
+      "reflected": 824,
+      "signed_patterns": 1068,
+      "stored": 1892,
+      "with_relative_timing": 1068
+    },
+    "gestures04": {
+      "crush": 63,
+      "return": 55,
+      "single": 48
+    },
+    "rules09": {
+      "books": {
+        "bovicelli": 6,
+        "dallacasa": 6,
+        "ganassi": 27,
+        "ortiz": 21,
+        "rognoni": 5
+      },
+      "by_use": {
+        "cadence": 42,
+        "division": 23
+      },
+      "id_count": 65,
+      "paths": 59,
+      "rows": 65
+    },
+    "scale13": {
+      "donor_tags": 8,
+      "reflected": 0,
+      "signed_patterns": 962,
+      "stored": 1790,
+      "with_relative_timing": 1445
+    },
+    "touch": {
+      "diminutions": 824,
+      "rolls": 2910
+    },
+    "touches": {
+      "labels": 24,
+      "rows": 9166,
+      "sites": 277,
+      "takes": 105
+    },
+    "union_no_reflections": {
+      "all_three_patterns": 337,
+      "signed_patterns": 2548,
+      "with_relative_timing": 3741
+    }
+  },
+  "written": {
+    "S01_R022_R024": {
+      "dev": {
+        "R024_active": 6579,
+        "R024_pairs": 4711,
+        "counts": {
+          "descending": 3503,
+          "other": 21141,
+          "rows": 6474,
+          "sixth": 186,
+          "third": 649
+        },
+        "descending_groups": 63,
+        "earlier_R008_train_paths": 96,
+        "earlier_R021_probe_train_keys": 52,
+        "earlier_R021_probe_train_paths": 104,
+        "files": 109,
+        "groups": 64,
+        "groups_matching_R008_train_paths": 58,
+        "groups_matching_R021_probe_train_paths": 59,
+        "groups_with_no_matching_train_path": 0,
+        "sixth_groups": 36,
+        "third_groups": 57
+      },
+      "test": {
+        "R024_active": 5385,
+        "R024_pairs": 4040,
+        "counts": {
+          "descending": 2695,
+          "other": 18932,
+          "rows": 5021,
+          "sixth": 132,
+          "third": 483
+        },
+        "descending_groups": 63,
+        "earlier_R008_train_paths": 87,
+        "earlier_R021_probe_train_keys": 45,
+        "earlier_R021_probe_train_paths": 86,
+        "files": 98,
+        "groups": 64,
+        "groups_matching_R008_train_paths": 58,
+        "groups_matching_R021_probe_train_paths": 52,
+        "groups_with_no_matching_train_path": 0,
+        "sixth_groups": 38,
+        "third_groups": 48
+      },
+      "train": {
+        "R024_active": 28762,
+        "R024_pairs": 21077,
+        "counts": {
+          "descending": 14671,
+          "other": 94470,
+          "rows": 26805,
+          "sixth": 783,
+          "third": 2753
+        },
+        "descending_groups": 245,
+        "earlier_R008_train_paths": 381,
+        "earlier_R021_probe_train_keys": 198,
+        "earlier_R021_probe_train_paths": 393,
+        "files": 428,
+        "groups": 247,
+        "groups_matching_R008_train_paths": 224,
+        "groups_matching_R021_probe_train_paths": 216,
+        "groups_with_no_matching_train_path": 4,
+        "sixth_groups": 165,
+        "third_groups": 221
+      }
+    },
+    "period_R008": {
+      "file_hashes": 712,
+      "files": 712,
+      "groups": 482,
+      "lines": 1824,
+      "templates": {
+        "all_mobile": 49060,
+        "all_shapes": 2652,
+        "covered_examples": 45861,
+        "mobile_within_bounds": 47733,
+        "supported": 927
+      },
+      "windows": 255184
+    },
+    "satb_R021": {
+      "9": {
+        "held_inside": 2,
+        "hits": 64,
+        "rows": 86,
+        "scores": 48
+      },
+      "9-8": {
+        "held_inside": 9,
+        "hits": 29,
+        "rows": 35,
+        "scores": 28
+      }
+    },
+    "scaling_R022": {
+      "247/20/base": {
+        "coefficients": 923,
+        "loss_mean": 0.396253
+      },
+      "247/200/base": {
+        "coefficients": 9203,
+        "loss_mean": 0.3991
+      },
+      "247/2000/base": {
+        "coefficients": 92003,
+        "loss_mean": 0.409653
+      },
+      "25/20/base": {
+        "coefficients": 923,
+        "loss_mean": 0.46346
+      },
+      "25/20/duplicate": {
+        "coefficients": 923,
+        "loss_mean": 0.49757
+      },
+      "25/200/base": {
+        "coefficients": 9203,
+        "loss_mean": 0.466702
+      },
+      "25/2000/base": {
+        "coefficients": 92003,
+        "loss_mean": 0.464134
+      },
+      "3/20/base": {
+        "coefficients": 923,
+        "loss_mean": 0.561397
+      },
+      "3/20/duplicate": {
+        "coefficients": 923,
+        "loss_mean": 1.537377
+      },
+      "3/200/base": {
+        "coefficients": 9203,
+        "loss_mean": 0.551407
+      },
+      "3/2000/base": {
+        "coefficients": 92003,
+        "loss_mean": 0.553654
+      }
+    },
+    "voices_R021": {
+      "dev": {
+        "files": 165,
+        "groups": 116,
+        "kinds": {
+          "different": 2458,
+          "direct": 1411,
+          "held": 566,
+          "reattack": 11,
+          "suspension": 148
+        },
+        "overlap_period_train_files": 0,
+        "rows": 4594
+      },
+      "test": {
+        "files": 270,
+        "groups": 150,
+        "kinds": {
+          "different": 3514,
+          "direct": 1886,
+          "held": 1030,
+          "reattack": 92,
+          "suspension": 105
+        },
+        "overlap_period_train_files": 0,
+        "rows": 6627
+      },
+      "train": {
+        "files": 799,
+        "groups": 402,
+        "kinds": {
+          "different": 14371,
+          "direct": 9305,
+          "held": 2954,
+          "reattack": 51,
+          "suspension": 822
+        },
+        "overlap_period_train_files": 523,
+        "rows": 27503
+      }
+    }
+  }
+}

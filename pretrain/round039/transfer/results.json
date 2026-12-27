@@ -1,0 +1,1444 @@
+{
+ "pins": {
+  "capture": "00ae574148a04965bd8aa40be5e8a5e464c2933aa198e43a1235f385205972a8",
+  "freeze": "5cde0071385251909e97396484276b5fc8895b337141fa79e39d4b69e5c238e2",
+  "panel": "cdc43a090b7b6083b75650886e3cf10c2c1a7bc84fe088fe531b54c806fb6a38",
+  "round038/player-16c2763d2d43": {
+   "archive": "782938bdeb41d9b4dfa7d118158bf5b725aef2a4eae5547788a2d6f9babbe669",
+   "results": "fc98a01632fccf104d92535715be4ee2c35208f9cf35cce1742ecead5f45964f"
+  },
+  "round039/player-4229d35dfbfe": {
+   "archive": "c62a35688a04e33beefb675fbd6d6a41ca64986f73c839c4e99ca72a4f4947e7",
+   "results": "cb2d5857856317264b99ddea8369e1dbe83af05b96b270bb68d142381e6716e0"
+  },
+  "verify": "391beb2e92efed5cd3ad1533c46297a301ff94c4208387d12e3e389b92383691",
+  "pairs": "3ae72321682234000e5a5881e6855acb4dac74ca44f94f4a4e10b9199bd3e3f4",
+  "counts": "716c710fc7016161e9ce0c53f08a11f9c6c4e2e943c671ebe5d60c96f31528f1"
+ },
+ "overall": {
+  "requests": 96,
+  "designs": 12,
+  "written": 288,
+  "old": {
+   "played": 96,
+   "all_correct": 66,
+   "native_complete": 66,
+   "correct": 243,
+   "joins": 288,
+   "faults": {
+    "tie": 34,
+    "ranks": 24,
+    "coverage": 20,
+    "third": 5
+   },
+   "tie_modes": {
+    "from_seventh": 177,
+    "earlier_through_probe": 74,
+    "renewed": 29,
+    "released": 5,
+    "earlier_short": 3
+   },
+   "potential_early_extensions": 29,
+   "failed_with_candidate": 17,
+   "target_probe": 243
+  },
+  "new": {
+   "played": 96,
+   "all_correct": 75,
+   "native_complete": 75,
+   "correct": 256,
+   "joins": 288,
+   "faults": {
+    "tie": 24,
+    "ranks": 18,
+    "coverage": 16,
+    "third": 3
+   },
+   "tie_modes": {
+    "from_seventh": 178,
+    "earlier_through_probe": 83,
+    "renewed": 21,
+    "released": 3,
+    "earlier_short": 3
+   },
+   "potential_early_extensions": 19,
+   "failed_with_candidate": 7,
+   "target_probe": 251
+  },
+  "changed": 9,
+  "proofs": 9,
+  "changed_designs": 5,
+  "unchanged": 87,
+  "gained": 9,
+  "lost": 0,
+  "improved_by_role": {
+   "return": 9,
+   "pre-ending": 4
+  },
+  "lost_by_role": {},
+  "gained_positions": 13,
+  "lost_positions": 0,
+  "right_attacks_before": 940,
+  "right_attacks_after": 851,
+  "upper_activity_before": 645,
+  "upper_activity_after": 558,
+  "additional_omissions": 3,
+  "initial_fault_open": [
+   4,
+   9,
+   13,
+   34,
+   35,
+   37,
+   38,
+   39,
+   61,
+   73,
+   77,
+   82,
+   85,
+   86,
+   87
+  ],
+  "left_locked": 203,
+  "earlier_right_locked": 493,
+  "later_new_fingers": 16,
+  "target_probe": {
+   "gained": 8,
+   "lost": 0
+  },
+  "approach_probe": {
+   "gained": 6,
+   "lost": 0
+  }
+ },
+ "by": {
+  "depth": {
+   "0": {
+    "requests": 32,
+    "designs": 4,
+    "written": 96,
+    "old": {
+     "played": 32,
+     "all_correct": 28,
+     "native_complete": 28,
+     "correct": 88,
+     "joins": 96,
+     "faults": {
+      "tie": 8,
+      "ranks": 2,
+      "coverage": 2
+     },
+     "tie_modes": {
+      "renewed": 8,
+      "from_seventh": 88
+     },
+     "potential_early_extensions": 0,
+     "failed_with_candidate": 0,
+     "target_probe": 92
+    },
+    "new": {
+     "played": 32,
+     "all_correct": 28,
+     "native_complete": 28,
+     "correct": 88,
+     "joins": 96,
+     "faults": {
+      "tie": 8,
+      "ranks": 2,
+      "coverage": 2
+     },
+     "tie_modes": {
+      "renewed": 8,
+      "from_seventh": 88
+     },
+     "potential_early_extensions": 0,
+     "failed_with_candidate": 0,
+     "target_probe": 92
+    },
+    "changed": 0,
+    "proofs": 0,
+    "changed_designs": 0,
+    "unchanged": 32,
+    "gained": 0,
+    "lost": 0,
+    "improved_by_role": {},
+    "lost_by_role": {},
+    "gained_positions": 0,
+    "lost_positions": 0,
+    "right_attacks_before": 0,
+    "right_attacks_after": 0,
+    "upper_activity_before": 0,
+    "upper_activity_after": 0,
+    "additional_omissions": 0,
+    "initial_fault_open": [],
+    "left_locked": 0,
+    "earlier_right_locked": 0,
+    "later_new_fingers": 0,
+    "target_probe": {
+     "gained": 0,
+     "lost": 0
+    },
+    "approach_probe": {
+     "gained": 0,
+     "lost": 0
+    }
+   },
+   "2": {
+    "requests": 32,
+    "designs": 4,
+    "written": 96,
+    "old": {
+     "played": 32,
+     "all_correct": 15,
+     "native_complete": 15,
+     "correct": 70,
+     "joins": 96,
+     "faults": {
+      "ranks": 16,
+      "tie": 20,
+      "coverage": 12,
+      "third": 3
+     },
+     "tie_modes": {
+      "from_seventh": 40,
+      "released": 5,
+      "earlier_through_probe": 35,
+      "renewed": 15,
+      "earlier_short": 1
+     },
+     "potential_early_extensions": 19,
+     "failed_with_candidate": 14,
+     "target_probe": 71
+    },
+    "new": {
+     "played": 32,
+     "all_correct": 23,
+     "native_complete": 23,
+     "correct": 82,
+     "joins": 96,
+     "faults": {
+      "ranks": 11,
+      "tie": 11,
+      "coverage": 9,
+      "third": 1
+     },
+     "tie_modes": {
+      "from_seventh": 41,
+      "released": 3,
+      "earlier_through_probe": 43,
+      "renewed": 8,
+      "earlier_short": 1
+     },
+     "potential_early_extensions": 10,
+     "failed_with_candidate": 5,
+     "target_probe": 78
+    },
+    "changed": 8,
+    "proofs": 8,
+    "changed_designs": 4,
+    "unchanged": 24,
+    "gained": 8,
+    "lost": 0,
+    "improved_by_role": {
+     "return": 8,
+     "pre-ending": 4
+    },
+    "lost_by_role": {},
+    "gained_positions": 12,
+    "lost_positions": 0,
+    "right_attacks_before": 830,
+    "right_attacks_after": 754,
+    "upper_activity_before": 568,
+    "upper_activity_after": 495,
+    "additional_omissions": 3,
+    "initial_fault_open": [
+     9,
+     13,
+     34,
+     35,
+     37,
+     38,
+     39,
+     61,
+     82,
+     85,
+     86,
+     87
+    ],
+    "left_locked": 180,
+    "earlier_right_locked": 439,
+    "later_new_fingers": 14,
+    "target_probe": {
+     "gained": 7,
+     "lost": 0
+    },
+    "approach_probe": {
+     "gained": 6,
+     "lost": 0
+    }
+   },
+   "3": {
+    "requests": 32,
+    "designs": 4,
+    "written": 96,
+    "old": {
+     "played": 32,
+     "all_correct": 23,
+     "native_complete": 23,
+     "correct": 85,
+     "joins": 96,
+     "faults": {
+      "tie": 6,
+      "ranks": 6,
+      "coverage": 6,
+      "third": 2
+     },
+     "tie_modes": {
+      "from_seventh": 49,
+      "earlier_through_probe": 39,
+      "renewed": 6,
+      "earlier_short": 2
+     },
+     "potential_early_extensions": 10,
+     "failed_with_candidate": 3,
+     "target_probe": 80
+    },
+    "new": {
+     "played": 32,
+     "all_correct": 24,
+     "native_complete": 24,
+     "correct": 86,
+     "joins": 96,
+     "faults": {
+      "tie": 5,
+      "ranks": 5,
+      "coverage": 5,
+      "third": 2
+     },
+     "tie_modes": {
+      "from_seventh": 49,
+      "earlier_through_probe": 40,
+      "renewed": 5,
+      "earlier_short": 2
+     },
+     "potential_early_extensions": 9,
+     "failed_with_candidate": 2,
+     "target_probe": 81
+    },
+    "changed": 1,
+    "proofs": 1,
+    "changed_designs": 1,
+    "unchanged": 31,
+    "gained": 1,
+    "lost": 0,
+    "improved_by_role": {
+     "return": 1
+    },
+    "lost_by_role": {},
+    "gained_positions": 1,
+    "lost_positions": 0,
+    "right_attacks_before": 110,
+    "right_attacks_after": 97,
+    "upper_activity_before": 77,
+    "upper_activity_after": 63,
+    "additional_omissions": 0,
+    "initial_fault_open": [
+     4,
+     73,
+     77
+    ],
+    "left_locked": 23,
+    "earlier_right_locked": 54,
+    "later_new_fingers": 2,
+    "target_probe": {
+     "gained": 1,
+     "lost": 0
+    },
+    "approach_probe": {
+     "gained": 0,
+     "lost": 0
+    }
+   }
+  },
+  "instrument": {
+   "harpsichord": {
+    "requests": 48,
+    "changed": 2,
+    "gained": 2,
+    "lost": 0,
+    "gained_positions": 4,
+    "lost_positions": 0
+   },
+   "organ": {
+    "requests": 48,
+    "changed": 7,
+    "gained": 7,
+    "lost": 0,
+    "gained_positions": 9,
+    "lost_positions": 0
+   }
+  },
+  "degree": {
+   "V": {
+    "requests": 48,
+    "changed": 2,
+    "gained": 2,
+    "lost": 0,
+    "gained_positions": 3,
+    "lost_positions": 0
+   },
+   "v": {
+    "requests": 48,
+    "changed": 7,
+    "gained": 7,
+    "lost": 0,
+    "gained_positions": 10,
+    "lost_positions": 0
+   }
+  },
+  "design": {
+   "Am-6/8-0": {
+    "requests": 8,
+    "changed": 0,
+    "gained": 0,
+    "lost": 0,
+    "gained_positions": 0,
+    "lost_positions": 0
+   },
+   "Am-6/8-2": {
+    "requests": 8,
+    "changed": 1,
+    "gained": 1,
+    "lost": 0,
+    "gained_positions": 1,
+    "lost_positions": 0
+   },
+   "Am-6/8-3": {
+    "requests": 8,
+    "changed": 0,
+    "gained": 0,
+    "lost": 0,
+    "gained_positions": 0,
+    "lost_positions": 0
+   },
+   "Cm-4/4-0": {
+    "requests": 8,
+    "changed": 0,
+    "gained": 0,
+    "lost": 0,
+    "gained_positions": 0,
+    "lost_positions": 0
+   },
+   "Cm-4/4-2": {
+    "requests": 8,
+    "changed": 2,
+    "gained": 2,
+    "lost": 0,
+    "gained_positions": 4,
+    "lost_positions": 0
+   },
+   "Cm-4/4-3": {
+    "requests": 8,
+    "changed": 0,
+    "gained": 0,
+    "lost": 0,
+    "gained_positions": 0,
+    "lost_positions": 0
+   },
+   "Dm-3/4-0": {
+    "requests": 8,
+    "changed": 0,
+    "gained": 0,
+    "lost": 0,
+    "gained_positions": 0,
+    "lost_positions": 0
+   },
+   "Dm-3/4-2": {
+    "requests": 8,
+    "changed": 1,
+    "gained": 1,
+    "lost": 0,
+    "gained_positions": 1,
+    "lost_positions": 0
+   },
+   "Dm-3/4-3": {
+    "requests": 8,
+    "changed": 0,
+    "gained": 0,
+    "lost": 0,
+    "gained_positions": 0,
+    "lost_positions": 0
+   },
+   "Gm-2/4-0": {
+    "requests": 8,
+    "changed": 0,
+    "gained": 0,
+    "lost": 0,
+    "gained_positions": 0,
+    "lost_positions": 0
+   },
+   "Gm-2/4-2": {
+    "requests": 8,
+    "changed": 4,
+    "gained": 4,
+    "lost": 0,
+    "gained_positions": 6,
+    "lost_positions": 0
+   },
+   "Gm-2/4-3": {
+    "requests": 8,
+    "changed": 1,
+    "gained": 1,
+    "lost": 0,
+    "gained_positions": 1,
+    "lost_positions": 0
+   }
+  }
+ },
+ "changed": [
+  {
+   "index": 9,
+   "design": "Cm-4/4-2",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "proof": {
+    "added": 43,
+    "added_omissions": [],
+    "approach": 12,
+    "changed_assignments": 2,
+    "changed_fingers": 1,
+    "delta_attacks": {
+     "13": -6,
+     "14": -1,
+     "15": -4,
+     "16": 3,
+     "17": -5,
+     "18": -1,
+     "19": -6,
+     "21": 1
+    },
+    "earlier_positions": 2,
+    "earlier_right": 52,
+    "end": 24960,
+    "finger": 1,
+    "join": 21120,
+    "left": 23,
+    "original": 20342,
+    "pitch": 67,
+    "previous_source": true,
+    "probe": 21504,
+    "removed": 62,
+    "route_failures": [
+     "Earlier action or left hand",
+     "Earlier action or left hand",
+     "Earlier action or left hand"
+    ],
+    "slot": 10,
+    "start": 19200,
+    "tick": 16345
+   },
+   "old": "f2eacd8cd0fa4d1600a2a5fe8562804579c25c0af60733e5a6a50923542fc8f2",
+   "new": "f4ea88145350050863dab89aa5ff1ddadda2e4522aadb367fd0df96717ed5657",
+   "earlier_fingers": "f1f24f9adf1f6884c8339f1064785eae259ee6f41ac348176a954c14db60400b",
+   "new_fingers": "6baca87f20df7ce803d8669fff4642abc7105b73feea9287033c5d200d83933b",
+   "faults": {
+    "13": [
+     "ranks",
+     "tie"
+    ],
+    "20": [
+     "ranks",
+     "coverage"
+    ]
+   },
+   "right": [
+    113,
+    94
+   ],
+   "active": [
+    80,
+    59
+   ]
+  },
+  {
+   "index": 13,
+   "design": "Cm-4/4-2",
+   "degree": "v",
+   "instrument": "organ",
+   "proof": {
+    "added": 52,
+    "added_omissions": [],
+    "approach": 12,
+    "changed_assignments": 4,
+    "changed_fingers": 2,
+    "delta_attacks": {
+     "13": -7,
+     "15": 2,
+     "16": 2,
+     "17": -6,
+     "19": 1,
+     "21": 1
+    },
+    "earlier_positions": 2,
+    "earlier_right": 52,
+    "end": 24960,
+    "finger": 1,
+    "join": 21120,
+    "left": 23,
+    "original": 21120,
+    "pitch": 67,
+    "previous_source": true,
+    "probe": 21504,
+    "removed": 59,
+    "route_failures": [
+     "Earlier action or left hand",
+     "Earlier action or left hand",
+     "Earlier action or left hand"
+    ],
+    "slot": 10,
+    "start": 19200,
+    "tick": 16345
+   },
+   "old": "db57472fa1143c8535125c38066517eee69a2d8024692928d5b515e4c33b1334",
+   "new": "1dcc0882e5498cb4861428acb91ac705cc5b506de258749c32e872a692552c52",
+   "earlier_fingers": "5b887b55ec99d59872408f93509ae9bd2f8c1cceeb7db24a37abb3e549c909f4",
+   "new_fingers": "ea008709cff4ed85b0e27d0828b7db7800446052cfd51f57ce7c0dc4c4ade6ca",
+   "faults": {
+    "13": [
+     "ranks",
+     "tie",
+     "third"
+    ],
+    "20": [
+     "ranks",
+     "coverage"
+    ]
+   },
+   "right": [
+    110,
+    103
+   ],
+   "active": [
+    78,
+    73
+   ]
+  },
+  {
+   "index": 37,
+   "design": "Dm-3/4-2",
+   "degree": "v",
+   "instrument": "organ",
+   "proof": {
+    "added": 31,
+    "added_omissions": [],
+    "approach": 12,
+    "changed_assignments": 4,
+    "changed_fingers": 0,
+    "delta_attacks": {
+     "12": 3,
+     "13": -6,
+     "14": -1,
+     "16": 2,
+     "17": 1,
+     "18": 5,
+     "19": -4
+    },
+    "earlier_positions": 2,
+    "earlier_right": 41,
+    "end": 18240,
+    "finger": 4,
+    "join": 15360,
+    "left": 21,
+    "original": 15170,
+    "pitch": 81,
+    "previous_source": true,
+    "probe": 15744,
+    "removed": 31,
+    "route_failures": [
+     "Earlier action or left hand",
+     "Earlier action or left hand",
+     "Earlier action or left hand"
+    ],
+    "slot": 10,
+    "start": 14400,
+    "tick": 12515
+   },
+   "old": "ebc446d91d7eb8f08a3601893932f701625130e6ec79c19c7cc9018fd0a552e5",
+   "new": "229ea718c2cee4be32a0ad8766991427d2771c7b29727fbc1732d938f07f3cab",
+   "earlier_fingers": "90558ec1aff39e7a928ac47c07974015a4a4f95544a341dc476095dfb18fcacd",
+   "new_fingers": "84bbb27f21f6f615efa14147d6ac74e05088621f90096c0ee3f08a38ff4d6b72",
+   "faults": {
+    "13": [
+     "tie"
+    ]
+   },
+   "right": [
+    75,
+    75
+   ],
+   "active": [
+    38,
+    41
+   ]
+  },
+  {
+   "index": 61,
+   "design": "Am-6/8-2",
+   "degree": "v",
+   "instrument": "organ",
+   "proof": {
+    "added": 24,
+    "added_omissions": [],
+    "approach": 12,
+    "changed_assignments": 6,
+    "changed_fingers": 3,
+    "delta_attacks": {
+     "12": -1,
+     "13": -7,
+     "15": 2,
+     "16": 1,
+     "17": -4
+    },
+    "earlier_positions": 2,
+    "earlier_right": 53,
+    "end": 23671,
+    "finger": 2,
+    "join": 21600,
+    "left": 21,
+    "original": 20549,
+    "pitch": 64,
+    "previous_source": true,
+    "probe": 21888,
+    "removed": 33,
+    "route_failures": [
+     "Earlier action or left hand",
+     "Earlier action or left hand",
+     "Earlier action or left hand"
+    ],
+    "slot": 10,
+    "start": 20160,
+    "tick": 15875
+   },
+   "old": "ceb6a7ae9f728b39c586fe36aa6c7bda3152b43c1a1582ec858129d5d847a1b8",
+   "new": "268be2db8de0b67b4af119fbb5523be36d850bef377ad9ef8f315881f0cd24f6",
+   "earlier_fingers": "4a53f8eceb031710f17e20c5e497416cbf20e5d98b639a4b483aeec4e5b07db0",
+   "new_fingers": "ae10d08c569871da39b7f8423799bb4b8d2f6140fb60905255321eb68359bf54",
+   "faults": {
+    "13": [
+     "tie"
+    ]
+   },
+   "right": [
+    105,
+    96
+   ],
+   "active": [
+    75,
+    65
+   ]
+  },
+  {
+   "index": 77,
+   "design": "Gm-2/4-3",
+   "degree": "v",
+   "instrument": "organ",
+   "proof": {
+    "added": 29,
+    "added_omissions": [],
+    "approach": 12,
+    "changed_assignments": 6,
+    "changed_fingers": 2,
+    "delta_attacks": {
+     "12": -3,
+     "13": -6,
+     "14": -1,
+     "15": -3,
+     "16": 1,
+     "17": 1,
+     "19": -2
+    },
+    "earlier_positions": 3,
+    "earlier_right": 54,
+    "end": 20160,
+    "finger": 3,
+    "join": 17280,
+    "left": 23,
+    "original": 16395,
+    "pitch": 74,
+    "previous_source": true,
+    "probe": 17664,
+    "removed": 42,
+    "route_failures": [
+     "Earlier action or left hand",
+     "Earlier action or left hand",
+     "Earlier action or left hand"
+    ],
+    "slot": 9,
+    "start": 15360,
+    "tick": 11520
+   },
+   "old": "82b4a7f71343fc208436142e3d40c1b549a2c4b2df4af5deb7b49c98f521e565",
+   "new": "4dd4ce2e3db3185bcc0236f9520535094be6fd8a062e9cfaa7c9fdd6c7b6365b",
+   "earlier_fingers": "af12ca96a637bd1574fdaae6ad8c1e2ac36a7ac1ada0f64a4da073820caac5ae",
+   "new_fingers": "4bc5e876ddc46bad3ff6e39899f8d5bf2b742d7188e7de9758670d414bfe5c89",
+   "faults": {
+    "13": [
+     "ranks",
+     "tie",
+     "coverage"
+    ]
+   },
+   "right": [
+    110,
+    97
+   ],
+   "active": [
+    77,
+    63
+   ]
+  },
+  {
+   "index": 82,
+   "design": "Gm-2/4-2",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "proof": {
+    "added": 15,
+    "added_omissions": [
+     12
+    ],
+    "approach": 12,
+    "changed_assignments": 5,
+    "changed_fingers": 2,
+    "delta_attacks": {
+     "12": -6,
+     "13": -5,
+     "14": -1,
+     "19": 2,
+     "20": -3
+    },
+    "earlier_positions": 2,
+    "earlier_right": 64,
+    "end": 19968,
+    "finger": 2,
+    "join": 17280,
+    "left": 23,
+    "original": 16569,
+    "pitch": 74,
+    "previous_source": true,
+    "probe": 17664,
+    "removed": 28,
+    "route_failures": [
+     "Earlier action or left hand",
+     "Earlier action or left hand",
+     "Earlier action or left hand"
+    ],
+    "slot": 10,
+    "start": 15360,
+    "tick": 13581
+   },
+   "old": "4735f9b333dfb1e229fa1ec39f270a020e61ce0fc5cc89b0b9077f9086b6479d",
+   "new": "5ff31f3a7e2a91ee2b106a98b11a0aa005733e64fa44b534c6203a2dc4ab26c8",
+   "earlier_fingers": "166abc67b06d4fc2565f924dc6884d70ce4f317aabde1b4f2aaab18c7c004356",
+   "new_fingers": "551d69f6115061c9ba297552196c7ac59e1f165aa677e6039dbbbe029a6dda31",
+   "faults": {
+    "13": [
+     "tie"
+    ],
+    "20": [
+     "tie"
+    ]
+   },
+   "right": [
+    110,
+    97
+   ],
+   "active": [
+    77,
+    64
+   ]
+  },
+  {
+   "index": 85,
+   "design": "Gm-2/4-2",
+   "degree": "v",
+   "instrument": "organ",
+   "proof": {
+    "added": 39,
+    "added_omissions": [],
+    "approach": 12,
+    "changed_assignments": 3,
+    "changed_fingers": 0,
+    "delta_attacks": {
+     "12": -3,
+     "13": -6,
+     "14": -1,
+     "15": 5,
+     "16": -3,
+     "17": -2,
+     "18": 2,
+     "19": 2,
+     "20": -8
+    },
+    "earlier_positions": 2,
+    "earlier_right": 47,
+    "end": 19989,
+    "finger": 3,
+    "join": 17280,
+    "left": 23,
+    "original": 16395,
+    "pitch": 74,
+    "previous_source": true,
+    "probe": 17664,
+    "removed": 53,
+    "route_failures": [
+     "Earlier action or left hand",
+     "Earlier action or left hand",
+     "Earlier action or left hand"
+    ],
+    "slot": 10,
+    "start": 15360,
+    "tick": 13505
+   },
+   "old": "b83a990ac8025211d0130f62dd177b52cd3a262906a2734361ace10e5d9f70a5",
+   "new": "20970d8288551457addf7fd1cee53f15050bdbca7b26f233ffe79964b0267406",
+   "earlier_fingers": "505c660c1830488c8a0f5ca8171d9af4f39266441a957d46266cef2fa1d77ebe",
+   "new_fingers": "c332e4339beea2f1da9417fe560dca6a2bce6f465f828d704f4abc2dba4baf36",
+   "faults": {
+    "13": [
+     "ranks",
+     "tie",
+     "coverage"
+    ],
+    "20": [
+     "third"
+    ]
+   },
+   "right": [
+    101,
+    87
+   ],
+   "active": [
+    67,
+    57
+   ]
+  },
+  {
+   "index": 86,
+   "design": "Gm-2/4-2",
+   "degree": "V",
+   "instrument": "organ",
+   "proof": {
+    "added": 19,
+    "added_omissions": [
+     12
+    ],
+    "approach": 12,
+    "changed_assignments": 5,
+    "changed_fingers": 3,
+    "delta_attacks": {
+     "12": -6,
+     "13": -5,
+     "15": 2,
+     "16": 1,
+     "19": 2
+    },
+    "earlier_positions": 2,
+    "earlier_right": 64,
+    "end": 20117,
+    "finger": 2,
+    "join": 17280,
+    "left": 23,
+    "original": 16569,
+    "pitch": 74,
+    "previous_source": true,
+    "probe": 17664,
+    "removed": 25,
+    "route_failures": [
+     "Earlier action or left hand",
+     "Earlier action or left hand",
+     "Earlier action or left hand"
+    ],
+    "slot": 10,
+    "start": 15360,
+    "tick": 13581
+   },
+   "old": "ef36d4a3bfa87e8bcbf28a9282edca4812f7560dfe19b7dbd2e9747a55f60c29",
+   "new": "670e10baa5bb0ff60738e64b2095ce3a7bbe9d510803249aa42762662103d08d",
+   "earlier_fingers": "86a5f1f9a2c8a773ffbaee52823a09fa43510431579258142d16a7d9b21a0ffc",
+   "new_fingers": "b826708d1e1d83f9597867a940a605a966d347b533c8370b9fa3ae0392105c72",
+   "faults": {
+    "13": [
+     "tie"
+    ]
+   },
+   "right": [
+    106,
+    100
+   ],
+   "active": [
+    74,
+    67
+   ]
+  },
+  {
+   "index": 87,
+   "design": "Gm-2/4-2",
+   "degree": "v",
+   "instrument": "organ",
+   "proof": {
+    "added": 25,
+    "added_omissions": [
+     12
+    ],
+    "approach": 12,
+    "changed_assignments": 4,
+    "changed_fingers": 3,
+    "delta_attacks": {
+     "12": -6,
+     "13": -6,
+     "15": 2,
+     "16": 1,
+     "19": 2,
+     "20": -1
+    },
+    "earlier_positions": 2,
+    "earlier_right": 66,
+    "end": 20117,
+    "finger": 2,
+    "join": 17280,
+    "left": 23,
+    "original": 16569,
+    "pitch": 74,
+    "previous_source": true,
+    "probe": 17664,
+    "removed": 33,
+    "route_failures": [
+     "Earlier action or left hand",
+     "Earlier action or left hand",
+     "Earlier action or left hand"
+    ],
+    "slot": 10,
+    "start": 15360,
+    "tick": 13581
+   },
+   "old": "aa4ddd74a65a39cc5edf2a7f73ee78e76590b5893a7bb15a8cf5faf46e30ffb2",
+   "new": "d927176641155f27a2198c519b199cbdc36fa6ab94289a7827cecb4a5d9d4f0f",
+   "earlier_fingers": "0c1f7fde47285aa19b2447596bab102106cb8422e7bfdcec939c026fa0f1fbdd",
+   "new_fingers": "c4b6dd8f9c0a0aab12548c170d5b966e9cefb8860f422271c144e22fe1e93bb9",
+   "faults": {
+    "13": [
+     "tie"
+    ]
+   },
+   "right": [
+    110,
+    102
+   ],
+   "active": [
+    79,
+    69
+   ]
+  }
+ ],
+ "remaining": [
+  {
+   "index": 3,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "20": [
+     "tie"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 4,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "20": [
+     "ranks",
+     "tie",
+     "coverage"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 7,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "13": [
+     "tie"
+    ],
+    "20": [
+     "tie"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 8,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "13": [
+     "ranks",
+     "tie"
+    ],
+    "20": [
+     "ranks",
+     "tie",
+     "coverage"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 12,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "6": [
+     "ranks",
+     "coverage"
+    ],
+    "13": [
+     "ranks",
+     "tie"
+    ],
+    "20": [
+     "ranks",
+     "tie",
+     "coverage"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 16,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "6": [
+     "tie"
+    ],
+    "13": [
+     "tie"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 17,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "6": [
+     "ranks",
+     "tie",
+     "coverage"
+    ],
+    "13": [
+     "tie"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 20,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "6": [
+     "tie"
+    ],
+    "13": [
+     "tie"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 21,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "6": [
+     "ranks",
+     "tie",
+     "coverage"
+    ],
+    "13": [
+     "tie"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 30,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "6": [
+     "third"
+    ],
+    "13": [
+     "third"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 34,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "13": [
+     "ranks",
+     "tie",
+     "coverage"
+    ]
+   },
+   "attempts": [
+    "ValueError: explicit figure below 20 percent coverage",
+    "ValueError: explicit figure below 20 percent coverage",
+    "ValueError: explicit figure below 20 percent coverage"
+   ],
+   "reason": null
+  },
+  {
+   "index": 35,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "13": [
+     "ranks",
+     "tie",
+     "third",
+     "coverage"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "ValueError: explicit figure below 20 percent coverage",
+    "ValueError: explicit figure below 20 percent coverage"
+   ],
+   "reason": null
+  },
+  {
+   "index": 38,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "6": [
+     "tie"
+    ],
+    "13": [
+     "ranks",
+     "coverage"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 39,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "6": [
+     "tie"
+    ],
+    "13": [
+     "tie"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 48,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "13": [
+     "ranks",
+     "coverage"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 49,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "13": [
+     "ranks",
+     "coverage"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 52,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "13": [
+     "ranks",
+     "coverage"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 59,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "13": [
+     "ranks",
+     "tie",
+     "coverage"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 62,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "13": [
+     "ranks",
+     "coverage"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 63,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "13": [
+     "ranks",
+     "tie",
+     "coverage"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  },
+  {
+   "index": 73,
+   "old": "played",
+   "new": "played",
+   "issues": {
+    "13": [
+     "ranks",
+     "tie",
+     "coverage"
+    ]
+   },
+   "attempts": [
+    "Earlier action or left hand",
+    "Earlier action or left hand",
+    "Earlier action or left hand"
+   ],
+   "reason": null
+  }
+ ],
+ "errors": []
+}

@@ -1,0 +1,9 @@
+# A legal earlier change in a four-chord statement
+
+Before testing the player, freeze eight original lines, six preassigned draws per line, both instruments on every draw, and event 1 counting from zero. Use one complete body and two preview attacks copied from its beginning. A repeated instrument or seed is a dependent variant. The two arms of every comparison share a single solve. No change to the reader, UI or running jobs.
+
+Play an uncontinued reading in sealed R029. Verify the MIDI and fingering. Judge the actual first four events with no prior history. From precisely that original reading request each archived R024 right-hand stroke in native order, once. No left-hand redistribution, alternate seed, selected clock or suppression. Recheck every accepted variant through the same four-event cut. Keep all failures. If several variants work report all, grouped by original draw. For one representative per class use the first retained stroke of each class in native order.
+
+Require a distinct verified MIDI file, the same score, timing map, registration, bass and every left-hand commitment. Beyond the right-hand strikes initiated at the cue, require every attack, full release and finger including transfers unchanged, through the preview. No edited key may cross the next attack. Check these invariants again in the committed four-event hand after the cut. Keep the final exit, obligations and tempo identical. Rebuild the existing five observation features on the four retained events only. Require exactly the same features except the one allowed bit. A stroke that sounds different without changing the bit is a negative control. Separate comparisons from distinct lines, draws and source performances.
+
+This is a source screen only. It has no information about a later decision. With incoming hand history each source must pass a fresh paired physical judgment using the identical incoming state before a streaming comparison can count.

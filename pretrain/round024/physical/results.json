@@ -1,0 +1,1516 @@
+{
+ "archive": "716a9f3652bb97977a10d01b4540038c418a8b127e1dbacf40d9d0ac4cb247ac",
+ "attempted": 186,
+ "declined": 0,
+ "unique": 124,
+ "fields": {
+  "contacts": 6599,
+  "transfers": 33,
+  "joins": 842,
+  "held_inner": 128,
+  "moving_inner": 124,
+  "nonexact": 0
+ },
+ "clauses": {
+  "shift": {
+   "attempted": 36,
+   "changed": 24,
+   "guarded": 6,
+   "strict": 3,
+   "unchanged_fingers": 10,
+   "refingered": 14,
+   "errors": {
+    "held_key": 15,
+    "earlier_release": 9
+   },
+   "heard": {
+    "thin": 9,
+    "breath": 13,
+    "full": 2
+   },
+   "tighter": 21,
+   "distinct_strict": 3,
+   "strict_breath": 2,
+   "strict_reduced": 0
+  },
+  "thin": {
+   "attempted": 36,
+   "changed": 6,
+   "guarded": 0,
+   "strict": 0,
+   "unchanged_fingers": 3,
+   "refingered": 3,
+   "errors": {
+    "earlier_release": 4,
+    "held_key": 6
+   },
+   "heard": {
+    "breath": 4,
+    "thin": 2
+   },
+   "tighter": 5,
+   "distinct_strict": 0,
+   "strict_breath": 0,
+   "strict_reduced": 0
+  },
+  "breath": {
+   "attempted": 36,
+   "changed": 19,
+   "guarded": 0,
+   "strict": 0,
+   "unchanged_fingers": 9,
+   "refingered": 10,
+   "errors": {
+    "held_key": 12,
+    "earlier_release": 11
+   },
+   "heard": {
+    "breath": 19
+   },
+   "tighter": 18,
+   "distinct_strict": 0,
+   "strict_breath": 0,
+   "strict_reduced": 0
+  },
+  "all": {
+   "attempted": 108,
+   "changed": 49,
+   "guarded": 6,
+   "strict": 3,
+   "unchanged_fingers": 22,
+   "refingered": 27,
+   "errors": {
+    "held_key": 33,
+    "earlier_release": 24
+   },
+   "heard": {
+    "thin": 11,
+    "breath": 36,
+    "full": 2
+   },
+   "tighter": 44,
+   "distinct_strict": 3,
+   "strict_breath": 2,
+   "strict_reduced": 0
+  }
+ },
+ "mechanics": {
+  "preparation": {
+   "attempted": 2,
+   "verified": 2,
+   "moving_inner": 1,
+   "leaps": 0,
+   "same_finger": 0,
+   "smallest_margin_ms": null,
+   "under_10_ms": 0
+  },
+  "shared": {
+   "attempted": 8,
+   "verified": 8,
+   "moving_inner": 8,
+   "leaps": 0,
+   "same_finger": 0,
+   "smallest_margin_ms": null,
+   "under_10_ms": 0
+  },
+  "inner": {
+   "attempted": 8,
+   "verified": 8,
+   "moving_inner": 12,
+   "leaps": 0,
+   "same_finger": 0,
+   "smallest_margin_ms": null,
+   "under_10_ms": 0
+  },
+  "leap": {
+   "attempted": 8,
+   "verified": 8,
+   "moving_inner": 13,
+   "leaps": 40,
+   "same_finger": 0,
+   "smallest_margin_ms": 14.808906250000007,
+   "under_10_ms": 0
+  },
+  "fast": {
+   "attempted": 8,
+   "verified": 8,
+   "moving_inner": 9,
+   "leaps": 40,
+   "same_finger": 0,
+   "smallest_margin_ms": 14.915199999999999,
+   "under_10_ms": 0
+  },
+  "repeat": {
+   "attempted": 8,
+   "verified": 8,
+   "moving_inner": 9,
+   "leaps": 16,
+   "same_finger": 2,
+   "smallest_margin_ms": 6.479903125000007,
+   "under_10_ms": 1
+  }
+ },
+ "examples": {
+  "reattacked": {
+   "source": [
+    "C",
+    3,
+    "harpsichord",
+    "near"
+   ],
+   "join": {
+    "event": 3,
+    "slot": 3,
+    "tick": 11520,
+    "marked": false,
+    "L": {
+     "before": [
+      55
+     ],
+     "after": [
+      48
+     ],
+     "shift": -7.0,
+     "first_slot_keys": [
+      48
+     ],
+     "entry_tick": 11520,
+     "entry_ms": 0.0,
+     "gap_ms": 21.380428125,
+     "silence_ms": 21.380428125,
+     "held": [],
+     "held_actions": [],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [],
+     "busy_before": [],
+     "busy_after": [
+      2
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 3008.09980625,
+     "peak_speed_keys_s": 0.9797198621275345,
+     "reposition": true,
+     "first_slot_peak": 1,
+     "breath": false,
+     "reduced": false,
+     "late_fill": false,
+     "valid_snapshot": true,
+     "bass_travel": {
+      "previous_action": 18,
+      "action": 42,
+      "fingers": [
+       1,
+       2
+      ],
+      "signed_keys": -4.0,
+      "gap_ms": 21.380428125,
+      "attack_ms": 3040.772,
+      "required_ms": 0,
+      "margin_ms": 21.380428125,
+      "overlap": false
+     }
+    },
+    "R": {
+     "before": [
+      74,
+      79,
+      83
+     ],
+     "after": [
+      79,
+      84
+     ],
+     "shift": 3.0,
+     "first_slot_keys": [
+      76,
+      79,
+      84
+     ],
+     "entry_tick": 11520,
+     "entry_ms": 0.0,
+     "gap_ms": 0.0,
+     "silence_ms": 0.0,
+     "held": [],
+     "held_actions": [],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [
+      79
+     ],
+     "busy_before": [
+      3
+     ],
+     "busy_after": [
+      2,
+      5
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 137.043425,
+     "peak_speed_keys_s": 5.846468521078784,
+     "reposition": true,
+     "first_slot_peak": 3,
+     "breath": false,
+     "reduced": false,
+     "late_fill": true,
+     "valid_snapshot": true
+    },
+    "motion": -7,
+    "choice": "near",
+    "obligations": [
+     {
+      "slot": 3,
+      "event": 3,
+      "tick": 11520,
+      "kind": "cantizans",
+      "source": 83,
+      "target": 84,
+      "rank": 2,
+      "release": 39,
+      "arrival": 41,
+      "exact": true
+     }
+    ]
+   }
+  },
+  "late_fill": {
+   "source": [
+    "C",
+    3,
+    "harpsichord",
+    "near"
+   ],
+   "join": {
+    "event": 3,
+    "slot": 3,
+    "tick": 11520,
+    "marked": false,
+    "L": {
+     "before": [
+      55
+     ],
+     "after": [
+      48
+     ],
+     "shift": -7.0,
+     "first_slot_keys": [
+      48
+     ],
+     "entry_tick": 11520,
+     "entry_ms": 0.0,
+     "gap_ms": 21.380428125,
+     "silence_ms": 21.380428125,
+     "held": [],
+     "held_actions": [],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [],
+     "busy_before": [],
+     "busy_after": [
+      2
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 3008.09980625,
+     "peak_speed_keys_s": 0.9797198621275345,
+     "reposition": true,
+     "first_slot_peak": 1,
+     "breath": false,
+     "reduced": false,
+     "late_fill": false,
+     "valid_snapshot": true,
+     "bass_travel": {
+      "previous_action": 18,
+      "action": 42,
+      "fingers": [
+       1,
+       2
+      ],
+      "signed_keys": -4.0,
+      "gap_ms": 21.380428125,
+      "attack_ms": 3040.772,
+      "required_ms": 0,
+      "margin_ms": 21.380428125,
+      "overlap": false
+     }
+    },
+    "R": {
+     "before": [
+      74,
+      79,
+      83
+     ],
+     "after": [
+      79,
+      84
+     ],
+     "shift": 3.0,
+     "first_slot_keys": [
+      76,
+      79,
+      84
+     ],
+     "entry_tick": 11520,
+     "entry_ms": 0.0,
+     "gap_ms": 0.0,
+     "silence_ms": 0.0,
+     "held": [],
+     "held_actions": [],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [
+      79
+     ],
+     "busy_before": [
+      3
+     ],
+     "busy_after": [
+      2,
+      5
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 137.043425,
+     "peak_speed_keys_s": 5.846468521078784,
+     "reposition": true,
+     "first_slot_peak": 3,
+     "breath": false,
+     "reduced": false,
+     "late_fill": true,
+     "valid_snapshot": true
+    },
+    "motion": -7,
+    "choice": "near",
+    "obligations": [
+     {
+      "slot": 3,
+      "event": 3,
+      "tick": 11520,
+      "kind": "cantizans",
+      "source": 83,
+      "target": 84,
+      "rank": 2,
+      "release": 39,
+      "arrival": 41,
+      "exact": true
+     }
+    ]
+   }
+  },
+  "lost_hold": {
+   "source": [
+    "C",
+    3,
+    "harpsichord",
+    "shift"
+   ],
+   "original": {
+    "event": 4,
+    "slot": 4,
+    "tick": 15360,
+    "marked": true,
+    "L": {
+     "before": [
+      48
+     ],
+     "after": [
+      45
+     ],
+     "shift": -3.0,
+     "first_slot_keys": [
+      45
+     ],
+     "entry_tick": 15360,
+     "entry_ms": 0.0,
+     "gap_ms": 24.8205375,
+     "silence_ms": 24.8205375,
+     "held": [],
+     "held_actions": [],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [],
+     "busy_before": [],
+     "busy_after": [
+      3
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 6576.13180625,
+     "peak_speed_keys_s": null,
+     "reposition": true,
+     "first_slot_peak": 1,
+     "breath": false,
+     "reduced": false,
+     "late_fill": false,
+     "valid_snapshot": true,
+     "bass_travel": {
+      "previous_action": 42,
+      "action": 45,
+      "fingers": [
+       2,
+       3
+      ],
+      "signed_keys": -2.0,
+      "gap_ms": 24.8205375,
+      "attack_ms": 3530.032,
+      "required_ms": 0,
+      "margin_ms": 24.8205375,
+      "overlap": false
+     }
+    },
+    "R": {
+     "before": [
+      79,
+      84
+     ],
+     "after": [
+      76,
+      84
+     ],
+     "shift": -1.5,
+     "first_slot_keys": [
+      72,
+      74,
+      76,
+      77,
+      79,
+      81,
+      84
+     ],
+     "entry_tick": 15360,
+     "entry_ms": 0.0,
+     "gap_ms": -620.9186239583333,
+     "silence_ms": 0.0,
+     "held": [
+      76
+     ],
+     "held_actions": [
+      43
+     ],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [
+      84
+     ],
+     "busy_before": [
+      1
+     ],
+     "busy_after": [
+      1,
+      5
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 116.36046979166667,
+     "peak_speed_keys_s": 26.74129270083045,
+     "reposition": true,
+     "first_slot_peak": 3,
+     "breath": false,
+     "reduced": false,
+     "late_fill": true,
+     "valid_snapshot": true
+    },
+    "motion": -3,
+    "choice": "near",
+    "obligations": []
+   },
+   "proposal": {
+    "event": 4,
+    "slot": 4,
+    "tick": 15360,
+    "marked": true,
+    "L": {
+     "before": [
+      48
+     ],
+     "after": [
+      45
+     ],
+     "shift": -3.0,
+     "first_slot_keys": [
+      45
+     ],
+     "entry_tick": 15360,
+     "entry_ms": 0.0,
+     "gap_ms": 24.8205375,
+     "silence_ms": 24.8205375,
+     "held": [],
+     "held_actions": [],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [],
+     "busy_before": [],
+     "busy_after": [
+      3
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 6576.13180625,
+     "peak_speed_keys_s": null,
+     "reposition": true,
+     "first_slot_peak": 1,
+     "breath": false,
+     "reduced": false,
+     "late_fill": false,
+     "valid_snapshot": true,
+     "bass_travel": {
+      "previous_action": 42,
+      "action": 45,
+      "fingers": [
+       2,
+       3
+      ],
+      "signed_keys": -2.0,
+      "gap_ms": 24.8205375,
+      "attack_ms": 3530.032,
+      "required_ms": 0,
+      "margin_ms": 24.8205375,
+      "overlap": false
+     }
+    },
+    "R": {
+     "before": [
+      79,
+      84
+     ],
+     "after": [
+      64,
+      72
+     ],
+     "shift": -13.5,
+     "first_slot_keys": [
+      60,
+      62,
+      64,
+      65,
+      67,
+      69,
+      72
+     ],
+     "entry_tick": 15360,
+     "entry_ms": 0.0,
+     "gap_ms": 1.8385583333333333,
+     "silence_ms": 1.8385583333333333,
+     "held": [],
+     "held_actions": [],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [],
+     "busy_before": [],
+     "busy_after": [
+      3
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 0.5478635416666666,
+     "peak_speed_keys_s": 74.0365751037319,
+     "reposition": true,
+     "first_slot_peak": 3,
+     "breath": false,
+     "reduced": false,
+     "late_fill": true,
+     "valid_snapshot": true
+    },
+    "motion": -3,
+    "choice": "thin",
+    "obligations": []
+   },
+   "guard": {
+    "passed": false,
+    "errors": [
+     "held_key"
+    ],
+    "risks": [
+     "late_fill",
+     "R_margin_under_10ms"
+    ],
+    "lifts": [],
+    "refingered": [],
+    "same_fingers": true,
+    "strict": false,
+    "event": 4,
+    "before": [
+     79,
+     84
+    ],
+    "after": [
+     64,
+     72
+    ],
+    "reduced": false,
+    "gap_ms": 1.8385583333333333,
+    "breath": false
+   }
+  },
+  "refingered": {
+   "source": [
+    "C",
+    3,
+    "organ",
+    "shift"
+   ],
+   "original": {
+    "event": 4,
+    "slot": 4,
+    "tick": 15360,
+    "marked": true,
+    "L": {
+     "before": [
+      48
+     ],
+     "after": [
+      45
+     ],
+     "shift": -3.0,
+     "first_slot_keys": [
+      45
+     ],
+     "entry_tick": 15360,
+     "entry_ms": 0.0,
+     "gap_ms": 23.346984375,
+     "silence_ms": 23.346984375,
+     "held": [],
+     "held_actions": [],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [],
+     "busy_before": [],
+     "busy_after": [
+      3
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 6366.48870625,
+     "peak_speed_keys_s": null,
+     "reposition": true,
+     "first_slot_peak": 1,
+     "breath": false,
+     "reduced": false,
+     "late_fill": false,
+     "valid_snapshot": true,
+     "bass_travel": {
+      "previous_action": 21,
+      "action": 24,
+      "fingers": [
+       2,
+       3
+      ],
+      "signed_keys": -2.0,
+      "gap_ms": 23.346984375,
+      "attack_ms": 3320.46,
+      "required_ms": 0,
+      "margin_ms": 23.346984375,
+      "overlap": false
+     }
+    },
+    "R": {
+     "before": [
+      76,
+      79,
+      84
+     ],
+     "after": [
+      76,
+      81,
+      84
+     ],
+     "shift": 0.0,
+     "first_slot_keys": [
+      76,
+      79,
+      81,
+      83,
+      84
+     ],
+     "entry_tick": 15418,
+     "entry_ms": 46.144195833333335,
+     "gap_ms": -2871.28280625,
+     "silence_ms": 0.0,
+     "held": [
+      76,
+      84
+     ],
+     "held_actions": [
+      22,
+      23
+     ],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [],
+     "busy_before": [
+      1,
+      5
+     ],
+     "busy_after": [
+      1,
+      5
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 161.73783645833333,
+     "peak_speed_keys_s": 5.1088742886604335,
+     "reposition": true,
+     "first_slot_peak": 3,
+     "breath": false,
+     "reduced": false,
+     "late_fill": false,
+     "valid_snapshot": true
+    },
+    "motion": -3,
+    "choice": "near",
+    "obligations": []
+   },
+   "proposal": {
+    "event": 4,
+    "slot": 4,
+    "tick": 15360,
+    "marked": true,
+    "L": {
+     "before": [
+      48
+     ],
+     "after": [
+      45
+     ],
+     "shift": -3.0,
+     "first_slot_keys": [
+      45
+     ],
+     "entry_tick": 15360,
+     "entry_ms": 0.0,
+     "gap_ms": 23.346984375,
+     "silence_ms": 23.346984375,
+     "held": [],
+     "held_actions": [],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [],
+     "busy_before": [],
+     "busy_after": [
+      3
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 6366.48870625,
+     "peak_speed_keys_s": null,
+     "reposition": true,
+     "first_slot_peak": 1,
+     "breath": false,
+     "reduced": false,
+     "late_fill": false,
+     "valid_snapshot": true,
+     "bass_travel": {
+      "previous_action": 21,
+      "action": 24,
+      "fingers": [
+       2,
+       3
+      ],
+      "signed_keys": -2.0,
+      "gap_ms": 23.346984375,
+      "attack_ms": 3320.46,
+      "required_ms": 0,
+      "margin_ms": 23.346984375,
+      "overlap": false
+     }
+    },
+    "R": {
+     "before": [
+      76,
+      79,
+      84
+     ],
+     "after": [
+      64
+     ],
+     "shift": -16.0,
+     "first_slot_keys": [
+      60,
+      62,
+      64,
+      65,
+      67,
+      69,
+      72
+     ],
+     "entry_tick": 15360,
+     "entry_ms": 0.0,
+     "gap_ms": 0.0,
+     "silence_ms": 0.0,
+     "held": [],
+     "held_actions": [],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [],
+     "busy_before": [
+      2,
+      5
+     ],
+     "busy_after": [
+      1
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 0.6751604166666667,
+     "peak_speed_keys_s": 73.93702814120309,
+     "reposition": true,
+     "first_slot_peak": 2,
+     "breath": false,
+     "reduced": false,
+     "late_fill": false,
+     "valid_snapshot": true
+    },
+    "motion": -3,
+    "choice": "thin",
+    "obligations": []
+   },
+   "guard": {
+    "passed": false,
+    "errors": [
+     "held_key"
+    ],
+    "risks": [
+     "earlier_finger",
+     "R_margin_under_10ms"
+    ],
+    "lifts": [],
+    "refingered": [
+     20,
+     23
+    ],
+    "same_fingers": false,
+    "strict": false,
+    "event": 4,
+    "before": [
+     76,
+     79,
+     84
+    ],
+    "after": [
+     64
+    ],
+    "reduced": false,
+    "gap_ms": 0.0,
+    "breath": false
+   }
+  },
+  "inner": {
+   "source": [
+    "D",
+    6,
+    "harpsichord",
+    "near"
+   ],
+   "join": {
+    "event": 1,
+    "slot": 1,
+    "tick": 3840,
+    "marked": false,
+    "L": {
+     "before": [
+      50
+     ],
+     "after": [
+      46
+     ],
+     "shift": -4.0,
+     "first_slot_keys": [
+      46
+     ],
+     "entry_tick": 3840,
+     "entry_ms": 0.0,
+     "gap_ms": 101.6251875,
+     "silence_ms": 101.6251875,
+     "held": [],
+     "held_actions": [],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [],
+     "busy_before": [],
+     "busy_after": [
+      2
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": null,
+     "peak_speed_keys_s": null,
+     "reposition": true,
+     "first_slot_peak": 1,
+     "breath": true,
+     "reduced": false,
+     "late_fill": false,
+     "valid_snapshot": true,
+     "bass_travel": {
+      "previous_action": 1,
+      "action": 9,
+      "fingers": [
+       1,
+       2
+      ],
+      "signed_keys": -2.5,
+      "gap_ms": 101.6251875,
+      "attack_ms": 2890.672,
+      "required_ms": 0,
+      "margin_ms": 101.6251875,
+      "overlap": false
+     }
+    },
+    "R": {
+     "before": [
+      62,
+      65,
+      69
+     ],
+     "after": [
+      62,
+      65,
+      70
+     ],
+     "shift": 0.5,
+     "first_slot_keys": [
+      62,
+      64,
+      65,
+      67,
+      70
+     ],
+     "entry_tick": 3840,
+     "entry_ms": 0.0,
+     "gap_ms": -2513.3050625,
+     "silence_ms": 0.0,
+     "held": [
+      65
+     ],
+     "held_actions": [
+      2
+     ],
+     "held_inner": [
+      65
+     ],
+     "continuing_inner": [
+      65
+     ],
+     "reattacked": [
+      62
+     ],
+     "busy_before": [
+      4
+     ],
+     "busy_after": [
+      1,
+      4
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 85.92701041666666,
+     "peak_speed_keys_s": 17.596491875397263,
+     "reposition": true,
+     "first_slot_peak": 3,
+     "breath": false,
+     "reduced": false,
+     "late_fill": false,
+     "valid_snapshot": true
+    },
+    "motion": -4,
+    "choice": "near",
+    "obligations": []
+   },
+   "held": [
+    {
+     "action": 2,
+     "slot": 0,
+     "event": 0,
+     "hand": "R",
+     "kind": "spread",
+     "track": 2,
+     "pitch": 65,
+     "tick": 95,
+     "end": 6980,
+     "finger": 4,
+     "transfer": null,
+     "duration_ms": 5332.463041666667,
+     "segments": [
+      {
+       "tick": 95,
+       "end": 6980,
+       "finger": 4,
+       "previous_action": null,
+       "gap_ms": null,
+       "attack_ms": null,
+       "travel_keys": null,
+       "signed_keys": null,
+       "travel_mm": null,
+       "minimum_speed_keys_s": null,
+       "minimum_speed_mm_s": null,
+       "margin_ms": null,
+       "flight_required_ms": null,
+       "cross": null,
+       "transition_margin_ms": null,
+       "other_occupied": [
+        1
+       ],
+       "span_margin_semitones": 2
+      }
+     ],
+     "previous_key_action": null,
+     "reset_ms": null
+    }
+   ]
+  },
+  "transfer": {
+   "source": [
+    "G",
+    24011,
+    "harpsichord",
+    "shift"
+   ],
+   "contact": {
+    "action": 19,
+    "slot": 3,
+    "event": 3,
+    "hand": "R",
+    "kind": "resolution",
+    "track": 2,
+    "pitch": 55,
+    "tick": 11520,
+    "end": 15360,
+    "finger": 2,
+    "transfer": {
+     "start": 13412,
+     "end": 13467,
+     "fingers": [
+      2,
+      1
+     ],
+     "overlap_ms": 40.60363541666667
+    },
+    "duration_ms": 2834.872,
+    "segments": [
+     {
+      "tick": 11520,
+      "end": 13467,
+      "finger": 2,
+      "previous_action": 15,
+      "gap_ms": 186.77625416666666,
+      "attack_ms": 325.15704166666666,
+      "travel_keys": 2.0,
+      "signed_keys": -2.0,
+      "travel_mm": null,
+      "minimum_speed_keys_s": 10.707999306032411,
+      "minimum_speed_mm_s": null,
+      "margin_ms": 142.77625416666666,
+      "flight_required_ms": 44,
+      "cross": {
+       "previous_action": 10,
+       "finger": 4,
+       "gap_ms": 1048.064325,
+       "required_ms": 8,
+       "margin_ms": 1040.064325
+      },
+      "transition_margin_ms": 142.77625416666666,
+      "other_occupied": [
+       5
+      ],
+      "span_margin_semitones": 3
+     },
+     {
+      "tick": 13412,
+      "end": 15360,
+      "finger": 1,
+      "previous_action": 7,
+      "gap_ms": 1396.7650583333334,
+      "attack_ms": 4300.4930583333335,
+      "travel_keys": 0.5,
+      "signed_keys": 0.5,
+      "travel_mm": null,
+      "minimum_speed_keys_s": 0.35797000864026246,
+      "minimum_speed_mm_s": null,
+      "margin_ms": 1367.7650583333334,
+      "flight_required_ms": 29,
+      "cross": null,
+      "transition_margin_ms": 1367.7650583333334,
+      "other_occupied": [
+       2,
+       3,
+       5
+      ],
+      "span_margin_semitones": 3
+     }
+    ],
+    "previous_key_action": 1,
+    "reset_ms": 3446.10676875
+   }
+  },
+  "breath": {
+   "source": [
+    "G",
+    24017,
+    "harpsichord",
+    "shift"
+   ],
+   "original": {
+    "event": 4,
+    "slot": 4,
+    "tick": 15360,
+    "marked": true,
+    "L": {
+     "before": [
+      43
+     ],
+     "after": [
+      52
+     ],
+     "shift": 9.0,
+     "first_slot_keys": [
+      52
+     ],
+     "entry_tick": 15360,
+     "entry_ms": 0.0,
+     "gap_ms": 307.875465625,
+     "silence_ms": 307.875465625,
+     "held": [],
+     "held_actions": [],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [],
+     "busy_before": [],
+     "busy_after": [
+      1
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 2946.424075,
+     "peak_speed_keys_s": 0.3355227225508169,
+     "reposition": true,
+     "first_slot_peak": 1,
+     "breath": false,
+     "reduced": false,
+     "late_fill": false,
+     "valid_snapshot": true,
+     "bass_travel": {
+      "previous_action": 31,
+      "action": 40,
+      "fingers": [
+       2,
+       1
+      ],
+      "signed_keys": 5.0,
+      "gap_ms": 307.875465625,
+      "attack_ms": 2963.012,
+      "required_ms": 0,
+      "margin_ms": 307.875465625,
+      "overlap": false
+     }
+    },
+    "R": {
+     "before": [
+      59,
+      62,
+      67
+     ],
+     "after": [
+      59,
+      64
+     ],
+     "shift": -1.5,
+     "first_slot_keys": [
+      59,
+      64,
+      67,
+      71
+     ],
+     "entry_tick": 15390,
+     "entry_ms": 23.20021875,
+     "gap_ms": 23.20021875,
+     "silence_ms": 23.20021875,
+     "held": [],
+     "held_actions": [],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [
+      59
+     ],
+     "busy_before": [
+      2
+     ],
+     "busy_after": [],
+     "transfers_at_cut": [],
+     "min_margin_ms": 48.747446875,
+     "peak_speed_keys_s": 12.084965008172647,
+     "reposition": true,
+     "first_slot_peak": 3,
+     "breath": false,
+     "reduced": false,
+     "late_fill": true,
+     "valid_snapshot": true
+    },
+    "motion": 9,
+    "choice": "near",
+    "obligations": []
+   },
+   "proposal": {
+    "event": 4,
+    "slot": 4,
+    "tick": 15360,
+    "marked": true,
+    "L": {
+     "before": [
+      43
+     ],
+     "after": [
+      52
+     ],
+     "shift": 9.0,
+     "first_slot_keys": [
+      52
+     ],
+     "entry_tick": 15360,
+     "entry_ms": 0.0,
+     "gap_ms": 307.875465625,
+     "silence_ms": 307.875465625,
+     "held": [],
+     "held_actions": [],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [],
+     "busy_before": [],
+     "busy_after": [
+      1
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 2946.424075,
+     "peak_speed_keys_s": 0.3355227225508169,
+     "reposition": true,
+     "first_slot_peak": 1,
+     "breath": false,
+     "reduced": false,
+     "late_fill": false,
+     "valid_snapshot": true,
+     "bass_travel": {
+      "previous_action": 31,
+      "action": 40,
+      "fingers": [
+       2,
+       1
+      ],
+      "signed_keys": 5.0,
+      "gap_ms": 307.875465625,
+      "attack_ms": 2963.012,
+      "required_ms": 0,
+      "margin_ms": 307.875465625,
+      "overlap": false
+     }
+    },
+    "R": {
+     "before": [
+      59,
+      62,
+      67
+     ],
+     "after": [
+      71,
+      76
+     ],
+     "shift": 10.5,
+     "first_slot_keys": [
+      71,
+      76,
+      79,
+      83
+     ],
+     "entry_tick": 15423,
+     "entry_ms": 48.720459375,
+     "gap_ms": 48.720459375,
+     "silence_ms": 48.720459375,
+     "held": [],
+     "held_actions": [],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [],
+     "busy_before": [
+      2
+     ],
+     "busy_after": [],
+     "transfers_at_cut": [],
+     "min_margin_ms": 13.547775,
+     "peak_speed_keys_s": 68.05743451970912,
+     "reposition": true,
+     "first_slot_peak": 3,
+     "breath": true,
+     "reduced": false,
+     "late_fill": true,
+     "valid_snapshot": true
+    },
+    "motion": 9,
+    "choice": "breath",
+    "obligations": []
+   },
+   "guard": {
+    "passed": true,
+    "errors": [],
+    "risks": [
+     "late_fill"
+    ],
+    "lifts": [],
+    "refingered": [],
+    "same_fingers": true,
+    "strict": false,
+    "event": 4,
+    "before": [
+     59,
+     62,
+     67
+    ],
+    "after": [
+     71,
+     76
+    ],
+    "reduced": false,
+    "gap_ms": 48.720459375,
+    "breath": true
+   }
+  },
+  "leap": {
+   "source": [
+    "leap",
+    24021,
+    "harpsichord",
+    "reference"
+   ],
+   "join": {
+    "event": 1,
+    "slot": 1,
+    "tick": 1920,
+    "marked": false,
+    "L": {
+     "before": [
+      36
+     ],
+     "after": [
+      57
+     ],
+     "shift": 21.0,
+     "first_slot_keys": [
+      57
+     ],
+     "entry_tick": 1920,
+     "entry_ms": 0.0,
+     "gap_ms": 120.76327916666666,
+     "silence_ms": 120.76327916666666,
+     "held": [],
+     "held_actions": [],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [],
+     "busy_before": [],
+     "busy_after": [
+      1
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 40.76327916666666,
+     "peak_speed_keys_s": null,
+     "reposition": true,
+     "first_slot_peak": 1,
+     "breath": true,
+     "reduced": false,
+     "late_fill": false,
+     "valid_snapshot": true,
+     "bass_travel": {
+      "previous_action": 1,
+      "action": 10,
+      "fingers": [
+       2,
+       1
+      ],
+      "signed_keys": 12.0,
+      "gap_ms": 120.76327916666666,
+      "attack_ms": 1413.814,
+      "required_ms": 80,
+      "margin_ms": 40.76327916666666,
+      "overlap": false
+     }
+    },
+    "R": {
+     "before": [
+      64,
+      67
+     ],
+     "after": [
+      60,
+      69,
+      72
+     ],
+     "shift": 0.5,
+     "first_slot_keys": [
+      60,
+      69,
+      72
+     ],
+     "entry_tick": 1920,
+     "entry_ms": 0.0,
+     "gap_ms": -1042.74399375,
+     "silence_ms": 0.0,
+     "held": [
+      72
+     ],
+     "held_actions": [
+      7
+     ],
+     "held_inner": [],
+     "continuing_inner": [],
+     "reattacked": [],
+     "busy_before": [
+      4
+     ],
+     "busy_after": [
+      2,
+      4
+     ],
+     "transfers_at_cut": [],
+     "min_margin_ms": 58.84991145833333,
+     "peak_speed_keys_s": 19.445811587404645,
+     "reposition": true,
+     "first_slot_peak": 3,
+     "breath": false,
+     "reduced": false,
+     "late_fill": false,
+     "valid_snapshot": true
+    },
+    "motion": 21,
+    "choice": "near",
+    "obligations": []
+   },
+   "contact": {
+    "action": 10,
+    "slot": 1,
+    "event": 1,
+    "hand": "L",
+    "kind": "bass",
+    "track": 0,
+    "pitch": 57,
+    "tick": 1920,
+    "end": 3624,
+    "finger": 1,
+    "transfer": null,
+    "duration_ms": 1069.094925,
+    "segments": [
+     {
+      "tick": 1920,
+      "end": 3624,
+      "finger": 1,
+      "previous_action": null,
+      "gap_ms": null,
+      "attack_ms": null,
+      "travel_keys": null,
+      "signed_keys": null,
+      "travel_mm": null,
+      "minimum_speed_keys_s": null,
+      "minimum_speed_mm_s": null,
+      "margin_ms": null,
+      "flight_required_ms": null,
+      "cross": {
+       "previous_action": 1,
+       "finger": 2,
+       "gap_ms": 120.76327916666666,
+       "required_ms": 80,
+       "margin_ms": 40.76327916666666
+      },
+      "transition_margin_ms": 40.76327916666666,
+      "other_occupied": [],
+      "span_margin_semitones": null
+     }
+    ],
+    "previous_key_action": null,
+    "reset_ms": null
+   }
+  }
+ },
+ "rows_sha256": "f96782cad70793ad77c3c717ed25ac0f49c477a684d95b5018d0e6b12b909510"
+}

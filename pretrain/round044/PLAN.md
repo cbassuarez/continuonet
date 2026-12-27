@@ -1,0 +1,3 @@
+# Can a seventh and an outward leading tone both survive?
+
+The R043 transfer set exposes three lost terminal leading tones in 74, 90 and 92, as well as turnaround changes in 72 and 92. The data is now diagnostic. Test one backward search using the first complete draft's literal marked directions. No new training, human data or preference claim. Require the full R043 seventh tests, unchanged earlier commitments, matching clock and lower fingers whenever R043 managed that, and compare all physically marked approaches out of the new V. Report loss or partial rescue, even for the examples which prompted this check. Keep simultaneous support separate.

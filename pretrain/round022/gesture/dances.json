@@ -1,0 +1,777 @@
+{
+ "audio": {
+  "clock": {
+   "i15_68081": {
+    "distances": {
+     "chaconne": 0.019166666666677656,
+     "passacaille": 0.0049999999999954525
+    },
+    "expected": "chaconne",
+    "predicted": "passacaille",
+    "split": "test"
+   },
+   "m15_cbooth-groundsplease_15": {
+    "distances": {
+     "chaconne": 0.051666666666669414,
+     "passacaille": 0.027499999999996305
+    },
+    "expected": "chaconne",
+    "predicted": "passacaille",
+    "split": "dev"
+   },
+   "m15_cbooth-louiscouperin_08": {
+    "distances": {
+     "chaconne": 0.010833333333337691,
+     "passacaille": 0.0350000000000108
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "dev"
+   },
+   "m15_cbooth-louiscouperin_14": {
+    "distances": {
+     "chaconne": 0.00916666666665833,
+     "passacaille": 0.01500000000001478
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "dev"
+   },
+   "m15_cbooth-louiscouperin_30": {
+    "distances": {
+     "chaconne": 0.014166666666667993,
+     "passacaille": 0.010000000000005116
+    },
+    "expected": "chaconne",
+    "predicted": "passacaille",
+    "split": "dev"
+   },
+   "m15_proosdij-baricades_05": {
+    "distances": {
+     "chaconne": 0.029166666666667673,
+     "passacaille": 0.004999999999994564
+    },
+    "expected": "chaconne",
+    "predicted": "passacaille",
+    "split": "test"
+   },
+   "m15_proosdij-chambon_13": {
+    "distances": {
+     "chaconne": 0.019166666666666998,
+     "passacaille": 0.005000000000006111
+    },
+    "expected": "chaconne",
+    "predicted": "passacaille",
+    "split": "test"
+   },
+   "m15_proosdij-chambon_29": {
+    "distances": {
+     "chaconne": 0.024166666666666003,
+     "passacaille": 7.105427357601002e-15
+    },
+    "expected": "chaconne",
+    "predicted": "passacaille",
+    "split": "test"
+   },
+   "w15_a2_15": {
+    "distances": {
+     "chaconne": 0.02583333333333826,
+     "passacaille": 0.05000000000001137
+    },
+    "expected": "passacaille",
+    "predicted": "chaconne",
+    "split": "test"
+   }
+  },
+  "excluded": {
+   "i15_fr18": {
+    "reason": "multi-movement",
+    "title": "Toccate e Partite, 1637: 18 - F 2.21 Balletto/F 2.22 Corrente del Balletto/F 2.23 Passacagli"
+   },
+   "i15_fr20": {
+    "reason": "multi-movement",
+    "title": "Toccate e Partite, 1637: 20 - F 2.26 Balletto/F 2.27 Corrente del Balletto/F 2.28 Passacagli"
+   },
+   "i15_fr21": {
+    "reason": "variation collection, segment boundaries unknown",
+    "title": "Toccate e Partite, 1637: 21 - F 2.29 Cento partite sopra passacagli"
+   },
+   "i15_fr24": {
+    "reason": "multi-movement",
+    "title": "Toccate e Partite, 1637: 24 - F 2.32 Balletto - Ciaccone"
+   },
+   "i15_fr25": {
+    "reason": "multi-movement",
+    "title": "Toccate e Partite, 1637: 25 - F 2.33 Corrente - Ciaccone"
+   },
+   "m15_proosdij-baricades_15": {
+    "reason": "explicitly offers either name",
+    "title": "Chaconne ou Passacaille (Louis Couperin)"
+   },
+   "m15_proosdij-chambon_30": {
+    "reason": "same performer and title as 29, work identity uncertain",
+    "title": "Suite in F major - Chaconne (Jacques Champion de Chambonnieres)"
+   }
+  },
+  "matched": {
+   "i15_68081": {
+    "distances": {
+     "chaconne": 0.3155554985690075,
+     "passacaille": 0.4617953768142813
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "test"
+   },
+   "m15_cbooth-groundsplease_15": {
+    "distances": {
+     "chaconne": 0.1428857145204085,
+     "passacaille": 0.28162279581209015
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "dev"
+   },
+   "m15_cbooth-louiscouperin_08": {
+    "distances": {
+     "chaconne": 0.2581194150782991,
+     "passacaille": 0.4025766609632789
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "dev"
+   },
+   "m15_cbooth-louiscouperin_14": {
+    "distances": {
+     "chaconne": 0.22713678819069094,
+     "passacaille": 0.3710696127837725
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "dev"
+   },
+   "m15_cbooth-louiscouperin_30": {
+    "distances": {
+     "chaconne": 0.25837247268998625,
+     "passacaille": 0.4044442124090264
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "dev"
+   },
+   "m15_proosdij-baricades_05": {
+    "distances": {
+     "chaconne": 0.20702527589689718,
+     "passacaille": 0.34733533092792573
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "test"
+   },
+   "m15_proosdij-chambon_13": {
+    "distances": {
+     "chaconne": 0.20467599086354576,
+     "passacaille": 0.34691418118284745
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "test"
+   },
+   "m15_proosdij-chambon_29": {
+    "distances": {
+     "chaconne": 0.1823046699441797,
+     "passacaille": 0.30439664471588257
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "test"
+   },
+   "w15_a2_15": {
+    "distances": {
+     "chaconne": 0.18584946459175614,
+     "passacaille": 0.3280708861954825
+    },
+    "expected": "passacaille",
+    "predicted": "chaconne",
+    "split": "test"
+   }
+  },
+  "matched_artists": [
+   "Janine Johnson"
+  ],
+  "normalized": {
+   "i15_68081": {
+    "distances": {
+     "chaconne": 0.19259958674271432,
+     "passacaille": 0.4617953768142813
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "test"
+   },
+   "m15_cbooth-groundsplease_15": {
+    "distances": {
+     "chaconne": 0.06529555862626023,
+     "passacaille": 0.28162279581209015
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "dev"
+   },
+   "m15_cbooth-louiscouperin_08": {
+    "distances": {
+     "chaconne": 0.13183615334542131,
+     "passacaille": 0.4025766609632789
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "dev"
+   },
+   "m15_cbooth-louiscouperin_14": {
+    "distances": {
+     "chaconne": 0.11151031100030458,
+     "passacaille": 0.3710696127837725
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "dev"
+   },
+   "m15_cbooth-louiscouperin_30": {
+    "distances": {
+     "chaconne": 0.1430016143067251,
+     "passacaille": 0.4044442124090264
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "dev"
+   },
+   "m15_proosdij-baricades_05": {
+    "distances": {
+     "chaconne": 0.11784164860810573,
+     "passacaille": 0.34733533092792573
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "test"
+   },
+   "m15_proosdij-chambon_13": {
+    "distances": {
+     "chaconne": 0.107487802996837,
+     "passacaille": 0.34691418118284745
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "test"
+   },
+   "m15_proosdij-chambon_29": {
+    "distances": {
+     "chaconne": 0.1467143459537454,
+     "passacaille": 0.30439664471588257
+    },
+    "expected": "chaconne",
+    "predicted": "chaconne",
+    "split": "test"
+   },
+   "w15_a2_15": {
+    "distances": {
+     "chaconne": 0.06923649404605972,
+     "passacaille": 0.3280708861954825
+    },
+    "expected": "passacaille",
+    "predicted": "chaconne",
+    "split": "test"
+   }
+  },
+  "source": "40159efe5a7ca3386e957ff8ab45576276612e2411d64e853bc277972798de70",
+  "tracks": {
+   "i15_68081": {
+    "groups": 1204,
+    "hash": "c52459064f5bbd814087479525d17ff82f67c55785ba00ee8dee7e4291f93ca0",
+    "license": "CC BY-NC-SA 3.0",
+    "median_gap": 0.17500000000001137,
+    "player": "Steve Wiberg",
+    "rhythm": [
+     0.3566084788029925,
+     0.22610141313383209,
+     0.5099833610648918,
+     0.7036069972196642
+    ],
+    "sha256": "dac52a8815388757101e012c0795569a463c822bd56ee5769d8541323d13ee13",
+    "split": "test",
+    "style": "chaconne",
+    "url": "https://imslp.org/wiki/Pieces_de_Clavessin_%28Anglebert%2C_Jean-Henri_d%27%29",
+    "work": "Pi\u00e8ces de clavecin, Chaconne en rondeau"
+   },
+   "i15_fc18": {
+    "groups": 1239,
+    "hash": "cc1ade175bbe3dbe49d4fd16bd51e912bebddfb5ab123cb5e2fb6c1fdda832d7",
+    "license": "CC BY 3.0",
+    "median_gap": 0.14499999999999602,
+    "player": "Fernando De Luca",
+    "rhythm": [
+     0.3360258481421648,
+     0.22617124394184168,
+     0.4551333872271625,
+     0.6100534816839642
+    ],
+    "sha256": "7889b4b3363bf99e8ca4eb7cce363b18c0725eec67d458f76a327a48bfd42629",
+    "split": "train",
+    "style": "chaconne",
+    "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+    "work": "Concerts Royaux: Troisi\u00e8me Concert: 07 - Chaconne L\u00e9g\u00e8re"
+   },
+   "m15_cbooth-groundsplease_15": {
+    "groups": 785,
+    "hash": "c5f205f5902de277ca5a55edb1b424834c0c72caeae81306cffc37cdb88d99ed",
+    "license": "CC BY-NC-SA 1.0",
+    "median_gap": 0.20750000000000313,
+    "player": "Colin Booth",
+    "rhythm": [
+     0.2844387755102041,
+     0.20790816326530612,
+     0.3537675606641124,
+     0.5791568790399392
+    ],
+    "sha256": "b346e956e972ec3122419241b3f45c19aacc8b613c6f9e84f687920f7ca45e7d",
+    "split": "dev",
+    "style": "chaconne",
+    "url": "https://magnatune.com/artists/albums/cbooth-groundsplease/",
+    "work": "Chacone (Henry Purcell)"
+   },
+   "m15_cbooth-louiscouperin_08": {
+    "groups": 995,
+    "hash": "b4acca5317caebe7d680154ef64d2c92790a2082b02d2cd37cceeb503b55a969",
+    "license": "CC BY-NC-SA 1.0",
+    "median_gap": 0.14499999999999602,
+    "player": "Colin Booth",
+    "rhythm": [
+     0.30181086519114686,
+     0.2635814889336016,
+     0.4511581067472306,
+     0.6655809609295052
+    ],
+    "sha256": "eb981b2d198c046bfe1bb7454c525c01514ad0b33e247bddc299e7a3d8166ed2",
+    "split": "dev",
+    "style": "chaconne",
+    "url": "https://magnatune.com/artists/albums/cbooth-louiscouperin/",
+    "work": "Chaconne la Complaignante (Louis Couperin)"
+   },
+   "m15_cbooth-louiscouperin_14": {
+    "groups": 629,
+    "hash": "88ea50fdca76dcd20c7e8882502bae1ee2ef7c646bbf85d7be651c6d80227685",
+    "license": "CC BY-NC-SA 1.0",
+    "median_gap": 0.16499999999999204,
+    "player": "Colin Booth",
+    "rhythm": [
+     0.31528662420382164,
+     0.1942675159235669,
+     0.4880382775119617,
+     0.6280312226131062
+    ],
+    "sha256": "a836cbd5e60c9db914553518042820ca0dfa8fa493f5225c785a4f00fc967069",
+    "split": "dev",
+    "style": "chaconne",
+    "url": "https://magnatune.com/artists/albums/cbooth-louiscouperin/",
+    "work": "Chaconne la Bergeronnette (Louis Couperin)"
+   },
+   "m15_cbooth-louiscouperin_30": {
+    "groups": 818,
+    "hash": "22b9a10da0c59d568a5d570d86ff60f7f4fee89721fa36931654ceeb12a96d4e",
+    "license": "CC BY-NC-SA 1.0",
+    "median_gap": 0.1700000000000017,
+    "player": "Colin Booth",
+    "rhythm": [
+     0.36107711138310894,
+     0.18604651162790697,
+     0.4522058823529412,
+     0.6674246609130934
+    ],
+    "sha256": "0a3d0558770118680f454558550e12c21439354c5738b61442b3b76295e2d0a2",
+    "split": "dev",
+    "style": "chaconne",
+    "url": "https://magnatune.com/artists/albums/cbooth-louiscouperin/",
+    "work": "Chaconne (Louis Couperin)"
+   },
+   "m15_jjohnson-german_14": {
+    "groups": 2676,
+    "hash": "9fe4d4dea6fc6076042c280ae55d395284c54e5db7637e4d2f49d653bb217807",
+    "license": "CC BY-NC-SA 1.0",
+    "median_gap": 0.125,
+    "player": "Janine Johnson",
+    "rhythm": [
+     0.2444859813084112,
+     0.2751401869158879,
+     0.4128646222887061,
+     0.6415460290874732
+    ],
+    "sha256": "c2f6beeffbe45447faf79de7480e0eaf72628c5e14b9218e6d782fa96dd17d02",
+    "split": "train",
+    "style": "chaconne",
+    "url": "https://magnatune.com/artists/albums/jjohnson-german/",
+    "work": "Ciacona in D (Johann Pachelbel)"
+   },
+   "m15_jjohnson-german_20": {
+    "groups": 1779,
+    "hash": "83c2cccdc18eb96f419e800c2a1864e878558faa346e39699c6240214d5523d5",
+    "license": "CC BY-NC-SA 1.0",
+    "median_gap": 0.18999999999999773,
+    "player": "Janine Johnson",
+    "rhythm": [
+     0.281214848143982,
+     0.05849268841394826,
+     0.32245357343837927,
+     0.24792751344356695
+    ],
+    "sha256": "32da912fd361f2877d571f4b2d68a2a8ba937e1271ee26f8a2f7ff69a7db5787",
+    "split": "train",
+    "style": "chaconne",
+    "url": "https://magnatune.com/artists/albums/jjohnson-german/",
+    "work": "Ciacona in e (Dietrich Buxtehude)"
+   },
+   "m15_jjohnson-telemann_08": {
+    "groups": 902,
+    "hash": "133c4d1d12da31816c90742bd01e3e9646428c3981501a5619a484ecee4b1326",
+    "license": "CC BY-NC-SA 1.0",
+    "median_gap": 0.18000000000000682,
+    "player": "Janine Johnson",
+    "rhythm": [
+     0.20754716981132076,
+     0.12985571587125416,
+     0.32,
+     0.3219280948872711
+    ],
+    "sha256": "d9f1cc18837f889459f1245e2544193e56e9d52514cab696ff0d685f3079b7bd",
+    "split": "train",
+    "style": "passacaille",
+    "url": "https://magnatune.com/artists/albums/jjohnson-telemann/",
+    "work": "Partin a Cembalo Solo- Passacaille (Georg Philip Telemann)"
+   },
+   "m15_kmcintosh-boismortier_22": {
+    "groups": 1422,
+    "hash": "ebdb398c25b5310a6060b5bb90ae429623c9cc900e6f37c5f3fd963cb6d47180",
+    "license": "CC BY-NC-SA 1.0",
+    "median_gap": 0.16500000000000625,
+    "player": "Kathleen McIntosh",
+    "rhythm": [
+     0.2772695285010556,
+     0.2406755805770584,
+     0.4140845070422535,
+     0.5994620704162165
+    ],
+    "sha256": "fc20f1914d3761db029d3a5cba5f1f64d74e4ff1472ff0d8f0e86776f584e0cd",
+    "split": "train",
+    "style": "chaconne",
+    "url": "https://magnatune.com/artists/albums/kmcintosh-boismortier/",
+    "work": "Five pieces Chaconne (Joseph Bodin de Boismortier)"
+   },
+   "m15_proosdij-baricades_05": {
+    "groups": 987,
+    "hash": "45d6d08d5f868562c93d23a101f4df91c32b2f1b587d7b7c8a685a4ad2691a71",
+    "license": "CC BY-NC-SA 1.0",
+    "median_gap": 0.18500000000000139,
+    "player": "Hanneke van Proosdij",
+    "rhythm": [
+     0.3580121703853955,
+     0.14503042596348883,
+     0.467005076142132,
+     0.5979015564286265
+    ],
+    "sha256": "2c7b45fd0489d35665ba90abbe8c620786bf3a6ddfe53b30398ef48688fe2f4e",
+    "split": "test",
+    "style": "chaconne",
+    "url": "https://magnatune.com/artists/albums/proosdij-baricades/",
+    "work": "Chaconne (Louis Marchand)"
+   },
+   "m15_proosdij-chambon_13": {
+    "groups": 432,
+    "hash": "2b38a2b196402ff9d3f3e10dacf324700f5b7d5cb16b600d419aca42bb2fcee9",
+    "license": "CC BY-NC-SA 1.0",
+    "median_gap": 0.1750000000000007,
+    "player": "Hanneke van Proosdij",
+    "rhythm": [
+     0.3480278422273782,
+     0.16009280742459397,
+     0.4720930232558139,
+     0.59863743761823
+    ],
+    "sha256": "0cbf8db6aaf74129b38849120cbc68060ca3f95888731ce20feaccbda198784d",
+    "split": "test",
+    "style": "chaconne",
+    "url": "https://magnatune.com/artists/albums/proosdij-chambon/",
+    "work": "Suite in G major - Chaconne (Jacques Champion de Chambonnieres)"
+   },
+   "m15_proosdij-chambon_29": {
+    "groups": 611,
+    "hash": "737f5ab525ae97d3b81dc9c487295c17613bdb9e032ac50c6b6926fb6a4b8a23",
+    "license": "CC BY-NC-SA 1.0",
+    "median_gap": 0.17999999999999972,
+    "player": "Hanneke van Proosdij",
+    "rhythm": [
+     0.3655737704918033,
+     0.10163934426229508,
+     0.4729064039408867,
+     0.5305147166988103
+    ],
+    "sha256": "c1b4622cbe7f730e0659bba74b7610b5c6271902676e67f9bc6712acc4017cd9",
+    "split": "test",
+    "style": "chaconne",
+    "url": "https://magnatune.com/artists/albums/proosdij-chambon/",
+    "work": "Suite in F major - Chaconne (Jacques Champion de Chambonnieres)"
+   },
+   "w15_a2_15": {
+    "groups": 2102,
+    "hash": "f9a475154b52c4f7bdea178675b5bccf006443e70b0f0f1af23d7ba9a17fa637",
+    "license": "CC BY-NC-SA 3.0",
+    "median_gap": 0.12999999999999545,
+    "player": "Simone Stella",
+    "rhythm": [
+     0.27796287482151355,
+     0.2370299857210852,
+     0.4004761904761905,
+     0.6129768768905673
+    ],
+    "sha256": "49b2698313fa449230153ea96bd5bdfe58df316a9e267532635d3ae35d420142",
+    "split": "test",
+    "style": "passacaille",
+    "url": "https://archive.org/details/AOC33B",
+    "work": "Suite in g minor - 6. Passacaille, HWV 432"
+   }
+  }
+ },
+ "automatic": false,
+ "reason": "No matched performance corpus covering all three titles. Meter confounded in Couperin.",
+ "score": {
+  "counts": {
+   "c03n08_chaconne_legere": [
+    [
+     119,
+     43
+    ],
+    [
+     115,
+     52
+    ],
+    [
+     125,
+     43
+    ]
+   ],
+   "c06n05_siciliene": [
+    [
+     57,
+     14
+    ],
+    [
+     58,
+     10
+    ],
+    [
+     79,
+     12
+    ]
+   ],
+   "c07n06_siciliene": [
+    [
+     35,
+     12
+    ],
+    [
+     42,
+     7
+    ],
+    [
+     52,
+     6
+    ]
+   ],
+   "c13n04_chaconne": [
+    [
+     63,
+     36
+    ],
+    [
+     107,
+     23
+    ],
+    [
+     114,
+     12
+    ]
+   ]
+  },
+  "folds": [
+   {
+    "genre": "chaconne",
+    "matched_other": 0.6561561637127917,
+    "matched_pool": 0.2518945624404179,
+    "matched_same": 0.26908750470832443,
+    "other": "c07n06_siciliene",
+    "other_loss": 0.6449314045403328,
+    "pooled": 0.6462178095464939,
+    "same": 0.6481028645328555,
+    "test": "c03n08_chaconne_legere",
+    "train": "c13n04_chaconne"
+   },
+   {
+    "genre": "sicilienne",
+    "matched_other": 0.6725812588129712,
+    "matched_pool": 0.5566578652988284,
+    "matched_same": 0.6477023032804549,
+    "other": "c13n04_chaconne",
+    "other_loss": 0.4550054419453325,
+    "pooled": 0.44704655363933987,
+    "same": 0.43530019864708275,
+    "test": "c06n05_siciliene",
+    "train": "c07n06_siciliene"
+   },
+   {
+    "genre": "chaconne",
+    "matched_other": 0.3622354245184135,
+    "matched_pool": 0.2597687421864838,
+    "matched_same": 0.26908750470832443,
+    "other": "c06n05_siciliene",
+    "other_loss": 0.6371022701328132,
+    "pooled": 0.6375064688843997,
+    "same": 0.6481028645328555,
+    "test": "c03n08_chaconne_legere",
+    "train": "c13n04_chaconne"
+   },
+   {
+    "genre": "sicilienne",
+    "matched_other": 1.3860343185748591,
+    "matched_pool": 1.1948114851214535,
+    "matched_same": 0.6820286595590147,
+    "other": "c13n04_chaconne",
+    "other_loss": 0.4390811269606058,
+    "pooled": 0.4312684299550002,
+    "same": 0.4336592165669729,
+    "test": "c07n06_siciliene",
+    "train": "c06n05_siciliene"
+   },
+   {
+    "genre": "chaconne",
+    "matched_other": 0.6414162581748883,
+    "matched_pool": 0.23006540748605608,
+    "matched_same": 0.23086979126309998,
+    "other": "c07n06_siciliene",
+    "other_loss": 0.47391770307119024,
+    "pooled": 0.5003089752484621,
+    "same": 0.5187855289402745,
+    "test": "c13n04_chaconne",
+    "train": "c03n08_chaconne_legere"
+   },
+   {
+    "genre": "sicilienne",
+    "matched_other": 0.7265777574913327,
+    "matched_pool": 0.587072559619569,
+    "matched_same": 0.6477023032804549,
+    "other": "c03n08_chaconne_legere",
+    "other_loss": 0.47542523041357987,
+    "pooled": 0.4580821334198586,
+    "same": 0.43530019864708275,
+    "test": "c06n05_siciliene",
+    "train": "c07n06_siciliene"
+   },
+   {
+    "genre": "chaconne",
+    "matched_other": 0.3417142998002252,
+    "matched_pool": 0.22705754627545635,
+    "matched_same": 0.23086979126309998,
+    "other": "c06n05_siciliene",
+    "other_loss": 0.4885205948683707,
+    "pooled": 0.5004962193118587,
+    "same": 0.5187855289402745,
+    "test": "c13n04_chaconne",
+    "train": "c03n08_chaconne_legere"
+   },
+   {
+    "genre": "sicilienne",
+    "matched_other": 1.416862364764375,
+    "matched_pool": 1.1802918155180964,
+    "matched_same": 0.6820286595590147,
+    "other": "c03n08_chaconne_legere",
+    "other_loss": 0.48190841635838455,
+    "pooled": 0.45900180194279716,
+    "same": 0.4336592165669729,
+    "test": "c07n06_siciliene",
+    "train": "c06n05_siciliene"
+   }
+  ],
+  "matched_support": {
+   "cells": [
+    [
+     0,
+     0.16666667
+    ],
+    [
+     1,
+     0.16666667
+    ],
+    [
+     2,
+     0.08333333
+    ],
+    [
+     2,
+     0.16666667
+    ]
+   ],
+   "common_per_movement": 29,
+   "minimum": [
+    11,
+    5,
+    6,
+    7
+   ]
+  },
+  "means": {
+   "matched_other": 0.7754472307312321,
+   "matched_pool": 0.5609524979932952,
+   "matched_same": 0.4574220647027235,
+   "other_loss": 0.5119865235363262,
+   "pooled": 0.5099910489935263,
+   "same": 0.5089619521717964
+  },
+  "meters": {
+   "c03n08_chaconne_legere": {
+    "3/8": 497
+   },
+   "c06n05_siciliene": {
+    "12/8": 230
+   },
+   "c07n06_siciliene": {
+    "12/8": 154
+   },
+   "c13n04_chaconne": {
+    "3/8": 355
+   }
+  },
+  "signs": {
+   "c03n08_chaconne_legere": {
+    "grace": 38,
+    "mordent": 26,
+    "plain": 359,
+    "short_trill": 68,
+    "turn": 6
+   },
+   "c06n05_siciliene": {
+    "plain": 194,
+    "short_trill": 36
+   },
+   "c07n06_siciliene": {
+    "grace": 1,
+    "mordent": 3,
+    "plain": 129,
+    "short_trill": 21
+   },
+   "c13n04_chaconne": {
+    "grace": 10,
+    "mordent": 15,
+    "plain": 284,
+    "short_trill": 45,
+    "turn": 1
+   }
+  },
+  "source": "9ba3b0b051e939e5c7225137582ab90f05891cb0c59cb335f86cbfe26619aa8a"
+ }
+}

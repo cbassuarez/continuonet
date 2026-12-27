@@ -1,0 +1,5 @@
+# Can the same hand play the return?
+
+R087 restored the earlier five-note division in seed 35239. Seventeen of the 192 stops used an actual release inside an incoming note. The number of remaining doublings in the stop panel was 22 versus 40 in R086 and eight in R085. Fifteen now first failed at the previously assigned hand. A player can be able to play the entire chord sequence with some hand assignment and be unable to play it with the fingers that actually entered the cadence.
+
+Add a check to the existing provisional keybed before a newly freed principal is played. Use the complete earlier assigned hand when an earlier hand is available, the full provisional contact list, current clock and the existing fingering solver. Keep the earlier preparation where it belongs. An infeasible turn may withdraw without cancelling the rest of the corrected grip. Keep all previous checks after the full performance. Record how many withdrawals, how many real held returns, and the changes in audible approaches and endings. Check untouched cases for accidental changes. Compare the accepted legacy figures and written and physical obligations. No additional musical source.

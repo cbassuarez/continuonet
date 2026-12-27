@@ -1,0 +1,311 @@
+{
+ "player": "player-16c2763d2d43",
+ "pins": {
+  "archive": "782938bdeb41d9b4dfa7d118158bf5b725aef2a4eae5547788a2d6f9babbe669",
+  "checks": "18f533201eb7249ee701723e5f10f522ebe49615c0fe5bad5cd0d051256491ae",
+  "local/round038/transfer/observations.json": "cb394c12595588bad926d89f9aed65bf8bd461766565f8f7c4db4235d445b50a",
+  "local/round038/transfer/predictions.json": "2d67be653241d4e6bd5b3a300421ab9975decbeb5dd67d2176a19e66277d33e2",
+  "panel": "022a568308cfe8266fb4b0ac409961d2f38d2479cba5beb4bbfa671d19e644e6",
+  "study": "a27c3d46eca42217f108da723ff6aab375ea6f66cd457de4d9f3a72c271f8a89",
+  "counts": "7c56f685f42f4bb95aacba7bd7bc72bb5971ff113edac9168bdfaabfff3c388a",
+  "replay": "ec9aaf84365244c16345f29c84c5512d78752afd1726781de2b4b29e1b287909"
+ },
+ "summary": {
+  "all": {
+   "slots": 240,
+   "requests": 96,
+   "shapes": 12
+  },
+  "ordinary_clean": 83,
+  "ordinary_failures": {
+   "slots": 16,
+   "requests": 13,
+   "shapes": 7
+  },
+  "ordinary_active": {
+   "slots": 42,
+   "requests": 33,
+   "shapes": 11
+  },
+  "repaired": 62,
+  "fault": {
+   "slots": 113,
+   "requests": 75,
+   "shapes": 12
+  },
+  "activity_on_fault": {
+   "slots": 75,
+   "requests": 53,
+   "shapes": 12
+  },
+  "marked": {
+   "slots": 70,
+   "requests": 49,
+   "shapes": 12
+  },
+  "marked_lost_activity": {
+   "slots": 69,
+   "requests": 48,
+   "shapes": 12
+  },
+  "marked_with_activity_remaining": {
+   "slots": 1,
+   "requests": 1,
+   "shapes": 1
+  },
+  "legal": {
+   "slots": 87,
+   "requests": 64,
+   "shapes": 12
+  },
+  "legal_marked": {
+   "slots": 44,
+   "requests": 38,
+   "shapes": 11
+  },
+  "played": {
+   "slots": 38,
+   "requests": 38,
+   "shapes": 11
+  },
+  "disposition": {
+   "no_fault_activity": 22,
+   "no_fault": 21,
+   "no_legal_tag": 11,
+   "played": 38,
+   "unreserved_activity": 4
+  },
+  "marked_ineligible": {
+   "no adjacent route": 8,
+   "committed line": 18
+  },
+  "marked_before": {
+   "strand": 32,
+   "close07": 2,
+   "voice-A": 3,
+   "diminution-A/strand": 7,
+   "diminution-T/strand": 2,
+   "practice": 5,
+   "voice-S": 2,
+   "diminution-A": 5,
+   "diminution-T": 2,
+   "strand/voice-A": 5,
+   "voice-T": 3,
+   "diminution-S": 2
+  },
+  "played_before": {
+   "strand": 23,
+   "diminution-A/strand": 3,
+   "practice": 5,
+   "diminution-T": 1,
+   "strand/voice-A": 4,
+   "voice-T": 1,
+   "diminution-A": 1
+  },
+  "picked_later_marked": 3,
+  "multiple_viable_marked": 6,
+  "calls": 51,
+  "untouched_requests": 58,
+  "untouched_slots": 202,
+  "same_keys": 3,
+  "same_notes": 0,
+  "played_route": {
+   "[3, -1]": 2,
+   "[3, 1]": 8,
+   "[5, 1]": 24,
+   "[5, -1]": 4
+  },
+  "played_clause": {
+   "return": 33,
+   "pre-ending": 5
+  },
+  "played_voice": {
+   "v2": 14,
+   "v1": 23,
+   "v0": 1
+  },
+  "played_indices": [
+   3,
+   5,
+   7,
+   8,
+   10,
+   11,
+   13,
+   14,
+   15,
+   16,
+   17,
+   20,
+   21,
+   25,
+   28,
+   29,
+   33,
+   40,
+   41,
+   43,
+   44,
+   45,
+   47,
+   48,
+   50,
+   51,
+   52,
+   54,
+   64,
+   65,
+   69,
+   72,
+   86,
+   88,
+   89,
+   91,
+   93,
+   95
+  ],
+  "marked_survivors": [
+   {
+    "index": 90,
+    "slot": 15,
+    "earlier": 7,
+    "reserved": 7,
+    "same": true,
+    "screen": "committed line"
+   }
+  ],
+  "later_marked_indices": [
+   10,
+   64,
+   65
+  ],
+  "matching_key_indices": [
+   16,
+   17,
+   64
+  ],
+  "earlier_nonbasic_contacts": 163
+ },
+ "groups": {
+  "degree": {
+   "V": {
+    "all": {
+     "slots": 120,
+     "requests": 48,
+     "shapes": 12
+    },
+    "marked": {
+     "slots": 35,
+     "requests": 23,
+     "shapes": 12
+    },
+    "legal_marked": {
+     "slots": 18,
+     "requests": 16,
+     "shapes": 9
+    },
+    "played": {
+     "slots": 16,
+     "requests": 16,
+     "shapes": 9
+    },
+    "disposition": {
+     "no_fault_activity": 13,
+     "no_legal_tag": 7,
+     "played": 16,
+     "unreserved_activity": 3,
+     "no_fault": 9
+    }
+   },
+   "v": {
+    "all": {
+     "slots": 120,
+     "requests": 48,
+     "shapes": 12
+    },
+    "marked": {
+     "slots": 35,
+     "requests": 26,
+     "shapes": 10
+    },
+    "legal_marked": {
+     "slots": 26,
+     "requests": 22,
+     "shapes": 9
+    },
+    "played": {
+     "slots": 22,
+     "requests": 22,
+     "shapes": 9
+    },
+    "disposition": {
+     "no_fault": 12,
+     "played": 22,
+     "no_legal_tag": 4,
+     "no_fault_activity": 9,
+     "unreserved_activity": 1
+    }
+   }
+  },
+  "instrument": {
+   "harpsichord": {
+    "all": {
+     "slots": 120,
+     "requests": 48,
+     "shapes": 12
+    },
+    "marked": {
+     "slots": 41,
+     "requests": 27,
+     "shapes": 11
+    },
+    "legal_marked": {
+     "slots": 24,
+     "requests": 20,
+     "shapes": 10
+    },
+    "played": {
+     "slots": 20,
+     "requests": 20,
+     "shapes": 10
+    },
+    "disposition": {
+     "no_fault_activity": 11,
+     "no_fault": 8,
+     "no_legal_tag": 7,
+     "played": 20,
+     "unreserved_activity": 2
+    }
+   },
+   "organ": {
+    "all": {
+     "slots": 120,
+     "requests": 48,
+     "shapes": 12
+    },
+    "marked": {
+     "slots": 29,
+     "requests": 22,
+     "shapes": 10
+    },
+    "legal_marked": {
+     "slots": 20,
+     "requests": 18,
+     "shapes": 9
+    },
+    "played": {
+     "slots": 18,
+     "requests": 18,
+     "shapes": 9
+    },
+    "disposition": {
+     "no_legal_tag": 4,
+     "played": 18,
+     "unreserved_activity": 2,
+     "no_fault_activity": 11,
+     "no_fault": 13
+    }
+   }
+  }
+ }
+}

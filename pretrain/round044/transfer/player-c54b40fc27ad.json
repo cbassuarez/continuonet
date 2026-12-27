@@ -1,0 +1,3877 @@
+{
+ "pins": {
+  "baseline": {
+   "player": "player-9dbbd899f0ff",
+   "archive": "4017f725191dc6b4c4c6f5b03cb23b09becde88aebfc262e3c32e0edeecf95d6",
+   "capture": "a6ea95c6c400ae78b7a44fd9b8afee07f958a896472d79d02026ee5c8c0ee0fa",
+   "frozen": "3444a6a07d7ea6d594b3f59faf46a47b3f16e8a6b1a8bc912d6aed7673a16c7b",
+   "auditor": "0e81f7d6dfb70952c800cb253d69f1fce0254b9c34f25f3097a6de51dacc8f99",
+   "method": "20551ad22cd0777e14ea56b7fc8b01dec99c329069af3dc7c233b295cfd08c1a"
+  },
+  "previous": {
+   "player": "player-5e8929a885f9",
+   "archive": "00d7deb5434984e56b45cce8a995bfe560262829328411f35e4340a35c94683e",
+   "capture": "5274c6a4e195947ecb8774303fa909e138cd655c10cc71e85369bb7f499129d4",
+   "frozen": "3444a6a07d7ea6d594b3f59faf46a47b3f16e8a6b1a8bc912d6aed7673a16c7b",
+   "auditor": "0e81f7d6dfb70952c800cb253d69f1fce0254b9c34f25f3097a6de51dacc8f99",
+   "method": "20551ad22cd0777e14ea56b7fc8b01dec99c329069af3dc7c233b295cfd08c1a"
+  },
+  "candidate": {
+   "player": "player-c54b40fc27ad",
+   "archive": "15caaca97244f158b611135b8696e0b0d29934012b5eef3ea75dd7070da0b1b9",
+   "capture": "4b5e3e21d56cecb01151c155a727f66174defde664feb60fbd84ecaa1c5d159b",
+   "frozen": "3444a6a07d7ea6d594b3f59faf46a47b3f16e8a6b1a8bc912d6aed7673a16c7b",
+   "auditor": "0e81f7d6dfb70952c800cb253d69f1fce0254b9c34f25f3097a6de51dacc8f99",
+   "method": "20551ad22cd0777e14ea56b7fc8b01dec99c329069af3dc7c233b295cfd08c1a"
+  },
+  "driver": "96c1a33eee711d8c4194edf2b12a08cd0f94a62be9561fc47e0964d092c7f47e",
+  "dependencies": {
+   "capture.py": "20551ad22cd0777e14ea56b7fc8b01dec99c329069af3dc7c233b295cfd08c1a",
+   "audit.py": "0e81f7d6dfb70952c800cb253d69f1fce0254b9c34f25f3097a6de51dacc8f99",
+   "compare.py": "7cce5da2f2970379f3c7810dc9c4e83402b87f154e5c0309795f1813ab42f800",
+   "collateral.py": "7367928a914b6a9bc2ec3ff4733eb5e06c07e8fe9bd068b2b9711765a975ecf2"
+  },
+  "method": "e9f41056ca26cbebc74c2ed4e3be18bdf32ff82b4453818ef620c7cf8d3c4bce"
+ },
+ "totals": [
+  {
+   "requests": 96,
+   "played": 96,
+   "clean": 96,
+   "recognized_all": 96,
+   "native": 87,
+   "whole": 87,
+   "right": 10860,
+   "due": 240,
+   "joins": 240,
+   "complete": 227,
+   "native_joins": 227,
+   "held": 234,
+   "ms80": 205,
+   "issues": {
+    "tie": 6,
+    "ranks": 7,
+    "coverage": 7,
+    "third": 2
+   },
+   "declined": [],
+   "incomplete": [
+    17,
+    34,
+    72,
+    74,
+    75,
+    90,
+    91,
+    92,
+    95
+   ],
+   "complete_takes_at_80ms": 71
+  },
+  {
+   "requests": 96,
+   "played": 96,
+   "clean": 96,
+   "recognized_all": 96,
+   "native": 96,
+   "whole": 96,
+   "right": 10816,
+   "due": 240,
+   "joins": 240,
+   "complete": 240,
+   "native_joins": 240,
+   "held": 240,
+   "ms80": 215,
+   "issues": {},
+   "declined": [],
+   "incomplete": [],
+   "complete_takes_at_80ms": 77
+  },
+  {
+   "requests": 96,
+   "played": 96,
+   "clean": 96,
+   "recognized_all": 96,
+   "native": 96,
+   "whole": 96,
+   "right": 10808,
+   "due": 240,
+   "joins": 240,
+   "complete": 240,
+   "native_joins": 240,
+   "held": 240,
+   "ms80": 215,
+   "issues": {},
+   "declined": [],
+   "incomplete": [],
+   "complete_takes_at_80ms": 77
+  }
+ ],
+ "cadences": {
+  "counts": [
+   {
+    "terminal": 38,
+    "turnaround": 62,
+    "internal": 16
+   },
+   {
+    "terminal": 35,
+    "turnaround": 61,
+    "internal": 16
+   },
+   {
+    "terminal": 38,
+    "turnaround": 62,
+    "internal": 16
+   }
+  ],
+  "leaving_retained_joins": [
+   100,
+   96,
+   100
+  ],
+  "terminal_probe_missing": [
+   {
+    "59": [
+     70
+    ]
+   },
+   {
+    "59": [
+     70
+    ]
+   },
+   {
+    "59": [
+     70
+    ]
+   }
+  ],
+  "lost_in_43": 6,
+  "recovered": 6,
+  "absent": 0,
+  "additions": 0,
+  "cases": [
+   {
+    "index": 72,
+    "prior_missing": [
+     [
+      "turnaround",
+      9,
+      10,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "restored": [
+     [
+      "turnaround",
+      9,
+      10,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "missing": [],
+    "added": [],
+    "prior_replacements": [
+     [
+      "turnaround",
+      9,
+      10,
+      "cantizans",
+      0,
+      61,
+      62
+     ]
+    ],
+    "windows": [
+     [
+      {
+       "join": 9600,
+       "slots": [
+        [
+         7,
+         52,
+         [
+          64,
+          67,
+          72
+         ]
+        ],
+        [
+         8,
+         46,
+         [
+          62,
+          67,
+          69
+         ]
+        ],
+        [
+         9,
+         45,
+         [
+          64,
+          69,
+          73
+         ]
+        ],
+        [
+         10,
+         50,
+         [
+          65,
+          69,
+          74
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         8384,
+         11328,
+         69
+        ],
+        [
+         8640,
+         9600,
+         73
+        ],
+        [
+         9600,
+         9747,
+         65
+        ],
+        [
+         9600,
+         11504,
+         74
+        ]
+       ]
+      },
+      {
+       "join": 9600,
+       "slots": [
+        [
+         7,
+         52,
+         [
+          64,
+          67,
+          72
+         ]
+        ],
+        [
+         8,
+         46,
+         [
+          62,
+          67,
+          69
+         ]
+        ],
+        [
+         9,
+         45,
+         [
+          61,
+          64,
+          69
+         ]
+        ],
+        [
+         10,
+         50,
+         [
+          62,
+          65,
+          69
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         8384,
+         11504,
+         69
+        ],
+        [
+         8640,
+         9485,
+         64
+        ],
+        [
+         8640,
+         9600,
+         61
+        ],
+        [
+         9600,
+         9778,
+         67
+        ],
+        [
+         9600,
+         11328,
+         62
+        ]
+       ]
+      },
+      {
+       "join": 9600,
+       "slots": [
+        [
+         7,
+         52,
+         [
+          64,
+          67,
+          72
+         ]
+        ],
+        [
+         8,
+         46,
+         [
+          67,
+          69,
+          74
+         ]
+        ],
+        [
+         9,
+         45,
+         [
+          64,
+          69,
+          73
+         ]
+        ],
+        [
+         10,
+         50,
+         [
+          65,
+          69,
+          74
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         8160,
+         11328,
+         69
+        ],
+        [
+         8640,
+         9600,
+         73
+        ],
+        [
+         9600,
+         9726,
+         65
+        ],
+        [
+         9600,
+         11504,
+         74
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "index": 74,
+    "prior_missing": [
+     [
+      "terminal",
+      19,
+      20,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "restored": [
+     [
+      "terminal",
+      19,
+      20,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "missing": [],
+    "added": [],
+    "prior_replacements": [],
+    "windows": [
+     [
+      {
+       "join": 19200,
+       "slots": [
+        [
+         17,
+         52,
+         [
+          64,
+          67,
+          72
+         ]
+        ],
+        [
+         18,
+         46,
+         [
+          62,
+          67,
+          69
+         ]
+        ],
+        [
+         19,
+         45,
+         [
+          64,
+          69,
+          73
+         ]
+        ],
+        [
+         20,
+         50,
+         [
+          65,
+          69,
+          74
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         17280,
+         21091,
+         69
+        ],
+        [
+         18240,
+         19200,
+         73
+        ],
+        [
+         19004,
+         19186,
+         64
+        ],
+        [
+         19200,
+         21091,
+         74
+        ],
+        [
+         19261,
+         21074,
+         65
+        ]
+       ]
+      },
+      {
+       "join": 19200,
+       "slots": [
+        [
+         17,
+         52,
+         [
+          64,
+          67,
+          72
+         ]
+        ],
+        [
+         18,
+         46,
+         [
+          62,
+          67,
+          69
+         ]
+        ],
+        [
+         19,
+         45,
+         [
+          61,
+          64,
+          69
+         ]
+        ],
+        [
+         20,
+         50,
+         [
+          65,
+          74,
+          77
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         17280,
+         19200,
+         69
+        ],
+        [
+         18240,
+         19193,
+         64
+        ],
+        [
+         18286,
+         19145,
+         61
+        ],
+        [
+         19204,
+         21074,
+         65
+        ],
+        [
+         19238,
+         21089,
+         74
+        ],
+        [
+         19272,
+         21105,
+         77
+        ]
+       ]
+      },
+      {
+       "join": 19200,
+       "slots": [
+        [
+         17,
+         52,
+         [
+          64,
+          67,
+          72
+         ]
+        ],
+        [
+         18,
+         46,
+         [
+          67,
+          69,
+          74
+         ]
+        ],
+        [
+         19,
+         45,
+         [
+          64,
+          69,
+          73
+         ]
+        ],
+        [
+         20,
+         50,
+         [
+          65,
+          69,
+          74
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         17280,
+         21091,
+         69
+        ],
+        [
+         18240,
+         19200,
+         73
+        ],
+        [
+         19200,
+         21091,
+         74
+        ],
+        [
+         19270,
+         21074,
+         65
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "index": 90,
+    "prior_missing": [
+     [
+      "terminal",
+      29,
+      30,
+      "cantizans",
+      2,
+      68,
+      69
+     ]
+    ],
+    "restored": [
+     [
+      "terminal",
+      29,
+      30,
+      "cantizans",
+      2,
+      68,
+      69
+     ]
+    ],
+    "missing": [],
+    "added": [],
+    "prior_replacements": [],
+    "windows": [
+     [
+      {
+       "join": 28800,
+       "slots": [
+        [
+         27,
+         50,
+         [
+          57,
+          62,
+          65
+         ]
+        ],
+        [
+         28,
+         53,
+         [
+          57,
+          62,
+          64
+         ]
+        ],
+        [
+         29,
+         52,
+         [
+          59,
+          64,
+          68
+         ]
+        ],
+        [
+         30,
+         45,
+         [
+          60,
+          64,
+          69
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         26920,
+         30691,
+         64
+        ],
+        [
+         28447,
+         28800,
+         68
+        ],
+        [
+         28800,
+         30691,
+         69
+        ],
+        [
+         28849,
+         30684,
+         60
+        ]
+       ]
+      },
+      {
+       "join": 28800,
+       "slots": [
+        [
+         27,
+         50,
+         [
+          57,
+          62,
+          65
+         ]
+        ],
+        [
+         28,
+         53,
+         [
+          57,
+          62,
+          64
+         ]
+        ],
+        [
+         29,
+         52,
+         [
+          56,
+          59,
+          64
+         ]
+        ],
+        [
+         30,
+         45,
+         [
+          60,
+          64,
+          69
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         26880,
+         30691,
+         64
+        ],
+        [
+         28803,
+         30684,
+         60
+        ],
+        [
+         28844,
+         30708,
+         69
+        ]
+       ]
+      },
+      {
+       "join": 28800,
+       "slots": [
+        [
+         27,
+         50,
+         [
+          57,
+          62,
+          65
+         ]
+        ],
+        [
+         28,
+         53,
+         [
+          62,
+          64,
+          69
+         ]
+        ],
+        [
+         29,
+         52,
+         [
+          59,
+          64,
+          68
+         ]
+        ],
+        [
+         30,
+         45,
+         [
+          60,
+          64,
+          69
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         26880,
+         30691,
+         64
+        ],
+        [
+         27840,
+         28800,
+         68
+        ],
+        [
+         28800,
+         30691,
+         69
+        ],
+        [
+         28853,
+         30684,
+         60
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "index": 92,
+    "prior_missing": [
+     [
+      "terminal",
+      29,
+      30,
+      "cantizans",
+      2,
+      68,
+      69
+     ],
+     [
+      "turnaround",
+      9,
+      10,
+      "cantizans",
+      0,
+      68,
+      69
+     ],
+     [
+      "turnaround",
+      19,
+      20,
+      "cantizans",
+      2,
+      68,
+      69
+     ]
+    ],
+    "restored": [
+     [
+      "terminal",
+      29,
+      30,
+      "cantizans",
+      2,
+      68,
+      69
+     ],
+     [
+      "turnaround",
+      9,
+      10,
+      "cantizans",
+      0,
+      68,
+      69
+     ],
+     [
+      "turnaround",
+      19,
+      20,
+      "cantizans",
+      2,
+      68,
+      69
+     ]
+    ],
+    "missing": [],
+    "added": [],
+    "prior_replacements": [
+     [
+      "turnaround",
+      9,
+      10,
+      "tenorizans",
+      1,
+      71,
+      69
+     ]
+    ],
+    "windows": [
+     [
+      {
+       "join": 9600,
+       "slots": [
+        [
+         7,
+         50,
+         [
+          69,
+          74,
+          77
+         ]
+        ],
+        [
+         8,
+         53,
+         [
+          69,
+          74,
+          76
+         ]
+        ],
+        [
+         9,
+         52,
+         [
+          68,
+          71,
+          76
+         ]
+        ],
+        [
+         10,
+         45,
+         [
+          69,
+          72,
+          76
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         8386,
+         10023,
+         76
+        ],
+        [
+         8640,
+         9600,
+         68
+        ],
+        [
+         9089,
+         9572,
+         71
+        ],
+        [
+         9600,
+         10517,
+         69
+        ],
+        [
+         9615,
+         10071,
+         72
+        ]
+       ]
+      },
+      {
+       "join": 9600,
+       "slots": [
+        [
+         7,
+         50,
+         [
+          69,
+          74,
+          77
+         ]
+        ],
+        [
+         8,
+         53,
+         [
+          69,
+          74,
+          76
+         ]
+        ],
+        [
+         9,
+         52,
+         [
+          68,
+          71,
+          76
+         ]
+        ],
+        [
+         10,
+         45,
+         [
+          60,
+          69,
+          72
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         8386,
+         9557,
+         76
+        ],
+        [
+         8640,
+         9600,
+         71
+        ],
+        [
+         8648,
+         9541,
+         68
+        ],
+        [
+         9600,
+         9675,
+         60
+        ],
+        [
+         9600,
+         10517,
+         69
+        ],
+        [
+         9614,
+         10560,
+         72
+        ],
+        [
+         9687,
+         9792,
+         62
+        ]
+       ]
+      },
+      {
+       "join": 9600,
+       "slots": [
+        [
+         7,
+         50,
+         [
+          69,
+          74,
+          77
+         ]
+        ],
+        [
+         8,
+         53,
+         [
+          69,
+          74,
+          76
+         ]
+        ],
+        [
+         9,
+         52,
+         [
+          68,
+          71,
+          76
+         ]
+        ],
+        [
+         10,
+         45,
+         [
+          69,
+          72,
+          76
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         8386,
+         10023,
+         76
+        ],
+        [
+         8640,
+         9557,
+         71
+        ],
+        [
+         8640,
+         9600,
+         68
+        ],
+        [
+         9600,
+         10517,
+         69
+        ],
+        [
+         9633,
+         9969,
+         72
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "join": 19200,
+       "slots": [
+        [
+         17,
+         50,
+         [
+          62,
+          65,
+          69
+         ]
+        ],
+        [
+         18,
+         53,
+         [
+          62,
+          64,
+          69
+         ]
+        ],
+        [
+         19,
+         52,
+         [
+          59,
+          64,
+          68
+         ]
+        ],
+        [
+         20,
+         45,
+         [
+          60,
+          64,
+          69
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         17325,
+         20812,
+         64
+        ],
+        [
+         18273,
+         19091,
+         59
+        ],
+        [
+         18727,
+         19200,
+         68
+        ],
+        [
+         19200,
+         19654,
+         69
+        ],
+        [
+         19218,
+         20062,
+         60
+        ]
+       ]
+      },
+      {
+       "join": 19200,
+       "slots": [
+        [
+         17,
+         50,
+         [
+          57,
+          62,
+          65
+         ]
+        ],
+        [
+         18,
+         53,
+         [
+          57,
+          62,
+          64
+         ]
+        ],
+        [
+         19,
+         52,
+         [
+          56,
+          59,
+          64
+         ]
+        ],
+        [
+         20,
+         45,
+         [
+          60,
+          64,
+          69
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         17975,
+         19696,
+         64
+        ],
+        [
+         18249,
+         19141,
+         56
+        ],
+        [
+         18254,
+         19141,
+         59
+        ],
+        [
+         19200,
+         19646,
+         69
+        ],
+        [
+         19218,
+         20062,
+         60
+        ]
+       ]
+      },
+      {
+       "join": 19200,
+       "slots": [
+        [
+         17,
+         50,
+         [
+          62,
+          65,
+          69
+         ]
+        ],
+        [
+         18,
+         53,
+         [
+          62,
+          64,
+          69
+         ]
+        ],
+        [
+         19,
+         52,
+         [
+          59,
+          64,
+          68
+         ]
+        ],
+        [
+         20,
+         45,
+         [
+          60,
+          64,
+          69
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         17280,
+         21120,
+         64
+        ],
+        [
+         18240,
+         19200,
+         68
+        ],
+        [
+         18254,
+         19141,
+         59
+        ],
+        [
+         19200,
+         19653,
+         69
+        ],
+        [
+         19219,
+         20062,
+         60
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "join": 28800,
+       "slots": [
+        [
+         27,
+         50,
+         [
+          57,
+          62,
+          65
+         ]
+        ],
+        [
+         28,
+         53,
+         [
+          57,
+          62,
+          64
+         ]
+        ],
+        [
+         29,
+         52,
+         [
+          59,
+          64,
+          68
+         ]
+        ],
+        [
+         30,
+         45,
+         [
+          60,
+          64,
+          69
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         27840,
+         28800,
+         59
+        ],
+        [
+         27840,
+         28800,
+         68
+        ],
+        [
+         27877,
+         30691,
+         64
+        ],
+        [
+         28800,
+         30691,
+         69
+        ],
+        [
+         28829,
+         30696,
+         60
+        ]
+       ]
+      },
+      {
+       "join": 28800,
+       "slots": [
+        [
+         27,
+         50,
+         [
+          57,
+          62,
+          65
+         ]
+        ],
+        [
+         28,
+         53,
+         [
+          57,
+          62,
+          64
+         ]
+        ],
+        [
+         29,
+         52,
+         [
+          56,
+          59,
+          64
+         ]
+        ],
+        [
+         30,
+         45,
+         [
+          60,
+          64,
+          69
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         27349,
+         30691,
+         64
+        ],
+        [
+         27840,
+         28800,
+         56
+        ],
+        [
+         27865,
+         28741,
+         59
+        ],
+        [
+         28803,
+         30696,
+         60
+        ],
+        [
+         28828,
+         30712,
+         69
+        ]
+       ]
+      },
+      {
+       "join": 28800,
+       "slots": [
+        [
+         27,
+         50,
+         [
+          62,
+          65,
+          69
+         ]
+        ],
+        [
+         28,
+         53,
+         [
+          62,
+          64,
+          69
+         ]
+        ],
+        [
+         29,
+         52,
+         [
+          59,
+          64,
+          68
+         ]
+        ],
+        [
+         30,
+         45,
+         [
+          60,
+          64,
+          69
+         ]
+        ]
+       ],
+       "upper_near_seam": [
+        [
+         27703,
+         30691,
+         64
+        ],
+        [
+         27840,
+         28800,
+         68
+        ],
+        [
+         27865,
+         28800,
+         59
+        ],
+        [
+         28800,
+         30691,
+         69
+        ],
+        [
+         28828,
+         30696,
+         60
+        ]
+       ]
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "accepted42": {
+  "n": 87,
+  "modes": {
+   "none": 87
+  },
+  "same": {
+   "same": 87,
+   "clock": 87,
+   "lower": 87,
+   "lower_keys": 87,
+   "prefix_clock": 87,
+   "prefix_lower": 87,
+   "prefix_keys": 87,
+   "prefix_fingers": 87,
+   "registration": 87,
+   "pinned": 0
+  },
+  "whole_gained": 0,
+  "whole_lost": 0,
+  "attacks": {
+   "old": 9746,
+   "new": 9746,
+   "dropped": 0,
+   "added": 0
+  },
+  "contacts": {
+   "old": 9746,
+   "new": 9746,
+   "dropped": 0,
+   "added": 0
+  },
+  "earlier_attacks": {
+   "old": 9746,
+   "new": 9746,
+   "dropped": 0,
+   "added": 0
+  },
+  "earlier_contacts": {
+   "old": 9746,
+   "new": 9746,
+   "dropped": 0,
+   "added": 0
+  },
+  "joins": 218,
+  "gains": 0,
+  "losses": 0,
+  "ties": {
+   "identical": 218
+  },
+  "previously_correct_ties": {
+   "identical": 218
+  },
+  "correct_unchanged": 218,
+  "gained80": 0,
+  "lost80": 0,
+  "discrepancies": {}
+ },
+ "repaired42": {
+  "n": 9,
+  "modes": {
+   "reserve": 7,
+   "clarify": 2
+  },
+  "same": {
+   "same": 0,
+   "clock": 6,
+   "lower": 6,
+   "lower_keys": 6,
+   "prefix_clock": 7,
+   "prefix_lower": 8,
+   "prefix_keys": 0,
+   "prefix_fingers": 0,
+   "registration": 9,
+   "pinned": 6
+  },
+  "whole_gained": 9,
+  "whole_lost": 0,
+  "attacks": {
+   "old": 1114,
+   "new": 1062,
+   "dropped": 414,
+   "added": 362
+  },
+  "contacts": {
+   "old": 1114,
+   "new": 1062,
+   "dropped": 499,
+   "added": 447
+  },
+  "earlier_attacks": {
+   "old": 655,
+   "new": 636,
+   "dropped": 143,
+   "added": 124
+  },
+  "earlier_contacts": {
+   "old": 655,
+   "new": 636,
+   "dropped": 187,
+   "added": 168
+  },
+  "joins": 22,
+  "gains": 13,
+  "losses": 0,
+  "ties": {
+   "boundaries": 13,
+   "new": 6,
+   "identical": 3
+  },
+  "previously_correct_ties": {
+   "boundaries": 7,
+   "identical": 2
+  },
+  "correct_unchanged": 0,
+  "gained80": 11,
+  "lost80": 1,
+  "discrepancies": {}
+ },
+ "vs43": {
+  "n": 96,
+  "same": 92,
+  "changed": [
+   72,
+   74,
+   90,
+   92
+  ],
+  "changed_preserved": {
+   "clock": 3,
+   "registration": 4,
+   "lower": 3,
+   "lower_keys": 3
+  },
+  "attacks": {
+   "old": 467,
+   "new": 459,
+   "dropped": 129,
+   "added": 121
+  },
+  "contacts": {
+   "old": 467,
+   "new": 459,
+   "dropped": 148,
+   "added": 140
+  },
+  "ties": {
+   "boundaries": 5,
+   "identical": 4,
+   "fingers": 1
+  },
+  "gained80": [
+   [
+    72,
+    18
+   ]
+  ],
+  "lost80": [
+   [
+    92,
+    28
+   ]
+  ],
+  "details": [
+   {
+    "index": 72,
+    "design": "Dm-2/4",
+    "degree": "V",
+    "instrument": "harpsichord",
+    "passes": 2,
+    "was_complete": true,
+    "now_complete": true,
+    "same": false,
+    "right": {
+     "old": 91,
+     "new": 93,
+     "dropped": 39,
+     "added": 41
+    },
+    "contacts": {
+     "old": 91,
+     "new": 93,
+     "dropped": 45,
+     "added": 47
+    },
+    "joins": [
+     {
+      "slot": 8,
+      "role": "repeat",
+      "before": true,
+      "after": true,
+      "faults": [],
+      "remaining": [],
+      "tie": "boundaries",
+      "old_root": 69,
+      "new_root": 69,
+      "old_ms80": false,
+      "new_ms80": false,
+      "old_support": 2.952,
+      "new_support": 0,
+      "key_contact": false,
+      "right": {
+       "old": 7,
+       "new": 9,
+       "dropped": 6,
+       "added": 8
+      }
+     },
+     {
+      "slot": 18,
+      "role": "finish",
+      "before": true,
+      "after": true,
+      "faults": [],
+      "remaining": [],
+      "tie": "identical",
+      "old_root": 69,
+      "new_root": 69,
+      "old_ms80": false,
+      "new_ms80": true,
+      "old_support": 0,
+      "new_support": 120.442,
+      "key_contact": false,
+      "right": {
+       "old": 5,
+       "new": 7,
+       "dropped": 3,
+       "added": 5
+      }
+     }
+    ],
+    "lower": false,
+    "clock": false,
+    "registration": true,
+    "lower_keys": false,
+    "before": "63f5473d9209edb611c6dddcbc87513477816c5a78da11e59ab7b04a30c031ef",
+    "after": "feb961ca94fe372de19b40345776eb7652541cc9738ca50ffd5f2ab449d0954e",
+    "prior_to_backward_slot": {
+     "slot": 8,
+     "tick": 7680,
+     "clock": true,
+     "upper_attacks": true,
+     "clipped_contacts": true,
+     "full_assignments": false,
+     "replaced": [
+      {
+       "end": 8388,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 67,
+       "tick": 6786,
+       "track": 2
+      }
+     ],
+     "inserted": [
+      {
+       "end": 8113,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 67,
+       "tick": 6786,
+       "track": 2
+      }
+     ]
+    },
+    "support": [
+     {
+      "slot": 8,
+      "start": 7680,
+      "join": 8640,
+      "stop": 9600,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "held": {
+       "end": 11328,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 8160,
+       "track": 2
+      },
+      "overlap": [
+       0,
+       487.23136875
+      ],
+      "keys": [
+       [
+        6786,
+        8113,
+        67,
+        2
+       ],
+       [
+        7680,
+        7911,
+        69,
+        2
+       ],
+       [
+        7920,
+        8113,
+        74,
+        2
+       ],
+       [
+        8160,
+        11328,
+        69,
+        2
+       ],
+       [
+        8384,
+        8600,
+        74,
+        2
+       ],
+       [
+        8640,
+        9600,
+        73,
+        2
+       ],
+       [
+        8659,
+        9373,
+        64,
+        2
+       ]
+      ]
+     },
+     {
+      "slot": 18,
+      "start": 17280,
+      "join": 18240,
+      "stop": 19200,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "held": {
+       "end": 21091,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 17280,
+       "track": 2
+      },
+      "overlap": [
+       120.44239791666666,
+       503.0314270833333
+      ],
+      "keys": [
+       [
+        16388,
+        18227,
+        67,
+        2
+       ],
+       [
+        17280,
+        17496,
+        74,
+        2
+       ],
+       [
+        17280,
+        21091,
+        69,
+        2
+       ],
+       [
+        18240,
+        19200,
+        73,
+        2
+       ],
+       [
+        18284,
+        18925,
+        64,
+        2
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "index": 74,
+    "design": "Dm-2/4",
+    "degree": "V",
+    "instrument": "harpsichord",
+    "passes": 2,
+    "was_complete": true,
+    "now_complete": true,
+    "same": false,
+    "right": {
+     "old": 101,
+     "new": 102,
+     "dropped": 6,
+     "added": 7
+    },
+    "contacts": {
+     "old": 101,
+     "new": 102,
+     "dropped": 10,
+     "added": 11
+    },
+    "joins": [
+     {
+      "slot": 8,
+      "role": "repeat",
+      "before": true,
+      "after": true,
+      "faults": [],
+      "remaining": [],
+      "tie": "identical",
+      "old_root": 69,
+      "new_root": 69,
+      "old_ms80": true,
+      "new_ms80": true,
+      "old_support": 116.157,
+      "new_support": 116.157,
+      "key_contact": true,
+      "right": {
+       "old": 9,
+       "new": 9,
+       "dropped": 0,
+       "added": 0
+      }
+     },
+     {
+      "slot": 18,
+      "role": "finish",
+      "before": true,
+      "after": true,
+      "faults": [],
+      "remaining": [],
+      "tie": "boundaries",
+      "old_root": 69,
+      "new_root": 69,
+      "old_ms80": true,
+      "new_ms80": true,
+      "old_support": 414.405,
+      "new_support": 133.727,
+      "key_contact": false,
+      "right": {
+       "old": 5,
+       "new": 7,
+       "dropped": 3,
+       "added": 5
+      }
+     }
+    ],
+    "lower": true,
+    "clock": true,
+    "registration": true,
+    "lower_keys": true,
+    "before": "b1629c27cc6baa6b16e5a734ff40fc14db63872e3917cb78c2e5eb7c688c7aa7",
+    "after": "b9721e194defc775048a3e5bec41af593a7f07034b3f7ef03ee322ef8969be49",
+    "prior_to_backward_slot": {
+     "slot": 18,
+     "tick": 17280,
+     "clock": true,
+     "upper_attacks": true,
+     "clipped_contacts": false,
+     "full_assignments": false,
+     "replaced": [
+      {
+       "end": 17868,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 67,
+       "tick": 16819,
+       "track": 2
+      },
+      {
+       "end": 16987,
+       "finger": 4,
+       "hand": "R",
+       "pitch": 74,
+       "tick": 16869,
+       "track": 2
+      },
+      {
+       "end": 17268,
+       "finger": 5,
+       "hand": "R",
+       "pitch": 72,
+       "tick": 17006,
+       "track": 2
+      }
+     ],
+     "inserted": [
+      {
+       "end": 17508,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 67,
+       "tick": 16819,
+       "track": 2
+      },
+      {
+       "end": 16987,
+       "finger": 5,
+       "hand": "R",
+       "pitch": 74,
+       "tick": 16869,
+       "track": 2
+      },
+      {
+       "end": 17280,
+       "finger": 4,
+       "hand": "R",
+       "pitch": 72,
+       "tick": 17006,
+       "track": 2
+      }
+     ]
+    },
+    "support": [
+     {
+      "slot": 8,
+      "start": 7680,
+      "join": 8640,
+      "stop": 9600,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "held": {
+       "end": 10362,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 7680,
+       "track": 2
+      },
+      "overlap": [
+       116.523875,
+       116.157365625
+      ],
+      "keys": [
+       [
+        7266,
+        7816,
+        67,
+        2
+       ],
+       [
+        7680,
+        8448,
+        74,
+        2
+       ],
+       [
+        7680,
+        10362,
+        69,
+        2
+       ],
+       [
+        7997,
+        8160,
+        67,
+        2
+       ],
+       [
+        8347,
+        8447,
+        64,
+        2
+       ],
+       [
+        8640,
+        9395,
+        64,
+        2
+       ],
+       [
+        8640,
+        9600,
+        73,
+        2
+       ]
+      ]
+     },
+     {
+      "slot": 18,
+      "start": 17280,
+      "join": 18240,
+      "stop": 19200,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "held": {
+       "end": 21091,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 17280,
+       "track": 2
+      },
+      "overlap": [
+       133.72658541666667,
+       653.7054791666667
+      ],
+      "keys": [
+       [
+        16819,
+        17508,
+        67,
+        2
+       ],
+       [
+        17280,
+        21091,
+        69,
+        2
+       ],
+       [
+        17326,
+        18125,
+        74,
+        2
+       ],
+       [
+        17812,
+        18030,
+        64,
+        2
+       ],
+       [
+        18240,
+        19025,
+        64,
+        2
+       ],
+       [
+        18240,
+        19200,
+        73,
+        2
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "index": 90,
+    "design": "Am-2/4",
+    "degree": "V",
+    "instrument": "harpsichord",
+    "passes": 3,
+    "was_complete": true,
+    "now_complete": true,
+    "same": false,
+    "right": {
+     "old": 140,
+     "new": 138,
+     "dropped": 7,
+     "added": 5
+    },
+    "contacts": {
+     "old": 140,
+     "new": 138,
+     "dropped": 7,
+     "added": 5
+    },
+    "joins": [
+     {
+      "slot": 8,
+      "role": "repeat",
+      "before": true,
+      "after": true,
+      "faults": [],
+      "remaining": [],
+      "tie": "identical",
+      "old_root": 76,
+      "new_root": 76,
+      "old_ms80": true,
+      "new_ms80": true,
+      "old_support": 619.272,
+      "new_support": 619.272,
+      "key_contact": true,
+      "right": {
+       "old": 4,
+       "new": 4,
+       "dropped": 0,
+       "added": 0
+      }
+     },
+     {
+      "slot": 18,
+      "role": "repeat",
+      "before": true,
+      "after": true,
+      "faults": [],
+      "remaining": [],
+      "tie": "identical",
+      "old_root": 64,
+      "new_root": 64,
+      "old_ms80": true,
+      "new_ms80": true,
+      "old_support": 153.107,
+      "new_support": 153.107,
+      "key_contact": true,
+      "right": {
+       "old": 9,
+       "new": 9,
+       "dropped": 0,
+       "added": 0
+      }
+     },
+     {
+      "slot": 28,
+      "role": "finish",
+      "before": true,
+      "after": true,
+      "faults": [],
+      "remaining": [],
+      "tie": "fingers",
+      "old_root": 64,
+      "new_root": 64,
+      "old_ms80": true,
+      "new_ms80": true,
+      "old_support": 145.445,
+      "new_support": 691.627,
+      "key_contact": false,
+      "right": {
+       "old": 6,
+       "new": 4,
+       "dropped": 5,
+       "added": 3
+      }
+     }
+    ],
+    "lower": true,
+    "clock": true,
+    "registration": true,
+    "lower_keys": true,
+    "before": "e35a652acbeaa1786862dc8de1ec1f31576ae32ed1d2dcca8d43522b5cfaa959",
+    "after": "37398fc217822c1a2964234a6dbc6fa1348fb48694047d4603002a8ffff0b7ef",
+    "prior_to_backward_slot": {
+     "slot": 28,
+     "tick": 26880,
+     "clock": true,
+     "upper_attacks": true,
+     "clipped_contacts": true,
+     "full_assignments": false,
+     "replaced": [
+      {
+       "end": 25331,
+       "finger": 4,
+       "hand": "R",
+       "pitch": 64,
+       "tick": 25207,
+       "track": 2
+      },
+      {
+       "end": 25422,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 62,
+       "tick": 25352,
+       "track": 2
+      },
+      {
+       "end": 25568,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 60,
+       "tick": 25443,
+       "track": 2
+      },
+      {
+       "end": 27725,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 62,
+       "tick": 25589,
+       "track": 2
+      },
+      {
+       "end": 26833,
+       "finger": 5,
+       "hand": "R",
+       "pitch": 65,
+       "tick": 25963,
+       "track": 2
+      }
+     ],
+     "inserted": [
+      {
+       "end": 25331,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 64,
+       "tick": 25207,
+       "track": 2
+      },
+      {
+       "end": 25422,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 62,
+       "tick": 25352,
+       "track": 2
+      },
+      {
+       "end": 25568,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 60,
+       "tick": 25443,
+       "track": 2
+      },
+      {
+       "end": 27725,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 62,
+       "tick": 25589,
+       "track": 2
+      },
+      {
+       "end": 26833,
+       "finger": 4,
+       "hand": "R",
+       "pitch": 65,
+       "tick": 25963,
+       "track": 2
+      }
+     ]
+    },
+    "support": [
+     {
+      "slot": 8,
+      "start": 7680,
+      "join": 8640,
+      "stop": 9600,
+      "source": [
+       69,
+       74,
+       76
+      ],
+      "destination": [
+       68,
+       71,
+       76
+      ],
+      "held": {
+       "end": 9959,
+       "finger": 5,
+       "hand": "R",
+       "pitch": 76,
+       "tick": 7680,
+       "track": 2
+      },
+      "overlap": [
+       619.2717416666667,
+       819.7567020833334
+      ],
+      "keys": [
+       [
+        6097,
+        8324,
+        74,
+        2
+       ],
+       [
+        6732,
+        8609,
+        69,
+        2
+       ],
+       [
+        7680,
+        9959,
+        76,
+        2
+       ],
+       [
+        8640,
+        9600,
+        68,
+        2
+       ],
+       [
+        8640,
+        9600,
+        71,
+        2
+       ]
+      ]
+     },
+     {
+      "slot": 18,
+      "start": 17280,
+      "join": 18240,
+      "stop": 19200,
+      "source": [
+       62,
+       64,
+       69
+      ],
+      "destination": [
+       59,
+       64,
+       68
+      ],
+      "held": {
+       "end": 20017,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 64,
+       "tick": 17280,
+       "track": 2
+      },
+      "overlap": [
+       153.10681458333335,
+       709.2724833333333
+      ],
+      "keys": [
+       [
+        16756,
+        18048,
+        69,
+        2
+       ],
+       [
+        17280,
+        20017,
+        64,
+        2
+       ],
+       [
+        17285,
+        17451,
+        62,
+        2
+       ],
+       [
+        17606,
+        17708,
+        62,
+        2
+       ],
+       [
+        17890,
+        18037,
+        59,
+        2
+       ],
+       [
+        18240,
+        19036,
+        59,
+        2
+       ],
+       [
+        18240,
+        19200,
+        68,
+        2
+       ]
+      ]
+     },
+     {
+      "slot": 28,
+      "start": 26880,
+      "join": 27840,
+      "stop": 28800,
+      "source": [
+       62,
+       64,
+       69
+      ],
+      "destination": [
+       59,
+       64,
+       68
+      ],
+      "held": {
+       "end": 30691,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 64,
+       "tick": 26880,
+       "track": 2
+      },
+      "overlap": [
+       776.8251333333334,
+       691.6272916666667
+      ],
+      "keys": [
+       [
+        25589,
+        27725,
+        62,
+        2
+       ],
+       [
+        26880,
+        30691,
+        64,
+        2
+       ],
+       [
+        26889,
+        27840,
+        69,
+        2
+       ],
+       [
+        27840,
+        28800,
+        68,
+        2
+       ],
+       [
+        27885,
+        28565,
+        59,
+        2
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "index": 92,
+    "design": "Am-2/4",
+    "degree": "V",
+    "instrument": "organ",
+    "passes": 3,
+    "was_complete": true,
+    "now_complete": true,
+    "same": false,
+    "right": {
+     "old": 135,
+     "new": 126,
+     "dropped": 77,
+     "added": 68
+    },
+    "contacts": {
+     "old": 135,
+     "new": 126,
+     "dropped": 86,
+     "added": 77
+    },
+    "joins": [
+     {
+      "slot": 8,
+      "role": "repeat",
+      "before": true,
+      "after": true,
+      "faults": [],
+      "remaining": [],
+      "tie": "boundaries",
+      "old_root": 76,
+      "new_root": 76,
+      "old_ms80": false,
+      "new_ms80": false,
+      "old_support": 48.952,
+      "new_support": 48.952,
+      "key_contact": false,
+      "right": {
+       "old": 6,
+       "new": 6,
+       "dropped": 1,
+       "added": 1
+      }
+     },
+     {
+      "slot": 18,
+      "role": "repeat",
+      "before": true,
+      "after": true,
+      "faults": [],
+      "remaining": [],
+      "tie": "boundaries",
+      "old_root": 64,
+      "new_root": 64,
+      "old_ms80": true,
+      "new_ms80": true,
+      "old_support": 192.31,
+      "new_support": 647.537,
+      "key_contact": false,
+      "right": {
+       "old": 4,
+       "new": 4,
+       "dropped": 3,
+       "added": 3
+      }
+     },
+     {
+      "slot": 28,
+      "role": "finish",
+      "before": true,
+      "after": true,
+      "faults": [],
+      "remaining": [],
+      "tie": "boundaries",
+      "old_root": 64,
+      "new_root": 64,
+      "old_ms80": true,
+      "new_ms80": false,
+      "old_support": 368.714,
+      "new_support": 0,
+      "key_contact": false,
+      "right": {
+       "old": 9,
+       "new": 10,
+       "dropped": 8,
+       "added": 9
+      }
+     }
+    ],
+    "lower": true,
+    "clock": true,
+    "registration": true,
+    "lower_keys": true,
+    "before": "c04a31e6bc4092f88a85727aafa1c654898895ab26c5e8a21e8c4452086e4a48",
+    "after": "0c1a875c34a6e6496d930291396ecbd937a72408b7175eaff18c513d9c08383c",
+    "prior_to_backward_slot": {
+     "slot": 8,
+     "tick": 7680,
+     "clock": true,
+     "upper_attacks": true,
+     "clipped_contacts": true,
+     "full_assignments": true,
+     "replaced": [],
+     "inserted": []
+    },
+    "support": [
+     {
+      "slot": 8,
+      "start": 7680,
+      "join": 8640,
+      "stop": 9600,
+      "source": [
+       69,
+       74,
+       76
+      ],
+      "destination": [
+       68,
+       71,
+       76
+      ],
+      "held": {
+       "end": 10023,
+       "finger": 5,
+       "hand": "R",
+       "pitch": 76,
+       "tick": 8386,
+       "track": 2
+      },
+      "overlap": [
+       48.951904166666665,
+       805.4880239583333
+      ],
+      "keys": [
+       [
+        5802,
+        8439,
+        74,
+        2
+       ],
+       [
+        6765,
+        8597,
+        69,
+        2
+       ],
+       [
+        7920,
+        8148,
+        76,
+        2
+       ],
+       [
+        8386,
+        10023,
+        76,
+        2
+       ],
+       [
+        8640,
+        9557,
+        71,
+        2
+       ],
+       [
+        8640,
+        9600,
+        68,
+        2
+       ]
+      ]
+     },
+     {
+      "slot": 18,
+      "start": 17280,
+      "join": 18240,
+      "stop": 19200,
+      "source": [
+       62,
+       64,
+       69
+      ],
+      "destination": [
+       59,
+       64,
+       68
+      ],
+      "held": {
+       "end": 21120,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 64,
+       "tick": 17280,
+       "track": 2
+      },
+      "overlap": [
+       647.536959375,
+       725.2537020833333
+      ],
+      "keys": [
+       [
+        15428,
+        18204,
+        62,
+        2
+       ],
+       [
+        16360,
+        17977,
+        69,
+        2
+       ],
+       [
+        17280,
+        21120,
+        64,
+        2
+       ],
+       [
+        18240,
+        19200,
+        68,
+        2
+       ],
+       [
+        18254,
+        19141,
+        59,
+        2
+       ]
+      ]
+     },
+     {
+      "slot": 28,
+      "start": 26880,
+      "join": 27840,
+      "stop": 28800,
+      "source": [
+       62,
+       64,
+       69
+      ],
+      "destination": [
+       59,
+       64,
+       68
+      ],
+      "held": {
+       "end": 30691,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 64,
+       "tick": 27703,
+       "track": 2
+      },
+      "overlap": [
+       0,
+       866.7829333333333
+      ],
+      "keys": [
+       [
+        25001,
+        27816,
+        62,
+        2
+       ],
+       [
+        26175,
+        27329,
+        69,
+        2
+       ],
+       [
+        26880,
+        27009,
+        64,
+        2
+       ],
+       [
+        27703,
+        30691,
+        64,
+        2
+       ],
+       [
+        27840,
+        28800,
+        68,
+        2
+       ],
+       [
+        27865,
+        28800,
+        59,
+        2
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "changes_from42": [
+  {
+   "index": 17,
+   "design": "Am-4/4",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "passes": 2,
+   "first_approach": 26880,
+   "was_complete": false,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 131,
+    "new": 119,
+    "dropped": 35,
+    "added": 23
+   },
+   "contacts": {
+    "old": 131,
+    "new": 119,
+    "dropped": 43,
+    "added": 31
+   },
+   "joins": [
+    {
+     "slot": 9,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "boundaries",
+     "old_root": 64,
+     "new_root": 64,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 128.546,
+     "new_support": 1039.364,
+     "key_contact": false,
+     "right": {
+      "old": 12,
+      "new": 5,
+      "dropped": 12,
+      "added": 5
+     }
+    },
+    {
+     "slot": 20,
+     "role": "finish",
+     "before": false,
+     "after": true,
+     "faults": [
+      "tie"
+     ],
+     "remaining": [],
+     "tie": "new",
+     "old_root": 64,
+     "new_root": 64,
+     "old_ms80": false,
+     "new_ms80": true,
+     "old_support": 0,
+     "new_support": 971.407,
+     "key_contact": false,
+     "right": {
+      "old": 12,
+      "new": 6,
+      "dropped": 9,
+      "added": 3
+     }
+    }
+   ],
+   "mode": "reserve",
+   "pinned": false,
+   "lower": false,
+   "clock": false,
+   "registration": true,
+   "prefix_clock": false,
+   "prefix_keys": false,
+   "prefix_fingers": false,
+   "prefix_lower": false,
+   "lower_keys": false,
+   "prefix_attack_cost": {
+    "old": 117,
+    "new": 111,
+    "dropped": 25,
+    "added": 19
+   },
+   "prefix_contact_cost": {
+    "old": 117,
+    "new": 111,
+    "dropped": 32,
+    "added": 26
+   },
+   "discrepancies": [],
+   "before": "6e98f6ab4ddc01804f5a3da50d2da2f61eb6de17e1896b12cf3e62931da55885",
+   "after": "59c35ca5cebda0c0def9535abd5014eb4dab490ff72fe77571a814f8fb9bb4ed"
+  },
+  {
+   "index": 34,
+   "design": "Dm-3/4",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "passes": 2,
+   "first_approach": 25920,
+   "was_complete": false,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 109,
+    "new": 114,
+    "dropped": 47,
+    "added": 52
+   },
+   "contacts": {
+    "old": 109,
+    "new": 114,
+    "dropped": 55,
+    "added": 60
+   },
+   "joins": [
+    {
+     "slot": 9,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 57,
+     "new_root": 57,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 226.37,
+     "new_support": 226.37,
+     "key_contact": false,
+     "right": {
+      "old": 5,
+      "new": 5,
+      "dropped": 3,
+      "added": 3
+     }
+    },
+    {
+     "slot": 20,
+     "role": "finish",
+     "before": false,
+     "after": true,
+     "faults": [
+      "tie"
+     ],
+     "remaining": [],
+     "tie": "new",
+     "old_root": 69,
+     "new_root": 69,
+     "old_ms80": false,
+     "new_ms80": true,
+     "old_support": 0,
+     "new_support": 379.801,
+     "key_contact": false,
+     "right": {
+      "old": 6,
+      "new": 12,
+      "dropped": 5,
+      "added": 11
+     }
+    }
+   ],
+   "mode": "clarify",
+   "pinned": true,
+   "lower": true,
+   "clock": true,
+   "registration": true,
+   "prefix_clock": true,
+   "prefix_keys": false,
+   "prefix_fingers": false,
+   "prefix_lower": true,
+   "lower_keys": true,
+   "prefix_attack_cost": {
+    "old": 101,
+    "new": 100,
+    "dropped": 41,
+    "added": 40
+   },
+   "prefix_contact_cost": {
+    "old": 101,
+    "new": 100,
+    "dropped": 49,
+    "added": 48
+   },
+   "discrepancies": [],
+   "before": "9d26555f3e56a4607215dffedd6fe397486def4992a14696f403eb46eaab88ae",
+   "after": "7c8f3e56b7e4c54942cafbc47abaa4fc6dbb58134fde2a69ef03af3bbee7022f"
+  },
+  {
+   "index": 72,
+   "design": "Dm-2/4",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "passes": 2,
+   "first_approach": 7680,
+   "was_complete": false,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 91,
+    "new": 93,
+    "dropped": 12,
+    "added": 14
+   },
+   "contacts": {
+    "old": 91,
+    "new": 93,
+    "dropped": 17,
+    "added": 19
+   },
+   "joins": [
+    {
+     "slot": 8,
+     "role": "repeat",
+     "before": false,
+     "after": true,
+     "faults": [
+      "ranks",
+      "coverage"
+     ],
+     "remaining": [],
+     "tie": "boundaries",
+     "old_root": 69,
+     "new_root": 69,
+     "old_ms80": false,
+     "new_ms80": false,
+     "old_support": 0,
+     "new_support": 0,
+     "key_contact": false,
+     "right": {
+      "old": 6,
+      "new": 9,
+      "dropped": 4,
+      "added": 7
+     }
+    },
+    {
+     "slot": 18,
+     "role": "finish",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "boundaries",
+     "old_root": 69,
+     "new_root": 69,
+     "old_ms80": false,
+     "new_ms80": true,
+     "old_support": 0,
+     "new_support": 120.442,
+     "key_contact": false,
+     "right": {
+      "old": 8,
+      "new": 7,
+      "dropped": 7,
+      "added": 6
+     }
+    }
+   ],
+   "mode": "reserve",
+   "pinned": false,
+   "lower": false,
+   "clock": false,
+   "registration": true,
+   "prefix_clock": true,
+   "prefix_keys": false,
+   "prefix_fingers": false,
+   "prefix_lower": true,
+   "lower_keys": false,
+   "prefix_attack_cost": {
+    "old": 41,
+    "new": 41,
+    "dropped": 0,
+    "added": 0
+   },
+   "prefix_contact_cost": {
+    "old": 41,
+    "new": 41,
+    "dropped": 1,
+    "added": 1
+   },
+   "discrepancies": [],
+   "before": "b57372eb7d0f571d10d83ef50bdb22e5bec3c19753933d8963ce27f2f80a3441",
+   "after": "feb961ca94fe372de19b40345776eb7652541cc9738ca50ffd5f2ab449d0954e"
+  },
+  {
+   "index": 74,
+   "design": "Dm-2/4",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "passes": 2,
+   "first_approach": 17280,
+   "was_complete": false,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 105,
+    "new": 102,
+    "dropped": 37,
+    "added": 34
+   },
+   "contacts": {
+    "old": 105,
+    "new": 102,
+    "dropped": 44,
+    "added": 41
+   },
+   "joins": [
+    {
+     "slot": 8,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "boundaries",
+     "old_root": 69,
+     "new_root": 69,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 101.905,
+     "new_support": 116.157,
+     "key_contact": false,
+     "right": {
+      "old": 14,
+      "new": 9,
+      "dropped": 6,
+      "added": 1
+     }
+    },
+    {
+     "slot": 18,
+     "role": "finish",
+     "before": false,
+     "after": true,
+     "faults": [
+      "ranks",
+      "coverage"
+     ],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 69,
+     "new_root": 69,
+     "old_ms80": false,
+     "new_ms80": true,
+     "old_support": 0,
+     "new_support": 133.727,
+     "key_contact": false,
+     "right": {
+      "old": 6,
+      "new": 7,
+      "dropped": 4,
+      "added": 5
+     }
+    }
+   ],
+   "mode": "reserve",
+   "pinned": true,
+   "lower": true,
+   "clock": true,
+   "registration": true,
+   "prefix_clock": true,
+   "prefix_keys": false,
+   "prefix_fingers": false,
+   "prefix_lower": true,
+   "lower_keys": true,
+   "prefix_attack_cost": {
+    "old": 97,
+    "new": 93,
+    "dropped": 32,
+    "added": 28
+   },
+   "prefix_contact_cost": {
+    "old": 97,
+    "new": 93,
+    "dropped": 39,
+    "added": 35
+   },
+   "discrepancies": [],
+   "before": "d6ce20f5645c9c1730ef8957434ff1abc87b91ebf2385977947460bd4baefa8a",
+   "after": "b9721e194defc775048a3e5bec41af593a7f07034b3f7ef03ee322ef8969be49"
+  },
+  {
+   "index": 75,
+   "design": "Dm-2/4",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "passes": 2,
+   "first_approach": 17280,
+   "was_complete": false,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 105,
+    "new": 97,
+    "dropped": 41,
+    "added": 33
+   },
+   "contacts": {
+    "old": 105,
+    "new": 97,
+    "dropped": 53,
+    "added": 45
+   },
+   "joins": [
+    {
+     "slot": 8,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "boundaries",
+     "old_root": 69,
+     "new_root": 69,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 88.485,
+     "new_support": 93.368,
+     "key_contact": false,
+     "right": {
+      "old": 14,
+      "new": 10,
+      "dropped": 13,
+      "added": 9
+     }
+    },
+    {
+     "slot": 18,
+     "role": "finish",
+     "before": false,
+     "after": true,
+     "faults": [
+      "ranks",
+      "coverage"
+     ],
+     "remaining": [],
+     "tie": "boundaries",
+     "old_root": 69,
+     "new_root": 69,
+     "old_ms80": false,
+     "new_ms80": false,
+     "old_support": 0,
+     "new_support": 1.469,
+     "key_contact": false,
+     "right": {
+      "old": 6,
+      "new": 6,
+      "dropped": 3,
+      "added": 3
+     }
+    }
+   ],
+   "mode": "reserve",
+   "pinned": false,
+   "lower": false,
+   "clock": false,
+   "registration": true,
+   "prefix_clock": false,
+   "prefix_keys": false,
+   "prefix_fingers": false,
+   "prefix_lower": true,
+   "lower_keys": false,
+   "prefix_attack_cost": {
+    "old": 97,
+    "new": 88,
+    "dropped": 37,
+    "added": 28
+   },
+   "prefix_contact_cost": {
+    "old": 97,
+    "new": 88,
+    "dropped": 48,
+    "added": 39
+   },
+   "discrepancies": [],
+   "before": "ea39bf44f31890ca728ef11d3236357d9254ca8b29485e8c517bc00d8ee4f520",
+   "after": "33c0775f671836ae37b27e65c0ce1a2dfc57df0ec81f36a80982a96d08a7d193"
+  },
+  {
+   "index": 90,
+   "design": "Am-2/4",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "passes": 3,
+   "first_approach": 7680,
+   "was_complete": false,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 149,
+    "new": 138,
+    "dropped": 57,
+    "added": 46
+   },
+   "contacts": {
+    "old": 149,
+    "new": 138,
+    "dropped": 74,
+    "added": 63
+   },
+   "joins": [
+    {
+     "slot": 8,
+     "role": "repeat",
+     "before": false,
+     "after": true,
+     "faults": [
+      "tie"
+     ],
+     "remaining": [],
+     "tie": "new",
+     "old_root": 76,
+     "new_root": 76,
+     "old_ms80": false,
+     "new_ms80": true,
+     "old_support": 0,
+     "new_support": 619.272,
+     "key_contact": false,
+     "right": {
+      "old": 7,
+      "new": 4,
+      "dropped": 4,
+      "added": 1
+     }
+    },
+    {
+     "slot": 18,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "boundaries",
+     "old_root": 64,
+     "new_root": 64,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 244.147,
+     "new_support": 153.107,
+     "key_contact": false,
+     "right": {
+      "old": 8,
+      "new": 9,
+      "dropped": 7,
+      "added": 8
+     }
+    },
+    {
+     "slot": 28,
+     "role": "finish",
+     "before": false,
+     "after": true,
+     "faults": [
+      "ranks",
+      "third",
+      "coverage"
+     ],
+     "remaining": [],
+     "tie": "boundaries",
+     "old_root": 64,
+     "new_root": 64,
+     "old_ms80": false,
+     "new_ms80": true,
+     "old_support": 0,
+     "new_support": 691.627,
+     "key_contact": false,
+     "right": {
+      "old": 8,
+      "new": 4,
+      "dropped": 7,
+      "added": 3
+     }
+    }
+   ],
+   "mode": "clarify",
+   "pinned": true,
+   "lower": true,
+   "clock": true,
+   "registration": true,
+   "prefix_clock": true,
+   "prefix_keys": false,
+   "prefix_fingers": false,
+   "prefix_lower": true,
+   "lower_keys": true,
+   "prefix_attack_cost": {
+    "old": 42,
+    "new": 42,
+    "dropped": 0,
+    "added": 0
+   },
+   "prefix_contact_cost": {
+    "old": 42,
+    "new": 42,
+    "dropped": 2,
+    "added": 2
+   },
+   "discrepancies": [],
+   "before": "7c659a6d2c990050225415125ae1a66787d656679a0866e81268b5427e758eac",
+   "after": "37398fc217822c1a2964234a6dbc6fa1348fb48694047d4603002a8ffff0b7ef"
+  },
+  {
+   "index": 91,
+   "design": "Am-2/4",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "passes": 3,
+   "first_approach": 7680,
+   "was_complete": false,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 153,
+    "new": 137,
+    "dropped": 96,
+    "added": 80
+   },
+   "contacts": {
+    "old": 153,
+    "new": 137,
+    "dropped": 107,
+    "added": 91
+   },
+   "joins": [
+    {
+     "slot": 8,
+     "role": "repeat",
+     "before": false,
+     "after": true,
+     "faults": [
+      "tie"
+     ],
+     "remaining": [],
+     "tie": "new",
+     "old_root": 76,
+     "new_root": 76,
+     "old_ms80": false,
+     "new_ms80": true,
+     "old_support": 0,
+     "new_support": 132.425,
+     "key_contact": false,
+     "right": {
+      "old": 11,
+      "new": 3,
+      "dropped": 10,
+      "added": 2
+     }
+    },
+    {
+     "slot": 18,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "boundaries",
+     "old_root": 64,
+     "new_root": 64,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 613.231,
+     "new_support": 152.915,
+     "key_contact": false,
+     "right": {
+      "old": 5,
+      "new": 9,
+      "dropped": 5,
+      "added": 9
+     }
+    },
+    {
+     "slot": 28,
+     "role": "finish",
+     "before": false,
+     "after": true,
+     "faults": [
+      "ranks",
+      "coverage"
+     ],
+     "remaining": [],
+     "tie": "boundaries",
+     "old_root": 64,
+     "new_root": 64,
+     "old_ms80": false,
+     "new_ms80": true,
+     "old_support": 0,
+     "new_support": 655.62,
+     "key_contact": false,
+     "right": {
+      "old": 10,
+      "new": 4,
+      "dropped": 9,
+      "added": 3
+     }
+    }
+   ],
+   "mode": "reserve",
+   "pinned": true,
+   "lower": true,
+   "clock": true,
+   "registration": true,
+   "prefix_clock": true,
+   "prefix_keys": false,
+   "prefix_fingers": false,
+   "prefix_lower": true,
+   "lower_keys": true,
+   "prefix_attack_cost": {
+    "old": 42,
+    "new": 42,
+    "dropped": 0,
+    "added": 0
+   },
+   "prefix_contact_cost": {
+    "old": 42,
+    "new": 42,
+    "dropped": 1,
+    "added": 1
+   },
+   "discrepancies": [],
+   "before": "3a2839301cb68269fb9b8a2ed45c586b6a6d11eaad7271f9745ea2550848e0b5",
+   "after": "a886b11b86d66fa96513211bc726e5868d00fe1c29640cde0bf0e587b82df375"
+  },
+  {
+   "index": 92,
+   "design": "Am-2/4",
+   "degree": "V",
+   "instrument": "organ",
+   "passes": 3,
+   "first_approach": 17280,
+   "was_complete": false,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 123,
+    "new": 126,
+    "dropped": 36,
+    "added": 39
+   },
+   "contacts": {
+    "old": 123,
+    "new": 126,
+    "dropped": 46,
+    "added": 49
+   },
+   "joins": [
+    {
+     "slot": 8,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 76,
+     "new_root": 76,
+     "old_ms80": true,
+     "new_ms80": false,
+     "old_support": 181.03,
+     "new_support": 48.952,
+     "key_contact": false,
+     "right": {
+      "old": 9,
+      "new": 6,
+      "dropped": 4,
+      "added": 1
+     }
+    },
+    {
+     "slot": 18,
+     "role": "repeat",
+     "before": false,
+     "after": true,
+     "faults": [
+      "third"
+     ],
+     "remaining": [],
+     "tie": "boundaries",
+     "old_root": 64,
+     "new_root": 64,
+     "old_ms80": false,
+     "new_ms80": true,
+     "old_support": 297.624,
+     "new_support": 647.537,
+     "key_contact": false,
+     "right": {
+      "old": 5,
+      "new": 4,
+      "dropped": 4,
+      "added": 3
+     }
+    },
+    {
+     "slot": 28,
+     "role": "finish",
+     "before": false,
+     "after": true,
+     "faults": [
+      "ranks",
+      "tie",
+      "coverage"
+     ],
+     "remaining": [],
+     "tie": "new",
+     "old_root": 64,
+     "new_root": 64,
+     "old_ms80": false,
+     "new_ms80": false,
+     "old_support": 0,
+     "new_support": 0,
+     "key_contact": false,
+     "right": {
+      "old": 8,
+      "new": 10,
+      "dropped": 6,
+      "added": 8
+     }
+    }
+   ],
+   "mode": "reserve",
+   "pinned": true,
+   "lower": true,
+   "clock": true,
+   "registration": true,
+   "prefix_clock": true,
+   "prefix_keys": false,
+   "prefix_fingers": false,
+   "prefix_lower": true,
+   "lower_keys": true,
+   "prefix_attack_cost": {
+    "old": 78,
+    "new": 79,
+    "dropped": 8,
+    "added": 9
+   },
+   "prefix_contact_cost": {
+    "old": 78,
+    "new": 79,
+    "dropped": 12,
+    "added": 13
+   },
+   "discrepancies": [],
+   "before": "fca025c9326aaf07483d61e09638a5e487dce3ec6f7f0ea9b6cf0480648414b2",
+   "after": "0c1a875c34a6e6496d930291396ecbd937a72408b7175eaff18c513d9c08383c"
+  },
+  {
+   "index": 95,
+   "design": "Am-2/4",
+   "degree": "v",
+   "instrument": "organ",
+   "passes": 3,
+   "first_approach": 7680,
+   "was_complete": false,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 148,
+    "new": 136,
+    "dropped": 53,
+    "added": 41
+   },
+   "contacts": {
+    "old": 148,
+    "new": 136,
+    "dropped": 60,
+    "added": 48
+   },
+   "joins": [
+    {
+     "slot": 8,
+     "role": "repeat",
+     "before": false,
+     "after": true,
+     "faults": [
+      "tie"
+     ],
+     "remaining": [],
+     "tie": "new",
+     "old_root": 76,
+     "new_root": 76,
+     "old_ms80": false,
+     "new_ms80": true,
+     "old_support": 0,
+     "new_support": 810.615,
+     "key_contact": false,
+     "right": {
+      "old": 8,
+      "new": 3,
+      "dropped": 7,
+      "added": 2
+     }
+    },
+    {
+     "slot": 18,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "boundaries",
+     "old_root": 64,
+     "new_root": 64,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 389.098,
+     "new_support": 259.398,
+     "key_contact": false,
+     "right": {
+      "old": 5,
+      "new": 7,
+      "dropped": 5,
+      "added": 7
+     }
+    },
+    {
+     "slot": 28,
+     "role": "finish",
+     "before": false,
+     "after": true,
+     "faults": [
+      "ranks",
+      "coverage"
+     ],
+     "remaining": [],
+     "tie": "boundaries",
+     "old_root": 64,
+     "new_root": 64,
+     "old_ms80": false,
+     "new_ms80": true,
+     "old_support": 0,
+     "new_support": 190.268,
+     "key_contact": false,
+     "right": {
+      "old": 10,
+      "new": 6,
+      "dropped": 10,
+      "added": 6
+     }
+    }
+   ],
+   "mode": "reserve",
+   "pinned": true,
+   "lower": true,
+   "clock": true,
+   "registration": true,
+   "prefix_clock": true,
+   "prefix_keys": false,
+   "prefix_fingers": false,
+   "prefix_lower": true,
+   "lower_keys": true,
+   "prefix_attack_cost": {
+    "old": 40,
+    "new": 40,
+    "dropped": 0,
+    "added": 0
+   },
+   "prefix_contact_cost": {
+    "old": 40,
+    "new": 40,
+    "dropped": 3,
+    "added": 3
+   },
+   "discrepancies": [],
+   "before": "ea5bcfe0c13e3d7b163938e30eed4b25c06bbd5cadb5f6091d0cc235064b512f",
+   "after": "32527fb234a53066df31243acc2cc08ba183df4908212623dec2aa98f3deed5b"
+  }
+ ]
+}

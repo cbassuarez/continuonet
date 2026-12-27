@@ -1,0 +1,80 @@
+{
+ "archive": "0fdacacdd5dd59dce3ecfb170740304a12d92041d0d7689f362451d00bc5282a",
+ "results": [
+  {
+   "instrument": "harpsichord",
+   "kind": "direct",
+   "event": 0,
+   "status": "explicit",
+   "source": "8ae663224ab12b2aadf2b4c1f771e20616b5544aba8a216238f8ccbcef14c3c1",
+   "midi": "b7fccabac3147f9662afd945fc39fe26e6e962fda310cacfbb2417a4a4f58a7e",
+   "declines": [
+    {
+     "slot": 0,
+     "event": 0,
+     "reason": "outgoing tie"
+    }
+   ]
+  },
+  {
+   "instrument": "harpsichord",
+   "kind": "projected",
+   "event": 0,
+   "status": "declined",
+   "source": "8ae663224ab12b2aadf2b4c1f771e20616b5544aba8a216238f8ccbcef14c3c1",
+   "midi": "8ae663224ab12b2aadf2b4c1f771e20616b5544aba8a216238f8ccbcef14c3c1",
+   "declines": [
+    {
+     "slot": 0,
+     "event": 0,
+     "reason": "outgoing tie"
+    }
+   ]
+  },
+  {
+   "instrument": "organ",
+   "kind": "direct",
+   "event": 1,
+   "status": "explicit",
+   "source": "83b733a58490c5ce41379306bfad22c0d64b7dd5ce7fb319da10922f1047fd7a",
+   "midi": "0d305ce366c43c623d3b11c40af8db09f741eb5024058d7250db77dbc91db26e",
+   "declines": [
+    {
+     "slot": 1,
+     "event": 1,
+     "reason": "grip or carry count"
+    }
+   ]
+  },
+  {
+   "instrument": "organ",
+   "kind": "projected",
+   "event": 1,
+   "status": "declined",
+   "source": "83b733a58490c5ce41379306bfad22c0d64b7dd5ce7fb319da10922f1047fd7a",
+   "midi": "83b733a58490c5ce41379306bfad22c0d64b7dd5ce7fb319da10922f1047fd7a",
+   "declines": [
+    {
+     "slot": 1,
+     "event": 1,
+     "reason": "grip or carry count"
+    }
+   ]
+  },
+  {
+   "instrument": "organ",
+   "kind": "lookahead",
+   "event": 1,
+   "status": "declined",
+   "source": "83b733a58490c5ce41379306bfad22c0d64b7dd5ce7fb319da10922f1047fd7a",
+   "midi": "83b733a58490c5ce41379306bfad22c0d64b7dd5ce7fb319da10922f1047fd7a",
+   "declines": [
+    {
+     "slot": 1,
+     "event": 1,
+     "reason": "lookahead"
+    }
+   ]
+  }
+ ]
+}

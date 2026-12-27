@@ -1,0 +1,136 @@
+{
+ "checkpoint": {
+  "site": "53e7827f480f9160ea9df88c0819a414d0725220",
+  "ui": "fb01970f71ff323a0fa2a21dc4e5e79996bdd954f2e4d039e15263d7abc03d8e",
+  "bridge": "28be51686cae6023cebb21f7822f6516610686de816a8305076689cc49c74b25",
+  "release": "1db03ce80c5d94d5602e846010b8ab3be66b2eb5ebf87982d95d3fef430c4db1",
+  "source": "player-f064816d40a2",
+  "checkout": "b91624af0f989cd78ee338aed4b63bd7dbe67fb5",
+  "entry": "reader.chains",
+  "engine": "Pyodide v314.0.8",
+  "members": 363,
+  "model": "95d31be01ff55228a41f21bf22d17be493f66c6fa055c0afc652a1912dc9f91e",
+  "checkpoint": "f064816d40a24d380b74a83188c2de762cc521a6c40e7576163050bf83bfaadf",
+  "wholeScoreLimit": 32,
+  "transportBridge": "ec75a9ad81cfc508ba8f3feaacbdc5714da73fd0973fe0a7115cf9f584a80611",
+  "styleInput": "characterOf.genre",
+  "singlePassFinish": true,
+  "session": "7f9dda38522382355944ca6b2e0d546b05a11f1b8f72321da0ef36d5fad4c58c"
+ },
+ "prior": "0be3c97ec64aada256676ab47d5c78438c7560f608830c8eda64218d74eaf48e",
+ "parent_receipt": "3d2425e588d96812c01a2fc8729d0d7c336179bba428e8bb887535e3eb148df0",
+ "links": 326,
+ "regression": {
+  "archive": "95d31be01ff55228a41f21bf22d17be493f66c6fa055c0afc652a1912dc9f91e",
+  "count": 397,
+  "same54": 394,
+  "same53": 390,
+  "holds": 394,
+  "marks": 214,
+  "restored": [
+   "stress-166",
+   "stress-167"
+  ],
+  "status": {
+   "ordinary": 369,
+   "declined": 22,
+   "played": 6
+  }
+ },
+ "figures": {
+  "held": 12,
+  "signed": 12,
+  "moving": 12
+ },
+ "figure_report": "e257422de3238401f922e992b37b653a6f07e89c6570cee4ff5001f85bf73b21",
+ "native": 185,
+ "adapter": 220,
+ "worker": 28,
+ "fresh": 12,
+ "streams": 3,
+ "audio": {
+  "continuonet-endings": {
+   "duration": 29.67,
+   "sha256": "67cdbb9ece06550b27eb95df8e2513f60e4da14a72df01f0a3e85d4c1563a1fc"
+  },
+  "continuonet-elisions": {
+   "duration": 18.46,
+   "sha256": "bc5fcacd3a67d512b830687a0ac37a614bb43781a7c8e51e45256de05dd4164a"
+  },
+  "continuonet-rolling": {
+   "duration": 35.705,
+   "sha256": "0bf01ceee94ef61a01876cd1df39ac9740d34747d51f7917c7ceecc593694dce"
+  },
+  "continuonet-through": {
+   "duration": 21.43,
+   "sha256": "181d3cf1a9e406a5a792a2cbf81a791fa67acac0f9176fbb20b04ce2d290f69b"
+  },
+  "continuonet-figures": {
+   "duration": 11.59,
+   "sha256": "064ae6529e8b88573eca26bb1f14ffce1fa5fea6f176de7aa92f498804ad71c5"
+  },
+  "continuonet-inner": {
+   "duration": 11.59,
+   "sha256": "c2094d5b168e202e5d17f9f631cb82cde5bc7e526c65d532a69268c986afee17"
+  },
+  "continuonet-thirds": {
+   "duration": 20.125,
+   "sha256": "fdf4c191ad9d8ec36950efc54296faccffeb08eabe9e83d61b0ef5640e551359"
+  }
+ },
+ "hashes": {
+  "LISTEN.md": "c6de65bb9827de8fe7791f2b6ed5d6904e3032d593013fea66afa6113546de9e",
+  "PLAYER.md": "3d666148013a3fefeb37dfa0c73c263494969d833ae3eacf8018f37bdd684a3c",
+  "README.md": "f3a37e2e358c4535d59ae3eb6ac6262842bd0bf67cc83698d950d2e369f1e3bc",
+  "accepted/README.md": "e2cfaf0073dcb35347cf3d0214eabfa8273043cfe214efc29c2d0737638a0e30",
+  "accepted/results.json": "fa4fce306565f9fabdcd680f9e4805ed097031bd189b16a3a594f50333651b4f",
+  "accepted/run.py": "06cea32b692043a6ba3890486438e30c8e37e3b740fbe240b12e8da443e72e63",
+  "auditions.py": "d9241f4fd589626beb4a902ba9aa0969c66cf53532eae9b25263985fb5d401d4",
+  "bar/PLAN.md": "fe71e2185cfdf2a82a8bb77497d5d523e792d2835fd0bc14ae7dc991a037024a",
+  "bar/README.md": "30af2ee8941cb2dc643dcb8b41b59defb560adf5bde8ce741d96efef32a01f56",
+  "bar/check.py": "85dabf8ccc6cadbfe9b4422dd16a3fbefc2286b3700d89d032d09fc4643847d6",
+  "bar/context.py": "6b29c1a5cfb8b003b4bda4467d633cc217dfa694bb20308144be4e8588012367",
+  "bar/data.py": "85f807c9650132e6cf21b52cd1e59edea02cbaa7e03af41c8299083e1d7ac115",
+  "bar/fit.py": "0f4ba6155ab3d1d5e7151e0f3c897bccf8c7fe462f0b2b79a965d7fd8494880c",
+  "bar/results.json": "1e2788b4a8bed836c8691a43c144fb8c467c16d48cbe447dcad87743f0ea7169",
+  "build.py": "6d226374d8db21ae1c1e5c60c94cc7bb3b9388f37dc396136f62fa56ade58bf7",
+  "compression.json": "de21c5ced7f91b0fb765b619b07bfbb6281ad4876c9aff216504d41d9f7a107b",
+  "excerpts.json": "28bc1acbb1ca917d9c8cbb042dfbd4accbfd36b05fbc35e8de5b4b91cb00c2d2",
+  "figures/PLAN.md": "a78754059cfb23eb55f0b101c7e2bb444aa693369ee06cd7ab599ef220c158b9",
+  "figures/README.md": "2a3b02dfa17690dfb280e3511c6c4ec85dee86e84450db089968ed66bf4b2c0a",
+  "figures/results.json": "4ff9fd9cdc9204ee5789f7caec0677fa07c5508ea8cbffc9b193febfb8d6c052",
+  "figures/test.py": "f937ed6d452ddc6be68b4312c90d42bdf7f53336deb03d3c2062932f44cc4465",
+  "guard55.py": "9c1de652070e3c0c491b8efb9afbc21b3c0911fae153b2dd64be91b2b7d25740",
+  "inside/PLAN.md": "eddc206482839a393ddfbda6713b40673c528efdbc262d2853cfcd720ab7be5e",
+  "inside/README.md": "7a432e0287e32df4c3bf9b2cc5340884f5c1a32eb2f2916cce3d8a1a659bff2e",
+  "inside/grammar.json": "22d9b607791155ee39f14145a3780717ebdcaafaa1e3895f425dff541909aaf2",
+  "inside/grammar.py": "e9de53f97705319b73c69e8083aec879edad91b85f516f98efa78b95506128be",
+  "inside/inside55.py": "081df1ba3a586b2ae389390d99fe32eeeee7662e1d0845c81b155f5db2b62f17",
+  "inside/install.py": "c97086c6ef5c23eb0e31d8c3f0547e019db37808bfbc62fd37fbd90b18eb21fa",
+  "inside/overrides.py": "f64c8480f432d5924358c552149266b5a06ce7371c8226a5bd3eae2b302f0326",
+  "inside/report.py": "dbc9d254ba5872b0a4688b68b07d6fc458c35343506de2641ded14d96ed98103",
+  "inside/results.json": "bb89e6765b33f46cac46a0f461456f7cc24474484a2c7c9590a18a6f9eccb2de",
+  "inside/run.py": "b5e19144d32a18cce538b5ce9610abb5add8b17de4e688cbffeb3efff76dbda9",
+  "links.mjs": "9d2cfeb1d04b9f5bba1b9c3fb64f2575660e44a03d8d3a119aafa9377db7bcd9",
+  "live.json": "6a17f41b7d678092610db5ddb08d6d812816da399c905af256a47e49c57f86a0",
+  "live.mjs": "cbf29c3486972095d70fff9ef9e005823da95f542117645bba4d29c93edd2b8e",
+  "receipt.py": "e32b302be9a0ebfba641d2d7ab03a5989cb98a81cea568f36656a70eb30250a7",
+  "regression.json": "851d20cd0428695885d54eeb26cef073bc340eccf0504d9b083212072ef5bd17",
+  "regression.py": "61ae465445f6b805e7e7d95e9979efa4d7e0f7e3f793a61840c92e2be040a464",
+  "route.json": "2f0564dd9161c5bc04cfb476487cb873eec3b2b9151da1adce00dd59565e7a7e",
+  "routes.json": "a9c587050786d29f8ab4a3450668cf647dcb15ec4c77cc0018fc6b7abf0b290a",
+  "routes.mjs": "288d1995db789ae7ced7a33fdf5a44c38e80fcc6ed1130f486ca0c14b18fb235",
+  "takes.json": "f35c3fb17d66cce105129f4a35dd4f8e8e8859e41f628aef083505cca9222042",
+  "trials/PLAN.md": "d80300d9782a8c4bff0c1608fb1660a5cc78cd539da5afa772b2b2b9936d75aa",
+  "trials/README.md": "48051d7a90ff16badab65845b9ecf17fcea38be07634ef7c617b34fb5e98b6b4",
+  "trials/audit55.py": "3fca32d19031b16bfebecc6df88fdfaeb796c21cb9a6ce404b3ee0368593225c",
+  "trials/boundaries.py": "8dc8127c39062d0ae9e486c8fb7dfd9d474e6b782fb6992954bfc258e7d83dac",
+  "trials/player-f064816d40a2-cases.csv": "c38f20ad997db719dc115e50547c8b343b9e18ba1dde10331be21fbcacd0892c",
+  "trials/player-f064816d40a2-sevenths.csv": "22006136530176faa4e3ccd798d969008dce3a94702de953eb989579e4805642",
+  "trials/player-f064816d40a2-stream.json": "12ebd528282e107f3ea021902426cfab6f542c603983bcb4112b7b76502fb8e0",
+  "trials/player-f064816d40a2.json": "268aa17e3fd041285847f45c722a5bbe287a9dac818b386529427105cc6fe09c",
+  "trials/run55.py": "13b73c74b1b8b55759c2004ea483801e5efe74690ffcc11ae8cbb83431130a90",
+  "worker.json": "58cc788413f2c0c6cf053b0385a13256facc11f393ef8856ad217bec156f174e",
+  "worker.mjs": "72d0e471c0ef063d8032561d136ab5b3afbc790cb98af01930ee715f5590d162"
+ }
+}

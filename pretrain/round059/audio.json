@@ -1,0 +1,137 @@
+{
+  "checkpoint": "eb77261b36e2a5df625f0be4abc2fa076873cda6422c75ef589e0fbe401a9a8d",
+  "sr": 44100,
+  "windows": [
+    {
+      "name": "opening-comparison",
+      "id": "opening",
+      "windows": [
+        [
+          0,
+          2.1
+        ],
+        [
+          0,
+          2.1
+        ]
+      ],
+      "second": 2.7,
+      "difference": 0.07342291015890676,
+      "max": 0.46757408368175296
+    },
+    {
+      "name": "trill-comparison",
+      "id": "trill",
+      "windows": [
+        [
+          4.8892739999999995,
+          7.989274
+        ],
+        [
+          4.9056120000000005,
+          8.005612000000001
+        ]
+      ],
+      "second": 3.7,
+      "difference": 0.06969925774537981,
+      "max": 0.467238380077517
+    },
+    {
+      "name": "wave-comparison",
+      "id": "wave",
+      "windows": [
+        [
+          0,
+          7.9
+        ],
+        [
+          0,
+          7.9
+        ]
+      ],
+      "second": 8.5,
+      "difference": 0.12914679419928554,
+      "max": 0.6855372783593249
+    },
+    {
+      "name": "ending-comparison",
+      "id": "wave",
+      "windows": [
+        [
+          11.3559705,
+          15.2059705
+        ],
+        [
+          11.36238,
+          15.21238
+        ]
+      ],
+      "second": 4.45,
+      "difference": 0.06283156326912263,
+      "max": 0.4739524521622364
+    },
+    {
+      "name": "wave",
+      "bass": [
+        0,
+        2.6031839999999997,
+        4.875591,
+        7.16247,
+        8.2746315,
+        9.388041,
+        12.11238
+      ],
+      "end": "flourish",
+      "attacks": 78
+    },
+    {
+      "name": "circle",
+      "bass": [
+        0,
+        2.592964,
+        5.614792,
+        8.547932,
+        10.07993,
+        11.522737999999999,
+        14.152053999999998,
+        17.943986
+      ],
+      "end": "spread",
+      "attacks": 93
+    }
+  ],
+  "files": {
+    "continuonet-opening-comparison": {
+      "duration": 4.8,
+      "sha256": "ca14e6acef91fadf9315f369fb1696fd903586d17884ee165b4e2a81d980e598"
+    },
+    "continuonet-trill-comparison": {
+      "duration": 6.8,
+      "sha256": "4f588ddd2baa1f00400ae2438cfce4febc46d3680cdf33eebf95b9879e35b2fa"
+    },
+    "continuonet-wave-comparison": {
+      "duration": 16.4,
+      "sha256": "c4bf69b32fec9b22db221aa8e747549c9b05141ae4a52757959f6dea5ac03db0"
+    },
+    "continuonet-ending-comparison": {
+      "duration": 8.3,
+      "sha256": "db6283b464941eee8b1ad6027a64a0e4803cc7af08921270df964633bc1378f4"
+    },
+    "continuonet-wave": {
+      "duration": 15.975,
+      "sha256": "69f3bd4eba8bda0d0fecd4334200eed90adf144b6531bfa0137f9dfebfc7cdcf"
+    },
+    "continuonet-wave-brush": {
+      "duration": 15.975,
+      "sha256": "44a067292a5f8cc6d12945f71c9ce7d0584854ab0ccd0f659b92c359433b98f6"
+    },
+    "continuonet-circle": {
+      "duration": 22.482,
+      "sha256": "071eabcf15ea3fe8ff31f687fbb900471d0d0dfbe5c3dfcaadf42a84713f2e32"
+    },
+    "continuonet-circle-brush": {
+      "duration": 22.482,
+      "sha256": "296e87107eb0b32c77798372d9b6350f94b2b7733d0a8aa9227b928cc9356df5"
+    }
+  }
+}

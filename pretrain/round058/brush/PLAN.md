@@ -1,0 +1,3 @@
+# Retain the final spread after an unavailable request
+
+Replay the 24 exposed R057 brush pairs at the original quarter clock on the R058 seal. No seed, score, meter or gesture changes. Require each new ordinary MIDI, fingering, clock and roster of directed motions, prior entries and literal crossings to equal the original R056 control. Check every decline against that same ordinary schedule, including the complete performance ledger, held keys, fingers, final spread and measured physical summary. Compare the entire ordered list of event vetoes, preserve any failures and report the six previously disturbed endings separately. No new examples or listener inference.

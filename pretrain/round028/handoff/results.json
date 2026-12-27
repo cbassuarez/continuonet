@@ -1,0 +1,363 @@
+{
+ "checkpoint": "63e9d31926b2a6bec6e54eb638330598ce42ef7ac6e789843cad75aef802dfcd",
+ "reference": "78639073fb3a8b67dbd47a18810e488419f2da3b543d8b374329ccc54c1408f8",
+ "results": {
+  "major": {
+   "bound_ms": 94.0,
+   "control": {
+    "approaches": [
+     {
+      "degree": "V",
+      "event": 3,
+      "faults": []
+     },
+     {
+      "degree": "V",
+      "event": 7,
+      "faults": [
+       "held seventh"
+      ]
+     },
+     {
+      "degree": "V",
+      "event": 11,
+      "faults": []
+     }
+    ],
+    "contacts": 89,
+    "midi": "a0d096e701cebba74fb4b1101449aecfb590ad844d1b66dafeb9878af5fba0b5",
+    "seed": 470812,
+    "verified": true
+   },
+   "exact": {
+    "keys": true,
+    "original": true,
+    "physical": true
+   },
+   "first_ms": {
+    "keys": 0,
+    "original": 94,
+    "physical": 94,
+    "replanned": 80
+   },
+   "limiting": [
+    [
+     90240000,
+     "same finger flight",
+     79,
+     67,
+     5,
+     5,
+     0.0
+    ],
+    [
+     38400000,
+     "crossing or extension",
+     74,
+     67,
+     4,
+     5,
+     0.0
+    ],
+    [
+     15360000,
+     "crossing or extension",
+     71,
+     67,
+     2,
+     5,
+     0.0
+    ],
+    [
+     14177256,
+     "same finger flight",
+     74,
+     63,
+     4,
+     4,
+     74.232025
+    ]
+   ],
+   "numerator": 90240000,
+   "one_unit_short": {
+    "keys": true,
+    "original": false,
+    "physical": false
+   },
+   "samples": {
+    "20": {
+     "keys": true,
+     "original": false,
+     "physical": false,
+     "replanned": false
+    },
+    "40": {
+     "keys": true,
+     "original": false,
+     "physical": false,
+     "replanned": false
+    },
+    "60": {
+     "keys": true,
+     "original": false,
+     "physical": false,
+     "replanned": false
+    },
+    "80": {
+     "keys": true,
+     "original": false,
+     "physical": false,
+     "replanned": true
+    },
+    "100": {
+     "keys": true,
+     "original": true,
+     "physical": true,
+     "replanned": true
+    },
+    "150": {
+     "keys": true,
+     "original": true,
+     "physical": true,
+     "replanned": true
+    }
+   },
+   "seconds_error": 1.7763568394002505e-15,
+   "segments": [
+    {
+     "clipped": [],
+     "cut": 15360,
+     "kept": 57,
+     "retained_fingerprint": "56d6bc55632108bd390b48a5203003c92ad44479e9057ca2fa063149063b3867",
+     "seed": 470812,
+     "source": "950109ab7dc05ddddd0ed3c58ab8a88377cd28f78fc01d99d7bc25c87687d739",
+     "verified_after_cut": true,
+     "verified_before_cut": true
+    },
+    {
+     "clipped": [],
+     "cut": 11520,
+     "kept": 28,
+     "retained_fingerprint": "de1a9d5b978c4e6f7452ac6ecf34c52acadff61d888d0e3e8e4eaa1f800ea393",
+     "seed": 972532,
+     "source": "1a2fdef7b0a75f5f0fb22060e874c65c8a0abb61f45ae89368bf54e4064f33ff",
+     "verified_after_cut": true,
+     "verified_before_cut": true
+    }
+   ],
+   "transfers": [],
+   "zero": {
+    "keys": true,
+    "original": false,
+    "physical": false,
+    "replanned": false
+   }
+  },
+  "minor": {
+   "bound_ms": 46.520425,
+   "control": {
+    "approaches": [
+     {
+      "degree": "v",
+      "event": 3,
+      "faults": []
+     },
+     {
+      "degree": "v",
+      "event": 7,
+      "faults": []
+     },
+     {
+      "degree": "v",
+      "event": 11,
+      "faults": []
+     }
+    ],
+    "contacts": 89,
+    "midi": "57c57a41b2f1a34723a10b655b1576a9da98a3462641cb9ce45d4ce4e948bd09",
+    "seed": 500705,
+    "verified": true
+   },
+   "exact": {
+    "keys": true,
+    "original": false,
+    "physical": true
+   },
+   "first_ms": {
+    "keys": 47,
+    "original": null,
+    "physical": 47,
+    "replanned": 47
+   },
+   "limiting": [
+    [
+     44659608,
+     "key release",
+     74,
+     74,
+     4,
+     4,
+     1.479575
+    ],
+    [
+     25366668,
+     "same finger flight",
+     70,
+     72,
+     3,
+     3,
+     12.5763875
+    ],
+    [
+     21619608,
+     "same finger flight",
+     74,
+     74,
+     4,
+     4,
+     1.479575
+    ]
+   ],
+   "numerator": 44659608,
+   "one_unit_short": {
+    "keys": false,
+    "original": false,
+    "physical": true
+   },
+   "samples": {
+    "20": {
+     "keys": false,
+     "original": false,
+     "physical": false,
+     "replanned": false
+    },
+    "40": {
+     "keys": false,
+     "original": false,
+     "physical": true,
+     "replanned": true
+    },
+    "60": {
+     "keys": true,
+     "original": false,
+     "physical": true,
+     "replanned": true
+    },
+    "80": {
+     "keys": true,
+     "original": false,
+     "physical": true,
+     "replanned": true
+    },
+    "100": {
+     "keys": true,
+     "original": false,
+     "physical": true,
+     "replanned": true
+    },
+    "150": {
+     "keys": true,
+     "original": false,
+     "physical": true,
+     "replanned": true
+    }
+   },
+   "seconds_error": 3.552713678800501e-15,
+   "segments": [
+    {
+     "clipped": [
+      {
+       "cut": 15360,
+       "end": 16938,
+       "pitch": 67
+      }
+     ],
+     "cut": 15360,
+     "kept": 63,
+     "retained_fingerprint": "0fcfe91229ac06f75d5f82b7867a9ef5519802d80d8ff3f7f08114bb47f85854",
+     "seed": 500705,
+     "source": "ec6eec1b5094a5ee88871c38b2d3ba5ebc117604d5c1f09acc7287867302f87c",
+     "verified_after_cut": false,
+     "verified_before_cut": true
+    },
+    {
+     "clipped": [],
+     "cut": 11520,
+     "kept": 26,
+     "retained_fingerprint": "704eedb1d42e3cabdebc99b6396a05ac7fbd0a2e1c22d920f5d463a4385b9ec3",
+     "seed": 854555,
+     "source": "ad718909c6dbd1fabbde978531956a4e24307078b6f2305219c4c46f8a8cd468",
+     "verified_after_cut": true,
+     "verified_before_cut": true
+    }
+   ],
+   "transfers": [
+    {
+     "after_ms": 179.18865,
+     "dual_ms": 40.64927708333333,
+     "end": 5760,
+     "fingers": [
+      4,
+      5
+     ],
+     "original": [
+      5495,
+      5544
+     ],
+     "pitch": 77,
+     "selected": [
+      5495,
+      5544
+     ],
+     "tick": 5280
+    },
+    {
+     "after_ms": 528.2028958333333,
+     "dual_ms": 39.52021666666667,
+     "end": 7224,
+     "fingers": [
+      3,
+      2
+     ],
+     "original": [
+      6477,
+      6529
+     ],
+     "pitch": 70,
+     "selected": [
+      6477,
+      6529
+     ],
+     "tick": 5783
+    },
+    {
+     "after_ms": 833.088725,
+     "dual_ms": 40.000566666666664,
+     "end": 15360,
+     "fingers": [
+      1,
+      2
+     ],
+     "original": [
+      14225,
+      14277
+     ],
+     "pitch": 67,
+     "selected": [
+      13313,
+      13360
+     ],
+     "tick": 11520
+    }
+   ],
+   "zero": {
+    "keys": false,
+    "original": false,
+    "physical": false,
+    "replanned": false
+   }
+  }
+ },
+ "source": "da9a8f25eacd5e9c1bbc1f4a88922e8a07f8cc2a37803002f474a92be42a5382",
+ "units_per_ms": 960000
+}

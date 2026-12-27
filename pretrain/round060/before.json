@@ -1,0 +1,125 @@
+{
+ "checkpoint": "eb77261b36e2a5df625f0be4abc2fa076873cda6422c75ef589e0fbe401a9a8d",
+ "cases": {
+  "source-r060-trill": {
+   "seed": 595253,
+   "instrument": "harpsichord",
+   "sha256": "7d6d12a41cf8739795e7d7e5d5ceeb00d9d9ea269136503d08df17bae8fb091d",
+   "events": 12,
+   "seconds": 20.770338,
+   "contacts": 75,
+   "archive": "eb77261b36e2a5df625f0be4abc2fa076873cda6422c75ef589e0fbe401a9a8d",
+   "status": "ordinary"
+  },
+  "source-r060-opening": {
+   "seed": 595457,
+   "instrument": "harpsichord",
+   "sha256": "265636d74e079dd96bf6a213bcf02766b6bfa8f18e2ea21c4b9deadc180cd180",
+   "events": 12,
+   "seconds": 23.985262,
+   "contacts": 75,
+   "archive": "eb77261b36e2a5df625f0be4abc2fa076873cda6422c75ef589e0fbe401a9a8d",
+   "status": "ordinary"
+  },
+  "source-r060-brush": {
+   "seed": 39127,
+   "instrument": "harpsichord",
+   "sha256": "683c9cc172571f6693121cfd93d09703141724b8d7f9a9baf0426ae0ff49a797",
+   "events": 22,
+   "seconds": 32.423005,
+   "contacts": 135,
+   "archive": "eb77261b36e2a5df625f0be4abc2fa076873cda6422c75ef589e0fbe401a9a8d",
+   "status": "ordinary"
+  },
+  "return-r060-brush": {
+   "seed": 39127,
+   "instrument": "harpsichord",
+   "sha256": "02548e7f5ac548b8069945334f29abd03c0db82f2fe9a588f9fe87d8cfa2beb5",
+   "events": 22,
+   "seconds": 32.423005,
+   "contacts": 141,
+   "archive": "eb77261b36e2a5df625f0be4abc2fa076873cda6422c75ef589e0fbe401a9a8d",
+   "status": "explicit"
+  },
+  "source-r060-ending": {
+   "seed": 571019,
+   "instrument": "harpsichord",
+   "sha256": "496467030cb71ddd6ed9caaad0ee2d88e63e958ea6ea15207737f8ef4a698774",
+   "events": 15,
+   "seconds": 21.2629575,
+   "contacts": 100,
+   "archive": "eb77261b36e2a5df625f0be4abc2fa076873cda6422c75ef589e0fbe401a9a8d",
+   "status": "ordinary"
+  },
+  "return-r060-ending": {
+   "seed": 571019,
+   "instrument": "harpsichord",
+   "sha256": "496467030cb71ddd6ed9caaad0ee2d88e63e958ea6ea15207737f8ef4a698774",
+   "events": 15,
+   "seconds": 21.2629575,
+   "contacts": 100,
+   "archive": "eb77261b36e2a5df625f0be4abc2fa076873cda6422c75ef589e0fbe401a9a8d",
+   "status": "declined"
+  },
+  "source-r060-circle": {
+   "seed": 547329,
+   "instrument": "harpsichord",
+   "sha256": "0e6f6ba20bacb6ac9d5435bc88cf71c6aa18025c57c10dd7de0446d7fd7d553d",
+   "events": 8,
+   "seconds": 21.88235,
+   "contacts": 115,
+   "archive": "eb77261b36e2a5df625f0be4abc2fa076873cda6422c75ef589e0fbe401a9a8d",
+   "status": "ordinary"
+  },
+  "return-r060-circle": {
+   "seed": 547329,
+   "instrument": "harpsichord",
+   "sha256": "01f014c23e46277185a36838af898b001fd1c22233873a3104e1a37e253c5f94",
+   "events": 8,
+   "seconds": 21.88235,
+   "contacts": 121,
+   "archive": "eb77261b36e2a5df625f0be4abc2fa076873cda6422c75ef589e0fbe401a9a8d",
+   "status": "explicit"
+  },
+  "source-r060-wave": {
+   "seed": 547882,
+   "instrument": "harpsichord",
+   "sha256": "141cb6925af485d9826a63db3caa30481af77d141f75b40fb1ab75797b44191e",
+   "events": 7,
+   "seconds": 15.375447,
+   "contacts": 109,
+   "archive": "eb77261b36e2a5df625f0be4abc2fa076873cda6422c75ef589e0fbe401a9a8d",
+   "status": "ordinary"
+  },
+  "return-r060-wave": {
+   "seed": 547882,
+   "instrument": "harpsichord",
+   "sha256": "474dd2a5eb59e52b695c25511a06ee220368829b2ecf1bad583b3c56271d3926",
+   "events": 7,
+   "seconds": 15.375447,
+   "contacts": 115,
+   "archive": "eb77261b36e2a5df625f0be4abc2fa076873cda6422c75ef589e0fbe401a9a8d",
+   "status": "explicit"
+  }
+ },
+ "matched": [],
+ "memoryPairs": [
+  {
+   "name": "trill",
+   "event": 4,
+   "ids": [
+    "source-r060-trill"
+   ],
+   "at": 5.705612
+  },
+  {
+   "name": "opening",
+   "event": 0,
+   "ids": [
+    "source-r060-opening"
+   ],
+   "at": 0.0
+  }
+ ],
+ "workerCount": 10
+}

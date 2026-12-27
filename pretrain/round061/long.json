@@ -1,0 +1,746 @@
+{
+ "archive": "0fdacacdd5dd59dce3ecfb170740304a12d92041d0d7689f362451d00bc5282a",
+ "baseline": "9529e292080c6fb400d2e447b433058e29c4b81fe1988117ddea5d2a956782f9",
+ "summary": {
+  "requests": 240,
+  "status": {
+   "plain": 24,
+   "played": 137,
+   "declined": 64,
+   "none": 15
+  },
+  "issues": 0,
+  "marks": 240,
+  "joins": 60,
+  "prior": 242,
+  "paired": {
+   "midi": 137,
+   "hands": 137,
+   "tempo": 118,
+   "left": 85,
+   "lost_prior": 69
+  },
+  "flow": {
+   "wave": 51,
+   "circle": 23,
+   "fan": 22,
+   "arc": 22
+  },
+  "ending": {
+   "spread": 3,
+   "combined": 5,
+   "neighbor": 2,
+   "flourish": 11
+  },
+  "strikes": 6736,
+  "gap_ms": [
+   78.714,
+   84.797,
+   176.159
+  ],
+  "median_per_reading": [
+   83.065,
+   84.791,
+   88.262
+  ],
+  "cell_count": 238,
+  "cell_varied": 238,
+  "same_parity_variation": [
+   9.452,
+   23.307,
+   46.514
+  ],
+  "error_ms": [
+   4.849,
+   24.035,
+   30.457
+  ],
+  "seams": 120,
+  "delay_ms": [
+   5.78,
+   13.316,
+   56.599
+  ],
+  "delayed": 120,
+  "seam_ms": [
+   80.531,
+   109.121,
+   176.159
+  ],
+  "seam_rest_ms": [
+   13.009,
+   19.057,
+   93.939
+  ],
+  "shake_count": 16,
+  "shake_ms": [
+   74.73,
+   85.837,
+   145.899
+  ],
+  "shake_inner_ms": [
+   74.73,
+   84.825,
+   107.898
+  ],
+  "shake_varied": 16,
+  "ring_ms": [
+   1111.603,
+   2086.689,
+   4705.498
+  ]
+ },
+ "contacts": [
+  {
+   "total": 60,
+   "ok": 40
+  },
+  {
+   "total": 60,
+   "ok": 60
+  }
+ ],
+ "changed": [
+  {
+   "index": 14,
+   "arm": "plain",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2945.97909375
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.52403125,
+      2945.97909375
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "arm": "ordinary",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2945.97909375
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.52403125,
+      2945.97909375
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "arm": "wave",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2945.97909375
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.52403125,
+      2945.97909375
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "arm": "circle",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2945.97909375
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.52403125,
+      2945.97909375
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "arm": "fan",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2945.97909375
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.52403125,
+      2945.97909375
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "arm": "arc",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2945.97909375
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.52403125,
+      2945.97909375
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "arm": "neighbor",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2945.97909375
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.52403125,
+      2945.97909375
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "arm": "repeat",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2945.97909375
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.52403125,
+      2945.97909375
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "arm": "flourish",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2945.97909375
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.52403125,
+      2945.97909375
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "arm": "combined",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2945.97909375
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.52403125,
+      2945.97909375
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "arm": "plain",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": true,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2006.431884375
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.29223854166666,
+      2006.431884375
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "arm": "ordinary",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": true,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2006.431884375
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.29223854166666,
+      2006.431884375
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "arm": "wave",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": true,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2005.74081875
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.262853125,
+      2005.74081875
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "arm": "circle",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": true,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2005.6580697916668
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.26531770833333,
+      2005.6580697916668
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "arm": "fan",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": true,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2005.6513604166666
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.26579166666667,
+      2005.6513604166666
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "arm": "arc",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": true,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2005.7452916666666
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.26190520833333,
+      2005.7452916666666
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "arm": "neighbor",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": true,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2005.74081875
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.262853125,
+      2005.74081875
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "arm": "repeat",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": true,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2005.6960895833333
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.26465416666667,
+      2005.6960895833333
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "arm": "flourish",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": true,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2006.431884375
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.29223854166666,
+      2006.431884375
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "arm": "combined",
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": true,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "same_attacks": true,
+   "support": [
+    {
+     "5": [
+      "V",
+      0.0,
+      2006.431884375
+     ]
+    },
+    {
+     "5": [
+      "V",
+      80.29223854166666,
+      2006.431884375
+     ]
+    }
+   ]
+  }
+ ],
+ "lost": []
+}

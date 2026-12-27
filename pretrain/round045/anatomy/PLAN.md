@@ -1,0 +1,5 @@
+# Where did the upper attacks go?
+
+Use only the fifteen changed performances between R042 and R044 in the R043 transfer and original R044 unseen panels. These are exposed. Requests and outcomes are known. Other requests must keep matching their captured MIDI. Re-read each selected performance once on each sealed R042, R043 and R044 version to recover native action groups, requiring equality with the delivered MIDI, timing, hand assignments and written structure. No trials with new settings or seeds. Use one process throughout.
+
+Compare the approach, 853 arrival, immediately following chord, earlier prefix and other later chords separately. Attribute differences in physical attacks to sounded gesture labels and group them by host and voice where available. Account for required ties, chord changes, unchanged ranks, release and fingering changes, and playback suppression decisions. Distinguish unchanged structural opportunities from a physically verified replacement. No model or player changes. No listening claim.

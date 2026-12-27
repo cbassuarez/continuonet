@@ -1,0 +1,1438 @@
+{
+  "checkpoint": "aaf652a923e2ff6f7d0cf7364582a7ca22bfd25d0fbb120674a8354794db5c8c",
+  "session": "a3a27ca9dd6e30b3c84e2f98cb502bf77e659caeeae36d38c9936b09aafb002c",
+  "passed": true,
+  "cases": {
+    "earlier-8-arc-harpsichord-320060-plain": {
+      "recall": {
+        "delta": -0.1972271206691567,
+        "last": [
+          [
+            -0.5,
+            0,
+            1,
+            1,
+            0.015407647927051382
+          ]
+        ],
+        "source_flag": 0,
+        "status": "offered",
+        "entry": "free",
+        "request": {
+          "event": 1,
+          "lag": 8,
+          "mode": "full"
+        },
+        "reference": "2d383c2a13744884d8d69b77538f32221483042e6ed625d83a27b97bfde056bb"
+      },
+      "jobs": [
+        {
+          "seed": 30101,
+          "sha256": "5c754e1aa75d6c71896fd4b8c944850edb86807f6a480a2084ba53d6ad2f7690",
+          "before": null,
+          "after": "614677af1dcf946ca43565b409011c2244c0f33db275318454189f000e7fbe3b",
+          "notes": 15,
+          "start": 0,
+          "stop": 3.552067,
+          "pause_ms": 0,
+          "mode": "ordinary"
+        },
+        {
+          "seed": 310001,
+          "sha256": "b017ec784b9dfd8e012d39c3e669c77e0d7e02ee8b87b7b75a29f634cf88bb77",
+          "before": "614677af1dcf946ca43565b409011c2244c0f33db275318454189f000e7fbe3b",
+          "after": "2e48e8c15e80f81479ca96b28b596587ac5ccdc7e8cfda0f15a713511cd3d6d9",
+          "notes": 16,
+          "start": 3.600067,
+          "stop": 7.618117,
+          "pause_ms": 48,
+          "mode": "near"
+        },
+        {
+          "seed": 320060,
+          "sha256": "3a99dceeba5e14506cab5ffff35770ba072fd390e6cd8f4bcb628c7f485a6441",
+          "before": "2e48e8c15e80f81479ca96b28b596587ac5ccdc7e8cfda0f15a713511cd3d6d9",
+          "after": "f0c5f436639fe2084b11322940cdddca442f5ddbe8a75c1f7b67da4a01786828",
+          "notes": 17,
+          "start": 7.691117,
+          "stop": 15.047062,
+          "pause_ms": 73,
+          "mode": "ordinary"
+        }
+      ],
+      "contacts": 48,
+      "positions": 13,
+      "length": 15.047062,
+      "workerErrorSeconds": 0,
+      "codecErrorSeconds": 0.002458156250000343
+    },
+    "earlier-8-arc-harpsichord-320060-stroke": {
+      "recall": {
+        "delta": -0.016959215533702637,
+        "last": [
+          [
+            -0.5,
+            0,
+            1,
+            1,
+            0.015407647927051382
+          ]
+        ],
+        "source_flag": 1,
+        "status": "offered",
+        "entry": "ornament",
+        "request": {
+          "event": 1,
+          "lag": 8,
+          "mode": "full"
+        },
+        "reference": "2d383c2a13744884d8d69b77538f32221483042e6ed625d83a27b97bfde056bb"
+      },
+      "jobs": [
+        {
+          "seed": 30101,
+          "sha256": "b90db56a017d8f582bba4e6e9217951af954262a1dc7d52d2049510bedf746e3",
+          "before": null,
+          "after": "e4e07d432af5c741d812704b64cbab51962ad243e4876b41b070dcd79c3aa3f8",
+          "notes": 17,
+          "start": 0,
+          "stop": 3.552067,
+          "pause_ms": 0,
+          "mode": "ordinary"
+        },
+        {
+          "seed": 310001,
+          "sha256": "b017ec784b9dfd8e012d39c3e669c77e0d7e02ee8b87b7b75a29f634cf88bb77",
+          "before": "e4e07d432af5c741d812704b64cbab51962ad243e4876b41b070dcd79c3aa3f8",
+          "after": "74c782e935846878ce735304b7da085d662b5bed2e155d9c9e959d44b542ec27",
+          "notes": 16,
+          "start": 3.600067,
+          "stop": 7.618117,
+          "pause_ms": 48,
+          "mode": "near"
+        },
+        {
+          "seed": 320060,
+          "sha256": "2d383c2a13744884d8d69b77538f32221483042e6ed625d83a27b97bfde056bb",
+          "before": "74c782e935846878ce735304b7da085d662b5bed2e155d9c9e959d44b542ec27",
+          "after": "47ebc3915f0339326b9efcebb5e7ba3ac947d4c4aaaf1068374bb3e6ef739645",
+          "notes": 22,
+          "start": 7.691117,
+          "stop": 15.047062,
+          "pause_ms": 73,
+          "mode": "ordinary"
+        }
+      ],
+      "contacts": 55,
+      "positions": 13,
+      "length": 15.047062,
+      "workerErrorSeconds": 0,
+      "codecErrorSeconds": 0.0024424458333331955
+    },
+    "earlier-16-neighbor-harpsichord-320030-plain": {
+      "recall": {
+        "delta": 0.7927648867586558,
+        "last": [
+          [
+            -0.5,
+            0,
+            1,
+            1,
+            0.05848552174649566
+          ]
+        ],
+        "source_flag": 0,
+        "status": "offered",
+        "entry": "free",
+        "request": {
+          "event": 1,
+          "lag": 16,
+          "mode": "full"
+        },
+        "reference": "53db908e0852d9f890a8d25814c1a4fd4a6d0cdffb5e4bde307e11849c424f3f"
+      },
+      "jobs": [
+        {
+          "seed": 30119,
+          "sha256": "5126e9b1cb35bab200859759ad406a1e4bedd50d1980deff470756a2e90c27d4",
+          "before": null,
+          "after": "c6e850c793b8203597c17cc005a2af9fca0040891e22ed4571cac9204546874d",
+          "notes": 17,
+          "start": 0,
+          "stop": 3.5990979999999997,
+          "pause_ms": 0,
+          "mode": "ordinary"
+        },
+        {
+          "seed": 310301,
+          "sha256": "9ee16ca655ec1814406df2c9feae63183dbbced639b69bdc48d15354e851a61f",
+          "before": "c6e850c793b8203597c17cc005a2af9fca0040891e22ed4571cac9204546874d",
+          "after": "6b396d0a8a16956ea1e00ca43c060299f4017ffbd1e803df08a9530909f81442",
+          "notes": 23,
+          "start": 3.5990979999999997,
+          "stop": 7.30732,
+          "pause_ms": 0,
+          "mode": "near"
+        },
+        {
+          "seed": 310302,
+          "sha256": "20ada4ecb7f7dfbf4ef4dfcea58aa77ca4eb096708563c0cf000dbb494dd0c41",
+          "before": "6b396d0a8a16956ea1e00ca43c060299f4017ffbd1e803df08a9530909f81442",
+          "after": "0f7b51665e9cf231bf08f892d44df144ad8c67579b5bd34f75da7ba08cdd281a",
+          "notes": 27,
+          "start": 7.30732,
+          "stop": 10.917321,
+          "pause_ms": 0,
+          "mode": "near"
+        },
+        {
+          "seed": 310303,
+          "sha256": "13c0e22dc11d6016f6eafc98b85463dedd3297933d8c9ea9dc4745d2f4816696",
+          "before": "0f7b51665e9cf231bf08f892d44df144ad8c67579b5bd34f75da7ba08cdd281a",
+          "after": "1e1e5e8b36d422bfdddf166f68d79164255c0c3de5d051c23b6d561eadf8b62e",
+          "notes": 19,
+          "start": 10.954321,
+          "stop": 14.763015,
+          "pause_ms": 37,
+          "mode": "near"
+        },
+        {
+          "seed": 320030,
+          "sha256": "53db908e0852d9f890a8d25814c1a4fd4a6d0cdffb5e4bde307e11849c424f3f",
+          "before": "1e1e5e8b36d422bfdddf166f68d79164255c0c3de5d051c23b6d561eadf8b62e",
+          "after": "6c0d10aa49726b794b069f9bb681dd925a73662ba07b9bbf2248de2f60b4dd76",
+          "notes": 19,
+          "start": 14.763015,
+          "stop": 23.712331,
+          "pause_ms": 0,
+          "mode": "near"
+        }
+      ],
+      "contacts": 105,
+      "positions": 21,
+      "length": 23.712331,
+      "workerErrorSeconds": 0,
+      "codecErrorSeconds": 0.002468000000000359
+    },
+    "earlier-16-neighbor-harpsichord-320030-stroke": {
+      "recall": {
+        "delta": 0.9084325241263903,
+        "last": [
+          [
+            -0.5,
+            0,
+            1,
+            1,
+            0.05848552174649566
+          ]
+        ],
+        "source_flag": 1,
+        "status": "offered",
+        "entry": "ornament",
+        "request": {
+          "event": 1,
+          "lag": 16,
+          "mode": "full"
+        },
+        "reference": "53db908e0852d9f890a8d25814c1a4fd4a6d0cdffb5e4bde307e11849c424f3f"
+      },
+      "jobs": [
+        {
+          "seed": 30119,
+          "sha256": "ebf48609518d6f4635c8d44ae0fbc663da6661ba9121552436217d1041bd2df1",
+          "before": null,
+          "after": "4e103efd953049c123450afcb1bc84deefbc461abe81641d99269307dc3ed5be",
+          "notes": 19,
+          "start": 0,
+          "stop": 3.5990979999999997,
+          "pause_ms": 0,
+          "mode": "ordinary"
+        },
+        {
+          "seed": 310301,
+          "sha256": "9ee16ca655ec1814406df2c9feae63183dbbced639b69bdc48d15354e851a61f",
+          "before": "4e103efd953049c123450afcb1bc84deefbc461abe81641d99269307dc3ed5be",
+          "after": "e90e278fb34fbc53e9740b31d841f9c4591bab4ea893644514c57e6c0ab542e7",
+          "notes": 23,
+          "start": 3.5990979999999997,
+          "stop": 7.30732,
+          "pause_ms": 0,
+          "mode": "near"
+        },
+        {
+          "seed": 310302,
+          "sha256": "20ada4ecb7f7dfbf4ef4dfcea58aa77ca4eb096708563c0cf000dbb494dd0c41",
+          "before": "e90e278fb34fbc53e9740b31d841f9c4591bab4ea893644514c57e6c0ab542e7",
+          "after": "fb2ee1f6f203ac159d30f44a9efc081c25235658b87486efd0e0c22f23bc4d39",
+          "notes": 27,
+          "start": 7.30732,
+          "stop": 10.917321,
+          "pause_ms": 0,
+          "mode": "near"
+        },
+        {
+          "seed": 310303,
+          "sha256": "13c0e22dc11d6016f6eafc98b85463dedd3297933d8c9ea9dc4745d2f4816696",
+          "before": "fb2ee1f6f203ac159d30f44a9efc081c25235658b87486efd0e0c22f23bc4d39",
+          "after": "78baacf3575ce6e8ab92ca91cc4fc9861eb06effdb413a064c234eb423c478da",
+          "notes": 19,
+          "start": 10.954321,
+          "stop": 14.763015,
+          "pause_ms": 37,
+          "mode": "near"
+        },
+        {
+          "seed": 320030,
+          "sha256": "c65626f00c6fcf2e825c68ad624364c8a494c4069cf8203f798c58813d4c38ea",
+          "before": "78baacf3575ce6e8ab92ca91cc4fc9861eb06effdb413a064c234eb423c478da",
+          "after": "875d81a9a8a853f2592a75d65fa9bdd67897b0206a781857d4c72b4add42795e",
+          "notes": 28,
+          "start": 14.763015,
+          "stop": 23.712331,
+          "pause_ms": 0,
+          "mode": "near"
+        }
+      ],
+      "contacts": 116,
+      "positions": 21,
+      "length": 23.712331,
+      "workerErrorSeconds": 0,
+      "codecErrorSeconds": 0.002468000000000359
+    },
+    "earlier-8-neighbor-organ-320053-plain": {
+      "recall": {
+        "delta": -0.16086693583880815,
+        "last": [
+          [
+            -0.5,
+            0,
+            1,
+            1,
+            -0.056329174799909426
+          ]
+        ],
+        "source_flag": 0,
+        "status": "offered",
+        "entry": "free",
+        "request": {
+          "event": 1,
+          "lag": 8,
+          "mode": "full"
+        },
+        "reference": "2dd9dc72edcea08adbe0b9cd7ea5145d0b759fb590581a9e990657d06d3a96e4"
+      },
+      "jobs": [
+        {
+          "seed": 30119,
+          "sha256": "fe7f39c0106d313357b61655e0ae4fab16072537d69e6d0158507af7bcc92ea9",
+          "before": null,
+          "after": "3f9ac7fdce2c0718ede2dec213c76931163f2331d9bf36fa1cbe1f95b076eff7",
+          "notes": 17,
+          "start": 0,
+          "stop": 3.702517,
+          "pause_ms": 0,
+          "mode": "ordinary"
+        },
+        {
+          "seed": 310311,
+          "sha256": "63f049582d40fb36da9f9fd4b8b7511ecc6d5b1ce3de65a71132dc84242bc28a",
+          "before": "3f9ac7fdce2c0718ede2dec213c76931163f2331d9bf36fa1cbe1f95b076eff7",
+          "after": "d8157d25622c6a14f642413397c307a30bf35bd32f5c4040b3653de0f43ad611",
+          "notes": 20,
+          "start": 3.7395169999999998,
+          "stop": 7.292987,
+          "pause_ms": 37,
+          "mode": "near"
+        },
+        {
+          "seed": 320053,
+          "sha256": "4afe1f75c0891ad8889ece8628d3ba917e87184011072177aabdbfb2acae5117",
+          "before": "d8157d25622c6a14f642413397c307a30bf35bd32f5c4040b3653de0f43ad611",
+          "after": "61a94b0afec43b9c3d44596a4886a2e161cb03b537d10621245d46f4cd3e9932",
+          "notes": 22,
+          "start": 7.292987,
+          "stop": 14.802556,
+          "pause_ms": 0,
+          "mode": "ordinary"
+        }
+      ],
+      "contacts": 59,
+      "positions": 13,
+      "length": 14.802556,
+      "workerErrorSeconds": 0,
+      "codecErrorSeconds": 0.0024974781249991196
+    },
+    "earlier-8-neighbor-organ-320053-stroke": {
+      "recall": {
+        "delta": 0.022930133066941,
+        "last": [
+          [
+            -0.5,
+            0,
+            1,
+            1,
+            -0.056329174799909426
+          ]
+        ],
+        "source_flag": 1,
+        "status": "offered",
+        "entry": "ornament",
+        "request": {
+          "event": 1,
+          "lag": 8,
+          "mode": "full"
+        },
+        "reference": "2dd9dc72edcea08adbe0b9cd7ea5145d0b759fb590581a9e990657d06d3a96e4"
+      },
+      "jobs": [
+        {
+          "seed": 30119,
+          "sha256": "5a0f01ce71ec96a7fe43ae14c59fc778b9bef4e42bd90250ae0770ddac736172",
+          "before": null,
+          "after": "84fac2c494f8d556ce42c976019a16096540200467a77836d371eff3d4e816d9",
+          "notes": 19,
+          "start": 0,
+          "stop": 3.702517,
+          "pause_ms": 0,
+          "mode": "ordinary"
+        },
+        {
+          "seed": 310311,
+          "sha256": "63f049582d40fb36da9f9fd4b8b7511ecc6d5b1ce3de65a71132dc84242bc28a",
+          "before": "84fac2c494f8d556ce42c976019a16096540200467a77836d371eff3d4e816d9",
+          "after": "19d75d4e74cf5f7d46a421b2e7580aeb94b0aa048c0b80444f7f6e44bdf4ecbe",
+          "notes": 20,
+          "start": 3.7395169999999998,
+          "stop": 7.292987,
+          "pause_ms": 37,
+          "mode": "near"
+        },
+        {
+          "seed": 320053,
+          "sha256": "2dd9dc72edcea08adbe0b9cd7ea5145d0b759fb590581a9e990657d06d3a96e4",
+          "before": "19d75d4e74cf5f7d46a421b2e7580aeb94b0aa048c0b80444f7f6e44bdf4ecbe",
+          "after": "73ac94b31919e9faae8d1753857f6b51e578f07533082afd92d61a82349c3603",
+          "notes": 21,
+          "start": 7.292987,
+          "stop": 14.802556,
+          "pause_ms": 0,
+          "mode": "ordinary"
+        }
+      ],
+      "contacts": 60,
+      "positions": 13,
+      "length": 14.802556,
+      "workerErrorSeconds": 0,
+      "codecErrorSeconds": 0.002483000000000235
+    },
+    "earlier-16-rise-harpsichord-320030-plain": {
+      "recall": {
+        "delta": 0.6493776193276588,
+        "last": [
+          [
+            -0.5,
+            1,
+            1,
+            1,
+            -0.45279105144325715
+          ]
+        ],
+        "source_flag": 0,
+        "status": "offered",
+        "entry": "free",
+        "request": {
+          "event": 1,
+          "lag": 16,
+          "mode": "full"
+        },
+        "reference": "9708f929fdb824dea73b3248441d597f99491976b0ea0c74fd20f7657c3d61e4"
+      },
+      "jobs": [
+        {
+          "seed": 30134,
+          "sha256": "4a15ee0fb238b52939f1b0cad57ec1ae7fec2e87b3ee476ea987a0820361e1fd",
+          "before": null,
+          "after": "cbad3147619bc560664d3beb263538913d38efaf078480d428860ef57d5cb4d8",
+          "notes": 19,
+          "start": 0,
+          "stop": 4.211672,
+          "pause_ms": 0,
+          "mode": "ordinary"
+        },
+        {
+          "seed": 310501,
+          "sha256": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+          "before": "cbad3147619bc560664d3beb263538913d38efaf078480d428860ef57d5cb4d8",
+          "after": "a1c6b6e7ad6cfc23b2a6525da57cb710adc4c2f42913a0e6a4e8cf28f8c1870b",
+          "notes": 20,
+          "start": 4.211672,
+          "stop": 8.724094,
+          "pause_ms": 0,
+          "mode": "near"
+        },
+        {
+          "seed": 310502,
+          "sha256": "6847e1d90d460e4bd67becc5720f9f0393ddd3a2a289710784d1ced364a2fe86",
+          "before": "a1c6b6e7ad6cfc23b2a6525da57cb710adc4c2f42913a0e6a4e8cf28f8c1870b",
+          "after": "59c466fd20d6a42e4c39d3339a5e001327f2d0a64686710c8b3ca38370aee9cf",
+          "notes": 27,
+          "start": 8.724094,
+          "stop": 12.787966999999998,
+          "pause_ms": 0,
+          "mode": "near"
+        },
+        {
+          "seed": 310503,
+          "sha256": "2b2a585d899cd7b25f7e298ed8922db35c255f2521b0c23f913fa1fa2e0eab93",
+          "before": "59c466fd20d6a42e4c39d3339a5e001327f2d0a64686710c8b3ca38370aee9cf",
+          "after": "d29b296508ddf5a79741a0e3c488862be787f1b3c1946f81f88067331d2e07eb",
+          "notes": 20,
+          "start": 12.787966999999998,
+          "stop": 17.250784,
+          "pause_ms": 0,
+          "mode": "near"
+        },
+        {
+          "seed": 320030,
+          "sha256": "9708f929fdb824dea73b3248441d597f99491976b0ea0c74fd20f7657c3d61e4",
+          "before": "d29b296508ddf5a79741a0e3c488862be787f1b3c1946f81f88067331d2e07eb",
+          "after": "bcef4e9bae37cdcf610d1a275a1a45447bae64e71d2831ceecd313add18fae73",
+          "notes": 19,
+          "start": 17.250784,
+          "stop": 24.755316999999998,
+          "pause_ms": 0,
+          "mode": "near"
+        }
+      ],
+      "contacts": 105,
+      "positions": 21,
+      "length": 24.755316999999998,
+      "workerErrorSeconds": 0,
+      "codecErrorSeconds": 0.002483000000000679
+    },
+    "earlier-16-rise-harpsichord-320030-stroke": {
+      "recall": {
+        "delta": 0.7738074394302509,
+        "last": [
+          [
+            -0.5,
+            1,
+            1,
+            1,
+            -0.45279105144325715
+          ]
+        ],
+        "source_flag": 1,
+        "status": "offered",
+        "entry": "ornament",
+        "request": {
+          "event": 1,
+          "lag": 16,
+          "mode": "full"
+        },
+        "reference": "9708f929fdb824dea73b3248441d597f99491976b0ea0c74fd20f7657c3d61e4"
+      },
+      "jobs": [
+        {
+          "seed": 30134,
+          "sha256": "6921f6cb5a610d88250cd449ef1d4c8a989c5ed42e2c1da9fdcbd05d94d22491",
+          "before": null,
+          "after": "36c87459cf95af09054dd7e2f611dc57051d929199c7c0840e27543ff3b3d4f7",
+          "notes": 19,
+          "start": 0,
+          "stop": 4.211672,
+          "pause_ms": 0,
+          "mode": "ordinary"
+        },
+        {
+          "seed": 310501,
+          "sha256": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+          "before": "36c87459cf95af09054dd7e2f611dc57051d929199c7c0840e27543ff3b3d4f7",
+          "after": "e0ee3e1617f280a1ce358f5109d7ab13c27af7b33acab22a46bf85cf40870aa6",
+          "notes": 20,
+          "start": 4.211672,
+          "stop": 8.724094,
+          "pause_ms": 0,
+          "mode": "near"
+        },
+        {
+          "seed": 310502,
+          "sha256": "6847e1d90d460e4bd67becc5720f9f0393ddd3a2a289710784d1ced364a2fe86",
+          "before": "e0ee3e1617f280a1ce358f5109d7ab13c27af7b33acab22a46bf85cf40870aa6",
+          "after": "49f1cccfa8803c298146a380b35aecc43e63ec413f96b6502697ce93ac1f37ad",
+          "notes": 27,
+          "start": 8.724094,
+          "stop": 12.787966999999998,
+          "pause_ms": 0,
+          "mode": "near"
+        },
+        {
+          "seed": 310503,
+          "sha256": "2b2a585d899cd7b25f7e298ed8922db35c255f2521b0c23f913fa1fa2e0eab93",
+          "before": "49f1cccfa8803c298146a380b35aecc43e63ec413f96b6502697ce93ac1f37ad",
+          "after": "7a6859087b6e04c66ff99f144ba30e671353b8dfa1dab72ddaf0d6512470c410",
+          "notes": 20,
+          "start": 12.787966999999998,
+          "stop": 17.250784,
+          "pause_ms": 0,
+          "mode": "near"
+        },
+        {
+          "seed": 320030,
+          "sha256": "f459ac95d2b5739987de88d7f57c3298cdeb4105d8e808379ad8f82e256a8db3",
+          "before": "7a6859087b6e04c66ff99f144ba30e671353b8dfa1dab72ddaf0d6512470c410",
+          "after": "7435b8ec56eb9f4f3db7a06185d550c864cbe07f220427ddbafb05eb3c45aa88",
+          "notes": 24,
+          "start": 17.250784,
+          "stop": 24.755316999999998,
+          "pause_ms": 0,
+          "mode": "near"
+        }
+      ],
+      "contacts": 110,
+      "positions": 21,
+      "length": 24.755316999999998,
+      "workerErrorSeconds": 0,
+      "codecErrorSeconds": 0.002483000000000679
+    },
+    "earlier-8-rise-harpsichord-320051-plain": {
+      "recall": {
+        "delta": 0.3088762285336351,
+        "last": [
+          [
+            -0.5,
+            1,
+            1,
+            1,
+            -0.5239771512941087
+          ]
+        ],
+        "source_flag": 0,
+        "status": "offered",
+        "entry": "plain",
+        "request": {
+          "event": 1,
+          "lag": 8,
+          "mode": "full"
+        },
+        "reference": "7e4e29dc176733e2c1e0700e6eddf21a8ed17ff6a9dd109390428e6304aa1ca8"
+      },
+      "jobs": [
+        {
+          "seed": 30134,
+          "sha256": "4a15ee0fb238b52939f1b0cad57ec1ae7fec2e87b3ee476ea987a0820361e1fd",
+          "before": null,
+          "after": "cbad3147619bc560664d3beb263538913d38efaf078480d428860ef57d5cb4d8",
+          "notes": 19,
+          "start": 0,
+          "stop": 4.211672,
+          "pause_ms": 0,
+          "mode": "ordinary"
+        },
+        {
+          "seed": 310501,
+          "sha256": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+          "before": "cbad3147619bc560664d3beb263538913d38efaf078480d428860ef57d5cb4d8",
+          "after": "a1c6b6e7ad6cfc23b2a6525da57cb710adc4c2f42913a0e6a4e8cf28f8c1870b",
+          "notes": 20,
+          "start": 4.211672,
+          "stop": 8.724094,
+          "pause_ms": 0,
+          "mode": "near"
+        },
+        {
+          "seed": 320051,
+          "sha256": "7e4e29dc176733e2c1e0700e6eddf21a8ed17ff6a9dd109390428e6304aa1ca8",
+          "before": "a1c6b6e7ad6cfc23b2a6525da57cb710adc4c2f42913a0e6a4e8cf28f8c1870b",
+          "after": "237adafa904e67edf9bbbb5e275ac6ab980917ba9c3e76bb954bb76a03220450",
+          "notes": 24,
+          "start": 8.772094,
+          "stop": 15.879487,
+          "pause_ms": 48,
+          "mode": "near"
+        }
+      ],
+      "contacts": 63,
+      "positions": 13,
+      "length": 15.879487,
+      "workerErrorSeconds": 0,
+      "codecErrorSeconds": 0.002483000000000679
+    },
+    "earlier-8-rise-harpsichord-320051-stroke": {
+      "recall": {
+        "delta": 0.4764764826555791,
+        "last": [
+          [
+            -0.5,
+            1,
+            1,
+            1,
+            -0.5239771512941087
+          ]
+        ],
+        "source_flag": 1,
+        "status": "offered",
+        "entry": "free",
+        "request": {
+          "event": 1,
+          "lag": 8,
+          "mode": "full"
+        },
+        "reference": "7e4e29dc176733e2c1e0700e6eddf21a8ed17ff6a9dd109390428e6304aa1ca8"
+      },
+      "jobs": [
+        {
+          "seed": 30134,
+          "sha256": "6921f6cb5a610d88250cd449ef1d4c8a989c5ed42e2c1da9fdcbd05d94d22491",
+          "before": null,
+          "after": "36c87459cf95af09054dd7e2f611dc57051d929199c7c0840e27543ff3b3d4f7",
+          "notes": 19,
+          "start": 0,
+          "stop": 4.211672,
+          "pause_ms": 0,
+          "mode": "ordinary"
+        },
+        {
+          "seed": 310501,
+          "sha256": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+          "before": "36c87459cf95af09054dd7e2f611dc57051d929199c7c0840e27543ff3b3d4f7",
+          "after": "e0ee3e1617f280a1ce358f5109d7ab13c27af7b33acab22a46bf85cf40870aa6",
+          "notes": 20,
+          "start": 4.211672,
+          "stop": 8.724094,
+          "pause_ms": 0,
+          "mode": "near"
+        },
+        {
+          "seed": 320051,
+          "sha256": "f996258410482a6b02f5f85481d8228ad34c96eaf4cad3b6198c1cfc98f955a5",
+          "before": "e0ee3e1617f280a1ce358f5109d7ab13c27af7b33acab22a46bf85cf40870aa6",
+          "after": "c3264718d23c57242627215bea2b54f693ee20c9905d9e3418765ff0f36bc225",
+          "notes": 35,
+          "start": 8.772094,
+          "stop": 15.879487,
+          "pause_ms": 48,
+          "mode": "near"
+        }
+      ],
+      "contacts": 74,
+      "positions": 13,
+      "length": 15.879487,
+      "workerErrorSeconds": 0,
+      "codecErrorSeconds": 0.002483000000000679
+    },
+    "earlier-8-rise-organ-320085-plain": {
+      "recall": {
+        "delta": 0.29677408827961077,
+        "last": [
+          [
+            0.5,
+            1,
+            1,
+            1,
+            -0.625987715916652
+          ]
+        ],
+        "source_flag": 0,
+        "status": "offered",
+        "entry": "free",
+        "request": {
+          "event": 1,
+          "lag": 8,
+          "mode": "full"
+        },
+        "reference": "2db856536c04483d593532bf9d6c283e4a30f9da717ce695871e8d615a963bc2"
+      },
+      "jobs": [
+        {
+          "seed": 30134,
+          "sha256": "7a6b1298fc101f18e0e24d628f427044d91e0ea28699302db2ebbe78c1e11c57",
+          "before": null,
+          "after": "8f20b5528b6b0068413726be80cf72ad641929084b7abf2deedde46cd7e30f59",
+          "notes": 19,
+          "start": 0,
+          "stop": 4.212031,
+          "pause_ms": 0,
+          "mode": "ordinary"
+        },
+        {
+          "seed": 310511,
+          "sha256": "34c11de49b15b705756de07300a00e426279104c8d9c332f434b8da7f9b5fa1f",
+          "before": "8f20b5528b6b0068413726be80cf72ad641929084b7abf2deedde46cd7e30f59",
+          "after": "9ab9cbf9c34690d1aa0bc48643de76e6fb3af50d3c20a567c24b86bbb1089ebc",
+          "notes": 28,
+          "start": 4.259030999999999,
+          "stop": 8.578159,
+          "pause_ms": 47,
+          "mode": "near"
+        },
+        {
+          "seed": 320085,
+          "sha256": "2db856536c04483d593532bf9d6c283e4a30f9da717ce695871e8d615a963bc2",
+          "before": "9ab9cbf9c34690d1aa0bc48643de76e6fb3af50d3c20a567c24b86bbb1089ebc",
+          "after": "87e5ac9701672359def71501807c2c9c3f4467e2faaa28b33e45426b35be76ec",
+          "notes": 29,
+          "start": 8.624158999999999,
+          "stop": 15.746172999999999,
+          "pause_ms": 46,
+          "mode": "near"
+        }
+      ],
+      "contacts": 76,
+      "positions": 13,
+      "length": 15.746172999999999,
+      "workerErrorSeconds": 0,
+      "codecErrorSeconds": 0.0024879499999990173
+    },
+    "earlier-8-rise-organ-320085-stroke": {
+      "recall": {
+        "delta": 0.4673081100176038,
+        "last": [
+          [
+            0.5,
+            1,
+            1,
+            1,
+            -0.625987715916652
+          ]
+        ],
+        "source_flag": 1,
+        "status": "offered",
+        "entry": "ornament",
+        "request": {
+          "event": 1,
+          "lag": 8,
+          "mode": "full"
+        },
+        "reference": "2db856536c04483d593532bf9d6c283e4a30f9da717ce695871e8d615a963bc2"
+      },
+      "jobs": [
+        {
+          "seed": 30134,
+          "sha256": "ab35c94a33a9bff9a9a74643588dea1969b40a9af8049ebdf0f8f5156cde3b6e",
+          "before": null,
+          "after": "fb62d249d131eee07425944c6dea9cb5355085f855c5e7fc3cfb47c6f9053412",
+          "notes": 19,
+          "start": 0,
+          "stop": 4.212031,
+          "pause_ms": 0,
+          "mode": "ordinary"
+        },
+        {
+          "seed": 310511,
+          "sha256": "34c11de49b15b705756de07300a00e426279104c8d9c332f434b8da7f9b5fa1f",
+          "before": "fb62d249d131eee07425944c6dea9cb5355085f855c5e7fc3cfb47c6f9053412",
+          "after": "68e1db22d959cb0a8ea0e93d24ca1e6f740718a83ff6b1f96b345bcc6e054bb5",
+          "notes": 28,
+          "start": 4.259030999999999,
+          "stop": 8.578159,
+          "pause_ms": 47,
+          "mode": "near"
+        },
+        {
+          "seed": 320085,
+          "sha256": "2b6d33299e59a75af39e48d0653ab7da581a553679e18e72e4ed08e33abed504",
+          "before": "68e1db22d959cb0a8ea0e93d24ca1e6f740718a83ff6b1f96b345bcc6e054bb5",
+          "after": "d8e3cde9b855ed2b23006f39160b3f32b05c426a875389e632c52c3cc0826148",
+          "notes": 34,
+          "start": 8.624158999999999,
+          "stop": 15.746172999999999,
+          "pause_ms": 46,
+          "mode": "near"
+        }
+      ],
+      "contacts": 81,
+      "positions": 13,
+      "length": 15.746172999999999,
+      "workerErrorSeconds": 0,
+      "codecErrorSeconds": 0.0024879499999990173
+    }
+  },
+  "pairs": [
+    {
+      "name": "earlier-8-arc-harpsichord-320060",
+      "ids": [
+        "earlier-8-arc-harpsichord-320060-plain",
+        "earlier-8-arc-harpsichord-320060-stroke"
+      ],
+      "lag": 8,
+      "cue": 1,
+      "event": 9,
+      "instrument": "harpsichord",
+      "passed": true,
+      "contacts": {
+        "pitches": [
+          [
+            69,
+            74,
+            77
+          ],
+          [
+            69,
+            71,
+            72,
+            74,
+            76,
+            77
+          ]
+        ],
+        "savedPitches": [
+          [
+            50,
+            69,
+            74,
+            77
+          ],
+          [
+            50,
+            69,
+            71,
+            72,
+            74,
+            76,
+            77
+          ]
+        ],
+        "flags": [
+          0,
+          1
+        ],
+        "delta": [
+          -0.1972271206691567,
+          -0.016959215533702637
+        ],
+        "unchangedAssignments": 32,
+        "intervening": 27
+      },
+      "cueSound": {
+        "event": 1,
+        "instrument": "harpsichord",
+        "sr": 44100,
+        "origin": 0,
+        "start": 1.03,
+        "stop": 1.87,
+        "peak": 0.6292698383331299,
+        "prefix": 8.940696716308594e-8,
+        "control": 5.21540641784668e-7,
+        "rawPrefix": [
+          1.4901161193847656e-8,
+          1.1920928955078125e-7,
+          8.940696716308594e-8
+        ],
+        "prefixRms": 0.07732681915024418,
+        "rms": [
+          0.08450584885249476,
+          0.08630790880717662
+        ],
+        "differenceRms": 0.10450379184030817
+      },
+      "targetSound": {
+        "event": 9,
+        "instrument": "harpsichord",
+        "sr": 44100,
+        "origin": 7.69,
+        "start": 8.7,
+        "stop": 9.56,
+        "peak": 0.4875573366880417,
+        "prefix": 7.450580596923828e-8,
+        "control": 1.1920928955078125e-7,
+        "rawPrefix": [
+          8.940696716308594e-8,
+          8.940696716308594e-8,
+          8.940696716308594e-8
+        ],
+        "prefixRms": 0.06608992097186205,
+        "rms": [
+          0.08144345415461554,
+          0.1005857036450167
+        ],
+        "differenceRms": 0.10054861924413001
+      }
+    },
+    {
+      "name": "earlier-16-neighbor-harpsichord-320030",
+      "ids": [
+        "earlier-16-neighbor-harpsichord-320030-plain",
+        "earlier-16-neighbor-harpsichord-320030-stroke"
+      ],
+      "lag": 16,
+      "cue": 1,
+      "event": 17,
+      "instrument": "harpsichord",
+      "passed": true,
+      "contacts": {
+        "pitches": [
+          [
+            62,
+            67,
+            71
+          ],
+          [
+            60,
+            62,
+            64,
+            67,
+            71
+          ]
+        ],
+        "savedPitches": [
+          [
+            47,
+            62,
+            67,
+            71
+          ],
+          [
+            47,
+            60,
+            62,
+            64,
+            67,
+            71
+          ]
+        ],
+        "flags": [
+          0,
+          1
+        ],
+        "delta": [
+          0.7927648867586558,
+          0.9084325241263903
+        ],
+        "unchangedAssignments": 87,
+        "intervening": 82
+      },
+      "cueSound": {
+        "event": 1,
+        "instrument": "harpsichord",
+        "sr": 44100,
+        "origin": 0,
+        "start": 1.015,
+        "stop": 1.845,
+        "peak": 0.5135097652673721,
+        "prefix": 8.940696716308594e-8,
+        "control": 1.1920928955078125e-7,
+        "rawPrefix": [
+          1.1920928955078125e-7,
+          1.1920928955078125e-7,
+          8.940696716308594e-8
+        ],
+        "prefixRms": 0.07885226789131627,
+        "rms": [
+          0.08801636668519332,
+          0.09635908122384125
+        ],
+        "differenceRms": 0.09959290768441341
+      },
+      "targetSound": {
+        "event": 17,
+        "instrument": "harpsichord",
+        "sr": 44100,
+        "origin": 14.765,
+        "start": 15.805,
+        "stop": 16.82,
+        "peak": 0.5824354588985443,
+        "prefix": 5.960464477539063e-8,
+        "control": 1.1920928955078125e-7,
+        "rawPrefix": [
+          8.940696716308594e-8,
+          7.450580596923828e-8,
+          1.1920928955078125e-7
+        ],
+        "prefixRms": 0.07560750795645435,
+        "rms": [
+          0.07746344973642583,
+          0.09366919766810637
+        ],
+        "differenceRms": 0.10133529968218123
+      }
+    },
+    {
+      "name": "earlier-8-neighbor-organ-320053",
+      "ids": [
+        "earlier-8-neighbor-organ-320053-plain",
+        "earlier-8-neighbor-organ-320053-stroke"
+      ],
+      "lag": 8,
+      "cue": 1,
+      "event": 9,
+      "instrument": "organ",
+      "passed": true,
+      "contacts": {
+        "pitches": [
+          [
+            55,
+            59,
+            60,
+            62,
+            67
+          ],
+          [
+            55,
+            62,
+            65,
+            67
+          ]
+        ],
+        "savedPitches": [
+          [
+            47,
+            55,
+            59,
+            60,
+            62,
+            67
+          ],
+          [
+            47,
+            55,
+            62,
+            65,
+            67
+          ]
+        ],
+        "flags": [
+          0,
+          1
+        ],
+        "delta": [
+          -0.16086693583880815,
+          0.022930133066941
+        ],
+        "unchangedAssignments": 38,
+        "intervening": 33
+      },
+      "cueSound": {
+        "event": 1,
+        "instrument": "organ",
+        "sr": 44100,
+        "origin": 0,
+        "start": 1.015,
+        "stop": 1.845,
+        "peak": 0.3103277385234833,
+        "prefix": 5.960464477539063e-8,
+        "control": 1.4901161193847656e-7,
+        "rawPrefix": [
+          8.940696716308594e-8,
+          1.1920928955078125e-7,
+          1.4901161193847656e-7
+        ],
+        "prefixRms": 0.10710493072797028,
+        "rms": [
+          0.10276205756224976,
+          0.09555546697203184
+        ],
+        "differenceRms": 0.09174624862049234
+      },
+      "targetSound": {
+        "event": 9,
+        "instrument": "organ",
+        "sr": 44100,
+        "origin": 7.295,
+        "start": 8.255,
+        "stop": 9.125,
+        "peak": 0.41636432707309723,
+        "prefix": 8.940696716308594e-8,
+        "control": 1.1920928955078125e-7,
+        "rawPrefix": [
+          1.1920928955078125e-7,
+          1.043081283569336e-7,
+          1.1920928955078125e-7
+        ],
+        "prefixRms": 0.11525661353204801,
+        "rms": [
+          0.10950196380340539,
+          0.10784728189036849
+        ],
+        "differenceRms": 0.12586471326948584
+      }
+    },
+    {
+      "name": "earlier-16-rise-harpsichord-320030",
+      "ids": [
+        "earlier-16-rise-harpsichord-320030-plain",
+        "earlier-16-rise-harpsichord-320030-stroke"
+      ],
+      "lag": 16,
+      "cue": 1,
+      "event": 17,
+      "instrument": "harpsichord",
+      "passed": true,
+      "contacts": {
+        "pitches": [
+          [
+            72,
+            75,
+            79
+          ],
+          [
+            70,
+            72,
+            74,
+            75,
+            79
+          ]
+        ],
+        "savedPitches": [
+          [
+            48,
+            72,
+            75,
+            79
+          ],
+          [
+            48,
+            70,
+            72,
+            74,
+            75,
+            79
+          ]
+        ],
+        "flags": [
+          0,
+          1
+        ],
+        "delta": [
+          0.6493776193276588,
+          0.7738074394302509
+        ],
+        "unchangedAssignments": 88,
+        "intervening": 82
+      },
+      "cueSound": {
+        "event": 1,
+        "instrument": "harpsichord",
+        "sr": 44100,
+        "origin": 0,
+        "start": 1.415,
+        "stop": 2.11,
+        "peak": 0.3295481987297535,
+        "prefix": 8.940696716308594e-8,
+        "control": 5.960464477539062e-7,
+        "rawPrefix": [
+          8.940696716308594e-8,
+          1.1920928955078125e-7,
+          1.1920928955078125e-7
+        ],
+        "prefixRms": 0.07571425897114854,
+        "rms": [
+          0.06992071089182726,
+          0.07152766135744744
+        ],
+        "differenceRms": 0.05987249011328146
+      },
+      "targetSound": {
+        "event": 17,
+        "instrument": "harpsichord",
+        "sr": 44100,
+        "origin": 17.25,
+        "start": 18.71,
+        "stop": 19.535,
+        "peak": 0.5113014429807663,
+        "prefix": 8.940696716308594e-8,
+        "control": 2.384185791015625e-7,
+        "rawPrefix": [
+          2.2351741790771484e-8,
+          8.940696716308594e-8,
+          8.940696716308594e-8
+        ],
+        "prefixRms": 0.07063479377483851,
+        "rms": [
+          0.06928252618922583,
+          0.09319562697564476
+        ],
+        "differenceRms": 0.10131490481641284
+      }
+    },
+    {
+      "name": "earlier-8-rise-harpsichord-320051",
+      "ids": [
+        "earlier-8-rise-harpsichord-320051-plain",
+        "earlier-8-rise-harpsichord-320051-stroke"
+      ],
+      "lag": 8,
+      "cue": 1,
+      "event": 9,
+      "instrument": "harpsichord",
+      "passed": true,
+      "contacts": {
+        "pitches": [
+          [
+            72,
+            75,
+            79
+          ],
+          [
+            72,
+            75,
+            79,
+            81,
+            82,
+            84
+          ]
+        ],
+        "savedPitches": [
+          [
+            48,
+            72,
+            75,
+            79
+          ],
+          [
+            48,
+            72,
+            75,
+            79,
+            81,
+            82,
+            84
+          ]
+        ],
+        "flags": [
+          0,
+          1
+        ],
+        "delta": [
+          0.3088762285336351,
+          0.4764764826555791
+        ],
+        "unchangedAssignments": 42,
+        "intervening": 36
+      },
+      "cueSound": {
+        "event": 1,
+        "instrument": "harpsichord",
+        "sr": 44100,
+        "origin": 0,
+        "start": 1.415,
+        "stop": 2.11,
+        "peak": 0.3295481614768505,
+        "prefix": 8.940696716308594e-8,
+        "control": 5.960464477539062e-7,
+        "rawPrefix": [
+          1.1920928955078125e-7,
+          1.043081283569336e-7,
+          1.1920928955078125e-7
+        ],
+        "prefixRms": 0.07571425893341181,
+        "rms": [
+          0.0699207106907831,
+          0.0715276601219418
+        ],
+        "differenceRms": 0.059872489488208475
+      },
+      "targetSound": {
+        "event": 9,
+        "instrument": "harpsichord",
+        "sr": 44100,
+        "origin": 8.77,
+        "start": 10.165,
+        "stop": 10.97,
+        "peak": 0.5636913478374481,
+        "prefix": 8.940696716308594e-8,
+        "control": 1.4901161193847656e-7,
+        "rawPrefix": [
+          1.043081283569336e-7,
+          1.1920928955078125e-7,
+          8.940696716308594e-8
+        ],
+        "prefixRms": 0.07535519702060062,
+        "rms": [
+          0.07329333118724105,
+          0.09171289553245038
+        ],
+        "differenceRms": 0.10705322486805924
+      }
+    },
+    {
+      "name": "earlier-8-rise-organ-320085",
+      "ids": [
+        "earlier-8-rise-organ-320085-plain",
+        "earlier-8-rise-organ-320085-stroke"
+      ],
+      "lag": 8,
+      "cue": 1,
+      "event": 9,
+      "instrument": "organ",
+      "passed": true,
+      "contacts": {
+        "pitches": [
+          [
+            75
+          ],
+          [
+            75,
+            77
+          ]
+        ],
+        "savedPitches": [
+          [
+            48,
+            75
+          ],
+          [
+            48,
+            75,
+            77
+          ]
+        ],
+        "flags": [
+          0,
+          1
+        ],
+        "delta": [
+          0.29677408827961077,
+          0.4673081100176038
+        ],
+        "unchangedAssignments": 56,
+        "intervening": 50
+      },
+      "cueSound": {
+        "event": 1,
+        "instrument": "organ",
+        "sr": 44100,
+        "origin": 0,
+        "start": 1.415,
+        "stop": 2.11,
+        "peak": 0.15054113045334816,
+        "prefix": 5.960464477539063e-8,
+        "control": 1.1920928955078125e-7,
+        "rawPrefix": [
+          1.341104507446289e-7,
+          8.940696716308594e-8,
+          8.940696716308594e-8
+        ],
+        "prefixRms": 0.09867460570265749,
+        "rms": [
+          0.10274316174293194,
+          0.10254217621990204
+        ],
+        "differenceRms": 0.061805145625919045
+      },
+      "targetSound": {
+        "event": 9,
+        "instrument": "organ",
+        "sr": 44100,
+        "origin": 8.625,
+        "start": 9.92,
+        "stop": 10.705,
+        "peak": 0.24327446520328522,
+        "prefix": 8.940696716308594e-8,
+        "control": 2.086162567138672e-7,
+        "rawPrefix": [
+          8.940696716308594e-8,
+          8.940696716308594e-8,
+          1.1920928955078125e-7
+        ],
+        "prefixRms": 0.09924423926117809,
+        "rms": [
+          0.08846394759256639,
+          0.0839933732493988
+        ],
+        "differenceRms": 0.08758902788856157
+      }
+    }
+  ],
+  "errors": []
+}

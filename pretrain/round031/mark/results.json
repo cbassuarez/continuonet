@@ -1,0 +1,2566 @@
+{
+ "source": "99ee94fd9dbd57e4b6f8fd33f4c880e3e155063eb25640ecdf0919bb46b7d4c7",
+ "pins": {
+  "pretrain/round031/mark/learn.py": "e443d23e00ca1a046af56d65de3194873becf463b4080110a5e0e8cebbc06aa2",
+  "pretrain/round031/mark/history31.py": "b82a02af2ca71c7c2d1f9ee4ed4efbc672354adaac96d60c464d37c0b680e5fe",
+  "pretrain/round031/mark/weights.json": "971203b599b5b8f9b0367fc96dd28d7908550eac7fb02e40d12c2752e47ea5a8",
+  "pretrain/round031/mark/works.json": "bed9d2b5beb17dfb861f206f4c39a22a8af7b5cab397272d7906d2d72b1bfac0",
+  "pretrain/round031/PLAN.md": "179b868fd6786a98b11d3edb1ab74b387e2e9117603cd6ecf603c49da73a5e5f",
+  "pretrain/specials/left/fit.py": "c1a906814e56f45fffc72cc0bce42ce96746563561959e38232aa03cc0b38aaa",
+  "pretrain/specials/left/policy.py": "2531e532ad50008ef49d7e0ec48c34d6e87203346b54848a1e7b9fe239d1d06d",
+  "pretrain/round027/bass/space27.py": "47a39fb9393ce434dd7ab1432a4bc24e876cd3a0bafcb2da4989af71576115b6",
+  "pretrain/round024/bank/weights.json": "eefdbd95c4295ba3051f46fe4bfc1e8a414306b10dea17f25adb3e30b3c11e9e"
+ },
+ "counts": {
+  "rows": 103003,
+  "training": 55183,
+  "training_marks": 115,
+  "test": 42926,
+  "training_groups": 119,
+  "inference": {
+   "bass": {
+    "max_error": 2.7755575615628914e-16,
+    "unchanged": 51805,
+    "suffix_effect": 51186
+   },
+   "int8": {
+    "max_error": 3.3306690738754696e-16,
+    "unchanged": 51805,
+    "suffix_effect": 51186
+   }
+  },
+  "alpha": {
+   "constant": 0.0446683592150963,
+   "clock": 0.05011872336272725,
+   "bass": 0.059566214352901034,
+   "shuffle": 0.05623413251903491,
+   "int8": 0.059566214352901034
+  },
+  "int8": {
+   "max_abs": 0.004969338728815276,
+   "changed": 9,
+   "over": 3212,
+   "threshold": 0.01
+  }
+ },
+ "all": {
+  "sources": {
+   "added": {
+    "fold": "test",
+    "groups": 20,
+    "hosts": 5126,
+    "marks": 9,
+    "mordents": 6,
+    "actual": 0.0009355509355509356,
+    "scores": {
+     "old_lower": {
+      "loss": 0.006078922462917116,
+      "brier": 0.0008571099149062046,
+      "prediction": 0.0028397710622915027
+     },
+     "old_clock": {
+      "loss": 0.007050047858778154,
+      "brier": 0.0009410732946935523,
+      "prediction": 0.002767484050458677
+     },
+     "adaptive_constant": {
+      "loss": 0.005557658158171797,
+      "brier": 0.0009370543287326064,
+      "prediction": 0.002530698923623174
+     },
+     "fixed_constant": {
+      "loss": 0.008109813493881698,
+      "brier": 0.0009371416804181456,
+      "prediction": 0.0025059013487494244
+     },
+     "adaptive_clock": {
+      "loss": 0.0041641586567123905,
+      "brier": 0.0008173910394231255,
+      "prediction": 0.0023362706117204825
+     },
+     "fixed_clock": {
+      "loss": 0.0072532468992741695,
+      "brier": 0.0009401967922220468,
+      "prediction": 0.0027271108392396314
+     },
+     "adaptive_bass": {
+      "loss": 0.0033653660952404478,
+      "brier": 0.0006659245242969193,
+      "prediction": 0.0021708691405016834
+     },
+     "fixed_bass": {
+      "loss": 0.005948049505994739,
+      "brier": 0.0008591581771191118,
+      "prediction": 0.0026253344014115277
+     },
+     "shuffle": {
+      "loss": 0.005174105750122418,
+      "brier": 0.0009281663912049951,
+      "prediction": 0.0024424942756406387
+     },
+     "int8": {
+      "loss": 0.003372353119274964,
+      "brier": 0.0006674392317830949,
+      "prediction": 0.002173199276291932
+     },
+     "permuted": {
+      "loss": 0.004457011691436573,
+      "brier": 0.0007222095664377668,
+      "prediction": 0.00118289220389435
+     }
+    },
+    "wins": {
+     "old_lower": 20,
+     "old_clock": 20,
+     "adaptive_constant": 9,
+     "fixed_constant": 19,
+     "adaptive_clock": 6,
+     "fixed_clock": 20,
+     "adaptive_bass": 0,
+     "fixed_bass": 20,
+     "shuffle": 14,
+     "int8": 11,
+     "permuted": 1
+    }
+   },
+   "bach_en_fr_suites": {
+    "fold": "test",
+    "groups": 12,
+    "hosts": 19019,
+    "marks": 133,
+    "mordents": 33,
+    "actual": 0.007672721514813358,
+    "scores": {
+     "old_lower": {
+      "loss": 0.029653584447376004,
+      "brier": 0.006425043419947127,
+      "prediction": 0.0035401372435819103
+     },
+     "old_clock": {
+      "loss": 0.037816840519427186,
+      "brier": 0.007460021293812793,
+      "prediction": 0.003067019372884005
+     },
+     "adaptive_constant": {
+      "loss": 0.041217977681573446,
+      "brier": 0.007480994151942949,
+      "prediction": 0.00699180047271484
+     },
+     "fixed_constant": {
+      "loss": 0.04844254367742931,
+      "brier": 0.00764054688999791,
+      "prediction": 0.0025059013487494937
+     },
+     "adaptive_clock": {
+      "loss": 0.032680158472754336,
+      "brier": 0.006738978375396634,
+      "prediction": 0.006683776338188511
+     },
+     "fixed_clock": {
+      "loss": 0.03983503160199099,
+      "brier": 0.00752677150345004,
+      "prediction": 0.003019822754498228
+     },
+     "adaptive_bass": {
+      "loss": 0.026798805436835257,
+      "brier": 0.005989397994335864,
+      "prediction": 0.005955090200539882
+     },
+     "fixed_bass": {
+      "loss": 0.031051481626010697,
+      "brier": 0.006726557465095138,
+      "prediction": 0.003181167217114164
+     },
+     "shuffle": {
+      "loss": 0.03618137508926642,
+      "brier": 0.0072374554093380256,
+      "prediction": 0.006600891722744743
+     },
+     "int8": {
+      "loss": 0.026807073257897846,
+      "brier": 0.005988508661190091,
+      "prediction": 0.005953772204878828
+     },
+     "permuted": {
+      "loss": 0.02353387130441906,
+      "brier": 0.005603749612716384,
+      "prediction": 0.005819256941173888
+     }
+    },
+    "wins": {
+     "old_lower": 6,
+     "old_clock": 11,
+     "adaptive_constant": 11,
+     "fixed_constant": 12,
+     "adaptive_clock": 11,
+     "fixed_clock": 12,
+     "adaptive_bass": 0,
+     "fixed_bass": 8,
+     "shuffle": 11,
+     "int8": 9,
+     "permuted": 0
+    }
+   },
+   "buxtehude": {
+    "fold": "test",
+    "groups": 2,
+    "hosts": 1508,
+    "marks": 14,
+    "mordents": 5,
+    "actual": 0.013359874201277955,
+    "scores": {
+     "old_lower": {
+      "loss": 0.07985546596254937,
+      "brier": 0.013243079730619034,
+      "prediction": 0.0028798622889031574
+     },
+     "old_clock": {
+      "loss": 0.07328085601167,
+      "brier": 0.013204526200917348,
+      "prediction": 0.0032571541222956527
+     },
+     "adaptive_constant": {
+      "loss": 0.07358569655166253,
+      "brier": 0.013277184714850166,
+      "prediction": 0.015629106815594197
+     },
+     "fixed_constant": {
+      "loss": 0.08248923911391888,
+      "brier": 0.013299196689287262,
+      "prediction": 0.002505901348749455
+     },
+     "adaptive_clock": {
+      "loss": 0.06577079919903184,
+      "brier": 0.01313438405549716,
+      "prediction": 0.013637060151400402
+     },
+     "fixed_clock": {
+      "loss": 0.07206227802598689,
+      "brier": 0.013187837763861145,
+      "prediction": 0.0030965709295611827
+     },
+     "adaptive_bass": {
+      "loss": 0.0698960815379292,
+      "brier": 0.013394067472966646,
+      "prediction": 0.01258279772245139
+     },
+     "fixed_bass": {
+      "loss": 0.07712596097934547,
+      "brier": 0.013222513510131114,
+      "prediction": 0.002752886850932038
+     },
+     "shuffle": {
+      "loss": 0.07082676442122365,
+      "brier": 0.013293405991621848,
+      "prediction": 0.013895786060787337
+     },
+     "int8": {
+      "loss": 0.06988916911883641,
+      "brier": 0.013388076296867321,
+      "prediction": 0.012588473275533252
+     },
+     "permuted": {
+      "loss": 0.07393010957182491,
+      "brier": 0.012649648439209358,
+      "prediction": 0.005595423122645507
+     }
+    },
+    "wins": {
+     "old_lower": 2,
+     "old_clock": 1,
+     "adaptive_constant": 2,
+     "fixed_constant": 2,
+     "adaptive_clock": 1,
+     "fixed_clock": 1,
+     "adaptive_bass": 0,
+     "fixed_bass": 2,
+     "shuffle": 1,
+     "int8": 1,
+     "permuted": 1
+    }
+   },
+   "couperin_clavecin": {
+    "fold": "test",
+    "groups": 1,
+    "hosts": 479,
+    "marks": 30,
+    "mordents": 1,
+    "actual": 0.06263048016701461,
+    "scores": {
+     "old_lower": {
+      "loss": 0.3280298224092736,
+      "brier": 0.0621114536632449,
+      "prediction": 0.005918465717616118
+     },
+     "old_clock": {
+      "loss": 0.31438768941997836,
+      "brier": 0.06161984142288986,
+      "prediction": 0.002992773609229741
+     },
+     "adaptive_constant": {
+      "loss": 0.24260465289813582,
+      "brier": 0.05657409200441516,
+      "prediction": 0.04223517276777353
+     },
+     "fixed_constant": {
+      "loss": 0.377452537581198,
+      "brier": 0.062322868099137466,
+      "prediction": 0.002505901348749413
+     },
+     "adaptive_clock": {
+      "loss": 0.19606385825959285,
+      "brier": 0.05194038248961404,
+      "prediction": 0.0370919166006373
+     },
+     "fixed_clock": {
+      "loss": 0.3229137121667285,
+      "brier": 0.06179754646220016,
+      "prediction": 0.002681874069134448
+     },
+     "adaptive_bass": {
+      "loss": 0.25482885197925315,
+      "brier": 0.06418507661532907,
+      "prediction": 0.033049518788194045
+     },
+     "fixed_bass": {
+      "loss": 0.3347108690599701,
+      "brier": 0.06196698825528484,
+      "prediction": 0.004515956217535717
+     },
+     "shuffle": {
+      "loss": 0.23246334657495593,
+      "brier": 0.05666801262692758,
+      "prediction": 0.03623192688096759
+     },
+     "int8": {
+      "loss": 0.2547045895888492,
+      "brier": 0.06413833733602692,
+      "prediction": 0.03305163338229424
+     },
+     "permuted": {
+      "loss": 0.2554348247493845,
+      "brier": 0.0626109834626496,
+      "prediction": 0.02404582324479243
+     }
+    },
+    "wins": {
+     "old_lower": 1,
+     "old_clock": 1,
+     "adaptive_constant": 0,
+     "fixed_constant": 1,
+     "adaptive_clock": 0,
+     "fixed_clock": 1,
+     "adaptive_bass": 0,
+     "fixed_bass": 1,
+     "shuffle": 0,
+     "int8": 0,
+     "permuted": 1
+    }
+   },
+   "cpe_bach_keyboard": {
+    "fold": "test",
+    "groups": 32,
+    "hosts": 11188,
+    "marks": 51,
+    "mordents": 29,
+    "actual": 0.003339436572081888,
+    "scores": {
+     "old_lower": {
+      "loss": 0.019175133674530803,
+      "brier": 0.0031462917026541816,
+      "prediction": 0.0035260550662584993
+     },
+     "old_clock": {
+      "loss": 0.020129852680873934,
+      "brier": 0.0033098068268395922,
+      "prediction": 0.0035051371483901853
+     },
+     "adaptive_constant": {
+      "loss": 0.016999191740941777,
+      "brier": 0.003228836711004604,
+      "prediction": 0.003640718994744249
+     },
+     "fixed_constant": {
+      "loss": 0.022500909819799964,
+      "brier": 0.0033289795164314455,
+      "prediction": 0.0025059013487494257
+     },
+     "adaptive_clock": {
+      "loss": 0.015943101781827885,
+      "brier": 0.0031910797220651736,
+      "prediction": 0.003813666781546494
+     },
+     "fixed_clock": {
+      "loss": 0.021161897450279958,
+      "brier": 0.0033257088135262222,
+      "prediction": 0.003373631422911338
+     },
+     "adaptive_bass": {
+      "loss": 0.01566003246413498,
+      "brier": 0.0028927817942479323,
+      "prediction": 0.0034561691388235224
+     },
+     "fixed_bass": {
+      "loss": 0.020453677404514498,
+      "brier": 0.0032877435695344254,
+      "prediction": 0.003230762735017913
+     },
+     "shuffle": {
+      "loss": 0.015918221169188295,
+      "brier": 0.003022558563768578,
+      "prediction": 0.003776136449297512
+     },
+     "int8": {
+      "loss": 0.015644667653396716,
+      "brier": 0.0028882906995330746,
+      "prediction": 0.003452997044445368
+     },
+     "permuted": {
+      "loss": 0.014990484150491553,
+      "brier": 0.002912101824467711,
+      "prediction": 0.002971640918299357
+     }
+    },
+    "wins": {
+     "old_lower": 30,
+     "old_clock": 27,
+     "adaptive_constant": 7,
+     "fixed_constant": 27,
+     "adaptive_clock": 12,
+     "fixed_clock": 27,
+     "adaptive_bass": 0,
+     "fixed_bass": 29,
+     "shuffle": 17,
+     "int8": 8,
+     "permuted": 1
+    }
+   },
+   "handel_keyboard": {
+    "fold": "test",
+    "groups": 1,
+    "hosts": 473,
+    "marks": 0,
+    "mordents": 0,
+    "actual": 0.0,
+    "scores": {
+     "old_lower": {
+      "loss": 0.0008794441254481142,
+      "brier": 5.7427469187396565e-06,
+      "prediction": 0.0008765491216112799
+     },
+     "old_clock": {
+      "loss": 0.0010305485717700671,
+      "brier": 3.6450691178170566e-06,
+      "prediction": 0.0010287193881688959
+     },
+     "adaptive_constant": {
+      "loss": 0.0008168710019324545,
+      "brier": 9.945620700166222e-07,
+      "prediction": 0.000816373200702526
+     },
+     "fixed_constant": {
+      "loss": 0.0025090463747161427,
+      "brier": 6.279541569664207e-06,
+      "prediction": 0.002505901348749413
+     },
+     "adaptive_clock": {
+      "loss": 0.0005893164456116669,
+      "brier": 1.1908510538328986e-06,
+      "prediction": 0.0005887196701047623
+     },
+     "fixed_clock": {
+      "loss": 0.0009878969133442885,
+      "brier": 3.0892305257296525e-06,
+      "prediction": 0.000986347252912491
+     },
+     "adaptive_bass": {
+      "loss": 0.000560970027050833,
+      "brier": 2.6052799197281484e-06,
+      "prediction": 0.0005596575302275093
+     },
+     "fixed_bass": {
+      "loss": 0.0008954272637234571,
+      "brier": 6.268488462345033e-06,
+      "prediction": 0.0008922610488052272
+     },
+     "shuffle": {
+      "loss": 0.0007214852458890319,
+      "brier": 9.950845340907988e-07,
+      "prediction": 0.0007209868597415542
+     },
+     "int8": {
+      "loss": 0.0005621388090240283,
+      "brier": 2.6055712229366385e-06,
+      "prediction": 0.0005608261785423747
+     },
+     "permuted": {
+      "loss": 0.000560970027050833,
+      "brier": 2.6052799197281484e-06,
+      "prediction": 0.0005596575302275093
+     }
+    },
+    "wins": {
+     "old_lower": 1,
+     "old_clock": 1,
+     "adaptive_constant": 1,
+     "fixed_constant": 1,
+     "adaptive_clock": 1,
+     "fixed_clock": 1,
+     "adaptive_bass": 0,
+     "fixed_bass": 1,
+     "shuffle": 1,
+     "int8": 1,
+     "permuted": 0
+    }
+   },
+   "rameau": {
+    "fold": "test",
+    "groups": 2,
+    "hosts": 1631,
+    "marks": 25,
+    "mordents": 0,
+    "actual": 0.01415851960720476,
+    "scores": {
+     "old_lower": {
+      "loss": 0.07092297491836869,
+      "brier": 0.013807033103129845,
+      "prediction": 0.004185667950082413
+     },
+     "old_clock": {
+      "loss": 0.0741357319309296,
+      "brier": 0.01391756667580589,
+      "prediction": 0.00468185302000878
+     },
+     "adaptive_constant": {
+      "loss": 0.07815869474817093,
+      "brier": 0.01398658342494123,
+      "prediction": 0.012919225072093532
+     },
+     "fixed_constant": {
+      "loss": 0.08727040789844012,
+      "brier": 0.014093839442014346,
+      "prediction": 0.0025059013487494244
+     },
+     "adaptive_clock": {
+      "loss": 0.0711857466265593,
+      "brier": 0.013388246997589138,
+      "prediction": 0.014152367635540154
+     },
+     "fixed_clock": {
+      "loss": 0.07462135707841712,
+      "brier": 0.013939387764702976,
+      "prediction": 0.004696051212711933
+     },
+     "adaptive_bass": {
+      "loss": 0.06471111780666373,
+      "brier": 0.013325200076852329,
+      "prediction": 0.013067832457602638
+     },
+     "fixed_bass": {
+      "loss": 0.07127163515197531,
+      "brier": 0.013799393104161648,
+      "prediction": 0.0037781544798456586
+     },
+     "shuffle": {
+      "loss": 0.07548592013904584,
+      "brier": 0.013973477188473159,
+      "prediction": 0.013628537171712335
+     },
+     "int8": {
+      "loss": 0.06463652437888824,
+      "brier": 0.013319523480721879,
+      "prediction": 0.013070112939606963
+     },
+     "permuted": {
+      "loss": 0.057594543305488,
+      "brier": 0.012913569586592271,
+      "prediction": 0.010881330121546007
+     }
+    },
+    "wins": {
+     "old_lower": 1,
+     "old_clock": 1,
+     "adaptive_constant": 2,
+     "fixed_constant": 2,
+     "adaptive_clock": 2,
+     "fixed_clock": 1,
+     "adaptive_bass": 0,
+     "fixed_bass": 1,
+     "shuffle": 2,
+     "int8": 0,
+     "permuted": 0
+    }
+   },
+   "scarlatti_dev": {
+    "fold": "dev",
+    "groups": 21,
+    "hosts": 4894,
+    "marks": 39,
+    "mordents": 0,
+    "actual": 0.006319534093442292,
+    "scores": {
+     "old_lower": {
+      "loss": 0.023807782671987306,
+      "brier": 0.005746741928723068,
+      "prediction": 0.0029814577161245406
+     },
+     "old_clock": {
+      "loss": 0.032450574465994086,
+      "brier": 0.006194967634255883,
+      "prediction": 0.004277750732874889
+     },
+     "adaptive_constant": {
+      "loss": 0.02705380381217956,
+      "brier": 0.005892559775212255,
+      "prediction": 0.004984633571888576
+     },
+     "fixed_constant": {
+      "loss": 0.0403415549148881,
+      "brier": 0.0062941413769954865,
+      "prediction": 0.0025059013487494252
+     },
+     "adaptive_clock": {
+      "loss": 0.02196746296415733,
+      "brier": 0.005489497954028013,
+      "prediction": 0.0051169409350123795
+     },
+     "fixed_clock": {
+      "loss": 0.032135998018842135,
+      "brier": 0.006200044369003066,
+      "prediction": 0.003823352470976025
+     },
+     "adaptive_bass": {
+      "loss": 0.014917019699985604,
+      "brier": 0.004105943817574793,
+      "prediction": 0.004713606535583339
+     },
+     "fixed_bass": {
+      "loss": 0.02515943324775525,
+      "brier": 0.00592226081884534,
+      "prediction": 0.002649161044361334
+     },
+     "shuffle": {
+      "loss": 0.02136186756933555,
+      "brier": 0.00503838712940579,
+      "prediction": 0.00532897123342624
+     },
+     "int8": {
+      "loss": 0.01489917826298928,
+      "brier": 0.004097934658468254,
+      "prediction": 0.0047183375847363995
+     },
+     "permuted": {
+      "loss": 0.013916988095386456,
+      "brier": 0.0037880376332738047,
+      "prediction": 0.005403689010665754
+     }
+    },
+    "wins": {
+     "old_lower": 18,
+     "old_clock": 19,
+     "adaptive_constant": 7,
+     "fixed_constant": 20,
+     "adaptive_clock": 15,
+     "fixed_clock": 20,
+     "adaptive_bass": 0,
+     "fixed_bass": 19,
+     "shuffle": 18,
+     "int8": 12,
+     "permuted": 2
+    }
+   },
+   "scarlatti_late": {
+    "fold": "test",
+    "groups": 23,
+    "hosts": 3502,
+    "marks": 6,
+    "mordents": 0,
+    "actual": 0.00463768115942029,
+    "scores": {
+     "old_lower": {
+      "loss": 0.022899209132813604,
+      "brier": 0.004681871829699306,
+      "prediction": 0.004938046933647721
+     },
+     "old_clock": {
+      "loss": 0.022029360045575604,
+      "brier": 0.004493435506574205,
+      "prediction": 0.00409169598936327
+     },
+     "adaptive_constant": {
+      "loss": 0.024264789940234045,
+      "brier": 0.0045260171733194215,
+      "prediction": 0.00245092613916858
+     },
+     "fixed_constant": {
+      "loss": 0.030272977936131464,
+      "brier": 0.004620717558045029,
+      "prediction": 0.0025059013487494287
+     },
+     "adaptive_clock": {
+      "loss": 0.020214211574920104,
+      "brier": 0.0043566607656887555,
+      "prediction": 0.0032868576005199586
+     },
+     "fixed_clock": {
+      "loss": 0.024149970692317547,
+      "brier": 0.004557409494333011,
+      "prediction": 0.0034820522481411524
+     },
+     "adaptive_bass": {
+      "loss": 0.0197862169101055,
+      "brier": 0.004282763647848183,
+      "prediction": 0.0030123258058704166
+     },
+     "fixed_bass": {
+      "loss": 0.023569089704536996,
+      "brier": 0.0045970223399792514,
+      "prediction": 0.003754663671721192
+     },
+     "shuffle": {
+      "loss": 0.021643866886550563,
+      "brier": 0.004404674496339443,
+      "prediction": 0.003393916364690492
+     },
+     "int8": {
+      "loss": 0.019783747849117645,
+      "brier": 0.004282089181052942,
+      "prediction": 0.0030130221488920282
+     },
+     "permuted": {
+      "loss": 0.018516196370238772,
+      "brier": 0.00415274323577293,
+      "prediction": 0.0028337232528090907
+     }
+    },
+    "wins": {
+     "old_lower": 21,
+     "old_clock": 21,
+     "adaptive_constant": 8,
+     "fixed_constant": 22,
+     "adaptive_clock": 8,
+     "fixed_clock": 22,
+     "adaptive_bass": 0,
+     "fixed_bass": 23,
+     "shuffle": 15,
+     "int8": 12,
+     "permuted": 1
+    }
+   }
+  },
+  "test_count": 8,
+  "mean": {
+   "old_lower": {
+    "loss": 0.06968681964165967,
+    "brier": 0.013034703263889919,
+    "prediction": 0.003588069422999075
+   },
+   "old_clock": {
+    "loss": 0.06873261587987536,
+    "brier": 0.013118739536331383,
+    "prediction": 0.003173979587599901
+   },
+   "adaptive_constant": {
+    "loss": 0.060400691590102855,
+    "brier": 0.01250146963390952,
+    "prediction": 0.010901752798301828
+   },
+   "fixed_constant": {
+    "loss": 0.08238093448693945,
+    "brier": 0.013281196177112656,
+    "prediction": 0.0025059013487494348
+   },
+   "adaptive_clock": {
+    "loss": 0.0508264188771263,
+    "brier": 0.011696039287040983,
+    "prediction": 0.010198829423707258
+   },
+   "fixed_clock": {
+    "loss": 0.07037317385354243,
+    "brier": 0.013159743478102668,
+    "prediction": 0.0030079325911388007
+   },
+   "adaptive_bass": {
+    "loss": 0.056950930282151646,
+    "brier": 0.013092227175724584,
+    "prediction": 0.009231782598026386
+   },
+   "fixed_bass": {
+    "loss": 0.0706282738370089,
+    "brier": 0.013058205613720984,
+    "prediction": 0.0030913983277979294
+   },
+   "shuffle": {
+    "loss": 0.05730188565953027,
+    "brier": 0.012441093219025964,
+    "prediction": 0.010086334473197775
+   },
+   "int8": {
+    "loss": 0.05692503297191062,
+    "brier": 0.013084358807299782,
+    "prediction": 0.009233004556310624
+   },
+   "permuted": {
+    "loss": 0.05612725139629178,
+    "brier": 0.012695951375970719,
+    "prediction": 0.006736218416923517
+   }
+  },
+  "omit": {
+   "added": {
+    "old_lower": {
+     "loss": 0.07877366209576574,
+     "brier": 0.014774359456601879,
+     "prediction": 0.0036949691888144426
+    },
+    "old_clock": {
+     "loss": 0.07754441131146068,
+     "brier": 0.014858406142279642,
+     "prediction": 0.003232050378620076
+    },
+    "adaptive_constant": {
+     "loss": 0.0682354106518073,
+     "brier": 0.014153528963220507,
+     "prediction": 0.012097617637541636
+    },
+    "fixed_constant": {
+     "loss": 0.09299109462880484,
+     "brier": 0.015044632533783301,
+     "prediction": 0.002505901348749436
+    },
+    "adaptive_clock": {
+     "loss": 0.05749245605147114,
+     "brier": 0.013250131893843536,
+     "prediction": 0.01132205211113394
+    },
+    "fixed_clock": {
+     "loss": 0.07939030627558075,
+     "brier": 0.014905393004657043,
+     "prediction": 0.003048049984267254
+    },
+    "adaptive_bass": {
+     "loss": 0.06460601088028181,
+     "brier": 0.01486741326878568,
+     "prediction": 0.010240484520529917
+    },
+    "fixed_bass": {
+     "loss": 0.07986830588429664,
+     "brier": 0.014800926676092679,
+     "prediction": 0.003157978888710273
+    },
+    "shuffle": {
+     "loss": 0.06474871136087425,
+     "brier": 0.014085797051571817,
+     "prediction": 0.011178311644277366
+    },
+    "int8": {
+     "loss": 0.06457541580800143,
+     "brier": 0.014858204460945022,
+     "prediction": 0.010241548167741865
+    },
+    "permuted": {
+     "loss": 0.06350871421127109,
+     "brier": 0.014406485920189713,
+     "prediction": 0.00752955073307054
+    }
+   },
+   "bach_en_fr_suites": {
+    "old_lower": {
+     "loss": 0.07540585324084305,
+     "brier": 0.013978940384453175,
+     "prediction": 0.003594916877201527
+    },
+    "old_clock": {
+     "loss": 0.07314915521708223,
+     "brier": 0.013927127856691182,
+     "prediction": 0.0031892596182736
+    },
+    "adaptive_constant": {
+     "loss": 0.06314107929132134,
+     "brier": 0.013218680417047601,
+     "prediction": 0.011460317416242826
+    },
+    "fixed_constant": {
+     "loss": 0.08722927603115518,
+     "brier": 0.014087003218129049,
+     "prediction": 0.002505901348749426
+    },
+    "adaptive_clock": {
+     "loss": 0.05341874179203658,
+     "brier": 0.012404190845847318,
+     "prediction": 0.010700979864495652
+    },
+    "fixed_clock": {
+     "loss": 0.07473576560376406,
+     "brier": 0.0139644537601959,
+     "prediction": 0.003006233996373168
+    },
+    "adaptive_bass": {
+     "loss": 0.06125837668862542,
+     "brier": 0.014106917058780116,
+     "prediction": 0.00969988151195303
+    },
+    "fixed_bass": {
+     "loss": 0.07628210129572292,
+     "brier": 0.01396272677781039,
+     "prediction": 0.003078574200752753
+    },
+    "shuffle": {
+     "loss": 0.06031910145528224,
+     "brier": 0.013184470048981387,
+     "prediction": 0.010584254866119639
+    },
+    "int8": {
+     "loss": 0.06122759864534102,
+     "brier": 0.014098051685315452,
+     "prediction": 0.00970146632080088
+    },
+    "permuted": {
+     "loss": 0.06078344855227359,
+     "brier": 0.013709123056435624,
+     "prediction": 0.006867212913459179
+    }
+   },
+   "buxtehude": {
+    "old_lower": {
+     "loss": 0.06823415588153256,
+     "brier": 0.013004935197214327,
+     "prediction": 0.0036892418707270636
+    },
+    "old_clock": {
+     "loss": 0.06808286728961897,
+     "brier": 0.013106484298533385,
+     "prediction": 0.003162097511214793
+    },
+    "adaptive_constant": {
+     "loss": 0.05851711945273719,
+     "brier": 0.012390653193775142,
+     "prediction": 0.010226416510117204
+    },
+    "fixed_constant": {
+     "loss": 0.08236546239737097,
+     "brier": 0.013278624675373428,
+     "prediction": 0.002505901348749432
+    },
+    "adaptive_clock": {
+     "loss": 0.04869150740256837,
+     "brier": 0.011490561462975817,
+     "prediction": 0.009707653605465381
+    },
+    "fixed_clock": {
+     "loss": 0.07013187325747894,
+     "brier": 0.013155730008708599,
+     "prediction": 0.0029952699713641745
+    },
+    "adaptive_bass": {
+     "loss": 0.0551016229598977,
+     "brier": 0.013049107133261432,
+     "prediction": 0.008753066151679957
+    },
+    "fixed_bass": {
+     "loss": 0.06970003281667511,
+     "brier": 0.013034733057090965,
+     "prediction": 0.0031397571102073423
+    },
+    "shuffle": {
+     "loss": 0.055369760122145506,
+     "brier": 0.012319334251512267,
+     "prediction": 0.009542127103542125
+    },
+    "int8": {
+     "loss": 0.05507301352234979,
+     "brier": 0.013040970594504419,
+     "prediction": 0.008753651882135963
+    },
+    "permuted": {
+     "loss": 0.053583985942644186,
+     "brier": 0.012702566081222343,
+     "prediction": 0.006899189173248947
+    }
+   },
+   "couperin_clavecin": {
+    "old_lower": {
+     "loss": 0.032780676389143386,
+     "brier": 0.006023738921124919,
+     "prediction": 0.003255155666625212
+    },
+    "old_clock": {
+     "loss": 0.03363903394557494,
+     "brier": 0.006190010695394456,
+     "prediction": 0.003199866155938495
+    },
+    "adaptive_constant": {
+     "loss": 0.03437155426038386,
+     "brier": 0.006205380723837285,
+     "prediction": 0.006425549945520157
+    },
+    "fixed_constant": {
+     "loss": 0.0402278483306168,
+     "brier": 0.006275243045394829,
+     "prediction": 0.002505901348749438
+    },
+    "adaptive_clock": {
+     "loss": 0.030078213251059645,
+     "brier": 0.005946847400959117,
+     "prediction": 0.006356959827002966
+    },
+    "fixed_clock": {
+     "loss": 0.03429595409451585,
+     "brier": 0.0062114859089458805,
+     "prediction": 0.003054512379996565
+    },
+    "adaptive_bass": {
+     "loss": 0.02868265575399428,
+     "brier": 0.005793248684352514,
+     "prediction": 0.0058292488565738635
+    },
+    "fixed_bass": {
+     "loss": 0.03290218880515731,
+     "brier": 0.006071236664926148,
+     "prediction": 0.0028878900578353885
+    },
+    "shuffle": {
+     "loss": 0.03227881981446946,
+     "brier": 0.00612296187504002,
+     "prediction": 0.006351249843516373
+    },
+    "int8": {
+     "loss": 0.028670810598062264,
+     "brier": 0.005790933303195905,
+     "prediction": 0.00583034329545582
+    },
+    "permuted": {
+     "loss": 0.02765474091727853,
+     "brier": 0.005565232506445164,
+     "prediction": 0.004263417727227959
+    }
+   },
+   "cpe_bach_keyboard": {
+    "old_lower": {
+     "loss": 0.07690277477982092,
+     "brier": 0.014447333486923595,
+     "prediction": 0.0035969286168191575
+    },
+    "old_clock": {
+     "loss": 0.07567586776544699,
+     "brier": 0.014520015637687353,
+     "prediction": 0.0031266713646298607
+    },
+    "adaptive_constant": {
+     "loss": 0.06660090585426873,
+     "brier": 0.013826131480038794,
+     "prediction": 0.011939043341667196
+    },
+    "fixed_constant": {
+     "loss": 0.09093522372510224,
+     "brier": 0.01470294141435283,
+     "prediction": 0.002505901348749436
+    },
+    "adaptive_clock": {
+     "loss": 0.055809749890740355,
+     "brier": 0.012911033510608957,
+     "prediction": 0.01111099551544451
+    },
+    "fixed_clock": {
+     "loss": 0.07740335619686564,
+     "brier": 0.01456460557304216,
+     "prediction": 0.002955689900885581
+    },
+    "adaptive_bass": {
+     "loss": 0.06284962997043973,
+     "brier": 0.01454929080164982,
+     "prediction": 0.010056870235055368
+    },
+    "fixed_bass": {
+     "loss": 0.07779607332736525,
+     "brier": 0.014453985905747634,
+     "prediction": 0.0030714891267665033
+    },
+    "shuffle": {
+     "loss": 0.06321383772957913,
+     "brier": 0.013786598169777021,
+     "prediction": 0.010987791333754956
+    },
+    "int8": {
+     "loss": 0.0628222280174126,
+     "brier": 0.014540939965552169,
+     "prediction": 0.010058719915148517
+    },
+    "permuted": {
+     "loss": 0.0620039324314061,
+     "brier": 0.014093644169042576,
+     "prediction": 0.007274015202441253
+    }
+   },
+   "handel_keyboard": {
+    "old_lower": {
+     "loss": 0.07951644471540419,
+     "brier": 0.014895983337742943,
+     "prediction": 0.0039754294660544745
+    },
+    "old_clock": {
+     "loss": 0.07840433978103326,
+     "brier": 0.014992324460219034,
+     "prediction": 0.0034804453303757593
+    },
+    "adaptive_constant": {
+     "loss": 0.06891266595984148,
+     "brier": 0.014287251787029448,
+     "prediction": 0.012342521312244586
+    },
+    "fixed_constant": {
+     "loss": 0.09379120421725706,
+     "brier": 0.015177612839333086,
+     "prediction": 0.002505901348749438
+    },
+    "adaptive_clock": {
+     "loss": 0.0580031477959141,
+     "brier": 0.013366731920753433,
+     "prediction": 0.011571702245650472
+    },
+    "fixed_clock": {
+     "loss": 0.08028535627357072,
+     "brier": 0.015039265513470802,
+     "prediction": 0.0032967304965997022
+    },
+    "adaptive_bass": {
+     "loss": 0.06500663889002319,
+     "brier": 0.014962173160839563,
+     "prediction": 0.010470657607711941
+    },
+    "fixed_bass": {
+     "loss": 0.08059010906176398,
+     "brier": 0.014922768060186503,
+     "prediction": 0.0034055607962254586
+    },
+    "shuffle": {
+     "loss": 0.06538480000433616,
+     "brier": 0.014218250095381949,
+     "prediction": 0.011424241275120093
+    },
+    "int8": {
+     "loss": 0.06497687499518014,
+     "brier": 0.014953180698167904,
+     "prediction": 0.010471887181706089
+    },
+    "permuted": {
+     "loss": 0.06406529159189762,
+     "brier": 0.014509286532549431,
+     "prediction": 0.00761858425788009
+    }
+   },
+   "rameau": {
+    "old_lower": {
+     "loss": 0.06951022603070124,
+     "brier": 0.012924370429712784,
+     "prediction": 0.003502698204844313
+    },
+    "old_clock": {
+     "loss": 0.06796074215829619,
+     "brier": 0.01300462137354931,
+     "prediction": 0.0029585690972557754
+    },
+    "adaptive_constant": {
+     "loss": 0.05786383399609313,
+     "brier": 0.012289310520904989,
+     "prediction": 0.010613542473474442
+    },
+    "fixed_constant": {
+     "loss": 0.0816824382852965,
+     "brier": 0.013165104282126703,
+     "prediction": 0.0025059013487494365
+    },
+    "adaptive_clock": {
+     "loss": 0.047917943484350155,
+     "brier": 0.011454295328391246,
+     "prediction": 0.009634038250588272
+    },
+    "fixed_clock": {
+     "loss": 0.06976629053570318,
+     "brier": 0.013048365722874053,
+     "prediction": 0.0027667727880569246
+    },
+    "adaptive_bass": {
+     "loss": 0.05584233206436421,
+     "brier": 0.013058945332706335,
+     "prediction": 0.008683775475229779
+    },
+    "fixed_bass": {
+     "loss": 0.070536365077728,
+     "brier": 0.012952321686515176,
+     "prediction": 0.0029932903060768254
+    },
+    "shuffle": {
+     "loss": 0.0547041664481709,
+     "brier": 0.012222181223390652,
+     "prediction": 0.009580305516267124
+    },
+    "int8": {
+     "loss": 0.05582339134234239,
+     "brier": 0.013050763853953767,
+     "prediction": 0.008684846215839719
+    },
+    "permuted": {
+     "loss": 0.055917638266406604,
+     "brier": 0.012664863060167638,
+     "prediction": 0.006144059601977447
+    }
+   },
+   "scarlatti_late": {
+    "old_lower": {
+     "loss": 0.07637076400006625,
+     "brier": 0.01422796489734572,
+     "prediction": 0.0033952154929064115
+    },
+    "old_clock": {
+     "loss": 0.07540450957048961,
+     "brier": 0.014350925826296695,
+     "prediction": 0.003042877244490848
+    },
+    "adaptive_constant": {
+     "loss": 0.06556296325436982,
+     "brier": 0.013640819985422391,
+     "prediction": 0.012109013749606577
+    },
+    "fixed_constant": {
+     "loss": 0.08982492827991202,
+     "brier": 0.014518407408408032,
+     "prediction": 0.0025059013487494356
+    },
+    "adaptive_clock": {
+     "loss": 0.05519959134887004,
+     "brier": 0.012744521932948444,
+     "prediction": 0.011186253969876872
+    },
+    "fixed_clock": {
+     "loss": 0.07697648859086027,
+     "brier": 0.014388648332926903,
+     "prediction": 0.002940201211567036
+    },
+    "adaptive_bass": {
+     "loss": 0.06226017504958681,
+     "brier": 0.014350721965421212,
+     "prediction": 0.010120276425477238
+    },
+    "fixed_bass": {
+     "loss": 0.07735101442736203,
+     "brier": 0.014266946081398375,
+     "prediction": 0.002996646135808892
+    },
+    "shuffle": {
+     "loss": 0.06239588834138451,
+     "brier": 0.013589153036552611,
+     "prediction": 0.011042394202984529
+    },
+    "int8": {
+     "loss": 0.06223093084659533,
+     "brier": 0.014341825896763616,
+     "prediction": 0.010121573471656138
+    },
+    "permuted": {
+     "loss": 0.0615002592571565,
+     "brier": 0.01391640968171326,
+     "prediction": 0.007293717726082721
+    }
+   }
+  },
+  "vs": {
+   "fixed_bass": {
+    "sources": 8,
+    "avg": 0.013677343554857271,
+    "worst_omission": 0.00421953305116303
+   },
+   "adaptive_constant": {
+    "sources": 7,
+    "avg": 0.003449761307951212,
+    "worst_omission": 0.0018827026026959294
+   },
+   "adaptive_clock": {
+    "sources": 6,
+    "avg": -0.0061245114050253405,
+    "worst_omission": -0.007924388580014041
+   },
+   "old_lower": {
+    "sources": 8,
+    "avg": 0.012735889359508023,
+    "worst_omission": 0.004098020635149106
+   },
+   "old_clock": {
+    "sources": 8,
+    "avg": 0.011781685597723725,
+    "worst_omission": 0.004956378191580656
+   },
+   "shuffle": {
+    "sources": 7,
+    "avg": 0.00035095537737863227,
+    "worst_omission": -0.0011381656161932928
+   },
+   "permuted": {
+    "sources": 3,
+    "avg": -0.0008236788858598609,
+    "worst_omission": -0.0015176370172535147
+   }
+  },
+  "passed": false
+ },
+ "neighbors": {
+  "sources": {
+   "added": {
+    "fold": "test",
+    "groups": 20,
+    "hosts": 691,
+    "marks": 2,
+    "mordents": 0,
+    "actual": 0.002173913043478261,
+    "scores": {
+     "old_lower": {
+      "loss": 0.006247770379176217,
+      "brier": 0.001111921470375806,
+      "prediction": 0.004404075413746657
+     },
+     "old_clock": {
+      "loss": 0.012524356950388527,
+      "brier": 0.0020878371478961024,
+      "prediction": 0.004885958895406183
+     },
+     "adaptive_constant": {
+      "loss": 0.009665155398969508,
+      "brier": 0.0020881858888312952,
+      "prediction": 0.0022959913004197523
+     },
+     "fixed_constant": {
+      "loss": 0.015523389294129556,
+      "brier": 0.00216929736179249,
+      "prediction": 0.0025059013487494287
+     },
+     "adaptive_clock": {
+      "loss": 0.007790746501629538,
+      "brier": 0.0015601646927537378,
+      "prediction": 0.005169114196178952
+     },
+     "fixed_clock": {
+      "loss": 0.013503001520731051,
+      "brier": 0.002130694150883857,
+      "prediction": 0.0046742634152567835
+     },
+     "adaptive_bass": {
+      "loss": 0.0031904359270740444,
+      "brier": 0.0003229375781691624,
+      "prediction": 0.004440481012126768
+     },
+     "fixed_bass": {
+      "loss": 0.0067206447504466246,
+      "brier": 0.0013476610727572729,
+      "prediction": 0.004021407235718491
+     },
+     "shuffle": {
+      "loss": 0.009128800483579235,
+      "brier": 0.002118688927487523,
+      "prediction": 0.0029596021345935225
+     },
+     "int8": {
+      "loss": 0.0031907131810199932,
+      "brier": 0.000321669393920028,
+      "prediction": 0.004444606331805415
+     },
+     "permuted": {
+      "loss": 0.002855498426893319,
+      "brier": 0.0004682987449069265,
+      "prediction": 0.002818980602304265
+     }
+    },
+    "wins": {
+     "old_lower": 20,
+     "old_clock": 20,
+     "adaptive_constant": 9,
+     "fixed_constant": 19,
+     "adaptive_clock": 15,
+     "fixed_clock": 20,
+     "adaptive_bass": 0,
+     "fixed_bass": 20,
+     "shuffle": 11,
+     "int8": 13,
+     "permuted": 0
+    }
+   },
+   "bach_en_fr_suites": {
+    "fold": "test",
+    "groups": 12,
+    "hosts": 4590,
+    "marks": 24,
+    "mordents": 10,
+    "actual": 0.006324350287118395,
+    "scores": {
+     "old_lower": {
+      "loss": 0.027454909746916816,
+      "brier": 0.005546109939375519,
+      "prediction": 0.0027206659937327148
+     },
+     "old_clock": {
+      "loss": 0.03284070967964194,
+      "brier": 0.00618164170734568,
+      "prediction": 0.0044620652566095325
+     },
+     "adaptive_constant": {
+      "loss": 0.030346422820166044,
+      "brier": 0.00597757075821623,
+      "prediction": 0.006166289714841397
+     },
+     "fixed_constant": {
+      "loss": 0.04037038752907897,
+      "brier": 0.006298933432859144,
+      "prediction": 0.002505901348749419
+     },
+     "adaptive_clock": {
+      "loss": 0.02822559070454256,
+      "brier": 0.005862673586482062,
+      "prediction": 0.008686718099651788
+     },
+     "fixed_clock": {
+      "loss": 0.035647585187034765,
+      "brier": 0.00625188388290064,
+      "prediction": 0.00448720561216267
+     },
+     "adaptive_bass": {
+      "loss": 0.02362722654784929,
+      "brier": 0.004962529555894814,
+      "prediction": 0.005486317393091807
+     },
+     "fixed_bass": {
+      "loss": 0.029547795746671855,
+      "brier": 0.005911109240221017,
+      "prediction": 0.0025290484843362004
+     },
+     "shuffle": {
+      "loss": 0.028111605960110923,
+      "brier": 0.0058131515781108395,
+      "prediction": 0.0055649369802701215
+     },
+     "int8": {
+      "loss": 0.023637741930772796,
+      "brier": 0.004962543313029945,
+      "prediction": 0.005487169336258122
+     },
+     "permuted": {
+      "loss": 0.02199949659800772,
+      "brier": 0.004877923385123277,
+      "prediction": 0.005272469320098712
+     }
+    },
+    "wins": {
+     "old_lower": 9,
+     "old_clock": 10,
+     "adaptive_constant": 10,
+     "fixed_constant": 11,
+     "adaptive_clock": 12,
+     "fixed_clock": 11,
+     "adaptive_bass": 0,
+     "fixed_bass": 9,
+     "shuffle": 9,
+     "int8": 8,
+     "permuted": 6
+    }
+   },
+   "buxtehude": {
+    "fold": "test",
+    "groups": 2,
+    "hosts": 277,
+    "marks": 3,
+    "mordents": 1,
+    "actual": 0.015183480373353792,
+    "scores": {
+     "old_lower": {
+      "loss": 0.10798928113393932,
+      "brier": 0.015142309612164789,
+      "prediction": 0.0029898305424202907
+     },
+     "old_clock": {
+      "loss": 0.09092374319414684,
+      "brier": 0.015098296348159354,
+      "prediction": 0.0048106530752170616
+     },
+     "adaptive_constant": {
+      "loss": 0.07088535087158171,
+      "brier": 0.014828455785838765,
+      "prediction": 0.015115021061771044
+     },
+     "fixed_constant": {
+      "loss": 0.09340643570766068,
+      "brier": 0.015113663307030824,
+      "prediction": 0.0025059013487494317
+     },
+     "adaptive_clock": {
+      "loss": 0.07295078005195998,
+      "brier": 0.015006688702607029,
+      "prediction": 0.017205067811577286
+     },
+     "fixed_clock": {
+      "loss": 0.08802617622352654,
+      "brier": 0.015038746938916428,
+      "prediction": 0.004483178646196588
+     },
+     "adaptive_bass": {
+      "loss": 0.08489181204448518,
+      "brier": 0.01522551348290613,
+      "prediction": 0.012516434403292136
+     },
+     "fixed_bass": {
+      "loss": 0.10239211421186854,
+      "brier": 0.015115787136903383,
+      "prediction": 0.00286809138147695
+     },
+     "shuffle": {
+      "loss": 0.07218869796216444,
+      "brier": 0.014913596293073707,
+      "prediction": 0.01332747628571462
+     },
+     "int8": {
+      "loss": 0.08485609755189769,
+      "brier": 0.015209779787500278,
+      "prediction": 0.012516907130773922
+     },
+     "permuted": {
+      "loss": 0.10721726833457,
+      "brier": 0.01458673981342637,
+      "prediction": 0.006985756049524578
+     }
+    },
+    "wins": {
+     "old_lower": 2,
+     "old_clock": 1,
+     "adaptive_constant": 1,
+     "fixed_constant": 1,
+     "adaptive_clock": 1,
+     "fixed_clock": 1,
+     "adaptive_bass": 0,
+     "fixed_bass": 2,
+     "shuffle": 1,
+     "int8": 0,
+     "permuted": 1
+    }
+   },
+   "couperin_clavecin": {
+    "fold": "test",
+    "groups": 1,
+    "hosts": 53,
+    "marks": 3,
+    "mordents": 0,
+    "actual": 0.05660377358490566,
+    "scores": {
+     "old_lower": {
+      "loss": 0.3714281041447367,
+      "brier": 0.05643732557862348,
+      "prediction": 0.0036182245524128084
+     },
+     "old_clock": {
+      "loss": 0.2856160621516192,
+      "brier": 0.055835742917416706,
+      "prediction": 0.004606866356616043
+     },
+     "adaptive_constant": {
+      "loss": 0.17582328682922693,
+      "brier": 0.047867764823504175,
+      "prediction": 0.03964290603755804
+     },
+     "fixed_constant": {
+      "loss": 0.3413730695594433,
+      "brier": 0.05632636618133389,
+      "prediction": 0.002505901348749426
+     },
+     "adaptive_clock": {
+      "loss": 0.1727648615769778,
+      "brier": 0.04871831094742911,
+      "prediction": 0.062164659371038496
+     },
+     "fixed_clock": {
+      "loss": 0.28900682344379774,
+      "brier": 0.05584884553375803,
+      "prediction": 0.0042614465538635795
+     },
+     "adaptive_bass": {
+      "loss": 0.2496669321607886,
+      "brier": 0.056216360242652606,
+      "prediction": 0.023031736864607653
+     },
+     "fixed_bass": {
+      "loss": 0.36835700252734693,
+      "brier": 0.05643111468164397,
+      "prediction": 0.0032878172794687994
+     },
+     "shuffle": {
+      "loss": 0.20231046092357077,
+      "brier": 0.05123559653187843,
+      "prediction": 0.028466229706842424
+     },
+     "int8": {
+      "loss": 0.24939699370346352,
+      "brier": 0.05618547289822809,
+      "prediction": 0.023055803702692543
+     },
+     "permuted": {
+      "loss": 0.3021909029371108,
+      "brier": 0.05577009675513903,
+      "prediction": 0.021618352520061414
+     }
+    },
+    "wins": {
+     "old_lower": 1,
+     "old_clock": 1,
+     "adaptive_constant": 0,
+     "fixed_constant": 1,
+     "adaptive_clock": 0,
+     "fixed_clock": 1,
+     "adaptive_bass": 0,
+     "fixed_bass": 1,
+     "shuffle": 0,
+     "int8": 0,
+     "permuted": 1
+    }
+   },
+   "cpe_bach_keyboard": {
+    "fold": "test",
+    "groups": 29,
+    "hosts": 1430,
+    "marks": 9,
+    "mordents": 8,
+    "actual": 0.003600153294088984,
+    "scores": {
+     "old_lower": {
+      "loss": 0.027126455294638904,
+      "brier": 0.003647298588528506,
+      "prediction": 0.002628037251749772
+     },
+     "old_clock": {
+      "loss": 0.024144778298981064,
+      "brier": 0.003597249811270612,
+      "prediction": 0.005142128577082989
+     },
+     "adaptive_constant": {
+      "loss": 0.020940701840482582,
+      "brier": 0.0036333879231920095,
+      "prediction": 0.003872543950393896
+     },
+     "fixed_constant": {
+      "loss": 0.024061715959311912,
+      "brier": 0.0035883895776679183,
+      "prediction": 0.002505901348749427
+     },
+     "adaptive_clock": {
+      "loss": 0.0215024798345374,
+      "brier": 0.0037636066065462105,
+      "prediction": 0.005281201831275707
+     },
+     "fixed_clock": {
+      "loss": 0.025301828222560413,
+      "brier": 0.003606679965056402,
+      "prediction": 0.0049872876841386225
+     },
+     "adaptive_bass": {
+      "loss": 0.022959268531537482,
+      "brier": 0.003609791119915796,
+      "prediction": 0.0020646218518474784
+     },
+     "fixed_bass": {
+      "loss": 0.027695392721239057,
+      "brier": 0.0036352783954049822,
+      "prediction": 0.0026094033901067656
+     },
+     "shuffle": {
+      "loss": 0.020903016555313368,
+      "brier": 0.003630921322990165,
+      "prediction": 0.0029030539131784526
+     },
+     "int8": {
+      "loss": 0.022956285158414205,
+      "brier": 0.0036098154638475586,
+      "prediction": 0.002066570660667137
+     },
+     "permuted": {
+      "loss": 0.021394284197583543,
+      "brier": 0.0035862805042334244,
+      "prediction": 0.0018234240320363125
+     }
+    },
+    "wins": {
+     "old_lower": 26,
+     "old_clock": 26,
+     "adaptive_constant": 21,
+     "fixed_constant": 24,
+     "adaptive_clock": 26,
+     "fixed_clock": 26,
+     "adaptive_bass": 0,
+     "fixed_bass": 26,
+     "shuffle": 19,
+     "int8": 23,
+     "permuted": 2
+    }
+   },
+   "handel_keyboard": {
+    "fold": "test",
+    "groups": 1,
+    "hosts": 26,
+    "marks": 0,
+    "mordents": 0,
+    "actual": 0.0,
+    "scores": {
+     "old_lower": {
+      "loss": 0.0033113960741652407,
+      "brier": 2.8975344497319746e-05,
+      "prediction": 0.003296785748072564
+     },
+     "old_clock": {
+      "loss": 0.003334246746496969,
+      "brier": 1.5862860994309497e-05,
+      "prediction": 0.003326284886346492
+     },
+     "adaptive_constant": {
+      "loss": 0.0013500975501200248,
+      "brier": 2.19266535729799e-06,
+      "prediction": 0.0013489999031417639
+     },
+     "fixed_constant": {
+      "loss": 0.0025090463747161206,
+      "brier": 6.279541569664206e-06,
+      "prediction": 0.002505901348749429
+     },
+     "adaptive_clock": {
+      "loss": 0.0019342582264973338,
+      "brier": 5.613897369515466e-06,
+      "prediction": 0.001931444443156374
+     },
+     "fixed_clock": {
+      "loss": 0.003084848355616665,
+      "brier": 1.3069672391417585e-05,
+      "prediction": 0.0030782913039238136
+     },
+     "adaptive_bass": {
+      "loss": 0.0024366577723683625,
+      "brier": 2.2847988526067528e-05,
+      "prediction": 0.0024251177389033787
+     },
+     "fixed_bass": {
+      "loss": 0.003981551002183837,
+      "brier": 5.2812243879809124e-05,
+      "prediction": 0.003954780672244414
+     },
+     "shuffle": {
+      "loss": 0.0012346958524887665,
+      "brier": 1.909838179571343e-06,
+      "prediction": 0.0012337397226592699
+     },
+     "int8": {
+      "loss": 0.0024427718642032223,
+      "brier": 2.2924090196243367e-05,
+      "prediction": 0.002431193293197842
+     },
+     "permuted": {
+      "loss": 0.0024366577723683625,
+      "brier": 2.2847988526067528e-05,
+      "prediction": 0.0024251177389033787
+     }
+    },
+    "wins": {
+     "old_lower": 1,
+     "old_clock": 1,
+     "adaptive_constant": 0,
+     "fixed_constant": 1,
+     "adaptive_clock": 0,
+     "fixed_clock": 1,
+     "adaptive_bass": 0,
+     "fixed_bass": 1,
+     "shuffle": 0,
+     "int8": 1,
+     "permuted": 0
+    }
+   },
+   "rameau": {
+    "fold": "test",
+    "groups": 2,
+    "hosts": 567,
+    "marks": 11,
+    "mordents": 0,
+    "actual": 0.01860271273774343,
+    "scores": {
+     "old_lower": {
+      "loss": 0.08134390865956784,
+      "brier": 0.017487511926596935,
+      "prediction": 0.0030115622590629887
+     },
+     "old_clock": {
+      "loss": 0.08767193973710491,
+      "brier": 0.01805442310677472,
+      "prediction": 0.004660088687766793
+     },
+     "adaptive_constant": {
+      "loss": 0.10298976552445623,
+      "brier": 0.018241957026353613,
+      "prediction": 0.015000988022544147
+     },
+     "fixed_constant": {
+      "loss": 0.11387600446286976,
+      "brier": 0.01851575915343325,
+      "prediction": 0.0025059013487494257
+     },
+     "adaptive_clock": {
+      "loss": 0.08568152534887313,
+      "brier": 0.016300285470675954,
+      "prediction": 0.01678497586890952
+     },
+     "fixed_clock": {
+      "loss": 0.090077698093227,
+      "brier": 0.018153155740318172,
+      "prediction": 0.004705300428587978
+     },
+     "adaptive_bass": {
+      "loss": 0.07305625688828764,
+      "brier": 0.014739881072146958,
+      "prediction": 0.012730834880199316
+     },
+     "fixed_bass": {
+      "loss": 0.083033805061946,
+      "brier": 0.01764880039556574,
+      "prediction": 0.0028106642602107683
+     },
+     "shuffle": {
+      "loss": 0.09604053094563102,
+      "brier": 0.01808240027227235,
+      "prediction": 0.013620757502007787
+     },
+     "int8": {
+      "loss": 0.07302117983298448,
+      "brier": 0.014743026690582587,
+      "prediction": 0.012734298800879403
+     },
+     "permuted": {
+      "loss": 0.062098112840164824,
+      "brier": 0.014190472224610118,
+      "prediction": 0.010333115926402769
+     }
+    },
+    "wins": {
+     "old_lower": 1,
+     "old_clock": 1,
+     "adaptive_constant": 2,
+     "fixed_constant": 2,
+     "adaptive_clock": 2,
+     "fixed_clock": 2,
+     "adaptive_bass": 0,
+     "fixed_bass": 1,
+     "shuffle": 2,
+     "int8": 0,
+     "permuted": 0
+    }
+   },
+   "scarlatti_dev": {
+    "fold": "dev",
+    "groups": 20,
+    "hosts": 974,
+    "marks": 23,
+    "mordents": 0,
+    "actual": 0.008455882352941178,
+    "scores": {
+     "old_lower": {
+      "loss": 0.033956445833140024,
+      "brier": 0.008094033294074652,
+      "prediction": 0.0023591823985259957
+     },
+     "old_clock": {
+      "loss": 0.044652988297954416,
+      "brier": 0.008354740869639669,
+      "prediction": 0.0050239902048156105
+     },
+     "adaptive_constant": {
+      "loss": 0.03028152533353774,
+      "brier": 0.007622481681996,
+      "prediction": 0.00501363640482976
+     },
+     "fixed_constant": {
+      "loss": 0.05313101258331691,
+      "brier": 0.008419782680524634,
+      "prediction": 0.002505901348749427
+     },
+     "adaptive_clock": {
+      "loss": 0.028283666796340933,
+      "brier": 0.007244681797485553,
+      "prediction": 0.007244316961307928
+     },
+     "fixed_clock": {
+      "loss": 0.0431368406985924,
+      "brier": 0.008316467926126716,
+      "prediction": 0.004419022726100675
+     },
+     "adaptive_bass": {
+      "loss": 0.018353414453788,
+      "brier": 0.005512393894300098,
+      "prediction": 0.004984749028905664
+     },
+     "fixed_bass": {
+      "loss": 0.03510007844102722,
+      "brier": 0.008137698332827254,
+      "prediction": 0.002219518251188592
+     },
+     "shuffle": {
+      "loss": 0.021864685603958902,
+      "brier": 0.0061871986691481385,
+      "prediction": 0.005522244534922776
+     },
+     "int8": {
+      "loss": 0.01832721741163462,
+      "brier": 0.005501727565627822,
+      "prediction": 0.005009554014104642
+     },
+     "permuted": {
+      "loss": 0.013675885773037424,
+      "brier": 0.004601526370360416,
+      "prediction": 0.004946461061284227
+     }
+    },
+    "wins": {
+     "old_lower": 17,
+     "old_clock": 18,
+     "adaptive_constant": 11,
+     "fixed_constant": 17,
+     "adaptive_clock": 17,
+     "fixed_clock": 18,
+     "adaptive_bass": 0,
+     "fixed_bass": 17,
+     "shuffle": 13,
+     "int8": 12,
+     "permuted": 0
+    }
+   },
+   "scarlatti_late": {
+    "fold": "test",
+    "groups": 21,
+    "hosts": 740,
+    "marks": 0,
+    "mordents": 0,
+    "actual": 0.0,
+    "scores": {
+     "old_lower": {
+      "loss": 0.0028709587621293777,
+      "brier": 7.97851642251812e-05,
+      "prediction": 0.002829379993539557
+     },
+     "old_clock": {
+      "loss": 0.004604349675188456,
+      "brier": 3.760503343612784e-05,
+      "prediction": 0.004585352296572975
+     },
+     "adaptive_constant": {
+      "loss": 0.00215162361523984,
+      "brier": 4.467821136846301e-05,
+      "prediction": 0.002128829216303054
+     },
+     "fixed_constant": {
+      "loss": 0.002509046374716122,
+      "brier": 6.279541569664205e-06,
+      "prediction": 0.002505901348749427
+     },
+     "adaptive_clock": {
+      "loss": 0.0027345256304921388,
+      "brier": 6.004310013204507e-05,
+      "prediction": 0.0027038099854050776
+     },
+     "fixed_clock": {
+      "loss": 0.004111455764147612,
+      "brier": 2.5534635996180535e-05,
+      "prediction": 0.00409860207220873
+     },
+     "adaptive_bass": {
+      "loss": 0.0020166857154090088,
+      "brier": 3.744416631281196e-05,
+      "prediction": 0.0019976363915521307
+     },
+     "fixed_bass": {
+      "loss": 0.002264799473782281,
+      "brier": 2.5583268301792667e-05,
+      "prediction": 0.0022517835803797905
+     },
+     "shuffle": {
+      "loss": 0.0026160805255511176,
+      "brier": 6.0872655195938705e-05,
+      "prediction": 0.0025849553732311963
+     },
+     "int8": {
+      "loss": 0.0020192663444795872,
+      "brier": 3.753115544635509e-05,
+      "prediction": 0.002000172199902984
+     },
+     "permuted": {
+      "loss": 0.0021001360404769125,
+      "brier": 3.7881354496821944e-05,
+      "prediction": 0.002080867220225504
+     }
+    },
+    "wins": {
+     "old_lower": 20,
+     "old_clock": 20,
+     "adaptive_constant": 12,
+     "fixed_constant": 20,
+     "adaptive_clock": 18,
+     "fixed_clock": 20,
+     "adaptive_bass": 0,
+     "fixed_bass": 20,
+     "shuffle": 14,
+     "int8": 15,
+     "permuted": 1
+    }
+   }
+  },
+  "test_count": 8,
+  "mean": {
+   "old_lower": {
+    "loss": 0.0784715980244088,
+    "brier": 0.012435154703048444,
+    "prediction": 0.003187320219342169
+   },
+   "old_clock": {
+    "loss": 0.06770752330419598,
+    "brier": 0.012613582366661701,
+    "prediction": 0.004559924753952258
+   },
+   "adaptive_constant": {
+    "loss": 0.05176905055628035,
+    "brier": 0.011585524135332731,
+    "prediction": 0.010696446150871636
+   },
+   "fixed_constant": {
+    "loss": 0.07920363690774081,
+    "brier": 0.012753121012157104,
+    "prediction": 0.002505901348749427
+   },
+   "adaptive_clock": {
+    "loss": 0.049198095984438736,
+    "brier": 0.011409673375499457,
+    "prediction": 0.01499087395089915
+   },
+   "fixed_clock": {
+    "loss": 0.06859492710133024,
+    "brier": 0.01263357631502764,
+    "prediction": 0.004346946964542346
+   },
+   "adaptive_bass": {
+    "loss": 0.05773065944847495,
+    "brier": 0.011892163150815543,
+    "prediction": 0.008086647566952584
+   },
+   "fixed_bass": {
+    "loss": 0.07799913818693567,
+    "brier": 0.012521018304334745,
+    "prediction": 0.0030416245354927722
+   },
+   "shuffle": {
+    "loss": 0.0540667361510512,
+    "brier": 0.011982142177398566,
+    "prediction": 0.008832593952312173
+   },
+   "int8": {
+    "loss": 0.05769013119590444,
+    "brier": 0.011886595349093886,
+    "prediction": 0.00809209018202217
+   },
+   "permuted": {
+    "loss": 0.06528654464339693,
+    "brier": 0.011692567596307756,
+    "prediction": 0.006669760426194617
+   }
+  },
+  "omit": {
+   "added": {
+    "old_lower": {
+     "loss": 0.08878928768801345,
+     "brier": 0.014052759450573106,
+     "prediction": 0.0030134980487129567
+    },
+    "old_clock": {
+     "loss": 0.07559083278331134,
+     "brier": 0.014117260255056788,
+     "prediction": 0.004513348448030269
+    },
+    "adaptive_constant": {
+     "loss": 0.057783892721610476,
+     "brier": 0.012942286741975792,
+     "prediction": 0.011896511129507622
+    },
+    "fixed_constant": {
+     "loss": 0.08830081513825669,
+     "brier": 0.01426509581935205,
+     "prediction": 0.0025059013487494265
+    },
+    "adaptive_clock": {
+     "loss": 0.05511343162484005,
+     "brier": 0.012816746044463131,
+     "prediction": 0.01639398248728775
+    },
+    "fixed_clock": {
+     "loss": 0.07646520218427297,
+     "brier": 0.014133988052762465,
+     "prediction": 0.00430018747158314
+    },
+    "adaptive_bass": {
+     "loss": 0.06552211995153222,
+     "brier": 0.013544909661193599,
+     "prediction": 0.008607528503356271
+    },
+    "fixed_bass": {
+     "loss": 0.0881817801064341,
+     "brier": 0.014117212194560098,
+     "prediction": 0.0029016555783176697
+    },
+    "shuffle": {
+     "loss": 0.06048644124640434,
+     "brier": 0.01339120692738586,
+     "prediction": 0.00967159278341484
+    },
+    "int8": {
+     "loss": 0.06547576234088792,
+     "brier": 0.013538727628404437,
+     "prediction": 0.008613159303481707
+    },
+    "permuted": {
+     "loss": 0.07420526553146888,
+     "brier": 0.013296034575079304,
+     "prediction": 0.007219871829607525
+    }
+   },
+   "bach_en_fr_suites": {
+    "old_lower": {
+     "loss": 0.0857596963497648,
+     "brier": 0.013419303955001719,
+     "prediction": 0.003253985108714948
+    },
+    "old_clock": {
+     "loss": 0.07268849667913227,
+     "brier": 0.013532431032278277,
+     "prediction": 0.004573904682144077
+    },
+    "adaptive_constant": {
+     "loss": 0.05482942594715383,
+     "brier": 0.01238666033206366,
+     "prediction": 0.011343611356018813
+    },
+    "fixed_constant": {
+     "loss": 0.08475124396183534,
+     "brier": 0.01367514780919967,
+     "prediction": 0.002505901348749428
+    },
+    "adaptive_clock": {
+     "loss": 0.05219416816728105,
+     "brier": 0.012202101916787656,
+     "prediction": 0.01589146764393449
+    },
+    "fixed_clock": {
+     "loss": 0.07330169023194387,
+     "brier": 0.013545246662474354,
+     "prediction": 0.0043269100148823
+    },
+    "adaptive_bass": {
+     "loss": 0.06260257843427862,
+     "brier": 0.012882110807232793,
+     "prediction": 0.00845812330607555
+    },
+    "fixed_bass": {
+     "loss": 0.08492075853554477,
+     "brier": 0.013465291027779562,
+     "prediction": 0.0031148496856579972
+    },
+    "shuffle": {
+     "loss": 0.057774611892614104,
+     "brier": 0.012863426548725385,
+     "prediction": 0.009299402091175326
+    },
+    "int8": {
+     "loss": 0.06255475823378039,
+     "brier": 0.012875745639960164,
+     "prediction": 0.008464221731417034
+    },
+    "permuted": {
+     "loss": 0.0714704086498811,
+     "brier": 0.01266608819790554,
+     "prediction": 0.006869373441351175
+    }
+   },
+   "buxtehude": {
+    "old_lower": {
+     "loss": 0.07425478615161873,
+     "brier": 0.012048418287460394,
+     "prediction": 0.0032155330303310086
+    },
+    "old_clock": {
+     "loss": 0.06439092046277443,
+     "brier": 0.012258623226447751,
+     "prediction": 0.004524106422343001
+    },
+    "adaptive_constant": {
+     "loss": 0.04903815051123731,
+     "brier": 0.011122248185260438,
+     "prediction": 0.010065221163600294
+    },
+    "fixed_constant": {
+     "loss": 0.07717466565060939,
+     "brier": 0.012415900684318002,
+     "prediction": 0.002505901348749426
+    },
+    "adaptive_clock": {
+     "loss": 0.04580485540336427,
+     "brier": 0.01089581404305552,
+     "prediction": 0.014674560542230847
+    },
+    "fixed_clock": {
+     "loss": 0.0658190343695879,
+     "brier": 0.012289980511614954,
+     "prediction": 0.004327485295734597
+    },
+    "adaptive_bass": {
+     "loss": 0.053850494791902064,
+     "brier": 0.011415970246231174,
+     "prediction": 0.007453820876046932
+    },
+    "fixed_bass": {
+     "loss": 0.07451442732623094,
+     "brier": 0.012150337042539225,
+     "prediction": 0.003066414986066461
+    },
+    "shuffle": {
+     "loss": 0.05147788446374931,
+     "brier": 0.011563363018016403,
+     "prediction": 0.008190467904683254
+    },
+    "int8": {
+     "loss": 0.05380927885933397,
+     "brier": 0.01141185471503583,
+     "prediction": 0.007459973475057635
+    },
+    "permuted": {
+     "loss": 0.059296441258943636,
+     "brier": 0.011279114422433668,
+     "prediction": 0.006624618194290338
+    }
+   },
+   "couperin_clavecin": {
+    "old_lower": {
+     "loss": 0.03662066857864769,
+     "brier": 0.006149130292252008,
+     "prediction": 0.0031257624574749345
+    },
+    "old_clock": {
+     "loss": 0.036577732040278386,
+     "brier": 0.006438988002268129,
+     "prediction": 0.004553218810714576
+    },
+    "adaptive_constant": {
+     "loss": 0.034047016803002275,
+     "brier": 0.006402346894165383,
+     "prediction": 0.006561237595630723
+    },
+    "fixed_constant": {
+     "loss": 0.041750860814640446,
+     "brier": 0.006528371702274708,
+     "prediction": 0.002505901348749427
+    },
+    "adaptive_clock": {
+     "loss": 0.0315457008997903,
+     "brier": 0.006079868008080936,
+     "prediction": 0.0082517617480221
+    },
+    "fixed_clock": {
+     "loss": 0.03710751333812058,
+     "brier": 0.006459966426637586,
+     "prediction": 0.0043591613089250265
+    },
+    "adaptive_bass": {
+     "loss": 0.03031119191814443,
+     "brier": 0.005560134994838819,
+     "prediction": 0.005951634810144715
+    },
+    "fixed_bass": {
+     "loss": 0.0365194432811626,
+     "brier": 0.00624814739329057,
+     "prediction": 0.003006454143496197
+    },
+    "shuffle": {
+     "loss": 0.03288906118354841,
+     "brier": 0.006374505841044299,
+     "prediction": 0.006027788844522139
+    },
+    "int8": {
+     "loss": 0.030303436551967423,
+     "brier": 0.0055581842706461425,
+     "prediction": 0.005954416821926403
+    },
+    "permuted": {
+     "loss": 0.0314430648871521,
+     "brier": 0.0053957777164747155,
+     "prediction": 0.0045342472699279315
+    }
+   },
+   "cpe_bach_keyboard": {
+    "old_lower": {
+     "loss": 0.08580661841437594,
+     "brier": 0.013690562719408435,
+     "prediction": 0.0032672177861410826
+    },
+    "old_clock": {
+     "loss": 0.07393077259065525,
+     "brier": 0.013901629874574715,
+     "prediction": 0.004476752779219296
+    },
+    "adaptive_constant": {
+     "loss": 0.056173100372822894,
+     "brier": 0.012721543594209976,
+     "prediction": 0.011671289322368454
+    },
+    "fixed_constant": {
+     "loss": 0.08708105418608779,
+     "brier": 0.014062368359941273,
+     "prediction": 0.002505901348749427
+    },
+    "adaptive_clock": {
+     "loss": 0.05315461257728178,
+     "brier": 0.012501968628207063,
+     "prediction": 0.016377969967988213
+    },
+    "fixed_clock": {
+     "loss": 0.07477965551258306,
+     "brier": 0.013923132936452103,
+     "prediction": 0.004255469718885735
+    },
+    "adaptive_bass": {
+     "loss": 0.06269800100803745,
+     "brier": 0.013075359155229793,
+     "prediction": 0.008946936954824741
+    },
+    "fixed_bass": {
+     "loss": 0.08518538753917804,
+     "brier": 0.013790409719896141,
+     "prediction": 0.0031033704134050587
+    },
+    "shuffle": {
+     "loss": 0.05880441037901375,
+     "brier": 0.013175173728028336,
+     "prediction": 0.00967967110075985
+    },
+    "int8": {
+     "loss": 0.06265210920126019,
+     "brier": 0.013068992475557647,
+     "prediction": 0.008952878685072888
+    },
+    "permuted": {
+     "loss": 0.07155686756422741,
+     "brier": 0.012850608609461231,
+     "prediction": 0.0073620941967886605
+    }
+   },
+   "handel_keyboard": {
+    "old_lower": {
+     "loss": 0.08920876973158645,
+     "brier": 0.01420746603998432,
+     "prediction": 0.003171682286666398
+    },
+    "old_clock": {
+     "loss": 0.07690370566958156,
+     "brier": 0.014413256581757043,
+     "prediction": 0.004736159020753083
+    },
+    "adaptive_constant": {
+     "loss": 0.05897175812858897,
+     "brier": 0.013240285773900651,
+     "prediction": 0.012031795614833045
+    },
+    "fixed_constant": {
+     "loss": 0.09016000698388718,
+     "brier": 0.014574098365098168,
+     "prediction": 0.0025059013487494265
+    },
+    "adaptive_clock": {
+     "loss": 0.055950072807001795,
+     "brier": 0.01303882472951802,
+     "prediction": 0.016856506737719545
+    },
+    "fixed_clock": {
+     "loss": 0.0779535097792893,
+     "brier": 0.014436505835404245,
+     "prediction": 0.004528183487487851
+    },
+    "adaptive_bass": {
+     "loss": 0.06562980254506161,
+     "brier": 0.013587779602571183,
+     "prediction": 0.008895437542388184
+    },
+    "fixed_bass": {
+     "loss": 0.08857307921332878,
+     "brier": 0.014302190598685451,
+     "prediction": 0.002911173658813966
+    },
+    "shuffle": {
+     "loss": 0.061614170479417266,
+     "brier": 0.013693603940144137,
+     "prediction": 0.009918144556548303
+    },
+    "int8": {
+     "loss": 0.06558261110043317,
+     "brier": 0.013581405528936405,
+     "prediction": 0.008900789737568504
+    },
+    "permuted": {
+     "loss": 0.07426509991068674,
+     "brier": 0.013359670397419424,
+     "prediction": 0.007276137952950508
+    }
+   },
+   "rameau": {
+    "old_lower": {
+     "loss": 0.07806126793367178,
+     "brier": 0.01171338938539866,
+     "prediction": 0.003212428499382052
+    },
+    "old_clock": {
+     "loss": 0.06485546381378042,
+     "brier": 0.011836319403788414,
+     "prediction": 0.004545615620550182
+    },
+    "adaptive_constant": {
+     "loss": 0.04445180556082666,
+     "brier": 0.010634605150901175,
+     "prediction": 0.010081511597775563
+    },
+    "fixed_constant": {
+     "loss": 0.0742504415427224,
+     "brier": 0.011929886991974798,
+     "prediction": 0.002505901348749427
+    },
+    "adaptive_clock": {
+     "loss": 0.04398617750380525,
+     "brier": 0.010711014504759957,
+     "prediction": 0.014734573676897667
+    },
+    "fixed_clock": {
+     "loss": 0.06552595981677355,
+     "brier": 0.011845064968557565,
+     "prediction": 0.004295753612535827
+    },
+    "adaptive_bass": {
+     "loss": 0.05554128838564456,
+     "brier": 0.011485346304911057,
+     "prediction": 0.007423192236488764
+    },
+    "fixed_bass": {
+     "loss": 0.07727990006193419,
+     "brier": 0.01178847800558746,
+     "prediction": 0.0030746188605330588
+    },
+    "shuffle": {
+     "loss": 0.04807047975182551,
+     "brier": 0.011110676735273741,
+     "prediction": 0.008148570588069944
+    },
+    "int8": {
+     "loss": 0.055499981390607286,
+     "brier": 0.011478533728881215,
+     "prediction": 0.007428917522185423
+    },
+    "permuted": {
+     "loss": 0.06574203490100153,
+     "brier": 0.011335724077978847,
+     "prediction": 0.006146423926164881
+    }
+   },
+   "scarlatti_late": {
+    "old_lower": {
+     "loss": 0.08927168934759157,
+     "brier": 0.01420020749430891,
+     "prediction": 0.0032384545373139706
+    },
+    "old_clock": {
+     "loss": 0.0767222623940542,
+     "brier": 0.014410150557122497,
+     "prediction": 0.004556292247863585
+    },
+    "adaptive_constant": {
+     "loss": 0.05885725440500043,
+     "brier": 0.01323421641018477,
+     "prediction": 0.011920391427238577
+    },
+    "fixed_constant": {
+     "loss": 0.09016000698388718,
+     "brier": 0.014574098365098168,
+     "prediction": 0.002505901348749427
+    },
+    "adaptive_clock": {
+     "loss": 0.05583574889214539,
+     "brier": 0.013031049129123371,
+     "prediction": 0.01674616880311259
+    },
+    "fixed_clock": {
+     "loss": 0.07780685157807062,
+     "brier": 0.01443472512631785,
+     "prediction": 0.004382424806304291
+    },
+    "adaptive_bass": {
+     "loss": 0.06568979855319865,
+     "brier": 0.013585694434315935,
+     "prediction": 0.008956506306295506
+    },
+    "fixed_bass": {
+     "loss": 0.08881832943167187,
+     "brier": 0.014306080452339453,
+     "prediction": 0.0031544589576517697
+    },
+    "shuffle": {
+     "loss": 0.06141682981183693,
+     "brier": 0.013685180680570369,
+     "prediction": 0.00972511374932374
+    },
+    "int8": {
+     "loss": 0.06564311188896513,
+     "brier": 0.013579318805329246,
+     "prediction": 0.00896236417946777
+    },
+    "permuted": {
+     "loss": 0.07431317444381409,
+     "brier": 0.013357522773709317,
+     "prediction": 0.007325316598475919
+    }
+   }
+  },
+  "vs": {
+   "fixed_bass": {
+    "sources": 8,
+    "avg": 0.020268478738460688,
+    "worst_omission": 0.006208251363018169
+   },
+   "adaptive_constant": {
+    "sources": 4,
+    "avg": -0.0059616088921945936,
+    "worst_omission": -0.011089482824817904
+   },
+   "adaptive_clock": {
+    "sources": 4,
+    "avg": -0.008532563464036217,
+    "worst_omission": -0.011555110881839319
+   },
+   "old_lower": {
+    "sources": 8,
+    "avg": 0.02074093857593385,
+    "worst_omission": 0.006309476660503244
+   },
+   "old_clock": {
+    "sources": 8,
+    "avg": 0.009976863855721038,
+    "worst_omission": 0.006266540122133957
+   },
+   "shuffle": {
+    "sources": 4,
+    "avg": -0.0036639232974237466,
+    "worst_omission": -0.00747080863381905
+   },
+   "permuted": {
+    "sources": 3,
+    "avg": 0.007555885194921985,
+    "worst_omission": 0.0011318729690076679
+   }
+  },
+  "passed": false
+ }
+}

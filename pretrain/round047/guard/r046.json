@@ -1,0 +1,247 @@
+{
+ "player": "6c38808a348525bd1913c29259d9fa05986fd9aa83ff02c29fe472f8883ed16e",
+ "cases": {
+  "small": {
+   "plain": {
+    "midi": "c8217b5f7225b9874bee61c4cb5b72ab51427ab65228de08d6e2b86d7bc886f1",
+    "hands": "6b0725f0dd8028525b429970d799c97ba657c03490c95209e78e93822be99f27",
+    "tempo": "d2704a063320db569ac5008cf15b509e186cf0044a5fab20e268dec1da3f1c58",
+    "status": "plain",
+    "event": null,
+    "joins": 0,
+    "missing": []
+   },
+   "expected": {
+    "midi": "ef56ba43e592f682dddff7b90425df421e2cf2eb87647e6b5dfe93bbc5a5a611",
+    "hands": "d979ba06cc01c0b3225d91a748cf5ea71cc31274ef6c3d6f04b9c1fe40ffd6e5",
+    "tempo": "d2704a063320db569ac5008cf15b509e186cf0044a5fab20e268dec1da3f1c58",
+    "status": "explicit",
+    "event": 2,
+    "joins": 0,
+    "missing": []
+   },
+   "public": {
+    "midi": "ef56ba43e592f682dddff7b90425df421e2cf2eb87647e6b5dfe93bbc5a5a611",
+    "hands": "d979ba06cc01c0b3225d91a748cf5ea71cc31274ef6c3d6f04b9c1fe40ffd6e5",
+    "tempo": "d2704a063320db569ac5008cf15b509e186cf0044a5fab20e268dec1da3f1c58",
+    "status": "explicit",
+    "event": 2,
+    "joins": 0,
+    "missing": []
+   },
+   "empty": {
+    "midi": "c8217b5f7225b9874bee61c4cb5b72ab51427ab65228de08d6e2b86d7bc886f1",
+    "hands": "6b0725f0dd8028525b429970d799c97ba657c03490c95209e78e93822be99f27",
+    "tempo": "d2704a063320db569ac5008cf15b509e186cf0044a5fab20e268dec1da3f1c58",
+    "status": "plain",
+    "event": null,
+    "joins": 0,
+    "missing": []
+   },
+   "asked_empty": {
+    "midi": "ef56ba43e592f682dddff7b90425df421e2cf2eb87647e6b5dfe93bbc5a5a611",
+    "hands": "d979ba06cc01c0b3225d91a748cf5ea71cc31274ef6c3d6f04b9c1fe40ffd6e5",
+    "tempo": "d2704a063320db569ac5008cf15b509e186cf0044a5fab20e268dec1da3f1c58",
+    "status": "explicit",
+    "event": 2,
+    "joins": 0,
+    "missing": []
+   }
+  },
+  "new": {
+   "plain": {
+    "midi": "d1dff31f6a6dfb24fee374feea0a0316d7fbd191d8ddd8e0a429f85ed46175ec",
+    "hands": "220ddd770cc0a7fde532bba1a7dc17aeba4983fa7261e748915da5938e266476",
+    "tempo": "9b2a0b43802be3660599e5db9c4d4336ad111d880027e5dab434c9b408211488",
+    "status": "plain",
+    "event": null,
+    "joins": 3,
+    "missing": []
+   },
+   "expected": {
+    "midi": "9b1cefc06e1cdd992cf9e542afa72799c63df73ad5f0fe6a3c64344461660299",
+    "hands": "cb1643ffc2fa4e0851ec1d3a9b27508c5fa303d43436a94aa0f120f11cb092f3",
+    "tempo": "9b2a0b43802be3660599e5db9c4d4336ad111d880027e5dab434c9b408211488",
+    "status": "explicit",
+    "event": 11,
+    "joins": 3,
+    "missing": []
+   },
+   "public": {
+    "midi": "6b650a8464d89b5a065c594d0f2be1602a3f7f65518a5162155690bd90ebb6c5",
+    "hands": "b9efb4c5ceb26c6914b94e3fc7f2897dd57f4cc990b27be1a9f892d3690f1c9c",
+    "tempo": "9b2a0b43802be3660599e5db9c4d4336ad111d880027e5dab434c9b408211488",
+    "status": "declined",
+    "event": null,
+    "joins": 3,
+    "missing": [
+     3
+    ]
+   },
+   "empty": {
+    "midi": "d1dff31f6a6dfb24fee374feea0a0316d7fbd191d8ddd8e0a429f85ed46175ec",
+    "hands": "220ddd770cc0a7fde532bba1a7dc17aeba4983fa7261e748915da5938e266476",
+    "tempo": "9b2a0b43802be3660599e5db9c4d4336ad111d880027e5dab434c9b408211488",
+    "status": "plain",
+    "event": null,
+    "joins": 3,
+    "missing": []
+   },
+   "asked_empty": {
+    "midi": "8f26f9898e9c2dcbcccbf9e8935b4f082daff805a18c9bb829052e61ad89ef10",
+    "hands": "977b629a2fc793ef47228ede3a9c2a1d92e3d3f240e37a6d964abb1465f7c5d2",
+    "tempo": "10e5a6e7abc446536bb7790a937fd8590ec812f4bcbc798a49711c8912857776",
+    "status": "explicit",
+    "event": 11,
+    "joins": 3,
+    "missing": []
+   }
+  },
+  "crowded": {
+   "plain": {
+    "midi": "8795a97aeb84ddc2b01132714fcaac7b696f2f000eb8dc7242ea7386c645dbee",
+    "hands": "358d4c82bec434d94f8e7222a0f873e80338f4952f1cc2ce0860ab6bc5fdc1ce",
+    "tempo": "3b14ab5e8dc1ea4c53a6747f5bcb23fac3caebb1bfe34253a2ba261a638d1430",
+    "status": "plain",
+    "event": null,
+    "joins": 3,
+    "missing": []
+   },
+   "expected": {
+    "midi": "8795a97aeb84ddc2b01132714fcaac7b696f2f000eb8dc7242ea7386c645dbee",
+    "hands": "358d4c82bec434d94f8e7222a0f873e80338f4952f1cc2ce0860ab6bc5fdc1ce",
+    "tempo": "3b14ab5e8dc1ea4c53a6747f5bcb23fac3caebb1bfe34253a2ba261a638d1430",
+    "status": "declined",
+    "event": null,
+    "joins": 3,
+    "missing": []
+   },
+   "public": {
+    "midi": "ff8a6997c3a23797bd1d21e5451665b7ce4932abd4ab3a05f53878bff1e76a27",
+    "hands": "65bc6fea0b76f807db92f765ebbe80cd6c70a4e9301289ffa0eeb15fb2fba8e6",
+    "tempo": "3b14ab5e8dc1ea4c53a6747f5bcb23fac3caebb1bfe34253a2ba261a638d1430",
+    "status": "explicit",
+    "event": 21,
+    "joins": 3,
+    "missing": [
+     6,
+     14
+    ]
+   },
+   "empty": {
+    "midi": "8795a97aeb84ddc2b01132714fcaac7b696f2f000eb8dc7242ea7386c645dbee",
+    "hands": "358d4c82bec434d94f8e7222a0f873e80338f4952f1cc2ce0860ab6bc5fdc1ce",
+    "tempo": "3b14ab5e8dc1ea4c53a6747f5bcb23fac3caebb1bfe34253a2ba261a638d1430",
+    "status": "plain",
+    "event": null,
+    "joins": 3,
+    "missing": []
+   },
+   "asked_empty": {
+    "midi": "ce8e51418db2d52c22f5708288ac2a95a93a61e72ffd3b376fe513c6c51c1418",
+    "hands": "18ea79dbe9bb09c4620e11d74c7d59a649d4a50334affd6dd3097202d9980dd6",
+    "tempo": "fe6d8be85e9965037f69ff41a71b114b1e7ff472d28387c7f9ba028b100c5e0e",
+    "status": "explicit",
+    "event": 21,
+    "joins": 3,
+    "missing": []
+   }
+  },
+  "finger": {
+   "plain": {
+    "midi": "d274126e9e6bdff42d105639c92a6f7cd07525ea04e59b285cc114a65c5d4f37",
+    "hands": "f38e4505ebf11918ce429c2b9d75da45e4bf15de2e5d9283b557e0cdae1d215c",
+    "tempo": "f7ee89d0532c0b9b41f059424371a6fcc5a171404561756d7c3081b019be813e",
+    "status": "plain",
+    "event": null,
+    "joins": 3,
+    "missing": []
+   },
+   "expected": {
+    "midi": "bb14fda1b6168ad3460c0e39f5c376f3dd046510c217e0a584e1c66ee9e63b22",
+    "hands": "fd957f4e0dd4a77446151df09f4eff41afbeea62f8bdae4a4f28022a0780e9c1",
+    "tempo": "f7ee89d0532c0b9b41f059424371a6fcc5a171404561756d7c3081b019be813e",
+    "status": "explicit",
+    "event": 2,
+    "joins": 3,
+    "missing": []
+   },
+   "public": {
+    "midi": "bb14fda1b6168ad3460c0e39f5c376f3dd046510c217e0a584e1c66ee9e63b22",
+    "hands": "56c316c1217fb62b72ee7eb5a8516d0dd81f4c6b32817f3772fcf134a77126fa",
+    "tempo": "f7ee89d0532c0b9b41f059424371a6fcc5a171404561756d7c3081b019be813e",
+    "status": "explicit",
+    "event": 2,
+    "joins": 3,
+    "missing": []
+   },
+   "empty": {
+    "midi": "d274126e9e6bdff42d105639c92a6f7cd07525ea04e59b285cc114a65c5d4f37",
+    "hands": "f38e4505ebf11918ce429c2b9d75da45e4bf15de2e5d9283b557e0cdae1d215c",
+    "tempo": "f7ee89d0532c0b9b41f059424371a6fcc5a171404561756d7c3081b019be813e",
+    "status": "plain",
+    "event": null,
+    "joins": 3,
+    "missing": []
+   },
+   "asked_empty": {
+    "midi": "bb14fda1b6168ad3460c0e39f5c376f3dd046510c217e0a584e1c66ee9e63b22",
+    "hands": "56c316c1217fb62b72ee7eb5a8516d0dd81f4c6b32817f3772fcf134a77126fa",
+    "tempo": "f7ee89d0532c0b9b41f059424371a6fcc5a171404561756d7c3081b019be813e",
+    "status": "explicit",
+    "event": 2,
+    "joins": 3,
+    "missing": []
+   }
+  }
+ },
+ "mixed": {
+  "study": {
+   "midi": "ef56ba43e592f682dddff7b90425df421e2cf2eb87647e6b5dfe93bbc5a5a611",
+   "hands": "d979ba06cc01c0b3225d91a748cf5ea71cc31274ef6c3d6f04b9c1fe40ffd6e5",
+   "tempo": "d2704a063320db569ac5008cf15b509e186cf0044a5fab20e268dec1da3f1c58",
+   "status": "explicit",
+   "event": 2,
+   "joins": 0,
+   "missing": []
+  },
+  "cadence": {
+   "midi": "ef56ba43e592f682dddff7b90425df421e2cf2eb87647e6b5dfe93bbc5a5a611",
+   "hands": "d979ba06cc01c0b3225d91a748cf5ea71cc31274ef6c3d6f04b9c1fe40ffd6e5",
+   "tempo": "d2704a063320db569ac5008cf15b509e186cf0044a5fab20e268dec1da3f1c58",
+   "status": "explicit",
+   "event": 2,
+   "joins": 0,
+   "missing": []
+  },
+  "bypass": {
+   "midi": "ef56ba43e592f682dddff7b90425df421e2cf2eb87647e6b5dfe93bbc5a5a611",
+   "hands": "d979ba06cc01c0b3225d91a748cf5ea71cc31274ef6c3d6f04b9c1fe40ffd6e5",
+   "tempo": "d2704a063320db569ac5008cf15b509e186cf0044a5fab20e268dec1da3f1c58",
+   "status": "explicit",
+   "event": 2,
+   "joins": 0,
+   "missing": []
+  },
+  "opening": {
+   "error": "ValueError",
+   "reason": "Keep performance studies independent"
+  },
+  "stroke": {
+   "error": "ValueError",
+   "reason": "Only one explicit stroke or bass turn per reading"
+  },
+  "alternate": {
+   "error": "ValueError",
+   "reason": "Only one return experiment at a time"
+  },
+  "recall": {
+   "error": "ValueError",
+   "reason": "Use a measured return on its own"
+  },
+  "bad_event": {
+   "error": "ValueError",
+   "reason": "Expected an existing bass event"
+  }
+ }
+}

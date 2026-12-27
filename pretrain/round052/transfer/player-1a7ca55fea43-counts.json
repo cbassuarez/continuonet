@@ -1,0 +1,249 @@
+{
+ "archive": "d94ec6fc4371d3237cf9d22108861b58743d94188c12ea4fbb020bec197bed80",
+ "capture": "072affbed02afe8470b579edefbd05356dc200043bbca11d4c6b0350f4141df2",
+ "counts": {
+  "harpsichord": {
+   "jobs": 96,
+   "played": 96,
+   "positions": 1132,
+   "shapes": {
+    "compact": 146,
+    "up": 66,
+    "irregular": 105,
+    "down": 31
+   },
+   "up_stops": {
+    "omitted": 1,
+    "outgoing tie": 13,
+    "committed line": 26,
+    "cadence": 15,
+    "eligible": 6,
+    "marked approach": 3,
+    "grip or carry count": 2
+   },
+   "up_free": 24,
+   "up_group": 6,
+   "eligible": {
+    "compact": 15,
+    "irregular": 2,
+    "up": 6
+   },
+   "up_jobs": 47,
+   "up_candidate_jobs": 5,
+   "physical": 96,
+   "judge": 96,
+   "opportunities": 64,
+   "held": 64,
+   "complete": 64,
+   "support80": 56,
+   "marks": 88,
+   "losses": 0,
+   "binds": 273,
+   "unkept": 0
+  },
+  "organ": {
+   "jobs": 24,
+   "played": 24,
+   "positions": 283,
+   "shapes": {
+    "up": 11,
+    "compact": 53,
+    "irregular": 13
+   },
+   "up_stops": {
+    "outgoing tie": 1,
+    "committed line": 8,
+    "grip or carry count": 1,
+    "marked approach": 1
+   },
+   "up_free": 3,
+   "up_group": 0,
+   "eligible": {
+    "compact": 4
+   },
+   "up_jobs": 8,
+   "up_candidate_jobs": 0,
+   "physical": 24,
+   "judge": 24,
+   "opportunities": 16,
+   "held": 16,
+   "complete": 16,
+   "support80": 16,
+   "marks": 23,
+   "losses": 0,
+   "binds": 63,
+   "unkept": 0
+  }
+ },
+ "eligible_harpsichord": [
+  {
+   "index": 46,
+   "design": 9,
+   "seed": 523665,
+   "event": 0,
+   "group": true,
+   "free": true,
+   "eligible": true,
+   "blocked": null,
+   "kind": "up",
+   "gaps": [
+    56.438325000000006,
+    58.78992187499999
+   ],
+   "keys": [
+    72,
+    77,
+    81
+   ],
+   "offsets": [
+    15.6773125,
+    72.1156375,
+    130.905559375
+   ],
+   "overlap": 1073.112040625
+  },
+  {
+   "index": 48,
+   "design": 9,
+   "seed": 523691,
+   "event": 0,
+   "group": true,
+   "free": true,
+   "eligible": true,
+   "blocked": null,
+   "kind": "up",
+   "gaps": [
+    45.218398958333324,
+    27.590887500000008
+   ],
+   "keys": [
+    72,
+    77,
+    81
+   ],
+   "offsets": [
+    38.32067708333334,
+    83.53907604166666,
+    111.12996354166667
+   ],
+   "overlap": 1066.0812364583333
+  },
+  {
+   "index": 48,
+   "design": 9,
+   "seed": 523691,
+   "event": 9,
+   "group": true,
+   "free": true,
+   "eligible": true,
+   "blocked": null,
+   "kind": "up",
+   "gaps": [
+    33.295123958333335,
+    34.069429166666666
+   ],
+   "keys": [
+    67,
+    70,
+    74
+   ],
+   "offsets": [
+    25.552071875,
+    58.84719583333333,
+    92.916625
+   ],
+   "overlap": 435.15952708333333
+  },
+  {
+   "index": 55,
+   "design": 11,
+   "seed": 523794,
+   "event": 0,
+   "group": true,
+   "free": true,
+   "eligible": true,
+   "blocked": null,
+   "kind": "up",
+   "gaps": [
+    77.59936458333334,
+    37.57442916666666
+   ],
+   "keys": [
+    69,
+    72,
+    81
+   ],
+   "offsets": [
+    1.6336708333333334,
+    79.23303541666667,
+    116.80746458333333
+   ],
+   "overlap": 1765.1813354166668
+  },
+  {
+   "index": 66,
+   "design": 13,
+   "seed": 523949,
+   "event": 3,
+   "group": true,
+   "free": true,
+   "eligible": true,
+   "blocked": null,
+   "kind": "up",
+   "gaps": [
+    39.843984375000005,
+    25.677234374999998
+   ],
+   "keys": [
+    55,
+    60,
+    64
+   ],
+   "offsets": [
+    25.677234375,
+    65.52121875,
+    91.198453125
+   ],
+   "overlap": 808.390171875
+  },
+  {
+   "index": 100,
+   "design": 20,
+   "seed": 524433,
+   "event": 2,
+   "group": true,
+   "free": true,
+   "eligible": true,
+   "blocked": null,
+   "kind": "up",
+   "gaps": [
+    58.817191666666666,
+    56.49546041666667
+   ],
+   "keys": [
+    55,
+    63,
+    67
+   ],
+   "offsets": [
+    0.0,
+    58.817191666666666,
+    115.31265208333333
+   ],
+   "overlap": 1013.8226458333332
+  }
+ ],
+ "controls": {
+  "rise": {
+   "declined": 8
+  },
+  "even": {
+   "declined": 7,
+   "explicit": 1
+  },
+  "off": {
+   "off": 8
+  }
+ },
+ "failures": []
+}

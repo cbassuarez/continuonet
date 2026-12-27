@@ -1,0 +1,7 @@
+# R047 · Keep the accompaniment when asking for a bass ornament
+
+A lower neighbor on one bass key should be possible without losing the ordinary upper hand. The [first measurement](contact/README.md) found that an explicit request changed which path planned a seventh, including when the gesture was refused. The unchanged R046 turn function can isolate 66 of these 67 requests when it receives the ordinary score.
+
+Make a request for this gesture on an otherwise ordinary call use exactly the same complete plan and memory decisions as a request without it. Try the existing model once on that plan, keep the register flags and original hand fixed, verify every sounding contact and keep the decline path identical in sound and fingers to the plain call. Revalidate across a retained cut. Do not expose preview notes, refinger another key, postpone the following chord, change the observed upper memory or disturb a dedicated study. Keep the old model weights, protective masks and explicit instruction. The extra work is conditional on the lower turn request. No site change.
+
+Confirm all 67 cases against frozen whole references, including declines, and all 397 regression calls. Use a separate prospective set of different bass lines. Check after a cut, a projected hand, a cancellation, a refused turn, an organ request and a corrupted observation. R046's coverage failure remains a separate diagnostic. The [signal study](acoustic/PLAN.md) measures the effect near the following bass independently of hand legality. It does not label a preferred placement.

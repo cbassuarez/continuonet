@@ -1,0 +1,14 @@
+--- stream.py
++++ stream.py
+@@ -165,7 +165,10 @@
+     if r:
+         assert history(p,cfg['meter'],1)==r['last']
+         assert r['input']==fingerprint(chain['xs'][j]+r['last'])
+-        assert p['voicelines'][1]['entry14']==('free','plain','ornament')[r['gate']]
++        v=p['voicelines'][1]
++        if v['entry14']!=('free','plain','ornament')[r['gate']]:
++            # The following ornament-family draw can still choose plain.
++            assert r['gate']==2 and v['entry14']==v['mr04']['family']=='plain'
+     return p,r
+ 
+ 

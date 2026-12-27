@@ -1,0 +1,85 @@
+{
+ "pins": {
+  "local/round031/player-a3989ae6308c.zip": "77a7e48f9af4ec6aa5306d70cec829e0b9ea48dadc98c770f97e78ae44604169",
+  "local/round031/player-a3989ae6308c/r031/manifest.json": "d1b141bae1d694645ae162f072cc2e4d3ef4ea355ca635630ff10381604edf81",
+  "local/round027/bass/panel.json": "b9882a4c797e7104c3abf71b465f0c34103cc3ad1f211e5ad49fb0fb4119c5ab",
+  "pretrain/round027/bass/play27.py": "5314b63d97bf52d25dec6fa796cabee7318d3de94b2a7503987af3ae023dae82",
+  "pretrain/round031/physical/probe.py": "9e41b03bae63e4c65ebc9686b82a8330764f5efdb73f9234151376e015750d8c",
+  "pretrain/round031/physical/probe.json": "3984cd1c250a7aaa7e43079158651877f5e8c43c43157b51523cb294fc99cad4",
+  "pretrain/round031/physical/flank.json": "c33fbd680e804116347cfc97ab548b6642d63a37bfabc1774223daa0bd89efca",
+  "pretrain/round031/takes.json": "51dfc70c7bbada0cbd4304e2f1b0b71ad5d066e87d45ff07360f3e7373893dda"
+ },
+ "checkpoint": "a3989ae6308c3a715c814067e45774624f30ea959a4c29b3f5655e04b7ee519b",
+ "panel": "097a2b7f6d8e5b3580a0dd268d4bf1ff12361c471e201b6a223902d057e9f002",
+ "skipped": [
+  {
+   "id": "eval-short-813-santamaria-2",
+   "duplicate": "eval-short-813-diruta-2"
+  },
+  {
+   "id": "eval-internal-71102-santamaria-6",
+   "duplicate": "eval-internal-71102-diruta-6"
+  },
+  {
+   "id": "eval-repeated-813-santamaria-7",
+   "duplicate": "eval-repeated-813-diruta-7"
+  },
+  {
+   "id": "eval-repeated-71102-santamaria-7",
+   "duplicate": "eval-repeated-71102-diruta-7"
+  }
+ ],
+ "parts": {
+  "dev": {
+   "sites": 49,
+   "names": {
+    "exchange": 7,
+    "arches": 8,
+    "sequences": 14,
+    "stride": 6,
+    "triple": 6,
+    "french": 8
+   },
+   "unique_parents": 32,
+   "eligible": {
+    "0": 49,
+    "40": 48,
+    "80": 46,
+    "120": 43,
+    "160": 35
+   },
+   "refusals": {
+    "<55%": 11,
+    "<310ms and <55%": 12,
+    "<310ms": 1
+   },
+   "max_round_ms": 0.4811124999999947,
+   "min_sustain": 329.2700625,
+   "min_share": 0.551948051948052
+  },
+  "eval": {
+   "sites": 21,
+   "names": {
+    "short": 3,
+    "internal": 6,
+    "repeated": 8,
+    "flank-major": 2,
+    "flank-minor": 2
+   },
+   "unique_parents": 21,
+   "eligible": {
+    "0": 21,
+    "40": 21,
+    "80": 21,
+    "120": 21,
+    "160": 11
+   },
+   "refusals": {
+    "<55%": 10
+   },
+   "max_round_ms": 0.4704937500000028,
+   "min_sustain": 377.495859375,
+   "min_share": 0.564066852367688
+  }
+ }
+}

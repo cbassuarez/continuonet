@@ -1,0 +1,168 @@
+{
+ "row": {
+  "index": 30,
+  "intervene": true,
+  "pin": true,
+  "slot": 20,
+  "pc": 5,
+  "midi_key": 77,
+  "old": 27120,
+  "new": 27072,
+  "ms": 39.6156,
+  "share": 0.2,
+  "clock_changes": [],
+  "attempts": [
+   {
+    "sha256": "a9aa3dfd5d9680f9db7343ce9b6b7e6e9a52ecf55664b39578ee9612d90c305f",
+    "weak": [
+     {
+      "slot": 20,
+      "pc": 5,
+      "share": 0.16666666666666666
+     }
+    ],
+    "contacts": 176,
+    "literal_hits": 54,
+    "reason": "ValueError: explicit figure below 20 percent coverage"
+   },
+   {
+    "sha256": "0b5a9193ebf960c88af8eff187998fa5b315ea1421559e3fb1e271828bdaed2c",
+    "weak": [
+     {
+      "slot": 23,
+      "pc": 5,
+      "share": 0.1375
+     }
+    ],
+    "contacts": 170,
+    "literal_hits": 54,
+    "reason": "ValueError: explicit figure below 20 percent coverage"
+   },
+   {
+    "sha256": "03fc9059ca0cb1a007df2ffa59da81bc9cbc0e7a0d5dfc8f6bbf620e498b8255",
+    "weak": [
+     {
+      "slot": 20,
+      "pc": 5,
+      "share": 0.16666666666666666
+     }
+    ],
+    "contacts": 159,
+    "literal_hits": 54,
+    "reason": "ValueError: explicit figure below 20 percent coverage"
+   }
+  ],
+  "initial": {
+   "midi": "8ec55075019e1bcdc110e77c3fc1179986593196755bd989005e0f72e34da2eb",
+   "contacts": 176,
+   "preserved_except_onset": false
+  },
+  "final": {
+   "midi": "cfb3312d74b90daf86b2a603aaf8e0e70671c055860c0c15b68c7546427b932a",
+   "contacts": 168,
+   "changed_rows": 24,
+   "unchanged_rows": 144,
+   "lower": true,
+   "ground": {
+    "source": "8ec55075019e1bcdc110e77c3fc1179986593196755bd989005e0f72e34da2eb",
+    "selected": true,
+    "faults": [
+     {
+      "slot": 16,
+      "issues": [
+       "held seventh"
+      ]
+     }
+    ],
+    "refusals": [
+     {
+      "reason": "Earlier finger",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       16
+      ]
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       16,
+       25
+      ]
+     }
+    ],
+    "start": 19200,
+    "held": [
+     16,
+     25
+    ],
+    "suppressed": [],
+    "pinned": 108,
+    "earlier": true,
+    "approach": 20160
+   },
+   "written": [
+    7,
+    16,
+    25
+   ],
+   "directed": [
+    [
+     8,
+     9,
+     "cantizans",
+     1,
+     73,
+     74
+    ],
+    [
+     17,
+     18,
+     "cantizans",
+     1,
+     73,
+     74
+    ],
+    [
+     26,
+     27,
+     "cantizans",
+     2,
+     73,
+     74
+    ]
+   ],
+   "physical": [
+    [
+     8,
+     9,
+     "cantizans",
+     1,
+     73,
+     74
+    ],
+    [
+     17,
+     18,
+     "cantizans",
+     1,
+     73,
+     74
+    ],
+    [
+     26,
+     27,
+     "cantizans",
+     2,
+     73,
+     74
+    ]
+   ],
+   "binds": 7,
+   "omit": []
+  }
+ },
+ "source": "9f7adab86e1e1fd56413bfd77f197f3430d97073a72da1ebc77157919a5bae0e"
+}

@@ -1,0 +1,5 @@
+# What happens after the new gesture?
+
+The first test, local archive 31271a8e5b3d, reran the complete solve with the proposed three strikes introduced before the native keybed. [The 59 development calls](diagnose.py) consist of 15 earlier cases and 44 positions suggested by the frozen R039 hand feasibility screen. Only one restored a new figure. Seventeen already had an R040 figure. There were 36 proposals that changed another key in the rerun, including later attacks. Releasing the exact-contact test would confound the comparison.
+
+Keep the training and performance test fixed. Use the same player's existing local revision step for the hand during whole-score planning. Lock the other contacts and keep the complete step through native key, voice, hearing, movement and cadence validation. Replay the stored score with the revised hand before the normal R042 observation pass and before the first commitment. Do not resample the following phrase. Compare the local revision directly with the failed resampling and retain that negative control. The 96 new inputs remain sealed.

@@ -1,0 +1,567 @@
+{
+ "reference": "5274c6a4e195947ecb8774303fa909e138cd655c10cc71e85369bb7f499129d4",
+ "candidate": "4b5e3e21d56cecb01151c155a727f66174defde664feb60fbd84ecaa1c5d159b",
+ "local": "71c803acc866e7149acdba1d543607be5f4820ea99fc0d18ad20b6865c5ad91b",
+ "changed": [
+  72,
+  74,
+  90,
+  92
+ ],
+ "before": {
+  "register_tied": {
+   "n": 240,
+   "zero": 15,
+   "at_least_80": 215
+  },
+  "register": {
+   "n": 240,
+   "zero": 5,
+   "at_least_80": 235
+  },
+  "register_clear": {
+   "n": 240,
+   "zero": 5,
+   "at_least_80": 235
+  },
+  "classes": {
+   "n": 240,
+   "zero": 5,
+   "at_least_80": 235
+  },
+  "classes_clear": {
+   "n": 240,
+   "zero": 5,
+   "at_least_80": 235
+  },
+  "arrival_tied": {
+   "n": 240,
+   "zero": 0,
+   "at_least_80": 240
+  },
+  "alone_over_80": 21
+ },
+ "after": {
+  "register_tied": {
+   "n": 240,
+   "zero": 16,
+   "at_least_80": 215
+  },
+  "register": {
+   "n": 240,
+   "zero": 5,
+   "at_least_80": 235
+  },
+  "register_clear": {
+   "n": 240,
+   "zero": 5,
+   "at_least_80": 235
+  },
+  "classes": {
+   "n": 240,
+   "zero": 4,
+   "at_least_80": 236
+  },
+  "classes_clear": {
+   "n": 240,
+   "zero": 4,
+   "at_least_80": 236
+  },
+  "arrival_tied": {
+   "n": 240,
+   "zero": 0,
+   "at_least_80": 240
+  },
+  "alone_over_80": 20
+ },
+ "sites": [
+  {
+   "index": 72,
+   "slot": 8,
+   "before": {
+    "register_tied": 2.951896,
+    "register": 168.996036,
+    "classes": 168.996036,
+    "classes_clear": 168.996036,
+    "register_clear": 168.996036,
+    "cross_before": 188.921333,
+    "cross_after": 654.685,
+    "alone": 5.165818,
+    "arrival_tied": 576.259193,
+    "third_gap": 141.691,
+    "sixth_gap": 185.969437
+   },
+   "after": {
+    "register_tied": 0,
+    "register": 0,
+    "classes": 168.996036,
+    "classes_clear": 168.996036,
+    "register_clear": 0,
+    "cross_before": 354.2275,
+    "cross_after": 655.101,
+    "alone": 5.165818,
+    "arrival_tied": 487.231369,
+    "third_gap": 29.518958,
+    "sixth_gap": 401.877817
+   },
+   "witnesses": {
+    "classes": {
+     "ms": 168.996036,
+     "keys": [
+      46,
+      67,
+      69,
+      62
+     ],
+     "ticks": [
+      7680,
+      7909
+     ]
+    },
+    "classes_clear": {
+     "ms": 168.996036,
+     "keys": [
+      46,
+      67,
+      69,
+      62
+     ],
+     "ticks": [
+      7680,
+      7909
+     ]
+    }
+   }
+  },
+  {
+   "index": 72,
+   "slot": 18,
+   "before": {
+    "register_tied": 0,
+    "register": 0,
+    "classes": 0,
+    "classes_clear": 0,
+    "register_clear": 0,
+    "cross_before": 708.974,
+    "cross_after": 714.039,
+    "alone": 0.0,
+    "arrival_tied": 471.563256,
+    "third_gap": 0.0,
+    "sixth_gap": 44.579953
+   },
+   "after": {
+    "register_tied": 120.442398,
+    "register": 120.442398,
+    "classes": 120.442398,
+    "classes_clear": 120.442398,
+    "register_clear": 120.442398,
+    "cross_before": 709.354,
+    "cross_after": 753.37,
+    "alone": 9.605835,
+    "arrival_tied": 503.031427,
+    "third_gap": 549.74935,
+    "sixth_gap": 44.135294
+   }
+  },
+  {
+   "index": 74,
+   "slot": 8,
+   "before": {
+    "register_tied": 116.523875,
+    "register": 116.523875,
+    "classes": 116.523875,
+    "classes_clear": 116.523875,
+    "register_clear": 116.523875,
+    "cross_before": 717.07,
+    "cross_after": 684.117,
+    "alone": 14.19201,
+    "arrival_tied": 116.157366,
+    "third_gap": 143.414,
+    "sixth_gap": 358.535
+   },
+   "after": {
+    "register_tied": 116.523875,
+    "register": 116.523875,
+    "classes": 116.523875,
+    "classes_clear": 116.523875,
+    "register_clear": 116.523875,
+    "cross_before": 717.07,
+    "cross_after": 684.117,
+    "alone": 14.19201,
+    "arrival_tied": 116.157366,
+    "third_gap": 143.414,
+    "sixth_gap": 358.535
+   }
+  },
+  {
+   "index": 74,
+   "slot": 18,
+   "before": {
+    "register_tied": 414.405462,
+    "register": 414.405462,
+    "classes": 414.405462,
+    "classes_clear": 414.405462,
+    "register_clear": 414.405462,
+    "cross_before": 705.371,
+    "cross_after": 799.436,
+    "alone": 11.021422,
+    "arrival_tied": 715.328671,
+    "third_gap": 179.380508,
+    "sixth_gap": 273.331262
+   },
+   "after": {
+    "register_tied": 133.726585,
+    "register": 133.726585,
+    "classes": 133.726585,
+    "classes_clear": 133.726585,
+    "register_clear": 133.726585,
+    "cross_before": 705.371,
+    "cross_after": 799.436,
+    "alone": 24.247128,
+    "arrival_tied": 653.705479,
+    "third_gap": 84.497568,
+    "sixth_gap": 537.845388
+   }
+  },
+  {
+   "index": 90,
+   "slot": 8,
+   "before": {
+    "register_tied": 619.271742,
+    "register": 619.271742,
+    "classes": 619.271742,
+    "classes_clear": 619.271742,
+    "register_clear": 619.271742,
+    "cross_before": 923.138,
+    "cross_after": 825.778,
+    "alone": 6.731215,
+    "arrival_tied": 819.756702,
+    "third_gap": 29.809665,
+    "sixth_gap": 303.866258
+   },
+   "after": {
+    "register_tied": 619.271742,
+    "register": 619.271742,
+    "classes": 619.271742,
+    "classes_clear": 619.271742,
+    "register_clear": 619.271742,
+    "cross_before": 923.138,
+    "cross_after": 825.778,
+    "alone": 6.731215,
+    "arrival_tied": 819.756702,
+    "third_gap": 29.809665,
+    "sixth_gap": 303.866258
+   }
+  },
+  {
+   "index": 90,
+   "slot": 18,
+   "before": {
+    "register_tied": 153.106815,
+    "register": 153.106815,
+    "classes": 153.106815,
+    "classes_clear": 153.106815,
+    "register_clear": 153.106815,
+    "cross_before": 885.437,
+    "cross_after": 855.404,
+    "alone": 6.456311,
+    "arrival_tied": 709.272483,
+    "third_gap": 177.0874,
+    "sixth_gap": 490.679671
+   },
+   "after": {
+    "register_tied": 153.106815,
+    "register": 153.106815,
+    "classes": 153.106815,
+    "classes_clear": 153.106815,
+    "register_clear": 153.106815,
+    "cross_before": 885.437,
+    "cross_after": 855.404,
+    "alone": 6.456311,
+    "arrival_tied": 709.272483,
+    "third_gap": 177.0874,
+    "sixth_gap": 490.679671
+   }
+  },
+  {
+   "index": 90,
+   "slot": 28,
+   "before": {
+    "register_tied": 775.895917,
+    "register": 775.895917,
+    "classes": 775.895917,
+    "classes_clear": 775.895917,
+    "register_clear": 775.895917,
+    "cross_before": 892.048,
+    "cross_after": 976.415,
+    "alone": 97.56775,
+    "arrival_tied": 145.445151,
+    "third_gap": 188.227833,
+    "sixth_gap": 129.236094
+   },
+   "after": {
+    "register_tied": 776.825133,
+    "register": 776.825133,
+    "classes": 776.825133,
+    "classes_clear": 776.825133,
+    "register_clear": 776.825133,
+    "cross_before": 892.048,
+    "cross_after": 976.415,
+    "alone": 0.0,
+    "arrival_tied": 691.627292,
+    "third_gap": 0.0,
+    "sixth_gap": 152.62937
+   }
+  },
+  {
+   "index": 92,
+   "slot": 8,
+   "before": {
+    "register_tied": 48.951904,
+    "register": 210.58555,
+    "classes": 210.58555,
+    "classes_clear": 210.58555,
+    "register_clear": 210.58555,
+    "cross_before": 234.599692,
+    "cross_after": 805.488024,
+    "alone": 17.548796,
+    "arrival_tied": 784.406549,
+    "third_gap": 46.742854,
+    "sixth_gap": 185.647787
+   },
+   "after": {
+    "register_tied": 48.951904,
+    "register": 210.58555,
+    "classes": 210.58555,
+    "classes_clear": 210.58555,
+    "register_clear": 210.58555,
+    "cross_before": 234.599692,
+    "cross_after": 843.259,
+    "alone": 17.548796,
+    "arrival_tied": 805.488024,
+    "third_gap": 39.715696,
+    "sixth_gap": 185.647787
+   },
+   "witnesses": {
+    "classes": {
+     "ms": 210.58555,
+     "keys": [
+      53,
+      69,
+      74,
+      76
+     ],
+     "ticks": [
+      7920,
+      8148
+     ]
+    },
+    "classes_clear": {
+     "ms": 210.58555,
+     "keys": [
+      53,
+      69,
+      74,
+      76
+     ],
+     "ticks": [
+      7920,
+      8148
+     ]
+    },
+    "register": {
+     "ms": 210.58555,
+     "keys": [
+      53,
+      69,
+      74,
+      76
+     ],
+     "ticks": [
+      7920,
+      8148
+     ]
+    },
+    "register_clear": {
+     "ms": 210.58555,
+     "keys": [
+      53,
+      69,
+      74,
+      76
+     ],
+     "ticks": [
+      7920,
+      8148
+     ]
+    },
+    "classes_tied": {
+     "ms": 48.951904,
+     "keys": [
+      53,
+      69,
+      74,
+      76
+     ],
+     "ticks": [
+      8386,
+      8439
+     ]
+    },
+    "classes_tied_clear": {
+     "ms": 48.951904,
+     "keys": [
+      53,
+      69,
+      74,
+      76
+     ],
+     "ticks": [
+      8386,
+      8439
+     ]
+    },
+    "register_tied": {
+     "ms": 48.951904,
+     "keys": [
+      53,
+      69,
+      74,
+      76
+     ],
+     "ticks": [
+      8386,
+      8439
+     ]
+    },
+    "register_tied_clear": {
+     "ms": 48.951904,
+     "keys": [
+      53,
+      69,
+      74,
+      76
+     ],
+     "ticks": [
+      8386,
+      8439
+     ]
+    }
+   }
+  },
+  {
+   "index": 92,
+   "slot": 18,
+   "before": {
+    "register_tied": 192.310116,
+    "register": 192.310116,
+    "classes": 192.310116,
+    "classes_clear": 192.310116,
+    "register_clear": 192.310116,
+    "cross_before": 246.194109,
+    "cross_after": 784.942,
+    "alone": 0.0,
+    "arrival_tied": 725.253702,
+    "third_gap": 29.655656,
+    "sixth_gap": 11.447071
+   },
+   "after": {
+    "register_tied": 647.536959,
+    "register": 647.536959,
+    "classes": 647.536959,
+    "classes_clear": 647.536959,
+    "register_clear": 647.536959,
+    "cross_before": 891.873,
+    "cross_after": 784.942,
+    "alone": 5.574206,
+    "arrival_tied": 725.253702,
+    "third_gap": 244.336041,
+    "sixth_gap": 44.892308
+   }
+  },
+  {
+   "index": 92,
+   "slot": 28,
+   "before": {
+    "register_tied": 368.713924,
+    "register": 368.713924,
+    "classes": 368.713924,
+    "classes_clear": 368.713924,
+    "register_clear": 368.713924,
+    "cross_before": 438.349968,
+    "cross_after": 896.672,
+    "alone": 6.249389,
+    "arrival_tied": 818.2132,
+    "third_gap": 14.284317,
+    "sixth_gap": 29.600222
+   },
+   "after": {
+    "register_tied": 0,
+    "register": 115.167303,
+    "classes": 115.167303,
+    "classes_clear": 115.167303,
+    "register_clear": 115.167303,
+    "cross_before": 122.309461,
+    "cross_after": 896.672,
+    "alone": 21.426475,
+    "arrival_tied": 866.782933,
+    "third_gap": 456.205364,
+    "sixth_gap": 44.777308
+   },
+   "witnesses": {
+    "classes": {
+     "ms": 115.167303,
+     "keys": [
+      53,
+      62,
+      64,
+      69
+     ],
+     "ticks": [
+      26880,
+      27009
+     ]
+    },
+    "classes_clear": {
+     "ms": 115.167303,
+     "keys": [
+      53,
+      62,
+      64,
+      69
+     ],
+     "ticks": [
+      26880,
+      27009
+     ]
+    },
+    "register": {
+     "ms": 115.167303,
+     "keys": [
+      53,
+      62,
+      64,
+      69
+     ],
+     "ticks": [
+      26880,
+      27009
+     ]
+    },
+    "register_clear": {
+     "ms": 115.167303,
+     "keys": [
+      53,
+      62,
+      64,
+      69
+     ],
+     "ticks": [
+      26880,
+      27009
+     ]
+    }
+   }
+  }
+ ]
+}

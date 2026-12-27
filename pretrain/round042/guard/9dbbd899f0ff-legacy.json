@@ -1,0 +1,187 @@
+{
+ "seal": "9dbbd899f0ff193633ff8dbf000e1f6b631e9c3e11c460e1bfcd568ec7f43060",
+ "script": "0cfe237924100b7b19712d562a19a80de5956c85e75c793632aed24a6dfbb3dd",
+ "reference": "4f732d05029ff4d8dcbe170522ea5fab3e28f4d21be58bd57038d5f2cd26f372",
+ "hidden": "fabc15f68246c0a82e429bce4dfe37b2ca1ebfdbefc6f670cf087d139a0f96ad",
+ "seed": 25133,
+ "ordinary": {
+  "midi": "42ea6884077d993718c9fca1138dac7a629f55f434d00cf707a7c67bca042837",
+  "status": "accepted",
+  "offers": [
+   {
+    "event": 9,
+    "lag": 8,
+    "delta": 0.7088030376,
+    "depth": 9,
+    "cue": 1,
+    "changed": false
+   },
+   {
+    "event": 11,
+    "lag": 8,
+    "delta": 0.7326646027,
+    "depth": 11,
+    "cue": 1,
+    "changed": true
+   },
+   {
+    "event": 12,
+    "lag": 8,
+    "delta": 0.6695685245,
+    "depth": 12,
+    "cue": 0,
+    "changed": false
+   },
+   {
+    "event": 13,
+    "lag": 8,
+    "delta": 0.6241769499,
+    "depth": 13,
+    "cue": 1,
+    "changed": false
+   },
+   {
+    "event": 14,
+    "lag": 8,
+    "delta": 0.7091009583,
+    "depth": 14,
+    "cue": 1,
+    "changed": false
+   },
+   {
+    "event": 18,
+    "lag": 16,
+    "delta": 0.8921202566,
+    "depth": 16,
+    "cue": 1,
+    "changed": false
+   },
+   {
+    "event": 19,
+    "lag": 16,
+    "delta": 0.872197644,
+    "depth": 16,
+    "cue": 1,
+    "changed": false
+   },
+   {
+    "event": 20,
+    "lag": 16,
+    "delta": 0.7477607818,
+    "depth": 16,
+    "cue": 0,
+    "changed": false
+   }
+  ],
+  "attempts": [
+   {
+    "event": 11
+   }
+  ],
+  "carried": 0,
+  "played": 25,
+  "resets": 0
+ },
+ "checks": {
+  "event": 11,
+  "lag": 8,
+  "before": 1,
+  "after": 7,
+  "sequence_changed": true,
+  "activity": [
+   0,
+   1
+  ],
+  "finish_contacts": 4
+ },
+ "details": {
+  "earlier": 74,
+  "earlier_crossing": 0,
+  "lower": 25,
+  "protected": 4,
+  "protected_events": [
+   24
+  ],
+  "seventh_slots": [],
+  "changed_note_events": [
+   11,
+   12,
+   17,
+   18,
+   20
+  ],
+  "changed_assignment_events": [
+   11,
+   12,
+   17,
+   18,
+   20
+  ],
+  "changed_pitch_events": [
+   11
+  ],
+  "later": {
+   "12": {
+    "onset_ticks": [
+     -3,
+     -5
+    ],
+    "release_ticks": [],
+    "finger_changes": 0,
+    "same_pitch_order": true,
+    "same_non_time_records": true
+   },
+   "17": {
+    "onset_ticks": [
+     -8,
+     -17,
+     -25,
+     -32
+    ],
+    "release_ticks": [
+     -9,
+     -18,
+     -25,
+     -32
+    ],
+    "finger_changes": 0,
+    "same_pitch_order": true,
+    "same_non_time_records": true
+   },
+   "18": {
+    "onset_ticks": [
+     -4,
+     -4,
+     -5,
+     -7
+    ],
+    "release_ticks": [
+     -4,
+     -4,
+     -5,
+     -7
+    ],
+    "finger_changes": 0,
+    "same_pitch_order": true,
+    "same_non_time_records": true
+   },
+   "20": {
+    "onset_ticks": [
+     1,
+     1
+    ],
+    "release_ticks": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "finger_changes": 0,
+    "same_pitch_order": true,
+    "same_non_time_records": true
+   }
+  }
+ },
+ "hidden_assignments_matched": true,
+ "repeated_after_interruption": true
+}

@@ -1,0 +1,310 @@
+{
+  "entry": {
+    "first_1_16_quarter": {
+      "C": {
+        "both": 38,
+        "first": 63,
+        "neither": 24,
+        "second": 3
+      },
+      "KC": {
+        "both": 32,
+        "first": 63,
+        "neither": 28,
+        "second": 5
+      },
+      "KP": {
+        "both": 28,
+        "first": 69,
+        "neither": 26,
+        "second": 5
+      },
+      "LC": {
+        "both": 34,
+        "first": 67,
+        "neither": 24,
+        "second": 3
+      },
+      "LP": {
+        "both": 39,
+        "first": 69,
+        "neither": 16,
+        "second": 4
+      },
+      "P": {
+        "both": 38,
+        "first": 63,
+        "neither": 24,
+        "second": 3
+      },
+      "U": {
+        "both": 38,
+        "first": 63,
+        "neither": 24,
+        "second": 3
+      }
+    },
+    "literal": {
+      "C": {
+        "both": 26,
+        "first": 55,
+        "neither": 37,
+        "second": 10
+      },
+      "KC": {
+        "both": 21,
+        "first": 58,
+        "neither": 37,
+        "second": 12
+      },
+      "KP": {
+        "both": 19,
+        "first": 60,
+        "neither": 37,
+        "second": 12
+      },
+      "LC": {
+        "both": 25,
+        "first": 58,
+        "neither": 37,
+        "second": 8
+      },
+      "LP": {
+        "both": 28,
+        "first": 58,
+        "neither": 33,
+        "second": 9
+      },
+      "P": {
+        "both": 26,
+        "first": 55,
+        "neither": 37,
+        "second": 10
+      },
+      "U": {
+        "both": 26,
+        "first": 55,
+        "neither": 37,
+        "second": 10
+      }
+    }
+  },
+  "probes": {
+    "BS-28031": {
+      "changed_notes": [
+        54,
+        49
+      ],
+      "first_contact_seconds": [
+        0.0,
+        0.0
+      ],
+      "first_contact_ticks": [
+        0,
+        0
+      ],
+      "first_tempo_difference": 2880,
+      "largest_clock_drift_ms": 20.251,
+      "largest_period_delta_us": 11624,
+      "requests": {
+        "BS": {
+          "midi": "9b4ca19446ac1f5b1f7f9538401a51c95021bb74922275fc9a99694c097401ac",
+          "source": "bach-bwv1031",
+          "swapped_label": "gigue",
+          "sweeps": [
+            {
+              "at": 0,
+              "cycle": 0,
+              "dotted": true,
+              "i": 0,
+              "offsets": [
+                0,
+                720,
+                960
+              ],
+              "seconds": [
+                0.0,
+                0.5945,
+                0.79266
+              ]
+            }
+          ]
+        },
+        "MS": {
+          "midi": "28fded0dc1b9000bb6cbe2bc20e27cbcdf574969cfba6f5a4824f0dbfd66970a",
+          "source": "meter",
+          "swapped_label": "gigue",
+          "sweeps": []
+        }
+      },
+      "same_left": true,
+      "same_pitch_release": false
+    },
+    "KC-28031": {
+      "changed_notes": [
+        1,
+        1
+      ],
+      "first_contact_seconds": [
+        0.594498,
+        0.396332
+      ],
+      "first_contact_ticks": [
+        720,
+        480
+      ],
+      "first_tempo_difference": 2880,
+      "largest_clock_drift_ms": 0.668,
+      "largest_period_delta_us": 334,
+      "requests": {
+        "KC": {
+          "midi": "4bc9a2b3786a2b043fb364c9f0f6c16e20e6d4de037d2f9d12b7a3500e596a3b",
+          "source": "pachelbel-p43",
+          "swapped_label": "passacaille",
+          "sweeps": [
+            {
+              "at": 0,
+              "cycle": 0,
+              "dotted": true,
+              "i": 0,
+              "offsets": [
+                0,
+                0,
+                720
+              ],
+              "seconds": [
+                0.0,
+                0.0,
+                0.5945
+              ]
+            }
+          ]
+        },
+        "KP": {
+          "midi": "00fb79c542c0d6303392696869f8a1c64db9d618908ac84648e77571d198f938",
+          "source": "bach-bwv582",
+          "swapped_label": "chaconne",
+          "sweeps": [
+            {
+              "at": 0,
+              "cycle": 0,
+              "dotted": false,
+              "i": 0,
+              "offsets": [
+                0,
+                0,
+                480
+              ],
+              "seconds": [
+                0.0,
+                0.0,
+                0.39633
+              ]
+            }
+          ]
+        }
+      },
+      "same_left": true,
+      "same_pitch_release": true
+    },
+    "KC-28038": {
+      "changed_notes": [
+        2,
+        2
+      ],
+      "first_contact_seconds": [
+        16.590849,
+        16.389581
+      ],
+      "first_contact_ticks": [
+        20880,
+        20640
+      ],
+      "first_tempo_difference": 22080,
+      "largest_clock_drift_ms": 1.08613,
+      "largest_period_delta_us": 544,
+      "requests": {
+        "KC": {
+          "midi": "1e67c340212f9bbaf22fb4742dbfe241055c6b493a3c22826287f02bcfcadcd5",
+          "source": "pachelbel-p43",
+          "swapped_label": "passacaille",
+          "sweeps": [
+            {
+              "at": 0,
+              "cycle": 0,
+              "dotted": false,
+              "i": 0,
+              "offsets": [
+                0,
+                0,
+                480
+              ],
+              "seconds": [
+                0.0,
+                0.0,
+                0.39215
+              ]
+            },
+            {
+              "at": 20160,
+              "cycle": 1,
+              "dotted": true,
+              "i": 10,
+              "offsets": [
+                0,
+                0,
+                720
+              ],
+              "seconds": [
+                15.98704,
+                15.98704,
+                16.59085
+              ]
+            }
+          ]
+        },
+        "KP": {
+          "midi": "6bc50d9dbf82d6fd28bdb47428a7dd273ea67fb404a24b58c39fd271d8be143d",
+          "source": "bach-bwv582",
+          "swapped_label": "chaconne",
+          "sweeps": [
+            {
+              "at": 0,
+              "cycle": 0,
+              "dotted": false,
+              "i": 0,
+              "offsets": [
+                0,
+                0,
+                480
+              ],
+              "seconds": [
+                0.0,
+                0.0,
+                0.39215
+              ]
+            },
+            {
+              "at": 20160,
+              "cycle": 1,
+              "dotted": false,
+              "i": 10,
+              "offsets": [
+                0,
+                0,
+                480
+              ],
+              "seconds": [
+                15.98704,
+                15.98704,
+                16.38958
+              ]
+            }
+          ]
+        }
+      },
+      "same_left": true,
+      "same_pitch_release": true
+    }
+  }
+}

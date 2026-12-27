@@ -1,0 +1,174 @@
+{
+  "existing": {
+    "comparison": [
+      {
+        "demand": 521,
+        "dry_cents": 0.0176,
+        "dry_rms_db": -25.441,
+        "gain_db": 2.14,
+        "layer": "harpsichord",
+        "mapped_seconds": 5.3602,
+        "midi": 67,
+        "rate": 1.004127,
+        "source": "harpsichord-66",
+        "source_cents_from_440": -1.5446,
+        "source_cents_from_target": -7.117,
+        "target_hz": 371.18728
+      },
+      {
+        "demand": 475,
+        "dry_cents": 0.0154,
+        "dry_rms_db": -25.211,
+        "gain_db": 1.86,
+        "layer": "harpsichord",
+        "mapped_seconds": 4.5995,
+        "midi": 69,
+        "rate": 0.999955,
+        "source": "harpsichord-68",
+        "source_cents_from_440": -1.1803,
+        "source_cents_from_target": 0.09,
+        "target_hz": 415.0
+      },
+      {
+        "demand": 521,
+        "dry_rms_db": -53.688,
+        "gain_db": -1.28,
+        "layer": "release",
+        "mapped_seconds": 1.0432,
+        "midi": 67,
+        "rate": 1.00322,
+        "source": "release-66"
+      },
+      {
+        "demand": 475,
+        "dry_rms_db": -53.438,
+        "gain_db": -2.18,
+        "layer": "release",
+        "mapped_seconds": 0.827,
+        "midi": 69,
+        "rate": 0.999274,
+        "source": "release-68"
+      },
+      {
+        "demand": 119,
+        "dry_cents": 0.0006,
+        "dry_rms_db": -25.763,
+        "gain_db": -0.07,
+        "layer": "organ8",
+        "mapped_seconds": 6.7895,
+        "midi": 67,
+        "rate": 1.069984,
+        "source": "organ8-66",
+        "source_cents_from_440": -0.5664,
+        "source_cents_from_target": -6.139,
+        "target_hz": 371.18728
+      },
+      {
+        "demand": 114,
+        "dry_cents": -0.0016,
+        "dry_rms_db": -26.852,
+        "gain_db": -0.08,
+        "layer": "organ8",
+        "mapped_seconds": 6.9201,
+        "midi": 69,
+        "rate": 1.069984,
+        "source": "organ8-68",
+        "source_cents_from_440": -0.365,
+        "source_cents_from_target": 0.906,
+        "target_hz": 415.0
+      },
+      {
+        "demand": 11,
+        "dry_cents": 0.0019,
+        "dry_rms_db": -31.845,
+        "gain_db": -0.07,
+        "layer": "organ4",
+        "mapped_seconds": 6.3017,
+        "midi": 67,
+        "rate": 1.069984,
+        "source": "organ4-66",
+        "source_cents_from_440": -1.5741,
+        "source_cents_from_target": -7.147,
+        "target_hz": 742.37457
+      },
+      {
+        "demand": 15,
+        "dry_cents": 0.0117,
+        "dry_rms_db": -31.745,
+        "gain_db": -0.04,
+        "layer": "organ4",
+        "mapped_seconds": 6.2568,
+        "midi": 69,
+        "rate": 1.069984,
+        "source": "organ4-68",
+        "source_cents_from_440": -0.1838,
+        "source_cents_from_target": 1.087,
+        "target_hz": 830.0
+      }
+    ],
+    "counts_sha256": "65540248cdd5486708255047917363702eb3bd3233637b3732f22ed8cec36740",
+    "map_sha256": "34b8dd896cf0f3e813be479a982567fe6a7e310a3ec21d53bef946fc1204246b",
+    "max_abs_dry_cents": 0.0176,
+    "primary_calls": 8641,
+    "renderer_sha256": "bc28b49386e11de0018cb751f957ec6c21ec0d832c610254a585f3a14b562475",
+    "target_contacts": 1229
+  },
+  "inventory": {
+    "cache_entries": 5918,
+    "catalog_sha256": "b765fb28551b811a751090f32865420e177e03d0aacb852f6d11ae27bf8cce89",
+    "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+    "entries": 4550,
+    "layers": {
+      "harpsichord": {
+        "additional_midi": [
+          34,
+          86,
+          88
+        ],
+        "catalog": 28,
+        "installed": 25,
+        "targets": []
+      },
+      "organ4": {
+        "additional_midi": [
+          86,
+          88
+        ],
+        "catalog": 27,
+        "installed": 25,
+        "targets": []
+      },
+      "organ8": {
+        "additional_midi": [
+          86,
+          88
+        ],
+        "catalog": 27,
+        "installed": 25,
+        "targets": []
+      },
+      "release": {
+        "additional_midi": [
+          34,
+          86,
+          88
+        ],
+        "catalog": 28,
+        "installed": 25,
+        "targets": []
+      }
+    },
+    "license_blob": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "matching_available": 0,
+    "other_folders_with_matching_pitch": {
+      "Chordophones/Zithers/Harpsichord, Flemish/Releases/High": 1,
+      "Chordophones/Zithers/Harpsichord, Flemish/Sustains/High": 1,
+      "Chordophones/Zithers/Harpsichord, Unk/Releases": 2,
+      "Chordophones/Zithers/Harpsichord, Unk/Sustains": 2
+    },
+    "outside_keyboard_bytes": 13436252,
+    "stream_ids": 100,
+    "uninstalled_files": 10,
+    "verified_blobs": 100
+  }
+}

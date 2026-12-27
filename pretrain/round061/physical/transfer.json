@@ -1,0 +1,1271 @@
+{
+ "archive": "9529e292080c6fb400d2e447b433058e29c4b81fe1988117ddea5d2a956782f9",
+ "runtime": "26d6e9c09a10221c963fc2b9cb66700f71765eb3c183dd32d9c730d6babd2b5a",
+ "summary": {
+  "jobs": 24,
+  "routes": {
+   "declined": 18,
+   "2x2": 1,
+   "2x3": 5
+  },
+  "new": 6,
+  "original_refusals": {
+   "committed line": 220,
+   "grip or carry count": 36,
+   "reserved cadence, finish or memory": 112
+  },
+  "candidates": {
+   "not one three-key grip": 20,
+   "fewer than two free keys": 10,
+   "incoming": 6
+  },
+  "with_candidates": 6,
+  "return_refusals": {
+   "short grip or early release": 1
+  },
+  "by_keyboard": {
+   "harpsichord": 3,
+   "organ": 3
+  },
+  "initial": {
+   "grip or carry count": 6
+  },
+  "anchors": {
+   "incoming": 6
+  },
+  "new_ids": [
+   "r058-08",
+   "r058-11",
+   "r058-16",
+   "r058-17",
+   "r058-18",
+   "r058-19"
+  ],
+  "same_as_r058": 13,
+  "selected_lines": [
+   2,
+   4
+  ],
+  "lifts_min_med_max": [
+   82.031,
+   87.5,
+   94.531
+  ],
+  "duration_min_med_max": [
+   302.344,
+   532.812,
+   532.812
+  ],
+  "sevenths": 8,
+  "motions": 12,
+  "transfers": 4,
+  "added": 22,
+  "bindings": 41
+ },
+ "rows": [
+  {
+   "id": "r058-00",
+   "config": "2528d9e27eaf032077ffbcc8a5b9105c58363fc1e5166d3efb90d385dd857fcf",
+   "instrument": "harpsichord",
+   "source": {
+    "midi": "4e0f43d5ec583426ee39353aa424fb10e2088a49c7c9d4db723efe00f60401cd",
+    "hands": "33e3501dcc8fd9230e2fe53a1cefb13fa90473f7cdd4de3c2cbced0f10e6dfdc",
+    "evidence": "11ba92b7be48941e74746d354d53fd6151c8aad6291db24f7a48ff2832d9e513",
+    "contacts": 99
+   },
+   "full": {
+    "midi": "4e0f43d5ec583426ee39353aa424fb10e2088a49c7c9d4db723efe00f60401cd",
+    "hands": "33e3501dcc8fd9230e2fe53a1cefb13fa90473f7cdd4de3c2cbced0f10e6dfdc",
+    "evidence": "2597099ffbb1f94959bc4da648bc22837800a5970dafaf8be221c4908b4c752b",
+    "contacts": 99
+   },
+   "result": {
+    "midi": "4e0f43d5ec583426ee39353aa424fb10e2088a49c7c9d4db723efe00f60401cd",
+    "hands": "33e3501dcc8fd9230e2fe53a1cefb13fa90473f7cdd4de3c2cbced0f10e6dfdc",
+    "evidence": "2597099ffbb1f94959bc4da648bc22837800a5970dafaf8be221c4908b4c752b",
+    "contacts": 99
+   },
+   "original_reasons": {
+    "committed line": 8,
+    "grip or carry count": 3,
+    "reserved cadence, finish or memory": 4
+   },
+   "r058_line": 0,
+   "matches_r058": false,
+   "screen": [
+    {
+     "i": 3,
+     "gate": "not one three-key grip"
+    },
+    {
+     "i": 5,
+     "gate": "not one three-key grip"
+    },
+    {
+     "i": 11,
+     "gate": "fewer than two free keys"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 3,
+     "reason": "not one three-key grip"
+    },
+    {
+     "slot": 5,
+     "reason": "not one three-key grip"
+    },
+    {
+     "slot": 11,
+     "reason": "fewer than two free keys"
+    }
+   ],
+   "route": "declined"
+  },
+  {
+   "id": "r058-01",
+   "config": "fcc35f53d80dc170ba0b85f78237b0a1c32ac5e5dd4e01c7bd59ed114d921775",
+   "instrument": "organ",
+   "source": {
+    "midi": "c3d5c805a331c28065deba4c833e52f02cdfe575ab88c437d61a24f032dd1416",
+    "hands": "d3702b6512f3f242d96b6445b41915fd40000526917ef046311e9db03997f6d9",
+    "evidence": "b105ec2f1f778c162189d2a6f964e0e17d2af5cdd0687d277f803f20e781494e",
+    "contacts": 88
+   },
+   "full": {
+    "midi": "c3d5c805a331c28065deba4c833e52f02cdfe575ab88c437d61a24f032dd1416",
+    "hands": "d3702b6512f3f242d96b6445b41915fd40000526917ef046311e9db03997f6d9",
+    "evidence": "15d776cfaf3f329fefeb0201ca68422f708ef9aa4af5ed7647a269429100ea1e",
+    "contacts": 88
+   },
+   "result": {
+    "midi": "c3d5c805a331c28065deba4c833e52f02cdfe575ab88c437d61a24f032dd1416",
+    "hands": "d3702b6512f3f242d96b6445b41915fd40000526917ef046311e9db03997f6d9",
+    "evidence": "15d776cfaf3f329fefeb0201ca68422f708ef9aa4af5ed7647a269429100ea1e",
+    "contacts": 88
+   },
+   "original_reasons": {
+    "committed line": 8,
+    "grip or carry count": 3,
+    "reserved cadence, finish or memory": 4
+   },
+   "r058_line": 0,
+   "matches_r058": false,
+   "screen": [
+    {
+     "i": 3,
+     "gate": "not one three-key grip"
+    },
+    {
+     "i": 5,
+     "gate": "not one three-key grip"
+    },
+    {
+     "i": 11,
+     "gate": "not one three-key grip"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 3,
+     "reason": "not one three-key grip"
+    },
+    {
+     "slot": 5,
+     "reason": "not one three-key grip"
+    },
+    {
+     "slot": 11,
+     "reason": "not one three-key grip"
+    }
+   ],
+   "route": "declined"
+  },
+  {
+   "id": "r058-02",
+   "config": "f87ae63a03c9b10ce8b7829fb46dd7211e864f07f0a81a81d340d26ab5182463",
+   "instrument": "harpsichord",
+   "source": {
+    "midi": "d973cc479378e606fa1a3d91a9a868c4c7209e6b809cdfc506b8fff8b5ff5cc5",
+    "hands": "7f23a30f323e6dc863ee0f2917963df0eeb53f5be63dbd210fb2f367d03ff036",
+    "evidence": "f328abab52e02c4cd8f71154adda0b99db9dffc787e7fa05c6fcf6fd41adde35",
+    "contacts": 101
+   },
+   "full": {
+    "midi": "d973cc479378e606fa1a3d91a9a868c4c7209e6b809cdfc506b8fff8b5ff5cc5",
+    "hands": "7f23a30f323e6dc863ee0f2917963df0eeb53f5be63dbd210fb2f367d03ff036",
+    "evidence": "99ab07ef1c19cce32a54c75c9552ba763073032960aecd2abbe8137f59c38725",
+    "contacts": 101
+   },
+   "result": {
+    "midi": "d973cc479378e606fa1a3d91a9a868c4c7209e6b809cdfc506b8fff8b5ff5cc5",
+    "hands": "7f23a30f323e6dc863ee0f2917963df0eeb53f5be63dbd210fb2f367d03ff036",
+    "evidence": "99ab07ef1c19cce32a54c75c9552ba763073032960aecd2abbe8137f59c38725",
+    "contacts": 101
+   },
+   "original_reasons": {
+    "committed line": 8,
+    "grip or carry count": 3,
+    "reserved cadence, finish or memory": 4
+   },
+   "r058_line": 0,
+   "matches_r058": false,
+   "screen": [
+    {
+     "i": 3,
+     "gate": "not one three-key grip"
+    },
+    {
+     "i": 5,
+     "gate": "not one three-key grip"
+    },
+    {
+     "i": 11,
+     "gate": "fewer than two free keys"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 3,
+     "reason": "not one three-key grip"
+    },
+    {
+     "slot": 5,
+     "reason": "not one three-key grip"
+    },
+    {
+     "slot": 11,
+     "reason": "fewer than two free keys"
+    }
+   ],
+   "route": "declined"
+  },
+  {
+   "id": "r058-03",
+   "config": "8264303d7bcef07bf352467b0b0871ad2000d0c4f6db52a97f234738aba7a749",
+   "instrument": "organ",
+   "source": {
+    "midi": "ed0082bb2f401e8d2e1704a9a9f807955e565af829766de9cd0768c59b90a21d",
+    "hands": "d3702b6512f3f242d96b6445b41915fd40000526917ef046311e9db03997f6d9",
+    "evidence": "323b929720f54eec1cec3609485dc69a54543e957c6118277a9b910f0b4d2583",
+    "contacts": 88
+   },
+   "full": {
+    "midi": "ed0082bb2f401e8d2e1704a9a9f807955e565af829766de9cd0768c59b90a21d",
+    "hands": "d3702b6512f3f242d96b6445b41915fd40000526917ef046311e9db03997f6d9",
+    "evidence": "2e5ce0d75ddc61b8a944dfae569774b3f34585f736cd382cdb1586b87507951e",
+    "contacts": 88
+   },
+   "result": {
+    "midi": "ed0082bb2f401e8d2e1704a9a9f807955e565af829766de9cd0768c59b90a21d",
+    "hands": "d3702b6512f3f242d96b6445b41915fd40000526917ef046311e9db03997f6d9",
+    "evidence": "2e5ce0d75ddc61b8a944dfae569774b3f34585f736cd382cdb1586b87507951e",
+    "contacts": 88
+   },
+   "original_reasons": {
+    "committed line": 8,
+    "grip or carry count": 3,
+    "reserved cadence, finish or memory": 4
+   },
+   "r058_line": 0,
+   "matches_r058": false,
+   "screen": [
+    {
+     "i": 3,
+     "gate": "not one three-key grip"
+    },
+    {
+     "i": 5,
+     "gate": "not one three-key grip"
+    },
+    {
+     "i": 11,
+     "gate": "not one three-key grip"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 3,
+     "reason": "not one three-key grip"
+    },
+    {
+     "slot": 5,
+     "reason": "not one three-key grip"
+    },
+    {
+     "slot": 11,
+     "reason": "not one three-key grip"
+    }
+   ],
+   "route": "declined"
+  },
+  {
+   "id": "r058-04",
+   "config": "7aa5c8baf06d7b995e63531370a788f9d33a3cf4388f9b7a0570e437456511ea",
+   "instrument": "harpsichord",
+   "source": {
+    "midi": "e59224a05941c24ed50e879a14e1dca57400e55ac968106ac1b34c9466d268e7",
+    "hands": "68843ccd43e530f3f895b1f33c727491bf68bb38550065f7bd83f581c21be3bf",
+    "evidence": "0ef67eb348ec03a9985f63910e4ce0a7f92bf862759ea2f4eb721b98bb503b18",
+    "contacts": 83
+   },
+   "full": {
+    "midi": "e59224a05941c24ed50e879a14e1dca57400e55ac968106ac1b34c9466d268e7",
+    "hands": "68843ccd43e530f3f895b1f33c727491bf68bb38550065f7bd83f581c21be3bf",
+    "evidence": "3bd4e5199ac44a61325b857e704744d406d82bd682d007630f5f73bd017dff33",
+    "contacts": 83
+   },
+   "result": {
+    "midi": "e59224a05941c24ed50e879a14e1dca57400e55ac968106ac1b34c9466d268e7",
+    "hands": "68843ccd43e530f3f895b1f33c727491bf68bb38550065f7bd83f581c21be3bf",
+    "evidence": "3bd4e5199ac44a61325b857e704744d406d82bd682d007630f5f73bd017dff33",
+    "contacts": 83
+   },
+   "original_reasons": {
+    "committed line": 10,
+    "reserved cadence, finish or memory": 4,
+    "grip or carry count": 1
+   },
+   "r058_line": 1,
+   "matches_r058": true,
+   "screen": [
+    {
+     "i": 12,
+     "gate": "fewer than two free keys"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 12,
+     "reason": "fewer than two free keys"
+    }
+   ],
+   "route": "declined"
+  },
+  {
+   "id": "r058-05",
+   "config": "35cb99378d5e5343f65baf125d21bdebc99015ff24ac4c1ba85fd3c0e801b345",
+   "instrument": "organ",
+   "source": {
+    "midi": "4b553c33827eb64c3190770db09d7d6f5d8f7a4a847d6479cd15faa255bcfd6e",
+    "hands": "a960ca09009c8d5fd32e6acc095411492ed8b82efca023cf153701da94ce33b4",
+    "evidence": "b979b616c910132416905268b5ff1de7b68ef4757824ec6fc9f46a97494955f1",
+    "contacts": 85
+   },
+   "full": {
+    "midi": "4b553c33827eb64c3190770db09d7d6f5d8f7a4a847d6479cd15faa255bcfd6e",
+    "hands": "a960ca09009c8d5fd32e6acc095411492ed8b82efca023cf153701da94ce33b4",
+    "evidence": "a76cc373b67d79fefa7ee7a11882c818f53dd4e731038d684c7d9aec7614d725",
+    "contacts": 85
+   },
+   "result": {
+    "midi": "4b553c33827eb64c3190770db09d7d6f5d8f7a4a847d6479cd15faa255bcfd6e",
+    "hands": "a960ca09009c8d5fd32e6acc095411492ed8b82efca023cf153701da94ce33b4",
+    "evidence": "a76cc373b67d79fefa7ee7a11882c818f53dd4e731038d684c7d9aec7614d725",
+    "contacts": 85
+   },
+   "original_reasons": {
+    "committed line": 10,
+    "reserved cadence, finish or memory": 4,
+    "grip or carry count": 1
+   },
+   "r058_line": 1,
+   "matches_r058": true,
+   "screen": [
+    {
+     "i": 12,
+     "gate": "fewer than two free keys"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 12,
+     "reason": "fewer than two free keys"
+    }
+   ],
+   "route": "declined"
+  },
+  {
+   "id": "r058-06",
+   "config": "d7d2d3608271e4c8daf2dedecad197bc3f59cd9436572f2313a58f14728f05fc",
+   "instrument": "harpsichord",
+   "source": {
+    "midi": "6ac6e22a75d1af62a48ab9d1b9e0b94e779709c22d120609e4523c60f7371b8c",
+    "hands": "6c09c16a8504b89486fc54095cf4467ec161a3de5f7ac89ff2f272325aa9ccc8",
+    "evidence": "be2581b653fba629420d9fa4fdaff743ee5d08d2555cc3591ab65a0a411732d0",
+    "contacts": 91
+   },
+   "full": {
+    "midi": "6ac6e22a75d1af62a48ab9d1b9e0b94e779709c22d120609e4523c60f7371b8c",
+    "hands": "6c09c16a8504b89486fc54095cf4467ec161a3de5f7ac89ff2f272325aa9ccc8",
+    "evidence": "e7f3bbd285cf18e907cc9811be195402fca98a7be6d6eac4ad094ff70844fa79",
+    "contacts": 91
+   },
+   "result": {
+    "midi": "6ac6e22a75d1af62a48ab9d1b9e0b94e779709c22d120609e4523c60f7371b8c",
+    "hands": "6c09c16a8504b89486fc54095cf4467ec161a3de5f7ac89ff2f272325aa9ccc8",
+    "evidence": "e7f3bbd285cf18e907cc9811be195402fca98a7be6d6eac4ad094ff70844fa79",
+    "contacts": 91
+   },
+   "original_reasons": {
+    "committed line": 10,
+    "reserved cadence, finish or memory": 4,
+    "grip or carry count": 1
+   },
+   "r058_line": 1,
+   "matches_r058": true,
+   "screen": [
+    {
+     "i": 12,
+     "gate": "fewer than two free keys"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 12,
+     "reason": "fewer than two free keys"
+    }
+   ],
+   "route": "declined"
+  },
+  {
+   "id": "r058-07",
+   "config": "4369dddf3a9642444431326242b6923581b3e1e46b60d6714c06d24bbb36bd12",
+   "instrument": "organ",
+   "source": {
+    "midi": "6959baa21550ecca06bec688305efe2b5d159a6ce8f0841aa5469f84531d4369",
+    "hands": "3b6fed12304b7d0fd599ac9a8d6fe7d7f99c212a0f79f8a1d803b9294c07590c",
+    "evidence": "4167ba092a5be012f35d31bde64cb1328a2443096b693eb5cecd2f1adcd9ac50",
+    "contacts": 87
+   },
+   "full": {
+    "midi": "6959baa21550ecca06bec688305efe2b5d159a6ce8f0841aa5469f84531d4369",
+    "hands": "3b6fed12304b7d0fd599ac9a8d6fe7d7f99c212a0f79f8a1d803b9294c07590c",
+    "evidence": "35c83b8fb2689cb02463a646af40052c5c5235fe830a989379ad62c00e05bfc7",
+    "contacts": 87
+   },
+   "result": {
+    "midi": "6959baa21550ecca06bec688305efe2b5d159a6ce8f0841aa5469f84531d4369",
+    "hands": "3b6fed12304b7d0fd599ac9a8d6fe7d7f99c212a0f79f8a1d803b9294c07590c",
+    "evidence": "35c83b8fb2689cb02463a646af40052c5c5235fe830a989379ad62c00e05bfc7",
+    "contacts": 87
+   },
+   "original_reasons": {
+    "committed line": 10,
+    "reserved cadence, finish or memory": 4,
+    "grip or carry count": 1
+   },
+   "r058_line": 1,
+   "matches_r058": true,
+   "screen": [
+    {
+     "i": 12,
+     "gate": "fewer than two free keys"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 12,
+     "reason": "fewer than two free keys"
+    }
+   ],
+   "route": "declined"
+  },
+  {
+   "id": "r058-08",
+   "config": "6e4015d84895a88a4d3b9e420dab04f7ebe8662521f7521ab60276348bd3a00c",
+   "instrument": "harpsichord",
+   "source": {
+    "midi": "d8c585ce97de619d59d16de1b07a9c1ac4932c6ec1b95ba6e70e5bd8671832bb",
+    "hands": "df78dfa7216e0d0ab13a4d740150a3f334dabb43ab35746432d56ad91e58bdaf",
+    "evidence": "3806fcb6dd25afcacd88812cf121a5f617dd23550964bcce4561e90884cdf1a0",
+    "contacts": 117
+   },
+   "full": {
+    "midi": "d8c585ce97de619d59d16de1b07a9c1ac4932c6ec1b95ba6e70e5bd8671832bb",
+    "hands": "df78dfa7216e0d0ab13a4d740150a3f334dabb43ab35746432d56ad91e58bdaf",
+    "evidence": "4b22426e391241c935c165b36a81bbd0a70c0eae58ac136c678ba3b99ac952ef",
+    "contacts": 117
+   },
+   "result": {
+    "midi": "ea7709d6750964d2102c17ce5fdd6116e0376a970112fb898eccd4fcbe87909b",
+    "hands": "74a907ecaf1c1b54e30a5a5da38624498d948b244a7370151d7029d0ff8214d8",
+    "evidence": "d6711e7ab3d1f994bb399f5a17a0cc297afb72abf0de6d27e6f90467a09095fc",
+    "contacts": 119
+   },
+   "original_reasons": {
+    "committed line": 11,
+    "reserved cadence, finish or memory": 4,
+    "grip or carry count": 2
+   },
+   "r058_line": 2,
+   "matches_r058": true,
+   "screen": [
+    {
+     "i": 13,
+     "gate": "not one three-key grip"
+    },
+    {
+     "i": 14,
+     "free": 2,
+     "anchor": "incoming"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 13,
+     "reason": "not one three-key grip"
+    },
+    {
+     "slot": 14,
+     "width": 2,
+     "turns": 3,
+     "reason": "short grip or early release"
+    }
+   ],
+   "route": "2x2",
+   "slot": 14,
+   "event": 14,
+   "anchor": "incoming",
+   "added": 2,
+   "initial": "grip or carry count",
+   "transfers": 3,
+   "sevenths": 0,
+   "motions": 2,
+   "bindings": 8,
+   "group_lifts_ms": [
+    87.5
+   ],
+   "first_to_last_ms": 302.344,
+   "added_fingers": [
+    1,
+    5,
+    5,
+    1
+   ]
+  },
+  {
+   "id": "r058-09",
+   "config": "dd30adf69a8e9fdfcc7774a0516dbd0b27af427c8d5e09f3def16e8b8b4d14d4",
+   "instrument": "organ",
+   "source": {
+    "midi": "095433aefb8c775767a0069d50e3c1b5210b87967a1eba5a69fb4dbc1d8f100f",
+    "hands": "695d1b9d76c6692498718fc49db293f2aaedbf18cfc23c3bf21b20cdafb4fb1c",
+    "evidence": "4f5fcb9c83470447a0b07ef8b988a9ab41a81bc7f3f9d53d9a55176f3553ab30",
+    "contacts": 117
+   },
+   "full": {
+    "midi": "095433aefb8c775767a0069d50e3c1b5210b87967a1eba5a69fb4dbc1d8f100f",
+    "hands": "695d1b9d76c6692498718fc49db293f2aaedbf18cfc23c3bf21b20cdafb4fb1c",
+    "evidence": "736495f1803301678cfc9a86dbdeb9e93a2b7d3041ec65db8bfa0cc4ee33894b",
+    "contacts": 117
+   },
+   "result": {
+    "midi": "095433aefb8c775767a0069d50e3c1b5210b87967a1eba5a69fb4dbc1d8f100f",
+    "hands": "695d1b9d76c6692498718fc49db293f2aaedbf18cfc23c3bf21b20cdafb4fb1c",
+    "evidence": "736495f1803301678cfc9a86dbdeb9e93a2b7d3041ec65db8bfa0cc4ee33894b",
+    "contacts": 117
+   },
+   "original_reasons": {
+    "committed line": 13,
+    "reserved cadence, finish or memory": 4
+   },
+   "r058_line": 2,
+   "matches_r058": true,
+   "screen": [],
+   "attempts": [],
+   "route": "declined"
+  },
+  {
+   "id": "r058-10",
+   "config": "843680a991034ea623ff57dfcee9522ef64be2d0b48a1a6b7b8a772b22b652fc",
+   "instrument": "harpsichord",
+   "source": {
+    "midi": "37ad635034e9adeb592132451c6fd0f7bd43930d126885f97ec577e5615ea7ed",
+    "hands": "f1af0e5f9252601a7c5ae8d209114d1f602f3d6630a1eec7fe434e3d89327e22",
+    "evidence": "30db72a133a3eaeb3b6625541e53c2570d968977106d4e331945b66b0cc763fc",
+    "contacts": 120
+   },
+   "full": {
+    "midi": "37ad635034e9adeb592132451c6fd0f7bd43930d126885f97ec577e5615ea7ed",
+    "hands": "f1af0e5f9252601a7c5ae8d209114d1f602f3d6630a1eec7fe434e3d89327e22",
+    "evidence": "c46894c52675550adc77d7b3ec90c2777bc19884e0933104ff230b5e2ea74a9c",
+    "contacts": 120
+   },
+   "result": {
+    "midi": "37ad635034e9adeb592132451c6fd0f7bd43930d126885f97ec577e5615ea7ed",
+    "hands": "f1af0e5f9252601a7c5ae8d209114d1f602f3d6630a1eec7fe434e3d89327e22",
+    "evidence": "c46894c52675550adc77d7b3ec90c2777bc19884e0933104ff230b5e2ea74a9c",
+    "contacts": 120
+   },
+   "original_reasons": {
+    "committed line": 13,
+    "reserved cadence, finish or memory": 4
+   },
+   "r058_line": 2,
+   "matches_r058": true,
+   "screen": [],
+   "attempts": [],
+   "route": "declined"
+  },
+  {
+   "id": "r058-11",
+   "config": "b782275b64df4924e5c716129ce76d4b70ab3458cf5a5e15806db67456c54be1",
+   "instrument": "organ",
+   "source": {
+    "midi": "17bb8818a0ba883a86575f51040374f2083b75af8ef13093e70770a434fa6b80",
+    "hands": "fbb71caa4b63dbc7a7b3f83c85991b820ece90be08cee1dccc892af322c8882a",
+    "evidence": "c65cb2fd7623170b79bd1c62828820657623256b07adcbe686a8437acd102b34",
+    "contacts": 116
+   },
+   "full": {
+    "midi": "17bb8818a0ba883a86575f51040374f2083b75af8ef13093e70770a434fa6b80",
+    "hands": "fbb71caa4b63dbc7a7b3f83c85991b820ece90be08cee1dccc892af322c8882a",
+    "evidence": "a9ac3460c6b90500c0d2c18afc90914c9e89fee5cdff3c4e8e2cf746082539ae",
+    "contacts": 116
+   },
+   "result": {
+    "midi": "2ea06e939824d6afff5209c4d21ec9015c3aacf8503bf4b29832f50a62576479",
+    "hands": "002d1582404cb50c4d9a308db274f5784143b6e8a075023b5e2bd437ea1e14e0",
+    "evidence": "23df995cbfc3ba9ab9189c6c9bcd48685571e29ac88e6cc406a96a3d05b36f23",
+    "contacts": 120
+   },
+   "original_reasons": {
+    "committed line": 11,
+    "reserved cadence, finish or memory": 4,
+    "grip or carry count": 2
+   },
+   "r058_line": 2,
+   "matches_r058": true,
+   "screen": [
+    {
+     "i": 13,
+     "gate": "not one three-key grip"
+    },
+    {
+     "i": 14,
+     "free": 2,
+     "anchor": "incoming"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 13,
+     "reason": "not one three-key grip"
+    }
+   ],
+   "route": "2x3",
+   "slot": 14,
+   "event": 14,
+   "anchor": "incoming",
+   "added": 4,
+   "initial": "grip or carry count",
+   "transfers": 1,
+   "sevenths": 0,
+   "motions": 2,
+   "bindings": 8,
+   "group_lifts_ms": [
+    87.5,
+    83.594
+   ],
+   "first_to_last_ms": 531.25,
+   "added_fingers": [
+    1,
+    5,
+    5,
+    1,
+    1,
+    5
+   ]
+  },
+  {
+   "id": "r058-12",
+   "config": "344aefb746ebbf8796a5afb1a7d987ecefd3b1421a777ba21b21d18a9bfcaa92",
+   "instrument": "harpsichord",
+   "source": {
+    "midi": "db94cf2af3cb6f7e7e14686cd61e20ea9511baf27b9e72782d3874976fd29359",
+    "hands": "a236c2d182b97033527580bdae29df5b8e4eb3a6d908d8d1abb2c33cc37570c6",
+    "evidence": "a4d3f87ee9544a34b000431c4a3713d4b470e8bab2b80f31b1ec46066ad5e53c",
+    "contacts": 105
+   },
+   "full": {
+    "midi": "db94cf2af3cb6f7e7e14686cd61e20ea9511baf27b9e72782d3874976fd29359",
+    "hands": "a236c2d182b97033527580bdae29df5b8e4eb3a6d908d8d1abb2c33cc37570c6",
+    "evidence": "769ddec5edf33de20d11d60a4835a5828ede3d95cafa892ed1b10109b4be40df",
+    "contacts": 105
+   },
+   "result": {
+    "midi": "db94cf2af3cb6f7e7e14686cd61e20ea9511baf27b9e72782d3874976fd29359",
+    "hands": "a236c2d182b97033527580bdae29df5b8e4eb3a6d908d8d1abb2c33cc37570c6",
+    "evidence": "769ddec5edf33de20d11d60a4835a5828ede3d95cafa892ed1b10109b4be40df",
+    "contacts": 105
+   },
+   "original_reasons": {
+    "committed line": 9,
+    "reserved cadence, finish or memory": 4
+   },
+   "r058_line": 3,
+   "matches_r058": false,
+   "screen": [],
+   "attempts": [],
+   "route": "declined"
+  },
+  {
+   "id": "r058-13",
+   "config": "e8ca4781a7921c33241f6584f79380e7f4da78ce13a61bcc9392003d0b2f41fe",
+   "instrument": "organ",
+   "source": {
+    "midi": "81928e8cdcba104da2dc184755c5998bb6fd6c9dce37d44a2834340b2f4f2ccf",
+    "hands": "b7716d608e231b29eedcb3ed97313f4a99a7fc3adc49959000d7da29c059960a",
+    "evidence": "76196cb6b01e5bb7984d8f8c086525732f2df63dacf719b30966072548b97a35",
+    "contacts": 92
+   },
+   "full": {
+    "midi": "81928e8cdcba104da2dc184755c5998bb6fd6c9dce37d44a2834340b2f4f2ccf",
+    "hands": "b7716d608e231b29eedcb3ed97313f4a99a7fc3adc49959000d7da29c059960a",
+    "evidence": "1217f6fad47a557c53e12fb8935b00fac1e9e3bb561c3d071bccd90c2929342f",
+    "contacts": 92
+   },
+   "result": {
+    "midi": "81928e8cdcba104da2dc184755c5998bb6fd6c9dce37d44a2834340b2f4f2ccf",
+    "hands": "b7716d608e231b29eedcb3ed97313f4a99a7fc3adc49959000d7da29c059960a",
+    "evidence": "1217f6fad47a557c53e12fb8935b00fac1e9e3bb561c3d071bccd90c2929342f",
+    "contacts": 92
+   },
+   "original_reasons": {
+    "committed line": 9,
+    "reserved cadence, finish or memory": 4
+   },
+   "r058_line": 3,
+   "matches_r058": false,
+   "screen": [],
+   "attempts": [],
+   "route": "declined"
+  },
+  {
+   "id": "r058-14",
+   "config": "090f29ff139b28580fb9c7d7dfdd1a87ca56e6741d289a8218e151a49bdf63ea",
+   "instrument": "harpsichord",
+   "source": {
+    "midi": "f5a61c37161cba26014c648a0dcf3a760517a70f76a290df3c95f2773d85afac",
+    "hands": "20b02ce711f470657e6c007253dbad337418ba26e36abb9264b929df5235e33d",
+    "evidence": "5cd942fdf8f7d963773e72003bd3740b209ba076bab9f1bfc6d05664200e3bd9",
+    "contacts": 105
+   },
+   "full": {
+    "midi": "f5a61c37161cba26014c648a0dcf3a760517a70f76a290df3c95f2773d85afac",
+    "hands": "20b02ce711f470657e6c007253dbad337418ba26e36abb9264b929df5235e33d",
+    "evidence": "52650cf46582877f8cc637cfd0e6ef79932a6630d2c9f91af0ebd76212204f1d",
+    "contacts": 105
+   },
+   "result": {
+    "midi": "f5a61c37161cba26014c648a0dcf3a760517a70f76a290df3c95f2773d85afac",
+    "hands": "20b02ce711f470657e6c007253dbad337418ba26e36abb9264b929df5235e33d",
+    "evidence": "52650cf46582877f8cc637cfd0e6ef79932a6630d2c9f91af0ebd76212204f1d",
+    "contacts": 105
+   },
+   "original_reasons": {
+    "committed line": 9,
+    "reserved cadence, finish or memory": 4
+   },
+   "r058_line": 3,
+   "matches_r058": false,
+   "screen": [],
+   "attempts": [],
+   "route": "declined"
+  },
+  {
+   "id": "r058-15",
+   "config": "c83642b4458a3f231657faf587e239afcb7e54b501659156b557edbf79b3a5c9",
+   "instrument": "organ",
+   "source": {
+    "midi": "1505d65a645fabc4f69b74a487b83a75f9897e3a7d77d3a9b4c282c1eee6bef9",
+    "hands": "88cb1723a27c37c99b43cef0d9190381cb48f7e6d57d9d853642f1d786d1855a",
+    "evidence": "35e9f4096e6049724d8f13c08105790e51f4da4da282772e5c83f3868b858354",
+    "contacts": 96
+   },
+   "full": {
+    "midi": "1505d65a645fabc4f69b74a487b83a75f9897e3a7d77d3a9b4c282c1eee6bef9",
+    "hands": "88cb1723a27c37c99b43cef0d9190381cb48f7e6d57d9d853642f1d786d1855a",
+    "evidence": "3f1cf9b2b27e50d55c3ed28d3b538817e1f1d99ecb8ca631dd28dedfe8913d95",
+    "contacts": 96
+   },
+   "result": {
+    "midi": "1505d65a645fabc4f69b74a487b83a75f9897e3a7d77d3a9b4c282c1eee6bef9",
+    "hands": "88cb1723a27c37c99b43cef0d9190381cb48f7e6d57d9d853642f1d786d1855a",
+    "evidence": "3f1cf9b2b27e50d55c3ed28d3b538817e1f1d99ecb8ca631dd28dedfe8913d95",
+    "contacts": 96
+   },
+   "original_reasons": {
+    "committed line": 9,
+    "reserved cadence, finish or memory": 4
+   },
+   "r058_line": 3,
+   "matches_r058": false,
+   "screen": [],
+   "attempts": [],
+   "route": "declined"
+  },
+  {
+   "id": "r058-16",
+   "config": "c549107d76a371ca09d967e31d28cf5446ae4c30fac4a2c0b9b418050d082a7d",
+   "instrument": "harpsichord",
+   "source": {
+    "midi": "e17fd0a49ba527b159129af564400a5a4a169a8dc1bc9e5f472acaacab5602a2",
+    "hands": "042e8aa72a9e61e3fa1e6f6e2ab3323d2aaf8624008c8ed192e85bd71f3f0762",
+    "evidence": "9fe2a3f75935ea2c2c113905bc9c973865ac7c530f696dc8301eb324d2fe0cc1",
+    "contacts": 91
+   },
+   "full": {
+    "midi": "e17fd0a49ba527b159129af564400a5a4a169a8dc1bc9e5f472acaacab5602a2",
+    "hands": "042e8aa72a9e61e3fa1e6f6e2ab3323d2aaf8624008c8ed192e85bd71f3f0762",
+    "evidence": "041069b9c336d28669c725db303240a617fba1692f5ab60c6733fb0cccdbdc64",
+    "contacts": 91
+   },
+   "result": {
+    "midi": "4d51fc60cba0602ae644114876076f5b15e34789d6faf854b53ade170b1458b9",
+    "hands": "8c22367eed32122e1c8cc0297ff13fb183ea2decacf11bbb8882c5f5bf4894ca",
+    "evidence": "85c2dc67154021f090bfffb089bc28272e646f5eaddcff50ff637eece31de9dc",
+    "contacts": 95
+   },
+   "original_reasons": {
+    "committed line": 8,
+    "grip or carry count": 3,
+    "reserved cadence, finish or memory": 6
+   },
+   "r058_line": 4,
+   "matches_r058": true,
+   "screen": [
+    {
+     "i": 5,
+     "gate": "not one three-key grip"
+    },
+    {
+     "i": 9,
+     "free": 2,
+     "anchor": "incoming"
+    },
+    {
+     "i": 13,
+     "gate": "fewer than two free keys"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 5,
+     "reason": "not one three-key grip"
+    }
+   ],
+   "route": "2x3",
+   "slot": 9,
+   "event": 9,
+   "anchor": "incoming",
+   "added": 4,
+   "initial": "grip or carry count",
+   "transfers": 0,
+   "sevenths": 2,
+   "motions": 2,
+   "bindings": 6,
+   "group_lifts_ms": [
+    82.031,
+    94.531
+   ],
+   "first_to_last_ms": 532.812,
+   "added_fingers": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "r058-17",
+   "config": "a43622997b50f56ce93f1d41c39a7eeb441daf3acd659795418e4e07138fe5f5",
+   "instrument": "organ",
+   "source": {
+    "midi": "7dba2ed5a7a298a5d28732ec1c85eb7489f6daa19ca063b0078dacf808dc56c1",
+    "hands": "9017ecc0aae2205ee283d9c893c60d38507f096401c1ddf0e6a22503588ceede",
+    "evidence": "45de94a8328e97dcb8c1875c06e032370562f56194038efcd289bc69be06288b",
+    "contacts": 95
+   },
+   "full": {
+    "midi": "7dba2ed5a7a298a5d28732ec1c85eb7489f6daa19ca063b0078dacf808dc56c1",
+    "hands": "9017ecc0aae2205ee283d9c893c60d38507f096401c1ddf0e6a22503588ceede",
+    "evidence": "17187a4e2d22e4a028c75a25cba2b7bce141b567bfe15e1f368c36a55a06336a",
+    "contacts": 95
+   },
+   "result": {
+    "midi": "0c8ffb223e160faeb00bbbea95ae54f8c6bdcee70d74bf58d85bc8d929942b9a",
+    "hands": "1089c0864cb25455089d8c2d778a62bbf5131ae555c6176b51b69438c4932252",
+    "evidence": "cbca971ace6496e723bc4feb981e1b3b4ec94352ff99785f2ff9bd2ba14a6234",
+    "contacts": 99
+   },
+   "original_reasons": {
+    "committed line": 8,
+    "grip or carry count": 3,
+    "reserved cadence, finish or memory": 6
+   },
+   "r058_line": 4,
+   "matches_r058": true,
+   "screen": [
+    {
+     "i": 5,
+     "gate": "not one three-key grip"
+    },
+    {
+     "i": 9,
+     "free": 2,
+     "anchor": "incoming"
+    },
+    {
+     "i": 13,
+     "gate": "fewer than two free keys"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 5,
+     "reason": "not one three-key grip"
+    }
+   ],
+   "route": "2x3",
+   "slot": 9,
+   "event": 9,
+   "anchor": "incoming",
+   "added": 4,
+   "initial": "grip or carry count",
+   "transfers": 0,
+   "sevenths": 2,
+   "motions": 2,
+   "bindings": 7,
+   "group_lifts_ms": [
+    82.031,
+    94.531
+   ],
+   "first_to_last_ms": 532.812,
+   "added_fingers": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "r058-18",
+   "config": "bb29749743144c4aa76d63327eccc25301754c24d66095f813b7425d68cc3df0",
+   "instrument": "harpsichord",
+   "source": {
+    "midi": "70030ba6534993a7942bcaca3650c44500c388ba1722d4130dbf173c030ee28f",
+    "hands": "f360979a1fdc9b4cb462537d6b5f771a0dfdca6c7e8b858abae56799e136923a",
+    "evidence": "6e3f7dd8cf9908e92b94af0ab171e01b2a08c9b8dbc79b05bd0dcbb3332eae0d",
+    "contacts": 93
+   },
+   "full": {
+    "midi": "70030ba6534993a7942bcaca3650c44500c388ba1722d4130dbf173c030ee28f",
+    "hands": "f360979a1fdc9b4cb462537d6b5f771a0dfdca6c7e8b858abae56799e136923a",
+    "evidence": "2a12bff34003d100a4b6a2e6d08fa92f3e2460aa1418ad0f5ffd60c26df465b1",
+    "contacts": 93
+   },
+   "result": {
+    "midi": "78d773db1bf9d2b01fccb50600c1368528824e2689e228cf1f0b2d11b1cc8d1f",
+    "hands": "69248f97a99023cc74d7106356fdc15629a5f7c7ee058020b7b87db6aa9a1fa4",
+    "evidence": "749b46f9627ffe66b993ee24c1853e99239c3c6ad3596a013d475c2951f61b4b",
+    "contacts": 97
+   },
+   "original_reasons": {
+    "committed line": 8,
+    "grip or carry count": 3,
+    "reserved cadence, finish or memory": 6
+   },
+   "r058_line": 4,
+   "matches_r058": true,
+   "screen": [
+    {
+     "i": 5,
+     "gate": "not one three-key grip"
+    },
+    {
+     "i": 9,
+     "free": 2,
+     "anchor": "incoming"
+    },
+    {
+     "i": 13,
+     "gate": "fewer than two free keys"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 5,
+     "reason": "not one three-key grip"
+    }
+   ],
+   "route": "2x3",
+   "slot": 9,
+   "event": 9,
+   "anchor": "incoming",
+   "added": 4,
+   "initial": "grip or carry count",
+   "transfers": 0,
+   "sevenths": 2,
+   "motions": 2,
+   "bindings": 6,
+   "group_lifts_ms": [
+    82.031,
+    94.531
+   ],
+   "first_to_last_ms": 532.812,
+   "added_fingers": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "r058-19",
+   "config": "3bab18c4b55bcfd6045d674326ee765773696f0eb8a25c34f019e937c79dac70",
+   "instrument": "organ",
+   "source": {
+    "midi": "2d21974abab395d98288bfcb8d6179a72ca3770c1ad672a023d492f64b8a7f58",
+    "hands": "00d1a45be72a7b2ae7fe72673e32f4ba238f2a47c0a7a26531d4232c8c8851b7",
+    "evidence": "ba0743f5e44019e642409d71347fd9ad54e96c550580af322dd4e9eac9c4cee4",
+    "contacts": 91
+   },
+   "full": {
+    "midi": "2d21974abab395d98288bfcb8d6179a72ca3770c1ad672a023d492f64b8a7f58",
+    "hands": "00d1a45be72a7b2ae7fe72673e32f4ba238f2a47c0a7a26531d4232c8c8851b7",
+    "evidence": "a27326b93b7d66cc25d5ab8fd4a290692a4ce67322ee5838b8dc3573bec12818",
+    "contacts": 91
+   },
+   "result": {
+    "midi": "44426525949a0d13bb72839db04cc9a489d9302bacf4d8afce5f9510760bae18",
+    "hands": "5945aa5120ea17e8ef8984572961323d0d7974d923881bfd04238aff6cea57a3",
+    "evidence": "4805424d416fa9cf774177fae5aca7d02fb73f43112dc0318a3ad0ac991dd622",
+    "contacts": 95
+   },
+   "original_reasons": {
+    "committed line": 7,
+    "grip or carry count": 4,
+    "reserved cadence, finish or memory": 6
+   },
+   "r058_line": 4,
+   "matches_r058": true,
+   "screen": [
+    {
+     "i": 5,
+     "gate": "not one three-key grip"
+    },
+    {
+     "i": 9,
+     "free": 2,
+     "anchor": "incoming"
+    },
+    {
+     "i": 12,
+     "gate": "not one three-key grip"
+    },
+    {
+     "i": 13,
+     "gate": "fewer than two free keys"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 5,
+     "reason": "not one three-key grip"
+    }
+   ],
+   "route": "2x3",
+   "slot": 9,
+   "event": 9,
+   "anchor": "incoming",
+   "added": 4,
+   "initial": "grip or carry count",
+   "transfers": 0,
+   "sevenths": 2,
+   "motions": 2,
+   "bindings": 6,
+   "group_lifts_ms": [
+    82.031,
+    94.531
+   ],
+   "first_to_last_ms": 532.812,
+   "added_fingers": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "r058-20",
+   "config": "59f50e53ee9fc477d1e546dffa93aa3db71930020514a4c172a7be0249e65add",
+   "instrument": "harpsichord",
+   "source": {
+    "midi": "f90ffe1cc9e812c0ba5994c187c5e5979fea431227e3bf1ff35f95b585d8cb5c",
+    "hands": "760eee3bb2337fe02f0abbf78b6beea78114dd0293e78ed09f307535aff132a1",
+    "evidence": "c211b4c4e9b0de59f105a61b492f45c2d991a5de3f6347107b7e5efc4e372fbf",
+    "contacts": 94
+   },
+   "full": {
+    "midi": "f90ffe1cc9e812c0ba5994c187c5e5979fea431227e3bf1ff35f95b585d8cb5c",
+    "hands": "760eee3bb2337fe02f0abbf78b6beea78114dd0293e78ed09f307535aff132a1",
+    "evidence": "c4d04553d6bddba9f4cf93ada72cd5b2cef8fc13c0a23022cd8964889078eaef",
+    "contacts": 94
+   },
+   "result": {
+    "midi": "f90ffe1cc9e812c0ba5994c187c5e5979fea431227e3bf1ff35f95b585d8cb5c",
+    "hands": "760eee3bb2337fe02f0abbf78b6beea78114dd0293e78ed09f307535aff132a1",
+    "evidence": "c4d04553d6bddba9f4cf93ada72cd5b2cef8fc13c0a23022cd8964889078eaef",
+    "contacts": 94
+   },
+   "original_reasons": {
+    "committed line": 8,
+    "reserved cadence, finish or memory": 6,
+    "grip or carry count": 1
+   },
+   "r058_line": 5,
+   "matches_r058": false,
+   "screen": [
+    {
+     "i": 11,
+     "gate": "not one three-key grip"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 11,
+     "reason": "not one three-key grip"
+    }
+   ],
+   "route": "declined"
+  },
+  {
+   "id": "r058-21",
+   "config": "57f43770cca41ab0f57fc8d5940cfa00ef75314462cae1765cd0750e29babff3",
+   "instrument": "organ",
+   "source": {
+    "midi": "7d51a953bfd5c5e9cd8a829f889f99b315050b715df78f2acab160c82847e7c6",
+    "hands": "ef39ee41d08f1dca97e6978861b3112a1455871757ff0c4111a11a13c2890b95",
+    "evidence": "95242e86eccdfd7e3d00ed50e300ad8e10221ab39f40e9dc583c67099715c543",
+    "contacts": 85
+   },
+   "full": {
+    "midi": "7d51a953bfd5c5e9cd8a829f889f99b315050b715df78f2acab160c82847e7c6",
+    "hands": "ef39ee41d08f1dca97e6978861b3112a1455871757ff0c4111a11a13c2890b95",
+    "evidence": "53007c35689f3f132dc3212504c1a22733860f0cb18585c85dae81381005506f",
+    "contacts": 85
+   },
+   "result": {
+    "midi": "7d51a953bfd5c5e9cd8a829f889f99b315050b715df78f2acab160c82847e7c6",
+    "hands": "ef39ee41d08f1dca97e6978861b3112a1455871757ff0c4111a11a13c2890b95",
+    "evidence": "53007c35689f3f132dc3212504c1a22733860f0cb18585c85dae81381005506f",
+    "contacts": 85
+   },
+   "original_reasons": {
+    "committed line": 8,
+    "reserved cadence, finish or memory": 6,
+    "grip or carry count": 1
+   },
+   "r058_line": 5,
+   "matches_r058": true,
+   "screen": [
+    {
+     "i": 11,
+     "gate": "not one three-key grip"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 11,
+     "reason": "not one three-key grip"
+    }
+   ],
+   "route": "declined"
+  },
+  {
+   "id": "r058-22",
+   "config": "cf1ead9fcdfceda694a4e0d7c256d0266101ca896924fe8ef8d9471b890a88a9",
+   "instrument": "harpsichord",
+   "source": {
+    "midi": "9dfdd9b13d1d476b1efe66c03a84cb952a6040fc30d90b42c0150e06fa556fd5",
+    "hands": "8d421086805633b7bc18ef84a91c82c3804b9c3d093913b4679c7e88e692ed14",
+    "evidence": "a54c1a2e8b8d82c26644129f80a0ca64a9dbea591bdd126c41a2dcb91b5de1f4",
+    "contacts": 93
+   },
+   "full": {
+    "midi": "9dfdd9b13d1d476b1efe66c03a84cb952a6040fc30d90b42c0150e06fa556fd5",
+    "hands": "8d421086805633b7bc18ef84a91c82c3804b9c3d093913b4679c7e88e692ed14",
+    "evidence": "0bb1206ecd9297ade25dca3a5854bb7540b3b721bab1eca2eee9bc11ac78abbb",
+    "contacts": 93
+   },
+   "result": {
+    "midi": "9dfdd9b13d1d476b1efe66c03a84cb952a6040fc30d90b42c0150e06fa556fd5",
+    "hands": "8d421086805633b7bc18ef84a91c82c3804b9c3d093913b4679c7e88e692ed14",
+    "evidence": "0bb1206ecd9297ade25dca3a5854bb7540b3b721bab1eca2eee9bc11ac78abbb",
+    "contacts": 93
+   },
+   "original_reasons": {
+    "committed line": 8,
+    "reserved cadence, finish or memory": 6,
+    "grip or carry count": 1
+   },
+   "r058_line": 5,
+   "matches_r058": false,
+   "screen": [
+    {
+     "i": 11,
+     "gate": "not one three-key grip"
+    }
+   ],
+   "attempts": [
+    {
+     "slot": 11,
+     "reason": "not one three-key grip"
+    }
+   ],
+   "route": "declined"
+  },
+  {
+   "id": "r058-23",
+   "config": "0a983ba3ca85e43fc4510d79f15d0d96571674c40fdba0e3866bb016d92515eb",
+   "instrument": "organ",
+   "source": {
+    "midi": "286795c77e38df064ad52743af421250ba6a8df7c906bf8fba5952b2419234b9",
+    "hands": "3e42541be39b342307afb4540a4dd21cf92c5c0f03559ba2a763fe6c9ad3cfd3",
+    "evidence": "7bbf6a86e0fe826384aafe0fa72a24c8c5c807d89db36d8295659e193b3cbcb7",
+    "contacts": 93
+   },
+   "full": {
+    "midi": "286795c77e38df064ad52743af421250ba6a8df7c906bf8fba5952b2419234b9",
+    "hands": "3e42541be39b342307afb4540a4dd21cf92c5c0f03559ba2a763fe6c9ad3cfd3",
+    "evidence": "b065fa77353e7f163c2eccdbebcae67ad5a13176fcd5232f5fade5fedfa06554",
+    "contacts": 93
+   },
+   "result": {
+    "midi": "286795c77e38df064ad52743af421250ba6a8df7c906bf8fba5952b2419234b9",
+    "hands": "3e42541be39b342307afb4540a4dd21cf92c5c0f03559ba2a763fe6c9ad3cfd3",
+    "evidence": "b065fa77353e7f163c2eccdbebcae67ad5a13176fcd5232f5fade5fedfa06554",
+    "contacts": 93
+   },
+   "original_reasons": {
+    "committed line": 9,
+    "reserved cadence, finish or memory": 6
+   },
+   "r058_line": 5,
+   "matches_r058": false,
+   "screen": [],
+   "attempts": [],
+   "route": "declined"
+  }
+ ]
+}

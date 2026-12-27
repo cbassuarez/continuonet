@@ -1,0 +1,1118 @@
+{
+ "all": {
+  "equal_primary": {
+   "full": {
+    "actualBreak": 0.7281468531468531,
+    "actualThird": 0.5489864864864865,
+    "brier": 0.9658316089253522,
+    "expectedBreak": 0.8622557932987054,
+    "expectedThird": 0.6442072513869069,
+    "loss": 1.9621624193494926,
+    "thirdBrier": 0.07930087980692961,
+    "thirdLoss": 0.3222464042090984
+   },
+   "history": {
+    "actualBreak": 0.7281468531468531,
+    "actualThird": 0.5489864864864865,
+    "brier": 0.7340481901129723,
+    "expectedBreak": 0.7866580500696424,
+    "expectedThird": 0.6587781322336411,
+    "loss": 1.3646316847171442,
+    "thirdBrier": 0.08233628826182005,
+    "thirdLoss": 0.34879148101800517
+   },
+   "i8": {
+    "actualBreak": 0.7281468531468531,
+    "actualThird": 0.5489864864864865,
+    "brier": 0.9659458094102589,
+    "changedTop": 0.0,
+    "expectedBreak": 0.8625534405309379,
+    "expectedThird": 0.6449846472399254,
+    "loss": 1.9605560816844139,
+    "maxDelta": 0.004325567052809592,
+    "thirdBrier": 0.07933488718842999,
+    "thirdLoss": 0.3224068893969431
+   },
+   "meter": {
+    "actualBreak": 0.7281468531468531,
+    "actualThird": 0.5489864864864865,
+    "brier": 0.7921348357212085,
+    "expectedBreak": 0.8181289160825072,
+    "expectedThird": 0.6649792546538231,
+    "loss": 1.4657270119685961,
+    "thirdBrier": 0.08560950566921381,
+    "thirdLoss": 0.37878251403681107
+   },
+   "shuffle": {
+    "actualBreak": 0.7281468531468531,
+    "actualThird": 0.5489864864864865,
+    "brier": 0.9765034839350069,
+    "expectedBreak": 0.8792831806796578,
+    "expectedThird": 0.6413820645700795,
+    "loss": 1.787448098675091,
+    "thirdBrier": 0.08064625166618622,
+    "thirdLoss": 0.3316197770539473
+   },
+   "swap": {
+    "actualBreak": 0.7281468531468531,
+    "actualThird": 0.5489864864864865,
+    "brier": 0.8190239115079752,
+    "expectedBreak": 0.7215610908348398,
+    "expectedThird": 0.6849918174472917,
+    "loss": 1.8804974002387094,
+    "thirdBrier": 0.09068772815935791,
+    "thirdLoss": 0.38485592735273
+   },
+   "title": {
+    "actualBreak": 0.7281468531468531,
+    "actualThird": 0.5489864864864865,
+    "brier": 0.9098216660172525,
+    "expectedBreak": 0.8505650941316726,
+    "expectedThird": 0.6379487120924359,
+    "loss": 1.6733687262382233,
+    "thirdBrier": 0.07771361916235604,
+    "thirdLoss": 0.3176033417576544
+   }
+  },
+  "folds": {
+   "bach": {
+    "excluded": [
+     "130215",
+     "130367",
+     "130380",
+     "130386",
+     "130392",
+     "130604",
+     "130627",
+     "4555661"
+    ],
+    "max_replay_error": 0.0,
+    "train": [
+     "4575450",
+     "5003960",
+     "5419742",
+     "5917090",
+     "6362617"
+    ]
+   },
+   "handel": {
+    "excluded": [
+     "5917090"
+    ],
+    "max_replay_error": 0.0,
+    "train": [
+     "130215",
+     "130367",
+     "130380",
+     "130386",
+     "130392",
+     "130604",
+     "130627",
+     "4555661",
+     "4575450",
+     "5003960",
+     "5419742",
+     "6362617"
+    ]
+   }
+  },
+  "works": {
+   "bach": {
+    "decoded": {
+     "probabilities": {
+      "full": [
+       0.13215042855877043,
+       0.06821070750525493,
+       0.49475968289686983,
+       0.3048791810391051
+      ],
+      "history": [
+       0.1494899089469646,
+       0.6210018402418782,
+       0.09130634054437084,
+       0.1382019102667859
+      ],
+      "i8": [
+       0.1319089526375649,
+       0.0684844427926656,
+       0.4941826466106236,
+       0.30542395795914623
+      ],
+      "swap": [
+       0.14052645330197996,
+       0.7662172173154672,
+       0.0030443660055084203,
+       0.0902119633770446
+      ]
+     },
+     "third_unconditional": {
+      "full": 0.5639067026227521,
+      "history": 0.7114741573961292,
+      "i8": 0.565359428095984,
+      "swap": 0.7672789529563424
+     },
+     "title_top_changes": 88
+    },
+    "eligible": 88,
+    "outcomes": [
+     14,
+     48,
+     26,
+     0
+    ],
+    "scores": {
+     "full": {
+      "actualBreak": 0.8409090909090909,
+      "actualThird": 0.972972972972973,
+      "brier": 0.9531365460234196,
+      "expectedBreak": 0.8678495714412295,
+      "expectedThird": 0.942341184941246,
+      "loss": 2.116622270373026,
+      "thirdBrier": 0.02822547158812078,
+      "thirdLoss": 0.14346784356341827
+     },
+     "history": {
+      "actualBreak": 0.8409090909090909,
+      "actualThird": 0.972972972972973,
+      "brier": 0.6710546625893676,
+      "expectedBreak": 0.8505100910530355,
+      "expectedThird": 0.9567518251618534,
+      "loss": 1.2563690966468888,
+      "thirdBrier": 0.027895827947333945,
+      "thirdLoss": 0.1450548110489037
+     },
+     "i8": {
+      "actualBreak": 0.8409090909090909,
+      "actualThird": 0.972972972972973,
+      "brier": 0.9523550725619967,
+      "changedTop": 0.0,
+      "expectedBreak": 0.868091047362435,
+      "expectedThird": 0.9436433806770016,
+      "loss": 2.1114154368185925,
+      "maxDelta": 0.0024834872554367893,
+      "thirdBrier": 0.028123230893879723,
+      "thirdLoss": 0.14278644604356072
+     },
+     "meter": {
+      "actualBreak": 0.8409090909090909,
+      "actualThird": 0.972972972972973,
+      "brier": 0.6600543356741354,
+      "expectedBreak": 0.8357208173985378,
+      "expectedThird": 0.9537006369216043,
+      "loss": 1.2428072379686559,
+      "thirdBrier": 0.028106017934082794,
+      "thirdLoss": 0.1457086802919056
+     },
+     "shuffle": {
+      "actualBreak": 0.8409090909090909,
+      "actualThird": 0.972972972972973,
+      "brier": 0.8608201461873152,
+      "expectedBreak": 0.8947534308002861,
+      "expectedThird": 0.9299939899784754,
+      "loss": 1.6568277869306494,
+      "thirdBrier": 0.028947049501615536,
+      "thirdLoss": 0.14645908024028448
+     },
+     "swap": {
+      "actualBreak": 0.8409090909090909,
+      "actualThird": 0.972972972972973,
+      "brier": 0.7683672472239779,
+      "expectedBreak": 0.85947354669802,
+      "expectedThird": 0.9653755184616962,
+      "loss": 2.1406907240004274,
+      "thirdBrier": 0.0272907382778396,
+      "thirdLoss": 0.1415737597684112
+     },
+     "title": {
+      "actualBreak": 0.8409090909090909,
+      "actualThird": 0.972972972972973,
+      "brier": 0.870402450696949,
+      "expectedBreak": 0.8793377084122237,
+      "expectedThird": 0.9392931527528497,
+      "loss": 1.6908407562229106,
+      "thirdBrier": 0.028588600751906897,
+      "thirdLoss": 0.14657594595711324
+     }
+    },
+    "support": {
+     "G": {
+      "composers": 3,
+      "context_matches": 88,
+      "meter_composers": 1,
+      "meter_works": 1,
+      "works": 3
+     },
+     "S": {
+      "composers": 2,
+      "context_matches": 88,
+      "meter_composers": 1,
+      "meter_works": 1,
+      "works": 2
+     }
+    },
+    "third": 72
+   },
+   "handel": {
+    "decoded": {
+     "probabilities": {
+      "full": [
+       0.14333798484381863,
+       0.1418113228775823,
+       0.47182017620071554,
+       0.24303051607788387
+      ],
+      "history": [
+       0.27719399091375063,
+       0.37968871065427084,
+       0.18175053109144154,
+       0.161366767340537
+      ],
+      "i8": [
+       0.1429841663005593,
+       0.14166446713052663,
+       0.47289351939699403,
+       0.24245784717191987
+      ],
+      "swap": [
+       0.41635136502834047,
+       0.4603082800040893,
+       0.038508287084347115,
+       0.08483206788322324
+      ]
+     },
+     "third_unconditional": {
+      "full": 0.6075256529801768,
+      "history": 0.5613224207847155,
+      "i8": 0.6085850721885218,
+      "swap": 0.5023507966824919
+     },
+     "title_top_changes": 39
+    },
+    "eligible": 39,
+    "outcomes": [
+     15,
+     5,
+     1,
+     18
+    ],
+    "scores": {
+     "full": {
+      "actualBreak": 0.6153846153846154,
+      "actualThird": 0.125,
+      "brier": 0.978526671827285,
+      "expectedBreak": 0.8566620151561813,
+      "expectedThird": 0.34607331783256795,
+      "loss": 1.8077025683259593,
+      "thirdBrier": 0.13037628802573845,
+      "thirdLoss": 0.5010249648547785
+     },
+     "history": {
+      "actualBreak": 0.6153846153846154,
+      "actualThird": 0.125,
+      "brier": 0.797041717636577,
+      "expectedBreak": 0.7228060090862493,
+      "expectedThird": 0.3608044393054289,
+      "loss": 1.4728942727873997,
+      "thirdBrier": 0.13677674857630615,
+      "thirdLoss": 0.5525281509871066
+     },
+     "i8": {
+      "actualBreak": 0.6153846153846154,
+      "actualThird": 0.125,
+      "brier": 0.9795365462585212,
+      "changedTop": 0.0,
+      "expectedBreak": 0.8570158336994407,
+      "expectedThird": 0.3463259138028494,
+      "loss": 1.8096967265502355,
+      "maxDelta": 0.004325567052809592,
+      "thirdBrier": 0.13054654348298025,
+      "thirdLoss": 0.5020273327503255
+     },
+     "meter": {
+      "actualBreak": 0.6153846153846154,
+      "actualThird": 0.125,
+      "brier": 0.9242153357682815,
+      "expectedBreak": 0.8005370147664765,
+      "expectedThird": 0.37625787238604197,
+      "loss": 1.6886467859685363,
+      "thirdBrier": 0.14311299340434483,
+      "thirdLoss": 0.6118563477817166
+     },
+     "shuffle": {
+      "actualBreak": 0.6153846153846154,
+      "actualThird": 0.125,
+      "brier": 1.0921868216826984,
+      "expectedBreak": 0.8638129305590295,
+      "expectedThird": 0.3527701391616836,
+      "loss": 1.9180684104195325,
+      "thirdBrier": 0.1323454538307569,
+      "thirdLoss": 0.5167804738676101
+     },
+     "swap": {
+      "actualBreak": 0.6153846153846154,
+      "actualThird": 0.125,
+      "brier": 0.8696805757919726,
+      "expectedBreak": 0.5836486349716596,
+      "expectedThird": 0.404608116432887,
+      "loss": 1.6203040764769914,
+      "thirdBrier": 0.15408471804087623,
+      "thirdLoss": 0.6281380949370489
+     },
+     "title": {
+      "actualBreak": 0.6153846153846154,
+      "actualThird": 0.125,
+      "brier": 0.9492408813375559,
+      "expectedBreak": 0.8217924798511215,
+      "expectedThird": 0.33660427143202204,
+      "loss": 1.6558966962535357,
+      "thirdBrier": 0.1268386375728052,
+      "thirdLoss": 0.4886307375581956
+     }
+    },
+    "support": {
+     "G": {
+      "composers": 3,
+      "context_matches": 39,
+      "meter_composers": 2,
+      "meter_works": 4,
+      "works": 9
+     },
+     "S": {
+      "composers": 3,
+      "context_matches": 29,
+      "meter_composers": 1,
+      "meter_works": 1,
+      "works": 3
+     }
+    },
+    "third": 3
+   },
+   "handel_lower": {
+    "decoded": {
+     "probabilities": {
+      "full": [
+       0.15600671442115974,
+       0.15777960471525923,
+       0.4042866753879321,
+       0.2819270054756491
+      ],
+      "history": [
+       0.27293412777847986,
+       0.33991513848125854,
+       0.19983826028732127,
+       0.18731247345294008
+      ],
+      "i8": [
+       0.15557636242108813,
+       0.15757187047239615,
+       0.4054636778195808,
+       0.2813880892869348
+      ],
+      "swap": [
+       0.4299475175537095,
+       0.42971094993121034,
+       0.044211300727934076,
+       0.09613023178714586
+      ]
+     },
+     "third_unconditional": {
+      "full": 0.5599115551749891,
+      "history": 0.5404579863837662,
+      "i8": 0.5608413460543986,
+      "swap": 0.47929593060843784
+     },
+     "title_top_changes": 38
+    },
+    "eligible": 38,
+    "outcomes": [
+     8,
+     2,
+     1,
+     27
+    ],
+    "scores": {
+     "full": {
+      "actualBreak": 0.7894736842105263,
+      "actualThird": 0.1,
+      "brier": 0.7935909981230771,
+      "expectedBreak": 0.8439932855788402,
+      "expectedThird": 0.20939880628128754,
+      "loss": 1.4363981559851602,
+      "thirdBrier": 0.01522251500698465,
+      "thirdLoss": 0.12817769775727064
+     },
+     "history": {
+      "actualBreak": 0.7894736842105263,
+      "actualThird": 0.1,
+      "brier": 0.8132598427367599,
+      "expectedBreak": 0.7270658722215201,
+      "expectedThird": 0.2278212242209655,
+      "loss": 1.4923499717331137,
+      "thirdBrier": 0.020084672180436157,
+      "thirdLoss": 0.14762457623111466
+     },
+     "i8": {
+      "actualBreak": 0.7894736842105263,
+      "actualThird": 0.1,
+      "brier": 0.7946914783515303,
+      "changedTop": 0.0,
+      "expectedBreak": 0.8444236375789118,
+      "expectedThird": 0.20939881131019997,
+      "loss": 1.4377892942943256,
+      "maxDelta": 0.004325567052809592,
+      "thirdBrier": 0.0152109317822359,
+      "thirdLoss": 0.12815427551412714
+     },
+     "meter": {
+      "actualBreak": 0.7894736842105263,
+      "actualThird": 0.1,
+      "brier": 1.0383368732696066,
+      "expectedBreak": 0.8033896342468805,
+      "expectedThird": 0.26024885858968727,
+      "loss": 1.9530583980408338,
+      "thirdBrier": 0.030340266106394228,
+      "thirdLoss": 0.18436877938779317
+     },
+     "shuffle": {
+      "actualBreak": 0.7894736842105263,
+      "actualThird": 0.1,
+      "brier": 0.8855439273360504,
+      "expectedBreak": 0.8469666389295173,
+      "expectedThird": 0.22069504650594676,
+      "loss": 1.5153180581531849,
+      "thirdBrier": 0.018230397819892063,
+      "thirdLoss": 0.1418726184168718
+     },
+     "swap": {
+      "actualBreak": 0.7894736842105263,
+      "actualThird": 0.1,
+      "brier": 1.0410312899618746,
+      "expectedBreak": 0.5700524824462904,
+      "expectedThird": 0.28675994457928333,
+      "loss": 1.9837053880442317,
+      "thirdBrier": 0.04130752845517292,
+      "thirdLoss": 0.21713756030800901
+     },
+     "title": {
+      "actualBreak": 0.7894736842105263,
+      "actualThird": 0.1,
+      "brier": 0.7894123187169004,
+      "expectedBreak": 0.8110197927251347,
+      "expectedThird": 0.20734006704393992,
+      "loss": 1.3648180305805384,
+      "thirdBrier": 0.01461036169321853,
+      "thirdLoss": 0.12563120692777607
+     }
+    },
+    "support": {
+     "G": {
+      "composers": 3,
+      "context_matches": 38,
+      "meter_composers": 2,
+      "meter_works": 4,
+      "works": 9
+     },
+     "S": {
+      "composers": 3,
+      "context_matches": 33,
+      "meter_composers": 1,
+      "meter_works": 1,
+      "works": 3
+     }
+    },
+    "third": 3
+   }
+  }
+ },
+ "distinct": {
+  "equal_primary": {
+   "full": {
+    "actualBreak": 0.7321428571428572,
+    "actualThird": 0.5722222222222222,
+    "brier": 0.9106397882412458,
+    "expectedBreak": 0.7949297518253471,
+    "expectedThird": 0.6655006932246911,
+    "loss": 1.79982370063234,
+    "thirdBrier": 0.12098563216307029,
+    "thirdLoss": 0.42558962527491023
+   },
+   "history": {
+    "actualBreak": 0.7321428571428572,
+    "actualThird": 0.5722222222222222,
+    "brier": 0.7818435990253711,
+    "expectedBreak": 0.7647986487968222,
+    "expectedThird": 0.6835731628756119,
+    "loss": 1.4313484234279765,
+    "thirdBrier": 0.12670996751794322,
+    "thirdLoss": 0.4596842062866758
+   },
+   "i8": {
+    "actualBreak": 0.7321428571428572,
+    "actualThird": 0.5722222222222222,
+    "brier": 0.9101669620113262,
+    "changedTop": 0.0,
+    "expectedBreak": 0.7947997731655916,
+    "expectedThird": 0.6644900530300821,
+    "loss": 1.7992273041093658,
+    "maxDelta": 0.004338017482016399,
+    "thirdBrier": 0.12106116177242374,
+    "thirdLoss": 0.42610191902272254
+   },
+   "meter": {
+    "actualBreak": 0.7321428571428572,
+    "actualThird": 0.5722222222222222,
+    "brier": 0.7379346132225486,
+    "expectedBreak": 0.7666635667811228,
+    "expectedThird": 0.684721393404836,
+    "loss": 1.3567938283245289,
+    "thirdBrier": 0.12600596988576176,
+    "thirdLoss": 0.46390693104037345
+   },
+   "shuffle": {
+    "actualBreak": 0.7321428571428572,
+    "actualThird": 0.5722222222222222,
+    "brier": 0.8227290694773829,
+    "expectedBreak": 0.7885009378563577,
+    "expectedThird": 0.6661503421658042,
+    "loss": 1.561911582739874,
+    "thirdBrier": 0.1214517962025949,
+    "thirdLoss": 0.43531419083051487
+   },
+   "swap": {
+    "actualBreak": 0.7321428571428572,
+    "actualThird": 0.5722222222222222,
+    "brier": 0.8119791500634859,
+    "expectedBreak": 0.7609197901168001,
+    "expectedThird": 0.6926465480761699,
+    "loss": 1.6204657502353488,
+    "thirdBrier": 0.13031430463550456,
+    "thirdLoss": 0.48294387121317073
+   },
+   "title": {
+    "actualBreak": 0.7321428571428572,
+    "actualThird": 0.5722222222222222,
+    "brier": 0.9009223741860002,
+    "expectedBreak": 0.7961292608427524,
+    "expectedThird": 0.6578580409372181,
+    "loss": 1.7397135242987107,
+    "thirdBrier": 0.12330761995009197,
+    "thirdLoss": 0.4410972183051264
+   }
+  },
+  "folds": {
+   "bach": {
+    "excluded": [
+     "130215",
+     "130367",
+     "130380",
+     "130386",
+     "130392",
+     "130604",
+     "130627",
+     "4555661"
+    ],
+    "max_replay_error": 0.0,
+    "train": [
+     "4575450",
+     "5003960",
+     "5419742",
+     "5917090",
+     "6362617"
+    ]
+   },
+   "handel": {
+    "excluded": [
+     "5917090"
+    ],
+    "max_replay_error": 0.0,
+    "train": [
+     "130215",
+     "130367",
+     "130380",
+     "130386",
+     "130392",
+     "130604",
+     "130627",
+     "4555661",
+     "4575450",
+     "5003960",
+     "5419742",
+     "6362617"
+    ]
+   }
+  },
+  "works": {
+   "bach": {
+    "decoded": {
+     "probabilities": {
+      "full": [
+       0.21986441171948992,
+       0.08360933001007573,
+       0.3654315055370935,
+       0.3310947527333408
+      ],
+      "history": [
+       0.2369435108538967,
+       0.3662350918900925,
+       0.1251576088318955,
+       0.27166378842411504
+      ],
+      "i8": [
+       0.21986572212646172,
+       0.08348524941004722,
+       0.36512860730769897,
+       0.33152042115579206
+      ],
+      "swap": [
+       0.2164026912773675,
+       0.5405266697017291,
+       0.010907229168327235,
+       0.2321634098525763
+      ]
+     },
+     "third_unconditional": {
+      "full": 0.45329188872952997,
+      "history": 0.49477543158327547,
+      "i8": 0.45162885512300593,
+      "swap": 0.5526574046558137
+     },
+     "title_top_changes": 24
+    },
+    "eligible": 24,
+    "outcomes": [
+     6,
+     13,
+     5,
+     0
+    ],
+    "scores": {
+     "full": {
+      "actualBreak": 0.75,
+      "actualThird": 0.9444444444444444,
+      "brier": 0.9433050520179626,
+      "expectedBreak": 0.7801355882805101,
+      "expectedThird": 0.8748309893263571,
+      "loss": 1.9819548444020263,
+      "thirdBrier": 0.05833301819818994,
+      "thirdLoss": 0.2450369923522655
+     },
+     "history": {
+      "actualBreak": 0.75,
+      "actualThird": 0.9444444444444444,
+      "brier": 0.7381344301048602,
+      "expectedBreak": 0.7630564891461032,
+      "expectedThird": 0.8883610142112119,
+      "loss": 1.3740316189671216,
+      "thirdBrier": 0.057950551434971076,
+      "thirdLoss": 0.24336746388554534
+     },
+     "i8": {
+      "actualBreak": 0.75,
+      "actualThird": 0.9444444444444444,
+      "brier": 0.9436391328718399,
+      "changedTop": 0.0,
+      "expectedBreak": 0.7801342778735382,
+      "expectedThird": 0.873113696363457,
+      "loss": 1.9827840827247947,
+      "maxDelta": 0.004338017482016399,
+      "thirdBrier": 0.05845107097491656,
+      "thirdLoss": 0.2455342299860613
+     },
+     "meter": {
+      "actualBreak": 0.75,
+      "actualThird": 0.9444444444444444,
+      "brier": 0.7010355247004002,
+      "expectedBreak": 0.7636500534790782,
+      "expectedThird": 0.8958819946795256,
+      "loss": 1.317389428590962,
+      "thirdBrier": 0.057316911797367816,
+      "thirdLoss": 0.24162946309771696
+     },
+     "shuffle": {
+      "actualBreak": 0.75,
+      "actualThird": 0.9444444444444444,
+      "brier": 0.8559340475357878,
+      "expectedBreak": 0.7818728102717265,
+      "expectedThird": 0.8780606735776192,
+      "loss": 1.625523051454402,
+      "thirdBrier": 0.05812322663971942,
+      "thirdLoss": 0.24270591727892488
+     },
+     "swap": {
+      "actualBreak": 0.75,
+      "actualThird": 0.9444444444444444,
+      "brier": 0.742263459499445,
+      "expectedBreak": 0.7835973087226327,
+      "expectedThird": 0.8912463720271186,
+      "loss": 1.7050020450454577,
+      "thirdBrier": 0.0575055150895832,
+      "thirdLoss": 0.2415477704498363
+     },
+     "title": {
+      "actualBreak": 0.75,
+      "actualThird": 0.9444444444444444,
+      "brier": 0.9700747474144604,
+      "expectedBreak": 0.8076553178152635,
+      "expectedThird": 0.8582828714021492,
+      "loss": 1.9525987824762348,
+      "thirdBrier": 0.060614098979449284,
+      "thirdLoss": 0.2543305315380952
+     }
+    },
+    "support": {
+     "G": {
+      "composers": 3,
+      "context_matches": 24,
+      "meter_composers": 1,
+      "meter_works": 1,
+      "works": 3
+     },
+     "S": {
+      "composers": 2,
+      "context_matches": 24,
+      "meter_composers": 1,
+      "meter_works": 1,
+      "works": 2
+     }
+    },
+    "third": 17
+   },
+   "handel": {
+    "decoded": {
+     "probabilities": {
+      "full": [
+       0.19027608462981604,
+       0.1873416580025925,
+       0.3515770231425712,
+       0.27080523422502023
+      ],
+      "history": [
+       0.2334591915524587,
+       0.452678620763537,
+       0.12420443356719421,
+       0.18965775411680996
+      ],
+      "i8": [
+       0.190534731542355,
+       0.18845539486743262,
+       0.35019846208732897,
+       0.27081141150288335
+      ],
+      "swap": [
+       0.2617577284890325,
+       0.551923622732266,
+       0.04251442071346533,
+       0.143804228065236
+      ]
+     },
+     "third_unconditional": {
+      "full": 0.5221998843636326,
+      "history": 0.5681264485440437,
+      "i8": 0.5214430047048196,
+      "swap": 0.587348228825076
+     },
+     "title_top_changes": 21
+    },
+    "eligible": 21,
+    "outcomes": [
+     6,
+     5,
+     1,
+     9
+    ],
+    "scores": {
+     "full": {
+      "actualBreak": 0.7142857142857143,
+      "actualThird": 0.2,
+      "brier": 0.877974524464529,
+      "expectedBreak": 0.809723915370184,
+      "expectedThird": 0.45617039712302504,
+      "loss": 1.617692556862654,
+      "thirdBrier": 0.18363824612795066,
+      "thirdLoss": 0.606142258197555
+     },
+     "history": {
+      "actualBreak": 0.7142857142857143,
+      "actualThird": 0.2,
+      "brier": 0.8255527679458821,
+      "expectedBreak": 0.7665408084475412,
+      "expectedThird": 0.47878531154001186,
+      "loss": 1.4886652278888313,
+      "thirdBrier": 0.1954693836009154,
+      "thirdLoss": 0.6760009486878062
+     },
+     "i8": {
+      "actualBreak": 0.7142857142857143,
+      "actualThird": 0.2,
+      "brier": 0.8766947911508124,
+      "changedTop": 0.0,
+      "expectedBreak": 0.809465268457645,
+      "expectedThird": 0.45586640969670716,
+      "loss": 1.6156705254939372,
+      "maxDelta": 0.00411909049983325,
+      "thirdBrier": 0.18367125256993092,
+      "thirdLoss": 0.6066696080593837
+     },
+     "meter": {
+      "actualBreak": 0.7142857142857143,
+      "actualThird": 0.2,
+      "brier": 0.7748337017446969,
+      "expectedBreak": 0.7696770800831674,
+      "expectedThird": 0.47356079213014635,
+      "loss": 1.3961982280580958,
+      "thirdBrier": 0.1946950279741557,
+      "thirdLoss": 0.68618439898303
+     },
+     "shuffle": {
+      "actualBreak": 0.7142857142857143,
+      "actualThird": 0.2,
+      "brier": 0.789524091418978,
+      "expectedBreak": 0.7951290654409888,
+      "expectedThird": 0.4542400107539892,
+      "loss": 1.4983001140253462,
+      "thirdBrier": 0.18478036576547038,
+      "thirdLoss": 0.6279224643821049
+     },
+     "swap": {
+      "actualBreak": 0.7142857142857143,
+      "actualThird": 0.2,
+      "brier": 0.8816948406275267,
+      "expectedBreak": 0.7382422715109674,
+      "expectedThird": 0.4940467241252211,
+      "loss": 1.5359294554252396,
+      "thirdBrier": 0.2031230941814259,
+      "thirdLoss": 0.7243399719765051
+     },
+     "title": {
+      "actualBreak": 0.7142857142857143,
+      "actualThird": 0.2,
+      "brier": 0.8317700009575398,
+      "expectedBreak": 0.7846032038702414,
+      "expectedThird": 0.457433210472287,
+      "loss": 1.5268282661211867,
+      "thirdBrier": 0.18600114092073466,
+      "thirdLoss": 0.6278639050721576
+     }
+    },
+    "support": {
+     "G": {
+      "composers": 3,
+      "context_matches": 21,
+      "meter_composers": 2,
+      "meter_works": 4,
+      "works": 9
+     },
+     "S": {
+      "composers": 3,
+      "context_matches": 15,
+      "meter_composers": 1,
+      "meter_works": 1,
+      "works": 3
+     }
+    },
+    "third": 3
+   },
+   "handel_lower": {
+    "decoded": {
+     "probabilities": {
+      "full": [
+       0.18799707188436907,
+       0.18942302165425642,
+       0.35593692291663015,
+       0.2666429835447444
+      ],
+      "history": [
+       0.233130646996305,
+       0.45552438327320843,
+       0.12374863706790418,
+       0.18759633266258244
+      ],
+      "i8": [
+       0.1882659335802147,
+       0.1905243841185837,
+       0.35453525334094954,
+       0.2666744289602522
+      ],
+      "swap": [
+       0.26247650978878123,
+       0.5523811767692512,
+       0.041695468023838146,
+       0.14344684541812935
+      ]
+     },
+     "third_unconditional": {
+      "full": 0.5293154458743579,
+      "history": 0.5706443935235267,
+      "i8": 0.5285035529031695,
+      "swap": 0.5868381550902896
+     },
+     "title_top_changes": 18
+    },
+    "eligible": 18,
+    "outcomes": [
+     8,
+     2,
+     1,
+     7
+    ],
+    "scores": {
+     "full": {
+      "actualBreak": 0.5555555555555556,
+      "actualThird": 0.3,
+      "brier": 0.8370841967774452,
+      "expectedBreak": 0.8120029281156309,
+      "expectedThird": 0.3679008779288194,
+      "loss": 1.5354838831511386,
+      "thirdBrier": 0.018740145217304556,
+      "thirdLoss": 0.1427042535351474
+     },
+     "history": {
+      "actualBreak": 0.5555555555555556,
+      "actualThird": 0.3,
+      "brier": 0.836182000149121,
+      "expectedBreak": 0.766869353003695,
+      "expectedThird": 0.3927618600042271,
+      "loss": 1.4650702580992336,
+      "thirdBrier": 0.02244905893560284,
+      "thirdLoss": 0.1556450401520269
+     },
+     "i8": {
+      "actualBreak": 0.5555555555555556,
+      "actualThird": 0.3,
+      "brier": 0.8361083994547494,
+      "changedTop": 0.0,
+      "expectedBreak": 0.8117340664197853,
+      "expectedThird": 0.36769786804010857,
+      "loss": 1.5341529433721817,
+      "maxDelta": 0.00411909049983325,
+      "thirdBrier": 0.01871216742405829,
+      "thirdLoss": 0.14256048722772433
+     },
+     "meter": {
+      "actualBreak": 0.5555555555555556,
+      "actualThird": 0.3,
+      "brier": 0.8338004627400948,
+      "expectedBreak": 0.7692166311417288,
+      "expectedThird": 0.39485448681293556,
+      "loss": 1.4825676899214308,
+      "thirdBrier": 0.021838595231997642,
+      "thirdLoss": 0.1533872746251862
+     },
+     "shuffle": {
+      "actualBreak": 0.5555555555555556,
+      "actualThird": 0.3,
+      "brier": 0.7386988987122736,
+      "expectedBreak": 0.7911182341787424,
+      "expectedThird": 0.37663662268618386,
+      "loss": 1.3545939832859002,
+      "thirdBrier": 0.017436477567119912,
+      "thirdLoss": 0.13760629837102242
+     },
+     "swap": {
+      "actualBreak": 0.5555555555555556,
+      "actualThird": 0.3,
+      "brier": 0.9187367103620705,
+      "expectedBreak": 0.7375234902112188,
+      "expectedThird": 0.4132049593955699,
+      "loss": 1.5565736407568036,
+      "thirdBrier": 0.02740475546099505,
+      "thirdLoss": 0.17063119449893102
+     },
+     "title": {
+      "actualBreak": 0.5555555555555556,
+      "actualThird": 0.3,
+      "brier": 0.7868248265584183,
+      "expectedBreak": 0.7879179782313936,
+      "expectedThird": 0.37465782601333514,
+      "loss": 1.4351431660706429,
+      "thirdBrier": 0.018901656442001903,
+      "thirdLoss": 0.1447141692192614
+     }
+    },
+    "support": {
+     "G": {
+      "composers": 3,
+      "context_matches": 18,
+      "meter_composers": 2,
+      "meter_works": 4,
+      "works": 9
+     },
+     "S": {
+      "composers": 3,
+      "context_matches": 13,
+      "meter_composers": 1,
+      "meter_works": 1,
+      "works": 3
+     }
+    },
+    "third": 3
+   }
+  }
+ },
+ "external_sha256": "5d6eb4d1094a40b25ce8f08bb49fe5afc601d0ac169f1b6d90f2d444b4001d5a",
+ "frozen": {
+  "code": "2a426fd4979b25eff70a8382594c68ac27ce04ecec6a874b1987e13051f058ae",
+  "inventory": "1397881ebe055f4d76bf86b7a7bf5e951e0a7d5cf3c01a8dbf86163facf9ebbb",
+  "runtime": "56b651c588ee28bc0b60eb7a0704afca1dd21a4563a0913014dde205af1689f1",
+  "weights": "31643d069bd179cf21234de29fab8d7e5758ffaabf09d0fd92feb4aa057a43dc"
+ },
+ "inventory": {
+  "bach": {
+   "bars": {
+    "used": 57
+   },
+   "bounds": [
+    213,
+    270
+   ],
+   "composer": "bach",
+   "id": "897801",
+   "label": "S",
+   "meter": "6/8",
+   "part": 1,
+   "pulses": 88,
+   "role": "primary",
+   "sha256": "8212cfe62ad9af7bfad2bda671d0d9c6b5b002f4e582fcbf61a3948ae005e79e",
+   "staff": 1,
+   "unique": 24
+  },
+  "handel": {
+   "bars": {
+    "used": 11
+   },
+   "bounds": [
+    74,
+    85
+   ],
+   "composer": "handel",
+   "id": "1023551",
+   "label": "S",
+   "meter": "12/8",
+   "part": 2,
+   "pulses": 39,
+   "role": "primary",
+   "sha256": "931a4ea9c400ad22d6205c8c5a4f743a944413d6c444142ff356f767414a4cd5",
+   "staff": 1,
+   "unique": 21
+  },
+  "handel_lower": {
+   "bars": {
+    "used": 11
+   },
+   "bounds": [
+    74,
+    85
+   ],
+   "composer": "handel",
+   "id": "1023551",
+   "label": "S",
+   "meter": "12/8",
+   "part": 3,
+   "pulses": 38,
+   "role": "sensitivity",
+   "sha256": "931a4ea9c400ad22d6205c8c5a4f743a944413d6c444142ff356f767414a4cd5",
+   "staff": 1,
+   "unique": 18
+  }
+ }
+}

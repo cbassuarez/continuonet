@@ -1,0 +1,3 @@
+# Earlier decision control
+
+The one-slot treatment repaired four of five parallel-fifth cases and the short-entry treatment repaired its separate case. At index 41 every otherwise admissible inversion failed the current obligation gate. Inspect the exact earlier gesture and earlier-layer search. As a separate action on the five parallel cases, plan the very same unplayed preparation inversion one position earlier, before the preceding gesture has the opportunity to bind anything on it. Keep that preceding chord's pitches, every existing obligation and all original checks. Record the resulting scheduled contacts, physically exact obligations, any clock or bass changes, and reversals. No tuning or new blind material.

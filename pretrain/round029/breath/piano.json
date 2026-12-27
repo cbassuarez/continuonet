@@ -1,0 +1,878 @@
+{
+ "pins": {
+  "pretrain/round024/closing/returns.py": "858ff592de16ae9d0ada17503913f714ec0135ba616cd4b1b05301dce97caf28",
+  "pretrain/round024/closing/supplement.py": "5cc58aab2382973d901356d676330dbbb368b5c134f0322f853a98edd66b0216",
+  "local/pretrain/round-009/keyfiles9.py": "221d856ac49b4218541e4cc532c2a6706a77e5a3468bc6ae3111b09aee746043",
+  "local/pretrain/round-009/lab9.py": "87995204b0baacf7aa595463bbca5f42067c6f65788c28044f3a613781cbeef0",
+  "local/pretrain/round-009/sources/asap.zip": "510857083c69ce8216a09d7b350119f34da4b4be88d2cb484d82312ba3cbfc54"
+ },
+ "takes": 7,
+ "performance_issues": {},
+ "score_issues": {
+  "zero": 338
+ },
+ "rows": {
+  "default": [
+   {
+    "work": "Beethoven/Piano_Sonatas_17-3",
+    "take": 1,
+    "site": 94,
+    "score": {
+     "gap_ms": 1.207729166665672,
+     "prior_period_ms": 289.85500000000286,
+     "period_ratio": 0.004166666666663194,
+     "offset_ms": -0.0005000000129484761,
+     "brief": 0,
+     "long": 0
+    },
+    "returning": {
+     "gap_ms": 6.250000000001421,
+     "prior_period_ms": 257.29199999999963,
+     "period_ratio": 0.024291466504988223,
+     "offset_ms": 0.00033333333249174757,
+     "brief": 0,
+     "long": 0
+    },
+    "near": {
+     "gap_ms": 0,
+     "prior_period_ms": 223.4374999999993,
+     "period_ratio": 0.0,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 0
+    },
+    "same_prefix": {
+     "gap_ms": 27.083333333337123,
+     "prior_period_ms": 222.39600000000337,
+     "period_ratio": 0.12177976822126618,
+     "offset_ms": -7.812666666666246,
+     "brief": 0,
+     "long": 0
+    }
+   },
+   {
+    "work": "Chopin/Sonata_2_3rd",
+    "take": 2,
+    "site": 38,
+    "score": {
+     "gap_ms": 2.272727083322934,
+     "prior_period_ms": 1090.9089999999821,
+     "period_ratio": 0.002083333333323835,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 0
+    },
+    "returning": {
+     "gap_ms": 642.7083333333314,
+     "prior_period_ms": 1149.479499999984,
+     "period_ratio": 0.5591298786392801,
+     "offset_ms": -10.937499999982947,
+     "brief": 0,
+     "long": 1
+    },
+    "near": {
+     "gap_ms": 0,
+     "prior_period_ms": 1087.2392500000103,
+     "period_ratio": 0.0,
+     "offset_ms": -13.28141666665772,
+     "brief": 0,
+     "long": 0
+    },
+    "same_prefix": {
+     "gap_ms": 642.7083333333314,
+     "prior_period_ms": 1089.062499999983,
+     "period_ratio": 0.5901482544237282,
+     "offset_ms": -17.187500000005684,
+     "brief": 0,
+     "long": 1
+    }
+   },
+   {
+    "work": "Haydn/Keyboard_Sonatas_32-1",
+    "take": 3,
+    "site": 28,
+    "score": {
+     "gap_ms": 501.0416666666657,
+     "prior_period_ms": 500.0,
+     "period_ratio": 1.0020833333333314,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 1
+    },
+    "returning": {
+     "gap_ms": 767.8945312499934,
+     "prior_period_ms": 689.7690000000125,
+     "period_ratio": 1.113263326200481,
+     "offset_ms": 24.706062499987524,
+     "brief": 0,
+     "long": 1
+    },
+    "near": {
+     "gap_ms": 85.47000000000082,
+     "prior_period_ms": 630.6755000000023,
+     "period_ratio": 0.1355348324487455,
+     "offset_ms": -2.6709531250119767,
+     "brief": 1,
+     "long": 0
+    },
+    "same_prefix": {
+     "gap_ms": 773.2364062499926,
+     "prior_period_ms": 709.8009999999988,
+     "period_ratio": 1.0893706915741086,
+     "offset_ms": -24.70568749998847,
+     "brief": 0,
+     "long": 1
+    }
+   },
+   {
+    "work": "Haydn/Keyboard_Sonatas_32-1",
+    "take": 4,
+    "site": 28,
+    "score": {
+     "gap_ms": 501.0416666666657,
+     "prior_period_ms": 500.0,
+     "period_ratio": 1.0020833333333314,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 1
+    },
+    "returning": {
+     "gap_ms": 668.8014458333384,
+     "prior_period_ms": 748.9290000000182,
+     "period_ratio": 0.8930104800766457,
+     "offset_ms": -13.88909374999514,
+     "brief": 0,
+     "long": 1
+    },
+    "near": {
+     "gap_ms": 73.71773125000658,
+     "prior_period_ms": 712.3379999999954,
+     "period_ratio": 0.10485635742459981,
+     "offset_ms": -2.136771874994281,
+     "brief": 1,
+     "long": 0
+    },
+    "same_prefix": {
+     "gap_ms": 602.5623250000081,
+     "prior_period_ms": 730.4110000000037,
+     "period_ratio": 0.8249633767837629,
+     "offset_ms": -12.108539583323363,
+     "brief": 0,
+     "long": 1
+    }
+   },
+   {
+    "work": "Haydn/Keyboard_Sonatas_39-3",
+    "take": 5,
+    "site": 43,
+    "score": {
+     "gap_ms": 1001.0416666666657,
+     "prior_period_ms": 750.0,
+     "period_ratio": 1.334722222222221,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 1
+    },
+    "returning": {
+     "gap_ms": 950.5208333333358,
+     "prior_period_ms": 521.4849999999984,
+     "period_ratio": 1.8227194134698768,
+     "offset_ms": -0.0004999999987376214,
+     "brief": 0,
+     "long": 1
+    },
+    "near": {
+     "gap_ms": 151.6927083333357,
+     "prior_period_ms": 523.4380000000023,
+     "period_ratio": 0.2898007182003126,
+     "offset_ms": -2.929625000000158,
+     "brief": 1,
+     "long": 0
+    },
+    "same_prefix": {
+     "gap_ms": 839.84375,
+     "prior_period_ms": 497.72100000001274,
+     "period_ratio": 1.6873785715289862,
+     "offset_ms": -5.207666666677824,
+     "brief": 0,
+     "long": 1
+    }
+   },
+   {
+    "work": "Haydn/Keyboard_Sonatas_39-3",
+    "take": 5,
+    "site": 164,
+    "score": {
+     "gap_ms": 1001.0416666666799,
+     "prior_period_ms": 750.0,
+     "period_ratio": 1.33472222222224,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 1
+    },
+    "returning": {
+     "gap_ms": 799.4791666666572,
+     "prior_period_ms": 495.11800000001926,
+     "period_ratio": 1.6147245033842965,
+     "offset_ms": -2.6043333333518603,
+     "brief": 0,
+     "long": 1
+    },
+    "near": {
+     "gap_ms": 165.3645833333286,
+     "prior_period_ms": 520.8334999999948,
+     "period_ratio": 0.3169702562241533,
+     "offset_ms": -0.9761250000224209,
+     "brief": 1,
+     "long": 0
+    },
+    "same_prefix": null
+   },
+   {
+    "work": "Haydn/Keyboard_Sonatas_48-1",
+    "take": 6,
+    "site": 10,
+    "score": {
+     "gap_ms": 1251.0416666666674,
+     "prior_period_ms": 500.0,
+     "period_ratio": 2.502083333333335,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 1
+    },
+    "returning": {
+     "gap_ms": 3037.760416666668,
+     "prior_period_ms": 1148.6544999999992,
+     "period_ratio": 2.644625008361235,
+     "offset_ms": -42.96875,
+     "brief": 0,
+     "long": 1
+    },
+    "near": {
+     "gap_ms": 783.8541666666661,
+     "prior_period_ms": 1056.9660000000044,
+     "period_ratio": 0.7354918969807005,
+     "offset_ms": -25.716166666667206,
+     "brief": 0,
+     "long": 0.5
+    },
+    "same_prefix": {
+     "gap_ms": 2792.9687499999927,
+     "prior_period_ms": 1109.5920000000065,
+     "period_ratio": 2.5171132722658207,
+     "offset_ms": -44.92216666668014,
+     "brief": 0,
+     "long": 1
+    }
+   },
+   {
+    "work": "Haydn/Keyboard_Sonatas_48-1",
+    "take": 6,
+    "site": 36,
+    "score": {
+     "gap_ms": 1001.0416666666657,
+     "prior_period_ms": 500.0,
+     "period_ratio": 2.0020833333333314,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 1
+    },
+    "returning": {
+     "gap_ms": 2074.21875,
+     "prior_period_ms": 1046.875,
+     "period_ratio": 1.9813432835820894,
+     "offset_ms": -55.98974999999484,
+     "brief": 0,
+     "long": 1
+    },
+    "near": {
+     "gap_ms": 512.3697916666642,
+     "prior_period_ms": 994.628750000004,
+     "period_ratio": 0.49918964648648634,
+     "offset_ms": -46.54954166666414,
+     "brief": 0.5,
+     "long": 0.5
+    },
+    "same_prefix": {
+     "gap_ms": 2626.302083333343,
+     "prior_period_ms": 1353.2986666666602,
+     "period_ratio": 1.9406670146230511,
+     "offset_ms": -52.08316666664814,
+     "brief": 0,
+     "long": 1
+    }
+   },
+   {
+    "work": "Haydn/Keyboard_Sonatas_48-1",
+    "take": 7,
+    "site": 10,
+    "score": {
+     "gap_ms": 1251.0416666666674,
+     "prior_period_ms": 500.0,
+     "period_ratio": 2.502083333333335,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 1
+    },
+    "returning": {
+     "gap_ms": 0,
+     "prior_period_ms": 940.1040000000052,
+     "period_ratio": 0.0,
+     "offset_ms": 0.0003333333289390339,
+     "brief": 0,
+     "long": 0
+    },
+    "near": {
+     "gap_ms": 615.8854166666679,
+     "prior_period_ms": 908.2030000000057,
+     "period_ratio": 0.6452933714853641,
+     "offset_ms": -48.828125,
+     "brief": 0,
+     "long": 0.5
+    },
+    "same_prefix": {
+     "gap_ms": 0,
+     "prior_period_ms": 1050.7811666666669,
+     "period_ratio": 0.0,
+     "offset_ms": -9.765500000000316,
+     "brief": 0,
+     "long": 0
+    }
+   },
+   {
+    "work": "Haydn/Keyboard_Sonatas_48-1",
+    "take": 7,
+    "site": 36,
+    "score": {
+     "gap_ms": 1001.0416666666657,
+     "prior_period_ms": 500.0,
+     "period_ratio": 2.0020833333333314,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 1
+    },
+    "returning": {
+     "gap_ms": 1941.40625,
+     "prior_period_ms": 898.2204999999936,
+     "period_ratio": 2.161391607071998,
+     "offset_ms": -74.21866666666688,
+     "brief": 0,
+     "long": 1
+    },
+    "near": {
+     "gap_ms": 403.6458333333286,
+     "prior_period_ms": 809.570249999993,
+     "period_ratio": 0.4602618527067932,
+     "offset_ms": -40.69024999999726,
+     "brief": 0.5,
+     "long": 0.5
+    },
+    "same_prefix": {
+     "gap_ms": 0,
+     "prior_period_ms": 966.362833333335,
+     "period_ratio": 0.0,
+     "offset_ms": 8.333333312293689e-05,
+     "brief": 0,
+     "long": 0
+    }
+   }
+  ],
+  "narrow": [
+   {
+    "work": "Beethoven/Piano_Sonatas_17-3",
+    "take": 1,
+    "site": 94,
+    "score": {
+     "gap_ms": 1.207729166665672,
+     "prior_period_ms": 289.85500000000286,
+     "period_ratio": 0.004166666666663194,
+     "offset_ms": -0.0005000000129484761,
+     "brief": 0,
+     "long": 0
+    },
+    "returning": {
+     "gap_ms": 6.250000000001421,
+     "prior_period_ms": 257.29199999999963,
+     "period_ratio": 0.024291466504988223,
+     "offset_ms": 0.00033333333249174757,
+     "brief": 0,
+     "long": 0
+    },
+    "near": {
+     "gap_ms": 0,
+     "prior_period_ms": 223.4374999999993,
+     "period_ratio": 0.0,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 0
+    },
+    "same_prefix": {
+     "gap_ms": 27.083333333337123,
+     "prior_period_ms": 222.39600000000337,
+     "period_ratio": 0.12177976822126618,
+     "offset_ms": -7.812666666666246,
+     "brief": 0,
+     "long": 0
+    }
+   },
+   {
+    "work": "Chopin/Sonata_2_3rd",
+    "take": 2,
+    "site": 38,
+    "score": {
+     "gap_ms": 2.272727083322934,
+     "prior_period_ms": 1090.9089999999821,
+     "period_ratio": 0.002083333333323835,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 0
+    },
+    "returning": {
+     "gap_ms": 642.7083333333314,
+     "prior_period_ms": 1149.479499999984,
+     "period_ratio": 0.5591298786392801,
+     "offset_ms": -10.937499999982947,
+     "brief": 0,
+     "long": 1
+    },
+    "near": {
+     "gap_ms": 0,
+     "prior_period_ms": 1087.2392500000103,
+     "period_ratio": 0.0,
+     "offset_ms": -13.28141666665772,
+     "brief": 0,
+     "long": 0
+    },
+    "same_prefix": {
+     "gap_ms": 642.7083333333314,
+     "prior_period_ms": 1089.062499999983,
+     "period_ratio": 0.5901482544237282,
+     "offset_ms": -17.187500000005684,
+     "brief": 0,
+     "long": 1
+    }
+   },
+   {
+    "work": "Haydn/Keyboard_Sonatas_32-1",
+    "take": 3,
+    "site": 28,
+    "score": {
+     "gap_ms": 501.0416666666657,
+     "prior_period_ms": 500.0,
+     "period_ratio": 1.0020833333333314,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 1
+    },
+    "returning": {
+     "gap_ms": 767.8945312499934,
+     "prior_period_ms": 689.7690000000125,
+     "period_ratio": 1.113263326200481,
+     "offset_ms": 24.706062499987524,
+     "brief": 0,
+     "long": 1
+    },
+    "near": {
+     "gap_ms": 85.47000000000082,
+     "prior_period_ms": 630.6755000000023,
+     "period_ratio": 0.1355348324487455,
+     "offset_ms": -2.6709531250119767,
+     "brief": 1,
+     "long": 0
+    },
+    "same_prefix": {
+     "gap_ms": 773.2364062499926,
+     "prior_period_ms": 709.8009999999988,
+     "period_ratio": 1.0893706915741086,
+     "offset_ms": -24.70568749998847,
+     "brief": 0,
+     "long": 1
+    }
+   },
+   {
+    "work": "Haydn/Keyboard_Sonatas_32-1",
+    "take": 4,
+    "site": 28,
+    "score": {
+     "gap_ms": 501.0416666666657,
+     "prior_period_ms": 500.0,
+     "period_ratio": 1.0020833333333314,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 1
+    },
+    "returning": {
+     "gap_ms": 668.8014458333384,
+     "prior_period_ms": 748.9290000000182,
+     "period_ratio": 0.8930104800766457,
+     "offset_ms": -13.88909374999514,
+     "brief": 0,
+     "long": 1
+    },
+    "near": {
+     "gap_ms": 73.71773125000658,
+     "prior_period_ms": 712.3379999999954,
+     "period_ratio": 0.10485635742459981,
+     "offset_ms": -2.136771874994281,
+     "brief": 1,
+     "long": 0
+    },
+    "same_prefix": {
+     "gap_ms": 602.5623250000081,
+     "prior_period_ms": 730.4110000000037,
+     "period_ratio": 0.8249633767837629,
+     "offset_ms": -12.108539583323363,
+     "brief": 0,
+     "long": 1
+    }
+   },
+   {
+    "work": "Haydn/Keyboard_Sonatas_39-3",
+    "take": 5,
+    "site": 43,
+    "score": {
+     "gap_ms": 1001.0416666666657,
+     "prior_period_ms": 750.0,
+     "period_ratio": 1.334722222222221,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 1
+    },
+    "returning": {
+     "gap_ms": 950.5208333333358,
+     "prior_period_ms": 521.4849999999984,
+     "period_ratio": 1.8227194134698768,
+     "offset_ms": -0.0004999999987376214,
+     "brief": 0,
+     "long": 1
+    },
+    "near": {
+     "gap_ms": 151.6927083333357,
+     "prior_period_ms": 523.4380000000023,
+     "period_ratio": 0.2898007182003126,
+     "offset_ms": -2.929625000000158,
+     "brief": 1,
+     "long": 0
+    },
+    "same_prefix": {
+     "gap_ms": 839.84375,
+     "prior_period_ms": 497.72100000001274,
+     "period_ratio": 1.6873785715289862,
+     "offset_ms": -5.207666666677824,
+     "brief": 0,
+     "long": 1
+    }
+   },
+   {
+    "work": "Haydn/Keyboard_Sonatas_39-3",
+    "take": 5,
+    "site": 164,
+    "score": {
+     "gap_ms": 1001.0416666666799,
+     "prior_period_ms": 750.0,
+     "period_ratio": 1.33472222222224,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 1
+    },
+    "returning": {
+     "gap_ms": 799.4791666666572,
+     "prior_period_ms": 495.11800000001926,
+     "period_ratio": 1.6147245033842965,
+     "offset_ms": -2.6043333333518603,
+     "brief": 0,
+     "long": 1
+    },
+    "near": {
+     "gap_ms": 165.3645833333286,
+     "prior_period_ms": 520.8334999999948,
+     "period_ratio": 0.3169702562241533,
+     "offset_ms": -0.9761250000224209,
+     "brief": 1,
+     "long": 0
+    },
+    "same_prefix": null
+   },
+   {
+    "work": "Haydn/Keyboard_Sonatas_48-1",
+    "take": 6,
+    "site": 10,
+    "score": {
+     "gap_ms": 1251.0416666666674,
+     "prior_period_ms": 500.0,
+     "period_ratio": 2.502083333333335,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 1
+    },
+    "returning": {
+     "gap_ms": 0,
+     "prior_period_ms": 1148.6544999999992,
+     "period_ratio": 0.0,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 0
+    },
+    "near": {
+     "gap_ms": 783.8541666666661,
+     "prior_period_ms": 1056.9660000000044,
+     "period_ratio": 0.7354918969807005,
+     "offset_ms": -25.716166666667206,
+     "brief": 0,
+     "long": 0.5
+    },
+    "same_prefix": {
+     "gap_ms": 0,
+     "prior_period_ms": 1109.5920000000065,
+     "period_ratio": 0.0,
+     "offset_ms": -0.6513333333373339,
+     "brief": 0,
+     "long": 0
+    }
+   },
+   {
+    "work": "Haydn/Keyboard_Sonatas_48-1",
+    "take": 6,
+    "site": 36,
+    "score": {
+     "gap_ms": 1001.0416666666657,
+     "prior_period_ms": 500.0,
+     "period_ratio": 2.0020833333333314,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 1
+    },
+    "returning": {
+     "gap_ms": 0,
+     "prior_period_ms": 1046.875,
+     "period_ratio": 0.0,
+     "offset_ms": -2.6043333333234386,
+     "brief": 0,
+     "long": 0
+    },
+    "near": {
+     "gap_ms": 0,
+     "prior_period_ms": 994.628750000004,
+     "period_ratio": 0.0,
+     "offset_ms": -8.138083333335544,
+     "brief": 0,
+     "long": 0
+    },
+    "same_prefix": {
+     "gap_ms": 0,
+     "prior_period_ms": 1353.2986666666602,
+     "period_ratio": 0.0,
+     "offset_ms": 0.00016666666624587378,
+     "brief": 0,
+     "long": 0
+    }
+   },
+   {
+    "work": "Haydn/Keyboard_Sonatas_48-1",
+    "take": 7,
+    "site": 10,
+    "score": {
+     "gap_ms": 1251.0416666666674,
+     "prior_period_ms": 500.0,
+     "period_ratio": 2.502083333333335,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 1
+    },
+    "returning": {
+     "gap_ms": 0,
+     "prior_period_ms": 940.1040000000052,
+     "period_ratio": 0.0,
+     "offset_ms": 0.0003333333289390339,
+     "brief": 0,
+     "long": 0
+    },
+    "near": {
+     "gap_ms": 615.8854166666679,
+     "prior_period_ms": 908.2030000000057,
+     "period_ratio": 0.6452933714853641,
+     "offset_ms": -29.947916666666075,
+     "brief": 0,
+     "long": 0.5
+    },
+    "same_prefix": {
+     "gap_ms": 0,
+     "prior_period_ms": 1050.7811666666669,
+     "period_ratio": 0.0,
+     "offset_ms": -9.765500000000316,
+     "brief": 0,
+     "long": 0
+    }
+   },
+   {
+    "work": "Haydn/Keyboard_Sonatas_48-1",
+    "take": 7,
+    "site": 36,
+    "score": {
+     "gap_ms": 1001.0416666666657,
+     "prior_period_ms": 500.0,
+     "period_ratio": 2.0020833333333314,
+     "offset_ms": 0.0,
+     "brief": 0,
+     "long": 1
+    },
+    "returning": {
+     "gap_ms": 0,
+     "prior_period_ms": 898.2204999999936,
+     "period_ratio": 0.0,
+     "offset_ms": -19.531166666666877,
+     "brief": 0,
+     "long": 0
+    },
+    "near": {
+     "gap_ms": 44.270833333328596,
+     "prior_period_ms": 809.570249999993,
+     "period_ratio": 0.06170602494723184,
+     "offset_ms": -13.346499999997263,
+     "brief": 0.5,
+     "long": 0
+    },
+    "same_prefix": {
+     "gap_ms": 0,
+     "prior_period_ms": 966.362833333335,
+     "period_ratio": 0.0,
+     "offset_ms": 8.333333312293689e-05,
+     "brief": 0,
+     "long": 0
+    }
+   }
+  ]
+ },
+ "summary": {
+  "default": {
+   "returning": {
+    "pairs": 10,
+    "groups": 5,
+    "comparator": {
+     "gap_ms": 801.1305352083325,
+     "prior_period_ms": 728.5771000000015,
+     "period_ratio": 1.0004240362927497,
+     "offset_ms": -10.025061458332551,
+     "brief": 0,
+     "long": 0.75
+    },
+    "return_on_same_subset": {
+     "gap_ms": 801.1305352083325,
+     "prior_period_ms": 728.5771000000015,
+     "period_ratio": 1.0004240362927497,
+     "offset_ms": -10.025061458332551,
+     "brief": 0,
+     "long": 0.75
+    },
+    "longer": 0
+   },
+   "near": {
+    "pairs": 10,
+    "groups": 5,
+    "comparator": {
+     "gap_ms": 163.41226270833351,
+     "prior_period_ms": 689.3322500000017,
+     "period_ratio": 0.20172805481274833,
+     "offset_ms": -11.616835000000858,
+     "brief": 0.45,
+     "long": 0.1
+    },
+    "return_on_same_subset": {
+     "gap_ms": 801.1305352083325,
+     "prior_period_ms": 728.5771000000015,
+     "period_ratio": 1.0004240362927497,
+     "offset_ms": -10.025061458332551,
+     "brief": 0,
+     "long": 0.75
+    },
+    "longer": 9
+   },
+   "same_prefix": {
+    "pairs": 9,
+    "groups": 5,
+    "comparator": {
+     "gap_ms": 710.4704981250005,
+     "prior_period_ms": 729.8588333333335,
+     "period_ratio": 0.8941837400150269,
+     "offset_ms": -15.061526875000908,
+     "brief": 0,
+     "long": 0.7
+    },
+    "return_on_same_subset": {
+     "gap_ms": 816.2347018750003,
+     "prior_period_ms": 731.2137999999994,
+     "period_ratio": 1.0212235273013077,
+     "offset_ms": -9.76467812499724,
+     "brief": 0,
+     "long": 0.75
+    },
+    "longer": 4
+   }
+  },
+  "narrow": {
+   "returning": {
+    "pairs": 10,
+    "groups": 5,
+    "comparator": {
+     "gap_ms": 448.4612643749991,
+     "prior_period_ms": 728.5771000000015,
+     "period_ratio": 0.6610560413419836,
+     "offset_ms": -2.4729781249989813,
+     "brief": 0,
+     "long": 0.6
+    },
+    "return_on_same_subset": {
+     "gap_ms": 448.4612643749991,
+     "prior_period_ms": 728.5771000000015,
+     "period_ratio": 0.6610560413419836,
+     "offset_ms": -2.4729781249989813,
+     "brief": 0,
+     "long": 0.6
+    },
+    "longer": 0
+   },
+   "near": {
+    "pairs": 10,
+    "groups": 5,
+    "comparator": {
+     "gap_ms": 119.82502312500029,
+     "prior_period_ms": 689.3322500000017,
+     "period_ratio": 0.15684078110044594,
+     "offset_ms": -7.385064166667732,
+     "brief": 0.425,
+     "long": 0.05
+    },
+    "return_on_same_subset": {
+     "gap_ms": 448.4612643749991,
+     "prior_period_ms": 728.5771000000015,
+     "period_ratio": 0.6610560413419836,
+     "offset_ms": -2.4729781249989813,
+     "brief": 0,
+     "long": 0.6
+    },
+    "longer": 6
+   },
+   "same_prefix": {
+    "pairs": 9,
+    "groups": 5,
+    "comparator": {
+     "gap_ms": 439.5069564583338,
+     "prior_period_ms": 729.8588333333335,
+     "period_ratio": 0.6712947256705832,
+     "offset_ms": -10.243818541668048,
+     "brief": 0,
+     "long": 0.6
+    },
+    "return_on_same_subset": {
+     "gap_ms": 463.5654310416669,
+     "prior_period_ms": 731.2137999999994,
+     "period_ratio": 0.6818555323505416,
+     "offset_ms": -2.212594791663669,
+     "brief": 0,
+     "long": 0.6
+    },
+    "longer": 2
+   }
+  }
+ }
+}

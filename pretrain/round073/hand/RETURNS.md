@@ -1,0 +1,5 @@
+# Transfer beyond a second cut
+
+The first two gestures of the three-call probe are development material. The older and new readers now use the same B natural over G. Of 32 endings, 14 used earlier search seeds and the other 18 used consecutive new ones. The middle call played C–B♭–A♭–F–G–E♭–A♭–G. The final receiver returned to C–D–E♭–C.
+
+Change the middle in the next panel to C–D–F–E♭–G–E♭–A♭–G. This has a similar opening to the returning phrase. Neither its third nor its fourth attack matches. Preserve the actual A♭–G sonority and the preview of the next two notes. Call the middle with seed 752001. Take all 64 receivers 754018 to 754081, with both early cues for each. Keep failures. Group comparisons with and without a common opportunity. Check whether any response changed before the target pulse or lost an earlier promise. Require independent reconstruction of all remembered features from the two separately pressed and released keyboard segments. Check whether modified scheduling is confined to the beat or continues into a later free choice. No tuning on this panel.

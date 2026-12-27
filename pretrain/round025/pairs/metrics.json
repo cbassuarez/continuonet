@@ -1,0 +1,3324 @@
+{
+ "excluded": {
+  "4": {
+   "all": {
+    "counts": {
+     "compact": 257,
+     "down": 9,
+     "up": 155
+    },
+    "empirical": {
+     "down": 0.0167249,
+     "up": 0.4629504
+    },
+    "gains_over_notes": [
+     -0.0117326,
+     0.3049652,
+     0.0951239,
+     -0.0649574,
+     -0.3051526,
+     0.2013236,
+     -0.0219489
+    ],
+    "n": 421,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "brier": 0.5117232,
+      "down": 0.1666194,
+      "down_ece": 0.0019443,
+      "loss": 0.799409,
+      "mean_down": 0.0223753,
+      "mean_up": 0.4080239,
+      "up": 0.7275501,
+      "up_ece": 0.1596405
+     },
+     "combined": {
+      "brier": 0.4436661,
+      "down": 0.1680818,
+      "down_ece": 0.0290419,
+      "loss": 0.7326001,
+      "mean_down": 0.0227448,
+      "mean_up": 0.4088949,
+      "up": 0.6624978,
+      "up_ece": 0.1317488
+     },
+     "combined_recent": {
+      "brier": 0.4746371,
+      "down": 0.1569149,
+      "down_ece": 0.0179873,
+      "loss": 0.7479142,
+      "mean_down": 0.0227787,
+      "mean_up": 0.4263994,
+      "up": 0.6822009,
+      "up_ece": 0.1179682
+     },
+     "fixed": {
+      "brier": 0.6274569,
+      "down": 0.1734457,
+      "down_ece": 0.000228,
+      "loss": 0.9127972,
+      "mean_down": 0.0281494,
+      "mean_up": 0.2769414,
+      "up": 0.8329857,
+      "up_ece": 0.2930211
+     },
+     "foreign": {
+      "brier": 0.5463202,
+      "down": 0.185063,
+      "down_ece": 0.0369176,
+      "loss": 0.8524992,
+      "mean_down": 0.0235952,
+      "mean_up": 0.4213131,
+      "up": 0.7757805,
+      "up_ece": 0.1670578
+     },
+     "last": {
+      "brier": 0.4748647,
+      "down": 0.1559788,
+      "down_ece": 0.0222611,
+      "loss": 0.7387077,
+      "mean_down": 0.0244463,
+      "mean_up": 0.4335352,
+      "up": 0.6731152,
+      "up_ece": 0.1203495
+     },
+     "long": {
+      "brier": 0.4154425,
+      "down": 0.1601283,
+      "down_ece": 0.0280846,
+      "loss": 0.6648511,
+      "mean_down": 0.0240173,
+      "mean_up": 0.4251395,
+      "up": 0.5933637,
+      "up_ece": 0.138556
+     },
+     "no_deep": {
+      "brier": 0.4469763,
+      "down": 0.1532325,
+      "down_ece": 0.0198743,
+      "loss": 0.7036954,
+      "mean_down": 0.0317566,
+      "mean_up": 0.3954714,
+      "up": 0.6333635,
+      "up_ece": 0.1484042
+     },
+     "no_three": {
+      "brier": 0.4440493,
+      "down": 0.1548564,
+      "down_ece": 0.0241712,
+      "loss": 0.7005329,
+      "mean_down": 0.0296243,
+      "mean_up": 0.3467974,
+      "up": 0.6291237,
+      "up_ece": 0.1392484
+     },
+     "notes": {
+      "brier": 0.4946323,
+      "down": 0.1596712,
+      "down_ece": 0.0180101,
+      "loss": 0.7608317,
+      "mean_down": 0.0238993,
+      "mean_up": 0.4457665,
+      "up": 0.6949779,
+      "up_ece": 0.1647575
+     },
+     "other": {
+      "brier": 0.4684805,
+      "down": 0.1696038,
+      "down_ece": 0.0284814,
+      "loss": 0.7463409,
+      "mean_down": 0.0228635,
+      "mean_up": 0.4162713,
+      "up": 0.6777943,
+      "up_ece": 0.1335933
+     },
+     "recent": {
+      "brier": 0.4759145,
+      "down": 0.1559836,
+      "down_ece": 0.0217668,
+      "loss": 0.740513,
+      "mean_down": 0.0244531,
+      "mean_up": 0.4331577,
+      "up": 0.6749263,
+      "up_ece": 0.1246091
+     },
+     "reverse": {
+      "brier": 0.4619091,
+      "down": 0.1732841,
+      "down_ece": 0.0270879,
+      "loss": 0.7528132,
+      "mean_down": 0.0261534,
+      "mean_up": 0.3463304,
+      "up": 0.6810222,
+      "up_ece": 0.1400388
+     },
+     "three": {
+      "brier": 0.5035017,
+      "down": 0.167309,
+      "down_ece": 0.0219992,
+      "loss": 0.8263548,
+      "mean_down": 0.0227495,
+      "mean_up": 0.4418206,
+      "up": 0.7598404,
+      "up_ece": 0.1317412
+     }
+    },
+    "sites": 83,
+    "takes": 32
+   },
+   "deep": {
+    "counts": {
+     "compact": 233,
+     "down": 9,
+     "up": 125
+    },
+    "empirical": {
+     "down": 0.018234,
+     "up": 0.4347703
+    },
+    "n": 367,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "loss": 0.7862463,
+      "mean_down": 0.0228553,
+      "mean_up": 0.4003169
+     },
+     "combined": {
+      "loss": 0.7307541,
+      "mean_down": 0.0226403,
+      "mean_up": 0.4020256
+     },
+     "long": {
+      "loss": 0.6641603,
+      "mean_down": 0.0241722,
+      "mean_up": 0.4180634
+     },
+     "no_deep": {
+      "loss": 0.7078215,
+      "mean_down": 0.0324303,
+      "mean_up": 0.3854717
+     },
+     "notes": {
+      "loss": 0.7571189,
+      "mean_down": 0.0244878,
+      "mean_up": 0.4367205
+     }
+    },
+    "sites": 76,
+    "takes": 32
+   },
+   "free": {
+    "counts": {
+     "compact": 83,
+     "up": 33
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.3184385
+    },
+    "n": 116,
+    "players": 6,
+    "scores": {
+     "clock": {
+      "loss": 0.6557999,
+      "mean_down": 0.0246822,
+      "mean_up": 0.3369188
+     },
+     "combined": {
+      "loss": 0.5019452,
+      "mean_down": 0.0112299,
+      "mean_up": 0.3103855
+     },
+     "long": {
+      "loss": 0.5045851,
+      "mean_down": 0.0109653,
+      "mean_up": 0.3006197
+     },
+     "no_deep": {
+      "loss": 0.5524053,
+      "mean_down": 0.01408,
+      "mean_up": 0.2838503
+     },
+     "notes": {
+      "loss": 0.612404,
+      "mean_down": 0.0122146,
+      "mean_up": 0.2956895
+     }
+    },
+    "sites": 56,
+    "takes": 21
+   },
+   "inner": {
+    "counts": {
+     "compact": 27,
+     "up": 2
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.1666667
+    },
+    "gains_over_notes": [
+     -0.1329668,
+     0.3403492,
+     0.2860631,
+     0.1338391
+    ],
+    "n": 29,
+    "players": 4,
+    "scores": {
+     "clock": {
+      "brier": 0.2925986,
+      "down": 0.0366696,
+      "down_ece": 0.035994,
+      "loss": 0.4754474,
+      "mean_down": 0.023404,
+      "mean_up": 0.3399068,
+      "up": 0.4517314,
+      "up_ece": 0.2204717
+     },
+     "combined": {
+      "brier": 0.1466564,
+      "down": 0.0400483,
+      "down_ece": 0.0390668,
+      "loss": 0.2943213,
+      "mean_down": 0.0249885,
+      "mean_up": 0.3050119,
+      "up": 0.2689255,
+      "up_ece": 0.2199974
+     },
+     "combined_recent": {
+      "brier": 0.2121531,
+      "down": 0.0430233,
+      "down_ece": 0.0418177,
+      "loss": 0.3714164,
+      "mean_down": 0.0252252,
+      "mean_up": 0.3247182,
+      "up": 0.3457608,
+      "up_ece": 0.2043461
+     },
+     "fixed": {
+      "brier": 0.327597,
+      "down": 0.0380217,
+      "down_ece": 0.0372735,
+      "loss": 0.5365062,
+      "mean_down": 0.0262928,
+      "mean_up": 0.2953167,
+      "up": 0.5098437,
+      "up_ece": 0.1365908
+     },
+     "foreign": {
+      "brier": 0.1698595,
+      "down": 0.0378307,
+      "down_ece": 0.0368518,
+      "loss": 0.3159889,
+      "mean_down": 0.0227945,
+      "mean_up": 0.28876,
+      "up": 0.292808,
+      "up_ece": 0.1613497
+     },
+     "last": {
+      "brier": 0.2322847,
+      "down": 0.0460609,
+      "down_ece": 0.0446654,
+      "loss": 0.4024179,
+      "mean_down": 0.0268052,
+      "mean_up": 0.3267766,
+      "up": 0.3751143,
+      "up_ece": 0.193987
+     },
+     "long": {
+      "brier": 0.1656852,
+      "down": 0.0399861,
+      "down_ece": 0.0390106,
+      "loss": 0.3202437,
+      "mean_down": 0.0243174,
+      "mean_up": 0.3216908,
+      "up": 0.2955394,
+      "up_ece": 0.236704
+     },
+     "no_deep": {
+      "brier": 0.1518646,
+      "down": 0.0517769,
+      "down_ece": 0.0500093,
+      "loss": 0.3004829,
+      "mean_down": 0.0325506,
+      "mean_up": 0.2841487,
+      "up": 0.267189,
+      "up_ece": 0.1792967
+     },
+     "no_three": {
+      "brier": 0.1239228,
+      "down": 0.0413535,
+      "down_ece": 0.0402721,
+      "loss": 0.2670673,
+      "mean_down": 0.0295261,
+      "mean_up": 0.2348577,
+      "up": 0.2369222,
+      "up_ece": 0.1988933
+     },
+     "notes": {
+      "brier": 0.2703264,
+      "down": 0.0473844,
+      "down_ece": 0.0460286,
+      "loss": 0.4511424,
+      "mean_down": 0.026662,
+      "mean_up": 0.3493696,
+      "up": 0.4239943,
+      "up_ece": 0.1917539
+     },
+     "other": {
+      "brier": 0.1450638,
+      "down": 0.0365244,
+      "down_ece": 0.0357359,
+      "loss": 0.2915378,
+      "mean_down": 0.0246492,
+      "mean_up": 0.2833153,
+      "up": 0.2664981,
+      "up_ece": 0.2192575
+     },
+     "recent": {
+      "brier": 0.2311485,
+      "down": 0.0460943,
+      "down_ece": 0.0446957,
+      "loss": 0.401091,
+      "mean_down": 0.0268827,
+      "mean_up": 0.3257883,
+      "up": 0.373707,
+      "up_ece": 0.1934071
+     },
+     "reverse": {
+      "brier": 0.1228567,
+      "down": 0.043833,
+      "down_ece": 0.0425023,
+      "loss": 0.2626114,
+      "mean_down": 0.0290709,
+      "mean_up": 0.2382218,
+      "up": 0.2329248,
+      "up_ece": 0.193989
+     },
+     "three": {
+      "brier": 0.2193688,
+      "down": 0.0476712,
+      "down_ece": 0.046337,
+      "loss": 0.3886612,
+      "mean_down": 0.0275687,
+      "mean_up": 0.3412762,
+      "up": 0.360587,
+      "up_ece": 0.2280687
+     }
+    },
+    "sites": 21,
+    "takes": 14
+   },
+   "manual": {
+    "counts": {
+     "compact": 48,
+     "down": 3,
+     "up": 31
+    },
+    "empirical": {
+     "down": 0.0277778,
+     "up": 0.3606702
+    },
+    "n": 82,
+    "players": 6,
+    "scores": {
+     "clock": {
+      "loss": 0.7490296,
+      "mean_down": 0.0214141,
+      "mean_up": 0.4144473
+     },
+     "combined": {
+      "loss": 0.6782981,
+      "mean_down": 0.0238749,
+      "mean_up": 0.4162149
+     },
+     "long": {
+      "loss": 0.640329,
+      "mean_down": 0.0274881,
+      "mean_up": 0.4218995
+     },
+     "no_deep": {
+      "loss": 0.6479948,
+      "mean_down": 0.0373022,
+      "mean_up": 0.3690121
+     },
+     "notes": {
+      "loss": 0.7010945,
+      "mean_down": 0.030198,
+      "mean_up": 0.4435128
+     }
+    },
+    "sites": 50,
+    "takes": 6
+   },
+   "released": {
+    "counts": {
+     "compact": 7,
+     "up": 8
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.1644444
+    },
+    "n": 15,
+    "players": 3,
+    "scores": {
+     "clock": {
+      "loss": 0.931257,
+      "mean_down": 0.0160398,
+      "mean_up": 0.4976315
+     },
+     "combined": {
+      "loss": 0.5578251,
+      "mean_down": 0.0185813,
+      "mean_up": 0.3302116
+     },
+     "long": {
+      "loss": 0.5637197,
+      "mean_down": 0.0185493,
+      "mean_up": 0.3216476
+     },
+     "no_deep": {
+      "loss": 0.7429371,
+      "mean_down": 0.0233272,
+      "mean_up": 0.3829938
+     },
+     "notes": {
+      "loss": 1.0071762,
+      "mean_down": 0.0208794,
+      "mean_up": 0.5017975
+     }
+    },
+    "sites": 12,
+    "takes": 7
+   },
+   "risk": {
+    "counts": {
+     "compact": 34,
+     "up": 10
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.2
+    },
+    "n": 44,
+    "players": 4,
+    "scores": {
+     "clock": {
+      "loss": 0.620309,
+      "mean_down": 0.0235275,
+      "mean_up": 0.3395334
+     },
+     "combined": {
+      "loss": 0.4204747,
+      "mean_down": 0.0261733,
+      "mean_up": 0.2926179
+     },
+     "long": {
+      "loss": 0.4564415,
+      "mean_down": 0.0253596,
+      "mean_up": 0.3034021
+     },
+     "no_deep": {
+      "loss": 0.4507525,
+      "mean_down": 0.0334732,
+      "mean_up": 0.2736606
+     },
+     "notes": {
+      "loss": 0.5757543,
+      "mean_down": 0.0273312,
+      "mean_up": 0.356773
+     }
+    },
+    "sites": 30,
+    "takes": 16
+   }
+  },
+  "5": {
+   "all": {
+    "counts": {
+     "compact": 424,
+     "down": 10,
+     "up": 154
+    },
+    "empirical": {
+     "down": 0.0141406,
+     "up": 0.2461561
+    },
+    "gains_over_notes": [
+     0.1792019,
+     0.2016533,
+     0.0047249,
+     -0.0968747,
+     0.0426743,
+     0.1085363,
+     -0.036732
+    ],
+    "n": 588,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "brier": 0.4202257,
+      "down": 0.0996266,
+      "down_ece": 0.0184589,
+      "loss": 0.6561841,
+      "mean_down": 0.0228252,
+      "mean_up": 0.3904029,
+      "up": 0.587056,
+      "up_ece": 0.1766488
+     },
+     "combined": {
+      "brier": 0.3949038,
+      "down": 0.1061757,
+      "down_ece": 0.01134,
+      "loss": 0.6425637,
+      "mean_down": 0.0193076,
+      "mean_up": 0.3306062,
+      "up": 0.5670585,
+      "up_ece": 0.1315781
+     },
+     "combined_recent": {
+      "brier": 0.445614,
+      "down": 0.1028839,
+      "down_ece": 0.01437,
+      "loss": 0.7016108,
+      "mean_down": 0.0202419,
+      "mean_up": 0.3757455,
+      "up": 0.6265618,
+      "up_ece": 0.1810116
+     },
+     "fixed": {
+      "brier": 0.4210416,
+      "down": 0.1029683,
+      "down_ece": 0.0205565,
+      "loss": 0.6735586,
+      "mean_down": 0.0281494,
+      "mean_up": 0.2769414,
+      "up": 0.5987242,
+      "up_ece": 0.1412083
+     },
+     "foreign": {
+      "brier": 0.44495,
+      "down": 0.0996284,
+      "down_ece": 0.0091344,
+      "loss": 0.7214629,
+      "mean_down": 0.0178635,
+      "mean_up": 0.3499589,
+      "up": 0.6481696,
+      "up_ece": 0.1677049
+     },
+     "last": {
+      "brier": 0.4576944,
+      "down": 0.1022708,
+      "down_ece": 0.0151533,
+      "loss": 0.7140998,
+      "mean_down": 0.0209685,
+      "mean_up": 0.3827004,
+      "up": 0.6396662,
+      "up_ece": 0.196658
+     },
+     "long": {
+      "brier": 0.4036875,
+      "down": 0.1049128,
+      "down_ece": 0.0118213,
+      "loss": 0.6425629,
+      "mean_down": 0.0194012,
+      "mean_up": 0.352727,
+      "up": 0.5674045,
+      "up_ece": 0.1394231
+     },
+     "no_deep": {
+      "brier": 0.4195976,
+      "down": 0.110933,
+      "down_ece": 0.0241284,
+      "loss": 0.6727453,
+      "mean_down": 0.0278348,
+      "mean_up": 0.3483986,
+      "up": 0.5927376,
+      "up_ece": 0.1438341
+     },
+     "no_three": {
+      "brier": 0.3840553,
+      "down": 0.1081917,
+      "down_ece": 0.0142973,
+      "loss": 0.634295,
+      "mean_down": 0.0242134,
+      "mean_up": 0.2865423,
+      "up": 0.5554568,
+      "up_ece": 0.1144162
+     },
+     "notes": {
+      "brier": 0.4519868,
+      "down": 0.1027148,
+      "down_ece": 0.0148543,
+      "loss": 0.7001614,
+      "mean_down": 0.0210259,
+      "mean_up": 0.4043636,
+      "up": 0.6269414,
+      "up_ece": 0.210763
+     },
+     "other": {
+      "brier": 0.3827317,
+      "down": 0.1079,
+      "down_ece": 0.009304,
+      "loss": 0.6165924,
+      "mean_down": 0.0194029,
+      "mean_up": 0.3210333,
+      "up": 0.5386249,
+      "up_ece": 0.1082917
+     },
+     "recent": {
+      "brier": 0.45717,
+      "down": 0.1023427,
+      "down_ece": 0.0151066,
+      "loss": 0.7139732,
+      "mean_down": 0.0209761,
+      "mean_up": 0.3817887,
+      "up": 0.6391936,
+      "up_ece": 0.1953843
+     },
+     "reverse": {
+      "brier": 0.3677238,
+      "down": 0.1081989,
+      "down_ece": 0.0126748,
+      "loss": 0.6118823,
+      "mean_down": 0.0218995,
+      "mean_up": 0.2825115,
+      "up": 0.5344443,
+      "up_ece": 0.1145927
+     },
+     "three": {
+      "brier": 0.4305996,
+      "down": 0.1030741,
+      "down_ece": 0.0140679,
+      "loss": 0.6953792,
+      "mean_down": 0.0203818,
+      "mean_up": 0.3742586,
+      "up": 0.6217603,
+      "up_ece": 0.1809004
+     }
+    },
+    "sites": 112,
+    "takes": 34
+   },
+   "deep": {
+    "counts": {
+     "compact": 394,
+     "down": 10,
+     "up": 142
+    },
+    "empirical": {
+     "down": 0.0151609,
+     "up": 0.2527381
+    },
+    "n": 546,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "loss": 0.6649191,
+      "mean_down": 0.0232476,
+      "mean_up": 0.3815175
+     },
+     "combined": {
+      "loss": 0.6405903,
+      "mean_down": 0.0191187,
+      "mean_up": 0.3201492
+     },
+     "long": {
+      "loss": 0.6398892,
+      "mean_down": 0.0194405,
+      "mean_up": 0.3414421
+     },
+     "no_deep": {
+      "loss": 0.6714,
+      "mean_down": 0.0283242,
+      "mean_up": 0.3412975
+     },
+     "notes": {
+      "loss": 0.7050452,
+      "mean_down": 0.021336,
+      "mean_up": 0.3978362
+     }
+    },
+    "sites": 106,
+    "takes": 34
+   },
+   "free": {
+    "counts": {
+     "compact": 184,
+     "down": 3,
+     "up": 45
+    },
+    "empirical": {
+     "down": 0.0094577,
+     "up": 0.1804077
+    },
+    "n": 232,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "loss": 0.5250137,
+      "mean_down": 0.0228646,
+      "mean_up": 0.3841814
+     },
+     "combined": {
+      "loss": 0.4643543,
+      "mean_down": 0.0092614,
+      "mean_up": 0.2676224
+     },
+     "long": {
+      "loss": 0.440798,
+      "mean_down": 0.0095299,
+      "mean_up": 0.2859986
+     },
+     "no_deep": {
+      "loss": 0.4952259,
+      "mean_down": 0.0140488,
+      "mean_up": 0.2783229
+     },
+     "notes": {
+      "loss": 0.4934582,
+      "mean_down": 0.0116614,
+      "mean_up": 0.3342301
+     }
+    },
+    "sites": 89,
+    "takes": 27
+   },
+   "inner": {
+    "counts": {
+     "compact": 81,
+     "up": 1
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.0138889
+    },
+    "gains_over_notes": [
+     0.1591966,
+     -0.2996551,
+     -0.4177511,
+     0.3371856,
+     0.3347453,
+     -0.0002738
+    ],
+    "n": 82,
+    "players": 6,
+    "scores": {
+     "clock": {
+      "brier": 0.2679254,
+      "down": 0.0406353,
+      "down_ece": 0.0397847,
+      "loss": 0.4547736,
+      "mean_down": 0.0280273,
+      "mean_up": 0.3107386,
+      "up": 0.4262759,
+      "up_ece": 0.3041453
+     },
+     "combined": {
+      "brier": 0.2875465,
+      "down": 0.0479105,
+      "down_ece": 0.0464482,
+      "loss": 0.4523405,
+      "mean_down": 0.030706,
+      "mean_up": 0.280213,
+      "up": 0.4209877,
+      "up_ece": 0.2739278
+     },
+     "combined_recent": {
+      "brier": 0.3192081,
+      "down": 0.0516014,
+      "down_ece": 0.0499436,
+      "loss": 0.5087039,
+      "mean_down": 0.0320483,
+      "mean_up": 0.3137797,
+      "up": 0.4758906,
+      "up_ece": 0.3090772
+     },
+     "fixed": {
+      "brier": 0.1847807,
+      "down": 0.039934,
+      "down_ece": 0.0391222,
+      "loss": 0.3774468,
+      "mean_down": 0.0284066,
+      "mean_up": 0.2751485,
+      "up": 0.3486138,
+      "up_ece": 0.2691948
+     },
+     "foreign": {
+      "brier": 0.283833,
+      "down": 0.0476154,
+      "down_ece": 0.046179,
+      "loss": 0.4492171,
+      "mean_down": 0.0299343,
+      "mean_up": 0.2887388,
+      "up": 0.4187075,
+      "up_ece": 0.2971147
+     },
+     "last": {
+      "brier": 0.3213793,
+      "down": 0.0525943,
+      "down_ece": 0.0507968,
+      "loss": 0.5122053,
+      "mean_down": 0.0320661,
+      "mean_up": 0.3162813,
+      "up": 0.4793403,
+      "up_ece": 0.3119146
+     },
+     "long": {
+      "brier": 0.2266851,
+      "down": 0.0468423,
+      "down_ece": 0.0454222,
+      "loss": 0.4022876,
+      "mean_down": 0.0317061,
+      "mean_up": 0.263698,
+      "up": 0.3698899,
+      "up_ece": 0.2578716
+     },
+     "no_deep": {
+      "brier": 0.2339908,
+      "down": 0.0636814,
+      "down_ece": 0.0609406,
+      "loss": 0.4134712,
+      "mean_down": 0.043929,
+      "mean_up": 0.2595127,
+      "up": 0.3679276,
+      "up_ece": 0.2560498
+     },
+     "no_three": {
+      "brier": 0.1603033,
+      "down": 0.0522703,
+      "down_ece": 0.0502777,
+      "loss": 0.3169277,
+      "mean_down": 0.0383962,
+      "mean_up": 0.1972399,
+      "up": 0.2773448,
+      "up_ece": 0.190843
+     },
+     "notes": {
+      "brier": 0.2804347,
+      "down": 0.0505568,
+      "down_ece": 0.0489909,
+      "loss": 0.4712484,
+      "mean_down": 0.0326031,
+      "mean_up": 0.3121133,
+      "up": 0.4378614,
+      "up_ece": 0.3076343
+     },
+     "other": {
+      "brier": 0.3190469,
+      "down": 0.0487825,
+      "down_ece": 0.0472714,
+      "loss": 0.4806787,
+      "mean_down": 0.0292651,
+      "mean_up": 0.281584,
+      "up": 0.4508259,
+      "up_ece": 0.2913407
+     },
+     "recent": {
+      "brier": 0.3195568,
+      "down": 0.0522767,
+      "down_ece": 0.0504979,
+      "loss": 0.509903,
+      "mean_down": 0.0319921,
+      "mean_up": 0.3151978,
+      "up": 0.4771136,
+      "up_ece": 0.310751
+     },
+     "reverse": {
+      "brier": 0.1699616,
+      "down": 0.0545683,
+      "down_ece": 0.0526764,
+      "loss": 0.3264979,
+      "mean_down": 0.0387676,
+      "mean_up": 0.2056236,
+      "up": 0.2867806,
+      "up_ece": 0.200267
+     },
+     "three": {
+      "brier": 0.3737588,
+      "down": 0.0533065,
+      "down_ece": 0.0515995,
+      "loss": 0.5505805,
+      "mean_down": 0.030754,
+      "mean_up": 0.3320284,
+      "up": 0.5191699,
+      "up_ece": 0.3270356
+     }
+    },
+    "sites": 38,
+    "takes": 18
+   },
+   "manual": {
+    "counts": {
+     "compact": 97,
+     "down": 3,
+     "up": 37
+    },
+    "empirical": {
+     "down": 0.0238095,
+     "up": 0.225372
+    },
+    "n": 137,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "loss": 0.7369093,
+      "mean_down": 0.0235827,
+      "mean_up": 0.3847018
+     },
+     "combined": {
+      "loss": 0.729363,
+      "mean_down": 0.0222222,
+      "mean_up": 0.3361683
+     },
+     "long": {
+      "loss": 0.7230935,
+      "mean_down": 0.0233529,
+      "mean_up": 0.3448699
+     },
+     "no_deep": {
+      "loss": 0.7542318,
+      "mean_down": 0.0328111,
+      "mean_up": 0.3474559
+     },
+     "notes": {
+      "loss": 0.7920123,
+      "mean_down": 0.0255036,
+      "mean_up": 0.4045523
+     }
+    },
+    "sites": 85,
+    "takes": 7
+   },
+   "released": {
+    "counts": {
+     "compact": 12,
+     "up": 3
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.1805556
+    },
+    "n": 15,
+    "players": 3,
+    "scores": {
+     "clock": {
+      "loss": 0.6995978,
+      "mean_down": 0.020378,
+      "mean_up": 0.3770457
+     },
+     "combined": {
+      "loss": 0.9050823,
+      "mean_down": 0.0249303,
+      "mean_up": 0.4461871
+     },
+     "long": {
+      "loss": 0.856244,
+      "mean_down": 0.0241333,
+      "mean_up": 0.4341961
+     },
+     "no_deep": {
+      "loss": 0.9099414,
+      "mean_down": 0.0349103,
+      "mean_up": 0.4689653
+     },
+     "notes": {
+      "loss": 0.8623142,
+      "mean_down": 0.0262113,
+      "mean_up": 0.4628564
+     }
+    },
+    "sites": 13,
+    "takes": 10
+   },
+   "risk": {
+    "counts": {
+     "compact": 93,
+     "up": 4
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.0552778
+    },
+    "n": 97,
+    "players": 6,
+    "scores": {
+     "clock": {
+      "loss": 0.5258458,
+      "mean_down": 0.0267887,
+      "mean_up": 0.3273388
+     },
+     "combined": {
+      "loss": 0.5460201,
+      "mean_down": 0.0304166,
+      "mean_up": 0.2905975
+     },
+     "long": {
+      "loss": 0.5016863,
+      "mean_down": 0.0308291,
+      "mean_up": 0.2854631
+     },
+     "no_deep": {
+      "loss": 0.5392533,
+      "mean_down": 0.0434167,
+      "mean_up": 0.2953429
+     },
+     "notes": {
+      "loss": 0.5535903,
+      "mean_down": 0.0315799,
+      "mean_up": 0.3340343
+     }
+    },
+    "sites": 47,
+    "takes": 23
+   }
+  },
+  "pooled": {
+   "all": {
+    "counts": {
+     "compact": 681,
+     "down": 19,
+     "up": 309
+    },
+    "empirical": {
+     "down": 0.0154327,
+     "up": 0.3545532
+    },
+    "gains_over_notes": [
+     0.0837347,
+     0.2533092,
+     0.0499245,
+     -0.0809161,
+     -0.1312392,
+     0.15493,
+     -0.0293405
+    ],
+    "n": 1009,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "brier": 0.4659745,
+      "down": 0.133123,
+      "down_ece": 0.0082573,
+      "loss": 0.7277965,
+      "mean_down": 0.0226002,
+      "mean_up": 0.3992134,
+      "up": 0.657303,
+      "up_ece": 0.1211752
+     },
+     "combined": {
+      "brier": 0.4192849,
+      "down": 0.1371288,
+      "down_ece": 0.012344,
+      "loss": 0.6875819,
+      "mean_down": 0.0210262,
+      "mean_up": 0.3697505,
+      "up": 0.6147781,
+      "up_ece": 0.0990139
+     },
+     "combined_recent": {
+      "brier": 0.4601255,
+      "down": 0.1298994,
+      "down_ece": 0.0105067,
+      "loss": 0.7247625,
+      "mean_down": 0.0215103,
+      "mean_up": 0.4010724,
+      "up": 0.6543814,
+      "up_ece": 0.1414861
+     },
+     "fixed": {
+      "brier": 0.5242492,
+      "down": 0.138207,
+      "down_ece": 0.0103922,
+      "loss": 0.7931779,
+      "mean_down": 0.0281494,
+      "mean_up": 0.2769414,
+      "up": 0.7158549,
+      "up_ece": 0.2171147
+     },
+     "foreign": {
+      "brier": 0.4956351,
+      "down": 0.1423457,
+      "down_ece": 0.016667,
+      "loss": 0.7869811,
+      "mean_down": 0.0207294,
+      "mean_up": 0.385636,
+      "up": 0.711975,
+      "up_ece": 0.158194
+     },
+     "last": {
+      "brier": 0.4662795,
+      "down": 0.1291248,
+      "down_ece": 0.0124207,
+      "loss": 0.7264038,
+      "mean_down": 0.0227074,
+      "mean_up": 0.4081178,
+      "up": 0.6563907,
+      "up_ece": 0.1494898
+     },
+     "long": {
+      "brier": 0.409565,
+      "down": 0.1325205,
+      "down_ece": 0.0102081,
+      "loss": 0.653707,
+      "mean_down": 0.0217092,
+      "mean_up": 0.3889332,
+      "up": 0.5803841,
+      "up_ece": 0.108224
+     },
+     "no_deep": {
+      "brier": 0.4332869,
+      "down": 0.1320827,
+      "down_ece": 0.0207601,
+      "loss": 0.6882203,
+      "mean_down": 0.0297957,
+      "mean_up": 0.371935,
+      "up": 0.6130505,
+      "up_ece": 0.107475
+     },
+     "no_three": {
+      "brier": 0.4140523,
+      "down": 0.131524,
+      "down_ece": 0.0122148,
+      "loss": 0.667414,
+      "mean_down": 0.0269188,
+      "mean_up": 0.3166699,
+      "up": 0.5922903,
+      "up_ece": 0.0903173
+     },
+     "notes": {
+      "brier": 0.4733096,
+      "down": 0.131193,
+      "down_ece": 0.0108286,
+      "loss": 0.7304965,
+      "mean_down": 0.0224626,
+      "mean_up": 0.4250651,
+      "up": 0.6609597,
+      "up_ece": 0.1554193
+     },
+     "other": {
+      "brier": 0.4256061,
+      "down": 0.1387519,
+      "down_ece": 0.0124441,
+      "loss": 0.6814667,
+      "mean_down": 0.0211332,
+      "mean_up": 0.3686523,
+      "up": 0.6082096,
+      "up_ece": 0.106903
+     },
+     "recent": {
+      "brier": 0.4665423,
+      "down": 0.1291631,
+      "down_ece": 0.0123767,
+      "loss": 0.7272431,
+      "mean_down": 0.0227146,
+      "mean_up": 0.4074732,
+      "up": 0.65706,
+      "up_ece": 0.1516192
+     },
+     "reverse": {
+      "brier": 0.4148165,
+      "down": 0.1407415,
+      "down_ece": 0.0132707,
+      "loss": 0.6823477,
+      "mean_down": 0.0240265,
+      "mean_up": 0.314421,
+      "up": 0.6077333,
+      "up_ece": 0.0955721
+     },
+     "three": {
+      "brier": 0.4670506,
+      "down": 0.1351916,
+      "down_ece": 0.0126591,
+      "loss": 0.760867,
+      "mean_down": 0.0215657,
+      "mean_up": 0.4080396,
+      "up": 0.6908004,
+      "up_ece": 0.1449734
+     }
+    },
+    "sites": 195,
+    "takes": 66
+   },
+   "deep": {
+    "counts": {
+     "compact": 627,
+     "down": 19,
+     "up": 267
+    },
+    "empirical": {
+     "down": 0.0166974,
+     "up": 0.3437542
+    },
+    "n": 913,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "loss": 0.7255827,
+      "mean_down": 0.0230515,
+      "mean_up": 0.3909172
+     },
+     "combined": {
+      "loss": 0.6856722,
+      "mean_down": 0.0208795,
+      "mean_up": 0.3610874
+     },
+     "long": {
+      "loss": 0.6520247,
+      "mean_down": 0.0218064,
+      "mean_up": 0.3797527
+     },
+     "no_deep": {
+      "loss": 0.6896107,
+      "mean_down": 0.0303773,
+      "mean_up": 0.3633846
+     },
+     "notes": {
+      "loss": 0.731082,
+      "mean_down": 0.0229119,
+      "mean_up": 0.4172783
+     }
+    },
+    "sites": 182,
+    "takes": 66
+   },
+   "free": {
+    "counts": {
+     "compact": 267,
+     "down": 3,
+     "up": 78
+    },
+    "empirical": {
+     "down": 0.0047288,
+     "up": 0.2494231
+    },
+    "n": 348,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "loss": 0.5904068,
+      "mean_down": 0.0237734,
+      "mean_up": 0.3605501
+     },
+     "combined": {
+      "loss": 0.4831498,
+      "mean_down": 0.0102456,
+      "mean_up": 0.289004
+     },
+     "long": {
+      "loss": 0.4726915,
+      "mean_down": 0.0102476,
+      "mean_up": 0.2933091
+     },
+     "no_deep": {
+      "loss": 0.5238156,
+      "mean_down": 0.0140644,
+      "mean_up": 0.2810866
+     },
+     "notes": {
+      "loss": 0.5529311,
+      "mean_down": 0.011938,
+      "mean_up": 0.3149598
+     }
+    },
+    "sites": 145,
+    "takes": 48
+   },
+   "inner": {
+    "counts": {
+     "compact": 108,
+     "up": 3
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.0902778
+    },
+    "gains_over_notes": [
+     -0.1329668,
+     0.2497729,
+     -0.2996551,
+     -0.4177511,
+     0.3371856,
+     0.3104043,
+     0.0667826
+    ],
+    "n": 111,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "brier": 0.280262,
+      "down": 0.0386524,
+      "down_ece": 0.0378894,
+      "loss": 0.4651105,
+      "mean_down": 0.0257156,
+      "mean_up": 0.3253227,
+      "up": 0.4390037,
+      "up_ece": 0.2420925
+     },
+     "combined": {
+      "brier": 0.2171014,
+      "down": 0.0439794,
+      "down_ece": 0.0427575,
+      "loss": 0.3733309,
+      "mean_down": 0.0278472,
+      "mean_up": 0.2926125,
+      "up": 0.3449566,
+      "up_ece": 0.2469626
+     },
+     "combined_recent": {
+      "brier": 0.2656806,
+      "down": 0.0473124,
+      "down_ece": 0.0458807,
+      "loss": 0.4400602,
+      "mean_down": 0.0286367,
+      "mean_up": 0.3192489,
+      "up": 0.4108257,
+      "up_ece": 0.2567117
+     },
+     "fixed": {
+      "brier": 0.2561889,
+      "down": 0.0389778,
+      "down_ece": 0.0381978,
+      "loss": 0.4569765,
+      "mean_down": 0.0273497,
+      "mean_up": 0.2852326,
+      "up": 0.4292287,
+      "up_ece": 0.2028928
+     },
+     "foreign": {
+      "brier": 0.2268463,
+      "down": 0.0427231,
+      "down_ece": 0.0415154,
+      "loss": 0.382603,
+      "mean_down": 0.0263644,
+      "mean_up": 0.2887494,
+      "up": 0.3557577,
+      "up_ece": 0.2118922
+     },
+     "last": {
+      "brier": 0.276832,
+      "down": 0.0493276,
+      "down_ece": 0.0477311,
+      "loss": 0.4573116,
+      "mean_down": 0.0294356,
+      "mean_up": 0.321529,
+      "up": 0.4272273,
+      "up_ece": 0.2403131
+     },
+     "long": {
+      "brier": 0.1961851,
+      "down": 0.0434142,
+      "down_ece": 0.0422164,
+      "loss": 0.3612656,
+      "mean_down": 0.0280117,
+      "mean_up": 0.2926944,
+      "up": 0.3327147,
+      "up_ece": 0.2179418
+     },
+     "no_deep": {
+      "brier": 0.1929277,
+      "down": 0.0577291,
+      "down_ece": 0.055475,
+      "loss": 0.3569771,
+      "mean_down": 0.0382398,
+      "mean_up": 0.2718307,
+      "up": 0.3175583,
+      "up_ece": 0.2091295
+     },
+     "no_three": {
+      "brier": 0.142113,
+      "down": 0.0468119,
+      "down_ece": 0.0452749,
+      "loss": 0.2919975,
+      "mean_down": 0.0339611,
+      "mean_up": 0.2160488,
+      "up": 0.2571335,
+      "up_ece": 0.1948682
+     },
+     "notes": {
+      "brier": 0.2753805,
+      "down": 0.0489706,
+      "down_ece": 0.0475097,
+      "loss": 0.4611954,
+      "mean_down": 0.0296326,
+      "mean_up": 0.3307415,
+      "up": 0.4309278,
+      "up_ece": 0.2496941
+     },
+     "other": {
+      "brier": 0.2320554,
+      "down": 0.0426534,
+      "down_ece": 0.0415036,
+      "loss": 0.3861082,
+      "mean_down": 0.0269571,
+      "mean_up": 0.2824497,
+      "up": 0.358662,
+      "up_ece": 0.1990604
+     },
+     "recent": {
+      "brier": 0.2753527,
+      "down": 0.0491855,
+      "down_ece": 0.0475968,
+      "loss": 0.455497,
+      "mean_down": 0.0294374,
+      "mean_up": 0.320493,
+      "up": 0.4254103,
+      "up_ece": 0.2520791
+     },
+     "reverse": {
+      "brier": 0.1464092,
+      "down": 0.0492007,
+      "down_ece": 0.0475893,
+      "loss": 0.2945546,
+      "mean_down": 0.0339193,
+      "mean_up": 0.2219227,
+      "up": 0.2598527,
+      "up_ece": 0.1858922
+     },
+     "three": {
+      "brier": 0.2965638,
+      "down": 0.0504889,
+      "down_ece": 0.0489683,
+      "loss": 0.4696208,
+      "mean_down": 0.0291613,
+      "mean_up": 0.3366523,
+      "up": 0.4398785,
+      "up_ece": 0.2553003
+     }
+    },
+    "sites": 59,
+    "takes": 32
+   },
+   "manual": {
+    "counts": {
+     "compact": 145,
+     "down": 6,
+     "up": 68
+    },
+    "empirical": {
+     "down": 0.0257937,
+     "up": 0.2930211
+    },
+    "n": 219,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "loss": 0.7429694,
+      "mean_down": 0.0224984,
+      "mean_up": 0.3995746
+     },
+     "combined": {
+      "loss": 0.7038306,
+      "mean_down": 0.0230485,
+      "mean_up": 0.3761916
+     },
+     "long": {
+      "loss": 0.6817112,
+      "mean_down": 0.0254205,
+      "mean_up": 0.3833847
+     },
+     "no_deep": {
+      "loss": 0.7011133,
+      "mean_down": 0.0350567,
+      "mean_up": 0.358234
+     },
+     "notes": {
+      "loss": 0.7465534,
+      "mean_down": 0.0278508,
+      "mean_up": 0.4240326
+     }
+    },
+    "sites": 135,
+    "takes": 13
+   },
+   "released": {
+    "counts": {
+     "compact": 19,
+     "up": 11
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.1725
+    },
+    "n": 30,
+    "players": 4,
+    "scores": {
+     "clock": {
+      "loss": 0.8154274,
+      "mean_down": 0.0182089,
+      "mean_up": 0.4373386
+     },
+     "combined": {
+      "loss": 0.7314537,
+      "mean_down": 0.0217558,
+      "mean_up": 0.3881993
+     },
+     "long": {
+      "loss": 0.7099819,
+      "mean_down": 0.0213413,
+      "mean_up": 0.3779219
+     },
+     "no_deep": {
+      "loss": 0.8264392,
+      "mean_down": 0.0291187,
+      "mean_up": 0.4259796
+     },
+     "notes": {
+      "loss": 0.9347452,
+      "mean_down": 0.0235453,
+      "mean_up": 0.482327
+     }
+    },
+    "sites": 25,
+    "takes": 17
+   },
+   "risk": {
+    "counts": {
+     "compact": 127,
+     "up": 14
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.1276389
+    },
+    "n": 141,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "loss": 0.5730774,
+      "mean_down": 0.0251581,
+      "mean_up": 0.3334361
+     },
+     "combined": {
+      "loss": 0.4832474,
+      "mean_down": 0.028295,
+      "mean_up": 0.2916077
+     },
+     "long": {
+      "loss": 0.4790639,
+      "mean_down": 0.0280944,
+      "mean_up": 0.2944326
+     },
+     "no_deep": {
+      "loss": 0.4950029,
+      "mean_down": 0.038445,
+      "mean_up": 0.2845017
+     },
+     "notes": {
+      "loss": 0.5646723,
+      "mean_down": 0.0294556,
+      "mean_up": 0.3454036
+     }
+    },
+    "sites": 77,
+    "takes": 39
+   }
+  }
+ },
+ "frozen": {
+  "extraction": "7087ca754ba7e2d508d380f15466e98288e480eac41d37674091dd28d78de4c7",
+  "fit": "bd9113c646bd2ffb6ae875699d808a8b36a68cb68df723e8c8695eca67abb6bd",
+  "inventory": "e603b86baa9043127d0fc87068dd66fe332319aa20df180318b12ddac8b23bb0",
+  "law": "fcd99a579f46c51070755a294b9b93b344d1d66e57801ccfff0911f5bfe82cea",
+  "plan": "c7d2c782f2e354334a22f22447ef1255d1b4f50c31f88169a809ba33c4dd5c7e",
+  "weights": "b94d4d81bfce1840f9affb88e00062238cf044e570b1a6be1ff5d8847134c6dd"
+ },
+ "gates": {
+  "all": {
+   "conditions": {
+    "brier": true,
+    "clock": true,
+    "combined_recent": true,
+    "foreign": true,
+    "long": false,
+    "majority": true,
+    "minimum": true,
+    "no_three": false,
+    "notes": true,
+    "reverse": false
+   },
+   "directions": {
+    "down": {
+     "binary_clock": false,
+     "binary_notes": false,
+     "binary_recent": false,
+     "binary_reverse": true,
+     "calibration": true,
+     "players": 6,
+     "support": true,
+     "train": 24
+    },
+    "up": {
+     "binary_clock": true,
+     "binary_notes": true,
+     "binary_recent": true,
+     "binary_reverse": false,
+     "calibration": false,
+     "players": 7,
+     "support": true,
+     "train": 278
+    }
+   }
+  },
+  "inner": {
+   "conditions": {
+    "brier": false,
+    "clock": true,
+    "combined_recent": true,
+    "foreign": false,
+    "long": false,
+    "majority": false,
+    "minimum": false,
+    "no_three": false,
+    "notes": true,
+    "reverse": false
+   },
+   "directions": {
+    "down": {
+     "binary_clock": false,
+     "binary_notes": true,
+     "binary_recent": true,
+     "binary_reverse": true,
+     "calibration": true,
+     "players": 2,
+     "support": false,
+     "train": 2
+    },
+    "up": {
+     "binary_clock": true,
+     "binary_notes": true,
+     "binary_recent": true,
+     "binary_reverse": false,
+     "calibration": false,
+     "players": 2,
+     "support": false,
+     "train": 6
+    }
+   }
+  }
+ },
+ "shared": {
+  "4": {
+   "all": {
+    "counts": {
+     "compact": 257,
+     "down": 9,
+     "up": 155
+    },
+    "empirical": {
+     "down": 0.0167249,
+     "up": 0.4629504
+    },
+    "gains_over_notes": [
+     -0.014395,
+     0.2535002,
+     0.0909582,
+     0.0223419,
+     -0.0549619,
+     0.1771929,
+     0.0164835
+    ],
+    "n": 421,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "brier": 0.4972559,
+      "down": 0.1561956,
+      "down_ece": 0.0014944,
+      "loss": 0.769544,
+      "mean_down": 0.0223911,
+      "mean_up": 0.4081075,
+      "up": 0.7011862,
+      "up_ece": 0.132148
+     },
+     "combined": {
+      "brier": 0.3954503,
+      "down": 0.1221584,
+      "down_ece": 0.0183726,
+      "loss": 0.6357286,
+      "mean_down": 0.0205794,
+      "mean_up": 0.431038,
+      "up": 0.5754637,
+      "up_ece": 0.1234683
+     },
+     "combined_recent": {
+      "brier": 0.4378824,
+      "down": 0.1197368,
+      "down_ece": 0.0264785,
+      "loss": 0.6830789,
+      "mean_down": 0.0211391,
+      "mean_up": 0.4361741,
+      "up": 0.6269756,
+      "up_ece": 0.1046169
+     },
+     "fixed": {
+      "brier": 0.579869,
+      "down": 0.1623623,
+      "down_ece": 0.0006767,
+      "loss": 0.8435013,
+      "mean_down": 0.0281494,
+      "mean_up": 0.2769414,
+      "up": 0.7679572,
+      "up_ece": 0.1851979
+     },
+     "foreign": {
+      "brier": 0.5101607,
+      "down": 0.1298559,
+      "down_ece": 0.0156589,
+      "loss": 0.7967599,
+      "mean_down": 0.0211632,
+      "mean_up": 0.4205533,
+      "up": 0.7345298,
+      "up_ece": 0.1308872
+     },
+     "last": {
+      "brier": 0.4413198,
+      "down": 0.1186361,
+      "down_ece": 0.0409608,
+      "loss": 0.6772007,
+      "mean_down": 0.0230359,
+      "mean_up": 0.442291,
+      "up": 0.6213745,
+      "up_ece": 0.1050213
+     },
+     "long": {
+      "brier": 0.3886121,
+      "down": 0.1195816,
+      "down_ece": 0.0336406,
+      "loss": 0.6108568,
+      "mean_down": 0.0217607,
+      "mean_up": 0.442741,
+      "up": 0.5505316,
+      "up_ece": 0.108839
+     },
+     "no_deep": {
+      "brier": 0.4102572,
+      "down": 0.1188167,
+      "down_ece": 0.0355175,
+      "loss": 0.6488521,
+      "mean_down": 0.0276781,
+      "mean_up": 0.406687,
+      "up": 0.5888058,
+      "up_ece": 0.0969009
+     },
+     "no_three": {
+      "brier": 0.3971949,
+      "down": 0.1204218,
+      "down_ece": 0.0250498,
+      "loss": 0.6242627,
+      "mean_down": 0.0246886,
+      "mean_up": 0.36666,
+      "up": 0.5636942,
+      "up_ece": 0.1273391
+     },
+     "notes": {
+      "brier": 0.4608124,
+      "down": 0.121706,
+      "down_ece": 0.0291506,
+      "loss": 0.7058885,
+      "mean_down": 0.0228112,
+      "mean_up": 0.445333,
+      "up": 0.6503457,
+      "up_ece": 0.1296812
+     },
+     "other": {
+      "brier": 0.4247331,
+      "down": 0.1247672,
+      "down_ece": 0.0171162,
+      "loss": 0.6653246,
+      "mean_down": 0.0203065,
+      "mean_up": 0.4381376,
+      "up": 0.6066659,
+      "up_ece": 0.1133191
+     },
+     "recent": {
+      "brier": 0.4412911,
+      "down": 0.1186368,
+      "down_ece": 0.040932,
+      "loss": 0.6773004,
+      "mean_down": 0.0229959,
+      "mean_up": 0.4433505,
+      "up": 0.6215195,
+      "up_ece": 0.0953354
+     },
+     "reverse": {
+      "brier": 0.410234,
+      "down": 0.1232582,
+      "down_ece": 0.0169732,
+      "loss": 0.6467671,
+      "mean_down": 0.0245332,
+      "mean_up": 0.3588352,
+      "up": 0.5865191,
+      "up_ece": 0.1144509
+     },
+     "three": {
+      "brier": 0.4524179,
+      "down": 0.1233013,
+      "down_ece": 0.0319484,
+      "loss": 0.7376268,
+      "mean_down": 0.0208095,
+      "mean_up": 0.448289,
+      "up": 0.6808036,
+      "up_ece": 0.1207252
+     }
+    },
+    "sites": 83,
+    "takes": 32
+   },
+   "deep": {
+    "counts": {
+     "compact": 233,
+     "down": 9,
+     "up": 125
+    },
+    "empirical": {
+     "down": 0.018234,
+     "up": 0.4347703
+    },
+    "n": 367,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "loss": 0.7539636,
+      "mean_down": 0.0229011,
+      "mean_up": 0.4005023
+     },
+     "combined": {
+      "loss": 0.6329798,
+      "mean_down": 0.0206095,
+      "mean_up": 0.4246268
+     },
+     "long": {
+      "loss": 0.6080321,
+      "mean_down": 0.0220718,
+      "mean_up": 0.4364858
+     },
+     "no_deep": {
+      "loss": 0.6505397,
+      "mean_down": 0.0285228,
+      "mean_up": 0.3968265
+     },
+     "notes": {
+      "loss": 0.6994706,
+      "mean_down": 0.0235809,
+      "mean_up": 0.4361734
+     }
+    },
+    "sites": 76,
+    "takes": 32
+   },
+   "free": {
+    "counts": {
+     "compact": 83,
+     "up": 33
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.3184385
+    },
+    "n": 116,
+    "players": 6,
+    "scores": {
+     "clock": {
+      "loss": 0.6396878,
+      "mean_down": 0.0249856,
+      "mean_up": 0.334783
+     },
+     "combined": {
+      "loss": 0.483096,
+      "mean_down": 0.0101417,
+      "mean_up": 0.3200565
+     },
+     "long": {
+      "loss": 0.4918564,
+      "mean_down": 0.0104715,
+      "mean_up": 0.3130097
+     },
+     "no_deep": {
+      "loss": 0.526036,
+      "mean_down": 0.0133276,
+      "mean_up": 0.2915259
+     },
+     "notes": {
+      "loss": 0.5731168,
+      "mean_down": 0.0123908,
+      "mean_up": 0.2926867
+     }
+    },
+    "sites": 56,
+    "takes": 21
+   },
+   "inner": {
+    "counts": {
+     "compact": 27,
+     "up": 2
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.1666667
+    },
+    "gains_over_notes": [
+     -0.1399725,
+     0.2569259,
+     0.2525695,
+     0.028415
+    ],
+    "n": 29,
+    "players": 4,
+    "scores": {
+     "clock": {
+      "brier": 0.2962998,
+      "down": 0.0374032,
+      "down_ece": 0.0367019,
+      "loss": 0.483926,
+      "mean_down": 0.0246497,
+      "mean_up": 0.3427623,
+      "up": 0.4589238,
+      "up_ece": 0.2315844
+     },
+     "combined": {
+      "brier": 0.1803467,
+      "down": 0.0384928,
+      "down_ece": 0.0373505,
+      "loss": 0.3245919,
+      "mean_down": 0.0222602,
+      "mean_up": 0.3259222,
+      "up": 0.302,
+      "up_ece": 0.2363299
+     },
+     "combined_recent": {
+      "brier": 0.2146086,
+      "down": 0.0412832,
+      "down_ece": 0.0400527,
+      "loss": 0.376316,
+      "mean_down": 0.0257624,
+      "mean_up": 0.3305207,
+      "up": 0.3500914,
+      "up_ece": 0.2378689
+     },
+     "fixed": {
+      "brier": 0.3098919,
+      "down": 0.0397091,
+      "down_ece": 0.0389311,
+      "loss": 0.5173033,
+      "mean_down": 0.0281494,
+      "mean_up": 0.2769414,
+      "up": 0.4887501,
+      "up_ece": 0.1182963
+     },
+     "foreign": {
+      "brier": 0.1556019,
+      "down": 0.0358498,
+      "down_ece": 0.0349608,
+      "loss": 0.3061968,
+      "mean_down": 0.0234752,
+      "mean_up": 0.2878529,
+      "up": 0.2823099,
+      "up_ece": 0.2087116
+     },
+     "last": {
+      "brier": 0.2356627,
+      "down": 0.0470251,
+      "down_ece": 0.0453579,
+      "loss": 0.4078519,
+      "mean_down": 0.0277382,
+      "mean_up": 0.3289253,
+      "up": 0.3795651,
+      "up_ece": 0.2211459
+     },
+     "long": {
+      "brier": 0.1904305,
+      "down": 0.0430066,
+      "down_ece": 0.0414913,
+      "loss": 0.3448684,
+      "mean_down": 0.0237183,
+      "mean_up": 0.3311485,
+      "up": 0.3207569,
+      "up_ece": 0.1950077
+     },
+     "no_deep": {
+      "brier": 0.1500133,
+      "down": 0.0476141,
+      "down_ece": 0.0460546,
+      "loss": 0.3020018,
+      "mean_down": 0.0318355,
+      "mean_up": 0.2931884,
+      "up": 0.2694315,
+      "up_ece": 0.2207142
+     },
+     "no_three": {
+      "brier": 0.1336099,
+      "down": 0.040304,
+      "down_ece": 0.0390235,
+      "loss": 0.2740343,
+      "mean_down": 0.0273321,
+      "mean_up": 0.2416309,
+      "up": 0.2461563,
+      "up_ece": 0.2021204
+     },
+     "notes": {
+      "brier": 0.2447971,
+      "down": 0.0480795,
+      "down_ece": 0.046473,
+      "loss": 0.4240764,
+      "mean_down": 0.0289845,
+      "mean_up": 0.3392508,
+      "up": 0.3944673,
+      "up_ece": 0.2101657
+     },
+     "other": {
+      "brier": 0.1937034,
+      "down": 0.0397727,
+      "down_ece": 0.0385107,
+      "loss": 0.3392387,
+      "mean_down": 0.0229973,
+      "mean_up": 0.301221,
+      "up": 0.315865,
+      "up_ece": 0.1635471
+     },
+     "recent": {
+      "brier": 0.2355635,
+      "down": 0.0467895,
+      "down_ece": 0.0451458,
+      "loss": 0.4076417,
+      "mean_down": 0.0276653,
+      "mean_up": 0.3283739,
+      "up": 0.3794328,
+      "up_ece": 0.185946
+     },
+     "reverse": {
+      "brier": 0.1294592,
+      "down": 0.0419826,
+      "down_ece": 0.040511,
+      "loss": 0.2707136,
+      "mean_down": 0.0294104,
+      "mean_up": 0.2396077,
+      "up": 0.2406091,
+      "up_ece": 0.2000083
+     },
+     "three": {
+      "brier": 0.2187811,
+      "down": 0.0463697,
+      "down_ece": 0.0448263,
+      "loss": 0.383464,
+      "mean_down": 0.0266698,
+      "mean_up": 0.3490218,
+      "up": 0.356299,
+      "up_ece": 0.278081
+     }
+    },
+    "sites": 21,
+    "takes": 14
+   },
+   "manual": {
+    "counts": {
+     "compact": 48,
+     "down": 3,
+     "up": 31
+    },
+    "empirical": {
+     "down": 0.0277778,
+     "up": 0.3606702
+    },
+    "n": 82,
+    "players": 6,
+    "scores": {
+     "clock": {
+      "loss": 0.7389715,
+      "mean_down": 0.0221122,
+      "mean_up": 0.4122723
+     },
+     "combined": {
+      "loss": 0.5677493,
+      "mean_down": 0.0187726,
+      "mean_up": 0.4340317
+     },
+     "long": {
+      "loss": 0.5862503,
+      "mean_down": 0.0203853,
+      "mean_up": 0.4507788
+     },
+     "no_deep": {
+      "loss": 0.5696131,
+      "mean_down": 0.0286126,
+      "mean_up": 0.3853465
+     },
+     "notes": {
+      "loss": 0.6684265,
+      "mean_down": 0.0244968,
+      "mean_up": 0.4478286
+     }
+    },
+    "sites": 50,
+    "takes": 6
+   },
+   "released": {
+    "counts": {
+     "compact": 7,
+     "up": 8
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.1644444
+    },
+    "n": 15,
+    "players": 3,
+    "scores": {
+     "clock": {
+      "loss": 0.9466188,
+      "mean_down": 0.0163233,
+      "mean_up": 0.5128856
+     },
+     "combined": {
+      "loss": 0.5557057,
+      "mean_down": 0.0197338,
+      "mean_up": 0.4218423
+     },
+     "long": {
+      "loss": 0.5669307,
+      "mean_down": 0.0194283,
+      "mean_up": 0.4054907
+     },
+     "no_deep": {
+      "loss": 0.7129138,
+      "mean_down": 0.024269,
+      "mean_up": 0.4675137
+     },
+     "notes": {
+      "loss": 0.9993233,
+      "mean_down": 0.0212587,
+      "mean_up": 0.5419238
+     }
+    },
+    "sites": 12,
+    "takes": 7
+   },
+   "risk": {
+    "counts": {
+     "compact": 34,
+     "up": 10
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.2
+    },
+    "n": 44,
+    "players": 4,
+    "scores": {
+     "clock": {
+      "loss": 0.6211932,
+      "mean_down": 0.0246117,
+      "mean_up": 0.3430505
+     },
+     "combined": {
+      "loss": 0.3949555,
+      "mean_down": 0.0223414,
+      "mean_up": 0.3340205
+     },
+     "long": {
+      "loss": 0.4309884,
+      "mean_down": 0.0235743,
+      "mean_up": 0.3313983
+     },
+     "no_deep": {
+      "loss": 0.4015241,
+      "mean_down": 0.0313131,
+      "mean_up": 0.3051717
+     },
+     "notes": {
+      "loss": 0.5285252,
+      "mean_down": 0.0285523,
+      "mean_up": 0.3520718
+     }
+    },
+    "sites": 30,
+    "takes": 16
+   }
+  },
+  "5": {
+   "all": {
+    "counts": {
+     "compact": 424,
+     "down": 10,
+     "up": 154
+    },
+    "empirical": {
+     "down": 0.0141406,
+     "up": 0.2461561
+    },
+    "gains_over_notes": [
+     0.15906,
+     0.1287871,
+     0.03052,
+     -0.0611794,
+     0.0285959,
+     0.1093477,
+     0.0144999
+    ],
+    "n": 588,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "brier": 0.3936382,
+      "down": 0.0961016,
+      "down_ece": 0.0165826,
+      "loss": 0.6194077,
+      "mean_down": 0.0220901,
+      "mean_up": 0.3865744,
+      "up": 0.5523379,
+      "up_ece": 0.1563663
+     },
+     "combined": {
+      "brier": 0.3493696,
+      "down": 0.0913261,
+      "down_ece": 0.0079221,
+      "loss": 0.5594077,
+      "mean_down": 0.0162804,
+      "mean_up": 0.3576369,
+      "up": 0.4952421,
+      "up_ece": 0.1183038
+     },
+     "combined_recent": {
+      "brier": 0.3984942,
+      "down": 0.088872,
+      "down_ece": 0.0113603,
+      "loss": 0.6197566,
+      "mean_down": 0.0171225,
+      "mean_up": 0.3865182,
+      "up": 0.5558749,
+      "up_ece": 0.1426723
+     },
+     "fixed": {
+      "brier": 0.3951966,
+      "down": 0.098425,
+      "down_ece": 0.0206181,
+      "loss": 0.6357698,
+      "mean_down": 0.0281494,
+      "mean_up": 0.2769414,
+      "up": 0.5647579,
+      "up_ece": 0.0356769
+     },
+     "foreign": {
+      "brier": 0.4027438,
+      "down": 0.0881481,
+      "down_ece": 0.0061862,
+      "loss": 0.6445609,
+      "mean_down": 0.016233,
+      "mean_up": 0.3471885,
+      "up": 0.5792172,
+      "up_ece": 0.1218074
+     },
+     "last": {
+      "brier": 0.4065533,
+      "down": 0.0875917,
+      "down_ece": 0.0124855,
+      "loss": 0.629279,
+      "mean_down": 0.0178897,
+      "mean_up": 0.3891281,
+      "up": 0.5661245,
+      "up_ece": 0.1468513
+     },
+     "long": {
+      "brier": 0.3657501,
+      "down": 0.0896412,
+      "down_ece": 0.0083978,
+      "loss": 0.5767846,
+      "mean_down": 0.0163367,
+      "mean_up": 0.3722821,
+      "up": 0.513448,
+      "up_ece": 0.128409
+     },
+     "no_deep": {
+      "brier": 0.3714163,
+      "down": 0.0932882,
+      "down_ece": 0.0170718,
+      "loss": 0.5888533,
+      "mean_down": 0.0221133,
+      "mean_up": 0.3688001,
+      "up": 0.5225149,
+      "up_ece": 0.1267394
+     },
+     "no_three": {
+      "brier": 0.3301104,
+      "down": 0.0903864,
+      "down_ece": 0.008957,
+      "loss": 0.5330062,
+      "mean_down": 0.0184708,
+      "mean_up": 0.3090661,
+      "up": 0.468142,
+      "up_ece": 0.0865218
+     },
+     "notes": {
+      "brier": 0.3977877,
+      "down": 0.0888407,
+      "down_ece": 0.0123995,
+      "loss": 0.6179264,
+      "mean_down": 0.0180913,
+      "mean_up": 0.3998642,
+      "up": 0.5544182,
+      "up_ece": 0.1572353
+     },
+     "other": {
+      "brier": 0.3271087,
+      "down": 0.0929482,
+      "down_ece": 0.0057887,
+      "loss": 0.5279141,
+      "mean_down": 0.0164366,
+      "mean_up": 0.3477949,
+      "up": 0.4614283,
+      "up_ece": 0.1182276
+     },
+     "recent": {
+      "brier": 0.4055973,
+      "down": 0.0874789,
+      "down_ece": 0.0124427,
+      "loss": 0.6281224,
+      "mean_down": 0.0178762,
+      "mean_up": 0.3891853,
+      "up": 0.564845,
+      "up_ece": 0.146986
+     },
+     "reverse": {
+      "brier": 0.3307995,
+      "down": 0.0919962,
+      "down_ece": 0.0089889,
+      "loss": 0.5375119,
+      "mean_down": 0.0187873,
+      "mean_up": 0.3016394,
+      "up": 0.4724634,
+      "up_ece": 0.0908536
+     },
+     "three": {
+      "brier": 0.3778263,
+      "down": 0.0900751,
+      "down_ece": 0.0117298,
+      "loss": 0.5979187,
+      "mean_down": 0.0173392,
+      "mean_up": 0.385314,
+      "up": 0.5336573,
+      "up_ece": 0.1576622
+     }
+    },
+    "sites": 112,
+    "takes": 34
+   },
+   "deep": {
+    "counts": {
+     "compact": 394,
+     "down": 10,
+     "up": 142
+    },
+    "empirical": {
+     "down": 0.0151609,
+     "up": 0.2527381
+    },
+    "n": 546,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "loss": 0.6228099,
+      "mean_down": 0.0225626,
+      "mean_up": 0.3776818
+     },
+     "combined": {
+      "loss": 0.546526,
+      "mean_down": 0.0163236,
+      "mean_up": 0.3473868
+     },
+     "long": {
+      "loss": 0.5641346,
+      "mean_down": 0.0165882,
+      "mean_up": 0.3620674
+     },
+     "no_deep": {
+      "loss": 0.5803757,
+      "mean_down": 0.0227422,
+      "mean_up": 0.3620548
+     },
+     "notes": {
+      "loss": 0.6143654,
+      "mean_down": 0.0185342,
+      "mean_up": 0.3931998
+     }
+    },
+    "sites": 106,
+    "takes": 34
+   },
+   "free": {
+    "counts": {
+     "compact": 184,
+     "down": 3,
+     "up": 45
+    },
+    "empirical": {
+     "down": 0.0094577,
+     "up": 0.1804077
+    },
+    "n": 232,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "loss": 0.5136209,
+      "mean_down": 0.0222886,
+      "mean_up": 0.3838087
+     },
+     "combined": {
+      "loss": 0.4082806,
+      "mean_down": 0.0082545,
+      "mean_up": 0.2930622
+     },
+     "long": {
+      "loss": 0.4192379,
+      "mean_down": 0.0086138,
+      "mean_up": 0.3017138
+     },
+     "no_deep": {
+      "loss": 0.4344003,
+      "mean_down": 0.0117252,
+      "mean_up": 0.2992074
+     },
+     "notes": {
+      "loss": 0.4519037,
+      "mean_down": 0.011036,
+      "mean_up": 0.328479
+     }
+    },
+    "sites": 89,
+    "takes": 27
+   },
+   "inner": {
+    "counts": {
+     "compact": 81,
+     "up": 1
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.0138889
+    },
+    "gains_over_notes": [
+     0.0871927,
+     -0.2135156,
+     -0.2441925,
+     0.1289037,
+     0.3029822,
+     -0.0429397
+    ],
+    "n": 82,
+    "players": 6,
+    "scores": {
+     "clock": {
+      "brier": 0.2382933,
+      "down": 0.0368271,
+      "down_ece": 0.0361435,
+      "loss": 0.4196897,
+      "mean_down": 0.0262144,
+      "mean_up": 0.2937961,
+      "up": 0.3930804,
+      "up_ece": 0.2863221
+     },
+     "combined": {
+      "brier": 0.249157,
+      "down": 0.0364553,
+      "down_ece": 0.0356587,
+      "loss": 0.4085451,
+      "mean_down": 0.0238674,
+      "mean_up": 0.2799908,
+      "up": 0.3843218,
+      "up_ece": 0.2837032
+     },
+     "combined_recent": {
+      "brier": 0.2873698,
+      "down": 0.0407662,
+      "down_ece": 0.0397646,
+      "loss": 0.4660022,
+      "mean_down": 0.0256413,
+      "mean_up": 0.309714,
+      "up": 0.4399462,
+      "up_ece": 0.3036572
+     },
+     "fixed": {
+      "brier": 0.1821796,
+      "down": 0.0397091,
+      "down_ece": 0.0389311,
+      "loss": 0.3767516,
+      "mean_down": 0.0281494,
+      "mean_up": 0.2769414,
+      "up": 0.3481983,
+      "up_ece": 0.271074
+     },
+     "foreign": {
+      "brier": 0.2383934,
+      "down": 0.0398189,
+      "down_ece": 0.0387098,
+      "loss": 0.392424,
+      "mean_down": 0.0257243,
+      "mean_up": 0.2610039,
+      "up": 0.3662828,
+      "up_ece": 0.2541904
+     },
+     "last": {
+      "brier": 0.2825631,
+      "down": 0.0410072,
+      "down_ece": 0.0399557,
+      "loss": 0.4627056,
+      "mean_down": 0.0255755,
+      "mean_up": 0.3073221,
+      "up": 0.436707,
+      "up_ece": 0.3042867
+     },
+     "long": {
+      "brier": 0.2160605,
+      "down": 0.0364207,
+      "down_ece": 0.0356212,
+      "loss": 0.3854362,
+      "mean_down": 0.0248175,
+      "mean_up": 0.2705008,
+      "up": 0.3602307,
+      "up_ece": 0.2633108
+     },
+     "no_deep": {
+      "brier": 0.2031076,
+      "down": 0.0463431,
+      "down_ece": 0.045074,
+      "loss": 0.3709765,
+      "mean_down": 0.0323725,
+      "mean_up": 0.2544773,
+      "up": 0.3379357,
+      "up_ece": 0.2488065
+     },
+     "no_three": {
+      "brier": 0.132446,
+      "down": 0.0367056,
+      "down_ece": 0.0358766,
+      "loss": 0.278937,
+      "mean_down": 0.0276511,
+      "mean_up": 0.1957465,
+      "up": 0.2508046,
+      "up_ece": 0.1907377
+     },
+     "notes": {
+      "brier": 0.2335465,
+      "down": 0.0382624,
+      "down_ece": 0.037421,
+      "loss": 0.4116169,
+      "mean_down": 0.0261182,
+      "mean_up": 0.2877383,
+      "up": 0.3850793,
+      "up_ece": 0.2808837
+     },
+     "other": {
+      "brier": 0.2864506,
+      "down": 0.0395338,
+      "down_ece": 0.0384898,
+      "loss": 0.4394828,
+      "mean_down": 0.0233443,
+      "mean_up": 0.2858115,
+      "up": 0.4157944,
+      "up_ece": 0.2789018
+     },
+     "recent": {
+      "brier": 0.2820389,
+      "down": 0.0406462,
+      "down_ece": 0.0396196,
+      "loss": 0.4622783,
+      "mean_down": 0.0254247,
+      "mean_up": 0.3075792,
+      "up": 0.4364352,
+      "up_ece": 0.3046769
+     },
+     "reverse": {
+      "brier": 0.1528597,
+      "down": 0.0437033,
+      "down_ece": 0.0424604,
+      "loss": 0.3032605,
+      "mean_down": 0.0315769,
+      "mean_up": 0.2055797,
+      "up": 0.2710339,
+      "up_ece": 0.1990472
+     },
+     "three": {
+      "brier": 0.2963758,
+      "down": 0.0399941,
+      "down_ece": 0.0390308,
+      "loss": 0.4576201,
+      "mean_down": 0.0246281,
+      "mean_up": 0.3065187,
+      "up": 0.4326221,
+      "up_ece": 0.2999782
+     }
+    },
+    "sites": 38,
+    "takes": 18
+   },
+   "manual": {
+    "counts": {
+     "compact": 97,
+     "down": 3,
+     "up": 37
+    },
+    "empirical": {
+     "down": 0.0238095,
+     "up": 0.225372
+    },
+    "n": 137,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "loss": 0.6938366,
+      "mean_down": 0.0224819,
+      "mean_up": 0.3751518
+     },
+     "combined": {
+      "loss": 0.6240572,
+      "mean_down": 0.0191995,
+      "mean_up": 0.3485447
+     },
+     "long": {
+      "loss": 0.6293665,
+      "mean_down": 0.019885,
+      "mean_up": 0.3554144
+     },
+     "no_deep": {
+      "loss": 0.6327579,
+      "mean_down": 0.0271058,
+      "mean_up": 0.3491511
+     },
+     "notes": {
+      "loss": 0.6789709,
+      "mean_down": 0.0224109,
+      "mean_up": 0.3836509
+     }
+    },
+    "sites": 85,
+    "takes": 7
+   },
+   "released": {
+    "counts": {
+     "compact": 12,
+     "up": 3
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.1805556
+    },
+    "n": 15,
+    "players": 3,
+    "scores": {
+     "clock": {
+      "loss": 0.6769818,
+      "mean_down": 0.0224086,
+      "mean_up": 0.3724511
+     },
+     "combined": {
+      "loss": 0.8358346,
+      "mean_down": 0.0276914,
+      "mean_up": 0.4484756
+     },
+     "long": {
+      "loss": 0.8194804,
+      "mean_down": 0.0257216,
+      "mean_up": 0.4571106
+     },
+     "no_deep": {
+      "loss": 0.8414208,
+      "mean_down": 0.0381882,
+      "mean_up": 0.4697302
+     },
+     "notes": {
+      "loss": 0.813428,
+      "mean_down": 0.0297639,
+      "mean_up": 0.4674507
+     }
+    },
+    "sites": 13,
+    "takes": 10
+   },
+   "risk": {
+    "counts": {
+     "compact": 93,
+     "up": 4
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.0552778
+    },
+    "n": 97,
+    "players": 6,
+    "scores": {
+     "clock": {
+      "loss": 0.4900589,
+      "mean_down": 0.0255568,
+      "mean_up": 0.3088051
+     },
+     "combined": {
+      "loss": 0.4954034,
+      "mean_down": 0.0242658,
+      "mean_up": 0.2904264
+     },
+     "long": {
+      "loss": 0.4745813,
+      "mean_down": 0.0244705,
+      "mean_up": 0.2909593
+     },
+     "no_deep": {
+      "loss": 0.4814267,
+      "mean_down": 0.032843,
+      "mean_up": 0.2887167
+     },
+     "notes": {
+      "loss": 0.4946738,
+      "mean_down": 0.0261314,
+      "mean_up": 0.3106305
+     }
+    },
+    "sites": 47,
+    "takes": 23
+   }
+  },
+  "pooled": {
+   "all": {
+    "counts": {
+     "compact": 681,
+     "down": 19,
+     "up": 309
+    },
+    "empirical": {
+     "down": 0.0154327,
+     "up": 0.3545532
+    },
+    "gains_over_notes": [
+     0.0723325,
+     0.1911437,
+     0.0607391,
+     -0.0194187,
+     -0.0131831,
+     0.1432704,
+     0.0154917
+    ],
+    "n": 1009,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "brier": 0.445447,
+      "down": 0.1261486,
+      "down_ece": 0.0075441,
+      "loss": 0.6944758,
+      "mean_down": 0.0222406,
+      "mean_up": 0.3973409,
+      "up": 0.626762,
+      "up_ece": 0.1094863
+     },
+     "combined": {
+      "brier": 0.37241,
+      "down": 0.1067423,
+      "down_ece": 0.0131474,
+      "loss": 0.5975681,
+      "mean_down": 0.0184299,
+      "mean_up": 0.3943375,
+      "up": 0.5353529,
+      "up_ece": 0.100216
+     },
+     "combined_recent": {
+      "brier": 0.4181883,
+      "down": 0.1043044,
+      "down_ece": 0.0186096,
+      "loss": 0.6514177,
+      "mean_down": 0.0191308,
+      "mean_up": 0.4113462,
+      "up": 0.5914253,
+      "up_ece": 0.1102655
+     },
+     "fixed": {
+      "brier": 0.4875328,
+      "down": 0.1303936,
+      "down_ece": 0.0106474,
+      "loss": 0.7396356,
+      "mean_down": 0.0281494,
+      "mean_up": 0.2769414,
+      "up": 0.6663576,
+      "up_ece": 0.0747605
+     },
+     "foreign": {
+      "brier": 0.4564522,
+      "down": 0.109002,
+      "down_ece": 0.0108302,
+      "loss": 0.7206604,
+      "mean_down": 0.0186981,
+      "mean_up": 0.3838709,
+      "up": 0.6568735,
+      "up_ece": 0.1196151
+     },
+     "last": {
+      "brier": 0.4239366,
+      "down": 0.1031139,
+      "down_ece": 0.0267231,
+      "loss": 0.6532399,
+      "mean_down": 0.0204628,
+      "mean_up": 0.4157096,
+      "up": 0.5937495,
+      "up_ece": 0.1089643
+     },
+     "long": {
+      "brier": 0.3771811,
+      "down": 0.1046114,
+      "down_ece": 0.0210192,
+      "loss": 0.5938207,
+      "mean_down": 0.0190487,
+      "mean_up": 0.4075115,
+      "up": 0.5319898,
+      "up_ece": 0.0967615
+     },
+     "no_deep": {
+      "brier": 0.3908367,
+      "down": 0.1060525,
+      "down_ece": 0.0225687,
+      "loss": 0.6188527,
+      "mean_down": 0.0248957,
+      "mean_up": 0.3877436,
+      "up": 0.5556603,
+      "up_ece": 0.0834996
+     },
+     "no_three": {
+      "brier": 0.3636526,
+      "down": 0.1054041,
+      "down_ece": 0.0170034,
+      "loss": 0.5786344,
+      "mean_down": 0.0215797,
+      "mean_up": 0.3378631,
+      "up": 0.5159181,
+      "up_ece": 0.0742015
+     },
+     "notes": {
+      "brier": 0.4293,
+      "down": 0.1052734,
+      "down_ece": 0.020775,
+      "loss": 0.6619075,
+      "mean_down": 0.0204513,
+      "mean_up": 0.4225986,
+      "up": 0.6023819,
+      "up_ece": 0.120129
+     },
+     "other": {
+      "brier": 0.3759209,
+      "down": 0.1088577,
+      "down_ece": 0.0109987,
+      "loss": 0.5966194,
+      "mean_down": 0.0183715,
+      "mean_up": 0.3929662,
+      "up": 0.5340471,
+      "up_ece": 0.0977344
+     },
+     "recent": {
+      "brier": 0.4234442,
+      "down": 0.1030579,
+      "down_ece": 0.0266873,
+      "loss": 0.6527114,
+      "mean_down": 0.0204361,
+      "mean_up": 0.4162679,
+      "up": 0.5931823,
+      "up_ece": 0.1086764
+     },
+     "reverse": {
+      "brier": 0.3705168,
+      "down": 0.1076272,
+      "down_ece": 0.0113951,
+      "loss": 0.5921395,
+      "mean_down": 0.0216603,
+      "mean_up": 0.3302373,
+      "up": 0.5294912,
+      "up_ece": 0.0834622
+     },
+     "three": {
+      "brier": 0.4151221,
+      "down": 0.1066882,
+      "down_ece": 0.0218391,
+      "loss": 0.6677727,
+      "mean_down": 0.0190744,
+      "mean_up": 0.4168015,
+      "up": 0.6072305,
+      "up_ece": 0.1284084
+     }
+    },
+    "sites": 195,
+    "takes": 66
+   },
+   "deep": {
+    "counts": {
+     "compact": 627,
+     "down": 19,
+     "up": 267
+    },
+    "empirical": {
+     "down": 0.0166974,
+     "up": 0.3437542
+    },
+    "n": 913,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "loss": 0.6883867,
+      "mean_down": 0.0227318,
+      "mean_up": 0.389092
+     },
+     "combined": {
+      "loss": 0.5897529,
+      "mean_down": 0.0184666,
+      "mean_up": 0.3860068
+     },
+     "long": {
+      "loss": 0.5860833,
+      "mean_down": 0.01933,
+      "mean_up": 0.3992766
+     },
+     "no_deep": {
+      "loss": 0.6154577,
+      "mean_down": 0.0256325,
+      "mean_up": 0.3794406
+     },
+     "notes": {
+      "loss": 0.656918,
+      "mean_down": 0.0210575,
+      "mean_up": 0.4146866
+     }
+    },
+    "sites": 182,
+    "takes": 66
+   },
+   "free": {
+    "counts": {
+     "compact": 267,
+     "down": 3,
+     "up": 78
+    },
+    "empirical": {
+     "down": 0.0047288,
+     "up": 0.2494231
+    },
+    "n": 348,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "loss": 0.5766543,
+      "mean_down": 0.0236371,
+      "mean_up": 0.3592959
+     },
+     "combined": {
+      "loss": 0.4456883,
+      "mean_down": 0.0091981,
+      "mean_up": 0.3065593
+     },
+     "long": {
+      "loss": 0.4555472,
+      "mean_down": 0.0095426,
+      "mean_up": 0.3073617
+     },
+     "no_deep": {
+      "loss": 0.4802182,
+      "mean_down": 0.0125264,
+      "mean_up": 0.2953667
+     },
+     "notes": {
+      "loss": 0.5125102,
+      "mean_down": 0.0117134,
+      "mean_up": 0.3105828
+     }
+    },
+    "sites": 145,
+    "takes": 48
+   },
+   "inner": {
+    "counts": {
+     "compact": 108,
+     "up": 3
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.0902778
+    },
+    "gains_over_notes": [
+     -0.1399725,
+     0.1720592,
+     -0.2135156,
+     -0.2441925,
+     0.1289037,
+     0.2777758,
+     -0.0072624
+    ],
+    "n": 111,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "brier": 0.2672966,
+      "down": 0.0371151,
+      "down_ece": 0.0364227,
+      "loss": 0.4518078,
+      "mean_down": 0.025432,
+      "mean_up": 0.3182792,
+      "up": 0.4260021,
+      "up_ece": 0.2347729
+     },
+     "combined": {
+      "brier": 0.2147518,
+      "down": 0.037474,
+      "down_ece": 0.0365046,
+      "loss": 0.3665685,
+      "mean_down": 0.0230638,
+      "mean_up": 0.3029565,
+      "up": 0.3431609,
+      "up_ece": 0.2368961
+     },
+     "combined_recent": {
+      "brier": 0.2509892,
+      "down": 0.0410247,
+      "down_ece": 0.0399086,
+      "loss": 0.4211591,
+      "mean_down": 0.0257018,
+      "mean_up": 0.3201174,
+      "up": 0.3950188,
+      "up_ece": 0.2563425
+     },
+     "fixed": {
+      "brier": 0.2460357,
+      "down": 0.0397091,
+      "down_ece": 0.0389311,
+      "loss": 0.4470274,
+      "mean_down": 0.0281494,
+      "mean_up": 0.2769414,
+      "up": 0.4184742,
+      "up_ece": 0.1946852
+     },
+     "foreign": {
+      "brier": 0.1969977,
+      "down": 0.0378344,
+      "down_ece": 0.0368353,
+      "loss": 0.3493104,
+      "mean_down": 0.0245998,
+      "mean_up": 0.2744284,
+      "up": 0.3242964,
+      "up_ece": 0.2154981
+     },
+     "last": {
+      "brier": 0.2591129,
+      "down": 0.0440161,
+      "down_ece": 0.0426568,
+      "loss": 0.4352787,
+      "mean_down": 0.0266568,
+      "mean_up": 0.3181237,
+      "up": 0.4081361,
+      "up_ece": 0.2475512
+     },
+     "long": {
+      "brier": 0.2032455,
+      "down": 0.0397137,
+      "down_ece": 0.0385563,
+      "loss": 0.3651523,
+      "mean_down": 0.0242679,
+      "mean_up": 0.3008246,
+      "up": 0.3404938,
+      "up_ece": 0.2180072
+     },
+     "no_deep": {
+      "brier": 0.1765605,
+      "down": 0.0469786,
+      "down_ece": 0.0455643,
+      "loss": 0.3364891,
+      "mean_down": 0.032104,
+      "mean_up": 0.2738329,
+      "up": 0.3036836,
+      "up_ece": 0.2347603
+     },
+     "no_three": {
+      "brier": 0.1330279,
+      "down": 0.0385048,
+      "down_ece": 0.03745,
+      "loss": 0.2764856,
+      "mean_down": 0.0274916,
+      "mean_up": 0.2186887,
+      "up": 0.2484804,
+      "up_ece": 0.1690338
+     },
+     "notes": {
+      "brier": 0.2391718,
+      "down": 0.043171,
+      "down_ece": 0.041947,
+      "loss": 0.4178466,
+      "mean_down": 0.0275514,
+      "mean_up": 0.3134946,
+      "up": 0.3897733,
+      "up_ece": 0.2335652
+     },
+     "other": {
+      "brier": 0.240077,
+      "down": 0.0396533,
+      "down_ece": 0.0385002,
+      "loss": 0.3893607,
+      "mean_down": 0.0231708,
+      "mean_up": 0.2935163,
+      "up": 0.3658297,
+      "up_ece": 0.2212244
+     },
+     "recent": {
+      "brier": 0.2588012,
+      "down": 0.0437179,
+      "down_ece": 0.0423827,
+      "loss": 0.43496,
+      "mean_down": 0.026545,
+      "mean_up": 0.3179765,
+      "up": 0.407934,
+      "up_ece": 0.2437201
+     },
+     "reverse": {
+      "brier": 0.1411595,
+      "down": 0.042843,
+      "down_ece": 0.0414857,
+      "loss": 0.2869871,
+      "mean_down": 0.0304936,
+      "mean_up": 0.2225937,
+      "up": 0.2558215,
+      "up_ece": 0.1832367
+     },
+     "three": {
+      "brier": 0.2575785,
+      "down": 0.0431819,
+      "down_ece": 0.0419285,
+      "loss": 0.420542,
+      "mean_down": 0.025649,
+      "mean_up": 0.3277702,
+      "up": 0.3944606,
+      "up_ece": 0.2772882
+     }
+    },
+    "sites": 59,
+    "takes": 32
+   },
+   "manual": {
+    "counts": {
+     "compact": 145,
+     "down": 6,
+     "up": 68
+    },
+    "empirical": {
+     "down": 0.0257937,
+     "up": 0.2930211
+    },
+    "n": 219,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "loss": 0.7164041,
+      "mean_down": 0.022297,
+      "mean_up": 0.393712
+     },
+     "combined": {
+      "loss": 0.5959032,
+      "mean_down": 0.018986,
+      "mean_up": 0.3912882
+     },
+     "long": {
+      "loss": 0.6078084,
+      "mean_down": 0.0201351,
+      "mean_up": 0.4030966
+     },
+     "no_deep": {
+      "loss": 0.6011855,
+      "mean_down": 0.0278592,
+      "mean_up": 0.3672488
+     },
+     "notes": {
+      "loss": 0.6736987,
+      "mean_down": 0.0234539,
+      "mean_up": 0.4157398
+     }
+    },
+    "sites": 135,
+    "takes": 13
+   },
+   "released": {
+    "counts": {
+     "compact": 19,
+     "up": 11
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.1725
+    },
+    "n": 30,
+    "players": 4,
+    "scores": {
+     "clock": {
+      "loss": 0.8118003,
+      "mean_down": 0.0193659,
+      "mean_up": 0.4426683
+     },
+     "combined": {
+      "loss": 0.6957701,
+      "mean_down": 0.0237126,
+      "mean_up": 0.4351589
+     },
+     "long": {
+      "loss": 0.6932056,
+      "mean_down": 0.0225749,
+      "mean_up": 0.4313007
+     },
+     "no_deep": {
+      "loss": 0.7771673,
+      "mean_down": 0.0312286,
+      "mean_up": 0.4686219
+     },
+     "notes": {
+      "loss": 0.9063756,
+      "mean_down": 0.0255113,
+      "mean_up": 0.5046872
+     }
+    },
+    "sites": 25,
+    "takes": 17
+   },
+   "risk": {
+    "counts": {
+     "compact": 127,
+     "up": 14
+    },
+    "empirical": {
+     "down": 0.0,
+     "up": 0.1276389
+    },
+    "n": 141,
+    "players": 7,
+    "scores": {
+     "clock": {
+      "loss": 0.5556261,
+      "mean_down": 0.0250843,
+      "mean_up": 0.3259278
+     },
+     "combined": {
+      "loss": 0.4451794,
+      "mean_down": 0.0233036,
+      "mean_up": 0.3122235
+     },
+     "long": {
+      "loss": 0.4527848,
+      "mean_down": 0.0240224,
+      "mean_up": 0.3111788
+     },
+     "no_deep": {
+      "loss": 0.4414754,
+      "mean_down": 0.032078,
+      "mean_up": 0.2969442
+     },
+     "notes": {
+      "loss": 0.5115995,
+      "mean_down": 0.0273418,
+      "mean_up": 0.3313511
+     }
+    },
+    "sites": 77,
+    "takes": 39
+   }
+  }
+ }
+}

@@ -1,0 +1,296 @@
+{
+ "baseline": "a3989ae6308c3a715c814067e45774624f30ea959a4c29b3f5655e04b7ee519b",
+ "checkpoint": "646faf48671a360e9961bec927d9326abd53f493768f3e259d7446081faaf82c",
+ "fallback_differences": [],
+ "groups": {
+  "fixed 3/4 chaconne supported": {
+   "attempted": 48,
+   "clock_changed": 0,
+   "complete": 48,
+   "contacts_changed": 40,
+   "left_changed": 36,
+   "midi_changed": 40
+  },
+  "fixed 3/4 passacaille supported": {
+   "attempted": 48,
+   "clock_changed": 0,
+   "complete": 48,
+   "contacts_changed": 39,
+   "left_changed": 35,
+   "midi_changed": 39
+  },
+  "fixed 3/4 sicilienne fallback": {
+   "attempted": 48,
+   "clock_changed": 0,
+   "complete": 48,
+   "contacts_changed": 0,
+   "left_changed": 0,
+   "midi_changed": 0
+  },
+  "fixed 6/8 chaconne fallback": {
+   "attempted": 48,
+   "clock_changed": 0,
+   "complete": 48,
+   "contacts_changed": 0,
+   "left_changed": 0,
+   "midi_changed": 0
+  },
+  "fixed 6/8 gigue supported": {
+   "attempted": 48,
+   "clock_changed": 0,
+   "complete": 48,
+   "contacts_changed": 37,
+   "left_changed": 30,
+   "midi_changed": 37
+  },
+  "fixed 6/8 passacaille fallback": {
+   "attempted": 48,
+   "clock_changed": 0,
+   "complete": 48,
+   "contacts_changed": 0,
+   "left_changed": 0,
+   "midi_changed": 0
+  },
+  "fixed 6/8 sicilienne supported": {
+   "attempted": 48,
+   "clock_changed": 0,
+   "complete": 48,
+   "contacts_changed": 36,
+   "left_changed": 28,
+   "midi_changed": 36
+  },
+  "ordinary 3/4 chaconne supported": {
+   "attempted": 48,
+   "clock_changed": 40,
+   "complete": 48,
+   "contacts_changed": 40,
+   "left_changed": 37,
+   "midi_changed": 40
+  },
+  "ordinary 3/4 passacaille supported": {
+   "attempted": 48,
+   "clock_changed": 39,
+   "complete": 48,
+   "contacts_changed": 39,
+   "left_changed": 36,
+   "midi_changed": 39
+  },
+  "ordinary 3/4 sicilienne fallback": {
+   "attempted": 48,
+   "clock_changed": 0,
+   "complete": 48,
+   "contacts_changed": 0,
+   "left_changed": 0,
+   "midi_changed": 0
+  },
+  "ordinary 6/8 chaconne fallback": {
+   "attempted": 48,
+   "clock_changed": 0,
+   "complete": 48,
+   "contacts_changed": 0,
+   "left_changed": 0,
+   "midi_changed": 0
+  },
+  "ordinary 6/8 gigue supported": {
+   "attempted": 48,
+   "clock_changed": 34,
+   "complete": 48,
+   "contacts_changed": 34,
+   "left_changed": 27,
+   "midi_changed": 34
+  },
+  "ordinary 6/8 passacaille fallback": {
+   "attempted": 48,
+   "clock_changed": 0,
+   "complete": 48,
+   "contacts_changed": 0,
+   "left_changed": 0,
+   "midi_changed": 0
+  },
+  "ordinary 6/8 sicilienne supported": {
+   "attempted": 48,
+   "clock_changed": 34,
+   "complete": 48,
+   "contacts_changed": 34,
+   "left_changed": 27,
+   "midi_changed": 34
+  }
+ },
+ "observations": [
+  "c42224bae98807e2bd0b44216f7ac793b8150f76b2619992550d84826eb7b990",
+  "06e1f386e02fdc159a9ad9b8381e45c09e1b74b4771e24d6791b5c48391f722a"
+ ],
+ "phase_totals": {
+  "base": {
+   "fixed 6/8 sicilienne gigue": {
+    "dotted": [
+     2,
+     2
+    ],
+    "equal": [
+     10,
+     11
+    ],
+    "halfway": [
+     188,
+     188
+    ],
+    "strikes": [
+     3407,
+     3406
+    ]
+   },
+   "ordinary 6/8 sicilienne gigue": {
+    "dotted": [
+     2,
+     2
+    ],
+    "equal": [
+     11,
+     11
+    ],
+    "halfway": [
+     200,
+     200
+    ],
+    "strikes": [
+     3428,
+     3428
+    ]
+   }
+  },
+  "trial": {
+   "fixed 6/8 sicilienne gigue": {
+    "dotted": [
+     44,
+     2
+    ],
+    "equal": [
+     10,
+     52
+    ],
+    "halfway": [
+     206,
+     166
+    ],
+    "strikes": [
+     3247,
+     3250
+    ]
+   },
+   "ordinary 6/8 sicilienne gigue": {
+    "dotted": [
+     46,
+     2
+    ],
+    "equal": [
+     10,
+     51
+    ],
+    "halfway": [
+     211,
+     167
+    ],
+    "strikes": [
+     3191,
+     3215
+    ]
+   }
+  }
+ },
+ "script": "8c6723860a23b3c8660067f1dd219f78cc2633808266a64fa4db74e40729fab8",
+ "within_candidate": {
+  "fixed chaconne passacaille harpsichord": {
+   "changed": 0,
+   "complete": 24,
+   "same_clock": 0,
+   "same_clock_left": 0,
+   "upper_attacks_only": 0
+  },
+  "fixed chaconne passacaille organ": {
+   "changed": 1,
+   "complete": 24,
+   "same_clock": 1,
+   "same_clock_left": 1,
+   "upper_attacks_only": 0
+  },
+  "fixed sicilienne gigue harpsichord": {
+   "changed": 16,
+   "complete": 24,
+   "first": {
+    "changes": [
+     [
+      60,
+      2477,
+      720,
+      480
+     ],
+     [
+      60,
+      4915,
+      2936,
+      2938
+     ]
+    ],
+    "line": 0,
+    "seed": 33071
+   },
+   "same_clock": 16,
+   "same_clock_left": 11,
+   "upper_attacks_only": 10
+  },
+  "fixed sicilienne gigue organ": {
+   "changed": 16,
+   "complete": 24,
+   "first": {
+    "changes": [
+     [
+      60,
+      2477,
+      720,
+      480
+     ],
+     [
+      60,
+      4915,
+      2922,
+      2924
+     ]
+    ],
+    "line": 0,
+    "seed": 33071
+   },
+   "same_clock": 16,
+   "same_clock_left": 13,
+   "upper_attacks_only": 10
+  },
+  "ordinary chaconne passacaille harpsichord": {
+   "changed": 0,
+   "complete": 24,
+   "same_clock": 0,
+   "same_clock_left": 0,
+   "upper_attacks_only": 0
+  },
+  "ordinary chaconne passacaille organ": {
+   "changed": 1,
+   "complete": 24,
+   "same_clock": 0,
+   "same_clock_left": 0,
+   "upper_attacks_only": 0
+  },
+  "ordinary sicilienne gigue harpsichord": {
+   "changed": 16,
+   "complete": 24,
+   "same_clock": 0,
+   "same_clock_left": 0,
+   "upper_attacks_only": 0
+  },
+  "ordinary sicilienne gigue organ": {
+   "changed": 16,
+   "complete": 24,
+   "same_clock": 0,
+   "same_clock_left": 0,
+   "upper_attacks_only": 0
+  }
+ }
+}

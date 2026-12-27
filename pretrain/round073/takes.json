@@ -1,0 +1,1222 @@
+{
+ "checkpoint": "d04ef7169fa9e053a3126139948ec298df989dddcf35c87ee535b16f81871b06",
+ "cases": {
+  "source-r073-ground": {
+   "seed": 748040,
+   "sha256": "a653671d0767d18aab33ce26990c7fdf6da6de67430461955d4db09759990374",
+   "contacts": 133,
+   "seconds": 25.290527000000004,
+   "events": 19,
+   "instrument": "harpsichord",
+   "response": {
+    "slot": 10,
+    "event": 10,
+    "site": {
+     "reference": 0,
+     "at": 14400,
+     "events": 10,
+     "external": false,
+     "input": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "delta": -1.5287446973806742,
+     "activity": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "recent": 0.9224966695497425,
+     "matched": 0.7207164392449836,
+     "rank": 0.9798171843475045,
+     "position": 0.903878089328179,
+     "goal": 0
+    },
+    "before": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "goal": 0,
+    "source": "4f57491fbf5b5fff5363b0b50f8cd73e2344ce10115cc6066eeed8aa8fe97f65",
+    "status": "played",
+    "after": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "modifier": 11,
+   "group": "ground",
+   "ordinary": true
+  },
+  "source-r073-dance": {
+   "seed": 748149,
+   "sha256": "b2ce6d8d79810980eb6b8bfe782f41226f8f3fe45ca4d29cdd7ed3165aabaae4",
+   "contacts": 104,
+   "seconds": 26.738068000000005,
+   "events": 19,
+   "instrument": "harpsichord",
+   "response": null,
+   "modifier": 11,
+   "group": "dance",
+   "ordinary": true
+  },
+  "source-r073-key": {
+   "seed": 748206,
+   "sha256": "6d5362ef026fe07adf2e228b52ac3cd300094c13be387b9bc149590bc89c9e01",
+   "contacts": 101,
+   "seconds": 25.911305999999996,
+   "events": 19,
+   "instrument": "harpsichord",
+   "response": {
+    "slot": 10,
+    "event": 10,
+    "site": {
+     "reference": 0,
+     "at": 14400,
+     "events": 10,
+     "external": false,
+     "input": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "delta": -0.6962599611832774,
+     "activity": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "recent": 0.12008518450234726,
+     "matched": 0.0636921082132065,
+     "rank": 0.6179551615687041,
+     "position": 0.07420725959115565,
+     "goal": 0
+    },
+    "before": [
+     1,
+     1,
+     1,
+     0
+    ],
+    "goal": 0,
+    "source": "b131f4ca74fdac3cbb6dd54c22470a771551aca4f2629eb59a1eb9d4e4614fe5",
+    "status": "played",
+    "after": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "modifier": 1,
+   "group": "key",
+   "ordinary": true
+  },
+  "source-r073-lower": {
+   "seed": 748300,
+   "sha256": "d0a80de97223545d0ae361a013300eafa80d93a71ff306b5c5e71a168d149bb3",
+   "contacts": 94,
+   "seconds": 25.878387999999994,
+   "events": 19,
+   "instrument": "harpsichord",
+   "response": null,
+   "modifier": 11,
+   "group": "lower",
+   "ordinary": true
+  },
+  "source-r073-raised": {
+   "seed": 748408,
+   "sha256": "7c0538bdaafdad3b6aeb788b37eac97ffd90ec97fe7e518beaa2acfa655e3c58",
+   "contacts": 89,
+   "seconds": 26.438980000000004,
+   "events": 19,
+   "instrument": "harpsichord",
+   "response": {
+    "slot": 10,
+    "event": 10,
+    "site": {
+     "reference": 0,
+     "at": 14400,
+     "events": 10,
+     "external": false,
+     "input": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "delta": -0.6054434445071977,
+     "activity": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "recent": 0.08713775993949477,
+     "matched": 0.049522465424578894,
+     "rank": 0.6908295752304325,
+     "position": 0.06019734168553257,
+     "goal": 0
+    },
+    "before": [
+     1,
+     1,
+     1,
+     0
+    ],
+    "goal": 0,
+    "source": "976796f5b7695a997c5ca70c833677b6bb6b0506716bd39582ee34ec4fedac02",
+    "status": "played",
+    "after": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "modifier": 11,
+   "group": "raised",
+   "ordinary": true
+  },
+  "source-r073-organ": {
+   "seed": 748501,
+   "sha256": "42441edb7be11531c40ce247de4e609b81d8fe1a539a969cff232c37af39cba7",
+   "contacts": 96,
+   "seconds": 21.052396,
+   "events": 19,
+   "instrument": "organ",
+   "response": {
+    "slot": 11,
+    "event": 11,
+    "site": {
+     "reference": 1920,
+     "at": 16320,
+     "events": 10,
+     "external": false,
+     "input": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+     ],
+     "delta": 1.301703405690475,
+     "activity": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "recent": 0.14028941357858618,
+     "matched": 0.37491580524741697,
+     "rank": 0.07934384848378606,
+     "position": 0.2085021600875137,
+     "goal": 1
+    },
+    "before": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "goal": 1,
+    "source": "9016c9e7b3bfea6917392e43d33a2e3df05565238420fce815265b5f6416b6d8",
+    "status": "played",
+    "after": [
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "modifier": 11,
+   "group": "organ",
+   "ordinary": true
+  },
+  "source-r073-near": {
+   "seed": 748600,
+   "sha256": "14be2c500e259de88abe6d8fc9fe45678202340cc303c2c29763aeb6f09af0ed",
+   "contacts": 70,
+   "seconds": 24.706377999999997,
+   "events": 19,
+   "instrument": "harpsichord",
+   "response": null,
+   "modifier": 11,
+   "group": "near",
+   "ordinary": true
+  },
+  "source-r073-compound": {
+   "seed": 748700,
+   "sha256": "8009dda6dd061f1f3414329484b418834e48d54e7180c5ec94e3eb367dcb7428",
+   "contacts": 138,
+   "seconds": 25.740713,
+   "events": 19,
+   "instrument": "harpsichord",
+   "response": null,
+   "modifier": 11,
+   "group": "compound",
+   "ordinary": true
+  },
+  "source-r073-far-still": {
+   "seed": 7390033,
+   "first": 7318004,
+   "sha256": "45d144370edfe577a87d8e8edd6af4127cb8c29e9231a610fd50fe7df6c92616",
+   "schedule": "a70a7b125dc79e698189e342787d7f6c3d3d37262a4d31cf373c2aaa3d235654",
+   "contacts": 103,
+   "seconds": 33.796977999999996,
+   "checks": {
+    "events": 103,
+    "transfers": 3,
+    "duration": 33.796977999999996,
+    "max_error_s": 3.552713678800501e-15,
+    "witness": "526d13cfcb313fcf67be3ddec53e3c9ed37ebe8054921e95b99d2020fa8baaca"
+   },
+   "instrument": "harpsichord",
+   "receiver": "c490dcd1dcf1ee664651f09619b07af42165609826125e7f9af1a76970dd06c4",
+   "response": null,
+   "evidence": {
+    "reference": -21120,
+    "at": 1920,
+    "events": 16,
+    "external": true,
+    "input": [
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "delta": -0.5903073583945178,
+    "activity": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "recent": 0.137238036916633,
+    "matched": 0.08100801707393852,
+    "rank": 0.01211582999779337,
+    "position": 0.14769111418991354,
+    "goal": 0
+   }
+  },
+  "source-r073-far-moving": {
+   "seed": 7390033,
+   "first": 7318004,
+   "sha256": "df4b8696b915d46b67e81cfee265e7f9891eb8706b3aff0102adffb1485b6133",
+   "schedule": "605cf8e8694b37fe8618d29dbdca4cf8a14ab16c0ded6a0facdabb332acdaa22",
+   "contacts": 107,
+   "seconds": 33.796977999999996,
+   "checks": {
+    "events": 107,
+    "transfers": 3,
+    "duration": 33.796977999999996,
+    "max_error_s": 3.552713678800501e-15,
+    "witness": "b0fcd53d37b886e5a5aee6922083345f9863720f00c1a3ea2f19978e51a388d6"
+   },
+   "instrument": "harpsichord",
+   "receiver": "4fa6eb350db6fc18651ff4a1f453511f37e7a4316c44a908f2106ee8ec6ee95d",
+   "response": {
+    "slot": 1,
+    "event": 1,
+    "site": {
+     "reference": -21120,
+     "at": 1920,
+     "events": 16,
+     "external": true,
+     "input": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "delta": 1.316839491803155,
+     "activity": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "recent": 0.137238036916633,
+     "matched": 0.372482284908977,
+     "rank": 0.01211582999779337,
+     "position": 0.14769111418991354,
+     "goal": 1
+    },
+    "before": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "goal": 1,
+    "source": "c490dcd1dcf1ee664651f09619b07af42165609826125e7f9af1a76970dd06c4",
+    "status": "played",
+    "after": [
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   "evidence": {
+    "reference": -21120,
+    "at": 1920,
+    "events": 16,
+    "external": true,
+    "input": [
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "delta": 1.316839491803155,
+    "activity": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "recent": 0.137238036916633,
+    "matched": 0.372482284908977,
+    "rank": 0.01211582999779337,
+    "position": 0.001662752724512816,
+    "goal": 1
+   }
+  },
+  "source-r073-eight-still": {
+   "seed": 7390021,
+   "first": 7318004,
+   "sha256": "1cc0f9dfe83e981198a5fde3dee692d49ca6da591222f190c1260ba077b4a4d4",
+   "schedule": "13791ddb785f36fbe2975c282bab25fe8c865b22739729cb3be5a499f85b94ff",
+   "contacts": 69,
+   "seconds": 23.101166999999997,
+   "checks": {
+    "events": 69,
+    "transfers": 2,
+    "duration": 23.101166999999997,
+    "max_error_s": 3.552713678800501e-15,
+    "witness": "45ebf99ead5b45b35b5b97349c0281948a9eccbeb9ed818b3d224fd92822064a"
+   },
+   "instrument": "harpsichord",
+   "receiver": "c1b4f1021a8da2046eefa3802a870619849ee57f2a233ead9da8b80b968e4d51",
+   "response": null,
+   "evidence": {
+    "reference": -9600,
+    "at": 1920,
+    "events": 8,
+    "external": true,
+    "input": [
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "delta": -0.8627569084227567,
+    "activity": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "recent": 0.47448853528004087,
+    "matched": 0.27589991288789145,
+    "rank": 0.2761118213533239,
+    "position": 0.6195884629459218,
+    "goal": 0
+   }
+  },
+  "source-r073-eight-moving": {
+   "seed": 7390021,
+   "first": 7318004,
+   "sha256": "14288fe11e318424b195cdea952e567360edb9259be69ddb334c2e40c2bcde5b",
+   "schedule": "2cf7a048fe2089e4ef8ac766dd9dbdc6501e9218666ed81208035c85c6872caa",
+   "contacts": 80,
+   "seconds": 23.101166999999997,
+   "checks": {
+    "events": 80,
+    "transfers": 2,
+    "duration": 23.101166999999997,
+    "max_error_s": 3.552713678800501e-15,
+    "witness": "addbced821bcb32896248740b41bd3049de73dcdb40f2de3386f9306ece682c0"
+   },
+   "instrument": "harpsichord",
+   "receiver": "782d3acb7240c2cabf8e240894a28e96f4ad350017f3bd9f989cebe78aa8b876",
+   "response": {
+    "slot": 1,
+    "event": 1,
+    "site": {
+     "reference": -9600,
+     "at": 1920,
+     "events": 8,
+     "external": true,
+     "input": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "delta": 1.044389941774916,
+     "activity": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "recent": 0.47448853528004087,
+     "matched": 0.7195550106770362,
+     "rank": 0.2761118213533239,
+     "position": 0.6195884629459218,
+     "goal": 1
+    },
+    "before": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "goal": 1,
+    "source": "c1b4f1021a8da2046eefa3802a870619849ee57f2a233ead9da8b80b968e4d51",
+    "status": "played",
+    "after": [
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   "evidence": {
+    "reference": -9600,
+    "at": 1920,
+    "events": 8,
+    "external": true,
+    "input": [
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "delta": 1.044389941774916,
+    "activity": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "recent": 0.47448853528004087,
+    "matched": 0.7195550106770362,
+    "rank": 0.2761118213533239,
+    "position": 0.13101189368744298,
+    "goal": 1
+   }
+  },
+  "source-r073-sixteen-still": {
+   "seed": 7360037,
+   "first": 7326003,
+   "sha256": "35e2b73d569c2a302a7b1a97b140b2696742c9b2497ac51f0840a8c10ac09490",
+   "schedule": "6ae4740184c1d85d043d6dd08631b2bfdc7be901363f4adc45bbb8b494c98390",
+   "contacts": 115,
+   "seconds": 33.041695999999995,
+   "checks": {
+    "events": 115,
+    "transfers": 1,
+    "duration": 33.041695999999995,
+    "max_error_s": 7.105427357601002e-15,
+    "witness": "8eb1e3247b8dbd3d314b2b221bca575edf0621807583307c8540c2ab5d41e988"
+   },
+   "instrument": "harpsichord",
+   "receiver": "0edc375f4abeb716eed5b43fce0ce12b349bd3bc0941ee2fabfa6690be104c1c",
+   "response": null,
+   "evidence": {
+    "reference": -17280,
+    "at": 5760,
+    "events": 16,
+    "external": true,
+    "input": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "delta": -1.4379281807045945,
+    "activity": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "recent": 0.8068831959580591,
+    "matched": 0.49798889343703157,
+    "rank": 0.23636227687248412,
+    "position": 0.8525287234637496,
+    "goal": 0
+   }
+  },
+  "source-r073-sixteen-moving": {
+   "seed": 7360037,
+   "first": 7326003,
+   "sha256": "0988fe6c5f81591307bd2cf7892d77ae85f3eede395a995fbc935463f335f893",
+   "schedule": "d8aa1a9674405dddf3a3b057daf982b106b39ff477c1778d664e4f7e70da65fc",
+   "contacts": 123,
+   "seconds": 33.041695999999995,
+   "checks": {
+    "events": 123,
+    "transfers": 1,
+    "duration": 33.041695999999995,
+    "max_error_s": 7.105427357601002e-15,
+    "witness": "57868b285cdccaa77a581a6eb554c56f9d7e53c35b702aefa8ddea62136c5d95"
+   },
+   "instrument": "harpsichord",
+   "receiver": "9cbb0b79d0e341ec5a02c39c98bf8642bef810e98e39346cfa84f0d79434d061",
+   "response": {
+    "slot": 4,
+    "event": 4,
+    "site": {
+     "reference": -17280,
+     "at": 5760,
+     "events": 16,
+     "external": true,
+     "input": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "delta": 0.4692186694930782,
+     "activity": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "recent": 0.8068831959580591,
+     "matched": 0.8697898991011059,
+     "rank": 0.23636227687248412,
+     "position": 0.8525287234637496,
+     "goal": 1
+    },
+    "before": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "goal": 1,
+    "source": "0edc375f4abeb716eed5b43fce0ce12b349bd3bc0941ee2fabfa6690be104c1c",
+    "status": "played",
+    "after": [
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   "evidence": {
+    "reference": -17280,
+    "at": 5760,
+    "events": 16,
+    "external": true,
+    "input": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "delta": 0.4692186694930782,
+    "activity": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "recent": 0.8068831959580591,
+    "matched": 0.8697898991011059,
+    "rank": 0.23636227687248412,
+    "position": 0.19071674936679364,
+    "goal": 1
+   }
+  },
+  "source-r073-quiet-still": {
+   "seed": 7360000,
+   "first": 7326003,
+   "sha256": "8f8685f184d2f7a54a9d407cc58b20db240cedbc4e6a1c6674468fea3ffe458f",
+   "schedule": "88f958f879919eb06a5d4d5658ce5828125baf5695f2862c31ecd2bdd828edf9",
+   "contacts": 105,
+   "seconds": 34.14183,
+   "checks": {
+    "events": 105,
+    "transfers": 1,
+    "duration": 34.14183,
+    "max_error_s": 7.105427357601002e-15,
+    "witness": "9d00648cf7b6a4306e7e1518828a535d534353e01328be1a0db52c3cd2cd1661"
+   },
+   "instrument": "harpsichord",
+   "receiver": "a647df73ecb7b9b9edb2c1eb4667911a87e17797471cb73aeea9bd94121e688f",
+   "response": {
+    "slot": 4,
+    "event": 4,
+    "site": {
+     "reference": -17280,
+     "at": 5760,
+     "events": 16,
+     "external": true,
+     "input": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "delta": -0.9989816834368761,
+     "activity": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "recent": 0.1891692306143714,
+     "matched": 0.07911745103586983,
+     "rank": 0.6478187661394447,
+     "position": 0.12254737756815015,
+     "goal": 0
+    },
+    "before": [
+     1,
+     1,
+     1,
+     0
+    ],
+    "goal": 0,
+    "source": "7149fc13e7378eb53f48994b5bdd5ec809efc4fdf036afa3a6f0058574341835",
+    "status": "played",
+    "after": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "evidence": {
+    "reference": -17280,
+    "at": 5760,
+    "events": 16,
+    "external": true,
+    "input": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "delta": -0.9989816834368761,
+    "activity": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "recent": 0.1891692306143714,
+    "matched": 0.07911745103586983,
+    "rank": 0.6478187661394447,
+    "position": 0.7144406191856659,
+    "goal": 0
+   }
+  },
+  "source-r073-quiet-moving": {
+   "seed": 7360000,
+   "first": 7326003,
+   "sha256": "5cfb741cf5bd19fc8342a56fd6e0b7bdcaeb41ec8f2dbafb297e65f21d8c2d17",
+   "schedule": "6421d2a7afa7c1932c9b1f4ba47821d7ec1855c52aa2b8215896e1464495f2b3",
+   "contacts": 113,
+   "seconds": 34.14183,
+   "checks": {
+    "events": 113,
+    "transfers": 1,
+    "duration": 34.14183,
+    "max_error_s": 7.105427357601002e-15,
+    "witness": "0a7142d798ff3ca6f70068e55190ed2000723d59cd9abbd761b074334a3a4e31"
+   },
+   "instrument": "harpsichord",
+   "receiver": "7149fc13e7378eb53f48994b5bdd5ec809efc4fdf036afa3a6f0058574341835",
+   "response": null,
+   "evidence": {
+    "reference": -17280,
+    "at": 5760,
+    "events": 16,
+    "external": true,
+    "input": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "delta": 0.9081651667607965,
+    "activity": [
+     1,
+     1,
+     1,
+     0
+    ],
+    "recent": 0.1891692306143714,
+    "matched": 0.36650215842612033,
+    "rank": 0.6478187661394447,
+    "position": 0.12254737756815015,
+    "goal": 1
+   }
+  }
+ },
+ "memoryPairs": [
+  {
+   "name": "ground",
+   "ids": [
+    "source-r073-ground"
+   ],
+   "event": 10,
+   "instrument": "harpsichord"
+  },
+  {
+   "name": "dance",
+   "ids": [
+    "source-r073-dance"
+   ],
+   "event": 10,
+   "instrument": "harpsichord"
+  },
+  {
+   "name": "key",
+   "ids": [
+    "source-r073-key"
+   ],
+   "event": 10,
+   "instrument": "harpsichord"
+  },
+  {
+   "name": "lower",
+   "ids": [
+    "source-r073-lower"
+   ],
+   "event": 11,
+   "instrument": "harpsichord"
+  },
+  {
+   "name": "raised",
+   "ids": [
+    "source-r073-raised"
+   ],
+   "event": 10,
+   "instrument": "harpsichord"
+  },
+  {
+   "name": "organ",
+   "ids": [
+    "source-r073-organ"
+   ],
+   "event": 11,
+   "instrument": "organ"
+  },
+  {
+   "name": "near",
+   "ids": [
+    "source-r073-near"
+   ],
+   "event": 10,
+   "instrument": "harpsichord"
+  },
+  {
+   "name": "compound",
+   "ids": [
+    "source-r073-compound"
+   ],
+   "event": 10,
+   "instrument": "harpsichord"
+  },
+  {
+   "name": "far",
+   "lag": 16,
+   "cue": 1,
+   "event": 17,
+   "ids": [
+    "source-r073-far-still",
+    "source-r073-far-moving"
+   ],
+   "instrument": "harpsichord"
+  },
+  {
+   "name": "eight",
+   "lag": 8,
+   "cue": 1,
+   "event": 9,
+   "ids": [
+    "source-r073-eight-still",
+    "source-r073-eight-moving"
+   ],
+   "instrument": "harpsichord"
+  },
+  {
+   "name": "sixteen",
+   "lag": 16,
+   "cue": 4,
+   "event": 20,
+   "ids": [
+    "source-r073-sixteen-still",
+    "source-r073-sixteen-moving"
+   ],
+   "instrument": "harpsichord"
+  },
+  {
+   "name": "quiet",
+   "lag": 16,
+   "cue": 4,
+   "event": 20,
+   "ids": [
+    "source-r073-quiet-still",
+    "source-r073-quiet-moving"
+   ],
+   "instrument": "harpsichord"
+  }
+ ],
+ "matched": [],
+ "fragments": {
+  "source-r073-ground": "k=Cm&m=3%2F4&n=1&s=748040&b=C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1+%7C+C3*2+Bb2*1+%7C+C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+G2*2+Eb3*1+%7C+Ab2%3A763*2+G2%3A85n3*1&i=harpsichord&q=73&t=micro&r=italian&c=key&f=C3*3&g=chaconne&e=1&p=AQETAN4CqAG0AqQB3gKiAcECnQHNAqQBmQKjAcYCuAHfApcBywLBAcInMADbAjcAuQI8E8sCPwuPAjLAAjZBACo6A48DNQCFAT4oJkEpJj4qJjMqlAI_ACE3AcIDQyUkQSchQyQnPykiQychPyYjQyYlMCeaAT8AIEMlKz8tJkMqIzUo3QFBAWs8AZgCOAePAjLVApYBQQAmOgKhAz4F2gRGISRBKSNGJSgrLKcCQwAnRiolQyYlRikiQyclQSYlQyskRiYnKyqLATsAnQFDACFHJiVDKSFHJSYwKXM8AA5DACk_DoMCSB0lRigfSCQtQzAnSCkmQyolSCkoLipXRgAkPgeCAUEGakocJTB7-AE8APsBPwr7AUMW2QEy-QFPOgWDAkYGd0EDdDOVAaEBQwAjPwjRA0FKJEMnJkYqJ0NSfTBRXDwCkgFILBtGHRZIGwxGEQ1IEysrLssCQwAoPg24AjoBrwJGHhJEFhNDFRNEFhNGFidDLChGLBJDFhFEFhFGFhBDFk0zLJYBOgCFAT8IVEYeD0MTDUQTDkYSET4EGEMPSz8KGCwcsQJBAK8CPAWtAkglD0YUD0gVEUYVE0gUKEZTJEgpJkMnvQYrLMABOwDBAT4IhQEwuQHTBDwA0AQkDMYEPwXCBA",
+  "source-r073-dance": "k=Cm&m=3%2F4&n=1&s=748149&b=C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1+%7C+C3*2+Bb2*1+%7C+C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+G2*2+Eb3*1+%7C+Ab2%3A763*2+G2%3A85n3*1&i=harpsichord&q=73&t=micro&r=italian&c=key&f=C3*3&g=passacaille&e=1&p=AQETAKkCpAHNArUBygK_Ad8CsAHjAqYB4QK4AbQCrAHIArMB2wLRAeQpMACnAkgCgwI_ARJBFRBDAewBPxIRQRQPPxIPQRIOPxENQRENPxGOATKTAaMBPgCTAUYQc0EMiAEziAHJAkMAmAI6CvMBPxT8ATCvAqwBPALSAT8FrgFDCaUBNaUBrgJECbQCPiYiPDAUOhcXOBh9Oo0BFzwYFTIXvQE6ANcDRgjPA0EDogErtAFwQwEURBgSQxUURBcSQxUTRBcRQxQTRBcQQxTFAiuvAa8BOwCwAT4BgAE_gQEXQRgVMBbgAjwAnAI_AJwCQwPAAUHMARdDGRFEGhNGHhpIJhkuHZ8BRgCmAUEHaD4HdjCYAd0CPAuZAT8BvAJDA6YCOpkBFzwbHz4gHzwgWzJeswE6B7EBRgKlAkEBrgEzrgGyAj8ExwNDBcMBRM8BFUMYG0EiHjAimAFDAOIDK6wBnAI-BZoCRhyVAjOnAowBPwSaAUsElgFDAZ8LLKoB2AJBBb8BSATDAj_HASJBKzA_OyArJdABPgC4AUcA0QEw0QHMBUgAyQUkCcQFPwe7BQ",
+  "source-r073-key": "k=Dm&m=3%2F4&n=1&s=748206&b=D3*2+E3%3A6*1+%7C+F3*2+D3*1+%7C+G3*2+E3%3A6*1+%7C+A2*2+A2%3A%23*1+%7C+D3*2+C3*1+%7C+D3*2+E3%3A6*1+%7C+F3*2+D3*1+%7C+A2*2+F3*1+%7C+Bb2%3A763*2+A2%3A85%233*1&i=harpsichord&q=73&t=micro&r=italian&c=key&f=D3*3&g=chaconne&e=1&p=AQETANYCqQGpAp8ByQKxAd4ClgHtApwBzwKeAbICqwHFAqMB1gLaAb4oMgCwAj4NqgFBCKICRQiYAkCmARo-JhU8GhU6GRc5Gxo0HzY3AIcBQwKbATwIFT4eEDwVDzobEDkZEjoYHjUgpwI8AKkCOQeOAkEJkQFDnQETQRUTQBYfPiARQBIdMh-dAUEAnwE-CJoDORt2N3yvAkMD9wM6A5kCNMMCUjwGwwNAHXctjgHOAkAK1wFFA8ICQeABIUAlHD4oHy0klQE9AJYBOQO6A0ADR0FLIUMkHTIh6gI-AKQCQQCxAjDtApsBQwOZATwCbEAEdDKTAaQCPg_AAkEBvwI5A7wCNLwClQE3AowBPAl0QwCGATWTAacCOQ4SPAqaAjoLD0EJmwM5CRE6FA45ERA6Ew05EQ46EQ05EY0BMpIBqgE5BXY-CI4BLZ4BwwJFAMUCPA3IAzkSvwM1pgKfAUELmAEumAGjAjkAxAk-BsECQwSyAUW-ARpDHg1BGRRAGhdBHhotH9gBPQDaAUAA2gEy2gGYBT4AlAUmCo0FQQOOBQ",
+  "source-r073-lower": "k=Cm&m=3%2F4&n=1&s=748300&b=C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1+%7C+C3*2+Bb2*1+%7C+C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+G2*2+Eb3*1+%7C+Ab2%3A763*2+G2%3A853*1&i=harpsichord&q=73&t=micro&r=italian&c=key&f=C3*3&g=chaconne&e=1&p=AQETAOUCvQGkAq4BrAKhAbwCtwHBAq4BugKpAbgCtAHGAr4ByQLOAbgoMADMAjcAwAE8ELsCPwyxAjiwARI6Ew84ExM6FhA4Fh83IyAyJCA1AGpBAKsBOjGgAjdFIjgqGDMdogI3AOkBPwf9AjCdAqkBNwmbATwElQFDXxNBHQs_EBA1FZMCQQDyATgChQI8Aq4BMqgCoAE6AJABQQx1PhPkASuCAbgBQwBmOsIBOyt6SjsAtwE-AYkBQwmuAzCtAZkCPACBAj8G_QE-gQIiPyMQLhesAUEAjAFGE3Q-EmYwiQH8ATwAiAI_C_ABQwMQRBQSQxYPRBIRQxUNRBAQQxMORBEOQxGRATKWAagBOgKkA0EHfkYBfTOfAYcCPwDIA0OlAfgCMJMBgwE8AnErsgH0AToIkgI-HfUBRCQeRiLWATPbAVQ_AB5IALUCQSEZPxx8Q2LWCSwflAJBDJACTXcjSy8gSiUiSChGK0rMAUYAtQE-CI8BMMYBpAVIAKgFJAmbBT8HkgU",
+  "source-r073-raised": "k=Cm&m=3%2F4&n=1&s=748408&b=C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1+%7C+C3*2+Bb2*1+%7C+F2*2+G2%3A6*1+%7C+Ab2*2+F2*1+%7C+G2*2+Eb3*1+%7C+Ab2%3A763*2+G2%3A85n3*1&i=harpsichord&q=73&t=micro&r=italian&c=key&f=C3*3&g=chaconne&e=1&p=AQETAOoCrQGgArMB2gKwAdwCrgHUAqoBsgKkAccCsQHWAsEB1ALaAagpMADnAkgAogJLC5cCTw2KAjLSAk5GD-ACTQBJUhR_TzkRUBQQTxMRTRURMxWeAksA5gFPBZwBUqgBFFAaHE8jFU0cFTAarwFPAKkBSwSXAUgBiAQ1rgHXAlAH0gJNHtADMrUCrwFGBsADUgOSASunAcACUgDWAk9jlAMr-QGsAUcArgFKBh1LIBZKGmkwbswCSAC_AksGgAJPBPoBLsoCqQFKC40BTRJIUgx1KYEBrgJIA54CUBfbASuYAqMBSwjJA0YEd1ICdSyWAcUCUAnaA0gI2AMptgKIASuxAdQCTw4TRgHrA0oFwgJQEBJPFhFQFRFPFRFQFBBPFBBQEw9PE6IMM6QBSizBAcMCTQC4AkjNAV8rhwHZAUcA2gFKCZcBMNEBkgVIADgkCYkFSwYpSDUWSxEWSBAYSxIYSBKGBEsSEk0VDEsPDE0PDUsQtQM",
+  "source-r073-organ": "k=Cm&m=3%2F4&n=1&s=748501&b=C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1+%7C+C3*2+Bb2*1+%7C+C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+G2*2+Eb3*1+%7C+Ab2%3A763*2+G2%3A85n3*1&i=organ&q=91&t=micro&r=italian&c=key&f=C3*3&g=chaconne&e=1&p=AQETAIwCiAGGAogBlgJ-iQKGAZoCiAH5AYEBtQKQAYwCmwGcAqMB8iAwAPwBSwA3Tw3vAVQR2QFNHSJLLCJNIxhLHR5KHx1IHiMyKIcBRgA5TQCCAVI7RzNNhAJGAP4BSw6AAU8M7gJNgAEeSyEUShULSBEKShIRMBOHAUsAggFIB4oDNYEBhQJNAI8DUHQXUhoXVBoWUhkZUBw1Mjl9RgL5AlIIbyt0_gFPAB5SBPkBUB0aTxzHASvMAYUBSgCGAUcCfE8DeTCBAZMCSACNAksFiQJDA5ICLpICgAFGD3NKAXJNAHIweO4BQwPrAUgB6gFLA_IBMvIBgAFBBXZKAClGAXVLKg1KDzwzQqMCPw2bA0gCEkMElQNKERJIFBFKExBIEw9KEQ9IEg5KEA9IEYYCMJMBiAErkAH8AUYH-QE-AY0BQwa3Cj-TARc-GBU8Fh06IBgzHZIBPAC3Az8DkQEsmAGLAkEIhwIrlAKiATsAowE-BpMBMJ0B4gM8AN8DJAbaAz8A3QM",
+  "source-r073-near": "k=Cm&m=3%2F4&n=1&s=748600&b=C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1+%7C+C3*2+Bb2*1+%7C+C3*2+D3%3A6*1+%7C+F3*2+C3*1+%7C+G2*2+Eb3*1+%7C+Ab2%3A763*2+G2%3A85n3*1&i=harpsichord&q=73&t=micro&r=italian&c=key&f=C3*3&g=chaconne&e=1&p=AQETAMICrgGvAqkBqQKvAbACtwGjAqsBugKtAcICqwHEArkBqgLOAc0mMADAAksH_gFPArkCVAKnAjK3AqMBSgaUAU0CkgFSAZEBM6UBrQJGCKcCSwbxAU8KwAMwlwKnAUgDzwNLBZgBNaEBpwJNCoUCUASbAjKbAqsBRgWdA00AlQFSA5IBK6cBpQJPB-gBUgWkAiukArUBUwC3AUoCjQFPA9UDMLIBoQJUAKMCSwuYAi6YAmJGDHlKBHlNAHIwmwFFPwrxAUgBVksFqgIyqgKsAUECiQFGCooBSgp9NZcBjAJBCLoCRAT2AUgivwMwlAKcAT8KoQEroQGOAj4GjAJDBf4BRgWDAjO0AoUBQwWlBUYAtAEstAGeAkgL7QFNGP4BK4cCygFHAM4BSggiSyUVShlZMIgBqgRIAKcEPwifBCQCngRLBp0E",
+  "source-r073-compound": "k=Cm&m=6%2F8&n=1&s=748700&b=C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1+%7C+C3*2+Bb2*1+%7C+C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+G2*2+Eb3*1+%7C+Ab2%3A763*2+G2%3A85n3*1&i=harpsichord&q=73&t=micro&r=italian&c=key&f=C3*3&g=sicilienne&e=1&p=AQETALwCngH1ApoBzwKqAdcCoQHLAp8BygK3AcICqAHDAqoByQLAAZwoMACrAkMAmQE_CJ0BPBeJAkh_dEETID8kJT4tEkMSKD8JGjIfnQFBABRGB4sBOgWHBD4KET8TEkETE0MVEUQTDUMREEESEzMXQD8AvwNDAFxGYVVDWlhEXSRGMCgwLZkBQwBGPAdDSERMNU_NAkQApAE8ArsBQQfwA0ifAXM-ISA_IxM-HRhEHCY8AiMyKKkBOgCIAUYDuQMrpwG6AjoFLUMGtAI8Mhg-JCo_MCFBKRA_HBo-Ji08NiIrJU8-ADhDAh5BIBdHBg9KFBA_ARBBEhVHAVFDGxNEHxQwF8ACQwCJAkgAej8M9wFGcBJIFRBLFSVIJydGKyJIJi0uLZ4BPgiHAUoCdUYBlAEwlAHDAkgAez8HpAJDALMCSnUQSBUSSxQnSColSyknSCkpMimnAUYAJ0EInwE-AV5EIyRGMFs_FxQ-FRQ8FRgzGrkCOgCiAkMD5AIwvwKdATwGeT8AfUQkJEMqeStUwQI6BpwCQSMkQyglQSckQypORlEgQyRTMyyoAToFlwE_AZEBQSUkQyomRignLC3CAkMAeDwJpwJBCp4CRGgUQxUSSBQnQykmRCokQyjYBisqvgE7AMABPgmDATC3AfEEPADuBCQL5QQ_BuAE",
+  "source-r073-far-still": "k=Cm&m=3%2F4&n=1&s=7318004&b=C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1+%7C+C3*2+Bb2*1+%7C+Ab2*2+F2*1+%7C+G2*2+Eb3*1+%7C+Ab2%3A763*2+G2%3A85n3*1+%7C+C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1&i=harpsichord&q=73&t=micro&r=italian&c=key&f=C3*3&e=1&p=AQEZAMICtgHkApoB3AKwAbkCqwG0AqIBygKvAckCtwGrAsEBsQKXAeICsAHjArQB1gLVAec0MACLAjMAgQI3DPUBPA7nATKoArQBQQKPAToCqAE1AZ8BM7EB4QI3B9YDPwHXAjoKigIw0gKIAT8EggE8A-wDNZMBO0EFtwE4CLQCQ80BIUQrUzJXnwFGAI8BOgi8A0EDhwErpQGuAkYFnwIrtAKiAUcAqwE-BYYBQwggQSwfPysgQSMfMCSyAj8AmAJDAI8CSACIAkuNAiQuJ6EBQQdmSgONAUYAiwFDgQEULBeDAUQAiAJICbQDUErLAUvOASkpKasBTQeeAUQBlQErpwG1AkYL6ANDBtEHT0GjAUqkAVMzU7UBSwMbTR4aSx5zLHjlAUgAhwJNBIMCK6cCpwFHALcBSgewATC6AYECQwD0AUgA9AFLCesBMqgCgwFBA3ZGCe0DTQeEATOEAcwCQwe5A0sEgAQw1wKkAUgIfTWoAYoCRAjbAkgOuQJNCK4CMsUCsgFGBN0DSgaNAU0GpAErpAGzAkoOFEsXEk8KnAlKCxJLFhFKFBFLFRBKExBLFA9KEvkCK6QB0wFTANUBMNUBpAVUAKAFSw6UBQ",
+  "source-r073-far-moving": "k=Cm&m=3%2F4&n=1&s=7318004&b=C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1+%7C+C3*2+Bb2*1+%7C+Ab2*2+F2*1+%7C+G2*2+Eb3*1+%7C+Ab2%3A763*2+G2%3A85n3*1+%7C+C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1&i=harpsichord&q=73&t=micro&r=italian&c=key&f=C3*3&e=1&p=AQEZAMICtgHkApoB3AKwAbkCqwG0AqIBygKvAckCtwGrAsEBsQKXAeICsAHjArQB1gLVAec0MACLAjMAgQI3DPUBPA7nATKoArQBNQMsOg8fQRAQQSJNOg1bNQ5FM1fhAjcH1gM_AdcCOgqKAjDSAogBPwSCATwD7AM1kwE7QQW3ATgItAJDzQEhRCtTMlefAUYAjwE6CLwDQQOHASulAa4CRgWfAiu0AqIBRwCrAT4FhgFDCCBBLB8_KyBBIx8wJLICPwCYAkMAjwJIAIgCS40CJC4noQFBB2ZKA40BRgCLAUOBARQsF4MBRACIAkgJtANQSssBS84BKSkpqwFNB54BRAGVASunAbUCRgvoA0MG0QdPQaMBSqQBUzNTtQFLAxtNHhpLHnMseOUBSACHAk0EgwIrpwKnAUcAtwFKB7ABMLoBgQJDAPQBSAD0AUsJ6wEyqAKDAUEDdkYJL00HhAFEKg5GEIUDM0rMAkMHnQJLCOADMNMCpAFIC84CQwShATWhAYoCRAmTAk0BjQQy2QKyAUYD3gNKCIwBK6kBswJKDhRLFxJPCpwJSgsSSxYRShQRSxUQShMQSxQPShL5AiukAdMBUwDVATDVAaQFVACgBUsOlAU",
+  "source-r073-eight-still": "k=Cm&m=3%2F4&n=1&s=7318004&b=C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1+%7C+C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1&i=harpsichord&q=73&t=micro&r=italian&c=key&f=C3*3&e=1&p=AQERAMICtgHkApoB3AKwAbkCqwG_AqsBywK0AcECqwHQArQBjCQwAIsCMwCBAjcM9QE8DucBMqgCtAFBAo8BOgKoATUBnwEzsQHhAjcH1gM_AdcCOgqKAjDSAogBPwSCATwD7AM1kwE7QQW3ATgItAJDzQEhRCtTMlefAUYAjwE6CLwDQQOHASulAa4CRgWfAiu0AqIBRwCrAT4FhgFDCCBBLB8_KyBBIx8wJI8CPwD_AUMA_wFIAP8BMr8CqgE-BqUBRgidAUEBnAEznAHJAjoEjgI_AuQBQwWJAjDAArMBPADOAz8AtAFDALQBNbQB8AFEBJYCMr0CqgFGArYDQQMZOgPzA0MZGkEdEz8XGEEbNis7xQJDAr0CK84CsgFHALQBPgR_QwXvBTCrAccESADEBCQMugQ_EagE",
+  "source-r073-eight-moving": "k=Cm&m=3%2F4&n=1&s=7318004&b=C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1+%7C+C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1&i=harpsichord&q=73&t=micro&r=italian&c=key&f=C3*3&e=1&p=AQERAMICtgHkApoB3AKwAbkCqwG_AqsBywK0AcECqwHQArQBjCQwAIsCMwCBAjcM9QE8DucBMqgCtAE1Ayw6Dx9BEBBBIk06DVs1DkUzV-ECNwfWAz8B1wI6CooCMNICiAE_BIIBPAPsAzWTATtBBbcBOAi0AkPNASFEK1MyV58BRgCPAToIvANBA4cBK6UBrgJGBZ8CK7QCogFHAKsBPgWGAUMIIEEsHz8rIEEjHzAkjwI_AP8BQwD_AUgA_wEyvwKqAT4GLkYInQFBAZwBPycOPhBlM2XJAjoDjwJDAZACPwLkATDFArMBPADOAz8AtAFDALQBNbQB8AFEBBNGFxJEFRJGFRFEFBFGFA9EEg9GEg5EEZoBMp8BqgFGArYDQQMYOgPzA0MYGUEcaitvxQJDAr0CK84CsgFHALQBPgR_QwXvBTCrAccESADEBCQMugQ_EagE",
+  "source-r073-sixteen-still": "k=Cm&m=3%2F4&n=1&s=7326003&b=C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1+%7C+C3*2+Bb2*1+%7C+Ab2*2+F2*1+%7C+G2*2+Eb3*1+%7C+Ab2%3A763*2+G2%3A85n3*1+%7C+C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1&i=harpsichord&q=73&t=micro&r=italian&c=key&f=C3*3&e=1&p=AQEZAOoCmQHIAr8BuwKYAaUCrgHIArsB4gKsAc0CsAHRAsYBnQKkAZkCngGyArYB2QLaAdAzMADoAjMP1QI3BdYCPAnNAjLNApgBNQKIAUEBfjoAeTOWAcYCNwbqAzoIugI_G8cDMJ8CrQE1vwGiAjgEiwJBAJECPArHATKtAosBOgP_AkECkwE-AdcCK5IBlQFDBRxEHxpDHf0BK-QBjwE7AK4BPgONAUQaIUMiI0EnHD8fEkEUETAVxQI8AKACQwCvAj8L_gEuvQK5AT4AuwFBEqkBRhKXASyXAd8CPwPEAkQGhQRIBiJKLSJILCpGMiBILCtKNx9LKzUpOntNAIoBSAcwK6UBgwJDBi5GA8MDSh-LAkQPIkMnKkEwIj8mHz4lHT8pIUEnITMka0MAjQFLCYIBLKcBzwJICscCQwGCBE0FwQIrwQKlAUcAvAFKDVdLYCFNKyIwLvABQwCdAkgAnQJLAJ0CMp0CowFBBZYBRgCLATOfAegBPwYcQwKcA0YO9wFBGBM_Hhk-JRg8IB46Ih48IRg-ISAwJJ0BPwB-SAhxNZYB4gFBB_0BRADtAUgCqQIyqQK1AUEAoAFGEbkDShGIASuUAcoCSgPtAUMf8AgrtwLYAUcA2gE-CZcBMNEB4gRIAN8EP0uVBA",
+  "source-r073-sixteen-moving": "k=Cm&m=3%2F4&n=1&s=7326003&b=C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1+%7C+C3*2+Bb2*1+%7C+Ab2*2+F2*1+%7C+G2*2+Eb3*1+%7C+Ab2%3A763*2+G2%3A85n3*1+%7C+C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1&i=harpsichord&q=73&t=micro&r=italian&c=key&f=C3*3&e=1&p=AQEZAOoCmQHIAr8BuwKYAaUCrgHIArsB4gKsAc0CsAHRAsYBnQKkAZkCngGyArYB2QLaAdAzMADoAjMP1QI3BdYCPAnNAjLNApgBNQKIAUEBfjoAeTOWAcYCNwbqAzoIugI_G8cDMJ8CrQE1vwGiAjgEKjwPHUENEUElKTwNHTgNEjgjjQE8DUZBD3cynQGLAToD_wJBApMBPgHXAiuSAZUBQwUcRB8aQx39ASvkAY8BOwCuAT4DjQFEGiFDIiNBJxw_HxJBFBEwFcUCPACgAkMArwI_C_4BLr0CuQE-ALsBQRKpAUYSlwEslwHfAj8DxAJEBoUESAYiSi0iSCwqRjIgSCwrSjcfSys1KTp7TQCKAUgHMCulAYMCQwYuRgPDA0ofiwJEDyJDJypBMCI_Jh8-JR0_KSFBJyEzJGtDAI0BSwmCASynAc8CSArHAkMBggRNBcECK8ECpQFHALwBSg1XS2AhTSsiMC7wAUMAnQJIAJ0CSwCdAjKdAqMBQQWWAUYAiwEznwHoAT8GHEMCnANGDvcBQRgTPx4ZPiUYPCAeOiIePCEYPiEgMCSdAT8AfkgIcTWWAeIBQQclRADtAUgCqQI_JQ1BEMYBMvQBtQFBAKABRhG5A0oRiAErlAHKAkoD7QFDH_AIK7cC2AFHANoBPgmXATDRAeIESADfBD9LlQQ",
+  "source-r073-quiet-still": "k=Cm&m=3%2F4&n=1&s=7326003&b=C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1+%7C+C3*2+Bb2*1+%7C+Ab2*2+F2*1+%7C+G2*2+Eb3*1+%7C+Ab2%3A763*2+G2%3A85n3*1+%7C+C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1&i=harpsichord&q=73&t=micro&r=italian&c=key&f=C3*3&e=1&p=AQEZAOoCmQHIAr8BuwKYAaUCrgHIArsB4gKsAc0CsAHRAsQB2AK4Ac4CtwGXArIB7QLVAaw1MADoAjMP1QI3BdYCPAnNAjLNApgBNQKIAUEBfjoAeTOWAcYCNwbqAzoIugI_G8cDMJ8CrQE1vwGiAjgEiwJBAJECPArHATKtAosBOgP_AkECkwE-AdcCK5IBlQFDBRxEHxpDHf0BK-QBjwE7AK4BPgONAUQaIUMiI0EnHD8fEkEUETAVxQI8AKACQwCvAj8L_gEuvQK5AT4AuwFBEqkBRhKXASyXAd8CPwPEAkQGhQRIBiJKLSJILCpGMiBILCtKNx9LKzUpOntNAIoBSAcwK6UBgwJDBi5GA8MDSh-LAkQPIkMnKkEwIj8mHz4lHT8pIUEnITMka0MAjQFLCYIBLKcBzwJICscCQwGCBE0FwQIrwQKlAUcAvAFKDVdLYCFNKyIwLNYCSACvAksArwJDAq0CMtYCXEEDkQFGCfoDTQKGATOqAcwCQwC1AkvYAZcCMHa1ATW3AfgBRACXAk0BswNIHvgBMvgBsQFGBJkBK64BqwJGCq8CSgGaBE8AmgQr4gLUAVMA1QEw1QGyBVQArwVLCKkFTwelBQ",
+  "source-r073-quiet-moving": "k=Cm&m=3%2F4&n=1&s=7326003&b=C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1+%7C+C3*2+Bb2*1+%7C+Ab2*2+F2*1+%7C+G2*2+Eb3*1+%7C+Ab2%3A763*2+G2%3A85n3*1+%7C+C3*2+D3%3A6*1+%7C+Eb3*2+C3*1+%7C+F3*2+D3%3A6*1+%7C+G2*2+G2%3A%23*1&i=harpsichord&q=73&t=micro&r=italian&c=key&f=C3*3&e=1&p=AQEZAOoCmQHIAr8BuwKYAaUCrgHIArsB4gKsAc0CsAHRAsQB2AK4Ac4CtwGXArIB7QLVAaw1MADoAjMP1QI3BdYCPAnNAjLNApgBNQKIAUEBfjoAeTOWAcYCNwbqAzoIugI_G8cDMJ8CrQE1vwGiAjgEKjwPHUENEUElKTwNHTgNEjgjjQE8DUZBD3cynQGLAToD_wJBApMBPgHXAiuSAZUBQwUcRB8aQx39ASvkAY8BOwCuAT4DjQFEGiFDIiNBJxw_HxJBFBEwFcUCPACgAkMArwI_C_4BLr0CuQE-ALsBQRKpAUYSlwEslwHfAj8DxAJEBoUESAYiSi0iSCwqRjIgSCwrSjcfSys1KTp7TQCKAUgHMCulAYMCQwYuRgPDA0ofiwJEDyJDJypBMCI_Jh8-JR0_KSFBJyEzJGtDAI0BSwmCASynAc8CSArHAkMBggRNBcECK8ECpQFHALwBSg1XS2AhTSsiMCzWAkgArwJLAK8CQwKtAjLWAlxBA5EBRgn6A00ChgEzqgHMAkMAtQJL2AGXAjB2tQE1twH4AUQAlwJNARtIHvgBTwAaTR73AjLaAbEBRgOaASuvAasCRgqvAkoBmgRPAJoEK-IC1AFTANUBMNUBsgVUAK8FSwipBU8HpQU"
+ }
+}

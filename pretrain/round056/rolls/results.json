@@ -1,0 +1,1095 @@
+{
+ "counts_sha256": "5cce2a746b083b32f30f6f7c8845edb0cdbf02a4060f8e839c103d7442729ed5",
+ "pins": {
+  "PLAN.md": "699c9ccf58c5bc3d0af4d2b7cdb6e3df059e1362a03eff710485461b8ce8a206",
+  "extract.py": "d7a68dcdc14e6c430b12085578d20a34e43778ac8adc84efd710a6df060dc43d",
+  "fit.py": "3b61f64de1b0d5bdf095abef8ec13f3cb47b3b2d36d31d708eb168fcc609743d"
+ },
+ "sources": {
+  "pretrain/round025/dances/sources.py": "ea826338a7aac3d145ff29aa210d0bc5746387202fa2babbed07ed9e62b8ade4",
+  "pretrain/round054/rhythm/scan.py": "72ff9ca9e13b3f6ace94d0a868fa9bbab7fc4158e31c41bb944903c09c18c879",
+  "pretrain/specials/left/extract.py": "536c5fd3666de2687e1d545e531eade7ec20ecd7d4ac23b9e64c984d361a1c08"
+ },
+ "fitted": {
+  "pooled": 0.2419451,
+  "nuisance": {
+   "intercept": -0.8400858,
+   "downbeat": -1.1015024,
+   "last": -0.7882009,
+   "short_meter": -0.0327005,
+   "missing_floor": 0.7610604,
+   "step": 0.6450805,
+   "leap": 0.5153454,
+   "fresh_floor": -0.2192908
+  },
+  "age": {
+   "intercept": -0.9237614,
+   "downbeat": -1.1819548,
+   "last": -0.7696232,
+   "short_meter": -0.0322272,
+   "missing_floor": 0.6836156,
+   "step": 0.5406768,
+   "leap": 0.4467908,
+   "fresh_floor": -0.3038374,
+   "age2": 0.4457282,
+   "age3": 1.1756839
+  },
+  "contour": {
+   "intercept": -0.7940225,
+   "downbeat": -1.0699236,
+   "last": -0.7669703,
+   "short_meter": -0.0128761,
+   "missing_floor": 0.6717599,
+   "step": 0.690891,
+   "leap": 0.5398255,
+   "fresh_floor": -0.0941691,
+   "wave": 0.0168551,
+   "triad": 0.2193724,
+   "middle": -0.1079385,
+   "rising": -0.1147968,
+   "wide": -0.4850806
+  },
+  "full": {
+   "intercept": -0.8419053,
+   "downbeat": -1.1526243,
+   "last": -0.7468628,
+   "short_meter": -0.0189892,
+   "missing_floor": 0.6173704,
+   "step": 0.5941345,
+   "leap": 0.494494,
+   "fresh_floor": -0.179476,
+   "age2": 0.4198241,
+   "age3": 1.2102611,
+   "wave": -0.0077359,
+   "triad": 0.2368007,
+   "middle": -0.2284639,
+   "rising": -0.1490632,
+   "wide": -0.4356752
+  }
+ },
+ "fit": {
+  "allocated": 92,
+  "counts": {
+   "editions": 103,
+   "fresh": 22187,
+   "marked_or_unclear": 6393,
+   "other": 14555,
+   "other_other": 9820,
+   "broken": 839,
+   "broken_other": 436,
+   "other_broken": 411,
+   "gap": 220,
+   "broken_broken": 221,
+   "compact": 26,
+   "other_compact": 14,
+   "arpeggio_bar": 154,
+   "compact_other": 5,
+   "compact_compact": 1
+  },
+  "inventory": {
+   "cells": 657,
+   "continuations": 221,
+   "groups": 42,
+   "both": 29,
+   "with_continue": 29,
+   "with_exit": 42,
+   "composers": {
+    "Bach": 39,
+    "Scarlatti": 3
+   },
+   "raw_rate": 0.336377,
+   "balanced_rate": 0.24116
+  },
+  "all": {
+   "cells": 657,
+   "continuations": 221,
+   "groups": 42,
+   "both": 29,
+   "with_continue": 29,
+   "with_exit": 42,
+   "composers": {
+    "Bach": 39,
+    "Scarlatti": 3
+   },
+   "raw_rate": 0.336377,
+   "balanced_rate": 0.24116
+  },
+  "after_two": {
+   "cells": 208,
+   "continuations": 92,
+   "groups": 29,
+   "both": 13,
+   "with_continue": 14,
+   "with_exit": 28,
+   "composers": {
+    "Bach": 27,
+    "Scarlatti": 2
+   },
+   "raw_rate": 0.442308,
+   "balanced_rate": 0.282003
+  },
+  "floor_change": {
+   "cells": 503,
+   "continuations": 171,
+   "groups": 33,
+   "both": 24,
+   "with_continue": 24,
+   "with_exit": 33,
+   "composers": {
+    "Bach": 32,
+    "Scarlatti": 1
+   },
+   "raw_rate": 0.33996,
+   "balanced_rate": 0.245456
+  },
+  "broken_compact": {
+   "cells": 221,
+   "continuations": 221,
+   "groups": 29,
+   "both": 0,
+   "with_continue": 29,
+   "with_exit": 0,
+   "composers": {
+    "Bach": 27,
+    "Scarlatti": 2
+   },
+   "raw_rate": 1.0,
+   "balanced_rate": 1.0
+  },
+  "changed_grip": {
+   "cells": 170,
+   "continuations": 170,
+   "groups": 28,
+   "both": 0,
+   "with_continue": 28,
+   "with_exit": 0,
+   "composers": {
+    "Bach": 26,
+    "Scarlatti": 2
+   },
+   "raw_rate": 1.0,
+   "balanced_rate": 1.0
+  }
+ },
+ "test": {
+  "allocated": 18,
+  "counts": {
+   "editions": 18,
+   "fresh": 4395,
+   "marked_or_unclear": 1248,
+   "other": 2935,
+   "other_other": 1794,
+   "broken": 135,
+   "gap": 41,
+   "broken_broken": 40,
+   "broken_other": 41,
+   "other_broken": 31,
+   "arpeggio_bar": 20,
+   "compact": 16,
+   "compact_compact": 1,
+   "compact_other": 10,
+   "other_compact": 11
+  },
+  "inventory": {
+   "cells": 81,
+   "continuations": 40,
+   "groups": 6,
+   "both": 3,
+   "with_continue": 3,
+   "with_exit": 6,
+   "composers": {
+    "Bach": 6
+   },
+   "raw_rate": 0.493827,
+   "balanced_rate": 0.231567
+  },
+  "all": {
+   "cells": 81,
+   "continuations": 40,
+   "groups": 6,
+   "both": 3,
+   "with_continue": 3,
+   "with_exit": 6,
+   "composers": {
+    "Bach": 6
+   },
+   "raw_rate": 0.493827,
+   "balanced_rate": 0.231567,
+   "metrics": {
+    "pooled": {
+     "log": 0.541459,
+     "brier": 0.178051,
+     "forecast": 0.241945
+    },
+    "nuisance": {
+     "log": 0.477135,
+     "brier": 0.15292,
+     "forecast": 0.245904
+    },
+    "age": {
+     "log": 0.491066,
+     "brier": 0.160789,
+     "forecast": 0.241003
+    },
+    "contour": {
+     "log": 0.489604,
+     "brier": 0.158098,
+     "forecast": 0.242478
+    },
+    "full": {
+     "log": 0.503373,
+     "brier": 0.167616,
+     "forecast": 0.242939
+    },
+    "shuffle": {
+     "log": 0.489989,
+     "brier": 0.161349,
+     "forecast": 0.24264
+    }
+   },
+   "wins": {
+    "full_nuisance": {
+     "all": 3,
+     "mixed": 0
+    },
+    "age_nuisance": {
+     "all": 3,
+     "mixed": 0
+    },
+    "contour_nuisance": {
+     "all": 3,
+     "mixed": 1
+    },
+    "full_age": {
+     "all": 4,
+     "mixed": 2
+    },
+    "full_shuffle": {
+     "all": 2,
+     "mixed": 2
+    }
+   },
+   "per_group": {
+    "test|Bach|BWV786": {
+     "n": 13,
+     "continuations": 5,
+     "log": {
+      "pooled": 0.716248,
+      "nuisance": 0.619967,
+      "age": 0.691574,
+      "contour": 0.61132,
+      "full": 0.682243,
+      "shuffle": 0.736944
+     }
+    },
+    "test|Bach|BWV848": {
+     "n": 2,
+     "continuations": 0,
+     "log": {
+      "pooled": 0.277,
+      "nuisance": 0.267824,
+      "age": 0.216084,
+      "contour": 0.290444,
+      "full": 0.243283,
+      "shuffle": 0.231136
+     }
+    },
+    "test|Bach|BWV865": {
+     "n": 1,
+     "continuations": 0,
+     "log": {
+      "pooled": 0.277,
+      "nuisance": 0.297636,
+      "age": 0.256961,
+      "contour": 0.253048,
+      "full": 0.2095,
+      "shuffle": 0.19085
+     }
+    },
+    "test|Bach|BWV877": {
+     "n": 44,
+     "continuations": 28,
+     "log": {
+      "pooled": 1.003755,
+      "nuisance": 0.895071,
+      "age": 1.000786,
+      "contour": 1.038362,
+      "full": 1.152244,
+      "shuffle": 1.036619
+     }
+    },
+    "test|Bach|BWV878": {
+     "n": 2,
+     "continuations": 0,
+     "log": {
+      "pooled": 0.277,
+      "nuisance": 0.173912,
+      "age": 0.163872,
+      "contour": 0.133331,
+      "full": 0.122809,
+      "shuffle": 0.122097
+     }
+    },
+    "test|Bach|BWV974": {
+     "n": 19,
+     "continuations": 7,
+     "log": {
+      "pooled": 0.697753,
+      "nuisance": 0.608397,
+      "age": 0.617119,
+      "contour": 0.61112,
+      "full": 0.610162,
+      "shuffle": 0.622288
+     }
+    }
+   },
+   "full_bins": [
+    {
+     "bin": 0,
+     "n": 11,
+     "groups": 4,
+     "forecast": 0.150234,
+     "seen": 0.021523
+    },
+    {
+     "bin": 1,
+     "n": 47,
+     "groups": 4,
+     "forecast": 0.254378,
+     "seen": 0.367211
+    },
+    {
+     "bin": 2,
+     "n": 23,
+     "groups": 3,
+     "forecast": 0.475729,
+     "seen": 0.404642
+    }
+   ]
+  },
+  "after_two": {
+   "cells": 37,
+   "continuations": 17,
+   "groups": 3,
+   "both": 3,
+   "with_continue": 3,
+   "with_exit": 3,
+   "composers": {
+    "Bach": 3
+   },
+   "raw_rate": 0.459459,
+   "balanced_rate": 0.4,
+   "metrics": {
+    "pooled": {
+     "log": 0.733817,
+     "brier": 0.264981,
+     "forecast": 0.241945
+    },
+    "nuisance": {
+     "log": 0.648439,
+     "brier": 0.230343,
+     "forecast": 0.267629
+    },
+    "age": {
+     "log": 0.706437,
+     "brier": 0.255755,
+     "forecast": 0.360109
+    },
+    "contour": {
+     "log": 0.695996,
+     "brier": 0.246585,
+     "forecast": 0.275205
+    },
+    "full": {
+     "log": 0.769415,
+     "brier": 0.284514,
+     "forecast": 0.381424
+    },
+    "shuffle": {
+     "log": 0.688616,
+     "brier": 0.248246,
+     "forecast": 0.459796
+    }
+   },
+   "wins": {
+    "full_nuisance": {
+     "all": 0,
+     "mixed": 0
+    },
+    "age_nuisance": {
+     "all": 1,
+     "mixed": 1
+    },
+    "contour_nuisance": {
+     "all": 1,
+     "mixed": 1
+    },
+    "full_age": {
+     "all": 0,
+     "mixed": 0
+    },
+    "full_shuffle": {
+     "all": 1,
+     "mixed": 1
+    }
+   }
+  },
+  "floor_change": {
+   "cells": 72,
+   "continuations": 39,
+   "groups": 3,
+   "both": 3,
+   "with_continue": 3,
+   "with_exit": 3,
+   "composers": {
+    "Bach": 3
+   },
+   "raw_rate": 0.541667,
+   "balanced_rate": 0.47366,
+   "metrics": {
+    "pooled": {
+     "log": 0.81794,
+     "brier": 0.302998,
+     "forecast": 0.241945
+    },
+    "nuisance": {
+     "log": 0.697193,
+     "brier": 0.253686,
+     "forecast": 0.28158
+    },
+    "age": {
+     "log": 0.760915,
+     "brier": 0.282384,
+     "forecast": 0.299076
+    },
+    "contour": {
+     "log": 0.7422,
+     "brier": 0.270224,
+     "forecast": 0.295894
+    },
+    "full": {
+     "log": 0.804857,
+     "brier": 0.301361,
+     "forecast": 0.324102
+    },
+    "shuffle": {
+     "log": 0.79014,
+     "brier": 0.292279,
+     "forecast": 0.333334
+    }
+   },
+   "wins": {
+    "full_nuisance": {
+     "all": 0,
+     "mixed": 0
+    },
+    "age_nuisance": {
+     "all": 0,
+     "mixed": 0
+    },
+    "contour_nuisance": {
+     "all": 1,
+     "mixed": 1
+    },
+    "full_age": {
+     "all": 2,
+     "mixed": 2
+    },
+    "full_shuffle": {
+     "all": 2,
+     "mixed": 2
+    }
+   }
+  },
+  "broken_compact": {
+   "cells": 40,
+   "continuations": 40,
+   "groups": 3,
+   "both": 0,
+   "with_continue": 3,
+   "with_exit": 0,
+   "composers": {
+    "Bach": 3
+   },
+   "raw_rate": 1.0,
+   "balanced_rate": 1.0,
+   "metrics": {
+    "pooled": {
+     "log": 1.419044,
+     "brier": 0.574647,
+     "forecast": 0.241945
+    },
+    "nuisance": {
+     "log": 1.180463,
+     "brier": 0.468379,
+     "forecast": 0.321009
+    },
+    "age": {
+     "log": 1.246246,
+     "brier": 0.496071,
+     "forecast": 0.300462
+    },
+    "contour": {
+     "log": 1.199708,
+     "brier": 0.47219,
+     "forecast": 0.320988
+    },
+    "full": {
+     "log": 1.232198,
+     "brier": 0.488091,
+     "forecast": 0.307917
+    },
+    "shuffle": {
+     "log": 1.228674,
+     "brier": 0.47831,
+     "forecast": 0.321355
+    }
+   },
+   "wins": {
+    "full_nuisance": {
+     "all": 0,
+     "mixed": 0
+    },
+    "age_nuisance": {
+     "all": 1,
+     "mixed": 0
+    },
+    "contour_nuisance": {
+     "all": 2,
+     "mixed": 0
+    },
+    "full_age": {
+     "all": 2,
+     "mixed": 0
+    },
+    "full_shuffle": {
+     "all": 2,
+     "mixed": 0
+    }
+   }
+  },
+  "changed_grip": {
+   "cells": 39,
+   "continuations": 39,
+   "groups": 3,
+   "both": 0,
+   "with_continue": 3,
+   "with_exit": 0,
+   "composers": {
+    "Bach": 3
+   },
+   "raw_rate": 1.0,
+   "balanced_rate": 1.0
+  },
+  "mixed": {
+   "cells": 76,
+   "continuations": 40,
+   "groups": 3,
+   "both": 3,
+   "with_continue": 3,
+   "with_exit": 3,
+   "composers": {
+    "Bach": 3
+   },
+   "raw_rate": 0.526316,
+   "balanced_rate": 0.463133,
+   "metrics": {
+    "pooled": {
+     "log": 0.805919,
+     "brier": 0.297565,
+     "forecast": 0.241945
+    },
+    "nuisance": {
+     "log": 0.707812,
+     "brier": 0.256854,
+     "forecast": 0.27447
+    },
+    "age": {
+     "log": 0.769826,
+     "brier": 0.284258,
+     "forecast": 0.291312
+    },
+    "contour": {
+     "log": 0.7536,
+     "brier": 0.273161,
+     "forecast": 0.284801
+    },
+    "full": {
+     "log": 0.814883,
+     "brier": 0.303327,
+     "forecast": 0.312369
+    },
+    "shuffle": {
+     "log": 0.798617,
+     "brier": 0.293602,
+     "forecast": 0.320599
+    }
+   },
+   "wins": {
+    "full_nuisance": {
+     "all": 0,
+     "mixed": 0
+    },
+    "age_nuisance": {
+     "all": 0,
+     "mixed": 0
+    },
+    "contour_nuisance": {
+     "all": 1,
+     "mixed": 1
+    },
+    "full_age": {
+     "all": 2,
+     "mixed": 2
+    },
+    "full_shuffle": {
+     "all": 2,
+     "mixed": 2
+    }
+   }
+  }
+ },
+ "external": {
+  "allocated": 4,
+  "counts": {
+   "compact": 43,
+   "compact_compact": 28,
+   "compact_other": 6,
+   "editions": 36,
+   "fresh": 2531,
+   "gap": 46,
+   "marked_or_unclear": 604,
+   "other": 1807,
+   "other_compact": 7,
+   "other_other": 1145,
+   "broken": 31,
+   "broken_broken": 10,
+   "broken_other": 14,
+   "other_broken": 16
+  },
+  "inventory": {
+   "cells": 24,
+   "continuations": 10,
+   "groups": 2,
+   "both": 2,
+   "with_continue": 2,
+   "with_exit": 2,
+   "composers": {
+    "Rameau": 1,
+    "Buxtehude": 1
+   },
+   "raw_rate": 0.416667,
+   "balanced_rate": 0.5
+  },
+  "all": {
+   "cells": 24,
+   "continuations": 10,
+   "groups": 2,
+   "both": 2,
+   "with_continue": 2,
+   "with_exit": 2,
+   "composers": {
+    "Rameau": 1,
+    "Buxtehude": 1
+   },
+   "raw_rate": 0.416667,
+   "balanced_rate": 0.5,
+   "metrics": {
+    "pooled": {
+     "log": 0.848022,
+     "brier": 0.316592,
+     "forecast": 0.241945
+    },
+    "nuisance": {
+     "log": 0.952499,
+     "brier": 0.347471,
+     "forecast": 0.239331
+    },
+    "age": {
+     "log": 0.948501,
+     "brier": 0.351848,
+     "forecast": 0.269291
+    },
+    "contour": {
+     "log": 0.935866,
+     "brier": 0.339988,
+     "forecast": 0.241041
+    },
+    "full": {
+     "log": 0.94315,
+     "brier": 0.34857,
+     "forecast": 0.276209
+    },
+    "shuffle": {
+     "log": 0.90899,
+     "brier": 0.334002,
+     "forecast": 0.268401
+    }
+   },
+   "wins": {
+    "full_nuisance": {
+     "all": 2,
+     "mixed": 2
+    },
+    "age_nuisance": {
+     "all": 1,
+     "mixed": 1
+    },
+    "contour_nuisance": {
+     "all": 1,
+     "mixed": 1
+    },
+    "full_age": {
+     "all": 1,
+     "mixed": 1
+    },
+    "full_shuffle": {
+     "all": 0,
+     "mixed": 0
+    }
+   },
+   "per_group": {
+    "external|Buxtehude|BuxWV250": {
+     "n": 18,
+     "continuations": 6,
+     "log": {
+      "pooled": 0.657681,
+      "nuisance": 0.694953,
+      "age": 0.674861,
+      "contour": 0.715407,
+      "full": 0.688133,
+      "shuffle": 0.642981
+     }
+    },
+    "external|Rameau|Rameau-suite": {
+     "n": 6,
+     "continuations": 4,
+     "log": {
+      "pooled": 1.038363,
+      "nuisance": 1.210046,
+      "age": 1.222142,
+      "contour": 1.156325,
+      "full": 1.198167,
+      "shuffle": 1.175
+     }
+    }
+   },
+   "full_bins": [
+    {
+     "bin": 0,
+     "n": 9,
+     "groups": 2,
+     "forecast": 0.160968,
+     "seen": 0.533333
+    },
+    {
+     "bin": 1,
+     "n": 10,
+     "groups": 2,
+     "forecast": 0.285729,
+     "seen": 0.571429
+    },
+    {
+     "bin": 2,
+     "n": 4,
+     "groups": 2,
+     "forecast": 0.485976,
+     "seen": 0.333333
+    },
+    {
+     "bin": 3,
+     "n": 1,
+     "groups": 1,
+     "forecast": 0.612929,
+     "seen": 0.0
+    }
+   ]
+  },
+  "after_two": {
+   "cells": 8,
+   "continuations": 5,
+   "groups": 2,
+   "both": 2,
+   "with_continue": 2,
+   "with_exit": 2,
+   "composers": {
+    "Rameau": 1,
+    "Buxtehude": 1
+   },
+   "raw_rate": 0.625,
+   "balanced_rate": 0.633333,
+   "metrics": {
+    "pooled": {
+     "log": 1.000295,
+     "brier": 0.385407,
+     "forecast": 0.241945
+    },
+    "nuisance": {
+     "log": 1.181859,
+     "brier": 0.435164,
+     "forecast": 0.190863
+    },
+    "age": {
+     "log": 1.145792,
+     "brier": 0.435487,
+     "forecast": 0.342671
+    },
+    "contour": {
+     "log": 1.164604,
+     "brier": 0.426695,
+     "forecast": 0.204979
+    },
+    "full": {
+     "log": 1.147089,
+     "brier": 0.433707,
+     "forecast": 0.364877
+    },
+    "shuffle": {
+     "log": 0.970094,
+     "brier": 0.370262,
+     "forecast": 0.394061
+    }
+   },
+   "wins": {
+    "full_nuisance": {
+     "all": 2,
+     "mixed": 2
+    },
+    "age_nuisance": {
+     "all": 2,
+     "mixed": 2
+    },
+    "contour_nuisance": {
+     "all": 1,
+     "mixed": 1
+    },
+    "full_age": {
+     "all": 1,
+     "mixed": 1
+    },
+    "full_shuffle": {
+     "all": 0,
+     "mixed": 0
+    }
+   }
+  },
+  "floor_change": {
+   "cells": 16,
+   "continuations": 5,
+   "groups": 2,
+   "both": 1,
+   "with_continue": 1,
+   "with_exit": 2,
+   "composers": {
+    "Rameau": 1,
+    "Buxtehude": 1
+   },
+   "raw_rate": 0.3125,
+   "balanced_rate": 0.166667,
+   "metrics": {
+    "pooled": {
+     "log": 0.46734,
+     "brier": 0.144556,
+     "forecast": 0.241945
+    },
+    "nuisance": {
+     "log": 0.430982,
+     "brier": 0.133335,
+     "forecast": 0.2391
+    },
+    "age": {
+     "log": 0.579687,
+     "brier": 0.195182,
+     "forecast": 0.369105
+    },
+    "contour": {
+     "log": 0.445709,
+     "brier": 0.136042,
+     "forecast": 0.246932
+    },
+    "full": {
+     "log": 0.609706,
+     "brier": 0.208964,
+     "forecast": 0.390263
+    },
+    "shuffle": {
+     "log": 0.56144,
+     "brier": 0.18856,
+     "forecast": 0.371645
+    }
+   },
+   "wins": {
+    "full_nuisance": {
+     "all": 1,
+     "mixed": 1
+    },
+    "age_nuisance": {
+     "all": 1,
+     "mixed": 1
+    },
+    "contour_nuisance": {
+     "all": 1,
+     "mixed": 1
+    },
+    "full_age": {
+     "all": 1,
+     "mixed": 1
+    },
+    "full_shuffle": {
+     "all": 0,
+     "mixed": 0
+    }
+   }
+  },
+  "broken_compact": {
+   "cells": 10,
+   "continuations": 10,
+   "groups": 2,
+   "both": 0,
+   "with_continue": 2,
+   "with_exit": 0,
+   "composers": {
+    "Rameau": 1,
+    "Buxtehude": 1
+   },
+   "raw_rate": 1.0,
+   "balanced_rate": 1.0,
+   "metrics": {
+    "pooled": {
+     "log": 1.419044,
+     "brier": 0.574647,
+     "forecast": 0.241945
+    },
+    "nuisance": {
+     "log": 1.5409,
+     "brier": 0.598835,
+     "forecast": 0.231461
+    },
+    "age": {
+     "log": 1.454342,
+     "brier": 0.568648,
+     "forecast": 0.25421
+    },
+    "contour": {
+     "log": 1.544411,
+     "brier": 0.593627,
+     "forecast": 0.237102
+    },
+    "full": {
+     "log": 1.448792,
+     "brier": 0.557515,
+     "forecast": 0.265994
+    },
+    "shuffle": {
+     "log": 1.415022,
+     "brier": 0.543075,
+     "forecast": 0.279028
+    }
+   },
+   "wins": {
+    "full_nuisance": {
+     "all": 2,
+     "mixed": 0
+    },
+    "age_nuisance": {
+     "all": 2,
+     "mixed": 0
+    },
+    "contour_nuisance": {
+     "all": 1,
+     "mixed": 0
+    },
+    "full_age": {
+     "all": 1,
+     "mixed": 0
+    },
+    "full_shuffle": {
+     "all": 0,
+     "mixed": 0
+    }
+   }
+  },
+  "changed_grip": {
+   "cells": 4,
+   "continuations": 4,
+   "groups": 1,
+   "both": 0,
+   "with_continue": 1,
+   "with_exit": 0,
+   "composers": {
+    "Buxtehude": 1
+   },
+   "raw_rate": 1.0,
+   "balanced_rate": 1.0
+  },
+  "mixed": {
+   "cells": 24,
+   "continuations": 10,
+   "groups": 2,
+   "both": 2,
+   "with_continue": 2,
+   "with_exit": 2,
+   "composers": {
+    "Rameau": 1,
+    "Buxtehude": 1
+   },
+   "raw_rate": 0.416667,
+   "balanced_rate": 0.5,
+   "metrics": {
+    "pooled": {
+     "log": 0.848022,
+     "brier": 0.316592,
+     "forecast": 0.241945
+    },
+    "nuisance": {
+     "log": 0.952499,
+     "brier": 0.347471,
+     "forecast": 0.239331
+    },
+    "age": {
+     "log": 0.948501,
+     "brier": 0.351848,
+     "forecast": 0.269291
+    },
+    "contour": {
+     "log": 0.935866,
+     "brier": 0.339988,
+     "forecast": 0.241041
+    },
+    "full": {
+     "log": 0.94315,
+     "brier": 0.34857,
+     "forecast": 0.276209
+    },
+    "shuffle": {
+     "log": 0.90899,
+     "brier": 0.334002,
+     "forecast": 0.268401
+    }
+   },
+   "wins": {
+    "full_nuisance": {
+     "all": 2,
+     "mixed": 2
+    },
+    "age_nuisance": {
+     "all": 1,
+     "mixed": 1
+    },
+    "contour_nuisance": {
+     "all": 1,
+     "mixed": 1
+    },
+    "full_age": {
+     "all": 1,
+     "mixed": 1
+    },
+    "full_shuffle": {
+     "all": 0,
+     "mixed": 0
+    }
+   }
+  }
+ },
+ "compact_evidence": false
+}

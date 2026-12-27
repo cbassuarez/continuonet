@@ -1,0 +1,190 @@
+{
+  "bridge": {
+    "counts": {
+      "held": 12,
+      "instructions": 9,
+      "moving": 12,
+      "requests": 174,
+      "signed": 12
+    },
+    "failures": [
+      {
+        "group": "requests",
+        "index": 129,
+        "issues": [
+          {
+            "initial_failure": "unexpected success"
+          },
+          {
+            "midi": "aeb3ad9d1ceec128d69adfa94da465cb1ea42d2eb9fb41b3ed6f442e774b5445",
+            "seed": 71302
+          },
+          "complete bridge response changed"
+        ],
+        "name": "7/Descending tetrachord/later"
+      },
+      {
+        "issues": [
+          "different failure payloads"
+        ],
+        "name": "rejections"
+      }
+    ],
+    "first_failures": [
+      [
+        69,
+        71102,
+        "660095cff3a5f2064a2bd2d5eafd3f5d3d036f8299d75cb579cc716b1b8c3acc"
+      ],
+      [
+        115,
+        71102,
+        "a45e77150dd3e5ac5c4135fac9fae038fb080f4749c9281c388c00176dc6d515"
+      ],
+      [
+        129,
+        71302,
+        "651b8e7e132774e802ff37c2720b6b65aabd5dd17ad0cdc29e0cf2b03977acd2"
+      ],
+      [
+        161,
+        71102,
+        "f06af54b5c6dbc076b9864a96960d7dcc1b4a35226385b19256299589fd1b6fd"
+      ]
+    ],
+    "invalid": {
+      "error": "ValueError: unknown figure",
+      "note": 1
+    },
+    "ordered_digest": "28aca55fece05651610cc8ff500a3bf9f89a292afbfdb5cd3bffa5a193f4b51a"
+  },
+  "direct": {
+    "declines": [
+      {
+        "index": 69,
+        "name": "39/Durezze e ligature/opening",
+        "seed": 71102,
+        "stages": [
+          "harmony, preparation and cadence"
+        ]
+      },
+      {
+        "index": 115,
+        "name": "85/Durezze e ligature/opening",
+        "seed": 71102,
+        "stages": [
+          "harmony, preparation and cadence"
+        ]
+      },
+      {
+        "index": 161,
+        "name": "39/Durezze e ligature/opening",
+        "seed": 71102,
+        "stages": [
+          "harmony, preparation and cadence"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "index": 129,
+        "issues": [
+          {
+            "declines": [],
+            "expected": [
+              [
+                "MR09 committed motions"
+              ]
+            ]
+          },
+          {
+            "actual": 71302,
+            "expected": 71303,
+            "field": "seed"
+          },
+          {
+            "actual": "aeb3ad9d1ceec128d69adfa94da465cb1ea42d2eb9fb41b3ed6f442e774b5445",
+            "expected": "30041a7a6de42c2ef231f263b820d7b6854521330d1d524ef7571bbe84d5d406",
+            "field": "sha256"
+          },
+          {
+            "actual": "a91d40382a7577b02260763af6a7d87cd21bd9cb7ed066e5e9fd501ca365cf82",
+            "expected": "50b097f257ca73e93ff84d183bb60e4b30a2b2e6194f3e3752a977b4462befa9",
+            "field": "ledger"
+          },
+          {
+            "actual": 137,
+            "expected": 114,
+            "field": "contacts"
+          },
+          {
+            "actual": 46.593852,
+            "expected": 47.263491,
+            "field": "seconds"
+          },
+          {
+            "changed_ledger_fields": [
+              "joins",
+              "tempo",
+              "midi",
+              "contacts",
+              "events",
+              "slots",
+              "summary",
+              "seed"
+            ]
+          }
+        ],
+        "name": "7/Descending tetrachord/later",
+        "panel": "5c20f7b46386-71102-mixed"
+      }
+    ],
+    "ordered_digest": "4c8dc28a275f2ab28bc388ab803f577db6360dff38f7ab0c6152cdeabe6f8dd0",
+    "totals": {
+      "all_distinct_ledgers": 172,
+      "all_distinct_midi": 161,
+      "repertoire": 10,
+      "repertoire_contacts": 561,
+      "repertoire_ledgers": 10,
+      "repertoire_midi": 10,
+      "requests": 174,
+      "requests_contacts": 13834,
+      "requests_distinct_ledgers": 164,
+      "requests_distinct_midi": 153,
+      "requests_ledgers": 174,
+      "requests_midi": 174
+    }
+  },
+  "panels": {
+    "5c20f7b46386-71102": 92,
+    "5c20f7b46386-71102-mixed": 40,
+    "arrival": 2,
+    "mask": 2,
+    "matrix": 24,
+    "meter": 1,
+    "modes": 13,
+    "repeat": 1,
+    "repertoire": 10
+  },
+  "parent": {
+    "archive": "eb15073f70240e9854148bc2e1d12b3d3cf308281dba4bc39ab5de2baed9056b",
+    "members": 297,
+    "model": "5ac06f1b0ab530d76316ace320ec006959fe39e583388021b2935e87de5644e3"
+  },
+  "passed": false,
+  "pins": {
+    "bridge": "28be51686cae6023cebb21f7822f6516610686de816a8305076689cc49c74b25",
+    "ledger": "8aea4bd8c1f80b7aae9da28cb861707335c7fd1528decbb14214876ae65d53a6",
+    "palette": "c523030f5032b1c7f31a1a356ac1799820312a28881b9a80b9b7a9bf3c889bb0",
+    "prior": "399120231719759fc3598109f43bd3e6951bf319412b1a39fc3de5f9dc611a52",
+    "record": "43db72ffb6c1ecbb8d4eef8e2ba21af21b5c35cad21130051a0e09685b5c7b21",
+    "repertoire": "347c3120743cf492a5cd0c2d2906774f7978241cf899cb51c029e52423cf2743",
+    "requests": "6c791cb88aed786be1b7b6ab3f919229d0b2271f8328169450a79981b934bb1c"
+  },
+  "player": {
+    "archive": "3eac4387a24716b788807428c470fc25ec4f57c167b626b1d2fac4d9383d8940",
+    "members": 331,
+    "model": "bde17aab1ec4af157610f09b0c0c8a7aa43c6405fd11fd2d4b2ef339f70b3ee2"
+  },
+  "reference_schedule_digest": "42fdfe8d89eddaa798428c20f63c650cd79b16dcbda1f42afde9c259832a5644"
+}

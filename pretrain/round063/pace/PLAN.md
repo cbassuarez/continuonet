@@ -1,0 +1,19 @@
+# R063 · The time inside a moving hand
+
+```text
+I want a moving hand to gather pace and make room for the next stroke when its previous attacks give it reason to do so. Keep going over a change of bass. Let an unequal pair develop without turning the passage into a division of the beat. I can know earlier played groups and the available time. Compare several recent intervals with the current three-gap response and a single local pulse on other players. Include runs that stay even. If the apparent response vanishes on the second attack clock, keep that inference out. Let me hear a normal passage and its turns through several harmonies.
+```
+
+## Decisions
+
+1. **Spacing inside a continuing roll.** A player can hear a long sweep move through several speeds. A previous fast gap might invite a slower one, another fast one or a broader change of pace. Contiguous attacks in existing recordings and their spacing give this question more coverage than a search for an explicitly named stroke. A timing error on one note also induces alternating errors, and pooling slow and fast runs makes even an unresponsive player look predictive. Compare against a local mean, prediction across the two clocks, and a within-run control. This is the primary question.
+2. **Written pairs and inégales.** A consistent second-short pair in a particular voice and written context differs from general timing variability. It requires evidence of comparable pairs in the score, a matched voice, and controls for meter, tempo and ends of phrases. A longer first note in a passage can just be an arrival. Reserve this for separate scrutiny.
+3. **Shape of return.** A partial turn, second brush or a moving line over a hand that holds two notes has a contour a player can recognize. Two simultaneous voices may masquerade as a broken chord. Count the choices in delivered notes and hold the other hand fixed where possible. Preserve harmonic obligations. Keep evidence for shape separate from evidence for pace.
+
+## Fixed recording inventory
+
+Use only the R061 local manifest of V15 harpsichords and its existing performer partitions. Skip the Goldberg album and matching work labels before decoding. No new media, supplied examples, listening labels, target timing taken from a demonstration or rendered player material. Keep source hashes and credits. These are previously seen materials, a new task on reused splits. Performance and work independence are different. No claims of novel repertoire generalization.
+
+Use the frozen harmonic and broadband clocks in R060. For each bright attack of at least .45 require a distinct harmonic attack within 18 ms after the fixed 3.75 ms offset. Do not bridge a rejected attack. Retain maximal runs of six or more such consecutive attacks with broadband gaps of 48 to 205 ms and corroborating harmonic gaps of 38 to 225 ms. Repeat descriptive measurements with a minimum of nine and with a majority of exact pitch agreements, no pitch paths stored. Describe a movement subset with three successive increasing or decreasing pitch changes spanning at least eight semitones with no step over nine and at least two skips of three or more. A heard pitch might belong to another line. Do not call a movement a verified arpeggiando.
+
+Retain timing sufficient statistics, histograms and counts by recording. Observe attacks four or more gaps into each run, preserving a common four-gap history. Inspect a stricter subset of attacks with a five-gap context agreeing in pitch at four of six or more strikes. Compute the raw contrast on both clocks. Hold out all nonfit players for distinct comparisons. Freeze the fit and release criteria after the coverage check, before fitting. The study cannot teach how often to roll, assign inégales, attribute hands, estimate score tempo or identify a historical style.

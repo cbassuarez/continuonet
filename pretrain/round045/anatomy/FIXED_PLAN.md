@@ -1,0 +1,5 @@
+# Static screen on the same 40 arrivals
+
+After seeing the fifteen comparisons, take every old multi-attack rank group at a dominant arrival in these performances. The strike count and timing are known. Screen for the old contour beginning and ending on the same moving principal with successive diatonic steps, at the same destination grip and rank. Set aside occupied, explicitly omitted and prior-bound positions. Keep R044 principal onset and release, all other assigned keys, transfers, fingers, exact R042 interior tick times and pitches. No rescaling, transposition or search for shifts. Require strict support through the first fifth, at least 150 ms settled and 100 ms on return by integer clock, clearance through the return, spelling, preserved rank order and hand range.
+
+Use native key timing and substitution verification on static rows. Check the old finger pattern directly and allow alternative adjacent fingers only on the split host. Report the original principal assignment at both ends separately. Do not claim a new generation, approval of phrasing, complete player validation or a guarantee that all routes could coexist.

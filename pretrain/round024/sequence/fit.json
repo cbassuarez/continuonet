@@ -1,0 +1,92 @@
+{
+  "finite_differences": {
+    "16": 4.789659988069239e-12,
+    "8": 5.835740799018524e-12
+  },
+  "models": {
+    "aware_8": {
+      "arm": "aware",
+      "bits": 8,
+      "dev": 0.4864649795670558,
+      "file_bytes": 4004,
+      "resident_tensors": 3680,
+      "sha": "1a8a3148b5801d0a53cca30139948d1090daa3e0195cf7fa4ac965d95560f7e9",
+      "step": 5,
+      "storage_bytes": 1404
+    },
+    "back8": {
+      "arm": "back8",
+      "bits": 64,
+      "dev": 0.4776826144695382,
+      "file_bytes": 5156,
+      "resident_tensors": 3680,
+      "sha": "8d7f2c68620d4c561fed44da1b4bc770de56bee42ed90e7c4375fbde884267e3",
+      "step": 5,
+      "storage_bytes": 3688
+    },
+    "cut16": {
+      "arm": "cut16",
+      "bits": 64,
+      "dev": 0.4853362380845109,
+      "file_bytes": 5185,
+      "resident_tensors": 3680,
+      "sha": "3d2a3f5f4d3d93030616f47625818e82966fee154331af3d7b2f946c6b53eecd",
+      "step": 5,
+      "storage_bytes": 3688
+    },
+    "cut8": {
+      "arm": "cut8",
+      "bits": 64,
+      "dev": 0.48494510290164955,
+      "file_bytes": 5184,
+      "resident_tensors": 3680,
+      "sha": "478a2e7a932e4823e564ddcff2b81a035538c3ab15d42195136d17fb4902a634",
+      "step": 5,
+      "storage_bytes": 3688
+    },
+    "full": {
+      "arm": "full",
+      "bits": 64,
+      "dev": 0.48646877647844555,
+      "file_bytes": 5183,
+      "resident_tensors": 3680,
+      "sha": "f270ea29fde12c25870db43dbdf66820dfe2d5b1d795b99262e482821ef11712",
+      "step": 5,
+      "storage_bytes": 3688
+    },
+    "full_4": {
+      "arm": "full",
+      "bits": 4,
+      "dev": 0.48646877647844555,
+      "file_bytes": 3813,
+      "resident_tensors": 3680,
+      "sha": "6a5ed40a46e7c24a9062b32f997147a86215fbd7d1ac090add5dc4849ce98ccb",
+      "step": 5,
+      "storage_bytes": 1226
+    },
+    "full_8": {
+      "arm": "full",
+      "bits": 8,
+      "dev": 0.48646877647844555,
+      "file_bytes": 4006,
+      "resident_tensors": 3680,
+      "sha": "740c437f20b72c808fd5ba06024dc1e700fd4a5c0a61de3cce3c236fcfe0d850",
+      "step": 5,
+      "storage_bytes": 1404
+    },
+    "mixed_32": {
+      "arm": "mixed",
+      "bits": 32,
+      "dev": 0.486468786087491,
+      "file_bytes": 3713,
+      "resident_tensors": 2192,
+      "sha": "2261d290552123814d5dc96825af4923e9e83de9ef6dd13d9784e1757f0aa25d",
+      "step": 5,
+      "storage_bytes": 2200
+    }
+  },
+  "sources": [
+    "a0b468db667260374c5ca4976a44d3273512993d93bb31cdf046dede4a07e84e",
+    "4f87af5253b2026bf75cbbe5ffd84ef181074adca20878b46031bfa1c4022287"
+  ]
+}

@@ -1,0 +1,11 @@
+# How early do we need to prepare the hands for a retained seventh?
+
+On repeated minor grounds the voice with the seventh needs to stay in the same octave and the other two need to move by their proper intervals. Can the player preserve those parts if it can plan from a slightly earlier point in the unplayed phrase? Give me the cost in changed notes, lifts, fingering, and omitted gestures. A silent transfer of a finger is a different intervention from a new attack.
+
+The local R034 reader already attempts to reserve a suitable grip. The [ten gaps](../round034/stress/GAPS.md) cover six requests, four schedules on one ground. All six are exposed development cases. Use them to distinguish the following possibilities.
+
+* **Earlier preparation.** Vary the earliest editable point for a proposal from the current approach back over one, two or three prior written chords within the same statement. Keep the same solver, all score positions and original release requirements, tempo and all left-hand contacts and finger assignments. The data include every original draw. No different seed. Stop before the prior statement. If this is a whole-statement replacement, identify it.
+* **Simple join.** The earlier diagnostic found eight mechanically possible ties on organ. Reject a tie that changes the rank, loses the motions of the third or sixth, or gives a misleading account of an already emitted note.
+* **Different voicing.** A later study could plan several earlier inversions. If moving the cut is sufficient under the existing solver, first measure this cheaper option.
+
+Replay all four scopes on each case. Require the final MIDI, explicit bass, exact upper common tone through the cut at its assigned pitch, directed third and sixth under the existing 20% rule, correct local third, all appearances including returns, key and finger verification, and no counterpoint or hand failures. Recheck earlier contacts and releases, earlier voices and finger transfers independently in the final reading. Report which scope first works and all ways of failure. Diagnose how much of a gain would remain if the recorded attacks, lifts and pitches leading to the cadence had to remain exactly as played. The experiment is a planning diagnostic in the sealed player, with no new default and no retroactive edit of a performed statement.

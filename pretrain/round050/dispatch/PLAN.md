@@ -1,0 +1,3 @@
+# R050 ordinary dispatch
+
+Replay all 64 previously locked settings-fixed jobs through the R050 configuration edits, actual dev.sequence bridge and sealed R050 archive. No continuation on the opening counted request, which also finishes. Keep a separate 64 optional controls with continuation keep null. No added upper option. Compare each ordinary job to the R049 nominal direct label and the R049 no-label checkpoint bridge on the same inputs and seed. Check request, style tag, actual MR06 placement style and any recorded MR05 candidate site evidence, rendered schedule, raw MIDI, assignments, registration, clock, joins, first and later statements, declines and retries. Preserve all observations. This is a native replay of existing tests.

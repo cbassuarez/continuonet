@@ -1,0 +1,49 @@
+{
+ "source": "ec4a3e5961189804e7cbcdcb11633b17f486fc9c1318123b8da5f7faa26c207a",
+ "model": "c35b5a623945f17ef8b2bb976035070c97235f4bc1e4b52d92dbaed047db3509",
+ "rows": [
+  {
+   "id": "external-19",
+   "observed": -12.911895177759618,
+   "db": {
+    "mean": -7.113037919725446,
+    "timing": -11.182632235732571,
+    "pitch": -12.405891916742565
+   },
+   "outside": []
+  },
+  {
+   "id": "external-24",
+   "observed": -4.287349985206498,
+   "db": {
+    "mean": -7.113037919725446,
+    "timing": -5.468234610550224,
+    "pitch": -7.054526287591258
+   },
+   "outside": [
+    "following",
+    "abs(following-m)"
+   ]
+  },
+  {
+   "id": "external-25",
+   "observed": -4.287350168368478,
+   "db": {
+    "mean": -7.113037919725446,
+    "timing": -5.468234610550224,
+    "pitch": -7.054526287591258
+   },
+   "outside": [
+    "following",
+    "abs(following-m)"
+   ]
+  }
+ ],
+ "shapes": 2,
+ "distinct_inputs": 2,
+ "equal_shape_mae": {
+  "mean": 4.312272550486065,
+  "timing": 1.4550737378948917,
+  "pitch": 1.6365897359104118
+ }
+}

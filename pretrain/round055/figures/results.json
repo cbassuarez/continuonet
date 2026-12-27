@@ -1,0 +1,935 @@
+{
+ "archive": "95d31be01ff55228a41f21bf22d17be493f66c6fa055c0afc652a1912dc9f91e",
+ "base": 36,
+ "requests": 72,
+ "counts": {
+  "repeat declined": 33,
+  "neighbor declined": 35,
+  "repeat played": 3,
+  "neighbor played": 1
+ },
+ "controls": {
+  "positive": [
+   {
+    "mode": "repeat",
+    "seed": 55104,
+    "instrument": "harpsichord",
+    "status": "played",
+    "sha256": "0ce91e7ed70d238f37f18db5e9631826d47d4a9ce7923d641f99ea285cca0dff",
+    "key": 72,
+    "earlier": 72,
+    "bar": 2880,
+    "pre_ms": 120.27387604166667,
+    "post_ms": 61.745072916666665,
+    "gap_ms": 99.09720833333333
+   },
+   {
+    "mode": "neighbor",
+    "seed": 55104,
+    "instrument": "harpsichord",
+    "status": "played",
+    "sha256": "619563fa9fd2bc67545477c21a3fcc4b7c874c636126df0d670b45e4c0466398",
+    "key": 72,
+    "earlier": 74,
+    "bar": 2880,
+    "pre_ms": 97.11555208333333,
+    "post_ms": 61.62287395833334,
+    "gap_ms": 16.038830208333334
+   }
+  ],
+  "first": [
+   {
+    "mode": "repeat",
+    "seed": 55104,
+    "instrument": "harpsichord",
+    "status": "declined",
+    "sha256": "3d8bb8fd9785f694ca74f6b92f4092d679a7f38e7c3317c5ae22e3f894daee6d",
+    "reason": [
+     "no common position"
+    ]
+   },
+   {
+    "mode": "neighbor",
+    "seed": 55104,
+    "instrument": "harpsichord",
+    "status": "declined",
+    "sha256": "3d8bb8fd9785f694ca74f6b92f4092d679a7f38e7c3317c5ae22e3f894daee6d",
+    "reason": [
+     "no common position"
+    ]
+   }
+  ],
+  "second": [
+   {
+    "mode": "repeat",
+    "seed": 55104,
+    "instrument": "harpsichord",
+    "status": "declined",
+    "sha256": "9462e77738195be79fa89bd83f71c1271ce75fb10e476f8d27c4ef9e846d7036",
+    "reason": [
+     "no common position"
+    ]
+   },
+   {
+    "mode": "neighbor",
+    "seed": 55104,
+    "instrument": "harpsichord",
+    "status": "declined",
+    "sha256": "9462e77738195be79fa89bd83f71c1271ce75fb10e476f8d27c4ef9e846d7036",
+    "reason": [
+     "no common position"
+    ]
+   }
+  ],
+  "off": [
+   {
+    "mode": "repeat",
+    "seed": 55104,
+    "instrument": "harpsichord",
+    "status": "declined",
+    "sha256": "96a648a4c42b2d4688fccb1ce6860e903faaba5d83e5703c815453fd803dacdd",
+    "reason": [
+     "no common position"
+    ]
+   },
+   {
+    "mode": "neighbor",
+    "seed": 55104,
+    "instrument": "harpsichord",
+    "status": "declined",
+    "sha256": "96a648a4c42b2d4688fccb1ce6860e903faaba5d83e5703c815453fd803dacdd",
+    "reason": [
+     "no common position"
+    ]
+   }
+  ],
+  "cut": [
+   {
+    "mode": "repeat",
+    "seed": 55104,
+    "instrument": "harpsichord",
+    "status": "declined",
+    "sha256": "8836df74963ef329e275d6ed954a9cc8e71ded6631308082ae9492d3885a0fa7",
+    "reason": [
+     "no common position"
+    ]
+   },
+   {
+    "mode": "neighbor",
+    "seed": 55104,
+    "instrument": "harpsichord",
+    "status": "declined",
+    "sha256": "8836df74963ef329e275d6ed954a9cc8e71ded6631308082ae9492d3885a0fa7",
+    "reason": [
+     "no common position"
+    ]
+   }
+  ]
+ },
+ "rows": [
+  {
+   "mode": "repeat",
+   "seed": 55500,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "bc31d9bacc4994bfda261dd0194d7db82828e00e916bd60809e4e8f40c19e510",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 0
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55500,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "bc31d9bacc4994bfda261dd0194d7db82828e00e916bd60809e4e8f40c19e510",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 0
+  },
+  {
+   "mode": "repeat",
+   "seed": 55501,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "410e44f289a94deb8e99b7f884679bf95b91764bb9f090c3d1f585bc1a61868b",
+   "reason": [
+    "Lost a previously bound destination"
+   ],
+   "case": 0
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55501,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "410e44f289a94deb8e99b7f884679bf95b91764bb9f090c3d1f585bc1a61868b",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 0
+  },
+  {
+   "mode": "repeat",
+   "seed": 55502,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "ca0e532ec8496f7d00baa7189fb4ace0327292afc72dc13adba54b85f8ef2728",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 0
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55502,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "ca0e532ec8496f7d00baa7189fb4ace0327292afc72dc13adba54b85f8ef2728",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 0
+  },
+  {
+   "mode": "repeat",
+   "seed": 55500,
+   "instrument": "organ",
+   "status": "played",
+   "sha256": "4bf0956a86f12523df634a1026ddd8c8fe6752481842471f4be5489d802c4d0d",
+   "key": 77,
+   "earlier": 77,
+   "bar": 2880,
+   "pre_ms": 119.780209375,
+   "post_ms": 61.77640208333333,
+   "gap_ms": 98.83071145833334,
+   "case": 0
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55500,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "c54ce3c38066299ef730238b226a61a221dfe3037029972faf8b9d8030a1c05f",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 0
+  },
+  {
+   "mode": "repeat",
+   "seed": 55501,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "6d1198849018bda2253150cd282b20b8724beb445dcb03971d8fff932a729747",
+   "reason": [
+    "Lost a previously bound destination"
+   ],
+   "case": 0
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55501,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "6d1198849018bda2253150cd282b20b8724beb445dcb03971d8fff932a729747",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 0
+  },
+  {
+   "mode": "repeat",
+   "seed": 55502,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "d200abbc0160f54a6aee8518c537e56d24ef96b9df15efbe693db195076559c4",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 0
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55502,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "d200abbc0160f54a6aee8518c537e56d24ef96b9df15efbe693db195076559c4",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 0
+  },
+  {
+   "mode": "repeat",
+   "seed": 55510,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "4842f8dc6b5f19d68793ce9107a78ed99498de364d0b928d5ace572a13c0d42a",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 1
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55510,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "4842f8dc6b5f19d68793ce9107a78ed99498de364d0b928d5ace572a13c0d42a",
+   "reason": [
+    "Lost a previously bound destination"
+   ],
+   "case": 1
+  },
+  {
+   "mode": "repeat",
+   "seed": 55511,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "dd86cbcba779ac97f7887b9998c045f8ee1d50725aebfd3d4a685a4a7200ad87",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 1
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55511,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "dd86cbcba779ac97f7887b9998c045f8ee1d50725aebfd3d4a685a4a7200ad87",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 1
+  },
+  {
+   "mode": "repeat",
+   "seed": 55512,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "fbbf5604f9eb9b90b24b26ff00682d6588f8a8a05eed569f12498fc26dbe0c3c",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 1
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55512,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "fbbf5604f9eb9b90b24b26ff00682d6588f8a8a05eed569f12498fc26dbe0c3c",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 1
+  },
+  {
+   "mode": "repeat",
+   "seed": 55510,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "e9f56f19da26fa5b45e0bfa6beb8bbc7d47c2b3ddae36cdc1bc3757c34c0f328",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 1
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55510,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "e9f56f19da26fa5b45e0bfa6beb8bbc7d47c2b3ddae36cdc1bc3757c34c0f328",
+   "reason": [
+    "Lost a previously bound destination"
+   ],
+   "case": 1
+  },
+  {
+   "mode": "repeat",
+   "seed": 55511,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "cc4156d3368599a9eb935789a810242c3aaa6f14df555142de9c539954886b2b",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 1
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55511,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "cc4156d3368599a9eb935789a810242c3aaa6f14df555142de9c539954886b2b",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 1
+  },
+  {
+   "mode": "repeat",
+   "seed": 55512,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "2996d438dbae93adfb1bfc83f916985aff395891ad845e7edb5d9ccd4663bbdb",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 1
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55512,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "2996d438dbae93adfb1bfc83f916985aff395891ad845e7edb5d9ccd4663bbdb",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 1
+  },
+  {
+   "mode": "repeat",
+   "seed": 55520,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "4fe5250034ab1bf1fbdd799a71374bf49ce406d448c1014fd9f1f56806b6efa8",
+   "reason": [
+    "no common position"
+   ],
+   "case": 2
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55520,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "4fe5250034ab1bf1fbdd799a71374bf49ce406d448c1014fd9f1f56806b6efa8",
+   "reason": [
+    "no common position"
+   ],
+   "case": 2
+  },
+  {
+   "mode": "repeat",
+   "seed": 55521,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "1bc10a85210be24579b0d58f5386b5dc3c217c240a0cd8372b57b69420faec09",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 2
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55521,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "1bc10a85210be24579b0d58f5386b5dc3c217c240a0cd8372b57b69420faec09",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 2
+  },
+  {
+   "mode": "repeat",
+   "seed": 55522,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "0999af64fc52739175b006062ca49b2b32ce08460e0513a1f35209a264319d55",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 2
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55522,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "0999af64fc52739175b006062ca49b2b32ce08460e0513a1f35209a264319d55",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 2
+  },
+  {
+   "mode": "repeat",
+   "seed": 55520,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "58670b2ae2179141b5acafa4dd34c3b3b4f8581b7946ebe78e6866d396e28b0b",
+   "reason": [
+    "no common position"
+   ],
+   "case": 2
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55520,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "58670b2ae2179141b5acafa4dd34c3b3b4f8581b7946ebe78e6866d396e28b0b",
+   "reason": [
+    "no common position"
+   ],
+   "case": 2
+  },
+  {
+   "mode": "repeat",
+   "seed": 55521,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "193acd4b218b36ddab6926e279a0517aab0abaaaa2d2fedc1db6664a6eac43d7",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 2
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55521,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "193acd4b218b36ddab6926e279a0517aab0abaaaa2d2fedc1db6664a6eac43d7",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 2
+  },
+  {
+   "mode": "repeat",
+   "seed": 55522,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "38a94b3f94237379d7268e889341b21c62542e89ea4080d626a95b6452530218",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 2
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55522,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "38a94b3f94237379d7268e889341b21c62542e89ea4080d626a95b6452530218",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 2
+  },
+  {
+   "mode": "repeat",
+   "seed": 55530,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "3eec9a8752b69ca884816a315a404812aed6bf0ea9fb75810c26875c801b906b",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 3
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55530,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "3eec9a8752b69ca884816a315a404812aed6bf0ea9fb75810c26875c801b906b",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 3
+  },
+  {
+   "mode": "repeat",
+   "seed": 55531,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "f354a99424b7b3cb8cfabb31526125c5ad7f9f4b71486bf2992f190733714f48",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 3
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55531,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "f354a99424b7b3cb8cfabb31526125c5ad7f9f4b71486bf2992f190733714f48",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 3
+  },
+  {
+   "mode": "repeat",
+   "seed": 55532,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "9142ec3cfb5350ed393b30cd6a3647ca800ad75cd1f32a74012042e157b433aa",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 3
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55532,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "9142ec3cfb5350ed393b30cd6a3647ca800ad75cd1f32a74012042e157b433aa",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 3
+  },
+  {
+   "mode": "repeat",
+   "seed": 55530,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "733052c3bdbee16905b51199bb80226ffad6cd609121b214c900d52fd257f126",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 3
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55530,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "733052c3bdbee16905b51199bb80226ffad6cd609121b214c900d52fd257f126",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 3
+  },
+  {
+   "mode": "repeat",
+   "seed": 55531,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "35567c278ab9588078dacd7215013fcb071fd5a655e0bd41004a5f92a7c4d5a2",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 3
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55531,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "35567c278ab9588078dacd7215013fcb071fd5a655e0bd41004a5f92a7c4d5a2",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 3
+  },
+  {
+   "mode": "repeat",
+   "seed": 55532,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "6e462e3af82afd268d01de4ca4e1503c800a813139316fd70f8499ff5bd8af9e",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 3
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55532,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "6e462e3af82afd268d01de4ca4e1503c800a813139316fd70f8499ff5bd8af9e",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 3
+  },
+  {
+   "mode": "repeat",
+   "seed": 55540,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "273302d3271dc236bc04600a23db4a94d05109ccfdd1d10fe84949077f2acc9f",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 4
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55540,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "273302d3271dc236bc04600a23db4a94d05109ccfdd1d10fe84949077f2acc9f",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 4
+  },
+  {
+   "mode": "repeat",
+   "seed": 55541,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "901deedd4b89fc2a100ed705b182cf169411d623af42480aa1540daa0a0bb7b8",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 4
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55541,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "901deedd4b89fc2a100ed705b182cf169411d623af42480aa1540daa0a0bb7b8",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 4
+  },
+  {
+   "mode": "repeat",
+   "seed": 55542,
+   "instrument": "harpsichord",
+   "status": "played",
+   "sha256": "490be2d660d18ac6acf37b4f4563ffda2dc221560090548d998093e8564b75a8",
+   "key": 81,
+   "earlier": 81,
+   "bar": 2880,
+   "pre_ms": 120.03523125,
+   "post_ms": 61.71157708333333,
+   "gap_ms": 98.91547916666667,
+   "case": 4
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55542,
+   "instrument": "harpsichord",
+   "status": "played",
+   "sha256": "f3375ba8e6284399516fd17dbddea5277ba8f9946e7d25265964d318e7977b11",
+   "key": 81,
+   "earlier": 83,
+   "bar": 2880,
+   "pre_ms": 96.8705375,
+   "post_ms": 62.34190520833333,
+   "gap_ms": 15.773253125,
+   "case": 4
+  },
+  {
+   "mode": "repeat",
+   "seed": 55540,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "3df9db9fea8d5f81f60e970859b85f4c287c446f757e4114ead2c09420bdc1cd",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 4
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55540,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "3df9db9fea8d5f81f60e970859b85f4c287c446f757e4114ead2c09420bdc1cd",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 4
+  },
+  {
+   "mode": "repeat",
+   "seed": 55541,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "5b630817b3c7eebca44af26b9828a3241d7799653eca0d30dcc782b592340bdd",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 4
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55541,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "5b630817b3c7eebca44af26b9828a3241d7799653eca0d30dcc782b592340bdd",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 4
+  },
+  {
+   "mode": "repeat",
+   "seed": 55542,
+   "instrument": "organ",
+   "status": "played",
+   "sha256": "b0f6cfc86835e1f8f7016356dacbdd7e272ca66d7e18047ba00366728181423f",
+   "key": 84,
+   "earlier": 84,
+   "bar": 2880,
+   "pre_ms": 120.03523125,
+   "post_ms": 62.36654583333333,
+   "gap_ms": 99.57044791666667,
+   "case": 4
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55542,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "6231424671997a23d21615b6a894866eee1eac27b38014da0cf07fe676aa4761",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 4
+  },
+  {
+   "mode": "repeat",
+   "seed": 55550,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "81181116e00885d2eb26f9a91a3b9252ce4417ba76ca5b34332a0d580c85cb8e",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 5
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55550,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "81181116e00885d2eb26f9a91a3b9252ce4417ba76ca5b34332a0d580c85cb8e",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 5
+  },
+  {
+   "mode": "repeat",
+   "seed": 55551,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "2138aac060f99c6ff2f56c93b57e8f578f620a70bbf60de2ea04d1b7670af9e1",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 5
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55551,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "2138aac060f99c6ff2f56c93b57e8f578f620a70bbf60de2ea04d1b7670af9e1",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 5
+  },
+  {
+   "mode": "repeat",
+   "seed": 55552,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "ae990b200e5bddb080e7a2558a585c30e37820e8b5a628948b3108c4940a6e74",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 5
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55552,
+   "instrument": "harpsichord",
+   "status": "declined",
+   "sha256": "ae990b200e5bddb080e7a2558a585c30e37820e8b5a628948b3108c4940a6e74",
+   "reason": [
+    "Elision displaced a figure"
+   ],
+   "case": 5
+  },
+  {
+   "mode": "repeat",
+   "seed": 55550,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "50f1f60129e33842b6ddbcb097f1d81db0142d4c9c75d1a1386d7a972518a3b9",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 5
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55550,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "50f1f60129e33842b6ddbcb097f1d81db0142d4c9c75d1a1386d7a972518a3b9",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 5
+  },
+  {
+   "mode": "repeat",
+   "seed": 55551,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "92ece96f0bf098b28f2115f0ddc3d78775497c7421918ecd9db56ab2154ca89a",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 5
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55551,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "92ece96f0bf098b28f2115f0ddc3d78775497c7421918ecd9db56ab2154ca89a",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 5
+  },
+  {
+   "mode": "repeat",
+   "seed": 55552,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "f4bbeb903c42ab9305c7d53c77955bc66b10dbc76bc746d9642af6fbf31a39bb",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 5
+  },
+  {
+   "mode": "neighbor",
+   "seed": 55552,
+   "instrument": "organ",
+   "status": "declined",
+   "sha256": "f4bbeb903c42ab9305c7d53c77955bc66b10dbc76bc746d9642af6fbf31a39bb",
+   "reason": [
+    "no two-sided elision"
+   ],
+   "case": 5
+  }
+ ]
+}

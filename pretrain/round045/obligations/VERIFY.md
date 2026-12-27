@@ -1,0 +1,3 @@
+# Check the proposal after adaptive entry
+
+The earlier-only comparison failed all five. On 41 the pre-entry proposal changed the preceding ornament before its bind, then the native adaptive entry at slot 11 selected the conflicting inversion again. Check both decision points, before the preceding ornament and immediately after native entry at the preparation, using identical tests each time. No extra solve, reordering of choices or modification of a committed grip. Activate only for an R044 backward demand. On all six requests verify the recovered and newly executed contacts and every bound source, and report onset, rank or witness disagreements. Keep any unresolved jobs unresolved.

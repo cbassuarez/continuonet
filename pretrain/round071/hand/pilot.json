@@ -1,0 +1,226 @@
+{
+ "reader": "5a14bf8330393ae26e6cb1d43501c0c910377fc5823bcf46ef66ee826940afa2",
+ "earlier": "1b6cb4b6af960b65fdead2fa404a6dee41196f9e0265592b9fa66cd011b36f4b",
+ "results": {
+  "eight": {
+   "counts": {
+    "calls": 32,
+    "scores": 14,
+    "sites": 15
+   },
+   "recorded": {
+    "motion": 6,
+    "cue": 9,
+    "samePitch": 15,
+    "signedChange": 0,
+    "earlyCue": 1,
+    "earlyInput": 2,
+    "earlyClass": 3,
+    "earlyChoice": 3,
+    "wideCue": 0,
+    "wideInput": 0,
+    "wideClass": 0,
+    "wideChoice": 0,
+    "ungroupedCue": 2,
+    "ungroupedInput": 5,
+    "ungroupedClass": 4,
+    "ungroupedChoice": 4
+   },
+   "declined": {},
+   "changed": [],
+   "issues": [],
+   "errors": [],
+   "example": "7300000"
+  },
+  "sixteen": {
+   "counts": {
+    "calls": 32,
+    "scores": 26,
+    "sites": 33,
+    "tried": 1
+   },
+   "recorded": {
+    "motion": 15,
+    "cue": 20,
+    "samePitch": 33,
+    "signedChange": 4,
+    "earlyCue": 0,
+    "earlyInput": 0,
+    "earlyClass": 3,
+    "earlyChoice": 2,
+    "wideCue": 0,
+    "wideInput": 0,
+    "wideClass": 0,
+    "wideChoice": 0,
+    "ungroupedCue": 1,
+    "ungroupedInput": 2,
+    "ungroupedClass": 5,
+    "ungroupedChoice": 3
+   },
+   "declined": {
+    "changed keys": 1
+   },
+   "changed": [],
+   "issues": [],
+   "errors": [],
+   "example": "7301000"
+  },
+  "shift": {
+   "counts": {
+    "calls": 32,
+    "scores": 25,
+    "sites": 37,
+    "tried": 5,
+    "changed": 1,
+    "add": 1
+   },
+   "recorded": {
+    "motion": 6,
+    "cue": 13,
+    "samePitch": 37,
+    "signedChange": 4,
+    "earlyCue": 1,
+    "earlyInput": 7,
+    "earlyClass": 6,
+    "earlyChoice": 5,
+    "wideCue": 0,
+    "wideInput": 0,
+    "wideClass": 0,
+    "wideChoice": 0,
+    "ungroupedCue": 4,
+    "ungroupedInput": 18,
+    "ungroupedClass": 15,
+    "ungroupedChoice": 12
+   },
+   "declined": {
+    "changed keys": 3,
+    "entry unavailable": 1
+   },
+   "changed": [
+    {
+     "seed": "7302006",
+     "at": 14400,
+     "lag": 10,
+     "fromTick": 0,
+     "goal": 1,
+     "old": [
+      [
+       28,
+       63
+      ],
+      [
+       52,
+       60
+      ],
+      [
+       90,
+       67
+      ]
+     ],
+     "new": [
+      [
+       28,
+       63
+      ],
+      [
+       52,
+       60
+      ],
+      [
+       90,
+       67
+      ],
+      [
+       353,
+       68
+      ],
+      [
+       452,
+       67
+      ]
+     ],
+     "probabilities": [
+      0.12008518450234726,
+      0.3141610994455419
+     ],
+     "before": "daf1803257fab9a3cdc61291ad40046a8aad7e4bbeccb39be63783989d453da6",
+     "after": "8c2df6051ac3968f1fb6e567ebf6b65026753c0fbeb8520bb92df5bca06d7b00",
+     "first": 14490,
+     "protected": 52
+    }
+   ],
+   "issues": [],
+   "errors": [],
+   "example": "7302006"
+  },
+  "other": {
+   "counts": {
+    "calls": 32,
+    "scores": 20,
+    "sites": 23,
+    "tried": 3
+   },
+   "recorded": {
+    "motion": 2,
+    "cue": 5,
+    "samePitch": 0,
+    "signedChange": 3,
+    "earlyCue": 0,
+    "earlyInput": 4,
+    "earlyClass": 1,
+    "earlyChoice": 1,
+    "wideCue": 0,
+    "wideInput": 0,
+    "wideClass": 0,
+    "wideChoice": 0,
+    "ungroupedCue": 4,
+    "ungroupedInput": 10,
+    "ungroupedClass": 9,
+    "ungroupedChoice": 6
+   },
+   "declined": {
+    "changed keys": 1,
+    "entry unavailable": 2
+   },
+   "changed": [],
+   "issues": [
+    [
+     "7303017",
+     [
+      "motion"
+     ]
+    ]
+   ],
+   "errors": [],
+   "example": "7303000"
+  }
+ },
+ "total": {
+  "counts": {
+   "calls": 128,
+   "scores": 85,
+   "sites": 108,
+   "tried": 9,
+   "changed": 1,
+   "add": 1
+  },
+  "recorded": {
+   "motion": 29,
+   "cue": 47,
+   "samePitch": 85,
+   "earlyCue": 2,
+   "earlyInput": 13,
+   "earlyClass": 13,
+   "earlyChoice": 11,
+   "ungroupedCue": 11,
+   "ungroupedInput": 35,
+   "ungroupedClass": 33,
+   "ungroupedChoice": 25,
+   "signedChange": 11
+  },
+  "declined": {
+   "changed keys": 5,
+   "entry unavailable": 3
+  }
+ }
+}

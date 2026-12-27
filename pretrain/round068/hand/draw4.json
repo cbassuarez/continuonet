@@ -1,0 +1,368 @@
+{
+ "panel": "draw4",
+ "parent": "667b3305a56962927857010b8697a4f0e87d8026b20a12e891105fcee1289929",
+ "archive": "e5711265ce40d1444d20320bca915ecbe4c57a4d72a8eb1dd93c97157d14cb95",
+ "summary": {
+  "calls": 240,
+  "old_roll": 77,
+  "roll": 77,
+  "old_link": 0,
+  "link": 0,
+  "old_ending": 44,
+  "ending": 47,
+  "changed": 3,
+  "inside": 2,
+  "tie": 3
+ },
+ "problems": [],
+ "warnings": [],
+ "distribution": {
+  "other|spread|spread|spread": 34,
+  "other|spread|plain|plain": 1,
+  "other|plain|plain|plain": 135,
+  "other|combined|plain|combined": 1,
+  "other|neighbor|neighbor|neighbor": 2,
+  "other|flourish|plain|plain": 2,
+  "seventh|plain|plain|plain": 50,
+  "seventh|flourish|plain|plain": 1,
+  "seventh|spread|spread|spread": 4,
+  "seventh|neighbor|plain|neighbor": 1,
+  "other|flourish|flourish|flourish": 3,
+  "other|neighbor|plain|plain": 1,
+  "other|neighbor|plain|neighbor": 1,
+  "seventh|neighbor|plain|plain": 2,
+  "seventh|spread|plain|plain": 1,
+  "seventh|neighbor|neighbor|neighbor": 1
+ },
+ "effects": [
+  {
+   "name": "0-655264",
+   "before": "f12f5814120fceafd1145f2202dd4b7962c07dbde00af14fdfbf97d3fffd5096",
+   "midi": "ad2594c80e0e7fafdaabf9359e52cc942093e010f13f396cc6616719a5c4afe1",
+   "roll": true,
+   "context": null,
+   "want": "combined",
+   "old": "plain",
+   "heard": "combined",
+   "support": {},
+   "sameApproach": true,
+   "sameFingers": true,
+   "sameVoicing": true,
+   "sameClock": true,
+   "sameLeft": true,
+   "prior": [
+    [
+     14400,
+     17237,
+     65
+    ],
+    [
+     14455,
+     17243,
+     57
+    ]
+   ],
+   "after": [
+    [
+     14400,
+     14600,
+     65
+    ],
+    [
+     14455,
+     14600,
+     57
+    ],
+    [
+     14655,
+     14757,
+     57
+    ],
+    [
+     14731,
+     14833,
+     65
+    ],
+    [
+     14806,
+     14904,
+     57
+    ],
+    [
+     14882,
+     14980,
+     65
+    ],
+    [
+     14953,
+     17243,
+     57
+    ],
+    [
+     15029,
+     15121,
+     65
+    ],
+    [
+     15134,
+     15206,
+     67
+    ],
+    [
+     15219,
+     15278,
+     65
+    ],
+    [
+     15291,
+     15345,
+     67
+    ],
+    [
+     15358,
+     17237,
+     65
+    ]
+   ],
+   "start": 14400,
+   "lower": [
+    [
+     14400,
+     53,
+     17251,
+     0
+    ],
+    [
+     14442,
+     41,
+     17249,
+     1
+    ]
+   ],
+   "ring": 2145.609,
+   "mode": "combined",
+   "settle": 1093.929,
+   "locked": [],
+   "arrival": true,
+   "carried": [
+    60
+   ],
+   "steady": [
+    11564,
+    17237,
+    60
+   ],
+   "moving": [
+    57,
+    65
+   ],
+   "principal": 65,
+   "inner": false,
+   "gaps": [
+    86.7835,
+    85.6416,
+    86.7835,
+    81.0741,
+    86.7835,
+    119.8983,
+    97.0605,
+    82.216,
+    76.5065
+   ],
+   "pitches": [
+    57,
+    65,
+    57,
+    65,
+    57,
+    65,
+    67,
+    65,
+    67,
+    65
+   ]
+  },
+  {
+   "name": "5-655654",
+   "before": "af8d66cb60cf64ca91953319038fdc8b55e96854fd15861d312180e58001dba6",
+   "midi": "4447bed1ba551c5339df88876fbf5ce9d8baa42d543315a1d468c563dbabeadd",
+   "roll": false,
+   "context": null,
+   "want": "neighbor",
+   "old": "plain",
+   "heard": "neighbor",
+   "support": {
+    "5": [
+     "V",
+     2367.134890625,
+     2454.6459572916665
+    ]
+   },
+   "sameApproach": true,
+   "sameFingers": true,
+   "sameVoicing": true,
+   "sameClock": true,
+   "sameLeft": true,
+   "prior": [
+    [
+     17280,
+     20117,
+     60
+    ],
+    [
+     17310,
+     20145,
+     63
+    ]
+   ],
+   "after": [
+    [
+     17280,
+     20117,
+     60
+    ],
+    [
+     17310,
+     17487,
+     63
+    ],
+    [
+     17501,
+     17562,
+     65
+    ],
+    [
+     17575,
+     20145,
+     63
+    ]
+   ],
+   "start": 17280,
+   "lower": [
+    [
+     17280,
+     48,
+     20131,
+     0
+    ],
+    [
+     17307,
+     36,
+     20129,
+     1
+    ]
+   ],
+   "ring": 2852.095,
+   "mode": "neighbor",
+   "settle": 330.987,
+   "locked": [],
+   "arrival": true,
+   "carried": [
+    67
+   ],
+   "steady": [
+    11520,
+    20117,
+    67
+   ],
+   "moving": [
+    60,
+    63
+   ],
+   "principal": 63,
+   "inner": true,
+   "gaps": [
+    83.0272
+   ],
+   "pitches": [
+    65,
+    63
+   ]
+  },
+  {
+   "name": "12-656372",
+   "before": "b41fc12d1e0f4f2c0f69661b674d47deee52a7c6203c15522b883e0990341a48",
+   "midi": "91926d020d9e0bccb82f233d5f5b08dd3e9c813f09a4790c038a9035e7d60ccd",
+   "roll": true,
+   "context": null,
+   "want": "neighbor",
+   "old": "plain",
+   "heard": "neighbor",
+   "support": {},
+   "sameApproach": true,
+   "sameFingers": true,
+   "sameVoicing": true,
+   "sameClock": true,
+   "sameLeft": true,
+   "prior": [
+    [
+     23040,
+     26822,
+     60
+    ],
+    [
+     23120,
+     26850,
+     64
+    ]
+   ],
+   "after": [
+    [
+     23040,
+     26822,
+     60
+    ],
+    [
+     23120,
+     23326,
+     64
+    ],
+    [
+     23343,
+     23415,
+     65
+    ],
+    [
+     23431,
+     26850,
+     64
+    ]
+   ],
+   "start": 23040,
+   "lower": [
+    [
+     23040,
+     48,
+     26842,
+     0
+    ]
+   ],
+   "ring": 3166.025,
+   "mode": "neighbor",
+   "settle": 365.059,
+   "locked": [],
+   "arrival": true,
+   "carried": [
+    67
+   ],
+   "steady": [
+    19263,
+    26822,
+    67
+   ],
+   "moving": [
+    60,
+    64
+   ],
+   "principal": 64,
+   "inner": true,
+   "gaps": [
+    82.1617
+   ],
+   "pitches": [
+    65,
+    64
+   ]
+  }
+ ]
+}

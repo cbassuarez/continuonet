@@ -1,0 +1,263 @@
+{
+ "seal": "6dd3c984d1877fb1eee32325c8b2d908d2101c50bebfd47056003235e60ccb27",
+ "parent": "15caaca97244f158b611135b8696e0b0d29934012b5eef3ea75dd7070da0b1b9",
+ "tests": {
+  "fixtures.json": "e62aa535744de3beaab76ad61a3375976aa231d55ef003cfd19190f908db1111",
+  "check.py": "049aedaceb16b0d5e6c600feac92ff92b5b0dbf172008f0c2f33966cb6ca8bb5",
+  "audit.py": "5dbf3709c5aa917357309a917f0eefa8e5678e58617466b6393694195ef36eae",
+  "PLAN.md": "08b2b58f440665b50cee25dd15d0d51b0052995619ac05ba4abd78ae6d5ca1b3"
+ },
+ "results": {
+  "round028-5": {
+   "midi": "7aacf4e998796dbd4df706c55a435a195614ace3fb218850bbd4b51f3bf3eab7",
+   "draft": "2f7b884520457f0024536a1ff30e800eb3b29ee6964c45872a95b4e89c77f570",
+   "baseline": "6f2202fc9063fa09bdbc91206f865258344fa455a6124867bbae7ddfc25c5309",
+   "slot": 3,
+   "role": 3,
+   "old_rank": 1,
+   "rank": 1,
+   "octave": 0,
+   "offset": 0,
+   "length": 3,
+   "widths_ticks": [
+    189,
+    131,
+    6
+   ],
+   "shift": 0,
+   "auxiliary_ms": [
+    103.697,
+    103.697
+   ],
+   "settled_ms": 664.926,
+   "final_ms": 197.895,
+   "fingers": [
+    4,
+    3,
+    4
+   ],
+   "previous": 3,
+   "nonturn": 54,
+   "transfers": 1,
+   "directions": [],
+   "sevenths": 2,
+   "transport": "410b3ec35c60578eadc906baa509867d3bddaad73d6dcfff9ca6e49c35782c20",
+   "mutations": [
+    "draft",
+    "shift",
+    "choice",
+    "original",
+    "fingers",
+    "notes",
+    "fingering",
+    "voicelines",
+    "audit source",
+    "audit shift",
+    "audit finger",
+    "audit tempo",
+    "audit role",
+    "audit width"
+   ],
+   "isolation": {
+    "cancelled": [
+     3
+    ],
+    "refused": [
+     3
+    ],
+    "fallback": "6f2202fc9063fa09bdbc91206f865258344fa455a6124867bbae7ddfc25c5309",
+    "rerun": "7aacf4e998796dbd4df706c55a435a195614ace3fb218850bbd4b51f3bf3eab7"
+   },
+   "controls": {
+    "study": {
+     "midi": "6f2202fc9063fa09bdbc91206f865258344fa455a6124867bbae7ddfc25c5309",
+     "fingers": "b41e04d155f56f2d0ec6489f98a3e7589de9bbeffc59f508e3872ef6d0db7117",
+     "score": "851e2b8a1456da80a1919833fe6d517ac101855e5abbe47d40b457aa5a814261",
+     "state": null
+    },
+    "keep": {
+     "midi": "6f2202fc9063fa09bdbc91206f865258344fa455a6124867bbae7ddfc25c5309",
+     "fingers": "b41e04d155f56f2d0ec6489f98a3e7589de9bbeffc59f508e3872ef6d0db7117",
+     "score": "851e2b8a1456da80a1919833fe6d517ac101855e5abbe47d40b457aa5a814261",
+     "state": "0d8b81c380a1bf8ca1573c848670f818d99b0f107181b090c9f4f6c5133bb4af"
+    },
+    "after": {
+     "refused": "No verified reading"
+    }
+   }
+  },
+  "round028-7": {
+   "midi": "0a05a08e800139512510cc630ac99a6ce90a1c9fc5d18754ef3f99c8b5ef62df",
+   "draft": "1a0b962aa8b6a7ad742b3e5db32ad7f3bb5cf942a00a98b330607985041b7204",
+   "baseline": "c52e33b2b8b94ab1485051abc2191aadc3393a4b96ae31a49e18eab9a0f5a285",
+   "slot": 3,
+   "role": 3,
+   "old_rank": 2,
+   "rank": 2,
+   "octave": 0,
+   "offset": 2,
+   "length": 5,
+   "widths_ticks": [
+    35,
+    125,
+    35
+   ],
+   "shift": -80,
+   "auxiliary_ms": [
+    101.224,
+    101.224
+   ],
+   "settled_ms": 919.115,
+   "final_ms": 100.414,
+   "fingers": [
+    4,
+    3,
+    5
+   ],
+   "previous": 4,
+   "nonturn": 47,
+   "transfers": 0,
+   "directions": [],
+   "sevenths": 2,
+   "transport": "1de34365946ec243739012cd57f2b7e7d6715757e510ef135339f588e5ff71fa",
+   "mutations": [
+    "draft",
+    "shift",
+    "choice",
+    "original",
+    "fingers",
+    "notes",
+    "fingering",
+    "voicelines",
+    "audit source",
+    "audit shift",
+    "audit finger",
+    "audit tempo",
+    "audit role",
+    "audit width"
+   ],
+   "isolation": {
+    "cancelled": [
+     3
+    ],
+    "refused": [
+     3
+    ],
+    "fallback": "c52e33b2b8b94ab1485051abc2191aadc3393a4b96ae31a49e18eab9a0f5a285",
+    "rerun": "0a05a08e800139512510cc630ac99a6ce90a1c9fc5d18754ef3f99c8b5ef62df"
+   },
+   "controls": {
+    "study": {
+     "midi": "c52e33b2b8b94ab1485051abc2191aadc3393a4b96ae31a49e18eab9a0f5a285",
+     "fingers": "a3eeb854e10cb8f6556ec781158ae48ecb07e5464c04c1006675f41e15224394",
+     "score": "45b90a55e6bbd43d7b82a55a11a01275bd985a8bb91c693ac84842a7c838ae8f",
+     "state": null
+    },
+    "keep": {
+     "midi": "c52e33b2b8b94ab1485051abc2191aadc3393a4b96ae31a49e18eab9a0f5a285",
+     "fingers": "a3eeb854e10cb8f6556ec781158ae48ecb07e5464c04c1006675f41e15224394",
+     "score": "45b90a55e6bbd43d7b82a55a11a01275bd985a8bb91c693ac84842a7c838ae8f",
+     "state": "328320dbff29fa9fd99fefbe1f3a8a40a723c7898ce046d0af5b871855aba817"
+    },
+    "after": {
+     "midi": "c52e33b2b8b94ab1485051abc2191aadc3393a4b96ae31a49e18eab9a0f5a285",
+     "fingers": "a3eeb854e10cb8f6556ec781158ae48ecb07e5464c04c1006675f41e15224394",
+     "score": "45b90a55e6bbd43d7b82a55a11a01275bd985a8bb91c693ac84842a7c838ae8f",
+     "state": "45b76b3cd72433d724715fb8fa0f4a7d334b3a608393a10676328e44062ab1eb"
+    }
+   }
+  },
+  "fresh44-25": {
+   "midi": "1a3c57c0bf9c5ee23a21fea2611623a21bb215215c4d58fdb4337161f67e0059",
+   "draft": "f078c651d6b3f352e59ca041cb6a7bd02fe83f2137330ea6f2c9d56d68dedb92",
+   "baseline": "9bfd36e2ec6a69dd6a67fc348adf5402a551dcbd405693b3bb2b28c9db9fe9f2",
+   "slot": 7,
+   "role": 5,
+   "old_rank": 0,
+   "rank": 0,
+   "octave": 0,
+   "offset": 1,
+   "length": 4,
+   "widths_ticks": [
+    25,
+    102,
+    25
+   ],
+   "shift": 0,
+   "auxiliary_ms": [
+    70.394,
+    70.394
+   ],
+   "settled_ms": 189.788,
+   "final_ms": 356.111,
+   "fingers": [
+    1,
+    2,
+    1
+   ],
+   "previous": 1,
+   "nonturn": 122,
+   "transfers": 1,
+   "directions": [
+    [
+     23,
+     24,
+     "tenorizans",
+     1,
+     64,
+     62,
+     23040
+    ]
+   ],
+   "sevenths": 3,
+   "transport": "e5855bca4194db7e86a734a5b411f6160e888578fc64c65982b3619501d5385b",
+   "mutations": [
+    "draft",
+    "shift",
+    "choice",
+    "original",
+    "fingers",
+    "notes",
+    "fingering",
+    "voicelines",
+    "audit source",
+    "audit shift",
+    "audit finger",
+    "audit tempo",
+    "audit role",
+    "audit width"
+   ],
+   "isolation": {
+    "cancelled": [
+     7
+    ],
+    "refused": [
+     7,
+     15
+    ],
+    "fallback": "9bfd36e2ec6a69dd6a67fc348adf5402a551dcbd405693b3bb2b28c9db9fe9f2",
+    "rerun": "1a3c57c0bf9c5ee23a21fea2611623a21bb215215c4d58fdb4337161f67e0059"
+   },
+   "controls": {
+    "study": {
+     "midi": "f078c651d6b3f352e59ca041cb6a7bd02fe83f2137330ea6f2c9d56d68dedb92",
+     "fingers": "3f13a37e152627336282feaf81379c8c2b2002325be5ea610cd72f4264c01089",
+     "score": "504ec22a76b1fee4daa14ad249c3f8f6a53850849bb991aa43bf218d0fbd44e5",
+     "state": null
+    },
+    "keep": {
+     "midi": "f078c651d6b3f352e59ca041cb6a7bd02fe83f2137330ea6f2c9d56d68dedb92",
+     "fingers": "3f13a37e152627336282feaf81379c8c2b2002325be5ea610cd72f4264c01089",
+     "score": "504ec22a76b1fee4daa14ad249c3f8f6a53850849bb991aa43bf218d0fbd44e5",
+     "state": "aa0870ff7d37e9ca7e0297a4709a8bc9e3384278b3fd9e58ffe5051f2ded57fe"
+    },
+    "after": {
+     "midi": "d225d2a98d7d85570f4b974a8d4ed571dd4b9df6b76b61d2f7d1e1909f01b14c",
+     "fingers": "e77661209ef6d5ec3184a64920267588acc5beab10ed1d331897fde0fa1e024d",
+     "score": "356d72fafa08b9e5154905b63af3ebda0095f784753d9581729aa5bd0f6136c8",
+     "state": "a523ac707d2de4c2c44b70b12d32c887c0946fe30c7425237743d860cf6a03bd"
+    }
+   }
+  }
+ }
+}

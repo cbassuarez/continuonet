@@ -1,0 +1,429 @@
+{
+  "checkpoint": "1acd560c21ab9bf5cf72e46e59a13850cb1da85c9ef70761b8460fb2e59869fa",
+  "codec": [
+    "memory-8-full",
+    "memory-8-hidden",
+    "memory-16-full",
+    "memory-16-hidden",
+    "harpsichord-near",
+    "harpsichord-shift",
+    "harpsichord-thin",
+    "harpsichord-breath",
+    "organ-near",
+    "organ-shift",
+    "organ-thin",
+    "organ-breath",
+    "seventh-major",
+    "seventh-minor",
+    "sixth312",
+    "suspension",
+    "simple",
+    "compound",
+    "stretched",
+    "florid",
+    "ground",
+    "roll-up",
+    "roll-down",
+    "roll-rasgueado",
+    "bass-plain",
+    "bass-pince",
+    "held-plain",
+    "held-up",
+    "held-down",
+    "sweep-plain",
+    "crush",
+    "passing",
+    "alternate",
+    "redistribute",
+    "pulse-1",
+    "pulse-2",
+    "pulse-3",
+    "dance-chaconne",
+    "dance-passacaille",
+    "dance-sicilienne",
+    "reference-major",
+    "reference-minor",
+    "clause-major-stay",
+    "clause-major-move",
+    "clause-minor-stay",
+    "clause-minor-move",
+    "gap-major-stay",
+    "gap-major-move",
+    "gap-minor-stay",
+    "gap-minor-move",
+    "study312",
+    "return-8-hidden",
+    "return-8-full",
+    "return-16-hidden",
+    "return-16-full",
+    "return-answer-hidden",
+    "return-answer-full",
+    "fast-major-strike",
+    "fast-major-hold",
+    "fast-minor-strike",
+    "fast-minor-hold",
+    "pulse-dotted",
+    "pulse-even",
+    "pulse-three",
+    "opening-original",
+    "opening-up"
+  ],
+  "contrasts": {
+    "8": {
+      "notes": [
+        [
+          [
+            72,
+            23.7,
+            28.355,
+            0
+          ]
+        ],
+        [
+          [
+            72,
+            23.7,
+            26.735,
+            0
+          ],
+          [
+            72,
+            27.92,
+            28.36,
+            0
+          ]
+        ]
+      ],
+      "before": {
+        "from": 26.435862956250002,
+        "to": 26.70586295625,
+        "peak": 2.60770320892334e-8,
+        "dbfs": -160,
+        "relative": -136.02220567869168
+      },
+      "after": {
+        "from": 26.735862956250003,
+        "to": 26.935862956250002,
+        "peak": 0.013223767280578613,
+        "dbfs": -53.46641003776382,
+        "relative": -31.2716230625388
+      },
+      "reattack": {
+        "from": 27.92,
+        "to": 28.080000000000002,
+        "peak": 0.2814350984990597,
+        "dbfs": -23.367500098731796,
+        "relative": 0.9038516105490153
+      }
+    },
+    "16": {
+      "notes": [
+        [
+          [
+            79,
+            27.77,
+            29.14,
+            0
+          ],
+          [
+            79,
+            29.44,
+            30.765,
+            0
+          ]
+        ],
+        [
+          [
+            79,
+            27.77,
+            30.765,
+            0
+          ]
+        ]
+      ],
+      "before": {
+        "from": 28.840847812499998,
+        "to": 29.110847812499998,
+        "peak": 2.9802322387695312e-8,
+        "dbfs": -160,
+        "relative": -136.95673863691258
+      },
+      "after": {
+        "from": 29.1408478125,
+        "to": 29.340847812499998,
+        "peak": 0.015468666329979897,
+        "dbfs": -47.520711038574774,
+        "relative": -19.7760240683509
+      },
+      "reattack": {
+        "from": 29.44,
+        "to": 29.6,
+        "peak": 0.19570060819387436,
+        "dbfs": -24.39627813072846,
+        "relative": -3.884237678258347
+      }
+    }
+  },
+  "gestures": [
+    {
+      "a": "bass-plain",
+      "b": "bass-pince",
+      "start": 2.665,
+      "span": 0.53,
+      "pre": 1.4901161193847656e-7,
+      "peak": 0.3601362854242325,
+      "dbfs": -23.327336828484896,
+      "relative": -3.74988554219952
+    },
+    {
+      "a": "clause-major-stay",
+      "b": "clause-major-move",
+      "start": 12.67,
+      "span": 1.2,
+      "pre": 1.1920928955078125e-7,
+      "peak": 0.49689052999019623,
+      "dbfs": -21.585751527831544,
+      "relative": 0.43652302855956254
+    },
+    {
+      "a": "clause-minor-stay",
+      "b": "clause-minor-move",
+      "start": 12.67,
+      "span": 1.2,
+      "pre": 1.7881393432617188e-7,
+      "peak": 0.49689051508903503,
+      "dbfs": -21.585751577138012,
+      "relative": 0.4365230166638222
+    },
+    {
+      "a": "gap-major-stay",
+      "b": "gap-major-move",
+      "start": 12.46,
+      "span": 1.2,
+      "pre": 1.1920928955078125e-7,
+      "peak": 0.5711953938007355,
+      "dbfs": -21.303243795776506,
+      "relative": 1.1213591828754363
+    },
+    {
+      "a": "gap-minor-stay",
+      "b": "gap-minor-move",
+      "start": 12.46,
+      "span": 1.2,
+      "pre": 1.4901161193847656e-7,
+      "peak": 0.5711951702833176,
+      "dbfs": -21.303243756635347,
+      "relative": 1.121359157395288
+    },
+    {
+      "a": "reference-major",
+      "b": "seventh-major",
+      "start": 3.19,
+      "span": 1.48,
+      "pre": 1.1920928955078125e-7,
+      "peak": 0.4246242046356201,
+      "dbfs": -21.898132083961983,
+      "relative": -0.05106358787855845
+    },
+    {
+      "a": "reference-minor",
+      "b": "seventh-minor",
+      "start": 3.19,
+      "span": 1.48,
+      "pre": 1.043081283569336e-7,
+      "peak": 0.4246242046356201,
+      "dbfs": -21.898132093551336,
+      "relative": -0.05106359774975818
+    },
+    {
+      "a": "held-up",
+      "b": "held-down",
+      "start": 16.065,
+      "span": 0.35,
+      "pre": 1.1920928955078125e-7,
+      "peak": 0.41633234918117523,
+      "dbfs": -20.160731232459852,
+      "relative": 0.3185948630077555
+    },
+    {
+      "a": "sweep-plain",
+      "b": "crush",
+      "start": 19.105,
+      "span": 1,
+      "pre": 2.2351741790771484e-7,
+      "peak": 0.5259492546319962,
+      "dbfs": -20.183350579216416,
+      "relative": 1.728564767012981
+    },
+    {
+      "a": "sweep-plain",
+      "b": "passing",
+      "start": 19.105,
+      "span": 1,
+      "pre": 1.4901161193847656e-7,
+      "peak": 0.5313384234905243,
+      "dbfs": -20.300801827223825,
+      "relative": 1.442753884569309
+    },
+    {
+      "a": "sweep-plain",
+      "b": "alternate",
+      "start": 19.105,
+      "span": 1,
+      "pre": 2.2351741790771484e-7,
+      "peak": 0.6087726950645447,
+      "dbfs": -19.25625997844922,
+      "relative": 2.276195881289347
+    },
+    {
+      "a": "sweep-plain",
+      "b": "redistribute",
+      "start": 19.105,
+      "span": 1,
+      "pre": 2.086162567138672e-7,
+      "peak": 0.42394617199897766,
+      "dbfs": -23.55638158971345,
+      "relative": -0.8741153399730671
+    },
+    {
+      "a": "harpsichord-near",
+      "b": "harpsichord-thin",
+      "start": 11.745,
+      "span": 0.44,
+      "pre": 1.1920928955078125e-7,
+      "peak": 0.6346265226602554,
+      "dbfs": -20.58309953977972,
+      "relative": 0.9978478207614523
+    },
+    {
+      "a": "harpsichord-shift",
+      "b": "harpsichord-breath",
+      "start": 11.745,
+      "span": 0.44,
+      "pre": 1.1920928955078125e-7,
+      "peak": 0.014739593956619501,
+      "dbfs": -52.86358389453881,
+      "relative": -31.339861381059578
+    },
+    {
+      "a": "pulse-1",
+      "b": "pulse-2",
+      "start": 0,
+      "span": 2.3,
+      "pre": 0,
+      "peak": 0.558197483420372,
+      "dbfs": -21.92105319120017,
+      "relative": -0.27564672023488135
+    },
+    {
+      "a": "pulse-2",
+      "b": "pulse-3",
+      "start": 0,
+      "span": 2.3,
+      "pre": 0,
+      "peak": 0.5435823947191238,
+      "dbfs": -21.694468760293894,
+      "relative": -0.5269205585869772
+    },
+    {
+      "a": "pulse-3",
+      "b": "pulse-1",
+      "start": 0,
+      "span": 2.3,
+      "pre": 0,
+      "peak": 0.5176507532596588,
+      "dbfs": -22.600966353263306,
+      "relative": -1.1491881121225833
+    },
+    {
+      "a": "return-8-hidden",
+      "b": "return-8-full",
+      "start": 9.43,
+      "span": 0.8700299999999999,
+      "pre": 2.086162567138672e-7,
+      "peak": 0.4039561524987221,
+      "dbfs": -21.913956298046998,
+      "relative": 0.08354008070552552
+    },
+    {
+      "a": "return-16-hidden",
+      "b": "return-16-full",
+      "start": 17.87,
+      "span": 0.7598619999999983,
+      "pre": 7.450580596923828e-7,
+      "peak": 0.6259934157133102,
+      "dbfs": -19.614250779956308,
+      "relative": 1.6726150882273962
+    },
+    {
+      "a": "return-answer-hidden",
+      "b": "return-answer-full",
+      "start": 16.025,
+      "span": 0.9170300000000005,
+      "pre": 3.2782554626464844e-7,
+      "peak": 0.6314592957496643,
+      "dbfs": -18.542008923671652,
+      "relative": 2.0894568935737077
+    },
+    {
+      "a": "fast-major-strike",
+      "b": "fast-major-hold",
+      "start": 4.735,
+      "span": 2.1,
+      "pre": 2.086162567138672e-7,
+      "peak": 0.5456539541482925,
+      "dbfs": -23.60614416416723,
+      "relative": -1.0560036769353711
+    },
+    {
+      "a": "fast-minor-strike",
+      "b": "fast-minor-hold",
+      "start": 4.735,
+      "span": 2.1,
+      "pre": 1.7881393432617188e-7,
+      "peak": 0.6609282791614532,
+      "dbfs": -21.88784914905809,
+      "relative": 0.37431110127116807
+    },
+    {
+      "a": "pulse-dotted",
+      "b": "pulse-even",
+      "start": 0,
+      "span": 1.35,
+      "pre": 0,
+      "peak": 0.36138492822647095,
+      "dbfs": -24.75681698549551,
+      "relative": -2.687807537453775
+    },
+    {
+      "a": "pulse-even",
+      "b": "pulse-three",
+      "start": 0,
+      "span": 1.35,
+      "pre": 0,
+      "peak": 0.43905919790267944,
+      "dbfs": -22.25658953777828,
+      "relative": -0.1334381613749065
+    },
+    {
+      "a": "pulse-three",
+      "b": "pulse-dotted",
+      "start": 0,
+      "span": 1.35,
+      "pre": 0,
+      "peak": 0.402175635099411,
+      "dbfs": -23.236946149854223,
+      "relative": -1.1366121981703041
+    },
+    {
+      "a": "opening-original",
+      "b": "opening-up",
+      "start": 0,
+      "span": 0.4,
+      "pre": 0,
+      "peak": 0.33806854486465454,
+      "dbfs": -22.41838367668926,
+      "relative": -2.1528552259414626
+    }
+  ]
+}

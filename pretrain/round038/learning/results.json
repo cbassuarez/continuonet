@@ -1,0 +1,2817 @@
+{
+ "by": {
+  "degree": {
+   "V": {
+    "classification": {
+     "byte": {
+      "brier": 0.007969436178892425,
+      "logloss": 0.04063935863092394,
+      "observed": 0.3946063000915323,
+      "predicted": 0.40342728041874776
+     },
+     "float": {
+      "brier": 0.007974499587492953,
+      "logloss": 0.040580009904318724,
+      "observed": 0.3946063000915323,
+      "predicted": 0.40344853525399815
+     },
+     "hand_rule": {
+      "brier": 0.00806862692197377,
+      "logloss": 0.04203069421167691,
+      "observed": 0.3946063000915323,
+      "predicted": 0.3959454585287019
+     },
+     "no_fingers": {
+      "brier": 0.28431019047090156,
+      "logloss": 0.7756546100351527,
+      "observed": 0.3946063000915323,
+      "predicted": 0.5804108001098709
+     },
+     "pooled": {
+      "brier": 0.24007613505801045,
+      "logloss": 0.6731988763502543,
+      "observed": 0.3946063000915323,
+      "predicted": 0.429015122192945
+     },
+     "route": {
+      "brier": 0.24742085939919664,
+      "logloss": 0.6874998668774307,
+      "observed": 0.3946063000915323,
+      "predicted": 0.5079447396191274
+     },
+     "shuffled": {
+      "brier": 0.24227820651034532,
+      "logloss": 0.6787995726157912,
+      "observed": 0.3946063000915323,
+      "predicted": 0.401756977617976
+     }
+    },
+    "largest_probability_shift": 0.0020009404938881037,
+    "positive": 74,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 121,
+      "first": 59,
+      "hits": 59,
+      "shape_accuracy": 0.6065017398350732,
+      "sites": 99
+     },
+     "float": {
+      "calls": 121,
+      "first": 59,
+      "hits": 59,
+      "shape_accuracy": 0.6065017398350732,
+      "sites": 99
+     },
+     "free": {
+      "calls": 122,
+      "first": 58,
+      "hits": 59,
+      "shape_accuracy": 0.5941560608227274,
+      "sites": 99
+     },
+     "hand_rule": {
+      "calls": 122,
+      "first": 58,
+      "hits": 59,
+      "shape_accuracy": 0.5941560608227274,
+      "sites": 99
+     },
+     "no_fingers": {
+      "calls": 135,
+      "first": 46,
+      "hits": 59,
+      "shape_accuracy": 0.469364602697936,
+      "sites": 99
+     },
+     "original": {
+      "calls": 148,
+      "first": 35,
+      "hits": 59,
+      "shape_accuracy": 0.33689880356547025,
+      "sites": 99
+     },
+     "pooled": {
+      "calls": 148,
+      "first": 35,
+      "hits": 59,
+      "shape_accuracy": 0.33689880356547025,
+      "sites": 99
+     },
+     "route": {
+      "calls": 135,
+      "first": 46,
+      "hits": 59,
+      "shape_accuracy": 0.469364602697936,
+      "sites": 99
+     },
+     "shuffled": {
+      "calls": 145,
+      "first": 40,
+      "hits": 59,
+      "shape_accuracy": 0.3786071786071786,
+      "sites": 99
+     }
+    },
+    "requests": 56,
+    "routes": 195
+   },
+   "v": {
+    "classification": {
+     "byte": {
+      "brier": 3.10494258470702e-05,
+      "logloss": 0.002851157331950182,
+      "observed": 0.44519208649643427,
+      "predicted": 0.4437758281759453
+     },
+     "float": {
+      "brier": 2.9018454646701376e-05,
+      "logloss": 0.0028086902493566638,
+      "observed": 0.44519208649643427,
+      "predicted": 0.44384106952974123
+     },
+     "hand_rule": {
+      "brier": 0.00021466196304649083,
+      "logloss": 0.011477175959074437,
+      "observed": 0.44519208649643427,
+      "predicted": 0.4372514332158243
+     },
+     "no_fingers": {
+      "brier": 0.24509087445719585,
+      "logloss": 0.6835061913317392,
+      "observed": 0.44519208649643427,
+      "predicted": 0.41808235134738647
+     },
+     "pooled": {
+      "brier": 0.24725778679146207,
+      "logloss": 0.687659863307915,
+      "observed": 0.44519208649643427,
+      "predicted": 0.4290151221929449
+     },
+     "route": {
+      "brier": 0.2354440671710379,
+      "logloss": 0.6638505563890826,
+      "observed": 0.44519208649643427,
+      "predicted": 0.4015903304210833
+     },
+     "shuffled": {
+      "brier": 0.24704468669132343,
+      "logloss": 0.687454290203906,
+      "observed": 0.44519208649643427,
+      "predicted": 0.41109543713779306
+     }
+    },
+    "largest_probability_shift": 0.0014382555863203805,
+    "positive": 134,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 85,
+      "first": 73,
+      "hits": 73,
+      "shape_accuracy": 0.9574649183344836,
+      "sites": 76
+     },
+     "float": {
+      "calls": 85,
+      "first": 73,
+      "hits": 73,
+      "shape_accuracy": 0.9574649183344836,
+      "sites": 76
+     },
+     "free": {
+      "calls": 85,
+      "first": 73,
+      "hits": 73,
+      "shape_accuracy": 0.9574649183344836,
+      "sites": 76
+     },
+     "hand_rule": {
+      "calls": 85,
+      "first": 73,
+      "hits": 73,
+      "shape_accuracy": 0.9574649183344836,
+      "sites": 76
+     },
+     "no_fingers": {
+      "calls": 121,
+      "first": 40,
+      "hits": 73,
+      "shape_accuracy": 0.5634230503795721,
+      "sites": 76
+     },
+     "original": {
+      "calls": 161,
+      "first": 23,
+      "hits": 73,
+      "shape_accuracy": 0.34874626178974005,
+      "sites": 76
+     },
+     "pooled": {
+      "calls": 161,
+      "first": 23,
+      "hits": 73,
+      "shape_accuracy": 0.34874626178974005,
+      "sites": 76
+     },
+     "route": {
+      "calls": 123,
+      "first": 40,
+      "hits": 73,
+      "shape_accuracy": 0.5634230503795721,
+      "sites": 76
+     },
+     "shuffled": {
+      "calls": 149,
+      "first": 35,
+      "hits": 73,
+      "shape_accuracy": 0.4100069013112491,
+      "sites": 76
+     }
+    },
+    "requests": 47,
+    "routes": 304
+   }
+  },
+  "earlier": {
+   "False": {
+    "classification": {
+     "byte": {
+      "brier": 0.004071964986309347,
+      "logloss": 0.021724966786260604,
+      "observed": 0.40578548868653275,
+      "predicted": 0.4093476796046921
+     },
+     "float": {
+      "brier": 0.0040755742080665035,
+      "logloss": 0.021687497768928338,
+      "observed": 0.40578548868653275,
+      "predicted": 0.40939008111406483
+     },
+     "hand_rule": {
+      "brier": 0.004260575899874485,
+      "logloss": 0.02698985110145298,
+      "observed": 0.40578548868653275,
+      "predicted": 0.4029622213591984
+     },
+     "no_fingers": {
+      "brier": 0.25312291717963864,
+      "logloss": 0.7019498322676283,
+      "observed": 0.40578548868653275,
+      "predicted": 0.46295672105142893
+     },
+     "pooled": {
+      "brier": 0.2416632417308067,
+      "logloss": 0.6763946772255346,
+      "observed": 0.40578548868653275,
+      "predicted": 0.429015122192945
+     },
+     "route": {
+      "brier": 0.23562562401285775,
+      "logloss": 0.6639866777138943,
+      "observed": 0.40578548868653275,
+      "predicted": 0.43416198919253646
+     },
+     "shuffled": {
+      "brier": 0.2453461609488117,
+      "logloss": 0.6844505625074229,
+      "observed": 0.40578548868653275,
+      "predicted": 0.40060926495572874
+     }
+    },
+    "largest_probability_shift": 0.0018770175478300052,
+    "positive": 132,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 131,
+      "first": 85,
+      "hits": 85,
+      "shape_accuracy": 0.7724502827951104,
+      "sites": 109
+     },
+     "float": {
+      "calls": 131,
+      "first": 85,
+      "hits": 85,
+      "shape_accuracy": 0.7724502827951104,
+      "sites": 109
+     },
+     "free": {
+      "calls": 132,
+      "first": 84,
+      "hits": 85,
+      "shape_accuracy": 0.765042875387703,
+      "sites": 109
+     },
+     "hand_rule": {
+      "calls": 132,
+      "first": 84,
+      "hits": 85,
+      "shape_accuracy": 0.765042875387703,
+      "sites": 109
+     },
+     "no_fingers": {
+      "calls": 162,
+      "first": 57,
+      "hits": 85,
+      "shape_accuracy": 0.515562853493888,
+      "sites": 109
+     },
+     "original": {
+      "calls": 203,
+      "first": 33,
+      "hits": 85,
+      "shape_accuracy": 0.30268199233716475,
+      "sites": 109
+     },
+     "pooled": {
+      "calls": 203,
+      "first": 33,
+      "hits": 85,
+      "shape_accuracy": 0.30268199233716475,
+      "sites": 109
+     },
+     "route": {
+      "calls": 164,
+      "first": 57,
+      "hits": 85,
+      "shape_accuracy": 0.515562853493888,
+      "sites": 109
+     },
+     "shuffled": {
+      "calls": 202,
+      "first": 41,
+      "hits": 85,
+      "shape_accuracy": 0.3926655719759168,
+      "sites": 109
+     }
+    },
+    "requests": 67,
+    "routes": 328
+   },
+   "True": {
+    "classification": {
+     "byte": {
+      "brier": 6.949895241422265e-05,
+      "logloss": 0.0033589029577155024,
+      "observed": 0.39276983253880937,
+      "predicted": 0.392044838476769
+     },
+     "float": {
+      "brier": 6.631121494036842e-05,
+      "logloss": 0.0033157176300021656,
+      "observed": 0.39276983253880937,
+      "predicted": 0.3920998610960752
+     },
+     "hand_rule": {
+      "brier": 0.0001905086991126259,
+      "logloss": 0.01049001923021959,
+      "observed": 0.39276983253880937,
+      "predicted": 0.3861279475925343
+     },
+     "no_fingers": {
+      "brier": 0.24209354529266486,
+      "logloss": 0.6794411491585586,
+      "observed": 0.39276983253880937,
+      "predicted": 0.48064075366651515
+     },
+     "pooled": {
+      "brier": 0.23981541220835714,
+      "logloss": 0.6726738843472532,
+      "observed": 0.39276983253880937,
+      "predicted": 0.42901512219294513
+     },
+     "route": {
+      "brier": 0.23139286412690407,
+      "logloss": 0.6548796057708486,
+      "observed": 0.39276983253880937,
+      "predicted": 0.4417252894302056
+     },
+     "shuffled": {
+      "brier": 0.23669661261288405,
+      "logloss": 0.667195866476511,
+      "observed": 0.39276983253880937,
+      "predicted": 0.40734748284130323
+     }
+    },
+    "largest_probability_shift": 0.0020009404938881037,
+    "positive": 76,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 75,
+      "first": 47,
+      "hits": 47,
+      "shape_accuracy": 0.744308943089431,
+      "sites": 66
+     },
+     "float": {
+      "calls": 75,
+      "first": 47,
+      "hits": 47,
+      "shape_accuracy": 0.744308943089431,
+      "sites": 66
+     },
+     "free": {
+      "calls": 75,
+      "first": 47,
+      "hits": 47,
+      "shape_accuracy": 0.744308943089431,
+      "sites": 66
+     },
+     "hand_rule": {
+      "calls": 75,
+      "first": 47,
+      "hits": 47,
+      "shape_accuracy": 0.744308943089431,
+      "sites": 66
+     },
+     "no_fingers": {
+      "calls": 94,
+      "first": 29,
+      "hits": 47,
+      "shape_accuracy": 0.5467479674796748,
+      "sites": 66
+     },
+     "original": {
+      "calls": 106,
+      "first": 25,
+      "hits": 47,
+      "shape_accuracy": 0.29715447154471547,
+      "sites": 66
+     },
+     "pooled": {
+      "calls": 106,
+      "first": 25,
+      "hits": 47,
+      "shape_accuracy": 0.29715447154471547,
+      "sites": 66
+     },
+     "route": {
+      "calls": 94,
+      "first": 29,
+      "hits": 47,
+      "shape_accuracy": 0.5467479674796748,
+      "sites": 66
+     },
+     "shuffled": {
+      "calls": 92,
+      "first": 34,
+      "hits": 47,
+      "shape_accuracy": 0.4117886178861789,
+      "sites": 66
+     }
+    },
+    "requests": 36,
+    "routes": 171
+   }
+  },
+  "instrument": {
+   "harpsichord": {
+    "classification": {
+     "byte": {
+      "brier": 0.003320820850457318,
+      "logloss": 0.013954552561034284,
+      "observed": 0.4404211214247056,
+      "predicted": 0.4432928494042808
+     },
+     "float": {
+      "brier": 0.003327900578687208,
+      "logloss": 0.014030819519984935,
+      "observed": 0.4404211214247056,
+      "predicted": 0.44333967370838967
+     },
+     "hand_rule": {
+      "brier": 0.003642888705561616,
+      "logloss": 0.02510772973552842,
+      "observed": 0.4404211214247056,
+      "predicted": 0.43609409906957175
+     },
+     "no_fingers": {
+      "brier": 0.2516101725279355,
+      "logloss": 0.6986048001545035,
+      "observed": 0.4404211214247056,
+      "predicted": 0.458471398688339
+     },
+     "pooled": {
+      "brier": 0.24658045404618523,
+      "logloss": 0.6862959848633761,
+      "observed": 0.4404211214247056,
+      "predicted": 0.42901512219294524
+     },
+     "route": {
+      "brier": 0.23977291312772825,
+      "logloss": 0.6726955312215592,
+      "observed": 0.4404211214247056,
+      "predicted": 0.4340839052796842
+     },
+     "shuffled": {
+      "brier": 0.24817343058761526,
+      "logloss": 0.6905028459114418,
+      "observed": 0.4404211214247056,
+      "predicted": 0.4049478533959272
+     }
+    },
+    "largest_probability_shift": 0.0020009404938881037,
+    "positive": 110,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 99,
+      "first": 67,
+      "hits": 67,
+      "shape_accuracy": 0.7855046188379522,
+      "sites": 86
+     },
+     "float": {
+      "calls": 99,
+      "first": 67,
+      "hits": 67,
+      "shape_accuracy": 0.7855046188379522,
+      "sites": 86
+     },
+     "free": {
+      "calls": 100,
+      "first": 66,
+      "hits": 67,
+      "shape_accuracy": 0.7731589398256065,
+      "sites": 86
+     },
+     "hand_rule": {
+      "calls": 100,
+      "first": 66,
+      "hits": 67,
+      "shape_accuracy": 0.7731589398256065,
+      "sites": 86
+     },
+     "no_fingers": {
+      "calls": 121,
+      "first": 46,
+      "hits": 67,
+      "shape_accuracy": 0.542648709315376,
+      "sites": 86
+     },
+     "original": {
+      "calls": 151,
+      "first": 29,
+      "hits": 67,
+      "shape_accuracy": 0.34494517827851157,
+      "sites": 86
+     },
+     "pooled": {
+      "calls": 151,
+      "first": 29,
+      "hits": 67,
+      "shape_accuracy": 0.34494517827851157,
+      "sites": 86
+     },
+     "route": {
+      "calls": 122,
+      "first": 46,
+      "hits": 67,
+      "shape_accuracy": 0.542648709315376,
+      "sites": 86
+     },
+     "shuffled": {
+      "calls": 143,
+      "first": 38,
+      "hits": 67,
+      "shape_accuracy": 0.4371492704826038,
+      "sites": 86
+     }
+    },
+    "requests": 51,
+    "routes": 252
+   },
+   "organ": {
+    "classification": {
+     "byte": {
+      "brier": 0.004187159447756133,
+      "logloss": 0.027506048919900116,
+      "observed": 0.3940772855338579,
+      "predicted": 0.397707261654186
+     },
+     "float": {
+      "brier": 0.004183944585139257,
+      "logloss": 0.02732594744335425,
+      "observed": 0.3940772855338579,
+      "predicted": 0.3977464757294752
+     },
+     "hand_rule": {
+      "brier": 0.004178980091651815,
+      "logloss": 0.026464599137402695,
+      "observed": 0.3940772855338579,
+      "predicted": 0.391466445209445
+     },
+     "no_fingers": {
+      "brier": 0.2622869125489383,
+      "logloss": 0.7231868650238199,
+      "observed": 0.3940772855338579,
+      "predicted": 0.47496499122715563
+     },
+     "pooled": {
+      "brier": 0.24000103099054107,
+      "logloss": 0.6730476466637629,
+      "observed": 0.3940772855338579,
+      "predicted": 0.42901512219294513
+     },
+     "route": {
+      "brier": 0.24260663040429625,
+      "logloss": 0.6784745582318354,
+      "observed": 0.3940772855338579,
+      "predicted": 0.4376581945564558
+     },
+     "shuffled": {
+      "brier": 0.2380107051549885,
+      "logloss": 0.6693239926457693,
+      "observed": 0.3940772855338579,
+      "predicted": 0.39899215910196834
+     }
+    },
+    "largest_probability_shift": 0.0018770175478300052,
+    "positive": 98,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 107,
+      "first": 65,
+      "hits": 65,
+      "shape_accuracy": 0.7369963666815241,
+      "sites": 89
+     },
+     "float": {
+      "calls": 107,
+      "first": 65,
+      "hits": 65,
+      "shape_accuracy": 0.7369963666815241,
+      "sites": 89
+     },
+     "free": {
+      "calls": 107,
+      "first": 65,
+      "hits": 65,
+      "shape_accuracy": 0.7369963666815241,
+      "sites": 89
+     },
+     "hand_rule": {
+      "calls": 107,
+      "first": 65,
+      "hits": 65,
+      "shape_accuracy": 0.7369963666815241,
+      "sites": 89
+     },
+     "no_fingers": {
+      "calls": 135,
+      "first": 40,
+      "hits": 65,
+      "shape_accuracy": 0.45247646447046747,
+      "sites": 89
+     },
+     "original": {
+      "calls": 158,
+      "first": 29,
+      "hits": 65,
+      "shape_accuracy": 0.32449991220605917,
+      "sites": 89
+     },
+     "pooled": {
+      "calls": 158,
+      "first": 29,
+      "hits": 65,
+      "shape_accuracy": 0.32449991220605917,
+      "sites": 89
+     },
+     "route": {
+      "calls": 136,
+      "first": 40,
+      "hits": 65,
+      "shape_accuracy": 0.45247646447046747,
+      "sites": 89
+     },
+     "shuffled": {
+      "calls": 151,
+      "first": 37,
+      "hits": 65,
+      "shape_accuracy": 0.38808973891432663,
+      "sites": 89
+     }
+    },
+    "requests": 52,
+    "routes": 247
+   }
+  },
+  "reserved": {
+   "False": {
+    "classification": {
+     "byte": {
+      "brier": 0.027625047846879927,
+      "logloss": 0.16448662502479558,
+      "observed": 0.31313131313131315,
+      "predicted": 0.34110730694021674
+     },
+     "float": {
+      "brier": 0.027619129304957656,
+      "logloss": 0.16348313662782443,
+      "observed": 0.31313131313131315,
+      "predicted": 0.34113526807424477
+     },
+     "hand_rule": {
+      "brier": 0.02673960896317366,
+      "logloss": 0.11532341935566727,
+      "observed": 0.31313131313131315,
+      "predicted": 0.3355520627543276
+     },
+     "no_fingers": {
+      "brier": 0.30737661151515594,
+      "logloss": 0.8209247768785158,
+      "observed": 0.31313131313131315,
+      "predicted": 0.46687758162410037
+     },
+     "pooled": {
+      "brier": 0.22850915107060543,
+      "logloss": 0.649907576411243,
+      "observed": 0.31313131313131315,
+      "predicted": 0.429015122192945
+     },
+     "route": {
+      "brier": 0.2895583888306956,
+      "logloss": 0.775165529475921,
+      "observed": 0.31313131313131315,
+      "predicted": 0.45216013910895037
+     },
+     "shuffled": {
+      "brier": 0.22129488980734163,
+      "logloss": 0.632359332854903,
+      "observed": 0.31313131313131315,
+      "predicted": 0.39036654818826527
+     }
+    },
+    "largest_probability_shift": 0.00018875476480786305,
+    "positive": 10,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 24,
+      "first": 7,
+      "hits": 7,
+      "shape_accuracy": 0.5,
+      "sites": 16
+     },
+     "float": {
+      "calls": 24,
+      "first": 7,
+      "hits": 7,
+      "shape_accuracy": 0.5,
+      "sites": 16
+     },
+     "free": {
+      "calls": 24,
+      "first": 7,
+      "hits": 7,
+      "shape_accuracy": 0.5,
+      "sites": 16
+     },
+     "hand_rule": {
+      "calls": 24,
+      "first": 7,
+      "hits": 7,
+      "shape_accuracy": 0.5,
+      "sites": 16
+     },
+     "no_fingers": {
+      "calls": 31,
+      "first": 1,
+      "hits": 7,
+      "shape_accuracy": 0.03333333333333333,
+      "sites": 16
+     },
+     "original": {
+      "calls": 34,
+      "first": 3,
+      "hits": 7,
+      "shape_accuracy": 0.3666666666666667,
+      "sites": 16
+     },
+     "pooled": {
+      "calls": 34,
+      "first": 3,
+      "hits": 7,
+      "shape_accuracy": 0.3666666666666667,
+      "sites": 16
+     },
+     "route": {
+      "calls": 32,
+      "first": 1,
+      "hits": 7,
+      "shape_accuracy": 0.03333333333333333,
+      "sites": 16
+     },
+     "shuffled": {
+      "calls": 31,
+      "first": 4,
+      "hits": 7,
+      "shape_accuracy": 0.4,
+      "sites": 16
+     }
+    },
+    "requests": 11,
+    "routes": 40
+   },
+   "True": {
+    "classification": {
+     "byte": {
+      "brier": 0.001938200839505603,
+      "logloss": 0.009485617867681767,
+      "observed": 0.43213705938813973,
+      "predicted": 0.43345910839521806
+     },
+     "float": {
+      "brier": 0.0019411737561908394,
+      "logloss": 0.009514003810635972,
+      "observed": 0.43213705938813973,
+      "predicted": 0.4335049694426597
+     },
+     "hand_rule": {
+      "brier": 0.002190196740511654,
+      "logloss": 0.01915678409938027,
+      "observed": 0.43213705938813973,
+      "predicted": 0.42653894524824554
+     },
+     "no_fingers": {
+      "brier": 0.2522964889335797,
+      "logloss": 0.7005851544424737,
+      "observed": 0.43213705938813973,
+      "predicted": 0.46551997343818285
+     },
+     "pooled": {
+      "brier": 0.2454043677833618,
+      "logloss": 0.6839278154311886,
+      "observed": 0.43213705938813973,
+      "predicted": 0.429015122192945
+     },
+     "route": {
+      "brier": 0.238751458908941,
+      "logloss": 0.67073195345535,
+      "observed": 0.43213705938813973,
+      "predicted": 0.43431562724962036
+     },
+     "shuffled": {
+      "brier": 0.24511768736639963,
+      "logloss": 0.6842363131932558,
+      "observed": 0.43213705938813973,
+      "predicted": 0.40282331754510736
+     }
+    },
+    "largest_probability_shift": 0.0020009404938881037,
+    "positive": 198,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 182,
+      "first": 125,
+      "hits": 125,
+      "shape_accuracy": 0.7933415367787804,
+      "sites": 159
+     },
+     "float": {
+      "calls": 182,
+      "first": 125,
+      "hits": 125,
+      "shape_accuracy": 0.7933415367787804,
+      "sites": 159
+     },
+     "free": {
+      "calls": 183,
+      "first": 124,
+      "hits": 125,
+      "shape_accuracy": 0.7860951599671862,
+      "sites": 159
+     },
+     "hand_rule": {
+      "calls": 183,
+      "first": 124,
+      "hits": 125,
+      "shape_accuracy": 0.7860951599671862,
+      "sites": 159
+     },
+     "no_fingers": {
+      "calls": 225,
+      "first": 85,
+      "hits": 125,
+      "shape_accuracy": 0.5418011120226051,
+      "sites": 159
+     },
+     "original": {
+      "calls": 275,
+      "first": 55,
+      "hits": 125,
+      "shape_accuracy": 0.342721720900556,
+      "sites": 159
+     },
+     "pooled": {
+      "calls": 275,
+      "first": 55,
+      "hits": 125,
+      "shape_accuracy": 0.342721720900556,
+      "sites": 159
+     },
+     "route": {
+      "calls": 226,
+      "first": 85,
+      "hits": 125,
+      "shape_accuracy": 0.5418011120226051,
+      "sites": 159
+     },
+     "shuffled": {
+      "calls": 263,
+      "first": 71,
+      "hits": 125,
+      "shape_accuracy": 0.4325676784249385,
+      "sites": 159
+     }
+    },
+    "requests": 95,
+    "routes": 459
+   }
+  },
+  "school": {
+   "continuo": {
+    "classification": {
+     "byte": {
+      "brier": 4.4715132254722095e-05,
+      "logloss": 0.0032727661695865547,
+      "observed": 0.3327020202020202,
+      "predicted": 0.331427357071153
+     },
+     "float": {
+      "brier": 4.174386676533004e-05,
+      "logloss": 0.003225228808137162,
+      "observed": 0.3327020202020202,
+      "predicted": 0.3315118809693216
+     },
+     "hand_rule": {
+      "brier": 0.0001628327863891268,
+      "logloss": 0.00935888997385867,
+      "observed": 0.3327020202020202,
+      "predicted": 0.3275483233187548
+     },
+     "no_fingers": {
+      "brier": 0.28928627924118056,
+      "logloss": 0.7855968753657802,
+      "observed": 0.3327020202020202,
+      "predicted": 0.4898316374697166
+     },
+     "pooled": {
+      "brier": 0.23128759957062905,
+      "logloss": 0.6555022653508672,
+      "observed": 0.3327020202020202,
+      "predicted": 0.4290151221929451
+     },
+     "route": {
+      "brier": 0.23720065689892206,
+      "logloss": 0.6643367540381822,
+      "observed": 0.3327020202020202,
+      "predicted": 0.4393732421828419
+     },
+     "shuffled": {
+      "brier": 0.25142685501305534,
+      "logloss": 0.6973395588970164,
+      "observed": 0.3327020202020202,
+      "predicted": 0.42153396572018437
+     }
+    },
+    "largest_probability_shift": 0.0014307280078112994,
+    "positive": 44,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 52,
+      "first": 29,
+      "hits": 29,
+      "shape_accuracy": 0.632010582010582,
+      "sites": 47
+     },
+     "float": {
+      "calls": 52,
+      "first": 29,
+      "hits": 29,
+      "shape_accuracy": 0.632010582010582,
+      "sites": 47
+     },
+     "free": {
+      "calls": 52,
+      "first": 29,
+      "hits": 29,
+      "shape_accuracy": 0.632010582010582,
+      "sites": 47
+     },
+     "hand_rule": {
+      "calls": 52,
+      "first": 29,
+      "hits": 29,
+      "shape_accuracy": 0.632010582010582,
+      "sites": 47
+     },
+     "no_fingers": {
+      "calls": 65,
+      "first": 17,
+      "hits": 29,
+      "shape_accuracy": 0.3243386243386243,
+      "sites": 47
+     },
+     "original": {
+      "calls": 73,
+      "first": 16,
+      "hits": 29,
+      "shape_accuracy": 0.24074074074074073,
+      "sites": 47
+     },
+     "pooled": {
+      "calls": 73,
+      "first": 16,
+      "hits": 29,
+      "shape_accuracy": 0.24074074074074073,
+      "sites": 47
+     },
+     "route": {
+      "calls": 66,
+      "first": 17,
+      "hits": 29,
+      "shape_accuracy": 0.3243386243386243,
+      "sites": 47
+     },
+     "shuffled": {
+      "calls": 83,
+      "first": 11,
+      "hits": 29,
+      "shape_accuracy": 0.1775132275132275,
+      "sites": 47
+     }
+    },
+    "requests": 33,
+    "routes": 119
+   },
+   "couperin": {
+    "classification": {
+     "byte": {
+      "brier": 0.00020418192091611374,
+      "logloss": 0.004842885677261464,
+      "observed": 0.546634931692403,
+      "predicted": 0.5474754384129805
+     },
+     "float": {
+      "brier": 0.0001960957730600339,
+      "logloss": 0.004781509476621435,
+      "observed": 0.546634931692403,
+      "predicted": 0.5474799088012826
+     },
+     "hand_rule": {
+      "brier": 0.00026140119360687486,
+      "logloss": 0.013387433143176603,
+      "observed": 0.546634931692403,
+      "predicted": 0.5361810183907365
+     },
+     "no_fingers": {
+      "brier": 0.25228078997900716,
+      "logloss": 0.701943905480628,
+      "observed": 0.546634931692403,
+      "predicted": 0.4697034800107869
+     },
+     "pooled": {
+      "brier": 0.26165960273273364,
+      "logloss": 0.7166593860114859,
+      "observed": 0.546634931692403,
+      "predicted": 0.42901512219294513
+     },
+     "route": {
+      "brier": 0.25442094308255125,
+      "logloss": 0.7050613457215853,
+      "observed": 0.546634931692403,
+      "predicted": 0.4401956682346543
+     },
+     "shuffled": {
+      "brier": 0.2531556356769158,
+      "logloss": 0.7009935759919941,
+      "observed": 0.546634931692403,
+      "predicted": 0.39741400684707545
+     }
+    },
+    "largest_probability_shift": 0.0020009404938881037,
+    "positive": 79,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 63,
+      "first": 47,
+      "hits": 47,
+      "shape_accuracy": 0.8964506172839506,
+      "sites": 53
+     },
+     "float": {
+      "calls": 63,
+      "first": 47,
+      "hits": 47,
+      "shape_accuracy": 0.8964506172839506,
+      "sites": 53
+     },
+     "free": {
+      "calls": 63,
+      "first": 47,
+      "hits": 47,
+      "shape_accuracy": 0.8964506172839506,
+      "sites": 53
+     },
+     "hand_rule": {
+      "calls": 63,
+      "first": 47,
+      "hits": 47,
+      "shape_accuracy": 0.8964506172839506,
+      "sites": 53
+     },
+     "no_fingers": {
+      "calls": 77,
+      "first": 33,
+      "hits": 47,
+      "shape_accuracy": 0.6391975308641975,
+      "sites": 53
+     },
+     "original": {
+      "calls": 91,
+      "first": 23,
+      "hits": 47,
+      "shape_accuracy": 0.49830246913580245,
+      "sites": 53
+     },
+     "pooled": {
+      "calls": 91,
+      "first": 23,
+      "hits": 47,
+      "shape_accuracy": 0.49830246913580245,
+      "sites": 53
+     },
+     "route": {
+      "calls": 77,
+      "first": 33,
+      "hits": 47,
+      "shape_accuracy": 0.6391975308641975,
+      "sites": 53
+     },
+     "shuffled": {
+      "calls": 88,
+      "first": 28,
+      "hits": 47,
+      "shape_accuracy": 0.5685185185185185,
+      "sites": 53
+     }
+    },
+    "requests": 32,
+    "routes": 163
+   },
+   "diruta": {
+    "classification": {
+     "byte": {
+      "brier": 0.014206365584424716,
+      "logloss": 0.05020284870512823,
+      "observed": 0.44670376712328763,
+      "predicted": 0.4605226294331658
+     },
+     "float": {
+      "brier": 0.01424917955482124,
+      "logloss": 0.050669343616483904,
+      "observed": 0.44670376712328763,
+      "predicted": 0.46058555762341696
+     },
+     "hand_rule": {
+      "brier": 0.015169867177022418,
+      "logloss": 0.07131799007705744,
+      "observed": 0.44670376712328763,
+      "predicted": 0.45396355029430824
+     },
+     "no_fingers": {
+      "brier": 0.255600941715261,
+      "logloss": 0.7041933035663761,
+      "observed": 0.44670376712328763,
+      "predicted": 0.45668096305037603
+     },
+     "pooled": {
+      "brier": 0.24747239972062296,
+      "logloss": 0.6880920082913717,
+      "observed": 0.44670376712328763,
+      "predicted": 0.429015122192945
+     },
+     "route": {
+      "brier": 0.24710235669524136,
+      "logloss": 0.6889659984439431,
+      "observed": 0.44670376712328763,
+      "predicted": 0.42792641284588173
+     },
+     "shuffled": {
+      "brier": 0.24241016443631114,
+      "logloss": 0.677481283549409,
+      "observed": 0.44670376712328763,
+      "predicted": 0.4071842083080527
+     }
+    },
+    "largest_probability_shift": 0.001477025060703907,
+    "positive": 46,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 43,
+      "first": 29,
+      "hits": 29,
+      "shape_accuracy": 0.8194444444444444,
+      "sites": 37
+     },
+     "float": {
+      "calls": 43,
+      "first": 29,
+      "hits": 29,
+      "shape_accuracy": 0.8194444444444444,
+      "sites": 37
+     },
+     "free": {
+      "calls": 44,
+      "first": 28,
+      "hits": 29,
+      "shape_accuracy": 0.7638888888888888,
+      "sites": 37
+     },
+     "hand_rule": {
+      "calls": 44,
+      "first": 28,
+      "hits": 29,
+      "shape_accuracy": 0.7638888888888888,
+      "sites": 37
+     },
+     "no_fingers": {
+      "calls": 55,
+      "first": 18,
+      "hits": 29,
+      "shape_accuracy": 0.5099206349206349,
+      "sites": 37
+     },
+     "original": {
+      "calls": 71,
+      "first": 11,
+      "hits": 29,
+      "shape_accuracy": 0.3472222222222222,
+      "sites": 37
+     },
+     "pooled": {
+      "calls": 71,
+      "first": 11,
+      "hits": 29,
+      "shape_accuracy": 0.3472222222222222,
+      "sites": 37
+     },
+     "route": {
+      "calls": 55,
+      "first": 18,
+      "hits": 29,
+      "shape_accuracy": 0.5099206349206349,
+      "sites": 37
+     },
+     "shuffled": {
+      "calls": 56,
+      "first": 21,
+      "hits": 29,
+      "shape_accuracy": 0.5257936507936507,
+      "sites": 37
+     }
+    },
+    "requests": 18,
+    "routes": 105
+   },
+   "santamaria": {
+    "classification": {
+     "byte": {
+      "brier": 0.009212903271654117,
+      "logloss": 0.05583476010081013,
+      "observed": 0.3464240102171136,
+      "predicted": 0.35556717986080044
+     },
+     "float": {
+      "brier": 0.009210994917679837,
+      "logloss": 0.05550311773648581,
+      "observed": 0.3464240102171136,
+      "predicted": 0.35558770241812193
+     },
+     "hand_rule": {
+      "brier": 0.009031086208142554,
+      "logloss": 0.04506164128882139,
+      "observed": 0.3464240102171136,
+      "predicted": 0.3499602090768971
+     },
+     "no_fingers": {
+      "brier": 0.23419734020811023,
+      "logloss": 0.6571578892835649,
+      "observed": 0.3464240102171136,
+      "predicted": 0.4571289844631453
+     },
+     "pooled": {
+      "brier": 0.23323570713961117,
+      "logloss": 0.6594249782855464,
+      "observed": 0.3464240102171136,
+      "predicted": 0.429015122192945
+     },
+     "route": {
+      "brier": 0.2299684995769276,
+      "logloss": 0.6522057701929811,
+      "observed": 0.3464240102171136,
+      "predicted": 0.4318841366491416
+     },
+     "shuffled": {
+      "brier": 0.22151319973815833,
+      "logloss": 0.6338542414765345,
+      "observed": 0.3464240102171136,
+      "predicted": 0.4048570229542945
+     }
+    },
+    "largest_probability_shift": 0.00043312652098081994,
+    "positive": 39,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 48,
+      "first": 27,
+      "hits": 27,
+      "shape_accuracy": 0.7073863636363636,
+      "sites": 38
+     },
+     "float": {
+      "calls": 48,
+      "first": 27,
+      "hits": 27,
+      "shape_accuracy": 0.7073863636363636,
+      "sites": 38
+     },
+     "free": {
+      "calls": 48,
+      "first": 27,
+      "hits": 27,
+      "shape_accuracy": 0.7073863636363636,
+      "sites": 38
+     },
+     "hand_rule": {
+      "calls": 48,
+      "first": 27,
+      "hits": 27,
+      "shape_accuracy": 0.7073863636363636,
+      "sites": 38
+     },
+     "no_fingers": {
+      "calls": 59,
+      "first": 18,
+      "hits": 27,
+      "shape_accuracy": 0.4943181818181818,
+      "sites": 38
+     },
+     "original": {
+      "calls": 74,
+      "first": 8,
+      "hits": 27,
+      "shape_accuracy": 0.20738636363636365,
+      "sites": 38
+     },
+     "pooled": {
+      "calls": 74,
+      "first": 8,
+      "hits": 27,
+      "shape_accuracy": 0.20738636363636365,
+      "sites": 38
+     },
+     "route": {
+      "calls": 60,
+      "first": 18,
+      "hits": 27,
+      "shape_accuracy": 0.4943181818181818,
+      "sites": 38
+     },
+     "shuffled": {
+      "calls": 67,
+      "first": 15,
+      "hits": 27,
+      "shape_accuracy": 0.375,
+      "sites": 38
+     }
+    },
+    "requests": 20,
+    "routes": 112
+   }
+  },
+  "seed": {
+   "new": {
+    "classification": {
+     "byte": {
+      "brier": 2.3161793701467184e-05,
+      "logloss": 0.0028886301010876314,
+      "observed": 0.36746361568587216,
+      "predicted": 0.3668362042432082
+     },
+     "float": {
+      "brier": 2.202157506359429e-05,
+      "logloss": 0.002865604369972528,
+      "observed": 0.36746361568587216,
+      "predicted": 0.3668915043293106
+     },
+     "hand_rule": {
+      "brier": 0.000178848999487526,
+      "logloss": 0.010013481112106048,
+      "observed": 0.36746361568587216,
+      "predicted": 0.3614486956376913
+     },
+     "no_fingers": {
+      "brier": 0.23414770484673644,
+      "logloss": 0.6602062666934707,
+      "observed": 0.36746361568587216,
+      "predicted": 0.4706162867257615
+     },
+     "pooled": {
+      "brier": 0.23622269478622815,
+      "logloss": 0.665439582029031,
+      "observed": 0.36746361568587216,
+      "predicted": 0.42901512219294513
+     },
+     "route": {
+      "brier": 0.2186213091980317,
+      "logloss": 0.6278472858075013,
+      "observed": 0.36746361568587216,
+      "predicted": 0.4392144856104975
+     },
+     "shuffled": {
+      "brier": 0.23873246517007896,
+      "logloss": 0.670842747912862,
+      "observed": 0.36746361568587216,
+      "predicted": 0.4011560269842942
+     }
+    },
+    "largest_probability_shift": 0.0014382555863203805,
+    "positive": 82,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 96,
+      "first": 59,
+      "hits": 59,
+      "shape_accuracy": 0.7439925044091711,
+      "sites": 80
+     },
+     "float": {
+      "calls": 96,
+      "first": 59,
+      "hits": 59,
+      "shape_accuracy": 0.7439925044091711,
+      "sites": 80
+     },
+     "free": {
+      "calls": 96,
+      "first": 59,
+      "hits": 59,
+      "shape_accuracy": 0.7439925044091711,
+      "sites": 80
+     },
+     "hand_rule": {
+      "calls": 96,
+      "first": 59,
+      "hits": 59,
+      "shape_accuracy": 0.7439925044091711,
+      "sites": 80
+     },
+     "no_fingers": {
+      "calls": 112,
+      "first": 46,
+      "hits": 59,
+      "shape_accuracy": 0.5809634038800705,
+      "sites": 80
+     },
+     "original": {
+      "calls": 136,
+      "first": 25,
+      "hits": 59,
+      "shape_accuracy": 0.3050595238095238,
+      "sites": 80
+     },
+     "pooled": {
+      "calls": 136,
+      "first": 25,
+      "hits": 59,
+      "shape_accuracy": 0.3050595238095238,
+      "sites": 80
+     },
+     "route": {
+      "calls": 113,
+      "first": 46,
+      "hits": 59,
+      "shape_accuracy": 0.5809634038800705,
+      "sites": 80
+     },
+     "shuffled": {
+      "calls": 144,
+      "first": 29,
+      "hits": 59,
+      "shape_accuracy": 0.3560405643738977,
+      "sites": 80
+     }
+    },
+    "requests": 48,
+    "routes": 222
+   },
+   "previous": {
+    "classification": {
+     "byte": {
+      "brier": 0.0064238995182534335,
+      "logloss": 0.033155603245178425,
+      "observed": 0.4639410939691445,
+      "predicted": 0.46966991947880643
+     },
+     "float": {
+      "brier": 0.006428252504757902,
+      "logloss": 0.03308623243039922,
+      "observed": 0.4639410939691445,
+      "predicted": 0.46971499411240225
+     },
+     "hand_rule": {
+      "brier": 0.00660389084994166,
+      "logloss": 0.037350171194357684,
+      "observed": 0.4639410939691445,
+      "predicted": 0.4620374306382351
+     },
+     "no_fingers": {
+      "brier": 0.2737126030334127,
+      "logloss": 0.7486777280153528,
+      "observed": 0.4639410939691445,
+      "predicted": 0.46636747564563413
+     },
+     "pooled": {
+      "brier": 0.24991957880036986,
+      "logloss": 0.6930196525254193,
+      "observed": 0.4639410939691445,
+      "predicted": 0.4290151221929451
+     },
+     "route": {
+      "brier": 0.2580002861593742,
+      "logloss": 0.7110959720423338,
+      "observed": 0.4639410939691445,
+      "predicted": 0.4344891486061707
+     },
+     "shuffled": {
+      "brier": 0.24923966763524813,
+      "logloss": 0.6927998751009606,
+      "observed": 0.4639410939691445,
+      "predicted": 0.40381274857177535
+     }
+    },
+    "largest_probability_shift": 0.0020009404938881037,
+    "positive": 126,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 110,
+      "first": 73,
+      "hits": 73,
+      "shape_accuracy": 0.7740432109526632,
+      "sites": 95
+     },
+     "float": {
+      "calls": 110,
+      "first": 73,
+      "hits": 73,
+      "shape_accuracy": 0.7740432109526632,
+      "sites": 95
+     },
+     "free": {
+      "calls": 111,
+      "first": 72,
+      "hits": 73,
+      "shape_accuracy": 0.7625489580791,
+      "sites": 95
+     },
+     "hand_rule": {
+      "calls": 111,
+      "first": 72,
+      "hits": 73,
+      "shape_accuracy": 0.7625489580791,
+      "sites": 95
+     },
+     "no_fingers": {
+      "calls": 144,
+      "first": 40,
+      "hits": 73,
+      "shape_accuracy": 0.44410352963053357,
+      "sites": 95
+     },
+     "original": {
+      "calls": 173,
+      "first": 33,
+      "hits": 73,
+      "shape_accuracy": 0.3763815766535337,
+      "sites": 95
+     },
+     "pooled": {
+      "calls": 173,
+      "first": 33,
+      "hits": 73,
+      "shape_accuracy": 0.3763815766535337,
+      "sites": 95
+     },
+     "route": {
+      "calls": 145,
+      "first": 40,
+      "hits": 73,
+      "shape_accuracy": 0.44410352963053357,
+      "sites": 95
+     },
+     "shuffled": {
+      "calls": 150,
+      "first": 46,
+      "hits": 73,
+      "shape_accuracy": 0.46367513917459874,
+      "sites": 95
+     }
+    },
+    "requests": 55,
+    "routes": 277
+   }
+  },
+  "shape": {
+   "0.10.5.8.7": {
+    "classification": {
+     "byte": {
+      "brier": 0.011018023080186842,
+      "logloss": 0.053944378470682376,
+      "observed": 0.36994219653179183,
+      "predicted": 0.38039370316542875
+     },
+     "float": {
+      "brier": 0.011031843226565918,
+      "logloss": 0.053894163104164367,
+      "observed": 0.36994219653179183,
+      "predicted": 0.3804338727696789
+     },
+     "hand_rule": {
+      "brier": 0.01124459859643594,
+      "logloss": 0.05431437763946316,
+      "observed": 0.36994219653179183,
+      "predicted": 0.3751401452271206
+     },
+     "no_fingers": {
+      "brier": 0.2156188830608979,
+      "logloss": 0.6137022090352877,
+      "observed": 0.36994219653179183,
+      "predicted": 0.40240174412894597
+     },
+     "pooled": {
+      "brier": 0.2365745783031931,
+      "logloss": 0.6661481353170924,
+      "observed": 0.36994219653179183,
+      "predicted": 0.4290151221929451
+     },
+     "route": {
+      "brier": 0.21446449226193864,
+      "logloss": 0.618651309411722,
+      "observed": 0.36994219653179183,
+      "predicted": 0.4249214900650533
+     },
+     "shuffled": {
+      "brier": 0.24090518884523196,
+      "logloss": 0.6745122061405523,
+      "observed": 0.36994219653179183,
+      "predicted": 0.37964542115758354
+     }
+    },
+    "largest_probability_shift": 0.001477025060703907,
+    "positive": 64,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 67,
+      "first": 42,
+      "hits": 42,
+      "shape_accuracy": 0.84,
+      "sites": 50
+     },
+     "float": {
+      "calls": 67,
+      "first": 42,
+      "hits": 42,
+      "shape_accuracy": 0.84,
+      "sites": 50
+     },
+     "free": {
+      "calls": 68,
+      "first": 41,
+      "hits": 42,
+      "shape_accuracy": 0.82,
+      "sites": 50
+     },
+     "hand_rule": {
+      "calls": 68,
+      "first": 41,
+      "hits": 42,
+      "shape_accuracy": 0.82,
+      "sites": 50
+     },
+     "no_fingers": {
+      "calls": 81,
+      "first": 29,
+      "hits": 42,
+      "shape_accuracy": 0.58,
+      "sites": 50
+     },
+     "original": {
+      "calls": 106,
+      "first": 12,
+      "hits": 42,
+      "shape_accuracy": 0.24,
+      "sites": 50
+     },
+     "pooled": {
+      "calls": 106,
+      "first": 12,
+      "hits": 42,
+      "shape_accuracy": 0.24,
+      "sites": 50
+     },
+     "route": {
+      "calls": 81,
+      "first": 29,
+      "hits": 42,
+      "shape_accuracy": 0.58,
+      "sites": 50
+     },
+     "shuffled": {
+      "calls": 114,
+      "first": 13,
+      "hits": 42,
+      "shape_accuracy": 0.26,
+      "sites": 50
+     }
+    },
+    "requests": 33,
+    "routes": 173
+   },
+   "0.3.8.7": {
+    "classification": {
+     "byte": {
+      "brier": 8.352186952325967e-05,
+      "logloss": 0.0029894023485240204,
+      "observed": 0.4342857142857143,
+      "predicted": 0.434016298872357
+     },
+     "float": {
+      "brier": 8.004906898800351e-05,
+      "logloss": 0.0029559938187748176,
+      "observed": 0.4342857142857143,
+      "predicted": 0.43405987812101765
+     },
+     "hand_rule": {
+      "brier": 0.0002096369122964902,
+      "logloss": 0.01127179946526876,
+      "observed": 0.4342857142857143,
+      "predicted": 0.4266152678314111
+     },
+     "no_fingers": {
+      "brier": 0.2864929927723123,
+      "logloss": 0.7789822901029041,
+      "observed": 0.4342857142857143,
+      "predicted": 0.5225344713658144
+     },
+     "pooled": {
+      "brier": 0.24570941179406958,
+      "logloss": 0.6845420526044855,
+      "observed": 0.4342857142857143,
+      "predicted": 0.429015122192945
+     },
+     "route": {
+      "brier": 0.26153543350692154,
+      "logloss": 0.7197193308475787,
+      "observed": 0.4342857142857143,
+      "predicted": 0.4397588119171478
+     },
+     "shuffled": {
+      "brier": 0.23224546642963506,
+      "logloss": 0.656681773254431,
+      "observed": 0.4342857142857143,
+      "predicted": 0.436988925248728
+     }
+    },
+    "largest_probability_shift": 0.0020009404938881037,
+    "positive": 76,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 73,
+      "first": 50,
+      "hits": 50,
+      "shape_accuracy": 0.7142857142857143,
+      "sites": 70
+     },
+     "float": {
+      "calls": 73,
+      "first": 50,
+      "hits": 50,
+      "shape_accuracy": 0.7142857142857143,
+      "sites": 70
+     },
+     "free": {
+      "calls": 73,
+      "first": 50,
+      "hits": 50,
+      "shape_accuracy": 0.7142857142857143,
+      "sites": 70
+     },
+     "hand_rule": {
+      "calls": 73,
+      "first": 50,
+      "hits": 50,
+      "shape_accuracy": 0.7142857142857143,
+      "sites": 70
+     },
+     "no_fingers": {
+      "calls": 97,
+      "first": 29,
+      "hits": 50,
+      "shape_accuracy": 0.4142857142857143,
+      "sites": 70
+     },
+     "original": {
+      "calls": 122,
+      "first": 21,
+      "hits": 50,
+      "shape_accuracy": 0.3,
+      "sites": 70
+     },
+     "pooled": {
+      "calls": 122,
+      "first": 21,
+      "hits": 50,
+      "shape_accuracy": 0.3,
+      "sites": 70
+     },
+     "route": {
+      "calls": 99,
+      "first": 29,
+      "hits": 50,
+      "shape_accuracy": 0.4142857142857143,
+      "sites": 70
+     },
+     "shuffled": {
+      "calls": 93,
+      "first": 38,
+      "hits": 50,
+      "shape_accuracy": 0.5428571428571428,
+      "sites": 70
+     }
+    },
+    "requests": 33,
+    "routes": 175
+   },
+   "0.7.5.3.8.7": {
+    "classification": {
+     "byte": {
+      "brier": 5.4637965528575913e-05,
+      "logloss": 0.0036947250479062786,
+      "observed": 0.4503311258278146,
+      "predicted": 0.44971512089678845
+     },
+     "float": {
+      "brier": 5.1511178149869384e-05,
+      "logloss": 0.0036523623001765617,
+      "observed": 0.4503311258278146,
+      "predicted": 0.4497639572763637
+     },
+     "hand_rule": {
+      "brier": 0.00021702974703070627,
+      "logloss": 0.011573948548439301,
+      "observed": 0.4503311258278146,
+      "predicted": 0.44226315216228
+     },
+     "no_fingers": {
+      "brier": 0.26796225689434394,
+      "logloss": 0.7385016768602887,
+      "observed": 0.4503311258278146,
+      "predicted": 0.47441781364160723
+     },
+     "pooled": {
+      "brier": 0.2479873749494293,
+      "logloss": 0.6891289633462374,
+      "observed": 0.4503311258278146,
+      "predicted": 0.429015122192945
+     },
+     "route": {
+      "brier": 0.24733449976043587,
+      "logloss": 0.6879540744018435,
+      "observed": 0.4503311258278146,
+      "predicted": 0.4426023547080695
+     },
+     "shuffled": {
+      "brier": 0.256159534210347,
+      "logloss": 0.7085991004649281,
+      "observed": 0.4503311258278146,
+      "predicted": 0.3897694162108671
+     }
+    },
+    "largest_probability_shift": 0.0018770175478300052,
+    "positive": 68,
+    "quantized_first_changes": 0,
+    "ranking": {
+     "byte": {
+      "calls": 66,
+      "first": 40,
+      "hits": 40,
+      "shape_accuracy": 0.7272727272727273,
+      "sites": 55
+     },
+     "float": {
+      "calls": 66,
+      "first": 40,
+      "hits": 40,
+      "shape_accuracy": 0.7272727272727273,
+      "sites": 55
+     },
+     "free": {
+      "calls": 66,
+      "first": 40,
+      "hits": 40,
+      "shape_accuracy": 0.7272727272727273,
+      "sites": 55
+     },
+     "hand_rule": {
+      "calls": 66,
+      "first": 40,
+      "hits": 40,
+      "shape_accuracy": 0.7272727272727273,
+      "sites": 55
+     },
+     "no_fingers": {
+      "calls": 78,
+      "first": 28,
+      "hits": 40,
+      "shape_accuracy": 0.509090909090909,
+      "sites": 55
+     },
+     "original": {
+      "calls": 81,
+      "first": 25,
+      "hits": 40,
+      "shape_accuracy": 0.45454545454545453,
+      "sites": 55
+     },
+     "pooled": {
+      "calls": 81,
+      "first": 25,
+      "hits": 40,
+      "shape_accuracy": 0.45454545454545453,
+      "sites": 55
+     },
+     "route": {
+      "calls": 78,
+      "first": 28,
+      "hits": 40,
+      "shape_accuracy": 0.509090909090909,
+      "sites": 55
+     },
+     "shuffled": {
+      "calls": 87,
+      "first": 24,
+      "hits": 40,
+      "shape_accuracy": 0.43636363636363634,
+      "sites": 55
+     }
+    },
+    "requests": 37,
+    "routes": 151
+   }
+  }
+ },
+ "coef": {
+  "intercept": -0.06577856220058995,
+  "raw": [
+   -1.653493204188752,
+   -0.15083613839196355,
+   0.261123186193294,
+   0.12354610555297049,
+   0.36928372997947473,
+   0.35852814095216434,
+   -0.25989946655469826,
+   -0.36965489203822804,
+   -0.09418235855290949,
+   -0.2544491445746942,
+   -1.7724112313294955,
+   -2.7453192952499887,
+   4.598759848293278,
+   -0.5531172409357906,
+   0.0,
+   0.34980500083097704,
+   -0.5073095798277051,
+   -0.45837183797046605,
+   -1.3023311006292557,
+   1.2171237401638642,
+   -0.674531342726622,
+   0.009771351118931312
+  ],
+  "slope": 1.6290352891387092
+ },
+ "cohort": {
+  "declines": 0,
+  "eligible": 423,
+  "eligible_without_route": 5,
+  "failures": {
+   "host transfer": 21,
+   "no fixed fingering": 559,
+   "wrong finger direction": 188
+  },
+  "filters": {
+   "alteration or unison": 132,
+   "no room for return": 38,
+   "step": 225
+  },
+  "incomplete": 33,
+  "inspected": 881,
+  "natural_inspected": 298,
+  "positive": 529,
+  "proposals": 1297,
+  "refusals": {
+   "committed line": 255,
+   "early chord": 1,
+   "occupied": 1,
+   "omitted": 7,
+   "terminal or divided": 142,
+   "two moving voices and one tie": 52
+  },
+  "requests": 384,
+  "sites": 418,
+  "with_success": 348,
+  "written": 960
+ },
+ "coverage": {
+  "calibration": {
+   "declines": 0,
+   "eligible": 65,
+   "eligible_without_route": 0,
+   "failures": {
+    "no fixed fingering": 112,
+    "wrong finger direction": 32
+   },
+   "filters": {
+    "step": 33
+   },
+   "incomplete": 8,
+   "inspected": 153,
+   "natural_inspected": 35,
+   "positive": 83,
+   "proposals": 227,
+   "refusals": {
+    "committed line": 47,
+    "omitted": 2,
+    "terminal or divided": 32,
+    "two moving voices and one tie": 7
+   },
+   "requests": 68,
+   "sites": 65,
+   "with_success": 62,
+   "written": 176
+  },
+  "test": {
+   "declines": 0,
+   "eligible": 175,
+   "eligible_without_route": 0,
+   "failures": {
+    "host transfer": 6,
+    "no fixed fingering": 214,
+    "wrong finger direction": 71
+   },
+   "filters": {
+    "alteration or unison": 102,
+    "step": 99
+   },
+   "incomplete": 14,
+   "inspected": 308,
+   "natural_inspected": 97,
+   "positive": 208,
+   "proposals": 499,
+   "refusals": {
+    "committed line": 81,
+    "early chord": 1,
+    "terminal or divided": 28,
+    "two moving voices and one tie": 23
+   },
+   "requests": 136,
+   "sites": 175,
+   "with_success": 132,
+   "written": 340
+  },
+  "train": {
+   "declines": 0,
+   "eligible": 183,
+   "eligible_without_route": 5,
+   "failures": {
+    "host transfer": 15,
+    "no fixed fingering": 233,
+    "wrong finger direction": 85
+   },
+   "filters": {
+    "alteration or unison": 30,
+    "no room for return": 38,
+    "step": 93
+   },
+   "incomplete": 11,
+   "inspected": 420,
+   "natural_inspected": 166,
+   "positive": 238,
+   "proposals": 571,
+   "refusals": {
+    "committed line": 127,
+    "occupied": 1,
+    "omitted": 5,
+    "terminal or divided": 82,
+    "two moving voices and one tie": 22
+   },
+   "requests": 180,
+   "sites": 178,
+   "with_success": 154,
+   "written": 444
+  }
+ },
+ "folds": {
+  "calibration": {
+   "classification": {
+    "byte": {
+     "bins": [
+      {
+       "bin": 0,
+       "n": 143,
+       "observed": 0.0,
+       "pred": 0.0007691368040592704
+      },
+      {
+       "bin": 4,
+       "n": 84,
+       "observed": 0.9899426841137666,
+       "pred": 0.989959491451959
+      }
+     ],
+     "brier": 0.0031623700046415275,
+     "logloss": 0.012837032123409977,
+     "observed": 0.367276520622693,
+     "predicted": 0.36776653727866726
+    },
+    "float": {
+     "bins": [
+      {
+       "bin": 0,
+       "n": 143,
+       "observed": 0.0,
+       "pred": 0.0007801006798395262
+      },
+      {
+       "bin": 4,
+       "n": 84,
+       "observed": 0.9899426841137666,
+       "pred": 0.990182219765689
+      }
+     ],
+     "brier": 0.003178833486493077,
+     "logloss": 0.01290208876354988,
+     "observed": 0.367276520622693,
+     "predicted": 0.3678560674262224
+    },
+    "hand_rule": {
+     "bins": [
+      {
+       "bin": 0,
+       "n": 143,
+       "observed": 0.0,
+       "pred": 0.0030890400459203477
+      },
+      {
+       "bin": 4,
+       "n": 84,
+       "observed": 0.9899426841137666,
+       "pred": 0.9783139066572482
+      }
+     ],
+     "brier": 0.0037499887583757473,
+     "logloss": 0.024293503705266874,
+     "observed": 0.367276520622693,
+     "predicted": 0.36490513463567115
+    },
+    "no_fingers": {
+     "bins": [
+      {
+       "bin": 0,
+       "n": 73,
+       "observed": 0.07546932090210406,
+       "pred": 0.14769720288560478
+      },
+      {
+       "bin": 1,
+       "n": 33,
+       "observed": 0.5240186659346694,
+       "pred": 0.29211760269123566
+      },
+      {
+       "bin": 2,
+       "n": 121,
+       "observed": 0.49805155875299756,
+       "pred": 0.5178479672305407
+      }
+     ],
+     "brier": 0.20138422927211053,
+     "logloss": 0.581637429386543,
+     "observed": 0.367276520622693,
+     "predicted": 0.3669804365523814
+    },
+    "pooled": {
+     "bins": [
+      {
+       "bin": 2,
+       "n": 227,
+       "observed": 0.36727652062269306,
+       "pred": 0.4290151221929451
+      }
+     ],
+     "brier": 0.23619613294583197,
+     "logloss": 0.6653860970590277,
+     "observed": 0.367276520622693,
+     "predicted": 0.429015122192945
+    },
+    "route": {
+     "bins": [
+      {
+       "bin": 1,
+       "n": 97,
+       "observed": 0.16713747645951035,
+       "pred": 0.27430433066077675
+      },
+      {
+       "bin": 2,
+       "n": 130,
+       "observed": 0.5158696868008947,
+       "pred": 0.5345955561271301
+      }
+     ],
+     "brier": 0.1972020530043076,
+     "logloss": 0.582834734220623,
+     "observed": 0.367276520622693,
+     "predicted": 0.4236866805673215
+    },
+    "shuffled": {
+     "bins": [
+      {
+       "bin": 1,
+       "n": 145,
+       "observed": 0.3789707750952986,
+       "pred": 0.3306187039927624
+      },
+      {
+       "bin": 2,
+       "n": 82,
+       "observed": 0.3472343205574912,
+       "pred": 0.4363928425982153
+      }
+     ],
+     "brier": 0.23843315834565676,
+     "logloss": 0.6705838400422612,
+     "observed": 0.367276520622693,
+     "predicted": 0.36959437759862346
+    }
+   },
+   "largest_probability_shift": 0.003167503735021393,
+   "positive": 83,
+   "quantized_first_changes": 0,
+   "ranking": {
+    "byte": {
+     "calls": 72,
+     "first": 62,
+     "hits": 62,
+     "shape_accuracy": 0.9605263157894737,
+     "sites": 65
+    },
+    "float": {
+     "calls": 72,
+     "first": 62,
+     "hits": 62,
+     "shape_accuracy": 0.9605263157894737,
+     "sites": 65
+    },
+    "free": {
+     "calls": 73,
+     "first": 61,
+     "hits": 62,
+     "shape_accuracy": 0.9473684210526316,
+     "sites": 65
+    },
+    "hand_rule": {
+     "calls": 73,
+     "first": 61,
+     "hits": 62,
+     "shape_accuracy": 0.9473684210526316,
+     "sites": 65
+    },
+    "no_fingers": {
+     "calls": 91,
+     "first": 44,
+     "hits": 62,
+     "shape_accuracy": 0.6754385964912281,
+     "sites": 65
+    },
+    "original": {
+     "calls": 138,
+     "first": 9,
+     "hits": 62,
+     "shape_accuracy": 0.13986354775828458,
+     "sites": 65
+    },
+    "pooled": {
+     "calls": 138,
+     "first": 9,
+     "hits": 62,
+     "shape_accuracy": 0.13986354775828458,
+     "sites": 65
+    },
+    "route": {
+     "calls": 89,
+     "first": 46,
+     "hits": 62,
+     "shape_accuracy": 0.7124756335282652,
+     "sites": 65
+    },
+    "shuffled": {
+     "calls": 133,
+     "first": 26,
+     "hits": 62,
+     "shape_accuracy": 0.40107212475633525,
+     "sites": 65
+    }
+   },
+   "requests": 47,
+   "routes": 227
+  },
+  "test": {
+   "classification": {
+    "byte": {
+     "bins": [
+      {
+       "bin": 0,
+       "n": 289,
+       "observed": 0.0,
+       "pred": 0.0021385626907606784
+      },
+      {
+       "bin": 4,
+       "n": 210,
+       "observed": 0.9908691939908413,
+       "pred": 0.9954959875665729
+      }
+     ],
+     "brier": 0.003718727638412892,
+     "logloss": 0.02020950195570423,
+     "observed": 0.41818634554844014,
+     "predicted": 0.4213750409781914
+    },
+    "float": {
+     "bins": [
+      {
+       "bin": 0,
+       "n": 289,
+       "observed": 0.0,
+       "pred": 0.0021464982353190934
+      },
+      {
+       "bin": 4,
+       "n": 210,
+       "observed": 0.9908691939908413,
+       "pred": 0.9955898380496705
+      }
+     ],
+     "brier": 0.0037211344912345973,
+     "logloss": 0.020167506407705253,
+     "observed": 0.41818634554844014,
+     "predicted": 0.4214192360556868
+    },
+    "hand_rule": {
+     "bins": [
+      {
+       "bin": 0,
+       "n": 289,
+       "observed": 0.0,
+       "pred": 0.0030890400459203464
+      },
+      {
+       "bin": 4,
+       "n": 210,
+       "observed": 0.9908691939908413,
+       "pred": 0.978313906657248
+      }
+     ],
+     "brier": 0.003890421751921044,
+     "logloss": 0.025720041884390407,
+     "observed": 0.41818634554844014,
+     "predicted": 0.41467285507360424
+    },
+    "no_fingers": {
+     "bins": [
+      {
+       "bin": 0,
+       "n": 70,
+       "observed": 0.0704260943523639,
+       "pred": 0.13556012238027215
+      },
+      {
+       "bin": 1,
+       "n": 123,
+       "observed": 0.4300255742113646,
+       "pred": 0.2835964708786615
+      },
+      {
+       "bin": 2,
+       "n": 163,
+       "observed": 0.5220114157316628,
+       "pred": 0.5091856704412295
+      },
+      {
+       "bin": 3,
+       "n": 129,
+       "observed": 0.49402451000982084,
+       "pred": 0.731637845217108
+      },
+      {
+       "bin": 4,
+       "n": 14,
+       "observed": 0.07142857142857141,
+       "pred": 0.8085734021700487
+      }
+     ],
+     "brier": 0.25669137757585136,
+     "logloss": 0.7103953919994934,
+     "observed": 0.41818634554844014,
+     "predicted": 0.4664513430454559
+    },
+    "pooled": {
+     "bins": [
+      {
+       "bin": 2,
+       "n": 499,
+       "observed": 0.41818634554844014,
+       "pred": 0.4290151221929448
+      }
+     ],
+     "brier": 0.2434237883488972,
+     "logloss": 0.6799397170892713,
+     "observed": 0.41818634554844014,
+     "predicted": 0.4290151221929446
+    },
+    "route": {
+     "bins": [
+      {
+       "bin": 1,
+       "n": 200,
+       "observed": 0.31692043674349973,
+       "pred": 0.2726419811186341
+      },
+      {
+       "bin": 2,
+       "n": 299,
+       "observed": 0.4856452805249253,
+       "pred": 0.5444235904977389
+      }
+     ],
+     "brier": 0.241111475176432,
+     "logloss": 0.675441571553715,
+     "observed": 0.41818634554844014,
+     "predicted": 0.4357608855634236
+    },
+    "shuffled": {
+     "bins": [
+      {
+       "bin": 1,
+       "n": 210,
+       "observed": 0.35114740779875453,
+       "pred": 0.3333716826032978
+      },
+      {
+       "bin": 2,
+       "n": 289,
+       "observed": 0.46752991777240804,
+       "pred": 0.4527470745491703
+      }
+     ],
+     "brier": 0.24310339649507134,
+     "logloss": 0.6799310266199705,
+     "observed": 0.41818634554844014,
+     "predicted": 0.40213458753905956
+    }
+   },
+   "largest_probability_shift": 0.0020009404938881037,
+   "positive": 208,
+   "quantized_first_changes": 0,
+   "ranking": {
+    "byte": {
+     "calls": 206,
+     "first": 132,
+     "hits": 132,
+     "shape_accuracy": 0.7605194805194805,
+     "sites": 175
+    },
+    "float": {
+     "calls": 206,
+     "first": 132,
+     "hits": 132,
+     "shape_accuracy": 0.7605194805194805,
+     "sites": 175
+    },
+    "free": {
+     "calls": 207,
+     "first": 131,
+     "hits": 132,
+     "shape_accuracy": 0.7538528138528139,
+     "sites": 175
+    },
+    "hand_rule": {
+     "calls": 207,
+     "first": 131,
+     "hits": 132,
+     "shape_accuracy": 0.7538528138528139,
+     "sites": 175
+    },
+    "no_fingers": {
+     "calls": 256,
+     "first": 86,
+     "hits": 132,
+     "shape_accuracy": 0.5011255411255411,
+     "sites": 175
+    },
+    "original": {
+     "calls": 309,
+     "first": 58,
+     "hits": 132,
+     "shape_accuracy": 0.3315151515151515,
+     "sites": 175
+    },
+    "pooled": {
+     "calls": 309,
+     "first": 58,
+     "hits": 132,
+     "shape_accuracy": 0.3315151515151515,
+     "sites": 175
+    },
+    "route": {
+     "calls": 258,
+     "first": 86,
+     "hits": 132,
+     "shape_accuracy": 0.5011255411255411,
+     "sites": 175
+    },
+    "shuffled": {
+     "calls": 294,
+     "first": 75,
+     "hits": 132,
+     "shape_accuracy": 0.41307359307359304,
+     "sites": 175
+    }
+   },
+   "requests": 103,
+   "routes": 499
+  },
+  "train": {
+   "classification": {
+    "byte": {
+     "bins": [
+      {
+       "bin": 0,
+       "n": 326,
+       "observed": 0.0,
+       "pred": 0.0016725461153941179
+      },
+      {
+       "bin": 4,
+       "n": 245,
+       "observed": 0.9821515496150983,
+       "pred": 0.9932868462612762
+      }
+     ],
+     "brier": 0.006886912336449013,
+     "logloss": 0.029261084146653266,
+     "observed": 0.42876648864545497,
+     "predicted": 0.43457007779550316
+    },
+    "float": {
+     "bins": [
+      {
+       "bin": 0,
+       "n": 326,
+       "observed": 0.0,
+       "pred": 0.0016779107691649675
+      },
+      {
+       "bin": 4,
+       "n": 245,
+       "observed": 0.9821515496150983,
+       "pred": 0.9934136882145309
+      }
+     ],
+     "brier": 0.0069156513639394256,
+     "logloss": 0.02940745973622636,
+     "observed": 0.42876648864545497,
+     "predicted": 0.4346284743822484
+    },
+    "hand_rule": {
+     "bins": [
+      {
+       "bin": 0,
+       "n": 326,
+       "observed": 0.0,
+       "pred": 0.003089040045920347
+      },
+      {
+       "bin": 4,
+       "n": 245,
+       "observed": 0.9821515496150983,
+       "pred": 0.9783139066572482
+      }
+     ],
+     "brier": 0.007664623269174616,
+     "logloss": 0.040995148872175556,
+     "observed": 0.42876648864545497,
+     "predicted": 0.4288316271858993
+    },
+    "no_fingers": {
+     "bins": [
+      {
+       "bin": 0,
+       "n": 140,
+       "observed": 0.17705404042113518,
+       "pred": 0.1330822283279523
+      },
+      {
+       "bin": 1,
+       "n": 129,
+       "observed": 0.42005036947801305,
+       "pred": 0.29450755267157813
+      },
+      {
+       "bin": 2,
+       "n": 235,
+       "observed": 0.4150385041550969,
+       "pred": 0.512517505108259
+      },
+      {
+       "bin": 3,
+       "n": 67,
+       "observed": 0.7715704311727521,
+       "pred": 0.7041204769572094
+      }
+     ],
+     "brier": 0.22193807272740254,
+     "logloss": 0.6342356111309948,
+     "observed": 0.42876648864545497,
+     "predicted": 0.4129437157870278
+    },
+    "pooled": {
+     "bins": [
+      {
+       "bin": 2,
+       "n": 571,
+       "observed": 0.4287664886454551,
+       "pred": 0.429015122192945
+      }
+     ],
+     "brier": 0.24492584867874295,
+     "logloss": 0.6829642684941162,
+     "observed": 0.42876648864545497,
+     "predicted": 0.4290151221929455
+    },
+    "route": {
+     "bins": [
+      {
+       "bin": 1,
+       "n": 241,
+       "observed": 0.2702516283988168,
+       "pred": 0.27414259411256475
+      },
+      {
+       "bin": 2,
+       "n": 330,
+       "observed": 0.5419775486666928,
+       "pred": 0.5415621115594427
+      }
+     ],
+     "brier": 0.2248977410083682,
+     "logloss": 0.641148636549348,
+     "observed": 0.42876648864545497,
+     "predicted": 0.43014525809664805
+    },
+    "shuffled": {
+     "bins": [
+      {
+       "bin": 1,
+       "n": 363,
+       "observed": 0.3892498478205875,
+       "pred": 0.33199090679717796
+      },
+      {
+       "bin": 2,
+       "n": 208,
+       "observed": 0.482234378386561,
+       "pred": 0.44910129822314077
+      }
+     ],
+     "brier": 0.24904536319303683,
+     "logloss": 0.6920026014179539,
+     "observed": 0.42876648864545497,
+     "predicted": 0.381760575436371
+    }
+   },
+   "largest_probability_shift": 0.0031778638697638195,
+   "positive": 238,
+   "quantized_first_changes": 1,
+   "ranking": {
+    "byte": {
+     "calls": 223,
+     "first": 154,
+     "hits": 154,
+     "shape_accuracy": 0.8720632443959017,
+     "sites": 178
+    },
+    "float": {
+     "calls": 223,
+     "first": 154,
+     "hits": 154,
+     "shape_accuracy": 0.8720632443959017,
+     "sites": 178
+    },
+    "free": {
+     "calls": 228,
+     "first": 149,
+     "hits": 154,
+     "shape_accuracy": 0.8525308160399439,
+     "sites": 178
+    },
+    "hand_rule": {
+     "calls": 228,
+     "first": 149,
+     "hits": 154,
+     "shape_accuracy": 0.8525308160399439,
+     "sites": 178
+    },
+    "no_fingers": {
+     "calls": 292,
+     "first": 91,
+     "hits": 154,
+     "shape_accuracy": 0.564421906693712,
+     "sites": 178
+    },
+    "original": {
+     "calls": 364,
+     "first": 60,
+     "hits": 154,
+     "shape_accuracy": 0.3495131845841785,
+     "sites": 178
+    },
+    "pooled": {
+     "calls": 364,
+     "first": 60,
+     "hits": 154,
+     "shape_accuracy": 0.3495131845841785,
+     "sites": 178
+    },
+    "route": {
+     "calls": 295,
+     "first": 90,
+     "hits": 154,
+     "shape_accuracy": 0.557525354969574,
+     "sites": 178
+    },
+    "shuffled": {
+     "calls": 328,
+     "first": 90,
+     "hits": 154,
+     "shape_accuracy": 0.49796952202631717,
+     "sites": 178
+    }
+   },
+   "requests": 125,
+   "routes": 571
+  }
+ },
+ "gates": {
+  "calls": true,
+  "first": true,
+  "lower_loss": true
+ },
+ "labels": "a9b2edc0f7bc2a2a2e43d41a1a76d030b90fa70c81bf19161cebea37a555bce1",
+ "passed": true,
+ "pins": {
+  "collect.py": "72f3a1c72a7735d8b3bd949d3cea3cebbaef8118307efdefe57115176cf93a9a",
+  "controls38.json": "240e6e23a08f118e8dd46718c122930b48aa1333c3b961ae9febe198329f9894",
+  "controls38.py": "0a9544086eb281ba5f7f9518b9399eceff71955aadf4f4201495261dd4c646b1",
+  "fit.py": "18afd7e5263274fdef05710f02baf4f09f90d0fd12e3593fd9042be47b9cbbe9",
+  "rank38.json": "0e366456ff98eda9062751280f10394c21feb0d8ce6dd7edc08534db2aaa9a78",
+  "rank38.py": "13c12fc83497367806e9332a25290e57ff526b684321d023e92c3e649f9cd5c6",
+  "split.json": "a61ec21277a9c462f11d2ae69881f3458245996d44e51bd04a80eb89f5995772"
+ }
+}

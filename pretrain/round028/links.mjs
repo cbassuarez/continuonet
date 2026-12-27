@@ -1,0 +1,44 @@
+// Verify the loopback snapshot, including every actual redirect and written bass.
+import {readFile} from 'node:fs/promises';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+import {resolve} from 'node:path';
+import assert from 'node:assert/strict';
+const dir=fileURLToPath(new URL('.',import.meta.url));
+const root=resolve(dir,'../..');
+const site=process.env.CONTINUONET_SITE||resolve(root,'../cbassuarez.github.io');
+const lab=resolve(site,'public/labs/continuonet');
+const {open}=await import(pathToFileURL(resolve(lab,'address.js')));
+const {parse}=await import(pathToFileURL(resolve(lab,'music.js')));
+const {body,unpack}=await import(pathToFileURL(resolve(lab,'take.js')));
+const origin='http://127.0.0.1:'+Number(process.argv[2]||8777);
+const get=async file=>JSON.parse(await readFile(file));
+const report=await get(resolve(dir,'takes.json'));
+const base=resolve(root,'local/round028/takes-player-'+report.checkpoint.slice(0,12));
+const links=await get(resolve(base,'links.json'));
+const source=await get(resolve(base,'source.json'));
+const live=await (await fetch(origin+'/labs/continuonet/checkpoint.json')).json();
+assert.equal(live.checkpoint,report.checkpoint);
+assert.equal(live.entry,'reader.chains');
+assert.equal(links.checkpoint,report.checkpoint);
+assert.equal(source.checkpoint,report.checkpoint);
+let total=0;
+for(const [name,entry] of Object.entries(report.cases)){
+  const response=await fetch(origin+'/listen/'+name,{redirect:'manual'});
+  assert.equal(response.status,302,name);
+  const link=new URL(response.headers.get('location'),origin);
+  assert.equal(link.origin,origin);
+  assert.equal(link.pathname,'/labs/continuonet/');
+  assert.equal(link.hash.slice(1),links.takes[name],name);
+  const params=new URLSearchParams(link.hash.slice(1));
+  const piece=open(params),reading=unpack(params.get('p'),piece),count=body(piece);
+  const {config:c,take}=source.takes[name];
+  const notes=text=>text?parse(text.split(/\s+/).map(w=>w==='|'||w.includes('*')?w:w+'*1').join(' '),c.key):[];
+  const ground=notes(c.text),end=notes(c.finish),original=[...Array(take.rounds).fill(ground).flat(),...end];
+  const schedule=[...Array(reading.rounds).fill(piece.notes.slice(0,count)).flat(),...piece.notes.slice(count)];
+  assert.deepEqual(schedule,original,name);
+  assert.equal(reading.notes.length,entry.contacts);
+  assert.equal(schedule.length,entry.events);
+  assert.equal(piece.seed,c.seed);
+  total+=schedule.length;
+}
+console.log(live.session.slice(0,12),Object.keys(report.cases).length,'scores',total,'played bass positions',links.writtenOut.length,'written out');

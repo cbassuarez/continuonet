@@ -1,0 +1,772 @@
+{
+ "plan": "75ebefba476b169da1f56ef9e23449af4caba9fdab5e117f448df73ed4acd613",
+ "controls": "6c67a4e076ca71844611d74ff44c34100738ae04ec8a3c539ea461179c693f00",
+ "baseline": "051ab49748de66a527aaf1162e97aa9a14fb66d9aa38f7c69987c2abb67bf35c",
+ "candidate": "4c25f98e68dcea8541d39d945cd259208ad9d27f935394ccc6cc0ce3a63f098a",
+ "reference_records": "0096c9685cc0ea2e90380374d817ee33b159b8ee91e60f9911b3eeddda6c7b1d",
+ "candidate_records": "316f64e33fd589c81be06e6ed13fc9cdb7c251f8385cd99f53f81d731c71b7ec",
+ "method": "dbc22f553e0de21f2fcc7498a35e69fd2af2987a3ed3efa910526d6c8d46a615",
+ "capture": "2ccf4936a0e92b155f53e2281cd319b54ef68ce11835b8b56f00f818e6829bbf",
+ "ordinary_changes": [],
+ "inconsistent_replays": [],
+ "matches": [
+  {
+   "index": 0,
+   "rise": {
+    "event": 6,
+    "keys": [
+     60,
+     67,
+     72
+    ],
+    "checks": {
+     "fresh": true,
+     "plain": true,
+     "allowed": true,
+     "initial": true,
+     "same_assignment": true,
+     "prior": true,
+     "shift": true,
+     "overlap": true,
+     "spacing": true,
+     "fitted": true,
+     "draw": true
+    },
+    "cell": 3,
+    "draw": 0.33292564366495636,
+    "prior": "compact",
+    "original_ms": 32.533,
+    "onset_ms": [
+     9.295,
+     39.504,
+     119.286
+    ],
+    "span_ms": 109.991,
+    "gap_ms": [
+     30.209,
+     79.782
+    ],
+    "share": 0.27465,
+    "max_error_ms": 0.217,
+    "max_shift_ms": 77.459,
+    "common_ms": 475.595
+   },
+   "even": {
+    "event": 6,
+    "keys": [
+     60,
+     67,
+     72
+    ],
+    "checks": {
+     "fresh": true,
+     "plain": true,
+     "allowed": true,
+     "initial": true,
+     "same_assignment": true,
+     "prior": true,
+     "shift": true,
+     "overlap": true,
+     "spacing": true,
+     "fitted": true,
+     "draw": true
+    },
+    "cell": null,
+    "draw": null,
+    "prior": "compact",
+    "original_ms": 32.533,
+    "onset_ms": [
+     9.295,
+     72.036,
+     134.778
+    ],
+    "span_ms": 125.483,
+    "gap_ms": [
+     62.741,
+     62.741
+    ],
+    "share": 0.5,
+    "max_error_ms": 0.111,
+    "max_shift_ms": 92.95,
+    "common_ms": 460.104
+   },
+   "same_site": true,
+   "delta_ms": [
+    0.0,
+    -32.532,
+    -15.492
+   ],
+   "max_delta_ms": 32.532
+  },
+  {
+   "index": 3,
+   "rise": {
+    "event": 0,
+    "keys": [
+     65,
+     74,
+     77
+    ],
+    "checks": {
+     "fresh": true,
+     "plain": true,
+     "allowed": true,
+     "initial": true,
+     "same_assignment": true,
+     "prior": true,
+     "shift": true,
+     "overlap": true,
+     "spacing": true,
+     "fitted": true,
+     "draw": true
+    },
+    "cell": 7,
+    "draw": 0.5923882462964599,
+    "prior": "compact",
+    "original_ms": 0.0,
+    "onset_ms": [
+     69.897,
+     129.927,
+     199.824
+    ],
+    "span_ms": 129.927,
+    "gap_ms": [
+     60.029,
+     69.897
+    ],
+    "share": 0.46203,
+    "max_error_ms": 0.429,
+    "max_shift_ms": 129.927,
+    "common_ms": 1694.801
+   },
+   "even": {
+    "event": 0,
+    "keys": [
+     65,
+     74,
+     77
+    ],
+    "checks": {
+     "fresh": true,
+     "plain": true,
+     "allowed": true,
+     "initial": true,
+     "same_assignment": true,
+     "prior": true,
+     "shift": true,
+     "overlap": true,
+     "spacing": true,
+     "fitted": true,
+     "draw": true
+    },
+    "cell": null,
+    "draw": null,
+    "prior": "compact",
+    "original_ms": 0.0,
+    "onset_ms": [
+     69.897,
+     132.393,
+     194.89
+    ],
+    "span_ms": 124.993,
+    "gap_ms": [
+     62.496,
+     62.496
+    ],
+    "share": 0.5,
+    "max_error_ms": 0.134,
+    "max_shift_ms": 124.993,
+    "common_ms": 1699.735
+   },
+   "same_site": true,
+   "delta_ms": [
+    0.0,
+    -2.466,
+    4.934
+   ],
+   "max_delta_ms": 4.934
+  },
+  {
+   "index": 14,
+   "rise": {
+    "event": 5,
+    "keys": [
+     62,
+     65,
+     70
+    ],
+    "checks": {
+     "fresh": true,
+     "plain": true,
+     "allowed": true,
+     "initial": true,
+     "same_assignment": true,
+     "prior": true,
+     "shift": true,
+     "overlap": true,
+     "spacing": true,
+     "fitted": true,
+     "draw": true
+    },
+    "cell": 8,
+    "draw": 0.7139072036174681,
+    "prior": "up",
+    "original_ms": 149.218,
+    "onset_ms": [
+     40.857,
+     122.572,
+     172.311
+    ],
+    "span_ms": 131.454,
+    "gap_ms": [
+     81.715,
+     49.739
+    ],
+    "share": 0.62162,
+    "max_error_ms": 0.3,
+    "max_shift_ms": 55.957,
+    "common_ms": 834.91
+   },
+   "even": {
+    "event": 5,
+    "keys": [
+     62,
+     65,
+     70
+    ],
+    "checks": {
+     "fresh": true,
+     "plain": true,
+     "allowed": true,
+     "initial": true,
+     "same_assignment": true,
+     "prior": true,
+     "shift": true,
+     "overlap": true,
+     "spacing": true,
+     "fitted": true,
+     "draw": true
+    },
+    "cell": null,
+    "draw": null,
+    "prior": "up",
+    "original_ms": 149.218,
+    "onset_ms": [
+     40.857,
+     103.92,
+     166.094
+    ],
+    "span_ms": 125.236,
+    "gap_ms": [
+     63.062,
+     62.174
+    ],
+    "share": 0.50355,
+    "max_error_ms": 0.456,
+    "max_shift_ms": 37.304,
+    "common_ms": 841.127
+   },
+   "same_site": true,
+   "delta_ms": [
+    0.0,
+    18.652,
+    6.217
+   ],
+   "max_delta_ms": 18.652
+  },
+  {
+   "index": 24,
+   "rise": {
+    "event": 0,
+    "keys": [
+     51,
+     55,
+     60
+    ],
+    "checks": {
+     "fresh": true,
+     "plain": true,
+     "allowed": true,
+     "initial": true,
+     "same_assignment": true,
+     "prior": true,
+     "shift": true,
+     "overlap": true,
+     "spacing": true,
+     "fitted": true,
+     "draw": true
+    },
+    "cell": 8,
+    "draw": 0.685748143623569,
+    "prior": "compact",
+    "original_ms": 26.278,
+    "onset_ms": [
+     52.556,
+     134.895,
+     183.948
+    ],
+    "span_ms": 131.391,
+    "gap_ms": [
+     82.338,
+     49.053
+    ],
+    "share": 0.62667,
+    "max_error_ms": 0.736,
+    "max_shift_ms": 116.5,
+    "common_ms": 1296.392
+   },
+   "even": {
+    "event": 0,
+    "keys": [
+     51,
+     55,
+     60
+    ],
+    "checks": {
+     "fresh": true,
+     "plain": true,
+     "allowed": true,
+     "initial": true,
+     "same_assignment": true,
+     "prior": true,
+     "shift": true,
+     "overlap": true,
+     "spacing": true,
+     "fitted": true,
+     "draw": true
+    },
+    "cell": null,
+    "draw": null,
+    "prior": "compact",
+    "original_ms": 26.278,
+    "onset_ms": [
+     52.556,
+     115.624,
+     177.816
+    ],
+    "span_ms": 125.26,
+    "gap_ms": [
+     63.068,
+     62.192
+    ],
+    "share": 0.5035,
+    "max_error_ms": 0.439,
+    "max_shift_ms": 110.369,
+    "common_ms": 1302.524
+   },
+   "same_site": true,
+   "delta_ms": [
+    0.0,
+    19.271,
+    6.132
+   ],
+   "max_delta_ms": 19.271
+  }
+ ],
+ "strict_right_exceptions": [
+  {
+   "index": 30,
+   "mark": [
+    "terminal",
+    15,
+    16,
+    "tenorizans",
+    0,
+    57,
+    55
+   ],
+   "tick": 30720,
+   "rank": true,
+   "release": true,
+   "hit": false,
+   "actual": [
+    [
+     16,
+     55,
+     30720,
+     34502,
+     "L",
+     "cadential_octave"
+    ]
+   ]
+  }
+ ],
+ "ordinary": {
+  "played": 0,
+  "physical": 38,
+  "judge": 38,
+  "right": 2495,
+  "complete": 38,
+  "held": 38,
+  "support80": 33,
+  "opportunities": 38,
+  "marks": 36,
+  "binds": 125,
+  "outgoing": 14,
+  "unkept": 0,
+  "losses": 1,
+  "transfers": 32
+ },
+ "violations": [],
+ "rise": {
+  "main": {
+   "requests": 38,
+   "played": 4,
+   "statuses": {
+    "explicit": 4,
+    "declined": 34
+   },
+   "passed": 38,
+   "identical_idle": 34,
+   "rejected_slots": {
+    "grip or carry count": 84,
+    "reserved cadence, finish or memory": 154,
+    "outgoing tie": 10,
+    "committed line": 180,
+    "first key is not lowest": 2,
+    "prepared contact": 12,
+    "near-identical timing": 1
+   },
+   "complete": 38,
+   "support80": 33,
+   "cell_counts": {
+    "3": 1,
+    "7": 1,
+    "8": 2
+   },
+   "spans_ms": [
+    109.991,
+    129.927,
+    131.391,
+    131.454
+   ],
+   "gaps_ms": [
+    [
+     30.209,
+     79.782
+    ],
+    [
+     60.029,
+     69.897
+    ],
+    [
+     81.715,
+     49.739
+    ],
+    [
+     82.338,
+     49.053
+    ]
+   ],
+   "max_error_ms": 0.736
+  },
+  "repeat": {
+   "requests": 4,
+   "played": 1,
+   "statuses": {
+    "explicit": 1,
+    "declined": 3
+   },
+   "passed": 4,
+   "identical_idle": 3,
+   "rejected_slots": {
+    "grip or carry count": 10,
+    "outgoing tie": 2,
+    "committed line": 19,
+    "first key is not lowest": 1,
+    "reserved cadence, finish or memory": 14
+   },
+   "complete": 4,
+   "support80": 2,
+   "cell_counts": {
+    "3": 1
+   },
+   "spans_ms": [
+    109.991
+   ],
+   "gaps_ms": [
+    [
+     30.209,
+     79.782
+    ]
+   ],
+   "max_error_ms": 0.217
+  },
+  "approach": {
+   "requests": 2,
+   "played": 0,
+   "statuses": {
+    "declined": 2
+   },
+   "passed": 2,
+   "identical_idle": 2,
+   "rejected_slots": {
+    "reserved cadence, finish or memory": 2
+   },
+   "complete": 4,
+   "support80": 4,
+   "cell_counts": {},
+   "spans_ms": [],
+   "gaps_ms": [],
+   "max_error_ms": null
+  },
+  "arrival": {
+   "requests": 2,
+   "played": 0,
+   "statuses": {
+    "declined": 2
+   },
+   "passed": 2,
+   "identical_idle": 2,
+   "rejected_slots": {
+    "reserved cadence, finish or memory": 2
+   },
+   "complete": 4,
+   "support80": 2,
+   "cell_counts": {},
+   "spans_ms": [],
+   "gaps_ms": [],
+   "max_error_ms": null
+  },
+  "held": {
+   "requests": 4,
+   "played": 0,
+   "statuses": {
+    "declined": 4
+   },
+   "passed": 4,
+   "identical_idle": 4,
+   "rejected_slots": {
+    "grip or carry count": 2,
+    "committed line": 2
+   },
+   "complete": 0,
+   "support80": 0,
+   "cell_counts": {},
+   "spans_ms": [],
+   "gaps_ms": [],
+   "max_error_ms": null
+  },
+  "ornament": {
+   "requests": 4,
+   "played": 0,
+   "statuses": {
+    "declined": 4
+   },
+   "passed": 4,
+   "identical_idle": 4,
+   "rejected_slots": {
+    "grip or carry count": 2,
+    "committed line": 2
+   },
+   "complete": 0,
+   "support80": 0,
+   "cell_counts": {},
+   "spans_ms": [],
+   "gaps_ms": [],
+   "max_error_ms": null
+  },
+  "organ": {
+   "requests": 6,
+   "played": 0,
+   "statuses": {
+    "declined": 6
+   },
+   "passed": 6,
+   "identical_idle": 6,
+   "rejected_slots": {
+    "grip or carry count": 18,
+    "committed line": 27,
+    "reserved cadence, finish or memory": 26,
+    "prepared contact": 5,
+    "outgoing tie": 1
+   },
+   "complete": 6,
+   "support80": 5,
+   "cell_counts": {},
+   "spans_ms": [],
+   "gaps_ms": [],
+   "max_error_ms": null
+  }
+ },
+ "even": {
+  "main": {
+   "requests": 38,
+   "played": 4,
+   "statuses": {
+    "explicit": 4,
+    "declined": 34
+   },
+   "passed": 38,
+   "identical_idle": 34,
+   "rejected_slots": {
+    "grip or carry count": 84,
+    "reserved cadence, finish or memory": 154,
+    "outgoing tie": 10,
+    "committed line": 180,
+    "first key is not lowest": 2,
+    "prepared contact": 12,
+    "near-identical timing": 1
+   },
+   "complete": 38,
+   "support80": 33,
+   "cell_counts": {
+    "None": 4
+   },
+   "spans_ms": [
+    124.993,
+    125.236,
+    125.26,
+    125.483
+   ],
+   "gaps_ms": [
+    [
+     62.496,
+     62.496
+    ],
+    [
+     62.741,
+     62.741
+    ],
+    [
+     63.062,
+     62.174
+    ],
+    [
+     63.068,
+     62.192
+    ]
+   ],
+   "max_error_ms": 0.456
+  },
+  "repeat": {
+   "requests": 4,
+   "played": 1,
+   "statuses": {
+    "explicit": 1,
+    "declined": 3
+   },
+   "passed": 4,
+   "identical_idle": 3,
+   "rejected_slots": {
+    "grip or carry count": 10,
+    "outgoing tie": 2,
+    "committed line": 19,
+    "first key is not lowest": 1,
+    "reserved cadence, finish or memory": 14
+   },
+   "complete": 4,
+   "support80": 2,
+   "cell_counts": {
+    "None": 1
+   },
+   "spans_ms": [
+    125.483
+   ],
+   "gaps_ms": [
+    [
+     62.741,
+     62.741
+    ]
+   ],
+   "max_error_ms": 0.111
+  },
+  "approach": {
+   "requests": 2,
+   "played": 0,
+   "statuses": {
+    "declined": 2
+   },
+   "passed": 2,
+   "identical_idle": 2,
+   "rejected_slots": {
+    "reserved cadence, finish or memory": 2
+   },
+   "complete": 4,
+   "support80": 4,
+   "cell_counts": {},
+   "spans_ms": [],
+   "gaps_ms": [],
+   "max_error_ms": null
+  },
+  "arrival": {
+   "requests": 2,
+   "played": 0,
+   "statuses": {
+    "declined": 2
+   },
+   "passed": 2,
+   "identical_idle": 2,
+   "rejected_slots": {
+    "reserved cadence, finish or memory": 2
+   },
+   "complete": 4,
+   "support80": 2,
+   "cell_counts": {},
+   "spans_ms": [],
+   "gaps_ms": [],
+   "max_error_ms": null
+  },
+  "held": {
+   "requests": 4,
+   "played": 0,
+   "statuses": {
+    "declined": 4
+   },
+   "passed": 4,
+   "identical_idle": 4,
+   "rejected_slots": {
+    "grip or carry count": 2,
+    "committed line": 2
+   },
+   "complete": 0,
+   "support80": 0,
+   "cell_counts": {},
+   "spans_ms": [],
+   "gaps_ms": [],
+   "max_error_ms": null
+  },
+  "ornament": {
+   "requests": 4,
+   "played": 0,
+   "statuses": {
+    "declined": 4
+   },
+   "passed": 4,
+   "identical_idle": 4,
+   "rejected_slots": {
+    "grip or carry count": 2,
+    "committed line": 2
+   },
+   "complete": 0,
+   "support80": 0,
+   "cell_counts": {},
+   "spans_ms": [],
+   "gaps_ms": [],
+   "max_error_ms": null
+  },
+  "organ": {
+   "requests": 6,
+   "played": 0,
+   "statuses": {
+    "declined": 6
+   },
+   "passed": 6,
+   "identical_idle": 6,
+   "rejected_slots": {
+    "grip or carry count": 18,
+    "committed line": 27,
+    "reserved cadence, finish or memory": 26,
+    "prepared contact": 5,
+    "outgoing tie": 1
+   },
+   "complete": 6,
+   "support80": 5,
+   "cell_counts": {},
+   "spans_ms": [],
+   "gaps_ms": [],
+   "max_error_ms": null
+  }
+ },
+ "calls": 108
+}

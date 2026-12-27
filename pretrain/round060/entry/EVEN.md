@@ -1,0 +1,3 @@
+## Post hoc duration sensitivity
+
+Two related full-profile versus no-profile draws at reg26 and reg27 event 4 differ before the end of the grip. The R049 rise moved the upper activity measurement. Check whether the **existing fixed even comparator** on all 45 compact hosts has the same problem. This question followed those observations. No width search, no changed seeds or scores, and no pooling with R049 results. Keep the R049 draw as the original result. Independently confirm on each of the 12 activity-changing R049 offers where that observation moves and whether the score has any matching recurrence later in this standalone job.

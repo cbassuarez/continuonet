@@ -1,0 +1,378 @@
+{
+ "plan": "202fbb85ba6d3a04b986a6de6d745e54ca57285d483f18ba263326a6b4744d39",
+ "method": "583e2e695140826d35f5b9b3628249ac077b03410fb8a0123bd47d7a8f57b911",
+ "parser": {
+  "figures.py": "1b5f8299c2612d3d0e10fb0cb27cd3ab3ff8f4ed7a8e58985bf9ad76c18a7a0e",
+  "train.py": "26d2c8c3a9dae9d0a085cb8649e0bcf1bef57937d21692659b9d601fcf9a1024",
+  "figcheck.py": "a59d10669bb50291f9b1e2f45bdcfafae609e266d1de6efe091177a866a245bb"
+ },
+ "sources": {
+  "028/frozen": {
+   "sha256": "30d2116f8686127803b78bfc7177e98c546b568567d79b1a411830e3af516d8a",
+   "requests": 112,
+   "distinct": 4
+  },
+  "028/stream/frozen": {
+   "sha256": "50a1d5753fc6a758a937ed8f7b81be9e5534d24473ef6b92f23d2aad19daf77e",
+   "requests": 24,
+   "distinct": 1
+  },
+  "028/withdrawal/frozen": {
+   "sha256": "587392469bceacf0d855c8fc0dfe3e4081d718b130da492d90e8bae811d8e5c0",
+   "requests": 96,
+   "distinct": 4
+  },
+  "035/transfer/panel": {
+   "sha256": "9b33154f27121ba284a8898546abf90b8acab0512e07e37d6d650c178c659651",
+   "requests": 96,
+   "distinct": 6
+  },
+  "038/transfer/panel": {
+   "sha256": "022a568308cfe8266fb4b0ac409961d2f38d2479cba5beb4bbfa671d19e644e6",
+   "requests": 96,
+   "distinct": 12
+  },
+  "039/transfer/panel": {
+   "sha256": "cdc43a090b7b6083b75650886e3cf10c2c1a7bc84fe088fe531b54c806fb6a38",
+   "requests": 96,
+   "distinct": 12
+  }
+ },
+ "earlier_shapes": 37,
+ "roles": {
+  "return": 192,
+  "pre-ending": 64,
+  "terminal": 64
+ },
+ "seeds": [
+  40117,
+  40153
+ ],
+ "designs": {
+  "Cm-4/4": {
+   "depth": 0,
+   "positions": 17,
+   "root": 7,
+   "arrivals": [
+    7,
+    15
+   ],
+   "intervals": [
+    5,
+    10,
+    11,
+    8,
+    7,
+    3,
+    11
+   ],
+   "offset": 3.0,
+   "duration": 1.0
+  },
+  "Dm-4/4": {
+   "depth": 1,
+   "positions": 24,
+   "root": 9,
+   "arrivals": [
+    7,
+    15,
+    23
+   ],
+   "intervals": [
+    2,
+    3,
+    9,
+    8,
+    2,
+    8,
+    11
+   ],
+   "offset": 2.0,
+   "duration": 2.0
+  },
+  "Am-4/4": {
+   "depth": 2,
+   "positions": 25,
+   "root": 4,
+   "arrivals": [
+    7,
+    15,
+    23
+   ],
+   "intervals": [
+    3,
+    11,
+    3,
+    10,
+    9,
+    8,
+    11
+   ],
+   "offset": 1.0,
+   "duration": 3.0
+  },
+  "Gm-4/4": {
+   "depth": 3,
+   "positions": 16,
+   "root": 2,
+   "arrivals": [
+    7,
+    15
+   ],
+   "intervals": [
+    2,
+    3,
+    5,
+    2,
+    3,
+    5,
+    11
+   ],
+   "offset": 0.0,
+   "duration": 4.0
+  },
+  "Cm-3/4": {
+   "depth": 1,
+   "positions": 16,
+   "root": 7,
+   "arrivals": [
+    7,
+    15
+   ],
+   "intervals": [
+    8,
+    9,
+    9,
+    3,
+    10,
+    5,
+    11
+   ],
+   "offset": 1.5,
+   "duration": 1.5
+  },
+  "Dm-3/4": {
+   "depth": 2,
+   "positions": 22,
+   "root": 9,
+   "arrivals": [
+    6,
+    13,
+    20
+   ],
+   "intervals": [
+    3,
+    2,
+    5,
+    2,
+    8,
+    11
+   ],
+   "offset": 2.0,
+   "duration": 1.0
+  },
+  "Am-3/4": {
+   "depth": 3,
+   "positions": 17,
+   "root": 4,
+   "arrivals": [
+    7,
+    15
+   ],
+   "intervals": [
+    5,
+    9,
+    8,
+    5,
+    9,
+    8,
+    11
+   ],
+   "offset": 0.0,
+   "duration": 3.0
+  },
+  "Gm-3/4": {
+   "depth": 0,
+   "positions": 27,
+   "root": 2,
+   "arrivals": [
+    8,
+    17,
+    26
+   ],
+   "intervals": [
+    3,
+    4,
+    1,
+    2,
+    7,
+    9,
+    6,
+    11
+   ],
+   "offset": 1.0,
+   "duration": 2.0
+  },
+  "Cm-6/8": {
+   "depth": 2,
+   "positions": 21,
+   "root": 7,
+   "arrivals": [
+    6,
+    13,
+    20
+   ],
+   "intervals": [
+    5,
+    5,
+    5,
+    9,
+    8,
+    11
+   ],
+   "offset": 1.5,
+   "duration": 1.5
+  },
+  "Dm-6/8": {
+   "depth": 3,
+   "positions": 17,
+   "root": 9,
+   "arrivals": [
+    7,
+    15
+   ],
+   "intervals": [
+    7,
+    10,
+    5,
+    2,
+    3,
+    5,
+    11
+   ],
+   "offset": 2.5,
+   "duration": 0.5
+  },
+  "Am-6/8": {
+   "depth": 0,
+   "positions": 16,
+   "root": 4,
+   "arrivals": [
+    7,
+    15
+   ],
+   "intervals": [
+    7,
+    8,
+    11,
+    6,
+    9,
+    3,
+    11
+   ],
+   "offset": 0.0,
+   "duration": 3.0
+  },
+  "Gm-6/8": {
+   "depth": 1,
+   "positions": 25,
+   "root": 2,
+   "arrivals": [
+    7,
+    15,
+    23
+   ],
+   "intervals": [
+    7,
+    8,
+    2,
+    5,
+    5,
+    5,
+    11
+   ],
+   "offset": 2.0,
+   "duration": 1.0
+  },
+  "Cm-2/4": {
+   "depth": 3,
+   "positions": 22,
+   "root": 7,
+   "arrivals": [
+    6,
+    13,
+    20
+   ],
+   "intervals": [
+    2,
+    1,
+    7,
+    2,
+    8,
+    11
+   ],
+   "offset": 0.0,
+   "duration": 2.0
+  },
+  "Dm-2/4": {
+   "depth": 0,
+   "positions": 14,
+   "root": 9,
+   "arrivals": [
+    6,
+    13
+   ],
+   "intervals": [
+    3,
+    11,
+    3,
+    5,
+    10,
+    11
+   ],
+   "offset": 1.0,
+   "duration": 1.0
+  },
+  "Am-2/4": {
+   "depth": 1,
+   "positions": 24,
+   "root": 4,
+   "arrivals": [
+    7,
+    15,
+    23
+   ],
+   "intervals": [
+    5,
+    2,
+    3,
+    4,
+    1,
+    5,
+    11
+   ],
+   "offset": 0.5,
+   "duration": 1.5
+  },
+  "Gm-2/4": {
+   "depth": 2,
+   "positions": 15,
+   "root": 2,
+   "arrivals": [
+    6,
+    13
+   ],
+   "intervals": [
+    8,
+    9,
+    7,
+    3,
+    5,
+    11
+   ],
+   "offset": 1.5,
+   "duration": 0.5
+  }
+ },
+ "panel": "d1d99753ce5e131353ea96f828b742ea571babd0533f10b7a8990ad28310d90e"
+}

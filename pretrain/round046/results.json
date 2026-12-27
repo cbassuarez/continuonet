@@ -1,0 +1,1671 @@
+{
+ "archive": "c72976bf240740682c77b42135452cd0d49a6e0e303481c51f882e0519324769",
+ "inputs": "d72890a4fe853c3bd5a224bbefc16a5abd241d391992b70ec570d1902c77c3ba",
+ "ledgers": {
+  "player-6dd3c984d187": "cd478b50b478d55023c547264287247216a976e9b898aa5787943c9adfcdcbb0",
+  "player-6c38808a3485": "87f3aa1c2917f98b68334e613a71bc57418c1ba511307e95e893acf51a31d007"
+ },
+ "panels": {
+  "40": {
+   "before": {
+    "n": 128,
+    "joins": 320,
+    "miss": 12,
+    "complete": 122,
+    "bound": 859,
+    "wrong": 2,
+    "marks": 114,
+    "silent": 1,
+    "turns": 9,
+    "upper": 12366,
+    "retry": 0
+   },
+   "after": {
+    "n": 128,
+    "joins": 320,
+    "miss": 0,
+    "complete": 128,
+    "bound": 849,
+    "wrong": 0,
+    "marks": 114,
+    "silent": 1,
+    "turns": 10,
+    "upper": 12343,
+    "retry": 8
+   },
+   "differences": {
+    "midi": 8,
+    "hands": 8,
+    "score": 5,
+    "errors": 6,
+    "binds": 6,
+    "upper": 8,
+    "mode": 6,
+    "revised": 8,
+    "n": 8,
+    "omit": 1,
+    "turn": 1,
+    "lower": 1,
+    "clock": 1,
+    "bad": 2
+   }
+  },
+  "42": {
+   "before": {
+    "n": 288,
+    "joins": 192,
+    "miss": 0,
+    "complete": 288,
+    "bound": 2234,
+    "wrong": 2,
+    "marks": 735,
+    "silent": 0,
+    "turns": 14,
+    "upper": 32466,
+    "retry": 0
+   },
+   "after": {
+    "n": 288,
+    "joins": 192,
+    "miss": 0,
+    "complete": 288,
+    "bound": 2232,
+    "wrong": 0,
+    "marks": 735,
+    "silent": 0,
+    "turns": 14,
+    "upper": 32473,
+    "retry": 2
+   },
+   "differences": {
+    "midi": 2,
+    "hands": 2,
+    "bad": 2,
+    "upper": 2,
+    "revised": 2,
+    "n": 2,
+    "lower": 1,
+    "clock": 1,
+    "binds": 1
+   }
+  },
+  "43": {
+   "before": {
+    "n": 96,
+    "joins": 240,
+    "miss": 0,
+    "complete": 96,
+    "bound": 560,
+    "wrong": 1,
+    "marks": 116,
+    "silent": 0,
+    "turns": 9,
+    "upper": 10826,
+    "retry": 0
+   },
+   "after": {
+    "n": 96,
+    "joins": 240,
+    "miss": 0,
+    "complete": 96,
+    "bound": 561,
+    "wrong": 0,
+    "marks": 116,
+    "silent": 0,
+    "turns": 9,
+    "upper": 10815,
+    "retry": 0
+   },
+   "differences": {
+    "midi": 1,
+    "hands": 1,
+    "lower": 1,
+    "clock": 1,
+    "score": 1,
+    "binds": 1,
+    "bad": 1,
+    "upper": 1,
+    "mode": 1,
+    "omit": 1,
+    "n": 1
+   }
+  },
+  "44": {
+   "before": {
+    "n": 32,
+    "joins": 80,
+    "miss": 0,
+    "complete": 32,
+    "bound": 243,
+    "wrong": 0,
+    "marks": 34,
+    "silent": 0,
+    "turns": 6,
+    "upper": 3396,
+    "retry": 0
+   },
+   "after": {
+    "n": 32,
+    "joins": 80,
+    "miss": 0,
+    "complete": 32,
+    "bound": 243,
+    "wrong": 0,
+    "marks": 34,
+    "silent": 0,
+    "turns": 6,
+    "upper": 3396,
+    "retry": 0
+   },
+   "differences": {}
+  },
+  "45": {
+   "before": {
+    "n": 96,
+    "joins": 240,
+    "miss": 7,
+    "complete": 93,
+    "bound": 594,
+    "wrong": 0,
+    "marks": 95,
+    "silent": 0,
+    "turns": 8,
+    "upper": 8377,
+    "retry": 0
+   },
+   "after": {
+    "n": 96,
+    "joins": 240,
+    "miss": 0,
+    "complete": 96,
+    "bound": 586,
+    "wrong": 0,
+    "marks": 95,
+    "silent": 0,
+    "turns": 8,
+    "upper": 8371,
+    "retry": 3
+   },
+   "differences": {
+    "midi": 3,
+    "hands": 3,
+    "score": 3,
+    "errors": 3,
+    "binds": 3,
+    "upper": 3,
+    "mode": 3,
+    "revised": 3,
+    "n": 3
+   }
+  }
+ },
+ "changed": [
+  {
+   "group": 40,
+   "index": 10,
+   "lost": [],
+   "prior": {
+    "group": 40,
+    "index": 10,
+    "seed": 40153,
+    "midi": "188d41cc16c5d9f7060455e3edf9c996780848a079221982543ecf7a236e7a2a",
+    "hands": "9c85a5f1bbec2474ea98a04b1a10480226cb22ae59088e00e4c4564ce5f24cbc",
+    "lower": "e10dddb1ac0f310f2f7e7fc656c9adb032ebebc0f5c916cb8bd65cf1422aa31a",
+    "clock": "85af620cafaddca5cba835d437ad4bbacffc2df1d07e6d511624e8d90aa026a0",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "4a4259572156ae6ebcc5f4a82590b3d8f47920aa5f9247f87207f0554b53035a",
+    "joins": 3,
+    "errors": [
+     [
+      6,
+      "Incomplete retained seventh"
+     ],
+     [
+      14,
+      "Incomplete retained seventh"
+     ]
+    ],
+    "binds": 7,
+    "bad": [],
+    "marks": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74,
+      11520
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      0,
+      61,
+      62,
+      23040
+     ]
+    ],
+    "silent": [],
+    "upper": 112,
+    "mode": "unresolved",
+    "revised": false,
+    "turn": null,
+    "omit": []
+   },
+   "after": {
+    "group": 40,
+    "index": 10,
+    "seed": 40153,
+    "midi": "a886070a9ee04a3f158ab32b70bba0943166549c19071210c153d0fc46fa651c",
+    "hands": "cab1bf4539816ddfa0b6db51f0e69929e16c68e8f97b03983e82e9985947acca",
+    "lower": "e10dddb1ac0f310f2f7e7fc656c9adb032ebebc0f5c916cb8bd65cf1422aa31a",
+    "clock": "85af620cafaddca5cba835d437ad4bbacffc2df1d07e6d511624e8d90aa026a0",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "4567c896a07b3b57915a7fd5e7afa1929a9b67a9a420a66ce5eb52a3e16abf78",
+    "joins": 3,
+    "errors": [],
+    "binds": 5,
+    "bad": [],
+    "marks": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74,
+      11520
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      0,
+      61,
+      62,
+      23040
+     ]
+    ],
+    "silent": [],
+    "upper": 114,
+    "mode": "reserve",
+    "revised": true,
+    "turn": null,
+    "omit": []
+   }
+  },
+  {
+   "group": 40,
+   "index": 14,
+   "lost": [],
+   "prior": {
+    "group": 40,
+    "index": 14,
+    "seed": 40153,
+    "midi": "6f6ad7dde1dc03e1bd0554b56ac68392a853d3a1665054614d21825dd31f2d8f",
+    "hands": "bfe13045509cfd6fbca7b14bf97314bd781e5d33310c68b1bb6d3db84714bf6f",
+    "lower": "a7429c72a831524a89223deeacf09853b136f2ae8da8448d2cc504e5d16cfba9",
+    "clock": "724241994eb3328a72b539ae4eb5b3ea38924dc7279fe2f1eb65bf909d068835",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "4a4259572156ae6ebcc5f4a82590b3d8f47920aa5f9247f87207f0554b53035a",
+    "joins": 3,
+    "errors": [
+     [
+      6,
+      "Incomplete retained seventh"
+     ],
+     [
+      14,
+      "Incomplete retained seventh"
+     ]
+    ],
+    "binds": 6,
+    "bad": [],
+    "marks": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74,
+      11520
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      0,
+      61,
+      62,
+      23040
+     ]
+    ],
+    "silent": [],
+    "upper": 112,
+    "mode": "unresolved",
+    "revised": false,
+    "turn": null,
+    "omit": []
+   },
+   "after": {
+    "group": 40,
+    "index": 14,
+    "seed": 40153,
+    "midi": "2a12526af7ddfedf02ea802fb53e124412a79af237a09ba44e26f75617a6ccc1",
+    "hands": "b6ca13a897490705cc31a2185cc4030bd9bfcdf307fb9280e0def9d08e4f496b",
+    "lower": "a7429c72a831524a89223deeacf09853b136f2ae8da8448d2cc504e5d16cfba9",
+    "clock": "724241994eb3328a72b539ae4eb5b3ea38924dc7279fe2f1eb65bf909d068835",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "4567c896a07b3b57915a7fd5e7afa1929a9b67a9a420a66ce5eb52a3e16abf78",
+    "joins": 3,
+    "errors": [],
+    "binds": 4,
+    "bad": [],
+    "marks": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74,
+      11520
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      0,
+      61,
+      62,
+      23040
+     ]
+    ],
+    "silent": [],
+    "upper": 105,
+    "mode": "reserve",
+    "revised": true,
+    "turn": null,
+    "omit": []
+   }
+  },
+  {
+   "group": 40,
+   "index": 41,
+   "lost": [],
+   "prior": {
+    "group": 40,
+    "index": 41,
+    "seed": 40117,
+    "midi": "23a5dcfdbc633d8142e59c7cfc5b2e7808a5e7dea60df38780bd5a99c2124e68",
+    "hands": "dbe4888a9c8876ae87e686aa9a7f74f68a7abb40b90873f2d2271d8ec5439d77",
+    "lower": "8b14693ac01181989700f599d4bb361339361b84b69c5c19b941339d62512d3d",
+    "clock": "85860c680237cdf3fb89a16f22f60d9a2f1803a4298b950c8f3093ef4b67a3d7",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "7717ff1543d34b0ba129e74cf98c5cb970dc5fcf8282ca5c59b22523fad6138c",
+    "joins": 3,
+    "errors": [
+     [
+      12,
+      "Incomplete retained seventh"
+     ],
+     [
+      19,
+      "Incomplete retained seventh"
+     ]
+    ],
+    "binds": 8,
+    "bad": [],
+    "marks": [
+     [
+      13,
+      14,
+      "tenorizans",
+      0,
+      64,
+      62,
+      17280
+     ]
+    ],
+    "silent": [],
+    "upper": 101,
+    "mode": "unresolved",
+    "revised": false,
+    "turn": null,
+    "omit": [
+     11
+    ]
+   },
+   "after": {
+    "group": 40,
+    "index": 41,
+    "seed": 40117,
+    "midi": "c948b88a5b2db279dc42e37b1d7804b86ac0be5b6a4f5963a5f468617d40a5fa",
+    "hands": "92874d7e7250d0c642ea9314574743b8b3bb74fcb84b8e550d3eadb6e5d1f4c6",
+    "lower": "8b14693ac01181989700f599d4bb361339361b84b69c5c19b941339d62512d3d",
+    "clock": "85860c680237cdf3fb89a16f22f60d9a2f1803a4298b950c8f3093ef4b67a3d7",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "9cf3db626a3aae7a031c85678ca687fa13642863339912724a031dcc9bfa21e3",
+    "joins": 3,
+    "errors": [],
+    "binds": 6,
+    "bad": [],
+    "marks": [
+     [
+      13,
+      14,
+      "tenorizans",
+      0,
+      64,
+      62,
+      17280
+     ]
+    ],
+    "silent": [],
+    "upper": 93,
+    "mode": "reserve",
+    "revised": true,
+    "turn": null,
+    "omit": [
+     16
+    ]
+   }
+  },
+  {
+   "group": 40,
+   "index": 44,
+   "lost": [],
+   "prior": {
+    "group": 40,
+    "index": 44,
+    "seed": 40117,
+    "midi": "5792051d5c3af5f1883430c0dc5647a7e158212ed22970c5b55398f5b0ded5fb",
+    "hands": "861cfc2bf3d6b56a2cfab76ac2e02da6424c9126f03f29a094ac9e83e23a533e",
+    "lower": "0831485b0704be5ee7bb4d7dc36d94932e40403741246836070c3863109a836d",
+    "clock": "cb484dc77354b9f268fdd17be809b5ca95b60cb9e0f3e7d0fe00fcd6cf0a8032",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "260e9998c39cd1ed0b4b58adc9043bd84a686faa094d5359e8cf614b99a1ddce",
+    "joins": 3,
+    "errors": [
+     [
+      5,
+      "Incomplete retained seventh"
+     ],
+     [
+      12,
+      "Incomplete retained seventh"
+     ],
+     [
+      19,
+      "Incomplete retained seventh"
+     ]
+    ],
+    "binds": 9,
+    "bad": [],
+    "marks": [
+     [
+      6,
+      7,
+      "cantizans",
+      2,
+      73,
+      74,
+      8640
+     ],
+     [
+      13,
+      14,
+      "cantizans",
+      0,
+      61,
+      62,
+      17280
+     ],
+     [
+      20,
+      21,
+      "cantizans",
+      2,
+      73,
+      74,
+      25920
+     ]
+    ],
+    "silent": [],
+    "upper": 107,
+    "mode": "unresolved",
+    "revised": false,
+    "turn": null,
+    "omit": []
+   },
+   "after": {
+    "group": 40,
+    "index": 44,
+    "seed": 40117,
+    "midi": "311977c1871fc612eb25b50d1636a1df17b3e8579b61df120d90bf96e24736c2",
+    "hands": "ecd0027234575fbef0c871aa53fd90aab3a08fdff8aaa95bb398aeb5b7dea960",
+    "lower": "0831485b0704be5ee7bb4d7dc36d94932e40403741246836070c3863109a836d",
+    "clock": "cb484dc77354b9f268fdd17be809b5ca95b60cb9e0f3e7d0fe00fcd6cf0a8032",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "f135d3d4bd1fcb317ffe13d0c198d9cdcd9171139b4ab2482d8e8e8a97a2c608",
+    "joins": 3,
+    "errors": [],
+    "binds": 7,
+    "bad": [],
+    "marks": [
+     [
+      6,
+      7,
+      "cantizans",
+      2,
+      73,
+      74,
+      8640
+     ],
+     [
+      13,
+      14,
+      "cantizans",
+      0,
+      61,
+      62,
+      17280
+     ],
+     [
+      20,
+      21,
+      "cantizans",
+      2,
+      73,
+      74,
+      25920
+     ]
+    ],
+    "silent": [],
+    "upper": 104,
+    "mode": "reserve",
+    "revised": true,
+    "turn": null,
+    "omit": []
+   }
+  },
+  {
+   "group": 40,
+   "index": 47,
+   "lost": [],
+   "prior": {
+    "group": 40,
+    "index": 47,
+    "seed": 40153,
+    "midi": "0084fafe5c308b3bd87abaf0c38038f464e5b6b9964a60ff3a3aa0e7d4e685e6",
+    "hands": "7a4aa9bee16d8693c7c218a8d175a0df07c0d02b9a9281bc065f75a919185e1f",
+    "lower": "e3823b3fa98337843492e1470e92e4505b2fb0fa92b3d64f3558325efdd7d931",
+    "clock": "446304214e26e4ccaa2d76b95b1355c12af54765544a010f314e4d413afadda6",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "0a30283d24d2c767557956f4c768ef91ea059d20158982bf8d9b69515a73eae7",
+    "joins": 3,
+    "errors": [
+     [
+      12,
+      "Incomplete retained seventh"
+     ],
+     [
+      19,
+      "Incomplete retained seventh"
+     ]
+    ],
+    "binds": 6,
+    "bad": [],
+    "marks": [
+     [
+      6,
+      7,
+      "tenorizans",
+      2,
+      76,
+      74,
+      8640
+     ],
+     [
+      20,
+      21,
+      "tenorizans",
+      0,
+      64,
+      62,
+      25920
+     ]
+    ],
+    "silent": [],
+    "upper": 99,
+    "mode": "unresolved",
+    "revised": false,
+    "turn": null,
+    "omit": []
+   },
+   "after": {
+    "group": 40,
+    "index": 47,
+    "seed": 40153,
+    "midi": "4d3aadc907327f0b8cd14fb8a75b4c3d6f9bc200d3579ace635ab5ebddf30581",
+    "hands": "f479c60c7d6abc62abe403bcfa3af84000d861c393ae33111a3065064de90d00",
+    "lower": "e3823b3fa98337843492e1470e92e4505b2fb0fa92b3d64f3558325efdd7d931",
+    "clock": "446304214e26e4ccaa2d76b95b1355c12af54765544a010f314e4d413afadda6",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "0de8419837b28a5cae290ab5aa98aba31456fcfe043e11c7d2eefbbcda1c1424",
+    "joins": 3,
+    "errors": [],
+    "binds": 5,
+    "bad": [],
+    "marks": [
+     [
+      6,
+      7,
+      "tenorizans",
+      2,
+      76,
+      74,
+      8640
+     ],
+     [
+      20,
+      21,
+      "tenorizans",
+      0,
+      64,
+      62,
+      25920
+     ]
+    ],
+    "silent": [],
+    "upper": 105,
+    "mode": "reserve",
+    "revised": true,
+    "turn": {
+     "slot": 20,
+     "role": 3,
+     "rank": 2,
+     "source_rank": 2,
+     "original": [
+      [
+       72,
+       25011,
+       25321
+      ],
+      [
+       70,
+       25326,
+       25505
+      ],
+      [
+       72,
+       25511,
+       25899
+      ]
+     ],
+     "notes": [
+      [
+       24979,
+       25321,
+       72
+      ],
+      [
+       25326,
+       25505,
+       70
+      ],
+      [
+       25511,
+       25861,
+       72
+      ]
+     ],
+     "steps": [
+      0,
+      -1,
+      0
+     ],
+     "shift": 0,
+     "position": 0,
+     "count": 3,
+     "octave": 0,
+     "fingers": [
+      5,
+      4,
+      5
+     ],
+     "previous": 5,
+     "choice": 0,
+     "adjacent": true,
+     "reference": "54a6e4f6257b86851631ff3f343d2bedacf4cc533f30b26787ba82f0ea0337d9",
+     "draft": "0084fafe5c308b3bd87abaf0c38038f464e5b6b9964a60ff3a3aa0e7d4e685e6",
+     "refusals": []
+    },
+    "omit": []
+   }
+  },
+  {
+   "group": 40,
+   "index": 77,
+   "lost": [],
+   "prior": {
+    "group": 40,
+    "index": 77,
+    "seed": 40117,
+    "midi": "7c2dd6957e99388c47fd94c46ea663265186afaea1aacbd7c76d12a19450f0ea",
+    "hands": "70dac06fac86fc25f60c83d16342eb775e5b95830e0361301c9d2f6ebe04f074",
+    "lower": "4ff76fa737bcc14e181126cd60616215cc1da5a4c15aaca1d933280414877714",
+    "clock": "fa82e0b92f46f76331a96551a761a252b7bd0e4f10975406d7d5aedd804283e5",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "53bb1f4f0d9411b87970785d9d57d77b63e2f8f9fe245083a4ccec0665bd3976",
+    "joins": 2,
+    "errors": [
+     [
+      6,
+      "Incomplete retained seventh"
+     ]
+    ],
+    "binds": 8,
+    "bad": [],
+    "marks": [
+     [
+      15,
+      16,
+      "tenorizans",
+      2,
+      76,
+      74,
+      23040
+     ]
+    ],
+    "silent": [],
+    "upper": 89,
+    "mode": "unresolved",
+    "revised": false,
+    "turn": null,
+    "omit": []
+   },
+   "after": {
+    "group": 40,
+    "index": 77,
+    "seed": 40117,
+    "midi": "a91329530c619db981bc0a1fb46ab6ee5eb3e7865c80ca3ef64d68aac9756b9d",
+    "hands": "630b080c54cd47cba0e77f32e2acb7551259a1b67a2d06839139cee7dd8612f5",
+    "lower": "4ff76fa737bcc14e181126cd60616215cc1da5a4c15aaca1d933280414877714",
+    "clock": "fa82e0b92f46f76331a96551a761a252b7bd0e4f10975406d7d5aedd804283e5",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "53bb1f4f0d9411b87970785d9d57d77b63e2f8f9fe245083a4ccec0665bd3976",
+    "joins": 2,
+    "errors": [],
+    "binds": 7,
+    "bad": [],
+    "marks": [
+     [
+      15,
+      16,
+      "tenorizans",
+      2,
+      76,
+      74,
+      23040
+     ]
+    ],
+    "silent": [],
+    "upper": 82,
+    "mode": "reserve",
+    "revised": true,
+    "turn": null,
+    "omit": []
+   }
+  },
+  {
+   "group": 40,
+   "index": 120,
+   "lost": [],
+   "prior": {
+    "group": 40,
+    "index": 120,
+    "seed": 40117,
+    "midi": "6cf234be924e7ee2abe518ecdd06e62483351d39a3a837ce439cb239b26106d2",
+    "hands": "83df5cc6f2f756256b6cb6d14012a9ea27344771ab6738f27ae82c454f1929cd",
+    "lower": "193f54e07f8c1dfc4f5630f8f5dcac7afca73c1a7a297bc44e1558f61e37e754",
+    "clock": "8cb83a9a6fe6e8d299d69671857ba9610b520c29eeb05d735f27abe1ce1e3886",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "d24bfa6898e7bf6cd3e01e6061165d9aef67b8e6b05cf86326b57c44a4d5b80a",
+    "joins": 2,
+    "errors": [],
+    "binds": 4,
+    "bad": [
+     [
+      12,
+      0,
+      67,
+      17280
+     ]
+    ],
+    "marks": [
+     [
+      6,
+      7,
+      "cantizans",
+      0,
+      66,
+      67,
+      9600
+     ],
+     [
+      13,
+      14,
+      "cantizans",
+      2,
+      78,
+      79,
+      19200
+     ]
+    ],
+    "silent": [],
+    "upper": 84,
+    "mode": "reserve",
+    "revised": false,
+    "turn": null,
+    "omit": []
+   },
+   "after": {
+    "group": 40,
+    "index": 120,
+    "seed": 40117,
+    "midi": "d260e4a3d33433d387c9977f4864d5bf38e03db4f2d3d7132c2d9c1c8853b75f",
+    "hands": "178cfbf579ab8fa9e5d34331e2ea15da689bd868b2102028a6560cae8b54be3f",
+    "lower": "dce298f5b58a2b8bbf9b7ea998648724ab4dbc4d7f51276d7930bec74b2a26ed",
+    "clock": "5d8db2828507f4c2ac4a38ae54e29e89faeb1ef3420e1de37c0e754eb11b49f6",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "d24bfa6898e7bf6cd3e01e6061165d9aef67b8e6b05cf86326b57c44a4d5b80a",
+    "joins": 2,
+    "errors": [],
+    "binds": 4,
+    "bad": [],
+    "marks": [
+     [
+      6,
+      7,
+      "cantizans",
+      0,
+      66,
+      67,
+      9600
+     ],
+     [
+      13,
+      14,
+      "cantizans",
+      2,
+      78,
+      79,
+      19200
+     ]
+    ],
+    "silent": [],
+    "upper": 79,
+    "mode": "reserve",
+    "revised": true,
+    "turn": null,
+    "omit": []
+   }
+  },
+  {
+   "group": 40,
+   "index": 124,
+   "lost": [],
+   "prior": {
+    "group": 40,
+    "index": 124,
+    "seed": 40117,
+    "midi": "f5d44f5050b4cf6931efe8fd5308d6ed172572690adaf3b841e154de76ddf039",
+    "hands": "b78c67213b9777016b33c4486d2458d2934208c8d3af63e6559e75ade0c7d68c",
+    "lower": "19a637e8dcbee40ffa61bcc574985dd8ef36bb0a9c6423a343a46e34555f70f3",
+    "clock": "d5460fb76a25806c28bca3a32a15cf6c951028f69601a281f289842f6cd0bba7",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "d24bfa6898e7bf6cd3e01e6061165d9aef67b8e6b05cf86326b57c44a4d5b80a",
+    "joins": 2,
+    "errors": [],
+    "binds": 5,
+    "bad": [
+     [
+      12,
+      0,
+      67,
+      17280
+     ]
+    ],
+    "marks": [
+     [
+      6,
+      7,
+      "cantizans",
+      0,
+      66,
+      67,
+      9600
+     ],
+     [
+      13,
+      14,
+      "cantizans",
+      2,
+      78,
+      79,
+      19200
+     ]
+    ],
+    "silent": [],
+    "upper": 77,
+    "mode": "reserve",
+    "revised": false,
+    "turn": null,
+    "omit": []
+   },
+   "after": {
+    "group": 40,
+    "index": 124,
+    "seed": 40117,
+    "midi": "1a8dbb0e3a1fcb37cf72d17687a80a6a3943828d5477e8d74663eba090c4d68d",
+    "hands": "8ce936aa9a3c6cd83e8509e5240cf9276680845a998bfa8bc68f8de2123856b9",
+    "lower": "19a637e8dcbee40ffa61bcc574985dd8ef36bb0a9c6423a343a46e34555f70f3",
+    "clock": "d5460fb76a25806c28bca3a32a15cf6c951028f69601a281f289842f6cd0bba7",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "d24bfa6898e7bf6cd3e01e6061165d9aef67b8e6b05cf86326b57c44a4d5b80a",
+    "joins": 2,
+    "errors": [],
+    "binds": 5,
+    "bad": [],
+    "marks": [
+     [
+      6,
+      7,
+      "cantizans",
+      0,
+      66,
+      67,
+      9600
+     ],
+     [
+      13,
+      14,
+      "cantizans",
+      2,
+      78,
+      79,
+      19200
+     ]
+    ],
+    "silent": [],
+    "upper": 76,
+    "mode": "reserve",
+    "revised": true,
+    "turn": null,
+    "omit": []
+   }
+  },
+  {
+   "group": 45,
+   "index": 8,
+   "lost": [],
+   "prior": {
+    "group": 45,
+    "index": 8,
+    "seed": 451098,
+    "midi": "0251c748feda0dc87716e157d39a31db09e0bea063ea12be8ee4542562244df1",
+    "hands": "1b6dd207cc9ba9a020bdffc143f7e180bd5976461cdc7afb8d2c6fb9c137aa44",
+    "lower": "3993d8b25f28683edf5c0474a124780a07a7cec5d876e3bcff33caa3227695fb",
+    "clock": "2360ce5f744c4af723fe4373439cd7370e2719704382eefb0c94a9c6e8dc8089",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "44b57a1fa5918bdc9865ac89c75a5a9872bdfe755f8b339a80636973969ec839",
+    "joins": 3,
+    "errors": [
+     [
+      5,
+      "Incomplete retained seventh"
+     ],
+     [
+      12,
+      "Incomplete retained seventh"
+     ]
+    ],
+    "binds": 9,
+    "bad": [],
+    "marks": [
+     [
+      6,
+      7,
+      "cantizans",
+      2,
+      66,
+      67,
+      11520
+     ],
+     [
+      13,
+      14,
+      "cantizans",
+      2,
+      66,
+      67,
+      23040
+     ]
+    ],
+    "silent": [],
+    "upper": 105,
+    "mode": "unresolved",
+    "revised": false,
+    "turn": null,
+    "omit": []
+   },
+   "after": {
+    "group": 45,
+    "index": 8,
+    "seed": 451098,
+    "midi": "12042638518f9a0253d51766334c5b7caf7b9ef8cab7b27df9a5c13a6f3b1736",
+    "hands": "a2eabda14ebc0f103e5c387ec54b061e3dfa2ee5d3ec6f8348ed64af0e1803a0",
+    "lower": "3993d8b25f28683edf5c0474a124780a07a7cec5d876e3bcff33caa3227695fb",
+    "clock": "2360ce5f744c4af723fe4373439cd7370e2719704382eefb0c94a9c6e8dc8089",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "d8b158100f50adfa4d7891c5205b6270a6cae8e9bc57f07f9d87c6f4de358261",
+    "joins": 3,
+    "errors": [],
+    "binds": 6,
+    "bad": [],
+    "marks": [
+     [
+      6,
+      7,
+      "cantizans",
+      2,
+      66,
+      67,
+      11520
+     ],
+     [
+      13,
+      14,
+      "cantizans",
+      2,
+      66,
+      67,
+      23040
+     ]
+    ],
+    "silent": [],
+    "upper": 106,
+    "mode": "reserve",
+    "revised": true,
+    "turn": null,
+    "omit": []
+   }
+  },
+  {
+   "group": 45,
+   "index": 22,
+   "lost": [],
+   "prior": {
+    "group": 45,
+    "index": 22,
+    "seed": 451147,
+    "midi": "fa76e9cb4a785bb1ca5921084c1a70f8ef35f016dcce0c12ff9212df30c16379",
+    "hands": "5ff5c5ef64ead8b1c1f00d6c37b46c22f98bcc006860f39ceda5ad1a340a570f",
+    "lower": "0cd761e51667f875e98ea8c9815868dad7f37fbd5c0d892f3cbaeba4899bcc07",
+    "clock": "70f1397d7cf56af2d5d78a17f85e8dd60e6e38c096d1fa953f21dad0583af5e8",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "d2415fe480b43db3150cdee58febb519544b16442a7f7cf5c9528983c23a6564",
+    "joins": 3,
+    "errors": [
+     [
+      6,
+      "Incomplete retained seventh"
+     ],
+     [
+      14,
+      "Incomplete retained seventh"
+     ],
+     [
+      22,
+      "Incomplete retained seventh"
+     ]
+    ],
+    "binds": 8,
+    "bad": [],
+    "marks": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      70,
+      71,
+      15360
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      70,
+      71,
+      30720
+     ],
+     [
+      23,
+      24,
+      "cantizans",
+      2,
+      70,
+      71,
+      46080
+     ]
+    ],
+    "silent": [],
+    "upper": 167,
+    "mode": "unresolved",
+    "revised": false,
+    "turn": null,
+    "omit": []
+   },
+   "after": {
+    "group": 45,
+    "index": 22,
+    "seed": 451147,
+    "midi": "30ce8d8d669390262afe290493e1ff01627a887f63a1fbc1be3ef53e970bafdd",
+    "hands": "113294f4c3e79d1869ca3f802c59c431f1f8964417547c52b94008ba08f80d02",
+    "lower": "0cd761e51667f875e98ea8c9815868dad7f37fbd5c0d892f3cbaeba4899bcc07",
+    "clock": "70f1397d7cf56af2d5d78a17f85e8dd60e6e38c096d1fa953f21dad0583af5e8",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "10695a2e551ab79e4f96a14c280ca4e2442e04ec9117775f7be592ac768d4a14",
+    "joins": 3,
+    "errors": [],
+    "binds": 6,
+    "bad": [],
+    "marks": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      70,
+      71,
+      15360
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      70,
+      71,
+      30720
+     ],
+     [
+      23,
+      24,
+      "cantizans",
+      2,
+      70,
+      71,
+      46080
+     ]
+    ],
+    "silent": [],
+    "upper": 166,
+    "mode": "reserve",
+    "revised": true,
+    "turn": null,
+    "omit": []
+   }
+  },
+  {
+   "group": 45,
+   "index": 64,
+   "lost": [],
+   "prior": {
+    "group": 45,
+    "index": 64,
+    "seed": 451357,
+    "midi": "7e812b27cd4f42d70ed5242995964ba2e9a4e31d491ec0a532a4f7bdc396c268",
+    "hands": "3b16b0fd0636b535949b98a45e1cd2ca36509d0e10a17834ca8536d1e9989b59",
+    "lower": "2aa07b05827c042395ace39b227ab59f04e1a2b1908181f98ee1d5f3e4b30422",
+    "clock": "ddb045c99c4e16cb1bc965704de06f53bdc5ba279a50b514c2b3042ccf655f8e",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "d912494a01fe83ddab3d8ad78e49cc49097a13ca10926ffafe186d392192b6ab",
+    "joins": 3,
+    "errors": [
+     [
+      6,
+      "Incomplete retained seventh"
+     ],
+     [
+      14,
+      "Incomplete retained seventh"
+     ]
+    ],
+    "binds": 9,
+    "bad": [],
+    "marks": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74,
+      11520
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74,
+      23040
+     ]
+    ],
+    "silent": [],
+    "upper": 139,
+    "mode": "unresolved",
+    "revised": false,
+    "turn": null,
+    "omit": []
+   },
+   "after": {
+    "group": 45,
+    "index": 64,
+    "seed": 451357,
+    "midi": "1e6669320ae96fcfb5bc93ef635ed379119ba1e72d15d22084cccb7b4fb017b1",
+    "hands": "2123c6bb8a610df541a7fd947a4b154e83a72dd49dfa04b1124c2c13d3d2ae71",
+    "lower": "2aa07b05827c042395ace39b227ab59f04e1a2b1908181f98ee1d5f3e4b30422",
+    "clock": "ddb045c99c4e16cb1bc965704de06f53bdc5ba279a50b514c2b3042ccf655f8e",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "ac15eed16d6de531918f9ae6607caa758d8a4564ae46c44eaf36797c0f6cd836",
+    "joins": 3,
+    "errors": [],
+    "binds": 6,
+    "bad": [],
+    "marks": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74,
+      11520
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74,
+      23040
+     ]
+    ],
+    "silent": [],
+    "upper": 133,
+    "mode": "reserve",
+    "revised": true,
+    "turn": null,
+    "omit": []
+   }
+  },
+  {
+   "group": 43,
+   "index": 72,
+   "lost": [],
+   "prior": {
+    "group": 43,
+    "index": 72,
+    "seed": 431009,
+    "midi": "feb961ca94fe372de19b40345776eb7652541cc9738ca50ffd5f2ab449d0954e",
+    "hands": "d356da638660eac35a4b1d49b6a6d7f36c3a284ed862b798f9d3928ea2cf8a95",
+    "lower": "5371a8a6e18466fbac9dd90e4a8e3fb6a068de364e704878ca51bd2d30821543",
+    "clock": "3e649a887ecbdd454da1f7bea229fb7395d557af640f85a48804863c376cf226",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "781cd277c4ce9d2ff6ba500de61547454b16b84eaf5e3e6a9e0c04353d0904d4",
+    "joins": 2,
+    "errors": [],
+    "binds": 4,
+    "bad": [
+     [
+      8,
+      0,
+      62,
+      7680
+     ]
+    ],
+    "marks": [
+     [
+      5,
+      6,
+      "cantizans",
+      2,
+      73,
+      74,
+      5760
+     ],
+     [
+      9,
+      10,
+      "cantizans",
+      2,
+      73,
+      74,
+      9600
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      1,
+      73,
+      74,
+      15360
+     ],
+     [
+      19,
+      20,
+      "cantizans",
+      2,
+      73,
+      74,
+      19200
+     ]
+    ],
+    "silent": [],
+    "upper": 93,
+    "mode": "reserve",
+    "revised": false,
+    "turn": null,
+    "omit": []
+   },
+   "after": {
+    "group": 43,
+    "index": 72,
+    "seed": 431009,
+    "midi": "8ecf1d87ed83ad9a6d2ebbeca983f71e889306ce10bb39eb4e2b52a43136ad9a",
+    "hands": "8e6be18d096cddd3e5c4cc8a1eed911cc853a35b776fea3358d9e1711e7a0ef2",
+    "lower": "8ea27c6681eb5b574fbbecf545749d9819f0c00cf66b64137550d1c5bd57b408",
+    "clock": "7b44c86334f1ec8c4f6159fd4c8736f11c88ac6cc012cd6bd7bea4e8f1b183a4",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "4dfbfd4a4b0810a6c8b04fcac563b3ef9e11df24d3285b14e91e32c3d26e7da0",
+    "joins": 2,
+    "errors": [],
+    "binds": 5,
+    "bad": [],
+    "marks": [
+     [
+      5,
+      6,
+      "cantizans",
+      2,
+      73,
+      74,
+      5760
+     ],
+     [
+      9,
+      10,
+      "cantizans",
+      2,
+      73,
+      74,
+      9600
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      1,
+      73,
+      74,
+      15360
+     ],
+     [
+      19,
+      20,
+      "cantizans",
+      2,
+      73,
+      74,
+      19200
+     ]
+    ],
+    "silent": [],
+    "upper": 82,
+    "mode": "withdraw",
+    "revised": false,
+    "turn": null,
+    "omit": [
+     8,
+     18
+    ]
+   }
+  },
+  {
+   "group": 42,
+   "index": 68,
+   "lost": [],
+   "prior": {
+    "group": 42,
+    "index": 68,
+    "seed": 420120,
+    "midi": "492c8c1724bca7221d4bf7cff5a387d1361fe071b2a664c79b239d81f913534a",
+    "hands": "d6fb7c3de7b15b45a756db9463b59c72f06f75027ee27d2a4b4ffb0c2e9fd25b",
+    "lower": "0e8c9a160c64ee11ddb8372d09d21999bd1123e50d1d4080806230e37477b4e2",
+    "clock": "3fba2e771c5aea81a76fa2b194d62eec1d7027db1543456a5522631cb1623d07",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "2c7ea4817d5e2df6d485cc12e0213693deb2acc2c46bd48b465a609dfc05ee00",
+    "joins": 2,
+    "errors": [],
+    "binds": 7,
+    "bad": [
+     [
+      14,
+      1,
+      67,
+      26880
+     ]
+    ],
+    "marks": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74,
+      15360
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74,
+      30720
+     ]
+    ],
+    "silent": [],
+    "upper": 94,
+    "mode": "clarify",
+    "revised": false,
+    "turn": null,
+    "omit": [
+     15
+    ]
+   },
+   "after": {
+    "group": 42,
+    "index": 68,
+    "seed": 420120,
+    "midi": "ed5f08803e77d9cc0649b536a607912455e6adf6587bb6ee7823aae7918bb4a1",
+    "hands": "51e85bead5a1bf22549b6c15181d2646c9e6bb2d9356842adfa9fba60bff868d",
+    "lower": "0e8c9a160c64ee11ddb8372d09d21999bd1123e50d1d4080806230e37477b4e2",
+    "clock": "3fba2e771c5aea81a76fa2b194d62eec1d7027db1543456a5522631cb1623d07",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "2c7ea4817d5e2df6d485cc12e0213693deb2acc2c46bd48b465a609dfc05ee00",
+    "joins": 2,
+    "errors": [],
+    "binds": 7,
+    "bad": [],
+    "marks": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74,
+      15360
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74,
+      30720
+     ]
+    ],
+    "silent": [],
+    "upper": 97,
+    "mode": "clarify",
+    "revised": true,
+    "turn": null,
+    "omit": [
+     15
+    ]
+   }
+  },
+  {
+   "group": 42,
+   "index": 92,
+   "lost": [],
+   "prior": {
+    "group": 42,
+    "index": 92,
+    "seed": 420150,
+    "midi": "73015daaad13f36aed5c8e3bb2354ae7aa4d053d3b270eba9d09068601198db6",
+    "hands": "ba7fe465147bce18910115d4b1fdb6631171477d83f24c1228a1fa81f2df41f6",
+    "lower": "5281425e4a20b9fbafff17a76abdb057a91150be2d3dc193dd99da8f9b2a93f6",
+    "clock": "259184e09f8fa62ec5ea1ca4c0ecbdfbfdf1a74bb146184124a661c39d11f928",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "9e5910b2bbac8f3453e5e190f222c695492bf4ed2cc4d5818f7c471bc848add8",
+    "joins": 2,
+    "errors": [],
+    "binds": 4,
+    "bad": [
+     [
+      6,
+      1,
+      67,
+      11520
+     ]
+    ],
+    "marks": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74,
+      15360
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74,
+      30720
+     ]
+    ],
+    "silent": [],
+    "upper": 83,
+    "mode": "reserve",
+    "revised": false,
+    "turn": null,
+    "omit": [
+     1
+    ]
+   },
+   "after": {
+    "group": 42,
+    "index": 92,
+    "seed": 420150,
+    "midi": "13ed8cb32b5dbd1834182e403142089f7c015be8fd5070b5efdab26eb5af861f",
+    "hands": "27fd95b74d96dae8798b74f866b0a7d80f7d44c4bb25903ba816afad7747c6ae",
+    "lower": "895a8e056a8ab6ca642a54163c6343825068e835c8635690c559812073199138",
+    "clock": "e6fa51a45c3cb2fdffcff8682de7beebb0fc37845faa1864ff4e192cb253843d",
+    "registration": "7884d4dcf8e0b5778dc7418b0c2aba6ec999fd9113a02009564df34c9eedf0fb",
+    "score": "9e5910b2bbac8f3453e5e190f222c695492bf4ed2cc4d5818f7c471bc848add8",
+    "joins": 2,
+    "errors": [],
+    "binds": 2,
+    "bad": [],
+    "marks": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74,
+      15360
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74,
+      30720
+     ]
+    ],
+    "silent": [],
+    "upper": 87,
+    "mode": "reserve",
+    "revised": true,
+    "turn": null,
+    "omit": [
+     1
+    ]
+   }
+  }
+ ],
+ "remaining": [
+  {
+   "group": 40,
+   "index": 74,
+   "errors": [],
+   "bad": [],
+   "silent": [
+    [
+     15,
+     16,
+     "tenorizans",
+     0,
+     64,
+     62,
+     23040
+    ]
+   ]
+  }
+ ]
+}

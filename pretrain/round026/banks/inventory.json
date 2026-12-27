@@ -1,0 +1,1108 @@
+{
+ "by_exposure": {
+  "R024/external": {
+   "groups": 4,
+   "kept": 36,
+   "path": {
+    "alternation": 78,
+    "direct": 595,
+    "mixed": 92,
+    "reversal": 51,
+    "run": 356,
+    "wide": 575
+   },
+   "raw": {
+    "inverted-mordent": 213,
+    "mordent": 94,
+    "pre_grace_hosts": 142,
+    "trill-mark": 91
+   },
+   "rejected": {},
+   "sign": {
+    "grace": 65,
+    "mordent": 94,
+    "other": 77,
+    "plain": 5847,
+    "trill": 227
+   },
+   "upper": {
+    "also_marked": 475,
+    "chord": 315,
+    "doubled": 19,
+    "heads": 7091,
+    "partial_or_grace": 178,
+    "tie": 269
+   }
+  },
+  "R024/train": {
+   "groups": 80,
+   "kept": 80,
+   "path": {
+    "alternation": 566,
+    "direct": 2289,
+    "mixed": 706,
+    "reversal": 1222,
+    "run": 2186,
+    "wide": 7999
+   },
+   "raw": {
+    "inverted-mordent": 126,
+    "mordent": 11,
+    "pre_grace_hosts": 218,
+    "trill-mark": 22
+   },
+   "rejected": {
+    "held_overlap": 3,
+    "not enough values to unpack (expected 1, got 0)": 1
+   },
+   "sign": {
+    "grace": 216,
+    "mordent": 11,
+    "other": 2,
+    "plain": 67378,
+    "trill": 146
+   },
+   "upper": {
+    "also_marked": 354,
+    "chord": 923,
+    "doubled": 639,
+    "heads": 77434,
+    "overlap": 4,
+    "partial_or_grace": 14,
+    "tie": 8057,
+    "unclear": 44
+   }
+  },
+  "S01/train": {
+   "groups": 17,
+   "kept": 28,
+   "path": {
+    "alternation": 117,
+    "direct": 794,
+    "mixed": 113,
+    "reversal": 284,
+    "run": 557,
+    "wide": 2523
+   },
+   "raw": {
+    "inverted-mordent": 163,
+    "mordent": 110,
+    "pre_grace_hosts": 141,
+    "schleifer": 2,
+    "trill-mark": 18,
+    "turn": 8
+   },
+   "rejected": {
+    "held_overlap": 2
+   },
+   "sign": {
+    "grace": 123,
+    "mordent": 109,
+    "other": 20,
+    "plain": 20344,
+    "trill": 164,
+    "turn": 8
+   },
+   "upper": {
+    "also_marked": 408,
+    "chord": 262,
+    "doubled": 444,
+    "heads": 23502,
+    "partial_or_grace": 146,
+    "tie": 1856,
+    "unclear": 26
+   }
+  },
+  "V20/exclude": {
+   "groups": 0,
+   "kept": 0,
+   "path": {},
+   "raw": {},
+   "rejected": {
+    "reserved": 1
+   },
+   "sign": {},
+   "upper": {}
+  },
+  "V20/test": {
+   "groups": 1,
+   "kept": 8,
+   "path": {
+    "alternation": 4,
+    "direct": 11,
+    "mixed": 10,
+    "reversal": 9,
+    "run": 31,
+    "wide": 49
+   },
+   "raw": {
+    "ornamentMordent": 1,
+    "ornamentShortTrill": 67,
+    "pre_grace_hosts": 56
+   },
+   "rejected": {},
+   "sign": {
+    "grace": 40,
+    "mordent": 1,
+    "other": 16,
+    "plain": 1120,
+    "trill": 51
+   },
+   "upper": {
+    "also_marked": 64,
+    "chord": 39,
+    "doubled": 93,
+    "heads": 2130,
+    "tie": 764,
+    "unclear": 6
+   }
+  },
+  "added/train": {
+   "groups": 21,
+   "kept": 21,
+   "path": {
+    "alternation": 70,
+    "direct": 242,
+    "mixed": 60,
+    "reversal": 168,
+    "run": 209,
+    "wide": 871
+   },
+   "raw": {
+    "inverted-mordent": 24,
+    "mordent": 16,
+    "trill-mark": 10
+   },
+   "rejected": {
+    "full_match": 1,
+    "held_overlap": 2,
+    "not_two_staves": 20,
+    "phrase_match": 6,
+    "trill_span": 1
+   },
+   "sign": {
+    "mordent": 16,
+    "plain": 7031,
+    "trill": 34
+   },
+   "upper": {
+    "also_marked": 47,
+    "chord": 108,
+    "doubled": 21,
+    "heads": 7935,
+    "partial_or_grace": 42,
+    "tie": 682,
+    "unclear": 1
+   }
+  },
+  "keyboard_archive/dev": {
+   "groups": 22,
+   "kept": 22,
+   "path": {
+    "alternation": 134,
+    "direct": 785,
+    "mixed": 43,
+    "reversal": 167,
+    "run": 471,
+    "wide": 1633
+   },
+   "raw": {
+    "after_grace_hosts": 2,
+    "ornamentMordent": 4,
+    "ornamentShortTrill": 28,
+    "ornamentTrill": 156,
+    "pre_grace_hosts": 70
+   },
+   "rejected": {
+    "trill_span": 1
+   },
+   "sign": {
+    "grace": 61,
+    "mordent": 1,
+    "other": 11,
+    "plain": 10343,
+    "trill": 176
+   },
+   "upper": {
+    "also_marked": 289,
+    "chord": 1019,
+    "doubled": 52,
+    "heads": 12183,
+    "tie": 520
+   }
+  },
+  "keyboard_archive/late": {
+   "groups": 23,
+   "kept": 23,
+   "path": {
+    "alternation": 68,
+    "direct": 1220,
+    "mixed": 112,
+    "reversal": 48,
+    "run": 447,
+    "wide": 1393
+   },
+   "raw": {
+    "ornamentShortTrill": 17,
+    "ornamentTrill": 142,
+    "pre_grace_hosts": 42
+   },
+   "rejected": {},
+   "sign": {
+    "grace": 32,
+    "other": 10,
+    "plain": 9145,
+    "trill": 149
+   },
+   "upper": {
+    "also_marked": 241,
+    "beat": 24,
+    "chord": 515,
+    "doubled": 22,
+    "heads": 10450,
+    "tie": 535,
+    "unclear": 18
+   }
+  },
+  "keyboard_archive/test": {
+   "groups": 46,
+   "kept": 160,
+   "path": {
+    "alternation": 260,
+    "direct": 2080,
+    "mixed": 606,
+    "reversal": 733,
+    "run": 1518,
+    "wide": 6492
+   },
+   "raw": {
+    "after_grace_hosts": 6,
+    "ornamentMordent": 311,
+    "ornamentPrallUp": 1,
+    "ornamentShortTrill": 1086,
+    "ornamentTremblement": 92,
+    "ornamentTrill": 63,
+    "ornamentTurn": 780,
+    "ornamentTurnInverted": 6,
+    "ornamentUpPrall": 51,
+    "pre_grace_hosts": 633
+   },
+   "rejected": {
+    "staves": 1,
+    "trill_span": 1
+   },
+   "sign": {
+    "grace": 381,
+    "mordent": 300,
+    "other": 582,
+    "plain": 60376,
+    "trill": 824,
+    "turn": 267
+   },
+   "upper": {
+    "also_marked": 2525,
+    "beat": 420,
+    "chord": 3923,
+    "doubled": 538,
+    "heads": 72279,
+    "tie": 3784,
+    "unclear": 884
+   }
+  },
+  "keyboard_archive/train": {
+   "groups": 23,
+   "kept": 29,
+   "path": {
+    "alternation": 50,
+    "direct": 1098,
+    "mixed": 134,
+    "reversal": 150,
+    "run": 507,
+    "wide": 1965
+   },
+   "raw": {
+    "ornamentPrecompSlide": 1,
+    "ornamentShortTrill": 99,
+    "ornamentTrill": 203,
+    "ornamentTurn": 11,
+    "pre_grace_hosts": 293
+   },
+   "rejected": {
+    "held_overlap": 3
+   },
+   "sign": {
+    "grace": 223,
+    "other": 84,
+    "plain": 15444,
+    "trill": 207,
+    "turn": 7
+   },
+   "upper": {
+    "also_marked": 511,
+    "chord": 734,
+    "doubled": 141,
+    "heads": 17981,
+    "tie": 1045,
+    "unclear": 96
+   }
+  }
+ },
+ "by_source": {
+  "bach_en_fr_suites/test": {
+   "groups": 12,
+   "kept": 89,
+   "path": {
+    "alternation": 225,
+    "direct": 1194,
+    "mixed": 306,
+    "reversal": 441,
+    "run": 984,
+    "wide": 3709
+   },
+   "raw": {
+    "ornamentMordent": 162,
+    "ornamentShortTrill": 409,
+    "ornamentTremblement": 8,
+    "ornamentTrill": 44,
+    "ornamentTurn": 11,
+    "pre_grace_hosts": 72
+   },
+   "rejected": {},
+   "sign": {
+    "grace": 62,
+    "mordent": 153,
+    "other": 38,
+    "plain": 28829,
+    "trill": 405,
+    "turn": 10
+   },
+   "upper": {
+    "also_marked": 793,
+    "chord": 466,
+    "doubled": 421,
+    "heads": 32859,
+    "tie": 2429,
+    "unclear": 46
+   }
+  },
+  "buxtehude/external": {
+   "groups": 2,
+   "kept": 25,
+   "path": {
+    "alternation": 25,
+    "direct": 235,
+    "mixed": 1,
+    "reversal": 42,
+    "run": 119,
+    "wide": 279
+   },
+   "raw": {
+    "inverted-mordent": 119,
+    "mordent": 94,
+    "trill-mark": 11
+   },
+   "rejected": {},
+   "sign": {
+    "mordent": 94,
+    "plain": 2836,
+    "trill": 130
+   },
+   "upper": {
+    "also_marked": 224,
+    "chord": 99,
+    "doubled": 9,
+    "heads": 3326,
+    "partial_or_grace": 29,
+    "tie": 129
+   }
+  },
+  "couperin_clavecin/exclude": {
+   "groups": 0,
+   "kept": 0,
+   "path": {},
+   "raw": {},
+   "rejected": {
+    "reserved": 1
+   },
+   "sign": {},
+   "upper": {}
+  },
+  "couperin_clavecin/test": {
+   "groups": 1,
+   "kept": 8,
+   "path": {
+    "alternation": 4,
+    "direct": 11,
+    "mixed": 10,
+    "reversal": 9,
+    "run": 31,
+    "wide": 49
+   },
+   "raw": {
+    "ornamentMordent": 1,
+    "ornamentShortTrill": 67,
+    "pre_grace_hosts": 56
+   },
+   "rejected": {},
+   "sign": {
+    "grace": 40,
+    "mordent": 1,
+    "other": 16,
+    "plain": 1120,
+    "trill": 51
+   },
+   "upper": {
+    "also_marked": 64,
+    "chord": 39,
+    "doubled": 93,
+    "heads": 2130,
+    "tie": 764,
+    "unclear": 6
+   }
+  },
+  "cpe_bach_keyboard/test": {
+   "groups": 33,
+   "kept": 65,
+   "path": {
+    "alternation": 34,
+    "direct": 872,
+    "mixed": 297,
+    "reversal": 286,
+    "run": 528,
+    "wide": 2682
+   },
+   "raw": {
+    "after_grace_hosts": 6,
+    "ornamentMordent": 149,
+    "ornamentPrallUp": 1,
+    "ornamentShortTrill": 675,
+    "ornamentTremblement": 84,
+    "ornamentTrill": 17,
+    "ornamentTurn": 769,
+    "ornamentTurnInverted": 6,
+    "ornamentUpPrall": 51,
+    "pre_grace_hosts": 560
+   },
+   "rejected": {
+    "trill_span": 1
+   },
+   "sign": {
+    "grace": 318,
+    "mordent": 147,
+    "other": 544,
+    "plain": 30766,
+    "trill": 415,
+    "turn": 257
+   },
+   "upper": {
+    "also_marked": 1726,
+    "beat": 420,
+    "chord": 3424,
+    "doubled": 26,
+    "heads": 38494,
+    "tie": 1339,
+    "unclear": 838
+   }
+  },
+  "handel_keyboard/test": {
+   "groups": 1,
+   "kept": 6,
+   "path": {
+    "alternation": 1,
+    "direct": 14,
+    "mixed": 3,
+    "reversal": 6,
+    "run": 6,
+    "wide": 101
+   },
+   "raw": {
+    "ornamentShortTrill": 2,
+    "ornamentTrill": 2,
+    "pre_grace_hosts": 1
+   },
+   "rejected": {},
+   "sign": {
+    "grace": 1,
+    "plain": 781,
+    "trill": 4
+   },
+   "upper": {
+    "also_marked": 6,
+    "chord": 33,
+    "doubled": 91,
+    "heads": 926,
+    "tie": 16
+   }
+  },
+  "pdmx/train": {
+   "groups": 118,
+   "kept": 129,
+   "path": {
+    "alternation": 753,
+    "direct": 3325,
+    "mixed": 879,
+    "reversal": 1674,
+    "run": 2952,
+    "wide": 11393
+   },
+   "raw": {
+    "inverted-mordent": 313,
+    "mordent": 137,
+    "pre_grace_hosts": 359,
+    "schleifer": 2,
+    "trill-mark": 50,
+    "turn": 8
+   },
+   "rejected": {
+    "full_match": 1,
+    "held_overlap": 7,
+    "not enough values to unpack (expected 1, got 0)": 1,
+    "not_two_staves": 20,
+    "phrase_match": 6,
+    "trill_span": 1
+   },
+   "sign": {
+    "grace": 339,
+    "mordent": 136,
+    "other": 22,
+    "plain": 94753,
+    "trill": 344,
+    "turn": 8
+   },
+   "upper": {
+    "also_marked": 809,
+    "chord": 1293,
+    "doubled": 1104,
+    "heads": 108871,
+    "overlap": 4,
+    "partial_or_grace": 202,
+    "tie": 10595,
+    "unclear": 71
+   }
+  },
+  "rameau/external": {
+   "groups": 2,
+   "kept": 11,
+   "path": {
+    "alternation": 53,
+    "direct": 360,
+    "mixed": 91,
+    "reversal": 9,
+    "run": 237,
+    "wide": 296
+   },
+   "raw": {
+    "inverted-mordent": 94,
+    "pre_grace_hosts": 142,
+    "trill-mark": 80
+   },
+   "rejected": {},
+   "sign": {
+    "grace": 65,
+    "other": 77,
+    "plain": 3011,
+    "trill": 97
+   },
+   "upper": {
+    "also_marked": 251,
+    "chord": 216,
+    "doubled": 10,
+    "heads": 3765,
+    "partial_or_grace": 149,
+    "tie": 140
+   }
+  },
+  "scarlatti_sonatas/dev": {
+   "groups": 22,
+   "kept": 22,
+   "path": {
+    "alternation": 134,
+    "direct": 785,
+    "mixed": 43,
+    "reversal": 167,
+    "run": 471,
+    "wide": 1633
+   },
+   "raw": {
+    "after_grace_hosts": 2,
+    "ornamentMordent": 4,
+    "ornamentShortTrill": 28,
+    "ornamentTrill": 156,
+    "pre_grace_hosts": 70
+   },
+   "rejected": {
+    "trill_span": 1
+   },
+   "sign": {
+    "grace": 61,
+    "mordent": 1,
+    "other": 11,
+    "plain": 10343,
+    "trill": 176
+   },
+   "upper": {
+    "also_marked": 289,
+    "chord": 1019,
+    "doubled": 52,
+    "heads": 12183,
+    "tie": 520
+   }
+  },
+  "scarlatti_sonatas/late": {
+   "groups": 23,
+   "kept": 23,
+   "path": {
+    "alternation": 68,
+    "direct": 1220,
+    "mixed": 112,
+    "reversal": 48,
+    "run": 447,
+    "wide": 1393
+   },
+   "raw": {
+    "ornamentShortTrill": 17,
+    "ornamentTrill": 142,
+    "pre_grace_hosts": 42
+   },
+   "rejected": {},
+   "sign": {
+    "grace": 32,
+    "other": 10,
+    "plain": 9145,
+    "trill": 149
+   },
+   "upper": {
+    "also_marked": 241,
+    "beat": 24,
+    "chord": 515,
+    "doubled": 22,
+    "heads": 10450,
+    "tie": 535,
+    "unclear": 18
+   }
+  },
+  "scarlatti_sonatas/train": {
+   "groups": 20,
+   "kept": 20,
+   "path": {
+    "alternation": 46,
+    "direct": 890,
+    "mixed": 98,
+    "reversal": 127,
+    "run": 431,
+    "wide": 1698
+   },
+   "raw": {
+    "ornamentShortTrill": 8,
+    "ornamentTrill": 203,
+    "pre_grace_hosts": 56
+   },
+   "rejected": {
+    "held_overlap": 3
+   },
+   "sign": {
+    "grace": 38,
+    "other": 18,
+    "plain": 11247,
+    "trill": 193
+   },
+   "upper": {
+    "also_marked": 309,
+    "chord": 603,
+    "doubled": 115,
+    "heads": 12839,
+    "tie": 529,
+    "unclear": 96
+   }
+  },
+  "sweelinck_keyboard/test": {
+   "groups": 0,
+   "kept": 0,
+   "path": {},
+   "raw": {},
+   "rejected": {
+    "staves": 1
+   },
+   "sign": {},
+   "upper": {}
+  },
+  "wf_bach_sonatas/train": {
+   "groups": 3,
+   "kept": 9,
+   "path": {
+    "alternation": 4,
+    "direct": 208,
+    "mixed": 36,
+    "reversal": 23,
+    "run": 76,
+    "wide": 267
+   },
+   "raw": {
+    "ornamentPrecompSlide": 1,
+    "ornamentShortTrill": 91,
+    "ornamentTurn": 11,
+    "pre_grace_hosts": 237
+   },
+   "rejected": {},
+   "sign": {
+    "grace": 185,
+    "other": 66,
+    "plain": 4197,
+    "trill": 14,
+    "turn": 7
+   },
+   "upper": {
+    "also_marked": 202,
+    "chord": 131,
+    "doubled": 26,
+    "heads": 5142,
+    "tie": 516
+   }
+  }
+ },
+ "catalog": {
+  "catalog": 254077,
+  "rights": 222856,
+  "selected": 201
+ },
+ "dcml": {
+  "bach_en_fr_suites": {
+   "citation": [
+    "license: CC-BY-NC-4.0"
+   ],
+   "doi": "10.5281/zenodo.14996489",
+   "file": "bach_en_fr_suites.zip",
+   "location": "local/specials/left/bach_en_fr_suites.zip",
+   "readme": "CC BY-NC-SA 4.0",
+   "revision": "9cd6d362ed8246ed8edfc425944862ed88ddf1a5",
+   "sha256": "a8dba7a2a58634925530a26d1a47fb2e37a4b9215c896c430949106fb3aad429",
+   "url": "https://github.com/DCMLab/bach_en_fr_suites/tree/9cd6d362ed8246ed8edfc425944862ed88ddf1a5"
+  },
+  "couperin_clavecin": {
+   "citation": [
+    "license: CC-BY-NC-4.0"
+   ],
+   "doi": "10.5281/zenodo.14984598",
+   "file": "clavecin.zip",
+   "location": "local/work/v20/corpus20/clavecin.zip",
+   "readme": "CC BY-NC-SA 4.0",
+   "revision": "3bd00fc56d3473b26f1bea5fe50d1a1f2458c462",
+   "sha256": "d5a3ca1ca62b26f2f4f502908c3b2df0954715b32071d24a822b0debaa8c7806",
+   "url": "https://github.com/DCMLab/couperin_clavecin/tree/3bd00fc56d3473b26f1bea5fe50d1a1f2458c462"
+  },
+  "cpe_bach_keyboard": {
+   "citation": [
+    "license: CC-BY-NC-4.0"
+   ],
+   "doi": "10.5281/zenodo.14996326",
+   "file": "cpe_bach_keyboard.zip",
+   "location": "local/pretrain/round-009/sources/cpe_bach_keyboard.zip",
+   "readme": "CC BY-NC-SA 4.0",
+   "revision": "4b3511eab12b5fbfc7aa5c75819ee02225430da8",
+   "sha256": "2bea037745d682a194c6de4e6cad312bfc42cd140320a3fca15b31fdb1fc2fec",
+   "url": "https://github.com/DCMLab/cpe_bach_keyboard/tree/4b3511eab12b5fbfc7aa5c75819ee02225430da8"
+  },
+  "handel_keyboard": {
+   "citation": [
+    "license: CC-BY-NC-4.0"
+   ],
+   "doi": "10.5281/zenodo.14996996",
+   "file": "handel_keyboard.zip",
+   "location": "local/pretrain/round-009/sources/handel_keyboard.zip",
+   "readme": "CC BY-NC-SA 4.0",
+   "revision": "d3b42765e0d2457b6abb1bdb3e8dd622db61b084",
+   "sha256": "5b2eabe05c1ef0a5f0299c8e296ada41c0b3eb3ee05e08013d3a241dbbec0bc2",
+   "url": "https://github.com/DCMLab/handel_keyboard/tree/d3b42765e0d2457b6abb1bdb3e8dd622db61b084"
+  },
+  "scarlatti_sonatas": {
+   "citation": [
+    "license: CC-BY-NC-4.0"
+   ],
+   "doi": "10.5281/zenodo.14992884",
+   "file": "scarlatti_sonatas.zip",
+   "location": "local/pretrain/round-009/sources/scarlatti_sonatas.zip",
+   "readme": "CC BY-NC-SA 4.0",
+   "revision": "7750a6086db69c48e5e65f71565d24bd0f68513a",
+   "sha256": "62cef23c0f0b46485f23f085ea6354abd4b870e6732cc0960adfefe3661d3adf",
+   "url": "https://github.com/DCMLab/scarlatti_sonatas/tree/7750a6086db69c48e5e65f71565d24bd0f68513a"
+  },
+  "sweelinck_keyboard": {
+   "citation": [
+    "license: CC-BY-NC-4.0"
+   ],
+   "doi": "10.5281/zenodo.14997111",
+   "file": "sweelinck_keyboard.zip",
+   "location": "local/specials/left/sweelinck_keyboard.zip",
+   "readme": "CC BY-NC-SA 4.0",
+   "revision": "0c2a4f5b613e44b6ab06e876d1f0d9afb9f1d445",
+   "sha256": "75302e4e67b1dc6060dacb7af38a81a50d7ffa5ed21665640e23340356e81c63",
+   "url": "https://github.com/DCMLab/sweelinck_keyboard/tree/0c2a4f5b613e44b6ab06e876d1f0d9afb9f1d445"
+  },
+  "wf_bach_sonatas": {
+   "citation": [
+    "license: CC-BY-NC-4.0"
+   ],
+   "doi": "10.5281/zenodo.14997133",
+   "file": "wf_bach_sonatas.zip",
+   "location": "local/specials/left/wf_bach_sonatas.zip",
+   "readme": "CC BY-NC-SA 4.0",
+   "revision": "379e50dd389dbdbcf77f5eb88ecac7841c7ed0e4",
+   "sha256": "c0408e36d7b825b4dd8ebede3a3862d80e6ef5fbcc983434f546ed6da3a3b644",
+   "url": "https://github.com/DCMLab/wf_bach_sonatas/tree/379e50dd389dbdbcf77f5eb88ecac7841c7ed0e4"
+  }
+ },
+ "editions": "d2c2420b396d4f973eda5dccada503e722f1ce77af7d1c0622dc7b7b110b784b",
+ "fields": [
+  "task",
+  "bar",
+  "pulse",
+  "beat",
+  "length",
+  "prev_length",
+  "prev",
+  "next",
+  "count",
+  "family",
+  "early",
+  "join",
+  "grace",
+  "layer",
+  "coheads",
+  "top"
+ ],
+ "inputs": {
+  "local/round024/bank/index.json": "209c62d42314c3bc259283e65cb4991922ba875ea547ae94c28f38679ff5889f",
+  "local/work/signs20/summary.json": "7a78534c0e1df2b317e027a13fe49062f3211867e31b8cc6da81d17a93263a45",
+  "player/ANSWER-CREDITS.json": "4539034a067493368597bd96a70b6a8b611a2daf89959eaa1541ed686d552c4c",
+  "player/BAR-SPLITS.json": "3acd69242919331a3f7cedbf8ea324747d974fe396173ee75b869af0e9e5c97b",
+  "player/REENTRY-CREDITS.json": "b871f0796f0cfdb2c2ee563117f07f559c5f9a7aba6bc598800dfcdf5dd70dc9",
+  "pretrain/specials/left/sources.json": "b7908b4aba4bb0766aa83f5fd7b952aa1427d9aeeac520b2531297bcebdaa194"
+ },
+ "pdmx": {
+  "PDMX.csv": "30392ccf38bb63ce70e7afae70f9c88c",
+  "metadata.tar.gz": "5bc79445090dd2fe5e96cffa77a3461c",
+  "mxl.tar.gz": "49ffd75ecf5489c0be6d41182eb11ff7"
+ },
+ "total": {
+  "dev": {
+   "groups": 22,
+   "kept": 22,
+   "path": {
+    "alternation": 134,
+    "direct": 785,
+    "mixed": 43,
+    "reversal": 167,
+    "run": 471,
+    "wide": 1633
+   },
+   "raw": {
+    "after_grace_hosts": 2,
+    "ornamentMordent": 4,
+    "ornamentShortTrill": 28,
+    "ornamentTrill": 156,
+    "pre_grace_hosts": 70
+   },
+   "rejected": {
+    "trill_span": 1
+   },
+   "sign": {
+    "grace": 61,
+    "mordent": 1,
+    "other": 11,
+    "plain": 10343,
+    "trill": 176
+   },
+   "upper": {
+    "also_marked": 289,
+    "chord": 1019,
+    "doubled": 52,
+    "heads": 12183,
+    "tie": 520
+   }
+  },
+  "exclude": {
+   "groups": 0,
+   "kept": 0,
+   "path": {},
+   "raw": {},
+   "rejected": {
+    "reserved": 1
+   },
+   "sign": {},
+   "upper": {}
+  },
+  "external": {
+   "groups": 4,
+   "kept": 36,
+   "path": {
+    "alternation": 78,
+    "direct": 595,
+    "mixed": 92,
+    "reversal": 51,
+    "run": 356,
+    "wide": 575
+   },
+   "raw": {
+    "inverted-mordent": 213,
+    "mordent": 94,
+    "pre_grace_hosts": 142,
+    "trill-mark": 91
+   },
+   "rejected": {},
+   "sign": {
+    "grace": 65,
+    "mordent": 94,
+    "other": 77,
+    "plain": 5847,
+    "trill": 227
+   },
+   "upper": {
+    "also_marked": 475,
+    "chord": 315,
+    "doubled": 19,
+    "heads": 7091,
+    "partial_or_grace": 178,
+    "tie": 269
+   }
+  },
+  "late": {
+   "groups": 23,
+   "kept": 23,
+   "path": {
+    "alternation": 68,
+    "direct": 1220,
+    "mixed": 112,
+    "reversal": 48,
+    "run": 447,
+    "wide": 1393
+   },
+   "raw": {
+    "ornamentShortTrill": 17,
+    "ornamentTrill": 142,
+    "pre_grace_hosts": 42
+   },
+   "rejected": {},
+   "sign": {
+    "grace": 32,
+    "other": 10,
+    "plain": 9145,
+    "trill": 149
+   },
+   "upper": {
+    "also_marked": 241,
+    "beat": 24,
+    "chord": 515,
+    "doubled": 22,
+    "heads": 10450,
+    "tie": 535,
+    "unclear": 18
+   }
+  },
+  "test": {
+   "groups": 47,
+   "kept": 168,
+   "path": {
+    "alternation": 264,
+    "direct": 2091,
+    "mixed": 616,
+    "reversal": 742,
+    "run": 1549,
+    "wide": 6541
+   },
+   "raw": {
+    "after_grace_hosts": 6,
+    "ornamentMordent": 312,
+    "ornamentPrallUp": 1,
+    "ornamentShortTrill": 1153,
+    "ornamentTremblement": 92,
+    "ornamentTrill": 63,
+    "ornamentTurn": 780,
+    "ornamentTurnInverted": 6,
+    "ornamentUpPrall": 51,
+    "pre_grace_hosts": 689
+   },
+   "rejected": {
+    "staves": 1,
+    "trill_span": 1
+   },
+   "sign": {
+    "grace": 421,
+    "mordent": 301,
+    "other": 598,
+    "plain": 61496,
+    "trill": 875,
+    "turn": 267
+   },
+   "upper": {
+    "also_marked": 2589,
+    "beat": 420,
+    "chord": 3962,
+    "doubled": 631,
+    "heads": 74409,
+    "tie": 4548,
+    "unclear": 890
+   }
+  },
+  "train": {
+   "groups": 141,
+   "kept": 158,
+   "path": {
+    "alternation": 803,
+    "direct": 4423,
+    "mixed": 1013,
+    "reversal": 1824,
+    "run": 3459,
+    "wide": 13358
+   },
+   "raw": {
+    "inverted-mordent": 313,
+    "mordent": 137,
+    "ornamentPrecompSlide": 1,
+    "ornamentShortTrill": 99,
+    "ornamentTrill": 203,
+    "ornamentTurn": 11,
+    "pre_grace_hosts": 652,
+    "schleifer": 2,
+    "trill-mark": 50,
+    "turn": 8
+   },
+   "rejected": {
+    "full_match": 1,
+    "held_overlap": 10,
+    "not enough values to unpack (expected 1, got 0)": 1,
+    "not_two_staves": 20,
+    "phrase_match": 6,
+    "trill_span": 1
+   },
+   "sign": {
+    "grace": 562,
+    "mordent": 136,
+    "other": 106,
+    "plain": 110197,
+    "trill": 551,
+    "turn": 15
+   },
+   "upper": {
+    "also_marked": 1320,
+    "chord": 2027,
+    "doubled": 1245,
+    "heads": 126852,
+    "overlap": 4,
+    "partial_or_grace": 202,
+    "tie": 11640,
+    "unclear": 167
+   }
+  }
+ },
+ "v20": {
+  "code": {
+   "grace": 546,
+   "mordent": 863,
+   "other": 1,
+   "plain": 16319,
+   "short_trill": 2353,
+   "turn": 58
+  },
+  "eligible": 20140
+ }
+}

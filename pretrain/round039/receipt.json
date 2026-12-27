@@ -1,0 +1,266 @@
+{
+ "checkpoint": {
+  "site": "53e7827f480f9160ea9df88c0819a414d0725220",
+  "ui": "fb01970f71ff323a0fa2a21dc4e5e79996bdd954f2e4d039e15263d7abc03d8e",
+  "bridge": "28be51686cae6023cebb21f7822f6516610686de816a8305076689cc49c74b25",
+  "release": "1db03ce80c5d94d5602e846010b8ab3be66b2eb5ebf87982d95d3fef430c4db1",
+  "source": "player-4229d35dfbfe",
+  "checkout": "b91624af0f989cd78ee338aed4b63bd7dbe67fb5",
+  "entry": "reader.chains",
+  "engine": "Pyodide v314.0.8",
+  "members": 330,
+  "model": "c62a35688a04e33beefb675fbd6d6a41ca64986f73c839c4e99ca72a4f4947e7",
+  "checkpoint": "4229d35dfbfe256c6096847fde5552cd1b0d469aa530d32fadce3c116241cdea",
+  "wholeScoreLimit": 32,
+  "transportBridge": "ec75a9ad81cfc508ba8f3feaacbdc5714da73fd0973fe0a7115cf9f584a80611",
+  "session": "af3666285bcd488df9ad6d4ba76d2a3f8734e7dee1151b7a1cf9f1411e48b20a"
+ },
+ "comparisons": 6,
+ "contacts": 1297,
+ "historical_links": 170,
+ "original_seed": true,
+ "retry": "same change as R038",
+ "prior": {
+  "round028": {
+   "requests": 96,
+   "joins": 240,
+   "ordinary": 219,
+   "trial": 222,
+   "complete_before": 82,
+   "complete_after": 84
+  },
+  "round035": {
+   "requests": 96,
+   "joins": 240,
+   "ordinary": 238,
+   "trial": 238,
+   "complete_before": 94,
+   "complete_after": 94
+  },
+  "round038": {
+   "requests": 96,
+   "joins": 240,
+   "ordinary": 224,
+   "trial": 230,
+   "complete_before": 83,
+   "complete_after": 89
+  }
+ },
+ "transfer": {
+  "requests": 96,
+  "designs": 12,
+  "written": 288,
+  "old": {
+   "played": 96,
+   "all_correct": 66,
+   "native_complete": 66,
+   "correct": 243,
+   "joins": 288,
+   "faults": {
+    "tie": 34,
+    "ranks": 24,
+    "coverage": 20,
+    "third": 5
+   },
+   "tie_modes": {
+    "from_seventh": 177,
+    "earlier_through_probe": 74,
+    "renewed": 29,
+    "released": 5,
+    "earlier_short": 3
+   },
+   "potential_early_extensions": 29,
+   "failed_with_candidate": 17,
+   "target_probe": 243
+  },
+  "new": {
+   "played": 96,
+   "all_correct": 75,
+   "native_complete": 75,
+   "correct": 256,
+   "joins": 288,
+   "faults": {
+    "tie": 24,
+    "ranks": 18,
+    "coverage": 16,
+    "third": 3
+   },
+   "tie_modes": {
+    "from_seventh": 178,
+    "earlier_through_probe": 83,
+    "renewed": 21,
+    "released": 3,
+    "earlier_short": 3
+   },
+   "potential_early_extensions": 19,
+   "failed_with_candidate": 7,
+   "target_probe": 251
+  },
+  "changed": 9,
+  "proofs": 9,
+  "changed_designs": 5,
+  "unchanged": 87,
+  "gained": 9,
+  "lost": 0,
+  "improved_by_role": {
+   "return": 9,
+   "pre-ending": 4
+  },
+  "lost_by_role": {},
+  "gained_positions": 13,
+  "lost_positions": 0,
+  "right_attacks_before": 940,
+  "right_attacks_after": 851,
+  "upper_activity_before": 645,
+  "upper_activity_after": 558,
+  "additional_omissions": 3,
+  "initial_fault_open": [
+   4,
+   9,
+   13,
+   34,
+   35,
+   37,
+   38,
+   39,
+   61,
+   73,
+   77,
+   82,
+   85,
+   86,
+   87
+  ],
+  "left_locked": 203,
+  "earlier_right_locked": 493,
+  "later_new_fingers": 16,
+  "target_probe": {
+   "gained": 8,
+   "lost": 0
+  },
+  "approach_probe": {
+   "gained": 6,
+   "lost": 0
+  }
+ },
+ "restoration": {
+  "total": 9,
+  "played": 4,
+  "at_extension": 3,
+  "attacks": [
+   940,
+   851,
+   859
+  ]
+ },
+ "continuity": {
+  "first": {
+   "attempted": 17,
+   "verified": 17,
+   "declined": 0,
+   "contacts": 665
+  },
+  "finish": {
+   "attempted": 17,
+   "verified": 17,
+   "declined": 0,
+   "contacts": 1823
+  },
+  "full": {
+   "attempted": 17,
+   "verified": 17,
+   "declined": 0,
+   "contacts": 1847
+  }
+ },
+ "guards": {
+  "left": 118,
+  "earlier_right": 176,
+  "transfers": 0,
+  "declined_tests": 54,
+  "sources": 13,
+  "joins": 32,
+  "corrected": 6,
+  "transfers_in_declines": 2,
+  "faults_before": 16,
+  "faults_after": 10
+ },
+ "activity": {
+  "old": {
+   "right": 1664,
+   "nonbasic": 1185,
+   "outside": 515,
+   "active_readings": 17
+  },
+  "new": {
+   "right": 1515,
+   "nonbasic": 1037,
+   "outside": 433,
+   "active_readings": 17
+  },
+  "right": {
+   "gain": 0,
+   "loss": 149,
+   "more": 0,
+   "less": 16,
+   "same": 1
+  },
+  "nonbasic": {
+   "gain": 3,
+   "loss": 151,
+   "more": 1,
+   "less": 16,
+   "same": 0
+  },
+  "readings": 17
+ },
+ "fewer_reservations": {
+  "first": {
+   "plans": 17,
+   "changed": 10,
+   "extra_right": 26,
+   "extra_after": 26,
+   "extra_ornament": 31,
+   "identical": 3,
+   "lost": 4
+  },
+  "faults": {
+   "plans": 17,
+   "identical": 8,
+   "changed": 8,
+   "extra_right": 22,
+   "extra_after": 22,
+   "extra_ornament": 26,
+   "lost": 1
+  }
+ },
+ "hashes": {
+  "PLAN.md": "4106432b95c396cd0e520ff18b98f86af7c1843d4941bfae04e3b5cab2f63bf7",
+  "trial.py": "78dbef689cca7ed795aeda1e8ac286e0f452375dc2240f0049856ee1dd50e46b",
+  "hold39.py": "dd32378de4d01087141face99dbf7bac96a9928c94a75055fdef45b655776441",
+  "build.py": "50582c483bf11ad49b7467f6b48a2a92dbf0d006b76fc8e5bf6e1802b9ef8a55",
+  "pilot.json": "0223d7fd906d36bdbbb2cecf1efde6497e15255b88d20280ee3c894851cb2db7",
+  "replay.py": "71bd42cebbad4d7604f90ee6571639214fb17c1eeede7a7a04447f67fb2f321a",
+  "replay.json": "410cbc9d0c9ff7336ebeed4b0ae6152dfd3031294304a0bbf83c420bd981252d",
+  "continuity.py": "efb9fb890e311a0d7c0a0e5311b0a08545264f4cc6c4542c434c13fa08703803",
+  "continuity.json": "bc91c613c932bd48bb6c0a07d6c0d132792baf2872931a884fa08a196b5fcdee",
+  "auditions.py": "6501545f2b329b35157c5bb458ae2bfc129a72bc56f3d386ad6e4161b3abe8b4",
+  "links.mjs": "be05eb72173556206f3537151bdfe261e60996d16cc356ba534eace4e4d2b3a6",
+  "routes.mjs": "b1a418d2c8d189601ea3bdafae313589502f402d0087fdbd5351f10bc70cadae",
+  "receipt.py": "efa12d461f06fd09ec884af76b9bec179adf7abb45066b9219f778b225a5b8ed",
+  "guard/results.json": "852edae6a3351218a4d510d79586269c0718c054973de168b085212bfbd5811b",
+  "transfer/results.json": "711b509027f21843bed7e234f6cdb440b108e777c2333571bef38bfa00a22034",
+  "transfer/restore.json": "1634c9bb0c29370dda4d0d1b1d44c6c75b26f2cb564c45fdd9f11e001920295c",
+  "checks.json": "bc41701edaa808f82b80ab52450643250d46ad421682cdab733d12c3f5843011",
+  "selection/results.json": "39fda1a2586abd540f1442464a614642096e1e25fdbbab20ed6d1026ed35822c",
+  "activity/results.json": "f4e8f806d94657b556d38357c74d862911069687b31829ffa012f511822c70fa",
+  "failures/results.json": "2ddde2c7aec8ee8d9b8601747e52c24a06b7add5a42a0c312bb4a529b1b6200f",
+  "octave/results.json": "c52048878a97d7101ab92f31167576213a08e68426561393d3db5ab4e72b6b0f",
+  "accepted.json": "4f66df8ea588cb9b10be9a0aa823f8c5989971ca1a623d70cfad21148249f6bc",
+  "parity.json": "549174653294c0cc9dcda533ed80cedb5151091084479a68ce5fce891c85104c",
+  "takes.json": "f25d854575f41de4519ee4bb3347ecf4c4551a17bf14c0c13941385d5a78c7ea",
+  "worker.json": "547a72e6b48ee7fc9c47cebc0b9f4b13d3df91b1003fe22ec29606d748c03622",
+  "routes.json": "1dee89726089162090a80bde5eec456784cf905586800b4cf9f066f920a9fe33",
+  "sound.json": "b16e62522e94d1e49b863cc6489a76fa7176a74d1dbd2f1aafe5a7350fd21275"
+ }
+}

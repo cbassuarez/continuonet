@@ -1,0 +1,562 @@
+{
+  "corpus": {
+    "ACoRD": {
+      "R023": {
+        "pairs": 5753,
+        "positive": 71,
+        "ranked_takes": 36,
+        "spans": 8308,
+        "takes": 105
+      },
+      "R027": {
+        "committed": 8308,
+        "matched": 2688,
+        "positive": 935,
+        "sites": 196,
+        "supervised": 5712,
+        "takes": 105
+      },
+      "R048_rises": {
+        "players": 6,
+        "rows": 283
+      },
+      "players": 7,
+      "takes": 175,
+      "train_takes": 105,
+      "works": 5
+    },
+    "archive_references": {
+      "division12": {
+        "donor_tags": 8,
+        "reflected": 0,
+        "signed_patterns": 2014,
+        "stored": 3832,
+        "with_relative_timing": 3106
+      },
+      "flourish11": {
+        "donor_tags": 8,
+        "reflected": 824,
+        "signed_patterns": 1068,
+        "stored": 1892,
+        "with_relative_timing": 1068
+      },
+      "gestures04": {
+        "crush": 63,
+        "return": 55,
+        "single": 48
+      },
+      "rules09": {
+        "books": {
+          "bovicelli": 6,
+          "dallacasa": 6,
+          "ganassi": 27,
+          "ortiz": 21,
+          "rognoni": 5
+        },
+        "by_use": {
+          "cadence": 42,
+          "division": 23
+        },
+        "id_count": 65,
+        "paths": 59,
+        "rows": 65
+      },
+      "scale13": {
+        "donor_tags": 8,
+        "reflected": 0,
+        "signed_patterns": 962,
+        "stored": 1790,
+        "with_relative_timing": 1445
+      },
+      "touch": {
+        "diminutions": 824,
+        "rolls": 2910
+      },
+      "touches": {
+        "labels": 24,
+        "rows": 9166,
+        "sites": 277,
+        "takes": 105
+      },
+      "union_no_reflections": {
+        "all_three_patterns": 337,
+        "signed_patterns": 2548,
+        "with_relative_timing": 3741
+      }
+    },
+    "prior_reports": {
+      "pretrain/round026/banks/inventory.json": "4a1e30e70e9bf6b664fd7340e9d2b99d64b1ece56f0c5ffab2b0e76c2fb3dd25",
+      "pretrain/round026/scale/coverage.json": "db10e3250ec0e3e06035ebea8a850cabea3aa2bcc6bc4b2e2a803b6a3ed0e3e8",
+      "pretrain/round027/precision/results.json": "18d8845cab123d4938f31703317a1f8671f67b12e4f59d708e25699da98db127",
+      "pretrain/round028/growth/inventory.json": "1065e3a93d8a2c6835eee6828e623bb5a01bf5768c4991759e9b4290c260e22b",
+      "pretrain/round028/growth/ledger.json": "13613f2a9a17ba14aee47bf9304ea3ef6d29a4daa2d4f1afd20f5cc2bfb0984a",
+      "pretrain/round031/evidence/counts.json": "0f12a1d0dc16ea7c7176d171edd087aee262d9264a1572da24d5566fd0d7ad9b",
+      "pretrain/round033/inventory.json": "1397881ebe055f4d76bf86b7a7bf5e951e0a7d5cf3c01a8dbf86163facf9ebbb",
+      "pretrain/round038/learning/results.json": "f4bdbdf7912e128f4b10adaa5a1d908c418ab43d541d402fd9c99bbceb57f389",
+      "pretrain/round045/learn/metrics.json": "db044e90668603570ee14fcd564b9b78382cba2c9939987dced4ac150ec7c3cc",
+      "pretrain/round045/learn/split.json": "e16635721c5eec8cf7ec3c1a34f72cef99a205257131fcdde8a9963d11f6da87",
+      "pretrain/round045/scale/summary.json": "3f961bb4651d14a17338ed0444e0db75534bfbf50c6df52d03de57bcc7b7b2f3",
+      "pretrain/round047/bass/counts.json": "bedf10e07286b19e96d7980e4a4187f474a74e0e9500dd7727078dd4eb1bb2b3",
+      "pretrain/round048/roll/results.json": "9148eb169078ad1d9335850e5c7a3d743d2615a5273ffa4429f1fb517387da36"
+    },
+    "synthetic": {
+      "R038": {
+        "positive": 238,
+        "proposals": 571,
+        "requests": 180,
+        "sites": 178
+      },
+      "R045": {
+        "dev": {
+          "designs": 7,
+          "windows": 746
+        },
+        "fit": {
+          "designs": 21,
+          "windows": 1736
+        },
+        "held": {
+          "designs": 6,
+          "windows": 421
+        }
+      }
+    },
+    "width_trials": {
+      "R022": [
+        {
+          "coefficients": 923,
+          "loss_mean": 0.396253
+        },
+        {
+          "coefficients": 9203,
+          "loss_mean": 0.3991
+        },
+        {
+          "coefficients": 92003,
+          "loss_mean": 0.409653
+        }
+      ],
+      "R045": [
+        {
+          "dev": 0.7446673313776652,
+          "loss": 0.7609668970108032,
+          "params": 878,
+          "width": 8
+        },
+        {
+          "dev": 0.5531014402707418,
+          "loss": 0.5299038489659628,
+          "params": 3422,
+          "width": 32
+        },
+        {
+          "dev": 0.5642507076263428,
+          "loss": 0.5242423017819723,
+          "params": 13598,
+          "width": 128
+        },
+        {
+          "dev": 0.566137949625651,
+          "loss": 0.5276293158531189,
+          "params": 33950,
+          "width": 320
+        }
+      ]
+    },
+    "written_training": {
+      "R008_period": {
+        "file_hashes": 712,
+        "files": 712,
+        "groups": 482,
+        "lines": 1824,
+        "templates": {
+          "all_mobile": 49060,
+          "all_shapes": 2652,
+          "covered_examples": 45861,
+          "mobile_within_bounds": 47733,
+          "supported": 927
+        },
+        "windows": 255184
+      },
+      "R022_R024": {
+        "files": 428,
+        "groups": 247,
+        "overlap_R008": 381,
+        "paired": 21077,
+        "rows": 121275
+      },
+      "R026_XML_only": {
+        "files": 129,
+        "grips": 173,
+        "grips_groups": 27,
+        "groups": 118,
+        "marked": 14,
+        "marked_groups": 7,
+        "marks": 849,
+        "marks_groups": 44,
+        "signs": 95602,
+        "signs_groups": 118
+      },
+      "R026_upper": {
+        "files": 158,
+        "groups": 141,
+        "hosts": 111567,
+        "marked": 1370
+      },
+      "R028_addition": {
+        "files": 120,
+        "grips": 5105,
+        "grips_groups": 63,
+        "groups": 75,
+        "marked": 114,
+        "marked_groups": 8,
+        "marks": 635,
+        "marks_groups": 42,
+        "signs": 48046,
+        "signs_groups": 70
+      },
+      "R031_cadence": {
+        "geometry": {
+          "all_mordents": 0,
+          "all_signs": 5,
+          "bass_disagrees": 1,
+          "clean_attacks": 2720,
+          "descending_semitone": 1,
+          "files": 14,
+          "groups": 14,
+          "half_M": 12,
+          "half_aligned": 12,
+          "half_editorial": 29,
+          "home_aligned": 33,
+          "home_editorial": 46,
+          "local_authentic_M": 11,
+          "local_authentic_aligned": 16,
+          "local_authentic_editorial": 26,
+          "local_authentic_m": 5,
+          "no_clean_arrival": 39
+        },
+        "marked": {
+          "approach": {
+            "half": 0,
+            "home": 0
+          },
+          "arrival": {
+            "half": 0,
+            "home": 0
+          },
+          "early": {
+            "half": 0,
+            "home": 0
+          }
+        }
+      },
+      "R033_dance": {
+        "C": {
+          "composers": 3,
+          "files": 3,
+          "pulses": 874,
+          "unique": 171
+        },
+        "G": {
+          "composers": 4,
+          "files": 10,
+          "pulses": 2216,
+          "unique": 256
+        },
+        "P": {
+          "composers": 2,
+          "files": 2,
+          "pulses": 429,
+          "unique": 99
+        },
+        "S": {
+          "composers": 3,
+          "files": 3,
+          "pulses": 123,
+          "unique": 68
+        }
+      },
+      "R047_lower": {
+        "original": {
+          "hosts": [
+            55183,
+            119
+          ],
+          "single_mordent": [
+            20,
+            4
+          ]
+        },
+        "upper_space": {
+          "hosts": [
+            3159,
+            90
+          ],
+          "single_mordent": [
+            2,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "instruments": {
+    "R052_transfer": {
+      "contacts": 8641,
+      "demand": {
+        "harpsichord": {
+          "calls": 7013,
+          "exact_root": 3522,
+          "neighbor": 3491,
+          "pitches": 45,
+          "range": [
+            36,
+            84
+          ],
+          "roots_used": 25,
+          "top_neighbor": [
+            [
+              67,
+              521
+            ],
+            [
+              69,
+              475
+            ],
+            [
+              65,
+              377
+            ],
+            [
+              79,
+              308
+            ],
+            [
+              77,
+              303
+            ]
+          ]
+        },
+        "organ4": {
+          "calls": 108,
+          "exact_root": 47,
+          "neighbor": 61,
+          "pitches": 22,
+          "range": [
+            53,
+            81
+          ],
+          "roots_used": 15,
+          "top_neighbor": [
+            [
+              69,
+              15
+            ],
+            [
+              67,
+              11
+            ],
+            [
+              71,
+              10
+            ],
+            [
+              57,
+              6
+            ],
+            [
+              55,
+              5
+            ]
+          ]
+        },
+        "organ8": {
+          "calls": 1628,
+          "exact_root": 783,
+          "neighbor": 845,
+          "pitches": 45,
+          "range": [
+            36,
+            84
+          ],
+          "roots_used": 25,
+          "top_neighbor": [
+            [
+              67,
+              119
+            ],
+            [
+              69,
+              114
+            ],
+            [
+              79,
+              84
+            ],
+            [
+              65,
+              80
+            ],
+            [
+              77,
+              76
+            ]
+          ]
+        },
+        "release": {
+          "calls": 7013,
+          "exact_root": 3487,
+          "neighbor": 3526,
+          "pitches": 45,
+          "range": [
+            36,
+            84
+          ],
+          "roots_used": 25,
+          "top_neighbor": [
+            [
+              67,
+              521
+            ],
+            [
+              69,
+              475
+            ],
+            [
+              65,
+              377
+            ],
+            [
+              79,
+              308
+            ],
+            [
+              77,
+              303
+            ]
+          ]
+        }
+      },
+      "derived_harp_octave": 0,
+      "hands": {
+        "L": 1473,
+        "R": 7168
+      },
+      "ordinary": {
+        "harpsichord 8": 96,
+        "organ 8": 21,
+        "organ 8+4": 3
+      },
+      "panel": "3b8a395c4d5381b4114eab0b434963d2e76491aacce05bd5a738017a248b094b"
+    },
+    "assets": {
+      "flac_bytes": 52303462,
+      "generated_room_bytes": 76411,
+      "identities": 100,
+      "independent_takes_per_slot": 1,
+      "mp3_bytes": 5433041,
+      "recorded_velocity_layers_per_slot": 1
+    },
+    "exact_range_step2": [
+      36,
+      84
+    ],
+    "layers": [
+      "harpsichord",
+      "release",
+      "organ8",
+      "organ4"
+    ],
+    "license": "VCSL CC0, player/SOURCES.md",
+    "map_commit": "b91624a",
+    "mapped": [
+      35,
+      85
+    ],
+    "release_root_replacement": [
+      58,
+      59
+    ],
+    "roots_per_layer": 25,
+    "sha256": {
+      "audio.js": "ffb581dbe047879bf97a65c5491a798f11ff67f6c29a5d5db2d976e6c9256afd",
+      "flac_fingerprint": "92e59980c0d9a9b2adaf567a9e2f507659f6ced4c04f9673f727092d665907e4",
+      "instrument.json": "34b8dd896cf0f3e813be479a982567fe6a7e310a3ec21d53bef946fc1204246b",
+      "mp3_fingerprint": "9866c7ce0f9b693447dabc4211c2285355122ae621569bfb39f725985de631dd",
+      "room.flac": "a2ffcec4074238c0c19f3cf5476700fb4f213c0324a2d0e5c16d784525adad3c"
+    },
+    "source_commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e"
+  },
+  "inventory_sha256": "2c2e8fd74fc8ef95bef729862f22bb7afedb4ff98d5d25d24adad91b520e16cb",
+  "packs": {
+    "R008": {
+      "asset_bytes": 7644910,
+      "assets": 56,
+      "calibration": 2,
+      "distinct_numbers": 20482,
+      "exact_array_dedup": 22318,
+      "files": 224,
+      "fit": 22436,
+      "lookup": 128941,
+      "nonzero": 20604,
+      "normalization": 64,
+      "numeric": 837295,
+      "prototype": 462,
+      "zip_bytes": 2458038,
+      "zip_sha256": "40ed871c597d8b014d075719028a16922a9d6665721fb384d8e748561c40a88c"
+    },
+    "R025": {
+      "asset_bytes": 8178397,
+      "assets": 82,
+      "calibration": 8,
+      "distinct_numbers": 28407,
+      "exact_array_dedup": 30676,
+      "files": 308,
+      "fit": 30920,
+      "lookup": 131051,
+      "nonzero": 28704,
+      "normalization": 456,
+      "numeric": 871641,
+      "prototype": 462,
+      "zip_bytes": 2789300,
+      "zip_sha256": "f2a3478e876e45a165e5bbf1b3862e4f565a643198040ede7bc0d4fbf058b13f"
+    },
+    "R052": {
+      "asset_bytes": 8196830,
+      "assets": 87,
+      "calibration": 83,
+      "collapse_dual_half_exact": 33643,
+      "distinct_numbers": 28914,
+      "exact_array_dedup": 35015,
+      "extra_float_views_as_byte": 195,
+      "files": 346,
+      "fit": 35259,
+      "half_scaled_copy": 1177,
+      "lookup": 131063,
+      "nonzero": 33006,
+      "normalization": 456,
+      "numeric": 876093,
+      "prototype": 486,
+      "ratio_vs_R008": 1.57154,
+      "zip_bytes": 2876595,
+      "zip_sha256": "d55947013383656b8ec7a313bf415c9368e129406f836074bf081ef2af088cbf"
+    },
+    "site": {
+      "asset_bytes": 7901041,
+      "assets": 59,
+      "calibration": 2,
+      "distinct_numbers": 24445,
+      "exact_array_dedup": 26559,
+      "files": 191,
+      "fit": 26677,
+      "lookup": 128941,
+      "nonzero": 24608,
+      "normalization": 64,
+      "numeric": 858301,
+      "prototype": 462,
+      "zip_bytes": 2320701,
+      "zip_sha256": "1db03ce80c5d94d5602e846010b8ab3be66b2eb5ebf87982d95d3fef430c4db1"
+    }
+  },
+  "weights_schema": "71da1ddcd76f3d48299401544dc8beb7a5f0014e2350ef6516c15526f83e9408"
+}

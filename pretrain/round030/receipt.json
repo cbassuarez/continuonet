@@ -1,0 +1,264 @@
+{
+  "checkpoint": {
+    "site": "53e7827f480f9160ea9df88c0819a414d0725220",
+    "ui": "fb01970f71ff323a0fa2a21dc4e5e79996bdd954f2e4d039e15263d7abc03d8e",
+    "bridge": "28be51686cae6023cebb21f7822f6516610686de816a8305076689cc49c74b25",
+    "release": "1db03ce80c5d94d5602e846010b8ab3be66b2eb5ebf87982d95d3fef430c4db1",
+    "source": "player-aaf652a923e2",
+    "checkout": "b91624af0f989cd78ee338aed4b63bd7dbe67fb5",
+    "entry": "reader.chains",
+    "engine": "Pyodide v314.0.8",
+    "members": 319,
+    "model": "88711d30e072f45de4ebb057dc7f3d199b6528ba010cf86442014eb683911e06",
+    "checkpoint": "aaf652a923e2ff6f7d0cf7364582a7ca22bfd25d0fbb120674a8354794db5c8c",
+    "wholeScoreLimit": 32,
+    "transportBridge": "ec75a9ad81cfc508ba8f3feaacbdc5714da73fd0973fe0a7115cf9f584a80611",
+    "session": "a3a27ca9dd6e30b3c84e2f98cb502bf77e659caeeae36d38c9936b09aafb002c"
+  },
+  "bytes": 2823025,
+  "controls": {
+    "Descending tetrachord": {
+      "sections": 3,
+      "bass": 13,
+      "notes": 77,
+      "peak_rms": 0.1284890659422609
+    },
+    "Chromatic lament": {
+      "sections": 1,
+      "bass": 6,
+      "notes": 26,
+      "peak_rms": 0.09204929531008028
+    },
+    "custom": {
+      "sections": 1,
+      "bass": 4,
+      "notes": 12,
+      "peak_rms": 0.11464415776188353
+    }
+  },
+  "probes": {
+    "major": {
+      "midi": "44b0a187365ee84b3ed9a8840728e6eff0932f067cd0ab6bcdce2591371408bd",
+      "events": 25,
+      "drawn": 21,
+      "B": -47,
+      "Bb": -74,
+      "lagMs": [
+        53,
+        46,
+        59,
+        61
+      ]
+    },
+    "minor": {
+      "midi": "8b47516a684ff6aaa891e1942ce4c1d609928f17e4bfc7c5a180b3f4ee8b9fdf",
+      "events": 25,
+      "drawn": 21,
+      "B": -54,
+      "Bb": -41,
+      "lagMs": [
+        65,
+        58,
+        77,
+        73
+      ]
+    },
+    "organ": {
+      "midi": "c2ff331ba2aaf9e2e33f7cbf01468c11dc2e1a5519544a62e0dbb103647468d1",
+      "events": 26,
+      "drawn": 22,
+      "B": -39,
+      "Bb": -79,
+      "lagMs": [
+        65,
+        58,
+        71,
+        89
+      ]
+    }
+  },
+  "figures": {
+    "held": 12,
+    "signed": 12,
+    "moving": 12
+  },
+  "direct": {
+    "all_distinct_ledgers": 172,
+    "all_distinct_midi": 161,
+    "repertoire": 10,
+    "repertoire_contacts": 561,
+    "repertoire_ledgers": 10,
+    "repertoire_midi": 10,
+    "requests": 175,
+    "requests_contacts": 13811,
+    "requests_distinct_ledgers": 164,
+    "requests_distinct_midi": 153,
+    "requests_ledgers": 175,
+    "requests_midi": 175
+  },
+  "ordinary": {
+    "held": 12,
+    "instructions": 9,
+    "moving": 12,
+    "requests": 175,
+    "signed": 12
+  },
+  "worker": 57,
+  "arrivals": {
+    "new": {
+      "played": 96,
+      "flight25": 2,
+      "fixed26": 9,
+      "assignments": 261,
+      "delays": 2
+    },
+    "controls": {
+      "played": 13,
+      "flight25": 4
+    },
+    "stress": {
+      "played": 192,
+      "flight25": 22,
+      "fixed26": 8,
+      "assignments": 236,
+      "delays": 2
+    },
+    "short": {
+      "played": 96,
+      "flight25": 7
+    }
+  },
+  "returns": {
+    "unchanged": 2,
+    "tamper": 14,
+    "changed": 8,
+    "withheld": 4,
+    "invalid": 8
+  },
+  "saved": 129,
+  "contacts": 9432,
+  "rounding_ms": 2.5,
+  "contrasts": 54,
+  "repeat": {
+    "pair": [
+      "history-pulse-short",
+      "history-pulse-full"
+    ],
+    "raw_pre": [
+      4.6819448471069336e-05,
+      4.680454730987549e-05
+    ],
+    "pre": 4.76837158203125e-07,
+    "peak": 0.5953975915908813,
+    "replay": 4.6819448471069336e-05
+  },
+  "statuses": {
+    "same activity": 6,
+    "distinct": 6,
+    "withheld": 5,
+    "no distinct note": 2
+  },
+  "counts": {
+    "8": {
+      "same": 334,
+      "no free gate": 422,
+      "switch": 7,
+      "source declined": 5
+    },
+    "16": {
+      "same": 332,
+      "no free gate": 425,
+      "switch": 6,
+      "source declined": 5
+    }
+  },
+  "continuous": {
+    "frozen": {
+      "jobs": 143,
+      "joins": 95,
+      "promises": 72,
+      "history": 1424,
+      "complete": 47,
+      "declined": 1
+    },
+    "confirm": {
+      "jobs": 144,
+      "joins": 96,
+      "promises": 86,
+      "history": 1368,
+      "complete": 48
+    },
+    "verify": {
+      "jobs": 144,
+      "joins": 96,
+      "promises": 80,
+      "history": 1536,
+      "complete": 48
+    }
+  },
+  "routes": [
+    "earlier-16-neighbor-harpsichord-320030-plain",
+    "earlier-16-neighbor-harpsichord-320030-stroke",
+    "earlier-16-rise-harpsichord-320030-plain",
+    "earlier-16-rise-harpsichord-320030-stroke",
+    "earlier-8-arc-harpsichord-320060-plain",
+    "earlier-8-arc-harpsichord-320060-stroke",
+    "earlier-8-neighbor-organ-320053-plain",
+    "earlier-8-neighbor-organ-320053-stroke",
+    "earlier-8-rise-harpsichord-320051-plain",
+    "earlier-8-rise-harpsichord-320051-stroke",
+    "earlier-8-rise-organ-320085-plain",
+    "earlier-8-rise-organ-320085-stroke"
+  ],
+  "edited": {
+    "accepted": 84,
+    "refused": 10,
+    "restored": 5
+  },
+  "live": {
+    "open": {
+      "events": 74,
+      "transfers": 0,
+      "duration": 23.30659,
+      "max_error_s": 3.552713678800501e-15,
+      "witness": "507ce869c6799b17a05c62d898f89f8b5d02f472830d7723f658ed2f5c1e22fa",
+      "midi": "460d824ff41a3accf462efa7f7d2c85fde7cf845f6a6379baae3b40c09b80c49",
+      "bass": 13,
+      "rms_floor": 0.09431012520571738,
+      "max_lag": 0.12869396371882225
+    },
+    "counted": {
+      "events": 205,
+      "transfers": 1,
+      "duration": 48.11609899999999,
+      "max_error_s": 7.105427357601002e-15,
+      "witness": "ade324711d05a8a29ebad14a53fa99c8eacc5ac5beda861f12538d9d17874ae6",
+      "midi": "26c0242a39b6b63461d2c344a1c52c5c854f1a4c19591343838140507fa8f5e9",
+      "bass": 36,
+      "rms_floor": 0.0896202062263594,
+      "max_lag": 0.1338651723356037
+    }
+  },
+  "sources": {
+    "guards": "03a444631dfda6f0b932d67bc901f1efc7dbda378ae41c30af39b4ad7618dbcf",
+    "takes": "38d3074e023668a3d2911777de6dff6e23f42703d5c734ecfc70f3ae3f019be1",
+    "live": "2f98ae663a090bee62baf7d138e0799d255fef7fd0619fb502ce5bb61cf85c53",
+    "listen/results": "f39f41938b3dd2c7d52a8c30c9a0085b4331a71d45db0622969b8f1d6cc0df1f",
+    "route": "4a9d0208e12481cf63fa171baeaf0ba4d9111781ea04e6031ea468e88e91115f",
+    "results": "93ed0a5105ca9040af399bca06c92dac0d1ac28e710fe9619a19dd868a8beead",
+    "continuity": "5a49e6f58677fb19a1ff34d76921c34def8e5d1e926dffc18f85360f8843f1eb",
+    "edits/results": "722ba33738a7658aa9a63879b89c0725b82a5a6035db413a506fd4b7102650fd",
+    "checks": "0728bd4b62f2ecd9ecc49817000b07d61036ad8cdd42a7a3a18362dd0a8fd727",
+    "worker": "e8c24109bea9ff7590caf47bb4c9efe28ba4d7dec1aec0e4c76e04c54d7f06c9",
+    "parity": "d6cbc51eded83fb2bd98254b70882e954481fe314c519491f9fb1298b9ac0b70",
+    "sound": "ca201e9dc714bbaf4e06e1f1944a3d905e0c4ad8f458cfbbfe94bd3b01f5ff0e",
+    "first-sampler": "18469d72871a029b3272f7a08c80c9dbbb2d25f9dab8dde1003437befbb085fc",
+    "noise": "e6fda223f6b3cbd2ec0da56f8940f1180b90af2e763202d8677354298fe26cf3",
+    "listen/repeat": "12cd242e8f382a4a3eff1fc4af26a54aba62070331a5ef21c91359c38493c680",
+    "cues/pairs": "ff43ef7ae9bce837816a66a614499e80c5fae4f53de019720b6bacaeec255fd5",
+    "cues/controls": "dd07da2213815b3739ee19ca28c4099b6a9c827f9d911ad416ccc6dc0fadee86",
+    "power/gates": "e8be176ebe875fd19d321011dd4b8668bf75ff52244452165d5fd41d68ba39e9",
+    "power/acord": "feb797d25a07531c0f284c5e44948bb78cf33fc5b6b4fdf389a3367801b14816",
+    "power/post": "ee04e224f90a02359b481bfa2c9d96a7158ccbb74727d3ac41e5c1257a8fafe8"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "model": "player-5ac06f1b0ab5",
+  "rows": [
+    {
+      "exercise": "C",
+      "seed": 3,
+      "mode": "breath",
+      "instrument": "harpsichord",
+      "outcome": "reference",
+      "restored": [],
+      "errors": [
+        "held_key"
+      ],
+      "source": "0a18e5404d8a10a535a9b52e063378707379932b1b15fe4113f1d2b289eb5e8b",
+      "selected": "0a18e5404d8a10a535a9b52e063378707379932b1b15fe4113f1d2b289eb5e8b"
+    },
+    {
+      "exercise": "G",
+      "seed": 24014,
+      "mode": "shift",
+      "instrument": "harpsichord",
+      "outcome": "reference",
+      "restored": [],
+      "errors": [
+        "earlier_finger"
+      ],
+      "source": "2f2d2bf1a4ddc0ca1b5508f926700ac14bf3f9f32a522eeca37b7d52f863bb7b",
+      "selected": "2f2d2bf1a4ddc0ca1b5508f926700ac14bf3f9f32a522eeca37b7d52f863bb7b"
+    },
+    {
+      "exercise": "G",
+      "seed": 24014,
+      "mode": "shift",
+      "instrument": "organ",
+      "outcome": "reference",
+      "restored": [],
+      "errors": [
+        "earlier_finger"
+      ],
+      "source": "3733a9059c3c36101dc286dbd500250048a053b16c22c0cc8df5f0171030add7",
+      "selected": "3733a9059c3c36101dc286dbd500250048a053b16c22c0cc8df5f0171030add7"
+    },
+    {
+      "exercise": "G",
+      "seed": 24017,
+      "mode": "shift",
+      "instrument": "harpsichord",
+      "outcome": "shift",
+      "restored": [],
+      "errors": [],
+      "source": "3be204c40934400b6875d15f53e5572305c5318dc0df4f0631b3a227ae8115c9",
+      "selected": "a9ffccfc213a1f741f00ee7dc6f5fb3e08bca743bdbfbbe87cce1ee1e3a1ce9a"
+    },
+    {
+      "exercise": "G",
+      "seed": 24017,
+      "mode": "shift",
+      "instrument": "organ",
+      "outcome": "shift",
+      "restored": [],
+      "errors": [],
+      "source": "da293cfb32d08701734c579c189eabccc0a9be425ca28ac5ad15bbbb7d38a2d3",
+      "selected": "464d181f7126665c9540cc3771d9557db0689267f756f664c7fe5ba6728e4fb3"
+    },
+    {
+      "exercise": "Bb",
+      "seed": 24014,
+      "mode": "shift",
+      "instrument": "harpsichord",
+      "outcome": "shift",
+      "restored": [],
+      "errors": [],
+      "source": "45dc900ca8e90e98fbdcc890c6493e88133ff7766ec423f1025aed487b0ed043",
+      "selected": "a1ed3107e6327fb5739ef0c9b31ce7257ae8ae5769d14415c0a4287c61516a7a"
+    },
+    {
+      "exercise": "Bb",
+      "seed": 24014,
+      "mode": "shift",
+      "instrument": "organ",
+      "outcome": "reference",
+      "restored": [],
+      "errors": [
+        "earlier_finger"
+      ],
+      "source": "20730d259932fa85a993932b1fc8f9ef4c54e7017669938ad2c082f0d203c78e",
+      "selected": "20730d259932fa85a993932b1fc8f9ef4c54e7017669938ad2c082f0d203c78e"
+    },
+    {
+      "exercise": "C to D minor",
+      "seed": 24032,
+      "mode": "shift",
+      "instrument": "organ",
+      "outcome": "shift",
+      "restored": [
+        15
+      ],
+      "errors": [],
+      "source": "f74a12cae42a00c57b44afe7a7bb0b62e78c6673835928f7a746350d8a6df5c7",
+      "selected": "6b51a297bb4ee57d3c3b05b3170aa75c87705511413f639b2c79342c6dc68e89"
+    },
+    {
+      "exercise": "C to D minor",
+      "seed": 24032,
+      "mode": "thin",
+      "instrument": "organ",
+      "outcome": "thin",
+      "restored": [
+        15
+      ],
+      "errors": [],
+      "source": "f74a12cae42a00c57b44afe7a7bb0b62e78c6673835928f7a746350d8a6df5c7",
+      "selected": "8636c12c9a2d7c82422c3d7008fc9aa4636224c5949a59bf16188e93027d6955"
+    }
+  ],
+  "conditional": {
+    "near": 0.9716219752885561,
+    "shift": 0.0008498113217858996,
+    "thin": 0.026678402067872125,
+    "breath": 0.0008498113217858996
+  },
+  "variants": {
+    "shift": {
+      "choice": "breath",
+      "grip": "full",
+      "breath": true,
+      "joint": "full_breath",
+      "gap_ms": 80.25
+    },
+    "thin": {
+      "choice": "breath",
+      "grip": "thin",
+      "breath": true,
+      "joint": "thin_breath",
+      "gap_ms": 80.25
+    },
+    "breath": {
+      "choice": "breath",
+      "grip": "full",
+      "breath": true,
+      "joint": "full_breath",
+      "gap_ms": 90.974
+    }
+  },
+  "hook_restoration": true,
+  "double_processing_rejected": true,
+  "tuning": true
+}

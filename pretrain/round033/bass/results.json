@@ -1,0 +1,4143 @@
+{
+ "archive": {
+  "PDMX.csv": "30392ccf38bb63ce70e7afae70f9c88c",
+  "metadata.tar.gz": "5bc79445090dd2fe5e96cffa77a3461c",
+  "mxl.tar.gz": "49ffd75ecf5489c0be6d41182eb11ff7"
+ },
+ "shared": [],
+ "summary": {
+  "12/8": {
+   "editor": {
+    "held": {
+     "G": {
+      "actual": 0.012455,
+      "composers": 2,
+      "n": 201,
+      "near": 0.25,
+      "pooled": 0.207374,
+      "pooled_brier": 0.037499,
+      "swapped": 0.301365,
+      "swapped_brier": 0.068727,
+      "title": 0.309738,
+      "title_brier": 0.071919,
+      "works": 4
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "repeat": {
+     "G": {
+      "actual": 0.005952,
+      "composers": 2,
+      "n": 175,
+      "near": 0.916667,
+      "pooled": 0.222379,
+      "pooled_brier": 0.04073,
+      "swapped": 0.341926,
+      "swapped_brier": 0.084184,
+      "title": 0.298206,
+      "title_brier": 0.066982,
+      "works": 4
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "short": {
+     "G": {
+      "actual": 0.940543,
+      "composers": 2,
+      "n": 201,
+      "near": 0.25,
+      "pooled": 0.30238,
+      "pooled_brier": 0.074807,
+      "swapped": 0.353002,
+      "swapped_brier": 0.092228,
+      "title": 0.394299,
+      "title_brier": 0.10886,
+      "works": 4
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "step": {
+     "G": {
+      "actual": 0.264472,
+      "composers": 2,
+      "n": 175,
+      "near": 1.0,
+      "pooled": 0.716899,
+      "pooled_brier": 0.261848,
+      "swapped": 0.874166,
+      "swapped_brier": 0.337702,
+      "title": 0.620897,
+      "title_brier": 0.214322,
+      "works": 4
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    }
+   },
+   "expanded": {
+    "held": {
+     "G": {
+      "actual": 0.012455,
+      "composers": 2,
+      "n": 201,
+      "near": 0.166667,
+      "pieces": {
+       "130386": [
+        0.03125,
+        0.0,
+        0.24921,
+        0.32201,
+        0.26647
+       ],
+       "130392": [
+        0.0,
+        1.0,
+        0.20252,
+        0.28768,
+        0.22314
+       ],
+       "130604": [
+        0.04348,
+        0.0,
+        0.26748,
+        0.33545,
+        0.28342
+       ],
+       "5917090": [
+        0.0,
+        0.0,
+        0.19234,
+        0.30443,
+        0.28768
+       ]
+      },
+      "pooled": 0.216036,
+      "pooled_brier": 0.040001,
+      "swapped": 0.272679,
+      "swapped_brier": 0.058723,
+      "title": 0.309738,
+      "title_brier": 0.071919,
+      "works": 4
+     },
+     "S": {
+      "actual": 0.05,
+      "composers": 2,
+      "n": 24,
+      "near": 0.0,
+      "pieces": {
+       "1023551": [
+        0.1,
+        0.0,
+        0.34742,
+        0.39754,
+        0.40775
+       ],
+       "5003960": [
+        0.0,
+        0.0,
+        0.21274,
+        0.35667,
+        0.19234
+       ]
+      },
+      "pooled": 0.28008,
+      "pooled_brier": 0.066173,
+      "swapped": 0.300044,
+      "swapped_brier": 0.073503,
+      "title": 0.377109,
+      "title_brier": 0.10125,
+      "works": 2
+     }
+    },
+    "repeat": {
+     "G": {
+      "actual": 0.005952,
+      "composers": 2,
+      "n": 175,
+      "near": 0.833333,
+      "pieces": {
+       "130386": [
+        0.03571,
+        0.0,
+        0.26298,
+        0.32692,
+        0.26298
+       ],
+       "130392": [
+        0.0,
+        1.0,
+        0.21131,
+        0.28768,
+        0.21131
+       ],
+       "130604": [
+        0.0,
+        1.0,
+        0.21131,
+        0.28768,
+        0.21131
+       ],
+       "5917090": [
+        0.0,
+        1.0,
+        0.21622,
+        0.29565,
+        0.33647
+       ]
+      },
+      "pooled": 0.222379,
+      "pooled_brier": 0.04073,
+      "swapped": 0.282503,
+      "swapped_brier": 0.062642,
+      "title": 0.298206,
+      "title_brier": 0.066982,
+      "works": 4
+     },
+     "S": {
+      "actual": 0.035714,
+      "composers": 2,
+      "n": 23,
+      "near": 0.0,
+      "pieces": {
+       "1023551": [
+        0.0,
+        0.0,
+        0.21622,
+        0.33647,
+        0.29565
+       ],
+       "5003960": [
+        0.07143,
+        0.0,
+        0.30003,
+        0.36615,
+        0.30003
+       ]
+      },
+      "pooled": 0.258128,
+      "pooled_brier": 0.056989,
+      "swapped": 0.297842,
+      "swapped_brier": 0.07084,
+      "title": 0.351313,
+      "title_brier": 0.089923,
+      "works": 2
+     }
+    },
+    "short": {
+     "G": {
+      "actual": 0.940543,
+      "composers": 2,
+      "n": 201,
+      "near": 0.166667,
+      "pieces": {
+       "130386": [
+        0.90625,
+        0.0,
+        0.35311,
+        0.39068,
+        0.37723
+       ],
+       "130392": [
+        0.78049,
+        0.0,
+        0.52745,
+        0.52884,
+        0.52683
+       ],
+       "130604": [
+        0.95652,
+        1.0,
+        0.28342,
+        0.33545,
+        0.31742
+       ],
+       "5917090": [
+        1.0,
+        0.0,
+        0.23106,
+        0.37028,
+        0.28768
+       ]
+      },
+      "pooled": 0.309524,
+      "pooled_brier": 0.076955,
+      "swapped": 0.347421,
+      "swapped_brier": 0.090182,
+      "title": 0.394299,
+      "title_brier": 0.10886,
+      "works": 4
+     },
+     "S": {
+      "actual": 0.9,
+      "composers": 2,
+      "n": 24,
+      "near": 0.0,
+      "pieces": {
+       "1023551": [
+        0.8,
+        0.0,
+        0.50052,
+        0.5074,
+        0.53081
+       ],
+       "5003960": [
+        1.0,
+        0.0,
+        0.27396,
+        0.43078,
+        0.23106
+       ]
+      },
+      "pooled": 0.387243,
+      "pooled_brier": 0.108733,
+      "swapped": 0.380932,
+      "swapped_brier": 0.107271,
+      "title": 0.469094,
+      "title_brier": 0.1425,
+      "works": 2
+     }
+    },
+    "step": {
+     "G": {
+      "actual": 0.264472,
+      "composers": 2,
+      "n": 175,
+      "near": 1.0,
+      "pieces": {
+       "130386": [
+        0.28571,
+        1.0,
+        0.81896,
+        0.63513,
+        0.9385
+       ],
+       "130392": [
+        0.20588,
+        1.0,
+        0.85594,
+        0.60827,
+        1.00156
+       ],
+       "130604": [
+        0.09524,
+        1.0,
+        0.90718,
+        0.57104,
+        1.08897
+       ],
+       "5917090": [
+        0.33333,
+        1.0,
+        0.68907,
+        0.63698,
+        0.83369
+       ]
+      },
+      "pooled": 0.774884,
+      "pooled_brier": 0.290078,
+      "swapped": 0.921684,
+      "swapped_brier": 0.358827,
+      "title": 0.620897,
+      "title_brier": 0.214322,
+      "works": 4
+     },
+     "S": {
+      "actual": 0.781746,
+      "composers": 2,
+      "n": 23,
+      "near": 1.0,
+      "pieces": {
+       "1023551": [
+        0.77778,
+        1.0,
+        0.70014,
+        0.57245,
+        0.9164
+       ],
+       "5003960": [
+        0.78571,
+        1.0,
+        0.80278,
+        0.57028,
+        0.93079
+       ]
+      },
+      "pooled": 0.751459,
+      "pooled_brier": 0.278887,
+      "swapped": 0.923593,
+      "swapped_brier": 0.361047,
+      "title": 0.571368,
+      "title_brier": 0.190484,
+      "works": 2
+     }
+    }
+   },
+   "expanded_unique": {
+    "held": {
+     "G": {
+      "actual": 0.012802,
+      "composers": 2,
+      "n": 101,
+      "near": 0.166667,
+      "pooled": 0.216695,
+      "pooled_brier": 0.040261,
+      "swapped": 0.27316,
+      "swapped_brier": 0.058931,
+      "title": 0.310355,
+      "title_brier": 0.072183,
+      "works": 4
+     },
+     "S": {
+      "actual": 0.05,
+      "composers": 2,
+      "n": 23,
+      "near": 0.0,
+      "pooled": 0.280283,
+      "pooled_brier": 0.066234,
+      "swapped": 0.30033,
+      "swapped_brier": 0.0736,
+      "title": 0.377109,
+      "title_brier": 0.10125,
+      "works": 2
+     }
+    },
+    "repeat": {
+     "G": {
+      "actual": 0.00641,
+      "composers": 2,
+      "n": 89,
+      "near": 0.833333,
+      "pooled": 0.225426,
+      "pooled_brier": 0.041758,
+      "swapped": 0.286149,
+      "swapped_brier": 0.064041,
+      "title": 0.299016,
+      "title_brier": 0.067328,
+      "works": 4
+     },
+     "S": {
+      "actual": 0.038462,
+      "composers": 2,
+      "n": 22,
+      "near": 0.0,
+      "pooled": 0.263901,
+      "pooled_brier": 0.059245,
+      "swapped": 0.302594,
+      "swapped_brier": 0.072796,
+      "title": 0.356258,
+      "title_brier": 0.092086,
+      "works": 2
+     }
+    },
+    "short": {
+     "G": {
+      "actual": 0.941899,
+      "composers": 2,
+      "n": 101,
+      "near": 0.166667,
+      "pooled": 0.307076,
+      "pooled_brier": 0.075955,
+      "swapped": 0.345809,
+      "swapped_brier": 0.089459,
+      "title": 0.391829,
+      "title_brier": 0.107764,
+      "works": 4
+     },
+     "S": {
+      "actual": 0.9,
+      "composers": 2,
+      "n": 23,
+      "near": 0.0,
+      "pooled": 0.386632,
+      "pooled_brier": 0.108512,
+      "swapped": 0.380018,
+      "swapped_brier": 0.106938,
+      "title": 0.469094,
+      "title_brier": 0.1425,
+      "works": 2
+     }
+    },
+    "step": {
+     "G": {
+      "actual": 0.264291,
+      "composers": 2,
+      "n": 89,
+      "near": 1.0,
+      "pooled": 0.768391,
+      "pooled_brier": 0.28695,
+      "swapped": 0.910135,
+      "swapped_brier": 0.353687,
+      "title": 0.62083,
+      "title_brier": 0.21429,
+      "works": 4
+     },
+     "S": {
+      "actual": 0.773504,
+      "composers": 2,
+      "n": 22,
+      "near": 1.0,
+      "pooled": 0.752009,
+      "pooled_brier": 0.279173,
+      "swapped": 0.918521,
+      "swapped_brier": 0.358589,
+      "title": 0.578553,
+      "title_brier": 0.193919,
+      "works": 2
+     }
+    }
+   },
+   "external": {
+    "held": {
+     "G": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     },
+     "S": {
+      "actual": 0.066667,
+      "composers": 1,
+      "n": 34,
+      "near": 0.5,
+      "pieces": {
+       "c06n05_siciliene": [
+        0.0,
+        0.0,
+        0.15517,
+        0.22314,
+        0.19234
+       ],
+       "c07n06_siciliene": [
+        0.13333,
+        1.0,
+        0.39312,
+        0.40798,
+        0.39911
+       ]
+      },
+      "pooled": 0.274144,
+      "pooled_brier": 0.068161,
+      "swapped": 0.295722,
+      "swapped_brier": 0.073952,
+      "title": 0.315563,
+      "title_brier": 0.08,
+      "works": 2
+     }
+    },
+    "repeat": {
+     "G": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     },
+     "S": {
+      "actual": 0.0,
+      "composers": 1,
+      "n": 30,
+      "near": 0.0,
+      "pieces": {
+       "c06n05_siciliene": [
+        0.0,
+        0.0,
+        0.15763,
+        0.21131,
+        0.18709
+       ],
+       "c07n06_siciliene": [
+        0.0,
+        0.0,
+        0.15763,
+        0.21131,
+        0.18709
+       ]
+      },
+      "pooled": 0.157629,
+      "pooled_brier": 0.021267,
+      "swapped": 0.187095,
+      "swapped_brier": 0.029116,
+      "title": 0.211309,
+      "title_brier": 0.036281,
+      "works": 2
+     }
+    },
+    "short": {
+     "G": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     },
+     "S": {
+      "actual": 0.766667,
+      "composers": 1,
+      "n": 34,
+      "near": 0.5,
+      "pieces": {
+       "c06n05_siciliene": [
+        1.0,
+        0.0,
+        0.19812,
+        0.2657,
+        0.23106
+       ],
+       "c07n06_siciliene": [
+        0.53333,
+        1.0,
+        0.90661,
+        0.82084,
+        0.85982
+       ]
+      },
+      "pooled": 0.552364,
+      "pooled_brier": 0.181762,
+      "swapped": 0.545436,
+      "swapped_brier": 0.179619,
+      "title": 0.543273,
+      "title_brier": 0.178889,
+      "works": 2
+     }
+    },
+    "step": {
+     "G": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     },
+     "S": {
+      "actual": 0.313397,
+      "composers": 1,
+      "n": 30,
+      "near": 0.0,
+      "pieces": {
+       "c06n05_siciliene": [
+        0.26316,
+        0.0,
+        0.70205,
+        0.95632,
+        0.59111
+       ],
+       "c07n06_siciliene": [
+        0.36364,
+        0.0,
+        0.69835,
+        0.87694,
+        0.65642
+       ]
+      },
+      "pooled": 0.7002,
+      "pooled_brier": 0.253526,
+      "swapped": 0.623762,
+      "swapped_brier": 0.216055,
+      "title": 0.916627,
+      "title_brier": 0.35538,
+      "works": 2
+     }
+    }
+   },
+   "primary": {
+    "held": {
+     "G": {
+      "actual": 0.012455,
+      "composers": 2,
+      "n": 201,
+      "near": 0.25,
+      "pieces": {
+       "130386": [
+        0.03125,
+        0.5,
+        0.23262,
+        0.32201,
+        0.32201
+       ],
+       "130392": [
+        0.0,
+        0.5,
+        0.18232,
+        0.28768,
+        0.28768
+       ],
+       "130604": [
+        0.04348,
+        0.5,
+        0.2523,
+        0.33545,
+        0.33545
+       ],
+       "5917090": [
+        0.0,
+        0.0,
+        0.19234,
+        0.30443,
+        0.28768
+       ]
+      },
+      "pooled": 0.207374,
+      "pooled_brier": 0.037499,
+      "swapped": 0.301365,
+      "swapped_brier": 0.068727,
+      "title": 0.309738,
+      "title_brier": 0.071919,
+      "works": 4
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "repeat": {
+     "G": {
+      "actual": 0.005952,
+      "composers": 2,
+      "n": 175,
+      "near": 0.916667,
+      "pieces": {
+       "130386": [
+        0.03571,
+        0.5,
+        0.26298,
+        0.32692,
+        0.3692
+       ],
+       "130392": [
+        0.0,
+        1.0,
+        0.21131,
+        0.28768,
+        0.33647
+       ],
+       "130604": [
+        0.0,
+        1.0,
+        0.21131,
+        0.28768,
+        0.33647
+       ],
+       "5917090": [
+        0.0,
+        1.0,
+        0.21622,
+        0.29565,
+        0.33647
+       ]
+      },
+      "pooled": 0.222379,
+      "pooled_brier": 0.04073,
+      "swapped": 0.341926,
+      "swapped_brier": 0.084184,
+      "title": 0.298206,
+      "title_brier": 0.066982,
+      "works": 4
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "short": {
+     "G": {
+      "actual": 0.940543,
+      "composers": 2,
+      "n": 201,
+      "near": 0.25,
+      "pieces": {
+       "130386": [
+        0.90625,
+        0.5,
+        0.33321,
+        0.39068,
+        0.39068
+       ],
+       "130392": [
+        0.78049,
+        0.5,
+        0.53561,
+        0.52884,
+        0.52884
+       ],
+       "130604": [
+        0.95652,
+        0.5,
+        0.2523,
+        0.33545,
+        0.33545
+       ],
+       "5917090": [
+        1.0,
+        0.0,
+        0.23106,
+        0.37028,
+        0.28768
+       ]
+      },
+      "pooled": 0.30238,
+      "pooled_brier": 0.074807,
+      "swapped": 0.353002,
+      "swapped_brier": 0.092228,
+      "title": 0.394299,
+      "title_brier": 0.10886,
+      "works": 4
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "step": {
+     "G": {
+      "actual": 0.264472,
+      "composers": 2,
+      "n": 175,
+      "near": 1.0,
+      "pieces": {
+       "130386": [
+        0.28571,
+        1.0,
+        0.73039,
+        0.63513,
+        0.86168
+       ],
+       "130392": [
+        0.20588,
+        1.0,
+        0.74309,
+        0.60827,
+        0.9086
+       ],
+       "130604": [
+        0.09524,
+        1.0,
+        0.76069,
+        0.57104,
+        0.97364
+       ],
+       "5917090": [
+        0.33333,
+        1.0,
+        0.68907,
+        0.63698,
+        0.83369
+       ]
+      },
+      "pooled": 0.716899,
+      "pooled_brier": 0.261848,
+      "swapped": 0.874166,
+      "swapped_brier": 0.337702,
+      "title": 0.620897,
+      "title_brier": 0.214322,
+      "works": 4
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    }
+   },
+   "same_role": {
+    "held": {
+     "G": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "repeat": {
+     "G": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "short": {
+     "G": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "step": {
+     "G": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    }
+   },
+   "unique": {
+    "held": {
+     "G": {
+      "actual": 0.012802,
+      "composers": 2,
+      "n": 101,
+      "near": 0.25,
+      "pooled": 0.208073,
+      "pooled_brier": 0.037771,
+      "swapped": 0.301746,
+      "swapped_brier": 0.068901,
+      "title": 0.310355,
+      "title_brier": 0.072183,
+      "works": 4
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "repeat": {
+     "G": {
+      "actual": 0.00641,
+      "composers": 2,
+      "n": 89,
+      "near": 0.916667,
+      "pooled": 0.225426,
+      "pooled_brier": 0.041758,
+      "swapped": 0.346113,
+      "swapped_brier": 0.085922,
+      "title": 0.299016,
+      "title_brier": 0.067328,
+      "works": 4
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "short": {
+     "G": {
+      "actual": 0.941899,
+      "composers": 2,
+      "n": 101,
+      "near": 0.25,
+      "pooled": 0.29963,
+      "pooled_brier": 0.073718,
+      "swapped": 0.351513,
+      "swapped_brier": 0.091551,
+      "title": 0.391829,
+      "title_brier": 0.107764,
+      "works": 4
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "step": {
+     "G": {
+      "actual": 0.264291,
+      "composers": 2,
+      "n": 89,
+      "near": 1.0,
+      "pooled": 0.711382,
+      "pooled_brier": 0.2591,
+      "swapped": 0.860898,
+      "swapped_brier": 0.331581,
+      "title": 0.62083,
+      "title_brier": 0.21429,
+      "works": 4
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    }
+   }
+  },
+  "3/4": {
+   "editor": {
+    "held": {
+     "C": {
+      "actual": 0.441478,
+      "composers": 6,
+      "n": 867,
+      "near": 0.833333,
+      "pooled": 0.714067,
+      "pooled_brier": 0.260441,
+      "swapped": 0.764856,
+      "swapped_brier": 0.284688,
+      "title": 0.705402,
+      "title_brier": 0.255983,
+      "works": 7
+     },
+     "P": {
+      "actual": 0.692784,
+      "composers": 2,
+      "n": 303,
+      "near": 0.5,
+      "pooled": 0.714515,
+      "pooled_brier": 0.260653,
+      "swapped": 0.731881,
+      "swapped_brier": 0.269307,
+      "title": 0.659477,
+      "title_brier": 0.233166,
+      "works": 2
+     }
+    },
+    "repeat": {
+     "C": {
+      "actual": 0.176983,
+      "composers": 6,
+      "n": 751,
+      "near": 0.416667,
+      "pooled": 0.47524,
+      "pooled_brier": 0.148353,
+      "swapped": 0.502634,
+      "swapped_brier": 0.159235,
+      "title": 0.483083,
+      "title_brier": 0.15136,
+      "works": 7
+     },
+     "P": {
+      "actual": 0.21028,
+      "composers": 2,
+      "n": 217,
+      "near": 0.0,
+      "pooled": 0.535557,
+      "pooled_brier": 0.172848,
+      "swapped": 0.512405,
+      "swapped_brier": 0.165388,
+      "title": 0.67069,
+      "title_brier": 0.236632,
+      "works": 2
+     }
+    },
+    "short": {
+     "C": {
+      "actual": 0.221224,
+      "composers": 6,
+      "n": 867,
+      "near": 0.833333,
+      "pooled": 0.547978,
+      "pooled_brier": 0.179581,
+      "swapped": 0.550745,
+      "swapped_brier": 0.18014,
+      "title": 0.566996,
+      "title_brier": 0.18815,
+      "works": 7
+     },
+     "P": {
+      "actual": 0.031041,
+      "composers": 2,
+      "n": 303,
+      "near": 1.0,
+      "pooled": 0.350279,
+      "pooled_brier": 0.089102,
+      "swapped": 0.390786,
+      "swapped_brier": 0.106575,
+      "title": 0.340663,
+      "title_brier": 0.085272,
+      "works": 2
+     }
+    },
+    "step": {
+     "C": {
+      "actual": 0.299253,
+      "composers": 6,
+      "n": 751,
+      "near": 0.833333,
+      "pooled": 0.61747,
+      "pooled_brier": 0.212632,
+      "swapped": 0.597782,
+      "swapped_brier": 0.204544,
+      "title": 0.624491,
+      "title_brier": 0.215931,
+      "works": 7
+     },
+     "P": {
+      "actual": 0.120385,
+      "composers": 2,
+      "n": 217,
+      "near": 1.0,
+      "pooled": 0.440031,
+      "pooled_brier": 0.130564,
+      "swapped": 0.461822,
+      "swapped_brier": 0.139595,
+      "title": 0.47655,
+      "title_brier": 0.146037,
+      "works": 2
+     }
+    }
+   },
+   "keyboard_unique": {
+    "held": {
+     "C": {
+      "actual": 0.361111,
+      "composers": 3,
+      "n": 75,
+      "near": 0.0,
+      "pooled": 0.663336,
+      "pooled_brier": 0.235115,
+      "swapped": 0.654023,
+      "swapped_brier": 0.230644,
+      "title": 0.676008,
+      "title_brier": 0.241255,
+      "works": 3
+     },
+     "P": {
+      "actual": 0.357814,
+      "composers": 2,
+      "n": 83,
+      "near": 0.0,
+      "pooled": 0.65218,
+      "pooled_brier": 0.229796,
+      "swapped": 0.651219,
+      "swapped_brier": 0.229349,
+      "title": 0.665489,
+      "title_brier": 0.236239,
+      "works": 2
+     }
+    },
+    "repeat": {
+     "C": {
+      "actual": 0.2,
+      "composers": 3,
+      "n": 71,
+      "near": 0.0,
+      "pooled": 0.574395,
+      "pooled_brier": 0.185311,
+      "swapped": 0.557781,
+      "swapped_brier": 0.183569,
+      "title": 0.615943,
+      "title_brier": 0.206296,
+      "works": 3
+     },
+     "P": {
+      "actual": 0.247619,
+      "composers": 2,
+      "n": 50,
+      "near": 0.5,
+      "pooled": 0.624534,
+      "pooled_brier": 0.207738,
+      "swapped": 0.60174,
+      "swapped_brier": 0.201384,
+      "title": 0.682274,
+      "title_brier": 0.243158,
+      "works": 2
+     }
+    },
+    "short": {
+     "C": {
+      "actual": 0.392247,
+      "composers": 3,
+      "n": 75,
+      "near": 0.666667,
+      "pooled": 0.761195,
+      "pooled_brier": 0.280973,
+      "swapped": 0.776909,
+      "swapped_brier": 0.281081,
+      "title": 0.795314,
+      "title_brier": 0.300001,
+      "works": 3
+     },
+     "P": {
+      "actual": 0.092244,
+      "composers": 2,
+      "n": 83,
+      "near": 1.0,
+      "pooled": 0.602754,
+      "pooled_brier": 0.205037,
+      "swapped": 0.695788,
+      "swapped_brier": 0.251407,
+      "title": 0.435047,
+      "title_brier": 0.127125,
+      "works": 2
+     }
+    },
+    "step": {
+     "C": {
+      "actual": 0.398596,
+      "composers": 3,
+      "n": 71,
+      "near": 0.333333,
+      "pooled": 0.672823,
+      "pooled_brier": 0.239903,
+      "swapped": 0.663605,
+      "swapped_brier": 0.235466,
+      "title": 0.68403,
+      "title_brier": 0.245393,
+      "works": 3
+     },
+     "P": {
+      "actual": 0.285714,
+      "composers": 2,
+      "n": 50,
+      "near": 0.0,
+      "pooled": 0.626481,
+      "pooled_brier": 0.217049,
+      "swapped": 0.626596,
+      "swapped_brier": 0.21711,
+      "title": 0.657131,
+      "title_brier": 0.231888,
+      "works": 2
+     }
+    }
+   },
+   "min10": {
+    "held": {
+     "C": {
+      "actual": 0.429773,
+      "composers": 5,
+      "n": 865,
+      "near": 0.8,
+      "pooled": 0.716909,
+      "pooled_brier": 0.261859,
+      "swapped": 0.764256,
+      "swapped_brier": 0.284569,
+      "title": 0.711722,
+      "title_brier": 0.258971,
+      "works": 6
+     },
+     "P": {
+      "actual": 0.692784,
+      "composers": 2,
+      "n": 303,
+      "near": 0.5,
+      "pooled": 0.717062,
+      "pooled_brier": 0.261938,
+      "swapped": 0.74538,
+      "swapped_brier": 0.275989,
+      "title": 0.659477,
+      "title_brier": 0.233166,
+      "works": 2
+     }
+    },
+    "repeat": {
+     "C": {
+      "actual": 0.112379,
+      "composers": 5,
+      "n": 749,
+      "near": 0.8,
+      "pooled": 0.384739,
+      "pooled_brier": 0.109259,
+      "swapped": 0.458088,
+      "swapped_brier": 0.13757,
+      "title": 0.385585,
+      "title_brier": 0.109443,
+      "works": 6
+     },
+     "P": {
+      "actual": 0.21028,
+      "composers": 2,
+      "n": 217,
+      "near": 0.0,
+      "pooled": 0.558418,
+      "pooled_brier": 0.17902,
+      "swapped": 0.517963,
+      "swapped_brier": 0.167171,
+      "title": 0.67069,
+      "title_brier": 0.236632,
+      "works": 2
+     }
+    },
+    "short": {
+     "C": {
+      "actual": 0.265468,
+      "composers": 5,
+      "n": 865,
+      "near": 1.0,
+      "pooled": 0.587669,
+      "pooled_brier": 0.198166,
+      "swapped": 0.596977,
+      "swapped_brier": 0.201096,
+      "title": 0.590911,
+      "title_brier": 0.200142,
+      "works": 6
+     },
+     "P": {
+      "actual": 0.031041,
+      "composers": 2,
+      "n": 303,
+      "near": 1.0,
+      "pooled": 0.340261,
+      "pooled_brier": 0.085093,
+      "swapped": 0.388836,
+      "swapped_brier": 0.104888,
+      "title": 0.340663,
+      "title_brier": 0.085272,
+      "works": 2
+     }
+    },
+    "step": {
+     "C": {
+      "actual": 0.259103,
+      "composers": 5,
+      "n": 749,
+      "near": 0.8,
+      "pooled": 0.576096,
+      "pooled_brier": 0.193484,
+      "swapped": 0.572512,
+      "swapped_brier": 0.192117,
+      "title": 0.582703,
+      "title_brier": 0.196428,
+      "works": 6
+     },
+     "P": {
+      "actual": 0.120385,
+      "composers": 2,
+      "n": 217,
+      "near": 0.5,
+      "pooled": 0.439757,
+      "pooled_brier": 0.130406,
+      "swapped": 0.458039,
+      "swapped_brier": 0.137886,
+      "title": 0.47655,
+      "title_brier": 0.146037,
+      "works": 2
+     }
+    }
+   },
+   "previous_keyboard": {
+    "held": {
+     "C": {
+      "actual": 0.550623,
+      "composers": 3,
+      "n": 173,
+      "near": 0.666667,
+      "pooled": 0.718532,
+      "pooled_brier": 0.262016,
+      "swapped": 0.703613,
+      "swapped_brier": 0.254852,
+      "title": 0.7222,
+      "title_brier": 0.264429,
+      "works": 3
+     },
+     "P": {
+      "actual": 0.692784,
+      "composers": 2,
+      "n": 303,
+      "near": 0.5,
+      "pooled": 0.657032,
+      "pooled_brier": 0.232015,
+      "swapped": 0.665314,
+      "swapped_brier": 0.236113,
+      "title": 0.659477,
+      "title_brier": 0.233166,
+      "works": 2
+     }
+    },
+    "repeat": {
+     "C": {
+      "actual": 0.213675,
+      "composers": 3,
+      "n": 137,
+      "near": 0.333333,
+      "pooled": 0.585875,
+      "pooled_brier": 0.190447,
+      "swapped": 0.55922,
+      "swapped_brier": 0.184183,
+      "title": 0.624549,
+      "title_brier": 0.211587,
+      "works": 3
+     },
+     "P": {
+      "actual": 0.21028,
+      "composers": 2,
+      "n": 217,
+      "near": 0.0,
+      "pooled": 0.589354,
+      "pooled_brier": 0.191293,
+      "swapped": 0.559949,
+      "swapped_brier": 0.183136,
+      "title": 0.67069,
+      "title_brier": 0.236632,
+      "works": 2
+     }
+    },
+    "short": {
+     "C": {
+      "actual": 0.213104,
+      "composers": 3,
+      "n": 173,
+      "near": 0.666667,
+      "pooled": 0.564647,
+      "pooled_brier": 0.184843,
+      "swapped": 0.556834,
+      "swapped_brier": 0.181324,
+      "title": 0.594018,
+      "title_brier": 0.199776,
+      "works": 3
+     },
+     "P": {
+      "actual": 0.031041,
+      "composers": 2,
+      "n": 303,
+      "near": 1.0,
+      "pooled": 0.372429,
+      "pooled_brier": 0.098032,
+      "swapped": 0.431163,
+      "swapped_brier": 0.124329,
+      "title": 0.340663,
+      "title_brier": 0.085272,
+      "works": 2
+     }
+    },
+    "step": {
+     "C": {
+      "actual": 0.307467,
+      "composers": 3,
+      "n": 137,
+      "near": 0.666667,
+      "pooled": 0.628288,
+      "pooled_brier": 0.217567,
+      "swapped": 0.595384,
+      "swapped_brier": 0.2039,
+      "title": 0.662704,
+      "title_brier": 0.234068,
+      "works": 3
+     },
+     "P": {
+      "actual": 0.120385,
+      "composers": 2,
+      "n": 217,
+      "near": 1.0,
+      "pooled": 0.445285,
+      "pooled_brier": 0.13267,
+      "swapped": 0.481838,
+      "swapped_brier": 0.148293,
+      "title": 0.47655,
+      "title_brier": 0.146037,
+      "works": 2
+     }
+    }
+   },
+   "primary": {
+    "held": {
+     "C": {
+      "actual": 0.441478,
+      "composers": 6,
+      "n": 867,
+      "near": 0.833333,
+      "pieces": {
+       "5078068": [
+        0.56589,
+        1.0,
+        0.68848,
+        0.70343,
+        0.69267
+       ],
+       "5368380": [
+        0.75,
+        0.0,
+        0.73395,
+        0.8152,
+        0.59585
+       ],
+       "5374300": [
+        0.1092,
+        1.0,
+        0.72699,
+        0.64591,
+        0.93284
+       ],
+       "5377550": [
+        0.40187,
+        1.0,
+        0.69809,
+        0.68013,
+        0.77893
+       ],
+       "5601664": [
+        0.5,
+        1.0,
+        0.69332,
+        0.70004,
+        0.73605
+       ],
+       "5637839": [
+        0.43902,
+        1.0,
+        0.69484,
+        0.68601,
+        0.75939
+       ],
+       "5831598": [
+        0.22043,
+        1.0,
+        0.73837,
+        0.68009,
+        0.87435
+       ]
+      },
+      "pooled": 0.711049,
+      "pooled_brier": 0.258936,
+      "swapped": 0.759556,
+      "swapped_brier": 0.282234,
+      "title": 0.706024,
+      "title_brier": 0.256291,
+      "works": 7
+     },
+     "P": {
+      "actual": 0.692784,
+      "composers": 2,
+      "n": 303,
+      "near": 0.5,
+      "pieces": {
+       "4820047": [
+        0.78676,
+        1.0,
+        0.74644,
+        0.6412,
+        0.75594
+       ],
+       "6283456": [
+        0.5988,
+        0.0,
+        0.69695,
+        0.67775,
+        0.72328
+       ]
+      },
+      "pooled": 0.721697,
+      "pooled_brier": 0.264241,
+      "swapped": 0.739609,
+      "swapped_brier": 0.273137,
+      "title": 0.659477,
+      "title_brier": 0.233166,
+      "works": 2
+     }
+    },
+    "repeat": {
+     "C": {
+      "actual": 0.176983,
+      "composers": 6,
+      "n": 751,
+      "near": 0.666667,
+      "pieces": {
+       "5078068": [
+        0.056,
+        1.0,
+        0.30474,
+        0.34318,
+        0.41215
+       ],
+       "5368380": [
+        0.0,
+        0.0,
+        0.24622,
+        0.30153,
+        0.36651
+       ],
+       "5374300": [
+        0.13816,
+        1.0,
+        0.41641,
+        0.43603,
+        0.47909
+       ],
+       "5377550": [
+        0.14103,
+        1.0,
+        0.41796,
+        0.43528,
+        0.48143
+       ],
+       "5601664": [
+        0.5,
+        1.0,
+        1.02092,
+        0.96324,
+        0.82972
+       ],
+       "5637839": [
+        0.05405,
+        1.0,
+        0.30783,
+        0.34843,
+        0.41056
+       ],
+       "5831598": [
+        0.26974,
+        0.0,
+        0.60764,
+        0.59128,
+        0.58631
+       ]
+      },
+      "pooled": 0.493524,
+      "pooled_brier": 0.153684,
+      "swapped": 0.520026,
+      "swapped_brier": 0.166267,
+      "title": 0.504896,
+      "title_brier": 0.158612,
+      "works": 7
+     },
+     "P": {
+      "actual": 0.21028,
+      "composers": 2,
+      "n": 217,
+      "near": 0.0,
+      "pieces": {
+       "4820047": [
+        0.01111,
+        0.0,
+        0.25847,
+        0.60848,
+        0.26634
+       ],
+       "6283456": [
+        0.40945,
+        0.0,
+        0.86616,
+        0.7329,
+        0.82407
+       ]
+      },
+      "pooled": 0.562316,
+      "pooled_brier": 0.180329,
+      "swapped": 0.545206,
+      "swapped_brier": 0.17589,
+      "title": 0.67069,
+      "title_brier": 0.236632,
+      "works": 2
+     }
+    },
+    "short": {
+     "C": {
+      "actual": 0.221224,
+      "composers": 6,
+      "n": 867,
+      "near": 0.833333,
+      "pieces": {
+       "5078068": [
+        0.30233,
+        1.0,
+        0.62642,
+        0.61728,
+        0.65106
+       ],
+       "5368380": [
+        0.21875,
+        1.0,
+        0.5263,
+        0.5318,
+        0.52843
+       ],
+       "5374300": [
+        0.22989,
+        1.0,
+        0.53914,
+        0.54159,
+        0.54477
+       ],
+       "5377550": [
+        0.42056,
+        1.0,
+        0.79478,
+        0.76482,
+        0.82454
+       ],
+       "5601664": [
+        0.0,
+        0.0,
+        0.31109,
+        0.36321,
+        0.31754
+       ],
+       "5637839": [
+        0.18537,
+        1.0,
+        0.48876,
+        0.50068,
+        0.47945
+       ],
+       "5831598": [
+        0.23656,
+        1.0,
+        0.54709,
+        0.54923,
+        0.55456
+       ]
+      },
+      "pooled": 0.541799,
+      "pooled_brier": 0.177124,
+      "swapped": 0.550403,
+      "swapped_brier": 0.179916,
+      "title": 0.548194,
+      "title_brier": 0.179993,
+      "works": 7
+     },
+     "P": {
+      "actual": 0.031041,
+      "composers": 2,
+      "n": 303,
+      "near": 1.0,
+      "pieces": {
+       "4820047": [
+        0.04412,
+        1.0,
+        0.34987,
+        0.34611,
+        0.34843
+       ],
+       "6283456": [
+        0.01796,
+        1.0,
+        0.3292,
+        0.33522,
+        0.37804
+       ]
+      },
+      "pooled": 0.339536,
+      "pooled_brier": 0.084812,
+      "swapped": 0.363234,
+      "swapped_brier": 0.094504,
+      "title": 0.340663,
+      "title_brier": 0.085272,
+      "works": 2
+     }
+    },
+    "step": {
+     "C": {
+      "actual": 0.299253,
+      "composers": 6,
+      "n": 751,
+      "near": 0.75,
+      "pieces": {
+       "5078068": [
+        0.208,
+        0.0,
+        0.52546,
+        0.55064,
+        0.51553
+       ],
+       "5368380": [
+        0.14035,
+        0.0,
+        0.47717,
+        0.52627,
+        0.44009
+       ],
+       "5374300": [
+        0.36184,
+        1.0,
+        0.66968,
+        0.65606,
+        0.68707
+       ],
+       "5377550": [
+        0.28205,
+        1.0,
+        0.59488,
+        0.6015,
+        0.5981
+       ],
+       "5601664": [
+        0.5,
+        1.0,
+        0.79868,
+        0.78104,
+        0.74796
+       ],
+       "5637839": [
+        0.35135,
+        1.0,
+        0.66339,
+        0.64996,
+        0.67538
+       ],
+       "5831598": [
+        0.23684,
+        1.0,
+        0.55412,
+        0.57406,
+        0.54769
+       ]
+      },
+      "pooled": 0.614301,
+      "pooled_brier": 0.211372,
+      "swapped": 0.601753,
+      "swapped_brier": 0.20609,
+      "title": 0.622696,
+      "title_brier": 0.215193,
+      "works": 7
+     },
+     "P": {
+      "actual": 0.120385,
+      "composers": 2,
+      "n": 217,
+      "near": 1.0,
+      "pieces": {
+       "4820047": [
+        0.17778,
+        1.0,
+        0.50541,
+        0.49717,
+        0.52496
+       ],
+       "6283456": [
+        0.06299,
+        1.0,
+        0.39005,
+        0.45593,
+        0.40921
+       ]
+      },
+      "pooled": 0.44773,
+      "pooled_brier": 0.133632,
+      "swapped": 0.467083,
+      "swapped_brier": 0.141781,
+      "title": 0.47655,
+      "title_brier": 0.146037,
+      "works": 2
+     }
+    }
+   },
+   "same_role": {
+    "held": {
+     "C": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     },
+     "P": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "repeat": {
+     "C": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     },
+     "P": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "short": {
+     "C": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     },
+     "P": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "step": {
+     "C": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     },
+     "P": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    }
+   },
+   "unique": {
+    "held": {
+     "C": {
+      "actual": 0.273581,
+      "composers": 6,
+      "n": 369,
+      "near": 0.666667,
+      "pooled": 0.598834,
+      "pooled_brier": 0.203876,
+      "swapped": 0.622488,
+      "swapped_brier": 0.215055,
+      "title": 0.603227,
+      "title_brier": 0.205707,
+      "works": 7
+     },
+     "P": {
+      "actual": 0.357814,
+      "composers": 2,
+      "n": 83,
+      "near": 1.0,
+      "pooled": 0.662024,
+      "pooled_brier": 0.234032,
+      "swapped": 0.661044,
+      "swapped_brier": 0.233594,
+      "title": 0.665489,
+      "title_brier": 0.236239,
+      "works": 2
+     }
+    },
+    "repeat": {
+     "C": {
+      "actual": 0.16298,
+      "composers": 6,
+      "n": 352,
+      "near": 1.0,
+      "pooled": 0.471843,
+      "pooled_brier": 0.144442,
+      "swapped": 0.524539,
+      "swapped_brier": 0.168005,
+      "title": 0.482897,
+      "title_brier": 0.148735,
+      "works": 7
+     },
+     "P": {
+      "actual": 0.247619,
+      "composers": 2,
+      "n": 50,
+      "near": 0.0,
+      "pooled": 0.614133,
+      "pooled_brier": 0.202289,
+      "swapped": 0.602085,
+      "swapped_brier": 0.199264,
+      "title": 0.682274,
+      "title_brier": 0.243158,
+      "works": 2
+     }
+    },
+    "short": {
+     "C": {
+      "actual": 0.390776,
+      "composers": 6,
+      "n": 369,
+      "near": 0.833333,
+      "pooled": 0.694793,
+      "pooled_brier": 0.25018,
+      "swapped": 0.755171,
+      "swapped_brier": 0.272397,
+      "title": 0.699676,
+      "title_brier": 0.252964,
+      "works": 7
+     },
+     "P": {
+      "actual": 0.092244,
+      "composers": 2,
+      "n": 83,
+      "near": 1.0,
+      "pooled": 0.572564,
+      "pooled_brier": 0.190228,
+      "swapped": 0.609604,
+      "swapped_brier": 0.208573,
+      "title": 0.435047,
+      "title_brier": 0.127125,
+      "works": 2
+     }
+    },
+    "step": {
+     "C": {
+      "actual": 0.379848,
+      "composers": 6,
+      "n": 352,
+      "near": 0.583333,
+      "pooled": 0.664555,
+      "pooled_brier": 0.23583,
+      "swapped": 0.658844,
+      "swapped_brier": 0.233094,
+      "title": 0.667945,
+      "title_brier": 0.237456,
+      "works": 7
+     },
+     "P": {
+      "actual": 0.285714,
+      "composers": 2,
+      "n": 50,
+      "near": 0.0,
+      "pooled": 0.619439,
+      "pooled_brier": 0.213694,
+      "swapped": 0.617427,
+      "swapped_brier": 0.212744,
+      "title": 0.657131,
+      "title_brier": 0.231888,
+      "works": 2
+     }
+    }
+   }
+  },
+  "6/8": {
+   "editor": {
+    "held": {
+     "G": {
+      "actual": 0.078431,
+      "composers": 1,
+      "n": 51,
+      "near": 1.0,
+      "pooled": 0.393535,
+      "pooled_brier": 0.1093,
+      "swapped": 0.387212,
+      "swapped_brier": 0.106822,
+      "title": 0.395134,
+      "title_brier": 0.109933,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "repeat": {
+     "G": {
+      "actual": 0.021277,
+      "composers": 1,
+      "n": 47,
+      "near": 1.0,
+      "pooled": 0.314763,
+      "pooled_brier": 0.074534,
+      "swapped": 0.311057,
+      "swapped_brier": 0.073138,
+      "title": 0.315692,
+      "title_brier": 0.074885,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "short": {
+     "G": {
+      "actual": 0.509804,
+      "composers": 1,
+      "n": 51,
+      "near": 1.0,
+      "pooled": 0.777191,
+      "pooled_brier": 0.28824,
+      "swapped": 0.792972,
+      "swapped_brier": 0.294689,
+      "title": 0.773512,
+      "title_brier": 0.286706,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "step": {
+     "G": {
+      "actual": 0.723404,
+      "composers": 1,
+      "n": 47,
+      "near": 1.0,
+      "pooled": 0.717157,
+      "pooled_brier": 0.261994,
+      "swapped": 0.727674,
+      "swapped_brier": 0.267233,
+      "title": 0.714598,
+      "title_brier": 0.260718,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    }
+   },
+   "expanded": {
+    "held": {
+     "G": {
+      "actual": 0.078431,
+      "composers": 1,
+      "n": 51,
+      "near": 0.0,
+      "pieces": {
+       "6362617": [
+        0.07843,
+        0.0,
+        0.39957,
+        0.39513,
+        0.40862
+       ]
+      },
+      "pooled": 0.399572,
+      "pooled_brier": 0.111701,
+      "swapped": 0.408617,
+      "swapped_brier": 0.11536,
+      "title": 0.395134,
+      "title_brier": 0.109933,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "repeat": {
+     "G": {
+      "actual": 0.021277,
+      "composers": 1,
+      "n": 47,
+      "near": 1.0,
+      "pieces": {
+       "6362617": [
+        0.02128,
+        1.0,
+        0.31414,
+        0.31569,
+        0.31106
+       ]
+      },
+      "pooled": 0.314144,
+      "pooled_brier": 0.0743,
+      "swapped": 0.311057,
+      "swapped_brier": 0.073138,
+      "title": 0.315692,
+      "title_brier": 0.074885,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "short": {
+     "G": {
+      "actual": 0.509804,
+      "composers": 1,
+      "n": 51,
+      "near": 1.0,
+      "pieces": {
+       "6362617": [
+        0.5098,
+        1.0,
+        0.77512,
+        0.77351,
+        0.77839
+       ]
+      },
+      "pooled": 0.775119,
+      "pooled_brier": 0.287377,
+      "swapped": 0.778392,
+      "swapped_brier": 0.288738,
+      "title": 0.773512,
+      "title_brier": 0.286706,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "step": {
+     "G": {
+      "actual": 0.723404,
+      "composers": 1,
+      "n": 47,
+      "near": 1.0,
+      "pieces": {
+       "6362617": [
+        0.7234,
+        1.0,
+        0.72259,
+        0.7146,
+        0.73939
+       ]
+      },
+      "pooled": 0.722589,
+      "pooled_brier": 0.264701,
+      "swapped": 0.739386,
+      "swapped_brier": 0.273049,
+      "title": 0.714598,
+      "title_brier": 0.260718,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    }
+   },
+   "expanded_unique": {
+    "held": {
+     "G": {
+      "actual": 0.088235,
+      "composers": 1,
+      "n": 34,
+      "near": 0.0,
+      "pooled": 0.415486,
+      "pooled_brier": 0.1187,
+      "swapped": 0.424603,
+      "swapped_brier": 0.122443,
+      "title": 0.411021,
+      "title_brier": 0.116894,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "repeat": {
+     "G": {
+      "actual": 0.032258,
+      "composers": 1,
+      "n": 31,
+      "near": 1.0,
+      "pooled": 0.326467,
+      "pooled_brier": 0.079889,
+      "swapped": 0.323121,
+      "swapped_brier": 0.078629,
+      "title": 0.328148,
+      "title_brier": 0.080525,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "short": {
+     "G": {
+      "actual": 0.617647,
+      "composers": 1,
+      "n": 34,
+      "near": 0.0,
+      "pooled": 0.679835,
+      "pooled_brier": 0.242602,
+      "swapped": 0.678274,
+      "swapped_brier": 0.241941,
+      "title": 0.680653,
+      "title_brier": 0.242946,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "step": {
+     "G": {
+      "actual": 0.709677,
+      "composers": 1,
+      "n": 31,
+      "near": 1.0,
+      "pooled": 0.721338,
+      "pooled_brier": 0.264076,
+      "swapped": 0.732867,
+      "swapped_brier": 0.269809,
+      "title": 0.715789,
+      "title_brier": 0.261311,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    }
+   },
+   "external": {
+    "held": {
+     "G": {
+      "actual": 0.012195,
+      "composers": 1,
+      "n": 70,
+      "near": 1.0,
+      "pieces": {
+       "c01n05_gigue": [
+        0.0,
+        1.0,
+        0.23673,
+        0.23293,
+        0.33686
+       ],
+       "c11n07_gigue": [
+        0.02439,
+        1.0,
+        0.26893,
+        0.26557,
+        0.35917
+       ]
+      },
+      "pooled": 0.252831,
+      "pooled_brier": 0.051489,
+      "swapped": 0.348015,
+      "swapped_brier": 0.087009,
+      "title": 0.249254,
+      "title_brier": 0.050305,
+      "works": 2
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "repeat": {
+     "G": {
+      "actual": 0.051724,
+      "composers": 1,
+      "n": 69,
+      "near": 0.5,
+      "pieces": {
+       "c01n05_gigue": [
+        0.10345,
+        1.0,
+        0.353,
+        0.35342,
+        0.40133
+       ],
+       "c11n07_gigue": [
+        0.0,
+        0.0,
+        0.19291,
+        0.19393,
+        0.28768
+       ]
+      },
+      "pooled": 0.272953,
+      "pooled_brier": 0.064355,
+      "swapped": 0.344507,
+      "swapped_brier": 0.088362,
+      "title": 0.273674,
+      "title_brier": 0.064564,
+      "works": 2
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "short": {
+     "G": {
+      "actual": 0.987805,
+      "composers": 1,
+      "n": 70,
+      "near": 0.0,
+      "pieces": {
+       "c01n05_gigue": [
+        1.0,
+        0.0,
+        0.44807,
+        0.44989,
+        0.34691
+       ],
+       "c11n07_gigue": [
+        0.97561,
+        0.0,
+        0.46199,
+        0.46368,
+        0.36838
+       ]
+      },
+      "pooled": 0.455031,
+      "pooled_brier": 0.133811,
+      "swapped": 0.357646,
+      "swapped_brier": 0.090972,
+      "title": 0.456789,
+      "title_brier": 0.134623,
+      "works": 2
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "step": {
+     "G": {
+      "actual": 0.399138,
+      "composers": 1,
+      "n": 69,
+      "near": 0.0,
+      "pieces": {
+       "c01n05_gigue": [
+        0.44828,
+        0.0,
+        0.71021,
+        0.71254,
+        0.68784
+       ],
+       "c11n07_gigue": [
+        0.35,
+        0.0,
+        0.7315,
+        0.73594,
+        0.66942
+       ]
+      },
+      "pooled": 0.720851,
+      "pooled_brier": 0.263793,
+      "swapped": 0.678631,
+      "swapped_brier": 0.24276,
+      "title": 0.724237,
+      "title_brier": 0.265464,
+      "works": 2
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    }
+   },
+   "primary": {
+    "held": {
+     "G": {
+      "actual": 0.078431,
+      "composers": 1,
+      "n": 51,
+      "near": 1.0,
+      "pieces": {
+       "6362617": [
+        0.07843,
+        1.0,
+        0.39353,
+        0.39513,
+        0.38721
+       ]
+      },
+      "pooled": 0.393535,
+      "pooled_brier": 0.1093,
+      "swapped": 0.387212,
+      "swapped_brier": 0.106822,
+      "title": 0.395134,
+      "title_brier": 0.109933,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "repeat": {
+     "G": {
+      "actual": 0.021277,
+      "composers": 1,
+      "n": 47,
+      "near": 1.0,
+      "pieces": {
+       "6362617": [
+        0.02128,
+        1.0,
+        0.31476,
+        0.31569,
+        0.31106
+       ]
+      },
+      "pooled": 0.314763,
+      "pooled_brier": 0.074534,
+      "swapped": 0.311057,
+      "swapped_brier": 0.073138,
+      "title": 0.315692,
+      "title_brier": 0.074885,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "short": {
+     "G": {
+      "actual": 0.509804,
+      "composers": 1,
+      "n": 51,
+      "near": 1.0,
+      "pieces": {
+       "6362617": [
+        0.5098,
+        1.0,
+        0.77719,
+        0.77351,
+        0.79297
+       ]
+      },
+      "pooled": 0.777191,
+      "pooled_brier": 0.28824,
+      "swapped": 0.792972,
+      "swapped_brier": 0.294689,
+      "title": 0.773512,
+      "title_brier": 0.286706,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "step": {
+     "G": {
+      "actual": 0.723404,
+      "composers": 1,
+      "n": 47,
+      "near": 1.0,
+      "pieces": {
+       "6362617": [
+        0.7234,
+        1.0,
+        0.71716,
+        0.7146,
+        0.72767
+       ]
+      },
+      "pooled": 0.717157,
+      "pooled_brier": 0.261994,
+      "swapped": 0.727674,
+      "swapped_brier": 0.267233,
+      "title": 0.714598,
+      "title_brier": 0.260718,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    }
+   },
+   "same_role": {
+    "held": {
+     "G": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "repeat": {
+     "G": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "short": {
+     "G": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "step": {
+     "G": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    }
+   },
+   "uncertain": {
+    "held": {
+     "G": {
+      "actual": 0.06169,
+      "composers": 2,
+      "n": 475,
+      "near": 0.75,
+      "pooled": 0.298161,
+      "pooled_brier": 0.073751,
+      "swapped": 0.325925,
+      "swapped_brier": 0.083406,
+      "title": 0.388469,
+      "title_brier": 0.106264,
+      "works": 5
+     },
+     "S": {
+      "actual": 0.014286,
+      "composers": 2,
+      "n": 38,
+      "near": 1.0,
+      "pooled": 0.243331,
+      "pooled_brier": 0.048728,
+      "swapped": 0.300005,
+      "swapped_brier": 0.069434,
+      "title": 0.312992,
+      "title_brier": 0.073316,
+      "works": 2
+     }
+    },
+    "repeat": {
+     "G": {
+      "actual": 0.021277,
+      "composers": 1,
+      "n": 47,
+      "near": 1.0,
+      "pooled": 0.314763,
+      "pooled_brier": 0.074534,
+      "swapped": 0.311057,
+      "swapped_brier": 0.073138,
+      "title": 0.315692,
+      "title_brier": 0.074885,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "short": {
+     "G": {
+      "actual": 0.706543,
+      "composers": 2,
+      "n": 475,
+      "near": 0.5,
+      "pooled": 0.85965,
+      "pooled_brier": 0.329974,
+      "swapped": 0.98733,
+      "swapped_brier": 0.382439,
+      "title": 0.7294,
+      "title_brier": 0.266388,
+      "works": 5
+     },
+     "S": {
+      "actual": 0.471429,
+      "composers": 2,
+      "n": 38,
+      "near": 0.0,
+      "pooled": 1.036333,
+      "pooled_brier": 0.415726,
+      "swapped": 0.849891,
+      "swapped_brier": 0.326169,
+      "title": 1.300799,
+      "title_brier": 0.527194,
+      "works": 2
+     }
+    },
+    "step": {
+     "G": {
+      "actual": 0.723404,
+      "composers": 1,
+      "n": 47,
+      "near": 1.0,
+      "pooled": 0.717157,
+      "pooled_brier": 0.261994,
+      "swapped": 0.727674,
+      "swapped_brier": 0.267233,
+      "title": 0.714598,
+      "title_brier": 0.260718,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    }
+   },
+   "unique": {
+    "held": {
+     "G": {
+      "actual": 0.088235,
+      "composers": 1,
+      "n": 34,
+      "near": 1.0,
+      "pooled": 0.410485,
+      "pooled_brier": 0.116679,
+      "swapped": 0.408354,
+      "swapped_brier": 0.115824,
+      "title": 0.411021,
+      "title_brier": 0.116894,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "repeat": {
+     "G": {
+      "actual": 0.032258,
+      "composers": 1,
+      "n": 31,
+      "near": 1.0,
+      "pooled": 0.327139,
+      "pooled_brier": 0.080143,
+      "swapped": 0.323121,
+      "swapped_brier": 0.078629,
+      "title": 0.328148,
+      "title_brier": 0.080525,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "short": {
+     "G": {
+      "actual": 0.617647,
+      "composers": 1,
+      "n": 34,
+      "near": 0.0,
+      "pooled": 0.680445,
+      "pooled_brier": 0.242858,
+      "swapped": 0.679629,
+      "swapped_brier": 0.242515,
+      "title": 0.680653,
+      "title_brier": 0.242946,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    },
+    "step": {
+     "G": {
+      "actual": 0.709677,
+      "composers": 1,
+      "n": 31,
+      "near": 1.0,
+      "pooled": 0.717738,
+      "pooled_brier": 0.262282,
+      "swapped": 0.72571,
+      "swapped_brier": 0.266252,
+      "title": 0.715789,
+      "title_brier": 0.261311,
+      "works": 1
+     },
+     "S": {
+      "composers": 0,
+      "n": 0,
+      "works": 0
+     }
+    }
+   }
+  }
+ },
+ "survey": {
+  "approved": 1047,
+  "catalog": 254077,
+  "catalog_clear": 222820,
+  "earlier": 156,
+  "number": 170,
+  "suite": 921,
+  "surveyed": 1047,
+  "tag": 19,
+  "title": 155,
+  "xml_unavailable": 17
+ },
+ "windows": {
+  "1023551": 4,
+  "130215": 54,
+  "130367": 47,
+  "130380": 63,
+  "130386": 39,
+  "130392": 51,
+  "130604": 47,
+  "130627": 44,
+  "4555661": 29,
+  "4575450": 0,
+  "4820047": 72,
+  "5003960": 8,
+  "5078068": 75,
+  "5135608": 16,
+  "5368380": 12,
+  "5374300": 145,
+  "5377550": 147,
+  "5601664": 19,
+  "5637839": 218,
+  "5706662": 4,
+  "5831598": 163,
+  "5912365": 0,
+  "5917090": 3,
+  "6283456": 142,
+  "6362617": 46,
+  "897801": 35,
+  "c01n05_gigue": 11,
+  "c03n08_chaconne_legere": 91,
+  "c06n05_siciliene": 5,
+  "c07n06_siciliene": 2,
+  "c11n07_gigue": 23,
+  "c13n04_chaconne": 84
+ },
+ "works": {
+  "1023551": {
+   "bounds": [
+    74,
+    85
+   ],
+   "composer": "handel",
+   "credit": {
+    "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sha256": "931a4ea9c400ad22d6205c8c5a4f743a944413d6c444142ff356f767414a4cd5",
+    "title": "Sonate F-Dur für Altblockflöte und b.c.",
+    "url": "https://musescore.com/user/2157026/scores/1023551"
+   },
+   "group": "additional",
+   "meters": {
+    "12/8": {
+     "all": {
+      "held": 1,
+      "held_n": 10,
+      "repeat": 0,
+      "repeat_n": 9,
+      "short": 8,
+      "short_n": 10,
+      "step": 7,
+      "step_n": 9
+     },
+     "bars": 11,
+     "counts": {
+      "eligible": 10,
+      "no_fresh_downbeat": 1
+     },
+     "unique": {
+      "held": 1,
+      "held_n": 10,
+      "repeat": 0,
+      "repeat_n": 9,
+      "short": 8,
+      "short_n": 10,
+      "step": 7,
+      "step_n": 9
+     }
+    }
+   },
+   "part": 3,
+   "role": "keyboard",
+   "source": "Cembalo",
+   "staff": 1,
+   "title": "S",
+   "work": "recorder-F"
+  },
+  "130215": {
+   "composer": "bach",
+   "group": "prior",
+   "meters": {
+    "6/8": {
+     "all": {
+      "held": 8,
+      "held_n": 90,
+      "repeat": 2,
+      "repeat_n": 66,
+      "short": 82,
+      "short_n": 90,
+      "step": 28,
+      "step_n": 66
+     },
+     "bars": 97,
+     "counts": {
+      "eligible": 90,
+      "no_fresh_downbeat": 6,
+      "short_or_overfull": 1
+     },
+     "unique": {
+      "held": 4,
+      "held_n": 37,
+      "repeat": 1,
+      "repeat_n": 29,
+      "short": 33,
+      "short_n": 37,
+      "step": 13,
+      "step_n": 29
+     }
+    }
+   },
+   "part": 1,
+   "role": "keyboard",
+   "source": "Harp",
+   "staff": 2,
+   "title": "G",
+   "work": "bwv817"
+  },
+  "130367": {
+   "composer": "bach",
+   "group": "prior",
+   "meters": {
+    "6/8": {
+     "all": {
+      "held": 0,
+      "held_n": 70,
+      "repeat": 0,
+      "repeat_n": 68,
+      "short": 70,
+      "short_n": 70,
+      "step": 40,
+      "step_n": 68
+     },
+     "bars": 81,
+     "counts": {
+      "down_chord": 4,
+      "eligible": 70,
+      "no_fresh_downbeat": 6,
+      "short_or_overfull": 1
+     },
+     "unique": {
+      "held": 0,
+      "held_n": 28,
+      "repeat": 0,
+      "repeat_n": 27,
+      "short": 28,
+      "short_n": 28,
+      "step": 17,
+      "step_n": 27
+     }
+    }
+   },
+   "part": 1,
+   "role": "keyboard",
+   "source": "Harp",
+   "staff": 2,
+   "title": "G",
+   "work": "bwv806"
+  },
+  "130380": {
+   "composer": "bach",
+   "group": "prior",
+   "meters": {
+    "6/8": {
+     "all": {
+      "held": 18,
+      "held_n": 198,
+      "repeat": 0,
+      "repeat_n": 182,
+      "short": 139,
+      "short_n": 198,
+      "step": 101,
+      "step_n": 182
+     },
+     "bars": 223,
+     "counts": {
+      "eligible": 198,
+      "empty": 6,
+      "no_fresh_downbeat": 18,
+      "short_or_overfull": 1
+     },
+     "unique": {
+      "held": 6,
+      "held_n": 48,
+      "repeat": 0,
+      "repeat_n": 44,
+      "short": 34,
+      "short_n": 48,
+      "step": 21,
+      "step_n": 44
+     }
+    }
+   },
+   "part": 1,
+   "role": "keyboard",
+   "source": "Harp",
+   "staff": 2,
+   "title": "G",
+   "work": "bwv807"
+  },
+  "130386": {
+   "composer": "bach",
+   "group": "prior",
+   "meters": {
+    "12/8": {
+     "all": {
+      "held": 2,
+      "held_n": 64,
+      "repeat": 2,
+      "repeat_n": 56,
+      "short": 58,
+      "short_n": 64,
+      "step": 16,
+      "step_n": 56
+     },
+     "bars": 89,
+     "counts": {
+      "down_chord": 4,
+      "eligible": 64,
+      "empty": 6,
+      "no_fresh_downbeat": 6,
+      "polyphony": 8,
+      "short_or_overfull": 1
+     },
+     "unique": {
+      "held": 1,
+      "held_n": 30,
+      "repeat": 1,
+      "repeat_n": 26,
+      "short": 27,
+      "short_n": 30,
+      "step": 6,
+      "step_n": 26
+     }
+    }
+   },
+   "part": 1,
+   "role": "keyboard",
+   "source": "Harp",
+   "staff": 2,
+   "title": "G",
+   "work": "bwv808"
+  },
+  "130392": {
+   "composer": "bach",
+   "group": "prior",
+   "meters": {
+    "12/8": {
+     "all": {
+      "held": 0,
+      "held_n": 82,
+      "repeat": 0,
+      "repeat_n": 68,
+      "short": 64,
+      "short_n": 82,
+      "step": 14,
+      "step_n": 68
+     },
+     "bars": 105,
+     "counts": {
+      "eligible": 82,
+      "empty": 2,
+      "no_fresh_downbeat": 20,
+      "short_or_overfull": 1
+     },
+     "unique": {
+      "held": 0,
+      "held_n": 39,
+      "repeat": 0,
+      "repeat_n": 33,
+      "short": 31,
+      "short_n": 39,
+      "step": 7,
+      "step_n": 33
+     }
+    }
+   },
+   "part": 1,
+   "role": "keyboard",
+   "source": "Harp",
+   "staff": 2,
+   "title": "G",
+   "work": "bwv809"
+  },
+  "130604": {
+   "composer": "bach",
+   "group": "prior",
+   "meters": {
+    "12/8": {
+     "all": {
+      "held": 2,
+      "held_n": 46,
+      "repeat": 0,
+      "repeat_n": 42,
+      "short": 44,
+      "short_n": 46,
+      "step": 4,
+      "step_n": 42
+     },
+     "bars": 101,
+     "counts": {
+      "down_chord": 30,
+      "eligible": 46,
+      "empty": 4,
+      "no_fresh_downbeat": 6,
+      "polyphony": 14,
+      "short_or_overfull": 1
+     },
+     "unique": {
+      "held": 1,
+      "held_n": 23,
+      "repeat": 0,
+      "repeat_n": 21,
+      "short": 22,
+      "short_n": 23,
+      "step": 3,
+      "step_n": 21
+     }
+    }
+   },
+   "part": 1,
+   "role": "keyboard",
+   "source": "Harp",
+   "staff": 2,
+   "title": "G",
+   "work": "bwv827"
+  },
+  "130627": {
+   "composer": "bach",
+   "group": "prior",
+   "meters": {
+    "6/8": {
+     "all": {
+      "held": 0,
+      "held_n": 66,
+      "repeat": 0,
+      "repeat_n": 64,
+      "short": 66,
+      "short_n": 66,
+      "step": 16,
+      "step_n": 64
+     },
+     "bars": 129,
+     "counts": {
+      "down_chord": 16,
+      "eligible": 66,
+      "empty": 18,
+      "no_fresh_downbeat": 10,
+      "polyphony": 18,
+      "short_or_overfull": 1
+     },
+     "unique": {
+      "held": 0,
+      "held_n": 30,
+      "repeat": 0,
+      "repeat_n": 29,
+      "short": 30,
+      "short_n": 30,
+      "step": 7,
+      "step_n": 29
+     }
+    }
+   },
+   "part": 1,
+   "role": "keyboard",
+   "source": "Harp",
+   "staff": 2,
+   "title": "G",
+   "work": "bwv829"
+  },
+  "4555661": {
+   "composer": "bach",
+   "group": "prior",
+   "meters": {
+    "6/8": {
+     "all": {
+      "held": 1,
+      "held_n": 35,
+      "repeat": 0,
+      "repeat_n": 7,
+      "short": 33,
+      "short_n": 35,
+      "step": 3,
+      "step_n": 7
+     },
+     "bars": 36,
+     "counts": {
+      "down_chord": 1,
+      "eligible": 35
+     },
+     "unique": {
+      "held": 1,
+      "held_n": 19,
+      "repeat": 0,
+      "repeat_n": 7,
+      "short": 17,
+      "short_n": 19,
+      "step": 3,
+      "step_n": 7
+     }
+    }
+   },
+   "part": 2,
+   "role": "reduction",
+   "source": "Flügel",
+   "staff": 2,
+   "title": "S",
+   "work": "bwv1031"
+  },
+  "4575450": {
+   "composer": "purcell",
+   "group": "prior",
+   "meters": {
+    "6/8": {
+     "all": {
+      "held": 0,
+      "held_n": 3,
+      "short": 0,
+      "short_n": 3
+     },
+     "bars": 14,
+     "counts": {
+      "down_chord": 7,
+      "eligible": 3,
+      "short_or_overfull": 4
+     },
+     "unique": {
+      "held": 0,
+      "held_n": 3,
+      "short": 0,
+      "short_n": 3
+     }
+    }
+   },
+   "part": 2,
+   "role": "uncertain",
+   "source": "",
+   "staff": 1,
+   "title": "S",
+   "work": "siciliano"
+  },
+  "4820047": {
+   "composer": "bach",
+   "group": "prior",
+   "meters": {
+    "3/4": {
+     "all": {
+      "held": 107,
+      "held_n": 136,
+      "repeat": 1,
+      "repeat_n": 90,
+      "short": 6,
+      "short_n": 136,
+      "step": 16,
+      "step_n": 90
+     },
+     "bars": 169,
+     "counts": {
+      "eligible": 136,
+      "empty": 30,
+      "no_fresh_downbeat": 2,
+      "short_or_overfull": 1
+     },
+     "unique": {
+      "held": 18,
+      "held_n": 46,
+      "repeat": 1,
+      "repeat_n": 15,
+      "short": 6,
+      "short_n": 46,
+      "step": 6,
+      "step_n": 15
+     }
+    }
+   },
+   "part": 1,
+   "role": "pedal",
+   "source": "Orgel",
+   "staff": 3,
+   "title": "P",
+   "work": "bwv582"
+  },
+  "5003960": {
+   "composer": "vivaldi",
+   "group": "prior",
+   "meters": {
+    "12/8": {
+     "all": {
+      "held": 0,
+      "held_n": 14,
+      "repeat": 1,
+      "repeat_n": 14,
+      "short": 14,
+      "short_n": 14,
+      "step": 11,
+      "step_n": 14
+     },
+     "bars": 22,
+     "counts": {
+      "eligible": 14,
+      "empty": 7,
+      "no_fresh_downbeat": 1
+     },
+     "unique": {
+      "held": 0,
+      "held_n": 13,
+      "repeat": 1,
+      "repeat_n": 13,
+      "short": 13,
+      "short_n": 13,
+      "step": 10,
+      "step_n": 13
+     }
+    }
+   },
+   "part": 6,
+   "role": "line",
+   "source": "Violoncello Ultimo",
+   "staff": 1,
+   "title": "S",
+   "work": "op3n11"
+  },
+  "5078068": {
+   "composer": "handel",
+   "group": "prior",
+   "meters": {
+    "3/4": {
+     "all": {
+      "held": 73,
+      "held_n": 129,
+      "repeat": 7,
+      "repeat_n": 125,
+      "short": 39,
+      "short_n": 129,
+      "step": 26,
+      "step_n": 125
+     },
+     "bars": 178,
+     "counts": {
+      "eligible": 129,
+      "empty": 42,
+      "no_fresh_downbeat": 7
+     },
+     "unique": {
+      "held": 15,
+      "held_n": 48,
+      "repeat": 5,
+      "repeat_n": 45,
+      "short": 28,
+      "short_n": 48,
+      "step": 13,
+      "step_n": 45
+     }
+    }
+   },
+   "part": 8,
+   "role": "line",
+   "source": "Violoncello\n(Continuo)",
+   "staff": 1,
+   "title": "C",
+   "work": "terpsichore"
+  },
+  "5135608": {
+   "composer": "buxtehude",
+   "group": "prior",
+   "meters": {
+    "3/2": {
+     "all": {
+      "held": 116,
+      "held_n": 116,
+      "repeat": 0,
+      "repeat_n": 80,
+      "short": 0,
+      "short_n": 116,
+      "step": 0,
+      "step_n": 80
+     },
+     "bars": 123,
+     "counts": {
+      "eligible": 116,
+      "empty": 3,
+      "no_fresh_downbeat": 4
+     },
+     "unique": {
+      "held": 5,
+      "held_n": 5,
+      "repeat": 0,
+      "repeat_n": 3,
+      "short": 0,
+      "short_n": 5,
+      "step": 0,
+      "step_n": 3
+     }
+    }
+   },
+   "part": 1,
+   "role": "pedal",
+   "source": "Organ",
+   "staff": 3,
+   "title": "P",
+   "work": "buxwv161"
+  },
+  "5368380": {
+   "composer": "buxtehude",
+   "group": "prior",
+   "meters": {
+    "3/4": {
+     "all": {
+      "held": 48,
+      "held_n": 64,
+      "repeat": 0,
+      "repeat_n": 57,
+      "short": 14,
+      "short_n": 64,
+      "step": 8,
+      "step_n": 57
+     },
+     "bars": 138,
+     "counts": {
+      "eligible": 64,
+      "empty": 56,
+      "no_fresh_downbeat": 18
+     },
+     "unique": {
+      "held": 7,
+      "held_n": 21,
+      "repeat": 0,
+      "repeat_n": 19,
+      "short": 13,
+      "short_n": 21,
+      "step": 6,
+      "step_n": 19
+     }
+    },
+    "9/8": {
+     "all": {
+      "held": 0,
+      "held_n": 1,
+      "short": 0,
+      "short_n": 1
+     },
+     "bars": 16,
+     "counts": {
+      "eligible": 1,
+      "empty": 7,
+      "no_fresh_downbeat": 8
+     },
+     "unique": {
+      "held": 0,
+      "held_n": 1,
+      "short": 0,
+      "short_n": 1
+     }
+    }
+   },
+   "part": 1,
+   "role": "pedal",
+   "source": "Órgano",
+   "staff": 3,
+   "title": "C",
+   "work": "buxwv159"
+  },
+  "5374300": {
+   "composer": "handel",
+   "group": "prior",
+   "meters": {
+    "3/4": {
+     "all": {
+      "held": 19,
+      "held_n": 174,
+      "repeat": 21,
+      "repeat_n": 152,
+      "short": 40,
+      "short_n": 174,
+      "step": 55,
+      "step_n": 152
+     },
+     "bars": 209,
+     "counts": {
+      "eligible": 174,
+      "empty": 22,
+      "no_fresh_downbeat": 13
+     },
+     "unique": {
+      "held": 7,
+      "held_n": 97,
+      "repeat": 10,
+      "repeat_n": 91,
+      "short": 31,
+      "short_n": 97,
+      "step": 31,
+      "step_n": 91
+     }
+    }
+   },
+   "part": 5,
+   "role": "line",
+   "source": "Fagott",
+   "staff": 1,
+   "title": "C",
+   "work": "hwv485"
+  },
+  "5377550": {
+   "composer": "pachelbel",
+   "group": "prior",
+   "meters": {
+    "3/4": {
+     "all": {
+      "held": 43,
+      "held_n": 107,
+      "repeat": 11,
+      "repeat_n": 78,
+      "short": 45,
+      "short_n": 107,
+      "step": 22,
+      "step_n": 78
+     },
+     "bars": 185,
+     "counts": {
+      "down_chord": 62,
+      "eligible": 107,
+      "polyphony": 11,
+      "short_or_overfull": 2,
+      "tie": 3
+     },
+     "unique": {
+      "held": 13,
+      "held_n": 52,
+      "repeat": 5,
+      "repeat_n": 50,
+      "short": 29,
+      "short_n": 52,
+      "step": 19,
+      "step_n": 50
+     }
+    }
+   },
+   "part": 1,
+   "role": "keyboard",
+   "source": "Harpsichord",
+   "staff": 2,
+   "title": "C",
+   "work": "p43"
+  },
+  "5601664": {
+   "composer": "lully",
+   "group": "prior",
+   "meters": {
+    "3/4": {
+     "all": {
+      "held": 1,
+      "held_n": 2,
+      "repeat": 1,
+      "repeat_n": 2,
+      "short": 0,
+      "short_n": 2,
+      "step": 1,
+      "step_n": 2
+     },
+     "bars": 44,
+     "counts": {
+      "down_chord": 10,
+      "eligible": 2,
+      "polyphony": 30,
+      "tie": 2
+     },
+     "unique": {
+      "held": 1,
+      "held_n": 2,
+      "repeat": 1,
+      "repeat_n": 2,
+      "short": 0,
+      "short_n": 2,
+      "step": 1,
+      "step_n": 2
+     }
+    }
+   },
+   "part": 1,
+   "role": "reduction",
+   "source": "Piano",
+   "staff": 2,
+   "title": "C",
+   "work": "scaramouches"
+  },
+  "5637839": {
+   "composer": "marais",
+   "group": "prior",
+   "meters": {
+    "3/4": {
+     "all": {
+      "held": 90,
+      "held_n": 205,
+      "repeat": 10,
+      "repeat_n": 185,
+      "short": 38,
+      "short_n": 205,
+      "step": 65,
+      "step_n": 185
+     },
+     "bars": 225,
+     "counts": {
+      "down_chord": 13,
+      "eligible": 205,
+      "no_fresh_downbeat": 1,
+      "polyphony": 6
+     },
+     "unique": {
+      "held": 21,
+      "held_n": 79,
+      "repeat": 7,
+      "repeat_n": 77,
+      "short": 25,
+      "short_n": 79,
+      "step": 32,
+      "step_n": 77
+     }
+    }
+   },
+   "part": 2,
+   "role": "keyboard",
+   "source": "Harpsichord",
+   "staff": 2,
+   "title": "C",
+   "work": "chacone"
+  },
+  "5706662": {
+   "bounds": [
+    74,
+    98
+   ],
+   "composer": "buxtehude",
+   "credit": {
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "6917a8aa42cc3849e27765e31b0a51c526a5d060bb97602cfa6346396dbcad14",
+    "title": "Buxtehude - Prelude in C Major. BuxWV 137. {Professional production score.}",
+    "url": "https://musescore.com/user/5199981/scores/5706662"
+   },
+   "group": "additional",
+   "meters": {
+    "6/4": {
+     "all": {
+      "held": 0,
+      "held_n": 21,
+      "repeat": 0,
+      "repeat_n": 20,
+      "short": 21,
+      "short_n": 21,
+      "step": 7,
+      "step_n": 20
+     },
+     "bars": 24,
+     "counts": {
+      "eligible": 21,
+      "empty": 2,
+      "no_fresh_downbeat": 1
+     },
+     "unique": {
+      "held": 0,
+      "held_n": 4,
+      "repeat": 0,
+      "repeat_n": 3,
+      "short": 4,
+      "short_n": 4,
+      "step": 1,
+      "step_n": 3
+     }
+    }
+   },
+   "part": 1,
+   "role": "conflict",
+   "source": "Pipe Organ",
+   "staff": 3,
+   "title": "C",
+   "work": "buxwv137"
+  },
+  "5831598": {
+   "composer": "pez",
+   "group": "prior",
+   "meters": {
+    "3/4": {
+     "all": {
+      "held": 41,
+      "held_n": 186,
+      "repeat": 41,
+      "repeat_n": 152,
+      "short": 44,
+      "short_n": 186,
+      "step": 36,
+      "step_n": 152
+     },
+     "bars": 190,
+     "counts": {
+      "eligible": 186,
+      "empty": 3,
+      "no_fresh_downbeat": 1
+     },
+     "unique": {
+      "held": 7,
+      "held_n": 70,
+      "repeat": 12,
+      "repeat_n": 68,
+      "short": 28,
+      "short_n": 70,
+      "step": 24,
+      "step_n": 68
+     }
+    }
+   },
+   "part": 5,
+   "role": "line",
+   "source": "Viola da gamba",
+   "staff": 1,
+   "title": "C",
+   "work": "chaconne-d"
+  },
+  "5912365": {
+   "composer": "handel",
+   "group": "prior",
+   "meters": {
+    "4/4": {
+     "all": {
+      "held": 0,
+      "held_n": 29,
+      "repeat": 0,
+      "repeat_n": 29,
+      "short": 23,
+      "short_n": 29,
+      "step": 6,
+      "step_n": 29
+     },
+     "bars": 65,
+     "counts": {
+      "down_chord": 33,
+      "eligible": 29,
+      "polyphony": 1,
+      "short_or_overfull": 2
+     },
+     "unique": {
+      "held": 0,
+      "held_n": 29,
+      "repeat": 0,
+      "repeat_n": 29,
+      "short": 23,
+      "short_n": 29,
+      "step": 6,
+      "step_n": 29
+     }
+    }
+   },
+   "part": 1,
+   "role": "reduction",
+   "source": "Piano",
+   "staff": 2,
+   "title": "P",
+   "work": "hwv432"
+  },
+  "5917090": {
+   "composer": "handel",
+   "group": "prior",
+   "meters": {
+    "12/8": {
+     "all": {
+      "held": 0,
+      "held_n": 9,
+      "repeat": 0,
+      "repeat_n": 9,
+      "short": 9,
+      "short_n": 9,
+      "step": 3,
+      "step_n": 9
+     },
+     "bars": 21,
+     "counts": {
+      "down_chord": 2,
+      "eligible": 9,
+      "polyphony": 6,
+      "short_or_overfull": 4
+     },
+     "unique": {
+      "held": 0,
+      "held_n": 9,
+      "repeat": 0,
+      "repeat_n": 9,
+      "short": 9,
+      "short_n": 9,
+      "step": 3,
+      "step_n": 9
+     }
+    }
+   },
+   "part": 1,
+   "role": "reduction",
+   "source": "Piano",
+   "staff": 2,
+   "title": "G",
+   "work": "hwv432-gigue"
+  },
+  "6283456": {
+   "composer": "lully",
+   "group": "prior",
+   "meters": {
+    "3/4": {
+     "all": {
+      "held": 100,
+      "held_n": 167,
+      "repeat": 52,
+      "repeat_n": 127,
+      "short": 3,
+      "short_n": 167,
+      "step": 8,
+      "step_n": 127
+     },
+     "bars": 169,
+     "counts": {
+      "eligible": 167,
+      "no_fresh_downbeat": 1,
+      "short_or_overfull": 1
+     },
+     "unique": {
+      "held": 12,
+      "held_n": 37,
+      "repeat": 15,
+      "repeat_n": 35,
+      "short": 2,
+      "short_n": 37,
+      "step": 6,
+      "step_n": 35
+     }
+    }
+   },
+   "part": 5,
+   "role": "reduction",
+   "source": "Piano",
+   "staff": 2,
+   "title": "P",
+   "work": "lwv73"
+  },
+  "6362617": {
+   "composer": "vivaldi",
+   "group": "prior",
+   "meters": {
+    "6/8": {
+     "all": {
+      "held": 4,
+      "held_n": 51,
+      "repeat": 1,
+      "repeat_n": 47,
+      "short": 26,
+      "short_n": 51,
+      "step": 34,
+      "step_n": 47
+     },
+     "bars": 66,
+     "counts": {
+      "eligible": 51,
+      "empty": 2,
+      "no_fresh_downbeat": 9,
+      "short_or_overfull": 4
+     },
+     "unique": {
+      "held": 3,
+      "held_n": 34,
+      "repeat": 1,
+      "repeat_n": 31,
+      "short": 21,
+      "short_n": 34,
+      "step": 22,
+      "step_n": 31
+     }
+    }
+   },
+   "part": 2,
+   "role": "line",
+   "source": "Violoncello",
+   "staff": 1,
+   "title": "G",
+   "work": "rv27"
+  },
+  "897801": {
+   "bounds": [
+    213,
+    270
+   ],
+   "composer": "bach",
+   "credit": {
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "8212cfe62ad9af7bfad2bda671d0d9c6b5b002f4e582fcbf61a3948ae005e79e",
+    "title": "BWV 1035 Flute Sonata in E major",
+    "url": "https://musescore.com/user/13172/scores/897801"
+   },
+   "group": "additional",
+   "meters": {
+    "6/8": {
+     "all": {
+      "held": 6,
+      "held_n": 52,
+      "repeat": 0,
+      "repeat_n": 52,
+      "short": 46,
+      "short_n": 52,
+      "step": 20,
+      "step_n": 52
+     },
+     "bars": 57,
+     "counts": {
+      "eligible": 52,
+      "empty": 1,
+      "no_fresh_downbeat": 4
+     },
+     "unique": {
+      "held": 3,
+      "held_n": 25,
+      "repeat": 0,
+      "repeat_n": 25,
+      "short": 22,
+      "short_n": 25,
+      "step": 10,
+      "step_n": 25
+     }
+    }
+   },
+   "part": 1,
+   "role": "reduction",
+   "source": "ハープ",
+   "staff": 2,
+   "title": "S",
+   "work": "bwv1035"
+  },
+  "c01n05_gigue": {
+   "composer": "couperin",
+   "group": "external",
+   "meters": {
+    "6/8": {
+     "all": {
+      "held": 0,
+      "held_n": 29,
+      "repeat": 3,
+      "repeat_n": 29,
+      "short": 29,
+      "short_n": 29,
+      "step": 13,
+      "step_n": 29
+     },
+     "bars": 33,
+     "counts": {
+      "eligible": 29,
+      "short_or_overfull": 4
+     },
+     "unique": {
+      "held": 0,
+      "held_n": 18,
+      "repeat": 2,
+      "repeat_n": 18,
+      "short": 18,
+      "short_n": 18,
+      "step": 7,
+      "step_n": 18
+     }
+    }
+   },
+   "role": "line",
+   "staff": 2,
+   "title": "G",
+   "work": "c01n05_gigue"
+  },
+  "c03n08_chaconne_legere": {
+   "composer": "couperin",
+   "group": "external",
+   "meters": {
+    "3/8": {
+     "all": {
+      "held": 1,
+      "held_n": 111,
+      "repeat": 0,
+      "repeat_n": 110,
+      "short": 54,
+      "short_n": 111,
+      "step": 60,
+      "step_n": 110
+     },
+     "bars": 132,
+     "counts": {
+      "down_chord": 14,
+      "eligible": 111,
+      "short_or_overfull": 7
+     },
+     "unique": {
+      "held": 1,
+      "held_n": 45,
+      "repeat": 0,
+      "repeat_n": 44,
+      "short": 21,
+      "short_n": 45,
+      "step": 23,
+      "step_n": 44
+     }
+    }
+   },
+   "role": "line",
+   "staff": 2,
+   "title": "C",
+   "work": "c03n08_chaconne_legere"
+  },
+  "c06n05_siciliene": {
+   "composer": "couperin",
+   "group": "external",
+   "meters": {
+    "12/8": {
+     "all": {
+      "held": 0,
+      "held_n": 19,
+      "repeat": 0,
+      "repeat_n": 19,
+      "short": 19,
+      "short_n": 19,
+      "step": 5,
+      "step_n": 19
+     },
+     "bars": 23,
+     "counts": {
+      "eligible": 19,
+      "short_or_overfull": 4
+     },
+     "unique": {
+      "held": 0,
+      "held_n": 18,
+      "repeat": 0,
+      "repeat_n": 18,
+      "short": 18,
+      "short_n": 18,
+      "step": 4,
+      "step_n": 18
+     }
+    }
+   },
+   "role": "line",
+   "staff": 2,
+   "title": "S",
+   "work": "c06n05_siciliene"
+  },
+  "c07n06_siciliene": {
+   "composer": "couperin",
+   "group": "external",
+   "meters": {
+    "12/8": {
+     "all": {
+      "held": 2,
+      "held_n": 15,
+      "repeat": 0,
+      "repeat_n": 11,
+      "short": 8,
+      "short_n": 15,
+      "step": 4,
+      "step_n": 11
+     },
+     "bars": 20,
+     "counts": {
+      "eligible": 15,
+      "no_fresh_downbeat": 1,
+      "short_or_overfull": 4
+     },
+     "unique": {
+      "held": 2,
+      "held_n": 13,
+      "repeat": 0,
+      "repeat_n": 9,
+      "short": 6,
+      "short_n": 13,
+      "step": 4,
+      "step_n": 9
+     }
+    }
+   },
+   "role": "line",
+   "staff": 2,
+   "title": "S",
+   "work": "c07n06_siciliene"
+  },
+  "c11n07_gigue": {
+   "composer": "couperin",
+   "group": "external",
+   "meters": {
+    "6/8": {
+     "all": {
+      "held": 1,
+      "held_n": 41,
+      "repeat": 0,
+      "repeat_n": 40,
+      "short": 40,
+      "short_n": 41,
+      "step": 14,
+      "step_n": 40
+     },
+     "bars": 46,
+     "counts": {
+      "eligible": 41,
+      "empty": 1,
+      "no_fresh_downbeat": 1,
+      "short_or_overfull": 3
+     },
+     "unique": {
+      "held": 1,
+      "held_n": 27,
+      "repeat": 0,
+      "repeat_n": 26,
+      "short": 26,
+      "short_n": 27,
+      "step": 13,
+      "step_n": 26
+     }
+    }
+   },
+   "role": "line",
+   "staff": 2,
+   "title": "G",
+   "work": "c11n07_gigue"
+  },
+  "c13n04_chaconne": {
+   "composer": "couperin",
+   "group": "external",
+   "meters": {
+    "3/8": {
+     "all": {
+      "held": 6,
+      "held_n": 83,
+      "repeat": 5,
+      "repeat_n": 68,
+      "short": 24,
+      "short_n": 83,
+      "step": 39,
+      "step_n": 68
+     },
+     "bars": 93,
+     "counts": {
+      "eligible": 83,
+      "empty": 1,
+      "no_fresh_downbeat": 9
+     },
+     "unique": {
+      "held": 6,
+      "held_n": 52,
+      "repeat": 4,
+      "repeat_n": 47,
+      "short": 17,
+      "short_n": 52,
+      "step": 24,
+      "step_n": 47
+     }
+    }
+   },
+   "role": "line",
+   "staff": 2,
+   "title": "C",
+   "work": "c13n04_chaconne"
+  }
+ }
+}

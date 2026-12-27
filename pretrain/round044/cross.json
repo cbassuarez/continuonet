@@ -1,0 +1,968 @@
+{
+ "summary": {
+  "40": {
+   "n": 128,
+   "notes": 14919,
+   "joins": 320,
+   "faults": 12,
+   "prior_faults": 25,
+   "complete": 122,
+   "prior_complete": 111,
+   "changed": 11,
+   "preserved_good": 111,
+   "backward": 9,
+   "recovered": 5,
+   "modes": {
+    "reserve": 11,
+    "first": 111,
+    "unresolved": 6
+   }
+  },
+  "42": {
+   "n": 288,
+   "notes": 39078,
+   "joins": 192,
+   "faults": 0,
+   "prior_faults": 0,
+   "complete": 288,
+   "prior_complete": 288,
+   "changed": 6,
+   "preserved_good": 282,
+   "backward": 6,
+   "recovered": 5,
+   "modes": {
+    "first": 276,
+    "reserve": 8,
+    "clarify": 3,
+    "withdraw": 1
+   }
+  }
+ },
+ "archive": "15caaca97244f158b611135b8696e0b0d29934012b5eef3ea75dd7070da0b1b9",
+ "record": "a57adf34a0849864b49f25450a2d0b57e23dd3e4d9794ed9ef6a88bf37f185ab",
+ "changed": [
+  {
+   "group": 40,
+   "index": 0,
+   "seed": 40117,
+   "before": "85faadd165b81fa548a9e054922e92122bb39f0b2e4d72632d4a2a0b74900b74",
+   "after": "2ff9a7cf092c1fee9105b1a72f5b671a2d1dbad58525dc22899e2cb462d7635d",
+   "hands": "fdd16532311d03ac7d22ccbc5da91328861bbdd4efa1c62420d5e7fadb7c5198",
+   "earlier": 1,
+   "joins": 2,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "reserve",
+   "backward": {},
+   "figures": 111,
+   "recovered": false
+  },
+  {
+   "group": 40,
+   "index": 4,
+   "seed": 40117,
+   "before": "05d685e3ad244342f4808fbcbb2bb298182e94a1e4613f502c99ae4ccd7010a0",
+   "after": "2610289284ec077f2da9bf28ada4ade7008115accfd00e94e84b9aca5ab8e20e",
+   "hands": "3e7cf8ac0b98a2f8436b9f746263a0d1768ac97b2e5cbe382641d7b035f9d9d6",
+   "earlier": 1,
+   "joins": 2,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "reserve",
+   "backward": {},
+   "figures": 106,
+   "recovered": false
+  },
+  {
+   "group": 40,
+   "index": 5,
+   "seed": 40117,
+   "before": "8e173f5f2bcb5f078e725e82302aad77a9dc8c2b010f072d7456636d389fb64a",
+   "after": "d8ffe788f8b0ad59c016d865c9d6fd9af19990011fa7c3616ef9bfd138b8c2ce",
+   "hands": "4d0656b7825010f29896f80b4ccbf8216e33d0aa8cba6baad242ec3d573b8e39",
+   "earlier": 1,
+   "joins": 2,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "reserve",
+   "backward": {},
+   "figures": 94,
+   "recovered": false
+  },
+  {
+   "group": 40,
+   "index": 10,
+   "seed": 40153,
+   "before": "188d41cc16c5d9f7060455e3edf9c996780848a079221982543ecf7a236e7a2a",
+   "after": "188d41cc16c5d9f7060455e3edf9c996780848a079221982543ecf7a236e7a2a",
+   "hands": "9c85a5f1bbec2474ea98a04b1a10480226cb22ae59088e00e4c4564ce5f24cbc",
+   "earlier": 2,
+   "joins": 3,
+   "faults": [
+    [
+     6,
+     "Incomplete retained seventh"
+    ],
+    [
+     14,
+     "Incomplete retained seventh"
+    ]
+   ],
+   "changed": false,
+   "rehearsal": "unresolved",
+   "backward": {
+    "directions": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "protected": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      0,
+      61,
+      62
+     ]
+    ],
+    "discarded": [
+     "c29e2c7fb14a7aebfb55faa487d407513ded973ae796f91c22cd8db90648e585"
+    ],
+    "unresolved": true
+   },
+   "figures": 136,
+   "recovered": false
+  },
+  {
+   "group": 40,
+   "index": 14,
+   "seed": 40153,
+   "before": "6f6ad7dde1dc03e1bd0554b56ac68392a853d3a1665054614d21825dd31f2d8f",
+   "after": "6f6ad7dde1dc03e1bd0554b56ac68392a853d3a1665054614d21825dd31f2d8f",
+   "hands": "bfe13045509cfd6fbca7b14bf97314bd781e5d33310c68b1bb6d3db84714bf6f",
+   "earlier": 2,
+   "joins": 3,
+   "faults": [
+    [
+     6,
+     "Incomplete retained seventh"
+    ],
+    [
+     14,
+     "Incomplete retained seventh"
+    ]
+   ],
+   "changed": false,
+   "rehearsal": "unresolved",
+   "backward": {
+    "directions": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "protected": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      0,
+      61,
+      62
+     ]
+    ],
+    "discarded": [
+     "c171f06b66c4d339179348d8ac3c75ff639ccc8ab4a7e0ebc5c9095aef3a36ae"
+    ],
+    "unresolved": true
+   },
+   "figures": 136,
+   "recovered": false
+  },
+  {
+   "group": 40,
+   "index": 19,
+   "seed": 40153,
+   "before": "9f0c7f0e07d92006de4f91ed53b2729ef3f4280299b9e93824a3296c5ddcfddb",
+   "after": "b828041f9702b218746ccfedcda19eae76800d84691ee554e9db8b5a3968e190",
+   "hands": "42cf3a87d66dff1110ae03dfc0a6b280ed162451ed313425871bbacd4e1566d4",
+   "earlier": 2,
+   "joins": 3,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "reserve",
+   "backward": {},
+   "figures": 132,
+   "recovered": false
+  },
+  {
+   "group": 40,
+   "index": 23,
+   "seed": 40153,
+   "before": "f3cfd37984771b77982387d0238c8c0ff97add29917b9a38445fb0d0c8432269",
+   "after": "772163858082bba47c6a22a5366e3e722ee729ad3d02cffec88ce40e8bb49076",
+   "hands": "1ea4c5d7f77a17bb3e88cbfae989125ce23e2746af10b069043dac953b5ea3c3",
+   "earlier": 1,
+   "joins": 3,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "reserve",
+   "backward": {},
+   "figures": 129,
+   "recovered": false
+  },
+  {
+   "group": 40,
+   "index": 41,
+   "seed": 40117,
+   "before": "23a5dcfdbc633d8142e59c7cfc5b2e7808a5e7dea60df38780bd5a99c2124e68",
+   "after": "23a5dcfdbc633d8142e59c7cfc5b2e7808a5e7dea60df38780bd5a99c2124e68",
+   "hands": "dbe4888a9c8876ae87e686aa9a7f74f68a7abb40b90873f2d2271d8ec5439d77",
+   "earlier": 2,
+   "joins": 3,
+   "faults": [
+    [
+     12,
+     "Incomplete retained seventh"
+    ],
+    [
+     19,
+     "Incomplete retained seventh"
+    ]
+   ],
+   "changed": false,
+   "rehearsal": "unresolved",
+   "backward": {
+    "directions": [
+     [
+      13,
+      14,
+      "tenorizans",
+      0,
+      64,
+      62
+     ]
+    ],
+    "protected": [
+     [
+      13,
+      14,
+      "tenorizans",
+      0,
+      64,
+      62
+     ]
+    ],
+    "discarded": [
+     "741d4727c9c338a612cc05a880cc32d6e64025c5a3cb17250fe292db648987ba"
+    ],
+    "unresolved": true
+   },
+   "figures": 124,
+   "recovered": false
+  },
+  {
+   "group": 40,
+   "index": 44,
+   "seed": 40117,
+   "before": "5792051d5c3af5f1883430c0dc5647a7e158212ed22970c5b55398f5b0ded5fb",
+   "after": "5792051d5c3af5f1883430c0dc5647a7e158212ed22970c5b55398f5b0ded5fb",
+   "hands": "861cfc2bf3d6b56a2cfab76ac2e02da6424c9126f03f29a094ac9e83e23a533e",
+   "earlier": 3,
+   "joins": 3,
+   "faults": [
+    [
+     5,
+     "Incomplete retained seventh"
+    ],
+    [
+     12,
+     "Incomplete retained seventh"
+    ],
+    [
+     19,
+     "Incomplete retained seventh"
+    ]
+   ],
+   "changed": false,
+   "rehearsal": "unresolved",
+   "backward": {
+    "directions": [
+     [
+      13,
+      14,
+      "cantizans",
+      0,
+      61,
+      62
+     ],
+     [
+      20,
+      21,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "protected": [
+     [
+      6,
+      7,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      13,
+      14,
+      "cantizans",
+      0,
+      61,
+      62
+     ],
+     [
+      20,
+      21,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "discarded": [
+     "791cac25d52f0c48f7201a075a82d2f6ca5f388ff2af070010f82afb5250decb"
+    ],
+    "unresolved": true
+   },
+   "figures": 130,
+   "recovered": false
+  },
+  {
+   "group": 40,
+   "index": 45,
+   "seed": 40117,
+   "before": "c486cf27c98f0c3be6fb118b39fcbae081f7dea8c6e1efd554e7567087f56d97",
+   "after": "c706a7cd64a2f97c1230a952ae3aec9595cd888b47a283d57949d1122a715eb2",
+   "hands": "df2d6e1466d8dd2851cefccf17c1b428115e716137bccf9d35a1f2101a197784",
+   "earlier": 2,
+   "joins": 3,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "reserve",
+   "backward": {},
+   "figures": 122,
+   "recovered": false
+  },
+  {
+   "group": 40,
+   "index": 47,
+   "seed": 40153,
+   "before": "0084fafe5c308b3bd87abaf0c38038f464e5b6b9964a60ff3a3aa0e7d4e685e6",
+   "after": "0084fafe5c308b3bd87abaf0c38038f464e5b6b9964a60ff3a3aa0e7d4e685e6",
+   "hands": "7a4aa9bee16d8693c7c218a8d175a0df07c0d02b9a9281bc065f75a919185e1f",
+   "earlier": 2,
+   "joins": 3,
+   "faults": [
+    [
+     12,
+     "Incomplete retained seventh"
+    ],
+    [
+     19,
+     "Incomplete retained seventh"
+    ]
+   ],
+   "changed": false,
+   "rehearsal": "unresolved",
+   "backward": {
+    "directions": [
+     [
+      20,
+      21,
+      "tenorizans",
+      0,
+      64,
+      62
+     ]
+    ],
+    "protected": [
+     [
+      6,
+      7,
+      "tenorizans",
+      2,
+      76,
+      74
+     ],
+     [
+      20,
+      21,
+      "tenorizans",
+      0,
+      64,
+      62
+     ]
+    ],
+    "discarded": [
+     "2d96a3f62e1e141976879598f014db5a48598fd6809c5df5f1e2e4b04b3fd85c"
+    ],
+    "unresolved": true
+   },
+   "figures": 122,
+   "recovered": false
+  },
+  {
+   "group": 40,
+   "index": 64,
+   "seed": 40117,
+   "before": "965a36a53f72cb3c668e6de86c53190feefab646a9dcd2d7fc0550ab83857e86",
+   "after": "961573f30e6e76c219051a32fcc387ca2aa65f248269b15c820ac2321ce71928",
+   "hands": "98d69766027632acf463976619328dedd4289aac5a5795dadb7d53f65825ee53",
+   "earlier": 1,
+   "joins": 3,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "reserve",
+   "backward": {},
+   "figures": 118,
+   "recovered": false
+  },
+  {
+   "group": 40,
+   "index": 74,
+   "seed": 40153,
+   "before": "690557f3f06cd470086b0b3e0da47395aeb9e7cbc39c080f5c226ab58f6e1237",
+   "after": "3ce0f499483068736ad1275f8d863b6884d54e420889fdfe13a00019e85deaaa",
+   "hands": "2b2d9ceb6c9ed7817516f4f1dda41172cfd1859ef42d0c8cba6167e97b1b86ad",
+   "earlier": 1,
+   "joins": 2,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "reserve",
+   "backward": {
+    "directions": [
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "protected": [
+     [
+      7,
+      8,
+      "cantizans",
+      0,
+      61,
+      62
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "discarded": [
+     "efd60aaeb8c14c0cd846aa6a090c0cb1535ac1bd5cf73442b22ff0e3cb2158da"
+    ]
+   },
+   "figures": 119,
+   "recovered": false
+  },
+  {
+   "group": 40,
+   "index": 77,
+   "seed": 40117,
+   "before": "7c2dd6957e99388c47fd94c46ea663265186afaea1aacbd7c76d12a19450f0ea",
+   "after": "7c2dd6957e99388c47fd94c46ea663265186afaea1aacbd7c76d12a19450f0ea",
+   "hands": "70dac06fac86fc25f60c83d16342eb775e5b95830e0361301c9d2f6ebe04f074",
+   "earlier": 1,
+   "joins": 2,
+   "faults": [
+    [
+     6,
+     "Incomplete retained seventh"
+    ]
+   ],
+   "changed": false,
+   "rehearsal": "unresolved",
+   "backward": {},
+   "figures": 107,
+   "recovered": false
+  },
+  {
+   "group": 40,
+   "index": 102,
+   "seed": 40153,
+   "before": "a80ebd8b260f48ea5e97c145b11b0dbe65cfe106cfc98a7eadd8eeb1b86b3c14",
+   "after": "b8962599871387b2547c99f5ba304a9ee242f75c5770f5cf80d41e9113c096e8",
+   "hands": "a31182455c6a20b8ef3b17b5db507e49c2d9685407960b2020cb17de6e4107c9",
+   "earlier": 1,
+   "joins": 3,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "reserve",
+   "backward": {
+    "directions": [
+     [
+      20,
+      21,
+      "cantizans",
+      2,
+      71,
+      72
+     ]
+    ],
+    "protected": [
+     [
+      6,
+      7,
+      "cantizans",
+      1,
+      71,
+      72
+     ],
+     [
+      13,
+      14,
+      "cantizans",
+      0,
+      59,
+      60
+     ],
+     [
+      20,
+      21,
+      "cantizans",
+      2,
+      71,
+      72
+     ]
+    ],
+    "discarded": [
+     "fc8ae7e56d43c704aaeec7621abdbc4348643ac64c7ba042e7e3b9902b1627bc"
+    ]
+   },
+   "figures": 123,
+   "recovered": false
+  },
+  {
+   "group": 40,
+   "index": 120,
+   "seed": 40117,
+   "before": "e7caea9b4d28f20bd596c66d0ef476f0d865c0135c16afc8a02c5492618b1b5f",
+   "after": "6cf234be924e7ee2abe518ecdd06e62483351d39a3a837ce439cb239b26106d2",
+   "hands": "83df5cc6f2f756256b6cb6d14012a9ea27344771ab6738f27ae82c454f1929cd",
+   "earlier": 1,
+   "joins": 2,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "reserve",
+   "backward": {
+    "directions": [
+     [
+      13,
+      14,
+      "cantizans",
+      2,
+      78,
+      79
+     ]
+    ],
+    "protected": [
+     [
+      6,
+      7,
+      "cantizans",
+      0,
+      66,
+      67
+     ],
+     [
+      13,
+      14,
+      "cantizans",
+      2,
+      78,
+      79
+     ]
+    ],
+    "discarded": [
+     "5070823b8bf3dc5d54fdbab54a2a52133ad72bd77f87f4702a98fd2f69710d33"
+    ]
+   },
+   "figures": 99,
+   "recovered": false
+  },
+  {
+   "group": 40,
+   "index": 124,
+   "seed": 40117,
+   "before": "6d3b7b8980f5bd8a2e975b465b768013b9d2d81adb76238e483613a52d11f0be",
+   "after": "f5d44f5050b4cf6931efe8fd5308d6ed172572690adaf3b841e154de76ddf039",
+   "hands": "b78c67213b9777016b33c4486d2458d2934208c8d3af63e6559e75ade0c7d68c",
+   "earlier": 1,
+   "joins": 2,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "reserve",
+   "backward": {
+    "directions": [
+     [
+      13,
+      14,
+      "cantizans",
+      2,
+      78,
+      79
+     ]
+    ],
+    "protected": [
+     [
+      6,
+      7,
+      "cantizans",
+      0,
+      66,
+      67
+     ],
+     [
+      13,
+      14,
+      "cantizans",
+      2,
+      78,
+      79
+     ]
+    ],
+    "discarded": [
+     "2c399e599ba4ae38c52b9d3a6c1b38b1c4532283c0ba5604dc8491735ab5c02a"
+    ]
+   },
+   "figures": 93,
+   "recovered": false
+  },
+  {
+   "group": 42,
+   "index": 51,
+   "seed": 420103,
+   "before": "fa903dec3cfec5ec0e9dfe39fd3f95fb0d67a9bf5df7023611ce9eb8b0f27b86",
+   "after": "d689a8a83ae5dddbbfb0e1bb8391c7ab4af6cb6261910c36d4e7a12aa291233f",
+   "hands": "8be427a5ddf6934a398ffa80b3bf40ce1aeb2656a0ef90de6cb0a3b04afff9b9",
+   "earlier": 0,
+   "joins": 2,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "reserve",
+   "backward": {
+    "directions": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "protected": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "discarded": [
+     "fa903dec3cfec5ec0e9dfe39fd3f95fb0d67a9bf5df7023611ce9eb8b0f27b86"
+    ]
+   },
+   "figures": 120,
+   "recovered": false
+  },
+  {
+   "group": 42,
+   "index": 61,
+   "seed": 420113,
+   "before": "1310f6eafb6e73ac6e947c1263a68cf79748e95185fe41856763caa541084abd",
+   "after": "3da3da2dd39a67163e5daa76d510009b80484d6757c42f98c8fee0a4d5d4c398",
+   "hands": "d4caf2ef7b7fe95c7676e4bd036ada0790c22c15117a11b9bddc2e7906e2ce0c",
+   "earlier": 0,
+   "joins": 2,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "clarify",
+   "backward": {
+    "directions": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "protected": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "discarded": [
+     "1310f6eafb6e73ac6e947c1263a68cf79748e95185fe41856763caa541084abd"
+    ]
+   },
+   "figures": 104,
+   "recovered": false
+  },
+  {
+   "group": 42,
+   "index": 68,
+   "seed": 420120,
+   "before": "d301ec7cef5d55ae79b6236cfc38c9238a5a27a3b398998ce827c3ac7f145a66",
+   "after": "492c8c1724bca7221d4bf7cff5a387d1361fe071b2a664c79b239d81f913534a",
+   "hands": "d6fb7c3de7b15b45a756db9463b59c72f06f75027ee27d2a4b4ffb0c2e9fd25b",
+   "earlier": 0,
+   "joins": 2,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "clarify",
+   "backward": {
+    "directions": [
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "protected": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "discarded": [
+     "d301ec7cef5d55ae79b6236cfc38c9238a5a27a3b398998ce827c3ac7f145a66"
+    ]
+   },
+   "figures": 112,
+   "recovered": false
+  },
+  {
+   "group": 42,
+   "index": 72,
+   "seed": 420130,
+   "before": "dc1e40073e8c94cb5c1344c0d6c98224da2c5311fafe2ef4900a955a50b22d26",
+   "after": "6830fd3fa7da9c559b3f498532515bc6dedf56edad45b4d77b82712b2b00dd60",
+   "hands": "1b7b878b35b604eb42f823bc551976bf7082bad1d29a55dc46528159f51b2e4c",
+   "earlier": 0,
+   "joins": 2,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "withdraw",
+   "backward": {
+    "directions": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "protected": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "discarded": [
+     "dc1e40073e8c94cb5c1344c0d6c98224da2c5311fafe2ef4900a955a50b22d26"
+    ]
+   },
+   "figures": 111,
+   "recovered": false
+  },
+  {
+   "group": 42,
+   "index": 92,
+   "seed": 420150,
+   "before": "557f0b2f38b3b068b0f1db7c91ec498ea07439e41334fdae9be374306ebf10ba",
+   "after": "73015daaad13f36aed5c8e3bb2354ae7aa4d053d3b270eba9d09068601198db6",
+   "hands": "ba7fe465147bce18910115d4b1fdb6631171477d83f24c1228a1fa81f2df41f6",
+   "earlier": 0,
+   "joins": 2,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "reserve",
+   "backward": {
+    "directions": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "protected": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ],
+    "discarded": [
+     "557f0b2f38b3b068b0f1db7c91ec498ea07439e41334fdae9be374306ebf10ba"
+    ]
+   },
+   "figures": 101,
+   "recovered": false
+  },
+  {
+   "group": 42,
+   "index": 112,
+   "seed": 420216,
+   "before": "d9c16f0ed54d1db684029c6f120fb5b57870ff5db7f854ff76609f4b6559f8a9",
+   "after": "60b4f7d23769b75fe751aa02480c53190d523948a3ff9ee4e58111c6caebaf7a",
+   "hands": "69e5e23cee0940da3d24c7cc174b5666dbb27512b30b87eb0f0647ad04c49054",
+   "earlier": 0,
+   "joins": 2,
+   "faults": [],
+   "changed": true,
+   "rehearsal": "reserve",
+   "backward": {
+    "directions": [
+     [
+      7,
+      8,
+      "tenorizans",
+      0,
+      74,
+      72
+     ]
+    ],
+    "protected": [
+     [
+      7,
+      8,
+      "tenorizans",
+      0,
+      74,
+      72
+     ]
+    ],
+    "discarded": [
+     "d9c16f0ed54d1db684029c6f120fb5b57870ff5db7f854ff76609f4b6559f8a9"
+    ]
+   },
+   "figures": 116,
+   "recovered": false
+  }
+ ]
+}

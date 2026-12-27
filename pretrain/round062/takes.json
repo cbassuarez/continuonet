@@ -1,0 +1,694 @@
+{
+ "checkpoint": "4ee006a8a26f029c523897e58e25e48e90c90f90c2362e0660a3969229cd4074",
+ "cases": {
+  "source-r062-through": {
+   "seed": 622009,
+   "instrument": "harpsichord",
+   "sha256": "a8669cd5d38181b398adc8b647c0cb9dcb9d69106e27a74a1d95240c45212e37",
+   "events": 7,
+   "seconds": 13.997601,
+   "contacts": 102,
+   "archive": "4ee006a8a26f029c523897e58e25e48e90c90f90c2362e0660a3969229cd4074",
+   "joins": [],
+   "performance": {
+    "wanted_roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": "neighbor"
+    },
+    "wanted_end": null,
+    "reference": "38b56c629184c80dab974b8a79c98d3480690c249d026003a5f301a573e1b7af",
+    "explicit": false,
+    "status": "played",
+    "attempts": [],
+    "roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": "neighbor",
+     "seam": {
+      "kind": "neighbor",
+      "m": 66,
+      "left": 2749,
+      "leftPitch": 67,
+      "host": 2638,
+      "bar": 2880,
+      "off": 2891,
+      "returned": 2915,
+      "slot": 1
+     },
+     "attacks": 76,
+     "groups": 74,
+     "joined": 2,
+     "span": 6395.693502083333,
+     "gaps": [
+      78.845559375,
+      127.31345104166667
+     ]
+    }
+   },
+   "extras": [
+    {
+     "at": 3.4066966250000004,
+     "off": 3.520952275,
+     "key": 66,
+     "lead": 74,
+     "finger": 1
+    },
+    {
+     "at": 5.80153545625,
+     "off": 5.916043004166666,
+     "key": 74,
+     "lead": 67,
+     "finger": 4
+    }
+   ],
+   "ablation": {
+    "midi": "40ffecc8fd78786b28e875fc4f76108c5fc763866c4f1edf0db20db8e8e55a99",
+    "bass_equal": true
+   }
+  },
+  "source-r062-neighbor": {
+   "seed": 622009,
+   "instrument": "harpsichord",
+   "sha256": "246c75e7aa45dbebb14eec86f2833efddfb4288b8f37e5fc2942ee6bd2dd50dc",
+   "events": 8,
+   "seconds": 14.834695499999999,
+   "contacts": 103,
+   "archive": "4ee006a8a26f029c523897e58e25e48e90c90f90c2362e0660a3969229cd4074",
+   "joins": [],
+   "performance": {
+    "wanted_roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": "neighbor"
+    },
+    "wanted_end": null,
+    "reference": "33662e7b354b309dfbd7e87c4267d0fccc3a4070d4876a39cf11172df4591adc",
+    "explicit": false,
+    "status": "played",
+    "attempts": [],
+    "roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": "neighbor",
+     "seam": {
+      "kind": "neighbor",
+      "m": 72,
+      "left": 2807,
+      "leftPitch": 74,
+      "host": 2693,
+      "bar": 2880,
+      "off": 2893,
+      "returned": 2918,
+      "slot": 1
+     },
+     "attacks": 72,
+     "groups": 70,
+     "joined": 2,
+     "span": 5983.708447916667,
+     "gaps": [
+      78.77305625,
+      107.6305125
+     ]
+    }
+   },
+   "extras": [
+    {
+     "at": 3.339631970833333,
+     "off": 3.4539096874999995,
+     "key": 65,
+     "lead": 72,
+     "finger": 1
+    },
+    {
+     "at": 5.732828202083334,
+     "off": 5.847697528125,
+     "key": 69,
+     "lead": 76,
+     "finger": 1
+    }
+   ],
+   "ablation": {
+    "midi": "e5cc4ae8d0ef3db4f86c3603acb35c50cc65f1390447699143bf063d06f71a5b",
+    "bass_equal": true
+   }
+  },
+  "source-r062-together": {
+   "seed": 622017,
+   "instrument": "harpsichord",
+   "sha256": "9061c55d3b2579f4fe61d8d00a8506c5a9ff204496c9ae952a7e05019adc58c4",
+   "events": 7,
+   "seconds": 15.416771999999998,
+   "contacts": 108,
+   "archive": "4ee006a8a26f029c523897e58e25e48e90c90f90c2362e0660a3969229cd4074",
+   "joins": [],
+   "performance": {
+    "wanted_roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": null
+    },
+    "wanted_end": "spread",
+    "reference": "f3933bf5d445044082bf1bf4840d2e2fc506a56e0b88e2f3f1a8ffc32f1a45b7",
+    "explicit": false,
+    "status": "played",
+    "attempts": [],
+    "roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": null,
+     "seam": null,
+     "attacks": 82,
+     "groups": 79,
+     "joined": 3,
+     "span": 6763.587346875,
+     "gaps": [
+      80.0224,
+      105.40928854166667
+     ]
+    },
+    "ending": {
+     "mode": "spread",
+     "added": 0,
+     "slot": 6,
+     "settle_ms": 230.934159375,
+     "ring_ms": 2934.0910104166664
+    }
+   },
+   "extras": [
+    {
+     "at": 4.362235828125,
+     "off": 4.475570627083332,
+     "key": 74,
+     "lead": 81,
+     "finger": 2
+    },
+    {
+     "at": 4.443868585416666,
+     "off": 4.568299098958333,
+     "key": 69,
+     "lead": 77,
+     "finger": 1
+    },
+    {
+     "at": 4.531841751041666,
+     "off": 4.625362773958333,
+     "key": 81,
+     "lead": 74,
+     "finger": 5
+    }
+   ],
+   "ablation": {
+    "midi": "40652a1acc41e23d145b7c41e3742371575d3b4a7958a3c7f6dcb12342d49ff1",
+    "bass_equal": false
+   }
+  },
+  "source-r062-major": {
+   "seed": 622017,
+   "instrument": "harpsichord",
+   "sha256": "00156352f9f70c211e8da1bdd2fdd53b51d923eb1db4deef482abf9a11f555ae",
+   "events": 8,
+   "seconds": 18.520536,
+   "contacts": 109,
+   "archive": "4ee006a8a26f029c523897e58e25e48e90c90f90c2362e0660a3969229cd4074",
+   "joins": [
+    {
+     "slot": 5,
+     "bass": 44,
+     "to": 43,
+     "quality": "V",
+     "before": [
+      72,
+      77,
+      79
+     ],
+     "after": [
+      71,
+      74,
+      79
+     ],
+     "coverage": [
+      1978.731015625,
+      2806.5333333333333
+     ]
+    }
+   ],
+   "performance": {
+    "wanted_roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": null
+    },
+    "wanted_end": "spread",
+    "reference": "01e237cdd6a5cabd84ec19187b76a146a1b9508e2f1eedf9af0f08b6cd14c027",
+    "explicit": false,
+    "status": "played",
+    "attempts": [],
+    "roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": null,
+     "seam": null,
+     "attacks": 85,
+     "groups": 84,
+     "joined": 1,
+     "span": 7233.2094375,
+     "gaps": [
+      79.80975,
+      118.59222395833334
+     ]
+    },
+    "ending": {
+     "mode": "spread",
+     "added": 0,
+     "slot": 7,
+     "settle_ms": 376.0232291666667,
+     "ring_ms": 2671.91363125
+    }
+   },
+   "extras": [
+    {
+     "at": 4.4441942999999995,
+     "off": 4.5683428,
+     "key": 74,
+     "lead": 82,
+     "finger": 1
+    }
+   ],
+   "ablation": {
+    "midi": "74393f06301f3558b691007a97edb26ae86997aef3a5e2d5cec68bd972cdd0b6",
+    "bass_equal": true
+   }
+  },
+  "source-r062-minor": {
+   "seed": 622017,
+   "instrument": "harpsichord",
+   "sha256": "7a19b54ff65405c4eb338f92b28acb9e7efcf62754cdf9e68f781748a89422e0",
+   "events": 8,
+   "seconds": 18.416252999999998,
+   "contacts": 109,
+   "archive": "4ee006a8a26f029c523897e58e25e48e90c90f90c2362e0660a3969229cd4074",
+   "joins": [
+    {
+     "slot": 5,
+     "bass": 44,
+     "to": 43,
+     "quality": "v",
+     "before": [
+      72,
+      77,
+      79
+     ],
+     "after": [
+      70,
+      74,
+      79
+     ],
+     "coverage": [
+      1978.731015625,
+      1864.4605
+     ]
+    }
+   ],
+   "performance": {
+    "wanted_roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": null
+    },
+    "wanted_end": "spread",
+    "reference": "bb557666176f442690668c1db3d499b6972e9f0d037f05c32ec6b01c3f625e46",
+    "explicit": false,
+    "status": "played",
+    "attempts": [],
+    "roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": null,
+     "seam": null,
+     "attacks": 85,
+     "groups": 84,
+     "joined": 1,
+     "span": 7233.2094375,
+     "gaps": [
+      79.80975,
+      118.59222395833334
+     ]
+    },
+    "ending": {
+     "mode": "spread",
+     "added": 0,
+     "slot": 7,
+     "settle_ms": 376.0091875,
+     "ring_ms": 2761.455709375
+    }
+   },
+   "extras": [
+    {
+     "at": 4.4441942999999995,
+     "off": 4.5683428,
+     "key": 74,
+     "lead": 82,
+     "finger": 1
+    }
+   ],
+   "ablation": {
+    "midi": "84322f4f8d17ad044d2f2a3671dd7349e2001339da4a4f61932178f26b835eb0",
+    "bass_equal": true
+   }
+  },
+  "source-r062-circle": {
+   "seed": 547329,
+   "instrument": "harpsichord",
+   "sha256": "778e7812f157aed15a4535abb959298a46a34f0f72ffa49f55dda0c45ab062eb",
+   "events": 8,
+   "seconds": 21.880560000000003,
+   "contacts": 119,
+   "archive": "4ee006a8a26f029c523897e58e25e48e90c90f90c2362e0660a3969229cd4074",
+   "joins": [],
+   "performance": {
+    "wanted_roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "circle",
+     "clock": "free",
+     "bridge": "repeat"
+    },
+    "wanted_end": "spread",
+    "reference": "068b296ee9977ebc9ad5ab497887b18d51d7459038da9715aed96a1a7144603b",
+    "explicit": false,
+    "status": "played",
+    "attempts": [],
+    "roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "circle",
+     "clock": "free",
+     "bridge": "repeat",
+     "seam": {
+      "kind": "repeat",
+      "m": 81,
+      "left": 3630,
+      "leftPitch": 81,
+      "bar": 3840,
+      "off": 3785,
+      "returned": 3876,
+      "slot": 1
+     },
+     "attacks": 97,
+     "groups": 97,
+     "joined": 0,
+     "span": 8373.8678,
+     "gaps": [
+      79.455753125,
+      170.12358125
+     ]
+    },
+    "ending": {
+     "mode": "spread",
+     "added": 0,
+     "slot": 7,
+     "settle_ms": 146.66154479166667,
+     "ring_ms": 3732.177353125
+    }
+   },
+   "extras": []
+  },
+  "source-r062-flourish": {
+   "seed": 547882,
+   "instrument": "harpsichord",
+   "sha256": "896495abb8cf83c2f05850b2d323bb244e8da98b7054163b3d4cb2cd367517fd",
+   "events": 7,
+   "seconds": 15.3913485,
+   "contacts": 112,
+   "archive": "4ee006a8a26f029c523897e58e25e48e90c90f90c2362e0660a3969229cd4074",
+   "joins": [],
+   "performance": {
+    "wanted_roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": null
+    },
+    "wanted_end": "flourish",
+    "reference": "79f474a9c3f0b035ec0e67ea7cf8cd91984afdf18179f82a904704725f4c31c5",
+    "explicit": false,
+    "status": "played",
+    "attempts": [],
+    "roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": null,
+     "seam": null,
+     "attacks": 81,
+     "groups": 81,
+     "joined": 0,
+     "span": 6971.267583333333,
+     "gaps": [
+      80.44561666666667,
+      120.79020833333334
+     ]
+    },
+    "ending": {
+     "mode": "flourish",
+     "added": 10,
+     "slot": 6,
+     "settle_ms": 1148.634759375,
+     "ring_ms": 2055.5705625
+    }
+   },
+   "extras": []
+  },
+  "source-r062-binding": {
+   "seed": 622013,
+   "instrument": "harpsichord",
+   "sha256": "25eb1bec6671511dbe6bf7b50364edffbeddef1fd11aca56124c17641d88fc45",
+   "events": 8,
+   "seconds": 17.451303,
+   "contacts": 112,
+   "archive": "4ee006a8a26f029c523897e58e25e48e90c90f90c2362e0660a3969229cd4074",
+   "joins": [],
+   "performance": {
+    "wanted_roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": null
+    },
+    "wanted_end": "spread",
+    "reference": "ed0edb836fe62974ddd9aad29441a406484bf841e74b6ba228fcd12469c596b8",
+    "explicit": false,
+    "status": "played",
+    "attempts": [],
+    "roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": null,
+     "seam": null,
+     "attacks": 82,
+     "groups": 82,
+     "joined": 0,
+     "span": 7000.3806875,
+     "gaps": [
+      79.5496,
+      112.20769166666666
+     ]
+    },
+    "ending": {
+     "mode": "spread",
+     "added": 0,
+     "slot": 7,
+     "settle_ms": 375.8165427083333,
+     "ring_ms": 2696.78153125
+    }
+   },
+   "extras": []
+  }
+ },
+ "matched": [],
+ "memoryPairs": [
+  {
+   "name": "through",
+   "event": 2,
+   "ids": [
+    "source-r062-through"
+   ],
+   "at": 4.184817
+  },
+  {
+   "name": "neighbor",
+   "event": 2,
+   "ids": [
+    "source-r062-neighbor"
+   ],
+   "at": 4.116201
+  },
+  {
+   "name": "together",
+   "event": 1,
+   "ids": [
+    "source-r062-together"
+   ],
+   "at": 2.4006719999999997
+  },
+  {
+   "name": "major",
+   "event": 5,
+   "ids": [
+    "source-r062-major"
+   ],
+   "at": 10.034739
+  },
+  {
+   "name": "minor",
+   "event": 5,
+   "ids": [
+    "source-r062-minor"
+   ],
+   "at": 10.034739
+  },
+  {
+   "name": "circle",
+   "event": 1,
+   "ids": [
+    "source-r062-circle"
+   ],
+   "at": 2.592964
+  },
+  {
+   "name": "flourish",
+   "event": 5,
+   "ids": [
+    "source-r062-flourish"
+   ],
+   "at": 9.4281015
+  },
+  {
+   "name": "binding",
+   "event": 4,
+   "ids": [
+    "source-r062-binding"
+   ],
+   "at": 8.660783
+  }
+ ],
+ "promptParity": {
+  "through": {
+   "sameMidi": true,
+   "sameHands": true,
+   "plan": {
+    "event": 0,
+    "count": 3,
+    "mode": "wave",
+    "bridge": "neighbor"
+   }
+  },
+  "neighbor": {
+   "sameMidi": true,
+   "sameHands": true,
+   "plan": {
+    "event": 0,
+    "count": 3,
+    "mode": "wave",
+    "bridge": "neighbor"
+   }
+  },
+  "together": {
+   "sameMidi": true,
+   "sameHands": true,
+   "plan": {
+    "event": 0,
+    "count": 3,
+    "mode": "wave",
+    "bridge": null
+   }
+  },
+  "major": {
+   "sameMidi": true,
+   "sameHands": true,
+   "plan": {
+    "event": 0,
+    "count": 3,
+    "mode": "wave",
+    "bridge": null
+   }
+  },
+  "minor": {
+   "sameMidi": true,
+   "sameHands": true,
+   "plan": {
+    "event": 0,
+    "count": 3,
+    "mode": "wave",
+    "bridge": null
+   }
+  },
+  "circle": {
+   "sameMidi": true,
+   "sameHands": true,
+   "plan": {
+    "event": 0,
+    "count": 3,
+    "mode": "circle",
+    "bridge": "repeat"
+   }
+  },
+  "flourish": {
+   "sameMidi": true,
+   "sameHands": true,
+   "plan": {
+    "event": 0,
+    "count": 3,
+    "mode": "wave",
+    "bridge": null
+   }
+  },
+  "binding": {
+   "sameMidi": true,
+   "sameHands": true,
+   "plan": {
+    "event": 0,
+    "count": 3,
+    "mode": "wave",
+    "bridge": null
+   }
+  }
+ },
+ "workerCount": 8,
+ "fragments": {
+  "source-r062-binding": "k=D&m=3%2F4&n=1&s=622013&b=D3*3+%7C+G2*3+%7C+B2*3+%7C+E3*2+F%233%3A6*1+%7C+G3*3+%7C+A2*3+%7C+D3*3&i=harpsichord&q=78&t=micro&r=french&c=key&e=1&p=AQEIAPgD3QPGA6kClAG6A6AEohsyALMCQgAmShQXThEhShEZQhIjShIYThMgShEYQhEiShIWThAiShEZQhEkShMWThEgShEXQhAjShIWThEgShEWQhAgShEWThEfShAZQhQeShAXThEhShEYQhERKxOQAkcCIUoRFU8QIEoRGEcQJkoUFk8QIEoRFUcQIEoRF08RIUoRFUcQH0oQFk8RIEoQFkcRH0oQGU8RJUoTF0cTHkoQFU8QH0oQFkcRIEoQF08SGkoREy8UqgJHAiFKESBOERhTECROEx9KEBtHEidKFB9OEBVTECBOESRKEhtHEyRKEyFOERZTECBOESNKEhhHEx9KECNOEhdTESBOESBKECJHEhc0I6cCTwn9ATagApMBSgksRQRxThpaTA8RShwaSSEcNyHtAkUAGUcA4gJKEqgDQwoMRRANQxD5Ai3-Ap0ESQCgBEAB5AJFCegDPtsCGkAbmwEyoAHqBEoA5wQmCeAEQhvEBEUonwQ",
+  "source-r062-circle": "k=Am&m=4%2F4&n=1&s=547329&b=A2*4+%7C+F3*4+%7C+D3*4+%7C+B2%3A6*2+C3*2+%7C+D3*4+%7C+E3%3A5%233*4&i=harpsichord&q=82&t=micro&r=french&c=key&f=A2*4&e=1&p=AQEIAIcE3ATKBLMCoAKOBPYFmCItAP0DSAAgTBEfURAhSBEhTBEiURIfSBAfTBAgUREeSBAfTBAhUREgSBEfTBAiURIgSBEhTBEfURAgSBEhTBEjURIiSBIhTBEgUREgSBAgTBEkURMgSBAiTBIfURAVNR3YBFEFJkgUIU0RH1EQIEgRIk0SIFEQJUgUH00QH1EQH0gRH00QIFERHkgQH00QH1EQIkgSIE0QIFERIUgRJU0TI1ESIEgRIU0RJlEUH0gQIE0RJFETIUgRI00SIVESJkgUH00QIVESD0gRCDIKuwRKCCRNEyVREyFKESFNESNREiFKESBNESBRESBKESBNESBRECpKFiNNEiJREh9KECBNESJREiBKECNNEh9RECNKEiRNEyJRESJKEidNFCBRESFKESJNEh9RECJKEh9NEBcvIqICSgD7AU8S2wNTE5cBMI4CiQJIBqABTAjYATKSAooETQClA0oF2QJFAtcCNIcEhgVEAPYFTAj2C0cG6AUt6AWMBkUAiAY5CoMGSBTxBQ",
+  "source-r062-flourish": "k=Am&m=6%2F8&n=1&s=547882&b=A2*3+%7C+D3*3+%7C+G2*3+%7C+C3*1.5+B2%3A6*1.5+%7C+E3%3A5%233*3+%7C+A2*3&i=harpsichord&q=76&t=micro&r=french&c=key&e=1&p=AQEHAIkExgPBA-AB7gGeBIYYLQDaAjwAIEAQJEUTJDwTH0AQITkRJzwUH0AQF0URIEARITwRHDkWITwRIEARIEURIDwQIEARIjkSIDwRIkARFkURH0AQITwRFzkQIjwSIEARF0UQIkASHzwQGjkQFDIW3QI-AhY5EBg-ERhFEhhBEhdKERdFERdBERY-EBY5ERY-EBZBEBdFERdKERpBExhFERg-ERg5ExY-EBdBERhFERZKERZFEBhBERc-ERU5EBA-EAsrDNkCQwUYPhEWOxEWPhAXQxEXRxEXShEZRxIXQxEaPhMZOxIZPhIZQxMYRxIaShQYRxEXQxEXPhAXOxEhPhgYQxEaRxMcShUZRxISMB7eATwA0wFAAOABRQDPAS_gAeEBNwK8AUMD6QE-BrMBNOMBiAREAJ4EPgYeOwf-AkAaGkEhGUAavQgtvAOEBUUAOzwK-ARHNBpFHRBHEw9FEg5HEQ9FEg5HEQ5FEA5HEQ5FEJwD",
+  "source-r062-major": "k=Cm&m=3%2F4&n=1&s=622017&b=C3*3+%7C+Bb2*3+%7C+Eb3*3+%7C+F3*1+D3%3A6*2+%7C+Ab2%3A763*3+%7C+G2%3A85n3*3&i=harpsichord&q=73&t=micro&r=italian&c=key&f=C3*3&e=1&p=AQEIAPgD_gPNA7AB5AL1A8EE-BwwAPQDSwAgTxEWVBEgTxEfSxAWSBEfSxAgTxAiVBIfSxAgTxAhSBEoSxUiTxIWVBAgTxEgSxEgSBAlTxMiSxIjVBIfTxAfSxAZSBQgSxEhTxEaVBQhTxEaSxQQLhL7A0oBJE0TGlIVH00QGUoTIU0RFlIRIE0QFkoRH00QFVIQH00RFkoRHk0QGVIRJk0TGkoRJk0UF1IQIk0SGUoSGE0SF0oRGVIAIk0RGUoTIE0RFlIQIE0RHEoSFDMVyANSAiJPEh5LFSdPFBZSESBPERdLESFPERhSEiBPERZLESBPEBZSER9PERZLECFPERZSECBPERZLECFPERhSEx9PEBZLECBPERdSESJPEhE1HJABUAAsTQKMAUgClQFUKidSKiVQKy0yLeICUgO5Ak0C8AVIARlGGsECLMQCwQNPAJgNSAXYAyvwA7oERwDBBEoJuAQwuATlBEgA4gRLS5sE",
+  "source-r062-minor": "k=Cm&m=3%2F4&n=1&s=622017&b=C3*3+%7C+Bb2*3+%7C+Eb3*3+%7C+F3*1+D3%3A6*2+%7C+Ab2%3A763*3+%7C+G2%3A853*3&i=harpsichord&q=73&t=micro&r=italian&c=key&f=C3*3&e=1&p=AQEIAPgD_gPNA7AB5AL1A5oE4xwwAPQDSwAgTxEWVBEgTxEfSxAWSBEfSxAgTxAiVBIfSxAgTxAhSBEoSxUiTxIWVBAgTxEgSxEgSBAlTxMiSxIjVBIfTxAfSxAZSBQgSxEhTxEaVBQhTxEaSxQQLhL7A0oBJE0TGlIVH00QGUoTIU0RFlIRIE0QFkoRH00QFVIQH00RFkoRHk0QGVIRJk0TGkoRJk0UF1IQIk0SGUoSGE0SF0oRGVIAIk0RGUoTIE0RFlIQIE0RHEoSFDMVyANSAiJPEh5LFSdPFBZSESBPERdLESFPERhSEiBPERZLESBPEBZSER9PERZLECFPERZSECBPERZLECFPERhSEx9PEBZLECBPERdSESJPEhE1HJABUAAsTQKMAUgClQFUKidSKiVQKy0yLeICUgO5Ak0C8AVIARlGGsECLMQCwQNPAIMNSAXYAyvwA6kDRgT5AkoEkgQwkgT3BEsA-ARIS6oE",
+  "source-r062-neighbor": "k=C&m=6%2F8&n=1&s=622009&b=C3*3+%7C+F3*3+%7C+A2*3+%7C+E3%3A6*1.5+C3*1.5+%7C+D3*3+%7C+G3*3+%7C+C3*3&i=harpsichord&q=89&t=micro&r=spanish&c=key&e=1&p=AQEIAMED9gKWA9MBxgGcA74DlxcwAL4DQAAXQxEYSBEXTBEWTxAWSBAXTBEXQxEXQBIWQxAYSBIXTBAWTxIVTA8YSBIdQxUYQBEeSBYZQxIbTBMXTxEYTBEZSBIXQxEZSBIPShINNQvCAkgFIUURG0EVIEURIEgQKU0WIEURIkgRI0ESIEURIEgRGE0SIUERF0gAIEURIUERJkgUIkUSIU0RH0gQIEUQF0EREC0R6AJAAhdFEBdIERlMExVREBZMEBZIEBdFERZAERdFERdIERdMERdREhZMEBlIEhZFEBZAEBhFERdIERlFExdMABdRERdMERZIEBU0IKIBQAHwAkMBiQNMIR9IJB1HISJIJYMBMEbEAUdjH0ghHkwhHTIhmQM-DccGQQD3AkoVH0UjH0MgIEUkQUpEQkVoIEMiH0UiIzcjsANHAL4DQwyCBzCyA9IDSADQA0ALxAM",
+  "source-r062-through": "k=D&m=6%2F8&n=1&s=622009&b=D3*3+%7C+B2*3+%7C+G2*3+%7C+F%233%3A6*1.5+E3*1.5+%7C+A2*3&i=harpsichord&q=83&t=micro&r=italian&c=key&f=D3*3&e=1&p=AQEHAMsD-gLNA-AB1gHvA_AVMgDGAz4AIEIRIUURFkoRIEUQH0IQFj4RIEIQJEUTIEoQIkISIEUQIT4SHkIPIkUSG0oVIUURKkIWIz4SJUUTIUIRIUoRI0USIT4RI0ISD0MSFi8V9wJCBBlHEh9KFxhOERdHER5KFhdCERg-EhhCEhZHEBdKERhOEhhCERdKABdHERhCERw-FBlHEhhCEhVKEBVOEBZKEBErEpUDRwEXQxEgRxEkShIWTxEfShAfRxAWQxEgRxAhShEYTxEiShIiRxIXQxAjRxIeShAWTxAhShEYRxEZQxIiSgAXRxIfShAWTxEgShAgRxEYQxEaRxIINhPfAUIAdEoMwAFFE5UBNMEBTEMGvAFHCFtMGJwBSUYdSiEPSRMVRxgbLR6nA0UAnwhJAO8DQAOIAUKJARpDGxVCHSFAKfoBMoICswRKALAEQgulBA",
+  "source-r062-together": "k=Am&m=6%2F8&n=1&s=622017&b=A2*3+%7C+D3*3+%7C+G2*3+%7C+C3*1.5+B2%3A6*1.5+%7C+E3%3A5%233*3+%7C+A2*3&i=harpsichord&q=76&t=micro&r=french&c=key&e=1&p=AQEHAOADyQPBA5AC1gG5BIsYLQCyA0gAIEwRFlERIEwRIEgQIUURH0wQH0gQIlESH0wQIEgRGkUQKEgVIkwSFlEQIEwRIEgRIEUQJEwTIkgSI1ESH0wQH0gQGUUUIEgRIUwRGlETFEwSDTIOxQNKBiRFEyRNEyhKFR9RECRNEyJKERZFESBKECBNERVREB9NEB9KESFFER9NECBKESZREyBNESZKFBdFESFKERlNEhhKEhdRABdFERlNACJKERNRABNFEworDPoBTwUfShAYRxEiShIXTxEgShEbRxMlShQWTxEfShAXRxEhShEYTxIgShEWRxEgShEWTxAgShEWRxAhShEWTxEfShAWRxAhShEkTxMVMCEuTAdTSALtAVRRWEoHF0weigFPY08vLtQBSgKXAUMLrwFNFiBPJI8BTFMWShceNCW1BFAAuQRMCLACRwWTA0qsAiBMIdgGLd8B_ARRAPkESC7MBA"
+ }
+}

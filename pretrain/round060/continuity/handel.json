@@ -1,0 +1,122 @@
+{
+ "protocol": "330dd4a4ab6f8171ef36b94a23376922f6b2446f59033759aac2155acdbec0da",
+ "code": "2eb50441ab2e0b307974d1bf41d3632f184d463858763f6002d876b90276ad58",
+ "method": "241ad33e19b79d5db71084b84cd19efbf12fcc29e91c418d1f45bb1e5c2bdea7",
+ "measure": "0e61451b2b2a9abb57aee0e99d83e054eb86b5f9c5fa0fb691e27e494954e8b0",
+ "credits": [
+  {
+   "work": "HWV 430, Suite V, Pr\u00e9lude",
+   "player": "Stefano Ligoratti",
+   "license": "CC BY-NC 3.0",
+   "seconds": 126.4588125,
+   "sha256": "1102d5e1807c815c84f9b301ff68d9f58e9636cd40dd70dda04b10ffb6ae6076",
+   "url": "https://imslp.org/wiki/Suite_in_E_major%2C_HWV_430_%28Handel%2C_George_Frideric%29"
+  },
+  {
+   "work": "Suite in E major - 1. Prelude, HWV 430",
+   "player": "Simone Stella",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 125.1799,
+   "sha256": "20412fbfbe5a259bc456ede821d9dfdc7b78dfa4b6c1cd8055ff7c9a54f7c8ae",
+   "url": "https://archive.org/details/AOC34B"
+  }
+ ],
+ "rows": [
+  {
+   "source": [
+    19.069,
+    20.564
+   ],
+   "region": [
+    11.075,
+    12.525
+   ],
+   "source_n": 11,
+   "aligned": 9,
+   "minus": 3,
+   "plus": 2,
+   "warp_error_ms": 10.0,
+   "passed": false,
+   "partial": [
+    {
+     "gaps": 3,
+     "source_ms": [
+      147.5,
+      222.5,
+      257.5
+     ],
+     "target_ms": [
+      187.5,
+      215.0,
+      292.5
+     ],
+     "source": [
+      19.352,
+      19.988
+     ],
+     "target": [
+      11.242,
+      11.932
+     ]
+    }
+   ],
+   "source_bright": {
+    "n": 11,
+    "matched": 10,
+    "same": 9,
+    "extra": 1,
+    "good": 8
+   },
+   "target_bright": {
+    "n": 9,
+    "matched": 9,
+    "same": 7,
+    "extra": 3,
+    "good": 5
+   },
+   "matched_acoustic": {
+    "attacks": 9,
+    "rank2": 7,
+    "extra": 0,
+    "shifted": 7
+   }
+  },
+  {
+   "source": [
+    103.939,
+    104.379
+   ],
+   "region": [
+    98.55,
+    98.975
+   ],
+   "source_n": 6,
+   "aligned": 2,
+   "minus": 2,
+   "plus": 0,
+   "warp_error_ms": 10.0,
+   "passed": false,
+   "partial": [],
+   "source_bright": {
+    "n": 6,
+    "matched": 6,
+    "same": 3,
+    "extra": 2,
+    "good": 3
+   },
+   "target_bright": {
+    "n": 2,
+    "matched": 2,
+    "same": 0,
+    "extra": 0,
+    "good": 1
+   },
+   "matched_acoustic": {
+    "attacks": 2,
+    "rank2": 1,
+    "extra": 0,
+    "shifted": 2
+   }
+  }
+ ]
+}

@@ -1,0 +1,644 @@
+{
+ "baseline": "072affbed02afe8470b579edefbd05356dc200043bbca11d4c6b0350f4141df2",
+ "trial": "3b8a395c4d5381b4114eab0b434963d2e76491aacce05bd5a738017a248b094b",
+ "archive": "d55947013383656b8ec7a313bf415c9368e129406f836074bf081ef2af088cbf",
+ "method": "c27e7941f59d04181fef58303dc0a9c99a8157ff8054f607d852efbcc65d079a",
+ "jobs": 120,
+ "explicit": 24,
+ "totals": {
+  "harpsichord": {
+   "jobs": 96,
+   "played": 96,
+   "positions": 1132,
+   "shapes": {
+    "compact": 146,
+    "up": 66,
+    "irregular": 105,
+    "down": 31
+   },
+   "up_stops": {
+    "omitted": 1,
+    "outgoing tie": 13,
+    "committed line": 26,
+    "cadence": 15,
+    "eligible": 6,
+    "marked approach": 3,
+    "grip or carry count": 2
+   },
+   "up_free": 24,
+   "up_group": 6,
+   "eligible": {
+    "compact": 15,
+    "irregular": 2,
+    "up": 6
+   },
+   "up_jobs": 47,
+   "up_candidate_jobs": 5,
+   "physical": 96,
+   "judge": 96,
+   "opportunities": 64,
+   "held": 64,
+   "complete": 64,
+   "support80": 56,
+   "marks": 88,
+   "losses": 0,
+   "binds": 273,
+   "unkept": 0
+  },
+  "organ": {
+   "jobs": 24,
+   "played": 24,
+   "positions": 283,
+   "shapes": {
+    "up": 11,
+    "compact": 53,
+    "irregular": 13
+   },
+   "up_stops": {
+    "outgoing tie": 1,
+    "committed line": 8,
+    "grip or carry count": 1,
+    "marked approach": 1
+   },
+   "up_free": 3,
+   "up_group": 0,
+   "eligible": {
+    "compact": 4
+   },
+   "up_jobs": 8,
+   "up_candidate_jobs": 0,
+   "physical": 24,
+   "judge": 24,
+   "opportunities": 16,
+   "held": 16,
+   "complete": 16,
+   "support80": 16,
+   "marks": 23,
+   "losses": 0,
+   "binds": 63,
+   "unkept": 0
+  }
+ },
+ "eligible_jobs": 5,
+ "changed": [
+  {
+   "index": 46,
+   "design": 9,
+   "degree": "I",
+   "control": null,
+   "board": "harpsichord",
+   "seed": 523665,
+   "source": "08e108dabd80ec02314a8153414898434345c065ba2c392b3d47f731d31ce94c",
+   "midi": "b19e82997b785b13553e1ef233dd3be95a6524f0a3c0ebe56cbf1e463ab2b000",
+   "old": "ordinary",
+   "new": "ordinary",
+   "changed": true,
+   "hosts": [
+    0
+   ],
+   "complete": 0,
+   "support80": 0,
+   "moved": [
+    0
+   ],
+   "detail": {
+    "event": 0,
+    "before": {
+     "kind": "up",
+     "gaps": [
+      56.438325000000006,
+      58.78992187499999
+     ],
+     "keys": [
+      72,
+      77,
+      81
+     ],
+     "offsets": [
+      15.6773125,
+      72.1156375,
+      130.905559375
+     ],
+     "overlap": 1073.112040625
+    },
+    "after": {
+     "kind": "up",
+     "gaps": [
+      92.49614375,
+      65.8447125
+     ],
+     "keys": [
+      72,
+      77,
+      81
+     ],
+     "offsets": [
+      15.6773125,
+      108.17345625,
+      174.01816875
+     ],
+     "overlap": 1029.9994312499998
+    },
+    "expected": {
+     "cell": 11,
+     "draw": 0.9617490160912358,
+     "width": 0.15845370946368484,
+     "ratio": 0.5835476748516664,
+     "gaps": [
+      92.46529372915478,
+      65.98841573453007
+     ]
+    },
+    "max_ms": 43.112609375000005,
+    "error_ms": 0.14370323453006506,
+    "shift_ms": [
+     0.0,
+     36.057818749999996,
+     43.112609375000005
+    ],
+    "before_width": 115.228246875,
+    "after_width": 158.34085625
+   },
+   "issues": []
+  },
+  {
+   "index": 48,
+   "design": 9,
+   "degree": "I",
+   "control": null,
+   "board": "harpsichord",
+   "seed": 523691,
+   "source": "d95c4dfee12ce43c8c3be7edc5671786be52f0fd61e920b60b1a71459e6bc072",
+   "midi": "f1e27ccc7b49be523feb6802c116c004a633980695dd1125321145854318fa04",
+   "old": "ordinary",
+   "new": "ordinary",
+   "changed": true,
+   "hosts": [
+    0,
+    9
+   ],
+   "complete": 0,
+   "support80": 0,
+   "moved": [
+    0
+   ],
+   "detail": {
+    "event": 0,
+    "before": {
+     "kind": "up",
+     "gaps": [
+      45.218398958333324,
+      27.590887500000008
+     ],
+     "keys": [
+      72,
+      77,
+      81
+     ],
+     "offsets": [
+      38.32067708333334,
+      83.53907604166666,
+      111.12996354166667
+     ],
+     "overlap": 1066.0812364583333
+    },
+    "after": {
+     "kind": "up",
+     "gaps": [
+      59.780256249999994,
+      102.69941458333335
+     ],
+     "keys": [
+      72,
+      77,
+      81
+     ],
+     "offsets": [
+      38.32067708333334,
+      98.10093333333333,
+      200.80034791666668
+     ],
+     "overlap": 976.4108520833333
+    },
+    "expected": {
+     "cell": 9,
+     "draw": 0.8252492657878626,
+     "width": 0.1623395844516579,
+     "ratio": 0.3701407702601029,
+     "gaps": [
+      60.088498832641676,
+      102.25108561901621
+     ]
+    },
+    "max_ms": 89.67038437500001,
+    "error_ms": 0.44832896431714175,
+    "shift_ms": [
+     0.0,
+     14.56185729166667,
+     89.67038437500001
+    ],
+    "before_width": 72.80928645833333,
+    "after_width": 162.47967083333333
+   },
+   "issues": []
+  },
+  {
+   "index": 55,
+   "design": 11,
+   "degree": "I",
+   "control": null,
+   "board": "harpsichord",
+   "seed": 523794,
+   "source": "891886cadf230552979f1c5576cafba3421d8cfa3bf5797c679c83bc951f37e6",
+   "midi": "6a0bd983a18e72e14bb2b3cc647c5bcd9c7b51b5c57e08ec1b59cb73bfcf472a",
+   "old": "ordinary",
+   "new": "ordinary",
+   "changed": true,
+   "hosts": [
+    0
+   ],
+   "complete": 0,
+   "support80": 0,
+   "moved": [
+    0
+   ],
+   "detail": {
+    "event": 0,
+    "before": {
+     "kind": "up",
+     "gaps": [
+      77.59936458333334,
+      37.57442916666666
+     ],
+     "keys": [
+      69,
+      72,
+      81
+     ],
+     "offsets": [
+      1.6336708333333334,
+      79.23303541666667,
+      116.80746458333333
+     ],
+     "overlap": 1765.1813354166668
+    },
+    "after": {
+     "kind": "up",
+     "gaps": [
+      52.27746666666667,
+      26.138733333333327
+     ],
+     "keys": [
+      69,
+      72,
+      81
+     ],
+     "offsets": [
+      1.6336708333333334,
+      53.9111375,
+      80.04987083333333
+     ],
+     "overlap": 1801.9389291666666
+    },
+    "expected": {
+     "cell": 2,
+     "draw": 0.2383667340439185,
+     "width": 0.07805917888888977,
+     "ratio": 0.6654743620575124,
+     "gaps": [
+      51.946382273817164,
+      26.11279661507261
+     ]
+    },
+    "max_ms": 36.75759375,
+    "error_ms": 0.33108439284950464,
+    "shift_ms": [
+     0.0,
+     -25.321897916666664,
+     -36.75759375
+    ],
+    "before_width": 115.17379375,
+    "after_width": 78.4162
+   },
+   "issues": []
+  },
+  {
+   "index": 66,
+   "design": 13,
+   "degree": "I",
+   "control": null,
+   "board": "harpsichord",
+   "seed": 523949,
+   "source": "c583b388739f1b47f17ff4e7703d354e72342b6737223d9a0f7591a958640e52",
+   "midi": "0db002eb7d951b8ba0e6cf62e4f6ad5eab73867dc9fb43117e4a2f9cbe42b5b3",
+   "old": "ordinary",
+   "new": "ordinary",
+   "changed": true,
+   "hosts": [
+    3
+   ],
+   "complete": 0,
+   "support80": 0,
+   "moved": [
+    3
+   ],
+   "detail": {
+    "event": 3,
+    "before": {
+     "kind": "up",
+     "gaps": [
+      39.843984375000005,
+      25.677234374999998
+     ],
+     "keys": [
+      55,
+      60,
+      64
+     ],
+     "offsets": [
+      25.677234375,
+      65.52121875,
+      91.198453125
+     ],
+     "overlap": 808.390171875
+    },
+    "after": {
+     "kind": "up",
+     "gaps": [
+      44.271093750000006,
+      90.31303125000001
+     ],
+     "keys": [
+      55,
+      60,
+      64
+     ],
+     "offsets": [
+      25.677234375,
+      69.948328125,
+      160.261359375
+     ],
+     "overlap": 739.327265625
+    },
+    "expected": {
+     "cell": 6,
+     "draw": 0.5187827684138271,
+     "width": 0.1342068384126969,
+     "ratio": 0.3314314102312601,
+     "gaps": [
+      44.480361717798985,
+      89.72647669489791
+     ]
+    },
+    "max_ms": 69.06290625000001,
+    "error_ms": 0.5865545551020972,
+    "shift_ms": [
+     0.0,
+     4.427109375000001,
+     69.06290625000001
+    ],
+    "before_width": 65.52121875,
+    "after_width": 134.58412500000003
+   },
+   "issues": []
+  },
+  {
+   "index": 100,
+   "design": 20,
+   "degree": "v",
+   "control": null,
+   "board": "harpsichord",
+   "seed": 524433,
+   "source": "7d034dfb67c8946c42f6e77137920f4288b53383717191f94d15f208fe0192ea",
+   "midi": "c867b5766566b5f163d5c6e9b5c73ee4f687d65a10c616fb370d89569b42f1c6",
+   "old": "ordinary",
+   "new": "ordinary",
+   "changed": true,
+   "hosts": [
+    2
+   ],
+   "complete": 2,
+   "support80": 2,
+   "moved": [
+    2
+   ],
+   "detail": {
+    "event": 2,
+    "before": {
+     "kind": "up",
+     "gaps": [
+      58.817191666666666,
+      56.49546041666667
+     ],
+     "keys": [
+      55,
+      63,
+      67
+     ],
+     "offsets": [
+      0.0,
+      58.817191666666666,
+      115.31265208333333
+     ],
+     "overlap": 1013.8226458333332
+    },
+    "after": {
+     "kind": "up",
+     "gaps": [
+      60.3650125,
+      102.15617499999999
+     ],
+     "keys": [
+      55,
+      63,
+      67
+     ],
+     "offsets": [
+      0.0,
+      60.3650125,
+      162.5211875
+     ],
+     "overlap": 966.6141104166666
+    },
+    "expected": {
+     "cell": 9,
+     "draw": 0.7536400918049151,
+     "width": 0.1623395844516579,
+     "ratio": 0.3701407702601029,
+     "gaps": [
+      60.088498832641676,
+      102.25108561901621
+     ]
+    },
+    "max_ms": 47.20853541666666,
+    "error_ms": 0.27651366735832283,
+    "shift_ms": [
+     0.0,
+     1.5478208333333328,
+     47.20853541666666
+    ],
+    "before_width": 115.31265208333333,
+    "after_width": 162.5211875
+   },
+   "issues": []
+  }
+ ],
+ "issues": [],
+ "explicit_changed": [],
+ "held": {
+  "selected": [
+   {
+    "index": 46,
+    "design": 9,
+    "event": 0,
+    "changed": true,
+    "before": [
+     56.438325000000006,
+     58.78992187499999
+    ],
+    "actual": [
+     92.49614375,
+     65.8447125
+    ]
+   },
+   {
+    "index": 48,
+    "design": 9,
+    "event": 0,
+    "changed": true,
+    "before": [
+     45.218398958333324,
+     27.590887500000008
+    ],
+    "actual": [
+     59.780256249999994,
+     102.69941458333335
+    ]
+   },
+   {
+    "index": 55,
+    "design": 11,
+    "event": 0,
+    "changed": true,
+    "before": [
+     77.59936458333334,
+     37.57442916666666
+    ],
+    "actual": [
+     52.27746666666667,
+     26.138733333333327
+    ]
+   },
+   {
+    "index": 66,
+    "design": 13,
+    "event": 3,
+    "changed": true,
+    "before": [
+     39.843984375000005,
+     25.677234374999998
+    ],
+    "actual": [
+     44.271093750000006,
+     90.31303125000001
+    ]
+   },
+   {
+    "index": 100,
+    "design": 20,
+    "event": 2,
+    "changed": true,
+    "before": [
+     58.817191666666666,
+     56.49546041666667
+    ],
+    "actual": [
+     60.3650125,
+     102.15617499999999
+    ]
+   }
+  ],
+  "scores": {
+   "4": {
+    "rises": 92,
+    "players": 6,
+    "before": 31.640451459514498,
+    "actual": 25.427785956503264,
+    "difference": -6.212665503011234
+   },
+   "5": {
+    "rises": 112,
+    "players": 5,
+    "before": 32.84711801862957,
+    "actual": 24.05878690088563,
+    "difference": -8.788331117743944
+   }
+  },
+  "leave_one_design_out": {
+   "9": {
+    "4": {
+     "rises": 92,
+     "players": 6,
+     "before": 32.645725959869445,
+     "actual": 25.98297161643892,
+     "difference": -6.6627543434305245
+    },
+    "5": {
+     "rises": 112,
+     "players": 5,
+     "before": 33.63702574617381,
+     "actual": 25.064261866580235,
+     "difference": -8.572763879593577
+    }
+   },
+   "11": {
+    "4": {
+     "rises": 92,
+     "players": 6,
+     "before": 32.51161646592683,
+     "actual": 30.482708682705628,
+     "difference": -2.0289077832212
+    },
+    "5": {
+     "rises": 112,
+     "players": 5,
+     "before": 34.11748880885274,
+     "actual": 28.37399524140954,
+     "difference": -5.743493567443203
+    }
+   },
+   "13": {
+    "4": {
+     "rises": 92,
+     "players": 6,
+     "before": 30.230208603874775,
+     "actual": 26.421040136023052,
+     "difference": -3.8091684678517232
+    },
+    "5": {
+     "rises": 112,
+     "players": 5,
+     "before": 31.032783454072227,
+     "actual": 25.069082870201484,
+     "difference": -5.963700583870743
+    }
+   },
+   "20": {
+    "4": {
+     "rises": 92,
+     "players": 6,
+     "before": 34.15511417130943,
+     "actual": 24.202791361434713,
+     "difference": -9.952322809874715
+    },
+    "5": {
+     "rises": 112,
+     "players": 5,
+     "before": 35.52819173513932,
+     "actual": 23.218747922380253,
+     "difference": -12.30944381275907
+    }
+   }
+  }
+ }
+}

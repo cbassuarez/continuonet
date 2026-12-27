@@ -1,0 +1,414 @@
+{
+ "checkpoint": "aaf652a923e2ff6f7d0cf7364582a7ca22bfd25d0fbb120674a8354794db5c8c",
+ "session": "a3a27ca9dd6e30b3c84e2f98cb502bf77e659caeeae36d38c9936b09aafb002c",
+ "capture": "5feb4e9bfc40acb682b3c87008709e403c4dd5791d3da60af1269d08ccc0dfe7",
+ "cases": {
+  "open": {
+   "events": 74,
+   "transfers": 0,
+   "duration": 23.30659,
+   "max_error_s": 3.552713678800501e-15,
+   "witness": "507ce869c6799b17a05c62d898f89f8b5d02f472830d7723f658ed2f5c1e22fa",
+   "stages": [
+    {
+     "stage": 1,
+     "id": 1,
+     "seed": 192471,
+     "sha256": "38d18acd6caea139296e6de89aa766d16e93a81cae55ddfc2c0b9fd4ca6557bc",
+     "mode": "ordinary",
+     "before": null,
+     "after": "704b50b301933282f492e1b962da64e18c7bd8a99a03e2271d16c65aacebab2b",
+     "priorEnd": 0,
+     "roundStart": 0,
+     "pause_ms": 0,
+     "observed_ms": 0,
+     "notes": 26,
+     "shiftError": 0,
+     "rounds": 1,
+     "last": false,
+     "arrivals": [
+      {
+       "event": 3,
+       "degree": "V",
+       "source": [
+        72,
+        77,
+        79
+       ],
+       "arrival": [
+        71,
+        74,
+        79
+       ]
+      }
+     ],
+     "resolved": [],
+     "support": null
+    },
+    {
+     "stage": 2,
+     "id": 3,
+     "seed": 323225,
+     "sha256": "4f30eaedc3b3d708bae86eb1b5df49a13915c821f746cfbaa4310c6dd7ca09c3",
+     "mode": "near",
+     "before": "704b50b301933282f492e1b962da64e18c7bd8a99a03e2271d16c65aacebab2b",
+     "after": "150676f4bf1fec0612c6ffc81b4aa0726d2c5ba796491360059c16df042cc930",
+     "priorEnd": 6.394264,
+     "roundStart": 6.442264,
+     "pause_ms": 48,
+     "observed_ms": 48.00000000000004,
+     "notes": 26,
+     "shiftError": 0,
+     "rounds": 1,
+     "last": false,
+     "arrivals": [
+      {
+       "event": 3,
+       "degree": "V",
+       "source": [
+        72,
+        77,
+        79
+       ],
+       "arrival": [
+        71,
+        74,
+        79
+       ]
+      }
+     ],
+     "resolved": [
+      [
+       0,
+       72
+      ]
+     ],
+     "support": null
+    },
+    {
+     "stage": 3,
+     "id": 5,
+     "seed": 392287,
+     "sha256": "a8918658dce4e34bff707de8fcfd9d637516f754c6bbdf907df360d8c3850ff1",
+     "mode": "near",
+     "before": "150676f4bf1fec0612c6ffc81b4aa0726d2c5ba796491360059c16df042cc930",
+     "after": "8f4f53f88bb947313388dc664bd7ec8b74f80fc8f59f11be2b0176f7879b53da",
+     "priorEnd": 12.536373999999999,
+     "roundStart": 12.536373999999999,
+     "pause_ms": 0,
+     "observed_ms": 0,
+     "notes": 22,
+     "shiftError": 0,
+     "rounds": 1,
+     "last": true,
+     "arrivals": [
+      {
+       "event": 3,
+       "degree": "V",
+       "source": [
+        72,
+        77,
+        79
+       ],
+       "arrival": [
+        71,
+        74,
+        79
+       ]
+      }
+     ],
+     "resolved": [
+      [
+       0,
+       72
+      ]
+     ],
+     "support": null
+    }
+   ],
+   "url": "http://127.0.0.1:8780/labs/continuonet/#k=Cm&m=4%2F4&n=0&s=71102&b=C3*2+F2%3A6*2+%7C+Ab2%3A763*2+G2%3A85n3*2&i=harpsichord&q=76&t=micro&r=mixed&c=key&f=C3*4&e=1",
+   "midi": "460d824ff41a3accf462efa7f7d2c85fde7cf845f6a6379baae3b40c09b80c49",
+   "bass": 13,
+   "rms_floor": 0.09431012520571738,
+   "max_lag": 0.12869396371882225
+  },
+  "counted": {
+   "events": 205,
+   "transfers": 1,
+   "duration": 48.11609899999999,
+   "max_error_s": 7.105427357601002e-15,
+   "witness": "ade324711d05a8a29ebad14a53fa99c8eacc5ac5beda861f12538d9d17874ae6",
+   "stages": [
+    {
+     "stage": 1,
+     "id": 1,
+     "seed": 443449,
+     "sha256": "fa204e216c5ad1646d13e8f8bbe4f8008a6c0788ee2607ad9b6f8748ddfa6c67",
+     "mode": "ordinary",
+     "before": null,
+     "after": "812f81af94507c2bedd2a39ca4821894cc339fab9dd7fe80a140bdc3e6349ce8",
+     "priorEnd": 0,
+     "roundStart": 0,
+     "pause_ms": 0,
+     "observed_ms": 0,
+     "notes": 36,
+     "shiftError": 0,
+     "rounds": 1,
+     "last": false,
+     "arrivals": [
+      {
+       "event": 4,
+       "degree": "v",
+       "source": [
+        67,
+        72,
+        77
+       ],
+       "arrival": [
+        67,
+        70,
+        74
+       ]
+      }
+     ],
+     "resolved": [],
+     "support": null
+    },
+    {
+     "stage": 2,
+     "id": 3,
+     "seed": 902415,
+     "sha256": "f87e2869d0e112386daea7ce6ae3f03261dbad9c917a358d1fe9ca8ee42152eb",
+     "mode": "near",
+     "before": "812f81af94507c2bedd2a39ca4821894cc339fab9dd7fe80a140bdc3e6349ce8",
+     "after": "4d9a722e20c5f8c8d078be0af24f700e2e874776ae82832d617a0585111a9764",
+     "priorEnd": 6.408321,
+     "roundStart": 6.408321,
+     "pause_ms": 0,
+     "observed_ms": 0,
+     "notes": 28,
+     "shiftError": 0,
+     "rounds": 1,
+     "last": false,
+     "arrivals": [
+      {
+       "event": 4,
+       "degree": "v",
+       "source": [
+        65,
+        67,
+        72
+       ],
+       "arrival": [
+        62,
+        67,
+        70
+       ]
+      }
+     ],
+     "resolved": [
+      [
+       1,
+       72
+      ]
+     ],
+     "support": null
+    },
+    {
+     "stage": 3,
+     "id": 4,
+     "seed": 816167,
+     "sha256": "fd74ebc9dc1771dfe6290563562758adab03473fc50a700cce28199bcf2e2779",
+     "mode": "reserve",
+     "before": "4d9a722e20c5f8c8d078be0af24f700e2e874776ae82832d617a0585111a9764",
+     "after": "6cde569ec49cec946da759842a07137a4724d24520465f1ec6d1c1cad4bdb2e7",
+     "priorEnd": 12.458942999999998,
+     "roundStart": 12.458942999999998,
+     "pause_ms": 0,
+     "observed_ms": 0,
+     "notes": 23,
+     "shiftError": 0,
+     "rounds": 1,
+     "last": false,
+     "arrivals": [
+      {
+       "event": 4,
+       "degree": "v",
+       "source": [
+        65,
+        67,
+        72
+       ],
+       "arrival": [
+        62,
+        67,
+        70
+       ]
+      }
+     ],
+     "resolved": [],
+     "support": null
+    },
+    {
+     "stage": 4,
+     "id": 5,
+     "seed": 84920,
+     "sha256": "699cdbbdd44ee4b719a290b26767106b0e312123a28503860bd0bc3e6684e1c9",
+     "mode": "ordinary",
+     "before": "6cde569ec49cec946da759842a07137a4724d24520465f1ec6d1c1cad4bdb2e7",
+     "after": "7c61194446bb1a5f722c9125eae4c9a70deccbea4f807ad083b9558c7ed8551c",
+     "priorEnd": 18.612049,
+     "roundStart": 18.612049,
+     "pause_ms": 0,
+     "observed_ms": 0,
+     "notes": 36,
+     "shiftError": 0,
+     "rounds": 1,
+     "last": false,
+     "arrivals": [
+      {
+       "event": 4,
+       "degree": "v",
+       "source": [
+        65,
+        67,
+        72
+       ],
+       "arrival": [
+        62,
+        67,
+        70
+       ]
+      }
+     ],
+     "resolved": [],
+     "support": [
+      [
+       60,
+       136
+      ],
+      [
+       63,
+       58
+      ]
+     ]
+    },
+    {
+     "stage": 5,
+     "id": 6,
+     "seed": 823915,
+     "sha256": "e1f23f49e46d8c6d165f4f96cb8c63f439feeb3e3c0b5f8348f4ce6ab78402e4",
+     "mode": "ordinary",
+     "before": "7c61194446bb1a5f722c9125eae4c9a70deccbea4f807ad083b9558c7ed8551c",
+     "after": "937b6e1752d3f220a71185267f77f525adb0911226261b17e2acdb79fcf135e6",
+     "priorEnd": 24.466876999999997,
+     "roundStart": 24.514876999999995,
+     "pause_ms": 48,
+     "observed_ms": 47.999999999998266,
+     "notes": 21,
+     "shiftError": 0,
+     "rounds": 1,
+     "last": false,
+     "arrivals": [
+      {
+       "event": 4,
+       "degree": "v",
+       "source": [
+        55,
+        60,
+        65
+       ],
+       "arrival": [
+        55,
+        58,
+        62
+       ]
+      }
+     ],
+     "resolved": [],
+     "support": null
+    },
+    {
+     "stage": 6,
+     "id": 7,
+     "seed": 617861,
+     "sha256": "db09de5068136dd64bba5473675ca2cceff530a56778d2b689bd536b59511e56",
+     "mode": "near",
+     "before": "937b6e1752d3f220a71185267f77f525adb0911226261b17e2acdb79fcf135e6",
+     "after": "731d74840c2a1d3a7f860e5651af9d82d29d6592ab3bab53ef5c8178f637f7fd",
+     "priorEnd": 30.658438999999994,
+     "roundStart": 30.706438999999992,
+     "pause_ms": 48,
+     "observed_ms": 47.999999999998266,
+     "notes": 23,
+     "shiftError": 0,
+     "rounds": 1,
+     "last": false,
+     "arrivals": [
+      {
+       "event": 4,
+       "degree": "v",
+       "source": [
+        55,
+        60,
+        65
+       ],
+       "arrival": [
+        55,
+        58,
+        62
+       ]
+      }
+     ],
+     "resolved": [
+      [
+       1,
+       60
+      ]
+     ],
+     "support": null
+    },
+    {
+     "stage": 7,
+     "id": 8,
+     "seed": 219391,
+     "sha256": "55a663aa90aaaca3ce84121471ffd87ed721a93afd864bec828596ca791e736a",
+     "mode": "ordinary",
+     "before": "731d74840c2a1d3a7f860e5651af9d82d29d6592ab3bab53ef5c8178f637f7fd",
+     "after": "18ba047d437351f73a8f481f5d389d307fea3da8d54c1303f06134eaf02482a5",
+     "priorEnd": 37.071135999999996,
+     "roundStart": 37.071135999999996,
+     "pause_ms": 0,
+     "observed_ms": 0,
+     "notes": 38,
+     "shiftError": 0,
+     "rounds": 1,
+     "last": true,
+     "arrivals": [
+      {
+       "event": 4,
+       "degree": "v",
+       "source": [
+        55,
+        60,
+        65
+       ],
+       "arrival": [
+        55,
+        58,
+        62
+       ]
+      }
+     ],
+     "resolved": [],
+     "support": null
+    }
+   ],
+   "url": "http://127.0.0.1:8780/labs/continuonet/#k=Cm&m=4%2F4&n=7&s=71102&b=C3*1+G2*1+F2%3A6*2+%7C+Ab2%3A763*2+G2%3A853*2&i=harpsichord&q=76&t=micro&r=mixed&c=key&f=C3*4&e=1",
+   "midi": "26c0242a39b6b63461d2c344a1c52c5c854f1a4c19591343838140507fa8f5e9",
+   "bass": 36,
+   "rms_floor": 0.0896202062263594,
+   "max_lag": 0.1338651723356037
+  }
+ }
+}

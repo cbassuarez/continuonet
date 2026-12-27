@@ -1,0 +1,1724 @@
+{
+ "reader": "d04ef7169fa9e053a3126139948ec298df989dddcf35c87ee535b16f81871b06",
+ "earlier": "1b6cb4b6af960b65fdead2fa404a6dee41196f9e0265592b9fa66cd011b36f4b",
+ "results": {
+  "ground": {
+   "counts": {
+    "calls": 64,
+    "scores": 46,
+    "sites": 75,
+    "tried": 6,
+    "changed": 2,
+    "add": 1,
+    "withdraw": 1
+   },
+   "recorded": {
+    "motion": 15,
+    "cue": 20,
+    "samePitch": 75,
+    "signedChange": 6,
+    "earlyCue": 9,
+    "earlyInput": 18,
+    "earlyClass": 9,
+    "earlyChoice": 6,
+    "wideCue": 1,
+    "wideInput": 6,
+    "wideClass": 3,
+    "wideChoice": 1,
+    "ungroupedCue": 17,
+    "ungroupedInput": 37,
+    "ungroupedClass": 22,
+    "ungroupedChoice": 21
+   },
+   "declined": {
+    "pulse unchanged": 1,
+    "entry unavailable": 1,
+    "changed score": 1,
+    "changed keys": 1
+   },
+   "changed": [
+    {
+     "seed": "748025",
+     "at": 16320,
+     "lag": 10,
+     "fromTick": 1920,
+     "goal": 1,
+     "old": [
+      [
+       22,
+       62
+      ],
+      [
+       29,
+       65
+      ],
+      [
+       55,
+       70
+      ]
+     ],
+     "new": [
+      [
+       22,
+       62
+      ],
+      [
+       29,
+       65
+      ],
+      [
+       55,
+       70
+      ],
+      [
+       301,
+       60
+      ],
+      [
+       379,
+       62
+      ]
+     ],
+     "probabilities": [
+      0.14028941357858618,
+      0.37137537440471746
+     ],
+     "before": "7b972f01d44f6381e1ded8c145d19aaeca5f14fa08437d9102af60c8cb5b1e6f",
+     "after": "cd9759c3e83ab25ff9b5ebc8942cb5032b0fca78680707f8b33fc207e51eb8be",
+     "first": 16342,
+     "protected": 49
+    },
+    {
+     "seed": "748040",
+     "at": 14400,
+     "lag": 10,
+     "fromTick": 0,
+     "goal": 0,
+     "old": [
+      [
+       12,
+       60
+      ],
+      [
+       122,
+       63
+      ],
+      [
+       243,
+       67
+      ]
+     ],
+     "new": [
+      [
+       0,
+       60
+      ],
+      [
+       73,
+       63
+      ],
+      [
+       218,
+       67
+      ]
+     ],
+     "probabilities": [
+      0.9224966695497425,
+      0.7207164392449836
+     ],
+     "before": "4f57491fbf5b5fff5363b0b50f8cd73e2344ce10115cc6066eeed8aa8fe97f65",
+     "after": "a653671d0767d18aab33ce26990c7fdf6da6de67430461955d4db09759990374",
+     "first": 14400,
+     "protected": 78
+    }
+   ],
+   "issues": [],
+   "errors": [],
+   "example": "748025"
+  },
+  "dance": {
+   "counts": {
+    "calls": 64,
+    "scores": 50,
+    "sites": 80,
+    "tried": 4
+   },
+   "recorded": {
+    "motion": 18,
+    "cue": 21,
+    "samePitch": 80,
+    "signedChange": 4,
+    "earlyCue": 9,
+    "earlyInput": 23,
+    "earlyClass": 8,
+    "earlyChoice": 7,
+    "wideCue": 1,
+    "wideInput": 5,
+    "wideClass": 1,
+    "wideChoice": 2,
+    "ungroupedCue": 20,
+    "ungroupedInput": 40,
+    "ungroupedClass": 19,
+    "ungroupedChoice": 16
+   },
+   "declined": {
+    "changed omissions": 1,
+    "changed keys": 3
+   },
+   "changed": [],
+   "issues": [],
+   "errors": [],
+   "example": "748100"
+  },
+  "key": {
+   "counts": {
+    "calls": 64,
+    "scores": 43,
+    "sites": 61,
+    "tried": 10,
+    "changed": 3,
+    "withdraw": 2,
+    "add": 1
+   },
+   "recorded": {
+    "motion": 13,
+    "cue": 18,
+    "samePitch": 61,
+    "signedChange": 9,
+    "earlyCue": 4,
+    "earlyInput": 14,
+    "earlyClass": 6,
+    "earlyChoice": 2,
+    "wideCue": 1,
+    "wideInput": 3,
+    "wideClass": 2,
+    "wideChoice": 2,
+    "ungroupedCue": 14,
+    "ungroupedInput": 27,
+    "ungroupedClass": 10,
+    "ungroupedChoice": 11
+   },
+   "declined": {
+    "changed keys": 5,
+    "changed prior": 1,
+    "entry unavailable": 1
+   },
+   "changed": [
+    {
+     "seed": "748206",
+     "at": 14400,
+     "lag": 10,
+     "fromTick": 0,
+     "goal": 0,
+     "old": [
+      [
+       85,
+       62
+      ],
+      [
+       92,
+       65
+      ],
+      [
+       112,
+       57
+      ],
+      [
+       234,
+       58
+      ],
+      [
+       365,
+       57
+      ],
+      [
+       478,
+       58
+      ],
+      [
+       600,
+       57
+      ],
+      [
+       704,
+       58
+      ],
+      [
+       816,
+       57
+      ],
+      [
+       913,
+       58
+      ]
+     ],
+     "new": [
+      [
+       85,
+       62
+      ],
+      [
+       92,
+       65
+      ],
+      [
+       112,
+       57
+      ]
+     ],
+     "probabilities": [
+      0.12008518450234726,
+      0.0636921082132065
+     ],
+     "before": "b131f4ca74fdac3cbb6dd54c22470a771551aca4f2629eb59a1eb9d4e4614fe5",
+     "after": "6d5362ef026fe07adf2e228b52ac3cd300094c13be387b9bc149590bc89c9e01",
+     "first": 14512,
+     "protected": 66
+    },
+    {
+     "seed": "748212",
+     "at": 16320,
+     "lag": 10,
+     "fromTick": 1920,
+     "goal": 1,
+     "old": [
+      [
+       11,
+       60
+      ],
+      [
+       25,
+       67
+      ],
+      [
+       93,
+       72
+      ]
+     ],
+     "new": [
+      [
+       11,
+       60
+      ],
+      [
+       25,
+       67
+      ],
+      [
+       93,
+       72
+      ],
+      [
+       382,
+       70
+      ],
+      [
+       474,
+       72
+      ]
+     ],
+     "probabilities": [
+      0.14028941357858618,
+      0.37137537440471746
+     ],
+     "before": "6c84208831de639d2a2f36b456356f91bd3e52ed1813066d2e8f20c559d1de9f",
+     "after": "19721361a6957c8f9b690d4afac90bb68a04e5158b0a93b82e20668756916011",
+     "first": 16413,
+     "protected": 66
+    },
+    {
+     "seed": "748263",
+     "at": 14400,
+     "lag": 10,
+     "fromTick": 0,
+     "goal": 0,
+     "old": [
+      [
+       0,
+       65
+      ],
+      [
+       6,
+       69
+      ],
+      [
+       21,
+       74
+      ],
+      [
+       152,
+       76
+      ],
+      [
+       268,
+       74
+      ],
+      [
+       396,
+       76
+      ],
+      [
+       508,
+       74
+      ],
+      [
+       633,
+       76
+      ],
+      [
+       742,
+       74
+      ],
+      [
+       864,
+       76
+      ]
+     ],
+     "new": [
+      [
+       0,
+       65
+      ],
+      [
+       6,
+       69
+      ],
+      [
+       21,
+       74
+      ]
+     ],
+     "probabilities": [
+      0.5945975627131753,
+      0.33703811781007104
+     ],
+     "before": "e68f5d5966df40c1453eff64a7174ee4951abc48428024d0ef01dfa2cdbbc579",
+     "after": "4b32c0549738916e9ed281525cde8ded853c221683bbfc8f51766f4cc6b24e95",
+     "first": 14406,
+     "protected": 76
+    }
+   ],
+   "issues": [],
+   "errors": [],
+   "example": "748206"
+  },
+  "lower": {
+   "counts": {
+    "calls": 64,
+    "scores": 53,
+    "sites": 78,
+    "tried": 14,
+    "changed": 5,
+    "add": 4,
+    "withdraw": 1
+   },
+   "recorded": {
+    "motion": 21,
+    "cue": 23,
+    "samePitch": 78,
+    "signedChange": 10,
+    "earlyCue": 7,
+    "earlyInput": 16,
+    "earlyClass": 4,
+    "earlyChoice": 8,
+    "wideCue": 0,
+    "wideInput": 1,
+    "wideClass": 1,
+    "wideChoice": 1,
+    "ungroupedCue": 18,
+    "ungroupedInput": 31,
+    "ungroupedClass": 7,
+    "ungroupedChoice": 11
+   },
+   "declined": {
+    "pulse unchanged": 2,
+    "changed keys": 4,
+    "changed fingers": 2,
+    "changed prior": 1
+   },
+   "changed": [
+    {
+     "seed": "748314",
+     "at": 16320,
+     "lag": 10,
+     "fromTick": 1920,
+     "goal": 1,
+     "old": [
+      [
+       8,
+       77
+      ],
+      [
+       44,
+       65
+      ],
+      [
+       47,
+       70
+      ]
+     ],
+     "new": [
+      [
+       8,
+       77
+      ],
+      [
+       44,
+       65
+      ],
+      [
+       47,
+       70
+      ],
+      [
+       250,
+       67
+      ],
+      [
+       353,
+       65
+      ]
+     ],
+     "probabilities": [
+      0.7593307184594571,
+      0.8705485927338675
+     ],
+     "before": "e729a46cd0e8cce14aa3ccc8edb9afc5d0858f4d5abd88ec28ac913ae49834bb",
+     "after": "401c72eae3a85fd8c5b3ae0fe71698065e9fbfef8d5d2192a9dab45aed6b05b8",
+     "first": 16328,
+     "protected": 66
+    },
+    {
+     "seed": "748329",
+     "at": 16320,
+     "lag": 10,
+     "fromTick": 1920,
+     "goal": 1,
+     "old": [
+      [
+       7,
+       70
+      ],
+      [
+       11,
+       58
+      ],
+      [
+       11,
+       65
+      ]
+     ],
+     "new": [
+      [
+       7,
+       70
+      ],
+      [
+       11,
+       58
+      ],
+      [
+       11,
+       65
+      ],
+      [
+       294,
+       60
+      ],
+      [
+       387,
+       58
+      ]
+     ],
+     "probabilities": [
+      0.9128622400605053,
+      0.95836035514421
+     ],
+     "before": "d987f9b813f9fc5e1f1fc06e3d6a8a42cd637b0af40b815a338e96a0f2327d2d",
+     "after": "564261faadb4b2b3cb4544e8fee02a641a59a234055fc66a79c04ff22d639c53",
+     "first": 16331,
+     "protected": 68
+    },
+    {
+     "seed": "748339",
+     "at": 16320,
+     "lag": 10,
+     "fromTick": 1920,
+     "goal": 1,
+     "old": [
+      [
+       30,
+       62
+      ],
+      [
+       80,
+       65
+      ],
+      [
+       133,
+       70
+      ]
+     ],
+     "new": [
+      [
+       30,
+       62
+      ],
+      [
+       80,
+       65
+      ],
+      [
+       133,
+       70
+      ],
+      [
+       394,
+       68
+      ],
+      [
+       485,
+       70
+      ]
+     ],
+     "probabilities": [
+      0.14028941357858618,
+      0.37137537440471746
+     ],
+     "before": "3c4d948f48f9241b2605e715df7499631c1277e3384a556c56b5674fc0734211",
+     "after": "420338496f9deb129578b7ab0b45fed164288e1ff50274181542aa3e510074d4",
+     "first": 16453,
+     "protected": 59
+    },
+    {
+     "seed": "748352",
+     "at": 14400,
+     "lag": 10,
+     "fromTick": 0,
+     "goal": 0,
+     "old": [
+      [
+       66,
+       72
+      ],
+      [
+       92,
+       79
+      ],
+      [
+       98,
+       75
+      ],
+      [
+       229,
+       80
+      ],
+      [
+       345,
+       79
+      ],
+      [
+       472,
+       80
+      ],
+      [
+       578,
+       79
+      ],
+      [
+       696,
+       80
+      ],
+      [
+       797,
+       79
+      ],
+      [
+       906,
+       80
+      ]
+     ],
+     "new": [
+      [
+       66,
+       72
+      ],
+      [
+       92,
+       79
+      ],
+      [
+       98,
+       75
+      ]
+     ],
+     "probabilities": [
+      0.3229001752351925,
+      0.14938189630650564
+     ],
+     "before": "31034d5f9f0f4f326765b2a2924269792dacbbee6d30ab3c0b6b72468899b6dc",
+     "after": "c8d887dd254d5b1dcb272a68a243c973d1029aaa6622aabc94288d9a8b129d05",
+     "first": 14492,
+     "protected": 59
+    },
+    {
+     "seed": "748363",
+     "at": 16320,
+     "lag": 10,
+     "fromTick": 1920,
+     "goal": 1,
+     "old": [
+      [
+       29,
+       65
+      ],
+      [
+       76,
+       74
+      ],
+      [
+       90,
+       70
+      ]
+     ],
+     "new": [
+      [
+       29,
+       65
+      ],
+      [
+       76,
+       74
+      ],
+      [
+       90,
+       70
+      ],
+      [
+       371,
+       72
+      ],
+      [
+       465,
+       70
+      ]
+     ],
+     "probabilities": [
+      0.14028941357858618,
+      0.37491580524741697
+     ],
+     "before": "f7e40679f60a77220673107dcf4eec50bfdcbef2f7f56260270b7cfc7236135c",
+     "after": "3c2b2006bce9a832f834aa518e33e872a5f0be8f58818734275f4a6596f4f420",
+     "first": 16410,
+     "protected": 56
+    }
+   ],
+   "issues": [],
+   "errors": [],
+   "example": "748314"
+  },
+  "raised": {
+   "counts": {
+    "calls": 64,
+    "scores": 44,
+    "sites": 61,
+    "tried": 10,
+    "changed": 9,
+    "withdraw": 4,
+    "add": 5
+   },
+   "recorded": {
+    "motion": 12,
+    "cue": 24,
+    "samePitch": 0,
+    "signedChange": 1,
+    "earlyCue": 3,
+    "earlyInput": 11,
+    "earlyClass": 7,
+    "earlyChoice": 4,
+    "wideCue": 0,
+    "wideInput": 2,
+    "wideClass": 0,
+    "wideChoice": 0,
+    "ungroupedCue": 8,
+    "ungroupedInput": 18,
+    "ungroupedClass": 10,
+    "ungroupedChoice": 8
+   },
+   "declined": {
+    "changed keys": 1
+   },
+   "changed": [
+    {
+     "seed": "748408",
+     "at": 14400,
+     "lag": 10,
+     "fromTick": 0,
+     "goal": 0,
+     "old": [
+      [
+       17,
+       72
+      ],
+      [
+       151,
+       74
+      ],
+      [
+       161,
+       80
+      ],
+      [
+       284,
+       72
+      ],
+      [
+       408,
+       74
+      ],
+      [
+       531,
+       72
+      ],
+      [
+       645,
+       74
+      ],
+      [
+       758,
+       72
+      ],
+      [
+       863,
+       74
+      ]
+     ],
+     "new": [
+      [
+       17,
+       72
+      ],
+      [
+       161,
+       80
+      ]
+     ],
+     "probabilities": [
+      0.08713775993949477,
+      0.049522465424578894
+     ],
+     "before": "976796f5b7695a997c5ca70c833677b6bb6b0506716bd39582ee34ec4fedac02",
+     "after": "7c0538bdaafdad3b6aeb788b37eac97ffd90ec97fe7e518beaa2acfa655e3c58",
+     "first": 14417,
+     "protected": 55
+    },
+    {
+     "seed": "748412",
+     "at": 16320,
+     "lag": 10,
+     "fromTick": 1920,
+     "goal": 0,
+     "old": [
+      [
+       49,
+       70
+      ],
+      [
+       107,
+       75
+      ],
+      [
+       198,
+       79
+      ],
+      [
+       503,
+       68
+      ],
+      [
+       613,
+       70
+      ],
+      [
+       724,
+       67
+      ],
+      [
+       836,
+       70
+      ]
+     ],
+     "new": [
+      [
+       75,
+       70
+      ],
+      [
+       129,
+       75
+      ],
+      [
+       198,
+       79
+      ]
+     ],
+     "probabilities": [
+      0.16678041124143173,
+      0.08825328495501673
+     ],
+     "before": "2802fb53b5e19b5a8bff0539c3d38bb475a23dc6f672d2105031008a2091ebb1",
+     "after": "8b28f78b4cdbfe9b52db9b6e37edf8dc301a5a6067b23d7b37f1eb7c97c433a8",
+     "first": 16369,
+     "protected": 59
+    },
+    {
+     "seed": "748422",
+     "at": 16320,
+     "lag": 10,
+     "fromTick": 1920,
+     "goal": 0,
+     "old": [
+      [
+       59,
+       70
+      ],
+      [
+       181,
+       75
+      ],
+      [
+       189,
+       82
+      ],
+      [
+       323,
+       74
+      ],
+      [
+       448,
+       75
+      ],
+      [
+       564,
+       77
+      ],
+      [
+       687,
+       79
+      ],
+      [
+       835,
+       75
+      ]
+     ],
+     "new": [
+      [
+       65,
+       70
+      ],
+      [
+       181,
+       75
+      ],
+      [
+       189,
+       82
+      ]
+     ],
+     "probabilities": [
+      0.16678041124143173,
+      0.08825328495501673
+     ],
+     "before": "21599c1d7cf687b697ebf6863e8e68912a6e5867b73223ac9edd16b911380d41",
+     "after": "44a4d90ee74c81d65bd1b1b3c96de99f3b5c8a56d7768c22e9839b4a568d5d1e",
+     "first": 16379,
+     "protected": 54
+    },
+    {
+     "seed": "748429",
+     "at": 16320,
+     "lag": 10,
+     "fromTick": 1920,
+     "goal": 0,
+     "old": [
+      [
+       6,
+       55
+      ],
+      [
+       34,
+       58
+      ],
+      [
+       60,
+       63
+      ],
+      [
+       433,
+       65
+      ],
+      [
+       597,
+       63
+      ],
+      [
+       831,
+       67
+      ]
+     ],
+     "new": [
+      [
+       0,
+       55
+      ],
+      [
+       103,
+       58
+      ],
+      [
+       177,
+       63
+      ]
+     ],
+     "probabilities": [
+      0.41776932543854883,
+      0.20900739684792927
+     ],
+     "before": "28d49aa6dcf32eb97db0d6ecd933e1769f03ffe953b8fc9946a2d4815ad0f8a4",
+     "after": "384586295e995019da0fb68344bdd15db28776f7c0f731a6c72597c9722a099c",
+     "first": 16320,
+     "protected": 59
+    },
+    {
+     "seed": "748431",
+     "at": 14400,
+     "lag": 10,
+     "fromTick": 0,
+     "goal": 1,
+     "old": [
+      [
+       16,
+       68
+      ],
+      [
+       65,
+       72
+      ],
+      [
+       71,
+       77
+      ]
+     ],
+     "new": [
+      [
+       16,
+       68
+      ],
+      [
+       65,
+       72
+      ],
+      [
+       71,
+       77
+      ],
+      [
+       332,
+       75
+      ],
+      [
+       425,
+       77
+      ]
+     ],
+     "probabilities": [
+      0.2647653947785798,
+      0.44169913780019104
+     ],
+     "before": "9a0f84dc0c76b7b4d16fa83035d6ae4636449b229bf118274cc57bfa7bb4f519",
+     "after": "f4d2da14b358969e9c7c323f0ff322daa7ef9f6d5af5192d22fbc86d881d75ac",
+     "first": 14471,
+     "protected": 58
+    },
+    {
+     "seed": "748432",
+     "at": 16320,
+     "lag": 10,
+     "fromTick": 1920,
+     "goal": 1,
+     "old": [
+      [
+       17,
+       58
+      ],
+      [
+       32,
+       63
+      ],
+      [
+       51,
+       70
+      ]
+     ],
+     "new": [
+      [
+       17,
+       58
+      ],
+      [
+       32,
+       63
+      ],
+      [
+       51,
+       70
+      ],
+      [
+       246,
+       60
+      ],
+      [
+       326,
+       58
+      ]
+     ],
+     "probabilities": [
+      0.11222379391079676,
+      0.3271479421597556
+     ],
+     "before": "1de47da42082fefbb6e3f71f8877ba5d851b19a08bfd333895655c8b056f955d",
+     "after": "d946b1e0146781e64210f732c9791fbcf83e61903ddbc94d3dbf2fe1a31a6e01",
+     "first": 16337,
+     "protected": 63
+    },
+    {
+     "seed": "748436",
+     "at": 16320,
+     "lag": 10,
+     "fromTick": 1920,
+     "goal": 1,
+     "old": [
+      [
+       62,
+       63
+      ],
+      [
+       69,
+       70
+      ],
+      [
+       101,
+       75
+      ]
+     ],
+     "new": [
+      [
+       62,
+       63
+      ],
+      [
+       69,
+       70
+      ],
+      [
+       101,
+       75
+      ],
+      [
+       337,
+       72
+      ],
+      [
+       427,
+       70
+      ]
+     ],
+     "probabilities": [
+      0.6309294873025569,
+      0.8314210864913417
+     ],
+     "before": "ef2e62ad57c4700b33774d4c0779c9ec2708afb29cba163fd713593097b8c43d",
+     "after": "ff68f80737cdee97053ab282d1392ebe22b6facabc7aec278a527e28634ffe16",
+     "first": 16389,
+     "protected": 73
+    },
+    {
+     "seed": "748442",
+     "at": 16320,
+     "lag": 10,
+     "fromTick": 1920,
+     "goal": 1,
+     "old": [
+      [
+       24,
+       75
+      ],
+      [
+       27,
+       63
+      ],
+      [
+       47,
+       70
+      ]
+     ],
+     "new": [
+      [
+       24,
+       75
+      ],
+      [
+       27,
+       63
+      ],
+      [
+       47,
+       70
+      ],
+      [
+       283,
+       72
+      ],
+      [
+       367,
+       70
+      ]
+     ],
+     "probabilities": [
+      0.11222379391079676,
+      0.3271479421597556
+     ],
+     "before": "de4c3768b282391014b1bf31b38d16e6365c5bdc2ef4312f323ca08c78b767c5",
+     "after": "ebcfe1355e5ddda6e81ef7312adc6816d49fb5ab999236de937cf8b094a167fa",
+     "first": 16367,
+     "protected": 68
+    },
+    {
+     "seed": "748450",
+     "at": 16320,
+     "lag": 10,
+     "fromTick": 1920,
+     "goal": 1,
+     "old": [
+      [
+       29,
+       75
+      ],
+      [
+       62,
+       63
+      ],
+      [
+       77,
+       70
+      ]
+     ],
+     "new": [
+      [
+       29,
+       75
+      ],
+      [
+       62,
+       63
+      ],
+      [
+       77,
+       70
+      ],
+      [
+       305,
+       74
+      ],
+      [
+       388,
+       75
+      ]
+     ],
+     "probabilities": [
+      0.3009853634723987,
+      0.5050365457413252
+     ],
+     "before": "c98475c5f66e3c6ded0d2c53fed015a1c731bcbb83f2b747fb355ddfea2cebd4",
+     "after": "1b02d33eea9bca80840d9ed05f8ab260c7578efe5c9694e8588277f78e0cdd6b",
+     "first": 16349,
+     "protected": 79
+    }
+   ],
+   "issues": [],
+   "errors": [],
+   "example": "748408"
+  },
+  "organ": {
+   "counts": {
+    "calls": 64,
+    "scores": 56,
+    "sites": 94,
+    "tried": 15,
+    "changed": 7,
+    "add": 5,
+    "withdraw": 2
+   },
+   "recorded": {
+    "motion": 23,
+    "cue": 30,
+    "samePitch": 94,
+    "signedChange": 12,
+    "earlyCue": 14,
+    "earlyInput": 26,
+    "earlyClass": 8,
+    "earlyChoice": 12,
+    "wideCue": 9,
+    "wideInput": 11,
+    "wideClass": 3,
+    "wideChoice": 5,
+    "ungroupedCue": 19,
+    "ungroupedInput": 35,
+    "ungroupedClass": 14,
+    "ungroupedChoice": 18
+   },
+   "declined": {
+    "changed keys": 6,
+    "entry unavailable": 1,
+    "changed prior": 1
+   },
+   "changed": [
+    {
+     "seed": "748501",
+     "at": 16320,
+     "lag": 10,
+     "fromTick": 1920,
+     "goal": 1,
+     "old": [
+      [
+       36,
+       65
+      ],
+      [
+       36,
+       74
+      ],
+      [
+       43,
+       70
+      ]
+     ],
+     "new": [
+      [
+       36,
+       74
+      ],
+      [
+       36,
+       65
+      ],
+      [
+       43,
+       70
+      ],
+      [
+       358,
+       75
+      ],
+      [
+       472,
+       74
+      ]
+     ],
+     "probabilities": [
+      0.14028941357858618,
+      0.37491580524741697
+     ],
+     "before": "9016c9e7b3bfea6917392e43d33a2e3df05565238420fce815265b5f6416b6d8",
+     "after": "42441edb7be11531c40ce247de4e609b81d8fe1a539a969cff232c37af39cba7",
+     "first": 16356,
+     "protected": 66
+    },
+    {
+     "seed": "748507",
+     "at": 16320,
+     "lag": 10,
+     "fromTick": 1920,
+     "goal": 1,
+     "old": [
+      [
+       33,
+       77
+      ],
+      [
+       36,
+       65
+      ],
+      [
+       42,
+       70
+      ]
+     ],
+     "new": [
+      [
+       33,
+       77
+      ],
+      [
+       36,
+       65
+      ],
+      [
+       42,
+       70
+      ],
+      [
+       310,
+       68
+      ],
+      [
+       409,
+       70
+      ]
+     ],
+     "probabilities": [
+      0.14028941357858618,
+      0.37491580524741697
+     ],
+     "before": "61b22f10ae32c6de014e42bcb831fc178e9048a9d9d7f9e0da567e5e6fc00a8b",
+     "after": "26a98c88eb24c190e63ed21e1fa88583e67912136f4c158b12b0afcda0f0657a",
+     "first": 16362,
+     "protected": 54
+    },
+    {
+     "seed": "748518",
+     "at": 14400,
+     "lag": 10,
+     "fromTick": 0,
+     "goal": 1,
+     "old": [
+      [
+       49,
+       60
+      ],
+      [
+       66,
+       67
+      ],
+      [
+       69,
+       63
+      ]
+     ],
+     "new": [
+      [
+       49,
+       60
+      ],
+      [
+       66,
+       67
+      ],
+      [
+       69,
+       63
+      ],
+      [
+       472,
+       62
+      ],
+      [
+       602,
+       63
+      ]
+     ],
+     "probabilities": [
+      0.29564070997499675,
+      0.4759677096979429
+     ],
+     "before": "4dcc32b4da39d8b86ac787870e4a96aa98a3cf31bd17c2fde806f6a7525fe30c",
+     "after": "d95bb976a047d15cd2232d7dd0f7c7d5203a86a7c6762d3aa8e9faa43810d26e",
+     "first": 14469,
+     "protected": 68
+    },
+    {
+     "seed": "748519",
+     "at": 14400,
+     "lag": 10,
+     "fromTick": 0,
+     "goal": 0,
+     "old": [
+      [
+       0,
+       67
+      ],
+      [
+       0,
+       63
+      ],
+      [
+       0,
+       72
+      ],
+      [
+       259,
+       68
+      ],
+      [
+       483,
+       67
+      ],
+      [
+       732,
+       65
+      ]
+     ],
+     "new": [
+      [
+       0,
+       63
+      ],
+      [
+       0,
+       67
+      ],
+      [
+       0,
+       72
+      ]
+     ],
+     "probabilities": [
+      0.43024049329069985,
+      0.22805836643247865
+     ],
+     "before": "a9bbcaa4356a70a28012f8e92c37f74e80629a7838bc3bafaa0e0792b29e4678",
+     "after": "10a39623c9a84432b961cf267b06e921718ca2a3398eed4c49eea500a472e2ba",
+     "first": 14400,
+     "protected": 50
+    },
+    {
+     "seed": "748530",
+     "at": 14400,
+     "lag": 10,
+     "fromTick": 0,
+     "goal": 1,
+     "old": [
+      [
+       54,
+       63
+      ],
+      [
+       56,
+       67
+      ],
+      [
+       83,
+       72
+      ]
+     ],
+     "new": [
+      [
+       54,
+       63
+      ],
+      [
+       56,
+       67
+      ],
+      [
+       83,
+       72
+      ],
+      [
+       432,
+       65
+      ],
+      [
+       558,
+       67
+      ]
+     ],
+     "probabilities": [
+      0.12008518450234726,
+      0.3174315164680762
+     ],
+     "before": "c8a8282c0200f7ea8c56b818ae649695c730ae42ffa2769136300204e521d691",
+     "after": "e4f808e5e3139edfff4d4764cc91d36289ac602cb294b750694231e647248c29",
+     "first": 14456,
+     "protected": 45
+    },
+    {
+     "seed": "748553",
+     "at": 14400,
+     "lag": 10,
+     "fromTick": 0,
+     "goal": 1,
+     "old": [
+      [
+       22,
+       60
+      ],
+      [
+       109,
+       63
+      ],
+      [
+       156,
+       67
+      ]
+     ],
+     "new": [
+      [
+       22,
+       60
+      ],
+      [
+       109,
+       63
+      ],
+      [
+       156,
+       67
+      ],
+      [
+       477,
+       62
+      ],
+      [
+       615,
+       63
+      ]
+     ],
+     "probabilities": [
+      0.43024049329069985,
+      0.6688471666622561
+     ],
+     "before": "3479895d96b054c775faa2b9d23fe19e0a867f77ad263c0da08c57fce53dece1",
+     "after": "437624c84de06b14e483fc0548c416603490f2157627da580763b51f93487db9",
+     "first": 14509,
+     "protected": 50
+    },
+    {
+     "seed": "748559",
+     "at": 14400,
+     "lag": 10,
+     "fromTick": 0,
+     "goal": 0,
+     "old": [
+      [
+       112,
+       67
+      ],
+      [
+       112,
+       60
+      ],
+      [
+       112,
+       63
+      ],
+      [
+       351,
+       68
+      ],
+      [
+       576,
+       67
+      ]
+     ],
+     "new": [
+      [
+       112,
+       60
+      ],
+      [
+       112,
+       67
+      ],
+      [
+       112,
+       63
+      ]
+     ],
+     "probabilities": [
+      0.5945975627131753,
+      0.2553917307920092
+     ],
+     "before": "1f3752b99e1d30d09510276651e1c928db413e886eae62f6e5479589ccf1a43e",
+     "after": "0a298650942f51bc78263e0155a7eed2cd87a4e4f4655929697434f2ba1ef743",
+     "first": 14512,
+     "protected": 55
+    }
+   ],
+   "issues": [],
+   "errors": [],
+   "example": "748501"
+  },
+  "near": {
+   "counts": {
+    "calls": 64,
+    "scores": 0,
+    "sites": 0
+   },
+   "recorded": {},
+   "declined": {},
+   "changed": [],
+   "issues": [
+    [
+     "748646",
+     [
+      "motion"
+     ]
+    ]
+   ],
+   "errors": [],
+   "example": "748600"
+  },
+  "compound": {
+   "counts": {
+    "calls": 64,
+    "scores": 0,
+    "sites": 0
+   },
+   "recorded": {},
+   "declined": {},
+   "changed": [],
+   "issues": [],
+   "errors": [],
+   "example": "748700"
+  }
+ },
+ "total": {
+  "counts": {
+   "calls": 512,
+   "scores": 292,
+   "sites": 449,
+   "tried": 59,
+   "changed": 26,
+   "add": 16,
+   "withdraw": 10
+  },
+  "recorded": {
+   "motion": 102,
+   "cue": 136,
+   "samePitch": 388,
+   "signedChange": 42,
+   "earlyCue": 46,
+   "earlyInput": 108,
+   "earlyClass": 42,
+   "earlyChoice": 39,
+   "wideCue": 12,
+   "wideInput": 28,
+   "wideClass": 10,
+   "wideChoice": 11,
+   "ungroupedCue": 96,
+   "ungroupedInput": 188,
+   "ungroupedClass": 82,
+   "ungroupedChoice": 85
+  },
+  "declined": {
+   "pulse unchanged": 3,
+   "entry unavailable": 3,
+   "changed score": 1,
+   "changed keys": 20,
+   "changed omissions": 1,
+   "changed prior": 3,
+   "changed fingers": 2
+  }
+ }
+}

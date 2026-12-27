@@ -1,0 +1,7 @@
+# Fresh whole readings of retained sevenths
+
+Freeze twelve newly written bass designs with eight or more positions and no transposed interval duplicates against R028, R035, R038–40 and R042 retained-seventh panels. Use six with two passes and six with three. Supply a separate tonic ending and the same paired major or minor local third, instrument and seed combinations on each line. Only the following two seeds are eligible, 431009 and 431027. The 96 ordinary calls owe 240 written joins. No retry, continuation override, manual repair, or selection on outcomes.
+
+Count native failures, source MIDI and assignment checks, all expected 763→853 joins from the written score, whole-job and per-join join29.complete plus independent directed ranks, continuous pitch, 20% coverage on moving ranks and the sounding third at one fifth of the arrival. Separate crossed notes with too little common overlap to hear both full grips. Count gained and lost joins even within incomplete jobs.
+
+Pair the next ordinary archive on the same calls. Report literal contact deletions and additions separately from net upper density and changed releases. Compare exact bass, clock and all keys with their releases and assignments before the earliest original faulty approach, plus registration and previously correct sevenths. Whole success requires all written joins. Distinguish any safety loss, unavailable readings or collateral changes from a corrected join. This is a mechanical comparison on twelve lines.

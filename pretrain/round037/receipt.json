@@ -1,0 +1,101 @@
+{
+ "checkpoint": "cda27cae649ac189f9c8e60b292e66689ec0b6e799395072eee7c58099a21157",
+ "archive": "1381c4849d4257bfe8f5f8aafb67e65f43bcc8429a8dae0976a691e6e0ebc8c6",
+ "choices": {
+  "requested": 76,
+  "offered": 55,
+  "proposed": 39,
+  "changed": 48,
+  "accepted": 4,
+  "prefix or left": 23,
+  "assigned": 25,
+  "probe": 13,
+  "plain": 52,
+  "unchanged_suffix": 0,
+  "settled": 4,
+  "late_outside": 4,
+  "cadence": 2,
+  "plan": 4,
+  "omit": 2
+ },
+ "physical": {
+  "total": 76,
+  "first": 46,
+  "first_adjacent": 38,
+  "any_adjacent": 42,
+  "requests_with_any": 31,
+  "routes": 85,
+  "adjacent_routes": 72
+ },
+ "sampler": [
+  {
+   "a": "answer-organ-41-still",
+   "b": "answer-organ-41-moving",
+   "pre": 8.940696716308594e-08,
+   "peak": 0.15687958151102066,
+   "dbfs": -26.235584195945613
+  },
+  {
+   "a": "answer-organ-88-still",
+   "b": "answer-organ-88-moving",
+   "pre": 1.1920928955078125e-07,
+   "peak": 0.18377450853586197,
+   "dbfs": -22.173778802653313
+  },
+  {
+   "a": "answer-organ-19-still",
+   "b": "answer-organ-19-moving",
+   "pre": 1.1920928955078125e-07,
+   "peak": 0.3428669571876526,
+   "dbfs": -19.117437295092213
+  },
+  {
+   "a": "answer-harpsichord-25-still",
+   "b": "answer-harpsichord-25-moving",
+   "pre": 2.682209014892578e-07,
+   "peak": 0.4132066071033478,
+   "dbfs": -21.9516884274528
+  },
+  {
+   "a": "answer-organ-88-still",
+   "b": "answer-organ-88-turn",
+   "pre": 8.940696716308594e-08,
+   "peak": 0.17184044606983662,
+   "dbfs": -27.434782050598123
+  },
+  {
+   "a": "answer-organ-19-still",
+   "b": "answer-organ-19-turn",
+   "pre": 1.1920928955078125e-07,
+   "peak": 0.15986774489283562,
+   "dbfs": -29.33722648258972
+  },
+  {
+   "a": "answer-harpsichord-25-still",
+   "b": "answer-harpsichord-25-turn",
+   "pre": 3.2782554626464844e-07,
+   "peak": 0.2419440820813179,
+   "dbfs": -27.85405583892795
+  }
+ ],
+ "links": "c97fbb9230518fd319b3110aa551ffa6fd00a75f6a5d65442066fdfac1b48cc7",
+ "takes": 162,
+ "notes": 11693,
+ "pins": {
+  "invite.py": "0cf15ad92ddc4283f5e0db67f17a0638d1901d68e162bd9e82013328261d52cd",
+  "PLAN.md": "d27dbb7eda8c7a20b3463e8aef8bd89966ba9120b46b89dae6dc29b7d1978854",
+  "results.json": "5034e89d51fd4d1e4370fdb625f0b07ba73c799c9d993f645daa88947acbcebc",
+  "settled/results.json": "cfb3ff65ffd773eb6f23619a342a296d5d8606a5b6400f5a670728056953198a",
+  "settled/directions.json": "64d4da6035adf315196b0d7277b63d1e7176794c0a4f14d106df1327b5e3f91d",
+  "evidence/coverage.json": "8f0db6f2cda32ea13316bf39dd60cacbf93d97da80ec3250ed2f0266cfee2bab",
+  "auditions.py": "16b49aa71b246640b917616f35de913963aa7b6b22480f3740134a6c8b309b1b",
+  "takes.json": "bfc0b522aae9001b457cb6866f99b9712a5d6a2f8e36575f73ec2125023cfb09",
+  "sound.json": "02fe6d7928abbf05d1e37626e9eed785ca62e3382ef5bf6c7ed5d5463adf235c",
+  "isolated/auditions.py": "40370272d4803b84b83ab31c2242a22bc500e6b9fbf0de90e953368b58afb7bb",
+  "isolated/takes.json": "5dac99b0303527330d1439250b19812986cc0d71cc5ade1cd9057e86004f53e6",
+  "isolated/sound.json": "8123c54d08f79f9a645a90d71ed8a4b56ed0f30d34d57f5239cc6dc970bfab9a",
+  "routes.json": "89d03b4cf440d5132edb4f9f7af8d458aabc7374bfbd579e0ed3fbefc56b66e8",
+  "check.py": "3c7b5aa6bcc34d788e28a56cbbfaa1b09779aa09b1d4c9b333ffb240dda11926",
+  "routes.mjs": "402abd6be1810d36c77dc702629a78af28b3a8b44bd26fec441676eaba8ec891"
+ }
+}

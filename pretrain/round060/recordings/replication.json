@@ -1,0 +1,4330 @@
+{
+ "checks": {
+  "sample": true,
+  "both": true,
+  "checks": true,
+  "majority": true,
+  "leave": true
+ },
+ "pace": true,
+ "tests": {
+  "all": {
+   "summary": {
+    "recordings": 505,
+    "represented": 78,
+    "passages": 106,
+    "candidates": 330,
+    "pairedMovements": 28,
+    "clocks": [
+     2292,
+     1689,
+     1056,
+     802,
+     731
+    ],
+    "strikes": 738,
+    "matched": 675,
+    "same": 534,
+    "ambiguous": 243,
+    "extra": 45,
+    "kept": 489,
+    "historyPairs": 355,
+    "turnGaps": 35,
+    "medianMs": [
+     80.625,
+     105.0,
+     155.0
+    ],
+    "iqrMs": [
+     18.75,
+     35.7143,
+     54.5833
+    ],
+    "harmonicErrorMs": 6.25
+   },
+   "byte": {
+    "pooled": 0.26750163,
+    "pace": 0.24482282,
+    "win": true
+   },
+   "full": {
+    "pooled": 0.26750163,
+    "pace": 0.24481486,
+    "win": true
+   },
+   "strict": {
+    "pooled": 0.22837531,
+    "pace": 0.18465298,
+    "win": true
+   },
+   "harmonic": {
+    "pooled": 0.26302722,
+    "pace": 0.24128005,
+    "win": true
+   },
+   "multi": {
+    "pooled": 0.24185231,
+    "pace": 0.21703776,
+    "win": true
+   }
+  },
+  "primary": {
+   "summary": {
+    "recordings": 183,
+    "represented": 31,
+    "passages": 41,
+    "candidates": 127,
+    "pairedMovements": 10,
+    "clocks": [
+     882,
+     660,
+     388,
+     307,
+     300
+    ],
+    "strikes": 279,
+    "matched": 255,
+    "same": 193,
+    "ambiguous": 104,
+    "extra": 23,
+    "kept": 180,
+    "historyPairs": 128,
+    "turnGaps": 9,
+    "medianMs": [
+     74.0625,
+     97.0833,
+     140.0
+    ],
+    "iqrMs": [
+     12.5,
+     32.7679,
+     51.5625
+    ],
+    "harmonicErrorMs": 7.5
+   },
+   "byte": {
+    "pooled": 0.26034133,
+    "pace": 0.23819904,
+    "win": true
+   },
+   "full": {
+    "pooled": 0.26034133,
+    "pace": 0.23819482,
+    "win": true
+   },
+   "strict": {
+    "pooled": 0.23054353,
+    "pace": 0.20587293,
+    "win": true
+   },
+   "harmonic": {
+    "pooled": 0.26113102,
+    "pace": 0.23851219,
+    "win": true
+   },
+   "multi": {
+    "pooled": 0.25822415,
+    "pace": 0.27376801,
+    "win": false
+   }
+  },
+  "companion": {
+   "summary": {
+    "recordings": 322,
+    "represented": 47,
+    "passages": 65,
+    "candidates": 203,
+    "pairedMovements": 18,
+    "clocks": [
+     1410,
+     1029,
+     668,
+     495,
+     431
+    ],
+    "strikes": 459,
+    "matched": 420,
+    "same": 341,
+    "ambiguous": 139,
+    "extra": 22,
+    "kept": 309,
+    "historyPairs": 227,
+    "turnGaps": 26,
+    "medianMs": [
+     85.7812,
+     110.0,
+     157.9688
+    ],
+    "iqrMs": [
+     20.0,
+     39.5833,
+     64.5833
+    ],
+    "harmonicErrorMs": 5.0
+   },
+   "byte": {
+    "pooled": 0.27222438,
+    "pace": 0.2491917,
+    "win": true
+   },
+   "full": {
+    "pooled": 0.27222438,
+    "pace": 0.24918127,
+    "win": true
+   },
+   "strict": {
+    "pooled": 0.22747189,
+    "pace": 0.17581134,
+    "win": true
+   },
+   "harmonic": {
+    "pooled": 0.26427791,
+    "pace": 0.24310566,
+    "win": true
+   },
+   "multi": {
+    "pooled": 0.23264315,
+    "pace": 0.185127,
+    "win": true
+   }
+  },
+  "Colin Booth": {
+   "summary": {
+    "recordings": 159,
+    "represented": 17,
+    "passages": 22,
+    "candidates": 92,
+    "pairedMovements": 4,
+    "clocks": [
+     628,
+     442,
+     283,
+     231,
+     188
+    ],
+    "strikes": 149,
+    "matched": 136,
+    "same": 109,
+    "ambiguous": 50,
+    "extra": 6,
+    "kept": 100,
+    "historyPairs": 69,
+    "turnGaps": 4,
+    "medianMs": [
+     82.1875,
+     100.4167,
+     158.3333
+    ],
+    "iqrMs": [
+     19.7222,
+     42.1875,
+     64.5833
+    ],
+    "harmonicErrorMs": 7.5
+   },
+   "byte": {
+    "pooled": 0.24063029,
+    "pace": 0.2290071,
+    "win": true
+   },
+   "full": {
+    "pooled": 0.24063029,
+    "pace": 0.22900005,
+    "win": true
+   },
+   "strict": {
+    "pooled": 0.16528273,
+    "pace": 0.11913019,
+    "win": true
+   },
+   "harmonic": {
+    "pooled": 0.26359611,
+    "pace": 0.26139346,
+    "win": true
+   },
+   "multi": {
+    "pooled": 0.14597212,
+    "pace": 0.09772927,
+    "win": true
+   }
+  },
+  "Hanneke van Proosdij": {
+   "summary": {
+    "recordings": 50,
+    "represented": 5,
+    "passages": 6,
+    "candidates": 27,
+    "pairedMovements": 1,
+    "clocks": [
+     186,
+     143,
+     83,
+     66,
+     75
+    ],
+    "strikes": 42,
+    "matched": 40,
+    "same": 30,
+    "ambiguous": 12,
+    "extra": 4,
+    "kept": 30,
+    "historyPairs": 21,
+    "turnGaps": 1,
+    "medianMs": [
+     71.875,
+     78.125,
+     89.6875
+    ],
+    "iqrMs": [
+     20.625,
+     25.0,
+     55.0
+    ],
+    "harmonicErrorMs": 6.25
+   },
+   "byte": {
+    "pooled": 0.24571415,
+    "pace": 0.25658635,
+    "win": false
+   },
+   "full": {
+    "pooled": 0.24571415,
+    "pace": 0.25659407,
+    "win": false
+   },
+   "strict": {
+    "pooled": 0.27695581,
+    "pace": 0.36880979,
+    "win": false
+   },
+   "harmonic": {
+    "pooled": 0.25484755,
+    "pace": 0.25305875,
+    "win": true
+   },
+   "multi": {
+    "pooled": 0.29237024,
+    "pace": 0.39387857,
+    "win": false
+   }
+  },
+  "Janine Johnson": {
+   "summary": {
+    "recordings": 65,
+    "represented": 15,
+    "passages": 19,
+    "candidates": 54,
+    "pairedMovements": 9,
+    "clocks": [
+     384,
+     289,
+     186,
+     126,
+     119
+    ],
+    "strikes": 139,
+    "matched": 128,
+    "same": 105,
+    "ambiguous": 45,
+    "extra": 5,
+    "kept": 97,
+    "historyPairs": 75,
+    "turnGaps": 16,
+    "medianMs": [
+     98.6111,
+     110.0,
+     141.3542
+    ],
+    "iqrMs": [
+     23.3333,
+     39.7222,
+     77.5
+    ],
+    "harmonicErrorMs": 6.25
+   },
+   "byte": {
+    "pooled": 0.2444396,
+    "pace": 0.26392544,
+    "win": false
+   },
+   "full": {
+    "pooled": 0.2444396,
+    "pace": 0.26391622,
+    "win": false
+   },
+   "strict": {
+    "pooled": 0.23433064,
+    "pace": 0.20114882,
+    "win": true
+   },
+   "harmonic": {
+    "pooled": 0.22685593,
+    "pace": 0.24206618,
+    "win": false
+   },
+   "multi": {
+    "pooled": 0.24306077,
+    "pace": 0.21819568,
+    "win": true
+   }
+  },
+  "Katherine Roberts Perl": {
+   "summary": {
+    "recordings": 76,
+    "represented": 10,
+    "passages": 11,
+    "candidates": 42,
+    "pairedMovements": 3,
+    "clocks": [
+     289,
+     205,
+     116,
+     93,
+     90
+    ],
+    "strikes": 73,
+    "matched": 64,
+    "same": 50,
+    "ambiguous": 28,
+    "extra": 6,
+    "kept": 43,
+    "historyPairs": 31,
+    "turnGaps": 2,
+    "medianMs": [
+     70.4167,
+     130.0,
+     185.0
+    ],
+    "iqrMs": [
+     12.5,
+     32.5,
+     49.375
+    ],
+    "harmonicErrorMs": 7.5
+   },
+   "byte": {
+    "pooled": 0.34007304,
+    "pace": 0.22834874,
+    "win": true
+   },
+   "full": {
+    "pooled": 0.34007304,
+    "pace": 0.22833806,
+    "win": true
+   },
+   "strict": {
+    "pooled": 0.3954689,
+    "pace": 0.21455709,
+    "win": true
+   },
+   "harmonic": {
+    "pooled": 0.33111429,
+    "pace": 0.22013301,
+    "win": true
+   },
+   "multi": {
+    "pooled": 0.26041573,
+    "pace": 0.21007625,
+    "win": true
+   }
+  },
+  "Katherine Shao": {
+   "summary": {
+    "recordings": 15,
+    "represented": 5,
+    "passages": 6,
+    "candidates": 13,
+    "pairedMovements": 2,
+    "clocks": [
+     93,
+     70,
+     43,
+     35,
+     34
+    ],
+    "strikes": 41,
+    "matched": 38,
+    "same": 29,
+    "ambiguous": 16,
+    "extra": 5,
+    "kept": 26,
+    "historyPairs": 19,
+    "turnGaps": 2,
+    "medianMs": [
+     84.0625,
+     124.375,
+     165.0
+    ],
+    "iqrMs": [
+     19.5312,
+     42.8125,
+     65.0
+    ],
+    "harmonicErrorMs": 5.0
+   },
+   "byte": {
+    "pooled": 0.30366596,
+    "pace": 0.21541538,
+    "win": true
+   },
+   "full": {
+    "pooled": 0.30366596,
+    "pace": 0.21540038,
+    "win": true
+   },
+   "strict": {
+    "pooled": 0.17812499,
+    "pace": 0.13571515,
+    "win": true
+   },
+   "harmonic": {
+    "pooled": 0.2930134,
+    "pace": 0.22631171,
+    "win": true
+   },
+   "multi": {
+    "pooled": 0.17423478,
+    "pace": 0.08332199,
+    "win": true
+   }
+  },
+  "Kathleen McIntosh": {
+   "summary": {
+    "recordings": 83,
+    "represented": 10,
+    "passages": 18,
+    "candidates": 44,
+    "pairedMovements": 3,
+    "clocks": [
+     305,
+     228,
+     156,
+     103,
+     90
+    ],
+    "strikes": 130,
+    "matched": 118,
+    "same": 98,
+    "ambiguous": 28,
+    "extra": 6,
+    "kept": 86,
+    "historyPairs": 64,
+    "turnGaps": 4,
+    "medianMs": [
+     92.5,
+     152.0833,
+     191.25
+    ],
+    "iqrMs": [
+     20.0,
+     33.5417,
+     45.0
+    ],
+    "harmonicErrorMs": 4.375
+   },
+   "byte": {
+    "pooled": 0.35189072,
+    "pace": 0.27829308,
+    "win": true
+   },
+   "full": {
+    "pooled": 0.35189072,
+    "pace": 0.27827734,
+    "win": true
+   },
+   "strict": {
+    "pooled": 0.34817712,
+    "pace": 0.25333591,
+    "win": true
+   },
+   "harmonic": {
+    "pooled": 0.3072022,
+    "pace": 0.22197261,
+    "win": true
+   },
+   "multi": {
+    "pooled": 0.33047276,
+    "pace": 0.25221156,
+    "win": true
+   }
+  },
+  "Maryse Carlin": {
+   "summary": {
+    "recordings": 19,
+    "represented": 9,
+    "passages": 11,
+    "candidates": 29,
+    "pairedMovements": 2,
+    "clocks": [
+     203,
+     157,
+     84,
+     83,
+     69
+    ],
+    "strikes": 73,
+    "matched": 67,
+    "same": 46,
+    "ambiguous": 38,
+    "extra": 9,
+    "kept": 44,
+    "historyPairs": 30,
+    "turnGaps": 2,
+    "medianMs": [
+     64.6875,
+     80.8333,
+     104.1667
+    ],
+    "iqrMs": [
+     20.625,
+     36.25,
+     51.5625
+    ],
+    "harmonicErrorMs": 10.0
+   },
+   "byte": {
+    "pooled": 0.1835095,
+    "pace": 0.21644021,
+    "win": false
+   },
+   "full": {
+    "pooled": 0.1835095,
+    "pace": 0.21644312,
+    "win": false
+   },
+   "strict": {
+    "pooled": 0.06092064,
+    "pace": 0.07360721,
+    "win": false
+   },
+   "harmonic": {
+    "pooled": 0.17779699,
+    "pace": 0.20118835,
+    "win": false
+   },
+   "multi": {
+    "pooled": 0.1515903,
+    "pace": 0.11835078,
+    "win": true
+   }
+  },
+  "Paul Boehnke": {
+   "summary": {
+    "recordings": 15,
+    "represented": 2,
+    "passages": 2,
+    "candidates": 10,
+    "pairedMovements": 1,
+    "clocks": [
+     72,
+     45,
+     21,
+     25,
+     31
+    ],
+    "strikes": 14,
+    "matched": 13,
+    "same": 9,
+    "ambiguous": 5,
+    "extra": 1,
+    "kept": 9,
+    "historyPairs": 6,
+    "turnGaps": 0,
+    "medianMs": [
+     155.0,
+     170.625,
+     186.25
+    ],
+    "iqrMs": [
+     41.25,
+     95.0,
+     148.75
+    ],
+    "harmonicErrorMs": 8.125
+   },
+   "byte": {
+    "pooled": 0.36620286,
+    "pace": 0.35002319,
+    "win": true
+   },
+   "full": {
+    "pooled": 0.36620286,
+    "pace": 0.3499984,
+    "win": true
+   },
+   "strict": null,
+   "harmonic": {
+    "pooled": 0.43329479,
+    "pace": 0.46798723,
+    "win": false
+   },
+   "multi": {
+    "pooled": 0.22828008,
+    "pace": 0.19686942,
+    "win": true
+   }
+  },
+  "Steven Devine": {
+   "summary": {
+    "recordings": 23,
+    "represented": 5,
+    "passages": 11,
+    "candidates": 19,
+    "pairedMovements": 3,
+    "clocks": [
+     132,
+     110,
+     84,
+     40,
+     35
+    ],
+    "strikes": 77,
+    "matched": 71,
+    "same": 58,
+    "ambiguous": 21,
+    "extra": 3,
+    "kept": 54,
+    "historyPairs": 40,
+    "turnGaps": 4,
+    "medianMs": [
+     106.1719,
+     127.5,
+     137.1875
+    ],
+    "iqrMs": [
+     7.7344,
+     15.625,
+     74.6875
+    ],
+    "harmonicErrorMs": 6.25
+   },
+   "byte": {
+    "pooled": 0.21145775,
+    "pace": 0.23394856,
+    "win": false
+   },
+   "full": {
+    "pooled": 0.21145775,
+    "pace": 0.23394071,
+    "win": false
+   },
+   "strict": {
+    "pooled": 0.10539928,
+    "pace": 0.08780699,
+    "win": true
+   },
+   "harmonic": {
+    "pooled": 0.2085837,
+    "pace": 0.23611691,
+    "win": false
+   },
+   "multi": {
+    "pooled": 0.35946963,
+    "pace": 0.5031169,
+    "win": false
+   }
+  }
+ },
+ "leaveOut": {
+  "Colin Booth": {
+   "pooled": 0.27499036,
+   "pace": 0.24923048,
+   "win": true
+  },
+  "Hanneke van Proosdij": {
+   "pooled": 0.26899392,
+   "pace": 0.2440171,
+   "win": true
+  },
+  "Janine Johnson": {
+   "pooled": 0.27299259,
+   "pace": 0.24027458,
+   "win": true
+  },
+  "Katherine Roberts Perl": {
+   "pooled": 0.25682936,
+   "pace": 0.24724548,
+   "win": true
+  },
+  "Katherine Shao": {
+   "pooled": 0.26502462,
+   "pace": 0.24683703,
+   "win": true
+  },
+  "Kathleen McIntosh": {
+   "pooled": 0.25509147,
+   "pace": 0.23990073,
+   "win": true
+  },
+  "Maryse Carlin": {
+   "pooled": 0.27845712,
+   "pace": 0.2485249,
+   "win": true
+  },
+  "Paul Boehnke": {
+   "pooled": 0.26490423,
+   "pace": 0.24205439,
+   "win": true
+  },
+  "Steven Devine": {
+   "pooled": 0.27134025,
+   "pace": 0.24556763,
+   "win": true
+  }
+ },
+ "longest": [
+  [
+   1.83,
+   "m15_jjohnson-telemann_08",
+   [
+    147.079,
+    148.909
+   ],
+   3
+  ],
+  [
+   1.69,
+   "m15_cbooth-buxtehudes_09",
+   [
+    38.069,
+    39.759
+   ],
+   3
+  ],
+  [
+   1.67,
+   "m15_kmcintosh-boismortier_12",
+   [
+    159.984,
+    161.654
+   ],
+   3
+  ],
+  [
+   1.345,
+   "m15_jjohnson-telemann_10",
+   [
+    2.574,
+    3.919
+   ],
+   2
+  ],
+  [
+   1.3,
+   "m15_kmcintosh-boismortier_05",
+   [
+    78.169,
+    79.469
+   ],
+   1
+  ],
+  [
+   1.22,
+   "m15_jjohnson-telemann_08",
+   [
+    145.574,
+    146.794
+   ],
+   2
+  ],
+  [
+   1.205,
+   "m15_kperl-french_14",
+   [
+    244.989,
+    246.194
+   ],
+   2
+  ],
+  [
+   1.18,
+   "m15_kmcintosh-boismortier_01",
+   [
+    91.014,
+    92.194
+   ],
+   2
+  ],
+  [
+   1.11,
+   "m15_kmcintosh-boismortier_05",
+   [
+    90.634,
+    91.744
+   ],
+   1
+  ],
+  [
+   1.1,
+   "m15_kmcintosh-boismortier_05",
+   [
+    40.259,
+    41.359
+   ],
+   1
+  ]
+ ],
+ "sources": {
+  "m15_cbooth-bachgold_06": {
+   "player": "Colin Booth",
+   "work": "Variation 5 for one manual or two (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-bachgold/",
+   "sha256": "779691e99df931d03415cdaa1a7e2574ee6b546c7f61cfbbc91934d60b16fc87",
+   "seconds_scanned": 109.7839375,
+   "accepted": [
+    {
+     "seconds": [
+      31.389,
+      32.274
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 5,
+     "strict": false,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      152.5,
+      155.0,
+      171.25
+     ],
+     "spans": [
+      20
+     ],
+     "harmonicDisagreementMs": 5.0
+    }
+   ]
+  },
+  "m15_cbooth-bachgold_12": {
+   "player": "Colin Booth",
+   "work": "Variation 11 for two manuals (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-bachgold/",
+   "sha256": "1a80405d0bd7f3865cf808d317411f26be397544a81a1067a4a3a9485078d14f",
+   "seconds_scanned": 122.8290625,
+   "accepted": [
+    {
+     "seconds": [
+      90.294,
+      91.049
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 1,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      122.5,
+      180.0,
+      195.0
+     ],
+     "spans": [
+      17
+     ],
+     "harmonicDisagreementMs": 5.0
+    }
+   ]
+  },
+  "m15_cbooth-bachgold_26": {
+   "player": "Colin Booth",
+   "work": "Variation 25 adagio for two manuals (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-bachgold/",
+   "sha256": "0aba28e024ce4dd3392258013188c87afec151ff0a7c0824886424eeba0db264",
+   "seconds_scanned": 372.001625,
+   "accepted": [
+    {
+     "seconds": [
+      347.904,
+      348.704
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 6,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 1,
+     "kept": 4,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      76.875,
+      145.0,
+      205.625
+     ],
+     "spans": [
+      25
+     ],
+     "harmonicDisagreementMs": 10.0
+    }
+   ]
+  },
+  "m15_cbooth-bachgold_27": {
+   "player": "Colin Booth",
+   "work": "Variation 26 for two manuals (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-bachgold/",
+   "sha256": "d0121b4381fa888fce3cca7232bebfdbd8cf6436841371106e16db5c334e482e",
+   "seconds_scanned": 133.7769375,
+   "accepted": [
+    {
+     "seconds": [
+      33.789,
+      34.329
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      90.0,
+      100.0,
+      111.25
+     ],
+     "spans": [
+      17
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "m15_cbooth-buxtehudes_07": {
+   "player": "Colin Booth",
+   "work": "Variations In C Major BuxWV246 - Variations 6 (Dietrich Buxtehude)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-buxtehudes/",
+   "sha256": "2a1e9737b7f7a104b9ecc315252f8a04d96e0958b609a6bc3b363e5c209b263e",
+   "seconds_scanned": 38.608375,
+   "accepted": [
+    {
+     "seconds": [
+      26.744,
+      27.229
+     ],
+     "sweeps": 2,
+     "strikes": 7,
+     "matched": 7,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 1,
+     "quartilesMs": [
+      73.75,
+      81.25,
+      88.75
+     ],
+     "spans": [
+      11,
+      16
+     ],
+     "harmonicDisagreementMs": 22.5
+    }
+   ]
+  },
+  "m15_cbooth-buxtehudes_09": {
+   "player": "Colin Booth",
+   "work": "Variations In C Major BuxWV246 - Variations 9 (Dietrich Buxtehude)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-buxtehudes/",
+   "sha256": "c7140333cc0d0170ebefb6bf9fd9e0b703869c5058b119d1c28bdf009a931e62",
+   "seconds_scanned": 91.056875,
+   "accepted": [
+    {
+     "seconds": [
+      14.144,
+      15.049
+     ],
+     "sweeps": 2,
+     "strikes": 7,
+     "matched": 6,
+     "same": 5,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 2,
+     "turnGaps": 1,
+     "quartilesMs": [
+      176.875,
+      187.5,
+      190.625
+     ],
+     "spans": [
+      12,
+      17
+     ],
+     "harmonicDisagreementMs": 2.5
+    },
+    {
+     "seconds": [
+      38.069,
+      39.759
+     ],
+     "sweeps": 3,
+     "strikes": 13,
+     "matched": 12,
+     "same": 12,
+     "strict": true,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 10,
+     "historyPairs": 8,
+     "turnGaps": 2,
+     "quartilesMs": [
+      137.5,
+      173.75,
+      183.75
+     ],
+     "spans": [
+      19,
+      17,
+      19
+     ],
+     "harmonicDisagreementMs": 5.0
+    }
+   ]
+  },
+  "m15_cbooth-groundsplease_02": {
+   "player": "Colin Booth",
+   "work": "My Ladye Nevell's Grownde (William Byrd)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-groundsplease/",
+   "sha256": "4fcb6336e1b1b93ea711fe038f4fe091de84bae678d66634ef75890184c18bc8",
+   "seconds_scanned": 307.646125,
+   "accepted": [
+    {
+     "seconds": [
+      241.879,
+      242.344
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 6,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      43.75,
+      51.25,
+      95.0
+     ],
+     "spans": [
+      24
+     ],
+     "harmonicDisagreementMs": 5.0
+    }
+   ]
+  },
+  "m15_cbooth-groundsplease_13": {
+   "player": "Colin Booth",
+   "work": "Fantasia (Orlando Gibbons)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-groundsplease/",
+   "sha256": "3c500a320c36bdb21151ed2e4afa7a4731e41778aa397cdbc431e6e507512864",
+   "seconds_scanned": 160.8988125,
+   "accepted": [
+    {
+     "seconds": [
+      129.809,
+      130.229
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      62.5,
+      72.5,
+      112.5
+     ],
+     "spans": [
+      20
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  },
+  "m15_cbooth-louiscouperin_06": {
+   "player": "Colin Booth",
+   "work": "La Pastourelle (Louis Couperin)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-louiscouperin/",
+   "sha256": "0a9c9dfda9753520bac0ed62561a956ce0b60db4f19bf1ca5ad89a602ce02e0c",
+   "seconds_scanned": 43.79075,
+   "accepted": [
+    {
+     "seconds": [
+      16.499,
+      17.274
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      76.25,
+      82.5,
+      141.25
+     ],
+     "spans": [
+      27
+     ],
+     "harmonicDisagreementMs": 10.0
+    }
+   ]
+  },
+  "m15_cbooth-louiscouperin_11": {
+   "player": "Colin Booth",
+   "work": "Courante (Louis Couperin)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-louiscouperin/",
+   "sha256": "1cea3915ef67ec0ab152b17369acf9048d36aba29af9d6b58809b5d366ed4570",
+   "seconds_scanned": 99.31175,
+   "accepted": [
+    {
+     "seconds": [
+      63.204,
+      63.704
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      45.0,
+      57.5,
+      74.375
+     ],
+     "spans": [
+      26
+     ],
+     "harmonicDisagreementMs": 3.75
+    }
+   ]
+  },
+  "m15_cbooth-louiscouperin_17": {
+   "player": "Colin Booth",
+   "work": "Prelude a l'Imitation de Mr Froberger (Louis Couperin)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-louiscouperin/",
+   "sha256": "77e5a3c78bc9d425b60afd069d9b50db2e9d938aa21c3ec7ea0b3e14fdb8d467",
+   "seconds_scanned": 419.721625,
+   "accepted": [
+    {
+     "seconds": [
+      319.559,
+      320.024
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      67.5,
+      97.5,
+      107.5
+     ],
+     "spans": [
+      21
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  },
+  "m15_cbooth-melodiousbirde_06": {
+   "player": "Colin Booth",
+   "work": "Fantasia",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-melodiousbirde/",
+   "sha256": "766f4bce73658746d2da57b21d33bd735edeb631a6026e00a069f845969e1fad",
+   "seconds_scanned": 343.055875,
+   "accepted": [
+    {
+     "seconds": [
+      314.499,
+      314.979
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 4,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 1,
+     "kept": 4,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      78.125,
+      85.0,
+      105.625
+     ],
+     "spans": [
+      24
+     ],
+     "harmonicDisagreementMs": 13.75
+    }
+   ]
+  },
+  "m15_cbooth-melodiousbirde_07": {
+   "player": "Colin Booth",
+   "work": "Pavana",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-melodiousbirde/",
+   "sha256": "f31e4eda499d718d2e5f9bcdf438b28aaec58cac1a08a99e2624cb0b944ca14f",
+   "seconds_scanned": 252.1580625,
+   "accepted": [
+    {
+     "seconds": [
+      247.974,
+      248.614
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 7,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 0,
+     "extra": 0,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 0,
+     "quartilesMs": [
+      65.0,
+      101.25,
+      141.25
+     ],
+     "spans": [
+      21
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "m15_cbooth-melodiousbirde_10": {
+   "player": "Colin Booth",
+   "work": "The Carman's Whistle",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-melodiousbirde/",
+   "sha256": "610bae433c99bdef7def63c3ef33b74462ad249fdafb67708e1f955d884c606e",
+   "seconds_scanned": 297.8408125,
+   "accepted": [
+    {
+     "seconds": [
+      199.859,
+      200.579
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      95.0,
+      117.5,
+      202.5
+     ],
+     "spans": [
+      13
+     ],
+     "harmonicDisagreementMs": 12.5
+    },
+    {
+     "seconds": [
+      293.609,
+      294.179
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      132.5,
+      192.5,
+      196.25
+     ],
+     "spans": [
+      19
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "m15_cbooth-melodiousbirde_11": {
+   "player": "Colin Booth",
+   "work": "Jhon Come Kiss Me Now",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-melodiousbirde/",
+   "sha256": "4a9a4792960816187efb0fbf0d3cdbc60b397d8d0ce93daf47fb414b236f1ed6",
+   "seconds_scanned": 398.49725,
+   "accepted": [
+    {
+     "seconds": [
+      131.164,
+      131.899
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 0,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      137.5,
+      152.5,
+      157.5
+     ],
+     "spans": [
+      16
+     ],
+     "harmonicDisagreementMs": 2.5
+    },
+    {
+     "seconds": [
+      259.304,
+      260.104
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 6,
+     "same": 5,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      117.5,
+      165.0,
+      175.0
+     ],
+     "spans": [
+      19
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "m15_cbooth-melodiousbirde_13": {
+   "player": "Colin Booth",
+   "work": "Fantasia",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-melodiousbirde/",
+   "sha256": "0fb124298cb60ad9e83f7137311bf63b4aade528e11b482df4a66c7326e6e7ad",
+   "seconds_scanned": 494.3745,
+   "accepted": [
+    {
+     "seconds": [
+      113.084,
+      113.499
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 2,
+     "extra": 1,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      75.625,
+      86.25,
+      90.0
+     ],
+     "spans": [
+      13
+     ],
+     "harmonicDisagreementMs": 10.0
+    },
+    {
+     "seconds": [
+      306.564,
+      307.264
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 6,
+     "same": 5,
+     "strict": false,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      116.875,
+      121.25,
+      124.375
+     ],
+     "spans": [
+      20
+     ],
+     "harmonicDisagreementMs": 10.0
+    },
+    {
+     "seconds": [
+      456.899,
+      457.749
+     ],
+     "sweeps": 2,
+     "strikes": 9,
+     "matched": 8,
+     "same": 7,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 2,
+     "kept": 4,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      71.875,
+      92.5,
+      116.25
+     ],
+     "spans": [
+      13,
+      12
+     ],
+     "harmonicDisagreementMs": 11.25
+    }
+   ]
+  },
+  "m15_cbooth-melodiousbirde_14": {
+   "player": "Colin Booth",
+   "work": "Pavana Ph Tr",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/cbooth-melodiousbirde/",
+   "sha256": "542869d9f296c3a01d16ad9db968bb685c42f02ecae53a3b82d86cd5ccea8063",
+   "seconds_scanned": 283.3159375,
+   "accepted": [
+    {
+     "seconds": [
+      72.909,
+      73.824
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 0,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      172.5,
+      180.0,
+      185.0
+     ],
+     "spans": [
+      16
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  },
+  "m15_jjohnson-bach_08": {
+   "player": "Janine Johnson",
+   "work": "Well Tempered Clavier Book I - Prelude and Fugue in C Major (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/jjohnson-bach/",
+   "sha256": "0d682f25aae721987524319a08d6a8c925dd3abdb1d893b3a6bc8cd85c1a2ccb",
+   "seconds_scanned": 247.4693125,
+   "accepted": [
+    {
+     "seconds": [
+      14.639,
+      15.354
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 0,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      138.75,
+      207.5,
+      207.5
+     ],
+     "spans": [
+      17
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "m15_jjohnson-german_01": {
+   "player": "Janine Johnson",
+   "work": "Praeludium in g (Dietrich Buxtehude)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/jjohnson-german/",
+   "sha256": "6724f4330e2b5f49d59998af7023a361a80427b0d6eff2bb0aec6ddd723db2ae",
+   "seconds_scanned": 339.0514375,
+   "accepted": [
+    {
+     "seconds": [
+      314.294,
+      315.184
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 6,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 1,
+     "quartilesMs": [
+      73.75,
+      120.0,
+      163.125
+     ],
+     "spans": [
+      9,
+      12
+     ],
+     "harmonicDisagreementMs": 13.75
+    }
+   ]
+  },
+  "m15_jjohnson-german_07": {
+   "player": "Janine Johnson",
+   "work": "Aria Tertia from Hexachordum Apollinis (Johann Pachelbel)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/jjohnson-german/",
+   "sha256": "df1158a285643f010271525b3c6f99d1d8f0d4390efe24487865ce3be4b4ae6a",
+   "seconds_scanned": 338.645625,
+   "accepted": [
+    {
+     "seconds": [
+      295.649,
+      296.184
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 7,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 0,
+     "quartilesMs": [
+      67.5,
+      81.25,
+      110.0
+     ],
+     "spans": [
+      22
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "m15_jjohnson-german_09": {
+   "player": "Janine Johnson",
+   "work": "Suite in d - Double (Dietrich Buxtehude)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/jjohnson-german/",
+   "sha256": "a434c94d35afb22337e8d5f93b33d8fd8501745974b45da0b2b92ba0a98117bd",
+   "seconds_scanned": 110.7488125,
+   "accepted": [
+    {
+     "seconds": [
+      89.409,
+      89.894
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      85.0,
+      102.5,
+      121.25
+     ],
+     "spans": [
+      18
+     ],
+     "harmonicDisagreementMs": 10.0
+    }
+   ]
+  },
+  "m15_jjohnson-german_14": {
+   "player": "Janine Johnson",
+   "work": "Ciacona in D (Johann Pachelbel)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/jjohnson-german/",
+   "sha256": "c2f6beeffbe45447faf79de7480e0eaf72628c5e14b9218e6d782fa96dd17d02",
+   "seconds_scanned": 400.020375,
+   "accepted": [
+    {
+     "seconds": [
+      274.189,
+      274.954
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 8,
+     "same": 8,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 7,
+     "historyPairs": 6,
+     "turnGaps": 2,
+     "quartilesMs": [
+      98.75,
+      110.0,
+      121.25
+     ],
+     "spans": [
+      16,
+      12
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  },
+  "m15_jjohnson-german_15": {
+   "player": "Janine Johnson",
+   "work": "Chorale Partita (Johann Pachelbel)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/jjohnson-german/",
+   "sha256": "bcd0c43da285894dded1816828f128cc66a4c4658e7c1b1092e90ee3a8755c7f",
+   "seconds_scanned": 365.966375,
+   "accepted": [
+    {
+     "seconds": [
+      122.274,
+      122.764
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      125.0,
+      130.0,
+      143.75
+     ],
+     "spans": [
+      23
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "m15_jjohnson-german_17": {
+   "player": "Janine Johnson",
+   "work": "Fuge in G (Johann Pachelbel)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/jjohnson-german/",
+   "sha256": "af08ee07d2f915492eeacdd5f83041fd0f9bb1691206deb2dda52f9b8e883ec0",
+   "seconds_scanned": 66.288375,
+   "accepted": [
+    {
+     "seconds": [
+      41.429,
+      42.054
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 5,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      75.0,
+      97.5,
+      152.5
+     ],
+     "spans": [
+      17
+     ],
+     "harmonicDisagreementMs": 2.5
+    },
+    {
+     "seconds": [
+      58.784,
+      59.604
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 8,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 7,
+     "historyPairs": 6,
+     "turnGaps": 2,
+     "quartilesMs": [
+      62.5,
+      105.0,
+      157.5
+     ],
+     "spans": [
+      18,
+      20
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  },
+  "m15_jjohnson-telemann_02": {
+   "player": "Janine Johnson",
+   "work": "Piece pour le Clavessin (Kreysing the Younger)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/jjohnson-telemann/",
+   "sha256": "eae27496a9d6ac482a6fd1124f39724ecf294d65388a94f1924199300cd0a507",
+   "seconds_scanned": 59.9740625,
+   "accepted": [
+    {
+     "seconds": [
+      37.654,
+      38.699
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 8,
+     "same": 8,
+     "strict": true,
+     "ambiguous": 2,
+     "extra": 1,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 2,
+     "quartilesMs": [
+      142.5,
+      145.0,
+      147.5
+     ],
+     "spans": [
+      8,
+      10
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  },
+  "m15_jjohnson-telemann_08": {
+   "player": "Janine Johnson",
+   "work": "Partin a Cembalo Solo- Passacaille (Georg Philip Telemann)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/jjohnson-telemann/",
+   "sha256": "d9f1cc18837f889459f1245e2544193e56e9d52514cab696ff0d685f3079b7bd",
+   "seconds_scanned": 166.305875,
+   "accepted": [
+    {
+     "seconds": [
+      145.574,
+      146.794
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 8,
+     "same": 8,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 7,
+     "historyPairs": 6,
+     "turnGaps": 2,
+     "quartilesMs": [
+      167.5,
+      180.0,
+      183.75
+     ],
+     "spans": [
+      10,
+      10
+     ],
+     "harmonicDisagreementMs": 5.0
+    },
+    {
+     "seconds": [
+      147.079,
+      148.909
+     ],
+     "sweeps": 3,
+     "strikes": 13,
+     "matched": 13,
+     "same": 11,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 12,
+     "historyPairs": 11,
+     "turnGaps": 4,
+     "quartilesMs": [
+      143.125,
+      166.25,
+      182.5
+     ],
+     "spans": [
+      18,
+      12,
+      16
+     ],
+     "harmonicDisagreementMs": 6.25
+    }
+   ]
+  },
+  "m15_jjohnson-telemann_10": {
+   "player": "Janine Johnson",
+   "work": "Suite- Allemande (Kreysing the Yonger)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/jjohnson-telemann/",
+   "sha256": "725df57cccffa8be9f3fe22133b7f1985360c0f591c4e33f1d6943376bdc98fb",
+   "seconds_scanned": 107.2575625,
+   "accepted": [
+    {
+     "seconds": [
+      2.574,
+      3.919
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 8,
+     "same": 8,
+     "strict": true,
+     "ambiguous": 0,
+     "extra": 0,
+     "kept": 7,
+     "historyPairs": 6,
+     "turnGaps": 2,
+     "quartilesMs": [
+      185.0,
+      192.5,
+      201.25
+     ],
+     "spans": [
+      9,
+      11
+     ],
+     "harmonicDisagreementMs": 5.0
+    },
+    {
+     "seconds": [
+      67.464,
+      67.849
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 5,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      60.0,
+      82.5,
+      106.25
+     ],
+     "spans": [
+      24
+     ],
+     "harmonicDisagreementMs": 15.0
+    },
+    {
+     "seconds": [
+      94.759,
+      95.684
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 6,
+     "same": 5,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      190.0,
+      192.5,
+      202.5
+     ],
+     "spans": [
+      22
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "m15_jjohnson-telemann_16": {
+   "player": "Janine Johnson",
+   "work": "Ouverture Burlesque- Bouree (Georg Philip Telemann)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/jjohnson-telemann/",
+   "sha256": "6c8b0373eaa3ae071cd487c0cb18d0e637bcef0352665be60973a7a71956eda7",
+   "seconds_scanned": 64.7398125,
+   "accepted": [
+    {
+     "seconds": [
+      52.204,
+      52.654
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      57.5,
+      72.5,
+      138.75
+     ],
+     "spans": [
+      23
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  },
+  "m15_jjohnson-telemann_19": {
+   "player": "Janine Johnson",
+   "work": "Ouverture Burlesque- Menuet (Georg Philip Telemann)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/jjohnson-telemann/",
+   "sha256": "61af06cd115ac58143ef942a74c708767b70d8ea1360882610d52b32386c2ac6",
+   "seconds_scanned": 127.3026875,
+   "accepted": [
+    {
+     "seconds": [
+      32.704,
+      33.529
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 6,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 1,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      108.75,
+      110.0,
+      141.25
+     ],
+     "spans": [
+      17,
+      15
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  },
+  "m15_jjohnson-telemann_20": {
+   "player": "Janine Johnson",
+   "work": "Ouverture Burlesque- Giga (Georg Philip Telemann)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/jjohnson-telemann/",
+   "sha256": "bb3710afcf10b73dae29abdb088268005e5dc6e812a86fcd0a8a73a8ab09d148",
+   "seconds_scanned": 90.5708125,
+   "accepted": [
+    {
+     "seconds": [
+      23.854,
+      24.884
+     ],
+     "sweeps": 2,
+     "strikes": 7,
+     "matched": 7,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 2,
+     "kept": 4,
+     "historyPairs": 2,
+     "turnGaps": 1,
+     "quartilesMs": [
+      130.625,
+      138.75,
+      165.625
+     ],
+     "spans": [
+      12,
+      14
+     ],
+     "harmonicDisagreementMs": 12.5
+    }
+   ]
+  },
+  "m15_jjohnson-telemann_26": {
+   "player": "Janine Johnson",
+   "work": "Suite- Sarabande (Christian Petzold)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/jjohnson-telemann/",
+   "sha256": "321d57146394e6f7e9e28cbf9d663c3475f0c376e8f187983e1ed3e265b359c5",
+   "seconds_scanned": 245.5341875,
+   "accepted": [
+    {
+     "seconds": [
+      117.514,
+      117.999
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 3,
+     "extra": 1,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      73.125,
+      90.0,
+      118.125
+     ],
+     "spans": [
+      21
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "m15_jjohnson-telemann_28": {
+   "player": "Janine Johnson",
+   "work": "Suite- Menuet en Rondau (Christian Petzold)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/jjohnson-telemann/",
+   "sha256": "21f87c8086336922030c65c892caabf9688ab1f4993c331a5c5d685d9a8615af",
+   "seconds_scanned": 304.7341875,
+   "accepted": [
+    {
+     "seconds": [
+      230.209,
+      230.904
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 7,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 5,
+     "extra": 0,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 0,
+     "quartilesMs": [
+      51.875,
+      105.0,
+      171.25
+     ],
+     "spans": [
+      24
+     ],
+     "harmonicDisagreementMs": 5.0
+    }
+   ]
+  },
+  "m15_kmcintosh-bach_05": {
+   "player": "Kathleen McIntosh",
+   "work": "Fugue - Prelude Fugue and Allegro in Eb major BWV998 (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kmcintosh-bach/",
+   "sha256": "95bccfddcf0f84b1b0a64ca16592975597a3ad2f38dab62d66069b36b6569d84",
+   "seconds_scanned": 289.7193125,
+   "accepted": [
+    {
+     "seconds": [
+      134.514,
+      135.079
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 4,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 2,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      65.0,
+      80.0,
+      110.0
+     ],
+     "spans": [
+      21
+     ],
+     "harmonicDisagreementMs": 5.0
+    }
+   ]
+  },
+  "m15_kmcintosh-bach_07": {
+   "player": "Kathleen McIntosh",
+   "work": "Overture - Overture in the French style in b minor BWV831 (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kmcintosh-bach/",
+   "sha256": "69ade8434b2b2c45bd9fd97d7533022c95a211928327c52c5c6aa2c5f873d631",
+   "seconds_scanned": 465.584,
+   "accepted": [
+    {
+     "seconds": [
+      349.309,
+      349.889
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 7,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 5,
+     "extra": 1,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 1,
+     "quartilesMs": [
+      61.25,
+      75.0,
+      104.375
+     ],
+     "spans": [
+      19,
+      16
+     ],
+     "harmonicDisagreementMs": 11.25
+    }
+   ]
+  },
+  "m15_kmcintosh-bach_12": {
+   "player": "Kathleen McIntosh",
+   "work": "Bourrees I : II - Overture in the French style in b minor BWV831 (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kmcintosh-bach/",
+   "sha256": "176d0c3c8e562f105eddd593d0f4e2c49213038777bd6b326dac9f0e28642c8a",
+   "seconds_scanned": 153.1406875,
+   "accepted": [
+    {
+     "seconds": [
+      68.094,
+      68.884
+     ],
+     "sweeps": 1,
+     "strikes": 8,
+     "matched": 6,
+     "same": 6,
+     "strict": false,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      132.5,
+      142.5,
+      155.0
+     ],
+     "spans": [
+      19
+     ],
+     "harmonicDisagreementMs": 2.5
+    },
+    {
+     "seconds": [
+      73.139,
+      73.904
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      145.0,
+      150.0,
+      165.0
+     ],
+     "spans": [
+      19
+     ],
+     "harmonicDisagreementMs": 0.0
+    },
+    {
+     "seconds": [
+      85.509,
+      86.489
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 7,
+     "same": 7,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 0,
+     "quartilesMs": [
+      143.125,
+      158.75,
+      183.75
+     ],
+     "spans": [
+      18
+     ],
+     "harmonicDisagreementMs": 3.75
+    }
+   ]
+  },
+  "m15_kmcintosh-boismortier_01": {
+   "player": "Kathleen McIntosh",
+   "work": "Suite 1 in C Minor La Caverneuse (Joseph Bodin de Boismortier)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kmcintosh-boismortier/",
+   "sha256": "2c7849981ce22d92229a6fdbc3f48021e44bc84bf21824cf9b0e6f5719b7a65f",
+   "seconds_scanned": 181.0060625,
+   "accepted": [
+    {
+     "seconds": [
+      91.014,
+      92.194
+     ],
+     "sweeps": 2,
+     "strikes": 10,
+     "matched": 8,
+     "same": 5,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 1,
+     "kept": 5,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      145.0,
+      157.5,
+      197.5
+     ],
+     "spans": [
+      17,
+      19
+     ],
+     "harmonicDisagreementMs": 15.0
+    }
+   ]
+  },
+  "m15_kmcintosh-boismortier_02": {
+   "player": "Kathleen McIntosh",
+   "work": "Suite 1 in C Minor La Marguilliere (Joseph Bodin de Boismortier)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kmcintosh-boismortier/",
+   "sha256": "4de46140288a638b42544bba41e0f57cb42a9e4ba3d8f7d7bb37aa2c3ffa179d",
+   "seconds_scanned": 168.1448125,
+   "accepted": [
+    {
+     "seconds": [
+      89.764,
+      90.134
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      77.5,
+      92.5,
+      96.25
+     ],
+     "spans": [
+      19
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  },
+  "m15_kmcintosh-boismortier_05": {
+   "player": "Kathleen McIntosh",
+   "work": "Suite 1 in C Minor La Decharnee (Joseph Bodin de Boismortier)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kmcintosh-boismortier/",
+   "sha256": "8c051840d21ac6f257c03973184ac3ff7d1edac7bae8c6fcfd83373b54bb299d",
+   "seconds_scanned": 140.751375,
+   "accepted": [
+    {
+     "seconds": [
+      15.269,
+      16.214
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 0,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      187.5,
+      190.0,
+      190.0
+     ],
+     "spans": [
+      22
+     ],
+     "harmonicDisagreementMs": 5.0
+    },
+    {
+     "seconds": [
+      28.139,
+      29.114
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 0,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      180.0,
+      192.5,
+      202.5
+     ],
+     "spans": [
+      22
+     ],
+     "harmonicDisagreementMs": 2.5
+    },
+    {
+     "seconds": [
+      40.259,
+      41.359
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 6,
+     "same": 6,
+     "strict": false,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      185.0,
+      185.0,
+      205.0
+     ],
+     "spans": [
+      26
+     ],
+     "harmonicDisagreementMs": 5.0
+    },
+    {
+     "seconds": [
+      53.374,
+      54.379
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 1,
+     "kept": 4,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      188.125,
+      206.25,
+      223.75
+     ],
+     "spans": [
+      22
+     ],
+     "harmonicDisagreementMs": 3.75
+    },
+    {
+     "seconds": [
+      78.169,
+      79.469
+     ],
+     "sweeps": 1,
+     "strikes": 8,
+     "matched": 7,
+     "same": 6,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      187.5,
+      187.5,
+      212.5
+     ],
+     "spans": [
+      31
+     ],
+     "harmonicDisagreementMs": 2.5
+    },
+    {
+     "seconds": [
+      90.634,
+      91.744
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 6,
+     "same": 6,
+     "strict": false,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      187.5,
+      202.5,
+      207.5
+     ],
+     "spans": [
+      26
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  },
+  "m15_kmcintosh-boismortier_12": {
+   "player": "Kathleen McIntosh",
+   "work": "Suite 2 in G Minor La Gauloise (Joseph Bodin de Boismortier)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kmcintosh-boismortier/",
+   "sha256": "bca9351da30553e44112cf2ab1f301837fdf9c0e99ff96bb95cf3a861bfe6d31",
+   "seconds_scanned": 161.8279375,
+   "accepted": [
+    {
+     "seconds": [
+      159.984,
+      161.654
+     ],
+     "sweeps": 3,
+     "strikes": 11,
+     "matched": 10,
+     "same": 8,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 8,
+     "historyPairs": 7,
+     "turnGaps": 3,
+     "quartilesMs": [
+      178.75,
+      205.0,
+      211.875
+     ],
+     "spans": [
+      10,
+      16,
+      15
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  },
+  "m15_kmcintosh-boismortier_18": {
+   "player": "Kathleen McIntosh",
+   "work": "Suite 4 in A Major La Brunette (Joseph Bodin de Boismortier)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kmcintosh-boismortier/",
+   "sha256": "d014b25e7d6f59f62a0973f829933a9562d23a80ea5ee6015697fad3c6eb7f91",
+   "seconds_scanned": 329.788625,
+   "accepted": [
+    {
+     "seconds": [
+      76.179,
+      77.114
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      236.25,
+      242.5,
+      255.0
+     ],
+     "spans": [
+      22
+     ],
+     "harmonicDisagreementMs": 5.0
+    }
+   ]
+  },
+  "m15_kmcintosh-boismortier_20": {
+   "player": "Kathleen McIntosh",
+   "work": "Five pieces March (Joseph Bodin de Boismortier)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kmcintosh-boismortier/",
+   "sha256": "46fb3a82128e0b8bc842f835b67bf7e6f279abc5b474f4dd7e7f720f540358dd",
+   "seconds_scanned": 96.820125,
+   "accepted": [
+    {
+     "seconds": [
+      77.184,
+      77.844
+     ],
+     "sweeps": 1,
+     "strikes": 8,
+     "matched": 7,
+     "same": 5,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 1,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      42.5,
+      100.0,
+      145.0
+     ],
+     "spans": [
+      24
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "m15_kmcintosh-soler_10": {
+   "player": "Kathleen McIntosh",
+   "work": "No.24 in d minor (A Soler)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kmcintosh-soler/",
+   "sha256": "8b14242eedd0a7ef897076c294aa9a211878b6b42133166099a8ec3b70fe66bd",
+   "seconds_scanned": 539.3865,
+   "accepted": [
+    {
+     "seconds": [
+      147.014,
+      147.814
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 7,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 0,
+     "quartilesMs": [
+      126.875,
+      151.25,
+      160.625
+     ],
+     "spans": [
+      19
+     ],
+     "harmonicDisagreementMs": 11.25
+    },
+    {
+     "seconds": [
+      315.794,
+      316.719
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 7,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 0,
+     "quartilesMs": [
+      153.125,
+      156.25,
+      183.75
+     ],
+     "spans": [
+      19
+     ],
+     "harmonicDisagreementMs": 5.0
+    }
+   ]
+  },
+  "m15_kperl-clavier1_06": {
+   "player": "Katherine Roberts Perl",
+   "work": "Prelude And Fugue No 10 in E minor BWV 879 (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kperl-clavier1/",
+   "sha256": "eb33f98106188980cdea5b896ba7cff9ecbc5ea5107e8a5357e4c84179cceffd",
+   "seconds_scanned": 203.231,
+   "accepted": [
+    {
+     "seconds": [
+      21.674,
+      22.574
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      183.75,
+      217.5,
+      237.5
+     ],
+     "spans": [
+      17
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "m15_kperl-clavier2_11": {
+   "player": "Katherine Roberts Perl",
+   "work": "Prelude And Fugue No 13 In F Sharp Major BWV 882 (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kperl-clavier2/",
+   "sha256": "dde68927043cb315dddc38f99ca8b2cd784bba733150acc6055b006ddb9fc524",
+   "seconds_scanned": 243.355,
+   "accepted": [
+    {
+     "seconds": [
+      46.954,
+      47.504
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      98.125,
+      105.0,
+      132.5
+     ],
+     "spans": [
+      14
+     ],
+     "harmonicDisagreementMs": 3.75
+    }
+   ]
+  },
+  "m15_kperl-clavier3_06": {
+   "player": "Katherine Roberts Perl",
+   "work": "Prelude and Fugue No 11 in F Major BWV 880 (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kperl-clavier3/",
+   "sha256": "25481394aaeff11cb9aa527194d1ce9e3d2cb8da6eeb01fdbb46ffb4ad05fc95",
+   "seconds_scanned": 95.31575,
+   "accepted": [
+    {
+     "seconds": [
+      94.274,
+      94.604
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      41.25,
+      45.0,
+      51.875
+     ],
+     "spans": [
+      20
+     ],
+     "harmonicDisagreementMs": 8.75
+    }
+   ]
+  },
+  "m15_kperl-clavier3_16": {
+   "player": "Katherine Roberts Perl",
+   "work": "Prelude and Fugue No 2 in C minor BWV 871 (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kperl-clavier3/",
+   "sha256": "8d1f5f46522c53682a10d0817608281e30e7c73babd87b53493714d3353f7795",
+   "seconds_scanned": 111.94075,
+   "accepted": [
+    {
+     "seconds": [
+      108.109,
+      108.804
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 6,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 5,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 1,
+     "quartilesMs": [
+      63.125,
+      73.75,
+      93.75
+     ],
+     "spans": [
+      19,
+      14
+     ],
+     "harmonicDisagreementMs": 16.25
+    }
+   ]
+  },
+  "m15_kperl-clavier3_18": {
+   "player": "Katherine Roberts Perl",
+   "work": "Prelude and Fugue No 17 in A flat Major BWV 886 (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kperl-clavier3/",
+   "sha256": "a95187b073ce5562032f5b5994a92f80d81a7d22656a311e3a56531e31c30398",
+   "seconds_scanned": 166.0488125,
+   "accepted": [
+    {
+     "seconds": [
+      21.084,
+      22.104
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 2,
+     "extra": 2,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      205.0,
+      205.0,
+      207.5
+     ],
+     "spans": [
+      15
+     ],
+     "harmonicDisagreementMs": 10.0
+    }
+   ]
+  },
+  "m15_kperl-french_06": {
+   "player": "Katherine Roberts Perl",
+   "work": "Suite No 4 in E flat major BWV 815- Air (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kperl-french/",
+   "sha256": "25aacb826e03ef35d738413e3fb0c7e6daa7c09c3b2af3dfdb46ca7852df3e9a",
+   "seconds_scanned": 100.4555625,
+   "accepted": [
+    {
+     "seconds": [
+      38.824,
+      39.694
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 0,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      147.5,
+      185.0,
+      190.0
+     ],
+     "spans": [
+      13
+     ],
+     "harmonicDisagreementMs": 10.0
+    }
+   ]
+  },
+  "m15_kperl-french_07": {
+   "player": "Katherine Roberts Perl",
+   "work": "Suite No 4 in E flat major BWV 815- Gigue (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kperl-french/",
+   "sha256": "9d4c7df8d779a690d3eec906e14e7e81c8b453e8a625264e7061c3e7fa41cd0f",
+   "seconds_scanned": 163.396375,
+   "accepted": [
+    {
+     "seconds": [
+      85.569,
+      85.884
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      58.75,
+      62.5,
+      71.25
+     ],
+     "spans": [
+      22
+     ],
+     "harmonicDisagreementMs": 5.0
+    }
+   ]
+  },
+  "m15_kperl-french_09": {
+   "player": "Katherine Roberts Perl",
+   "work": "Suite No 2 in C minor BWV 813- Courante (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kperl-french/",
+   "sha256": "a5279d55fc7f8e31da0212febfe2da277311fefc44bd15321705925ef8f8f9b0",
+   "seconds_scanned": 106.8465625,
+   "accepted": [
+    {
+     "seconds": [
+      49.879,
+      50.409
+     ],
+     "sweeps": 2,
+     "strikes": 7,
+     "matched": 7,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 3,
+     "extra": 2,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 1,
+     "quartilesMs": [
+      58.125,
+      68.75,
+      79.375
+     ],
+     "spans": [
+      17,
+      16
+     ],
+     "harmonicDisagreementMs": 11.25
+    },
+    {
+     "seconds": [
+      96.109,
+      97.174
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 7,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 1,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      175.0,
+      185.0,
+      187.5
+     ],
+     "spans": [
+      17
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  },
+  "m15_kperl-french_14": {
+   "player": "Katherine Roberts Perl",
+   "work": "Suite No 3 in B minor BWV 814- Allemande (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kperl-french/",
+   "sha256": "9b6f4742e91540c80160cf3e3b928110303574943ca4b3d8a7876397b179c56c",
+   "seconds_scanned": 281.0110625,
+   "accepted": [
+    {
+     "seconds": [
+      244.989,
+      246.194
+     ],
+     "sweeps": 2,
+     "strikes": 9,
+     "matched": 7,
+     "same": 6,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 1,
+     "kept": 4,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      143.125,
+      176.25,
+      192.5
+     ],
+     "spans": [
+      19,
+      10
+     ],
+     "harmonicDisagreementMs": 5.0
+    }
+   ]
+  },
+  "m15_kperl-french_21": {
+   "player": "Katherine Roberts Perl",
+   "work": "Suite No 5 in G major BWV 816- Courante (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kperl-french/",
+   "sha256": "63b4c060bd55c3a35a2e88dfa02715a72232892ed335f98e21a9a940a413f6cf",
+   "seconds_scanned": 113.7944375,
+   "accepted": [
+    {
+     "seconds": [
+      112.154,
+      112.764
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      97.5,
+      130.0,
+      163.125
+     ],
+     "spans": [
+      21
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "m15_kshao-jsbach_01": {
+   "player": "Katherine Shao",
+   "work": "Partita No 2 in C Minor BWV 826 - Sinfonia - Andante - Allegro (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kshao-jsbach/",
+   "sha256": "65743c77cf2b5d7b8f96c84d2fdded98d7ac1f1d634f1e5706a786656d42038a",
+   "seconds_scanned": 285.792125,
+   "accepted": [
+    {
+     "seconds": [
+      1.479,
+      2.039
+     ],
+     "sweeps": 2,
+     "strikes": 9,
+     "matched": 8,
+     "same": 6,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 1,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 1,
+     "quartilesMs": [
+      54.375,
+      61.25,
+      62.5
+     ],
+     "spans": [
+      19,
+      17
+     ],
+     "harmonicDisagreementMs": 8.75
+    },
+    {
+     "seconds": [
+      124.199,
+      125.019
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      122.5,
+      165.0,
+      187.5
+     ],
+     "spans": [
+      18
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "m15_kshao-jsbach_02": {
+   "player": "Katherine Shao",
+   "work": "Partita No 2 in C Minor BWV 826 - Allemande (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kshao-jsbach/",
+   "sha256": "3f22d9408768d09b556fc1e68fb6643680b52a3e42ed6dd34f9bd786fd190fe8",
+   "seconds_scanned": 316.9855625,
+   "accepted": [
+    {
+     "seconds": [
+      115.859,
+      116.649
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 8,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 3,
+     "extra": 1,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 1,
+     "quartilesMs": [
+      95.625,
+      103.75,
+      125.0
+     ],
+     "spans": [
+      10,
+      21
+     ],
+     "harmonicDisagreementMs": 8.75
+    }
+   ]
+  },
+  "m15_kshao-jsbach_03": {
+   "player": "Katherine Shao",
+   "work": "Partita No 2 in C Minor BWV 826 - Courante (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kshao-jsbach/",
+   "sha256": "273f2163a71fdcacb4135caec580fd179b63b3e624c38600d07d404cac40365c",
+   "seconds_scanned": 144.62175,
+   "accepted": [
+    {
+     "seconds": [
+      4.294,
+      5.059
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 5,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      196.25,
+      247.5,
+      252.5
+     ],
+     "spans": [
+      22
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  },
+  "m15_kshao-jsbach_09": {
+   "player": "Katherine Shao",
+   "work": "Toccata in E Minor BWV 914 - Adagio (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kshao-jsbach/",
+   "sha256": "f2b6c0a7eeaf8aeb98f6e8812de5516eac0f7f001ec2ab2992eb08b9e7282a2a",
+   "seconds_scanned": 98.3226875,
+   "accepted": [
+    {
+     "seconds": [
+      82.379,
+      83.074
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 2,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      65.0,
+      77.5,
+      140.0
+     ],
+     "spans": [
+      15
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  },
+  "m15_kshao-jsbach_14": {
+   "player": "Katherine Shao",
+   "work": "Prelude Fugue and Allegro BWV 998 - Fugue (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/kshao-jsbach/",
+   "sha256": "49d38d2711fc350bdf08b61dbfc6cf1f81b51bf7703c357087014ececbe9c7a9",
+   "seconds_scanned": 291.0965,
+   "accepted": [
+    {
+     "seconds": [
+      252.549,
+      253.369
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 1,
+     "extra": 1,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      143.75,
+      145.0,
+      160.0
+     ],
+     "spans": [
+      17
+     ],
+     "harmonicDisagreementMs": 0.0
+    }
+   ]
+  },
+  "m15_mcarlin-rameau_01": {
+   "player": "Maryse Carlin",
+   "work": "Premier Concert - Coulicam (Jean-Philippe Rameau)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/mcarlin-rameau/",
+   "sha256": "c0a377bc949092b06f0807d65e399aea22816299a9fd20a772350fbb2263d1e8",
+   "seconds_scanned": 189.7106875,
+   "accepted": [
+    {
+     "seconds": [
+      61.569,
+      62.164
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 7,
+     "same": 7,
+     "strict": true,
+     "ambiguous": 0,
+     "extra": 1,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      85.0,
+      110.0,
+      117.5
+     ],
+     "spans": [
+      24
+     ],
+     "harmonicDisagreementMs": 12.5
+    }
+   ]
+  },
+  "m15_mcarlin-rameau_03": {
+   "player": "Maryse Carlin",
+   "work": "Premier Concert - La Venizet (Jean-Philippe Rameau)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/mcarlin-rameau/",
+   "sha256": "34080be5e45b189ee8ae551e37f216c2119921fb2e9ad1fabb1743410b26bdfd",
+   "seconds_scanned": 188.965625,
+   "accepted": [
+    {
+     "seconds": [
+      88.439,
+      88.849
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 5,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      66.25,
+      82.5,
+      104.375
+     ],
+     "spans": [
+      16
+     ],
+     "harmonicDisagreementMs": 2.5
+    },
+    {
+     "seconds": [
+      151.859,
+      152.569
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 7,
+     "same": 5,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 1,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 2,
+     "quartilesMs": [
+      70.0,
+      97.5,
+      145.0
+     ],
+     "spans": [
+      12,
+      12
+     ],
+     "harmonicDisagreementMs": 15.0
+    }
+   ]
+  },
+  "m15_mcarlin-rameau_04": {
+   "player": "Maryse Carlin",
+   "work": "Deuxieme Concert - La Laborde (Jean-Philippe Rameau)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/mcarlin-rameau/",
+   "sha256": "76bc92647c821485859042eb5301728888372a3244f2d489f0ac63dfe10613ae",
+   "seconds_scanned": 299.5055,
+   "accepted": [
+    {
+     "seconds": [
+      288.124,
+      288.764
+     ],
+     "sweeps": 2,
+     "strikes": 7,
+     "matched": 6,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 5,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      63.75,
+      68.75,
+      73.125
+     ],
+     "spans": [
+      16,
+      13
+     ],
+     "harmonicDisagreementMs": 3.75
+    }
+   ]
+  },
+  "m15_mcarlin-rameau_06": {
+   "player": "Maryse Carlin",
+   "work": "Deuxieme Concert - L'Agacante (Jean-Philippe Rameau)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/mcarlin-rameau/",
+   "sha256": "f65b432e0b1c28de1129dae5d92e078c70bd0ba7dc010291d5123441747af88d",
+   "seconds_scanned": 132.0563125,
+   "accepted": [
+    {
+     "seconds": [
+      114.289,
+      114.784
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      47.5,
+      50.0,
+      100.0
+     ],
+     "spans": [
+      29
+     ],
+     "harmonicDisagreementMs": 10.0
+    }
+   ]
+  },
+  "m15_mcarlin-rameau_10": {
+   "player": "Maryse Carlin",
+   "work": "Fourth Suite - Sarabande La D'Aubonne (Antoine Forqueray)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/mcarlin-rameau/",
+   "sha256": "9d120c89481729007631867dc3e80f87d1489965515194d5b1888379232bd69d",
+   "seconds_scanned": 191.3875625,
+   "accepted": [
+    {
+     "seconds": [
+      15.989,
+      16.439
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 4,
+     "extra": 2,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      71.25,
+      77.5,
+      97.5
+     ],
+     "spans": [
+      20
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "m15_mcarlin-rameau_11": {
+   "player": "Maryse Carlin",
+   "work": "Fourth Suite - La Bournonville (Antoine Forqueray)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/mcarlin-rameau/",
+   "sha256": "2d3c0841999a488f88c88e6f84cf10f630d3135a306013688b549d9f2674fcf1",
+   "seconds_scanned": 151.368375,
+   "accepted": [
+    {
+     "seconds": [
+      102.649,
+      103.034
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      50.0,
+      52.5,
+      93.75
+     ],
+     "spans": [
+      17
+     ],
+     "harmonicDisagreementMs": 10.0
+    }
+   ]
+  },
+  "m15_mcarlin-rameau_15": {
+   "player": "Maryse Carlin",
+   "work": "Fifth Suite - La Guignon (Antoine Forqueray)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/mcarlin-rameau/",
+   "sha256": "691729862ea99ae0a793f8e7a7e5bafc37eda76496350d4ecbd9c7b88091d367",
+   "seconds_scanned": 275.4365625,
+   "accepted": [
+    {
+     "seconds": [
+      33.749,
+      34.364
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      82.5,
+      140.0,
+      150.0
+     ],
+     "spans": [
+      14
+     ],
+     "harmonicDisagreementMs": 5.0
+    },
+    {
+     "seconds": [
+      176.464,
+      176.814
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      71.25,
+      72.5,
+      72.5
+     ],
+     "spans": [
+      19
+     ],
+     "harmonicDisagreementMs": 12.5
+    }
+   ]
+  },
+  "m15_mcarlin-rameau_17": {
+   "player": "Maryse Carlin",
+   "work": "Fifth Suite -  La Boisson (Antoine Forqueray)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/mcarlin-rameau/",
+   "sha256": "8a6056d8f0a4eb43877fcadb1f40eed422b2a0b0ef4e2ad417111e6f5822f52e",
+   "seconds_scanned": 263.01825,
+   "accepted": [
+    {
+     "seconds": [
+      248.549,
+      249.014
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 4,
+     "strict": true,
+     "ambiguous": 4,
+     "extra": 2,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      77.5,
+      85.0,
+      96.25
+     ],
+     "spans": [
+      13
+     ],
+     "harmonicDisagreementMs": 12.5
+    }
+   ]
+  },
+  "m15_mcarlin-rameau_19": {
+   "player": "Maryse Carlin",
+   "work": "Fifth Suite - Jupiter (Antoine Forqueray)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/mcarlin-rameau/",
+   "sha256": "da3fc048f50d7942b9f84576044ab020b412dd9cb0a8f7e180464d0ab0946fec",
+   "seconds_scanned": 213.6335625,
+   "accepted": [
+    {
+     "seconds": [
+      147.614,
+      148.489
+     ],
+     "sweeps": 1,
+     "strikes": 9,
+     "matched": 8,
+     "same": 6,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 3,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      90.0,
+      107.5,
+      141.25
+     ],
+     "spans": [
+      26
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "m15_pboehnke-bachteachers_02": {
+   "player": "Paul Boehnke",
+   "work": "Allemanda from Suite in E Minor (Dietrich Buxtehude)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/pboehnke-bachteachers/",
+   "sha256": "9e5315b47bc59f3292c5b408b1ecd550e5e4ded7832d3d6b77f444c3ae1fa02d",
+   "seconds_scanned": 169.935125,
+   "accepted": [
+    {
+     "seconds": [
+      140.189,
+      141.189
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 7,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 0,
+     "quartilesMs": [
+      95.0,
+      186.25,
+      243.75
+     ],
+     "spans": [
+      24
+     ],
+     "harmonicDisagreementMs": 11.25
+    }
+   ]
+  },
+  "m15_pboehnke-bachteachers_15": {
+   "player": "Paul Boehnke",
+   "work": "Presto from Toccata In D Major (Johann Sebastian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/pboehnke-bachteachers/",
+   "sha256": "2ead177c79a27851ea8f7c84b725dea0c8f0e9575c79246cde178d386584b106",
+   "seconds_scanned": 155.219125,
+   "accepted": [
+    {
+     "seconds": [
+      23.954,
+      24.749
+     ],
+     "sweeps": 2,
+     "strikes": 7,
+     "matched": 6,
+     "same": 5,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 1,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      133.75,
+      155.0,
+      175.0
+     ],
+     "spans": [
+      12,
+      14
+     ],
+     "harmonicDisagreementMs": 5.0
+    }
+   ]
+  },
+  "m15_proosdij-baricades_05": {
+   "player": "Hanneke van Proosdij",
+   "work": "Chaconne (Louis Marchand)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/proosdij-baricades/",
+   "sha256": "2c7b45fd0489d35665ba90abbe8c620786bf3a6ddfe53b30398ef48688fe2f4e",
+   "seconds_scanned": 179.4983125,
+   "accepted": [
+    {
+     "seconds": [
+      17.089,
+      17.524
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 1,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      82.5,
+      87.5,
+      90.0
+     ],
+     "spans": [
+      15
+     ],
+     "harmonicDisagreementMs": 17.5
+    }
+   ]
+  },
+  "m15_proosdij-baricades_11": {
+   "player": "Hanneke van Proosdij",
+   "work": "Seconde Courante (Francois Couperin)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/proosdij-baricades/",
+   "sha256": "9dc34861425be3fd09d3b6ff5c1b630710f16db36a290f260441c2b201ffcf59",
+   "seconds_scanned": 103.211,
+   "accepted": [
+    {
+     "seconds": [
+      11.404,
+      11.739
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      48.75,
+      62.5,
+      73.75
+     ],
+     "spans": [
+      24
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "m15_proosdij-chambon_03": {
+   "player": "Hanneke van Proosdij",
+   "work": "Suite in d minor - Sarabande (Jacques Champion de Chambonnieres)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/proosdij-chambon/",
+   "sha256": "4c85e684d801fb5b5e3a4eb459a1550253e96a1b40decc1409d73dba9c1b6246",
+   "seconds_scanned": 65.6854375,
+   "accepted": [
+    {
+     "seconds": [
+      50.679,
+      51.669
+     ],
+     "sweeps": 2,
+     "strikes": 9,
+     "matched": 9,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 8,
+     "historyPairs": 7,
+     "turnGaps": 1,
+     "quartilesMs": [
+      84.375,
+      96.25,
+      156.875
+     ],
+     "spans": [
+      15,
+      21
+     ],
+     "harmonicDisagreementMs": 10.0
+    }
+   ]
+  },
+  "m15_proosdij-chambon_16": {
+   "player": "Hanneke van Proosdij",
+   "work": "Suite in C major - Allemande le Moutier (Jacques Champion de Chambonnieres)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/proosdij-chambon/",
+   "sha256": "db04872bacf238ef6e7535dc388c6a5cca8b698d40f6269058c56c9a51ad1781",
+   "seconds_scanned": 105.334,
+   "accepted": [
+    {
+     "seconds": [
+      10.069,
+      10.799
+     ],
+     "sweeps": 1,
+     "strikes": 8,
+     "matched": 8,
+     "same": 8,
+     "strict": true,
+     "ambiguous": 0,
+     "extra": 1,
+     "kept": 6,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      73.125,
+      80.0,
+      98.125
+     ],
+     "spans": [
+      19
+     ],
+     "harmonicDisagreementMs": 5.0
+    },
+    {
+     "seconds": [
+      76.179,
+      76.749
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 1,
+     "kept": 4,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      61.25,
+      76.25,
+      116.25
+     ],
+     "spans": [
+      14
+     ],
+     "harmonicDisagreementMs": 3.75
+    }
+   ]
+  },
+  "m15_proosdij-chambon_27": {
+   "player": "Hanneke van Proosdij",
+   "work": "Suite in F major - Courante (Jacques Champion de Chambonnieres)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/proosdij-chambon/",
+   "sha256": "ffc94dc54911120016b6a35a23f0caa9aecd9ed273682fd87b628dc8c25229ab",
+   "seconds_scanned": 41.0953125,
+   "accepted": [
+    {
+     "seconds": [
+      0.104,
+      0.754
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 7,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 2,
+     "extra": 1,
+     "kept": 5,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      52.5,
+      75.0,
+      77.5
+     ],
+     "spans": [
+      20
+     ],
+     "harmonicDisagreementMs": 5.0
+    }
+   ]
+  },
+  "m15_sdevine-portrait_03": {
+   "player": "Steven Devine",
+   "work": "Lesson 1 in G Major- Minuet and Variations (James Nares)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/sdevine-portrait/",
+   "sha256": "e11e01a6d43b7ffd561b713b945f99a26b6a1dc2d8316a3779650f523d3b12a0",
+   "seconds_scanned": 268.656875,
+   "accepted": [
+    {
+     "seconds": [
+      161.129,
+      162.209
+     ],
+     "sweeps": 1,
+     "strikes": 8,
+     "matched": 7,
+     "same": 7,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 0,
+     "quartilesMs": [
+      130.0,
+      138.75,
+      145.625
+     ],
+     "spans": [
+      20
+     ],
+     "harmonicDisagreementMs": 8.75
+    },
+    {
+     "seconds": [
+      162.634,
+      163.504
+     ],
+     "sweeps": 2,
+     "strikes": 9,
+     "matched": 8,
+     "same": 7,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 6,
+     "historyPairs": 4,
+     "turnGaps": 2,
+     "quartilesMs": [
+      100.625,
+      125.0,
+      132.5
+     ],
+     "spans": [
+      14,
+      12
+     ],
+     "harmonicDisagreementMs": 2.5
+    },
+    {
+     "seconds": [
+      174.864,
+      175.699
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 7,
+     "same": 7,
+     "strict": true,
+     "ambiguous": 0,
+     "extra": 1,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      122.5,
+      125.0,
+      142.5
+     ],
+     "spans": [
+      19
+     ],
+     "harmonicDisagreementMs": 7.5
+    },
+    {
+     "seconds": [
+      183.274,
+      183.989
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 0,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      130.0,
+      137.5,
+      137.5
+     ],
+     "spans": [
+      15
+     ],
+     "harmonicDisagreementMs": 2.5
+    },
+    {
+     "seconds": [
+      195.609,
+      196.204
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      132.5,
+      132.5,
+      135.0
+     ],
+     "spans": [
+      21
+     ],
+     "harmonicDisagreementMs": 7.5
+    },
+    {
+     "seconds": [
+      196.694,
+      197.539
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 7,
+     "same": 7,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      125.0,
+      127.5,
+      160.0
+     ],
+     "spans": [
+      12,
+      12
+     ],
+     "harmonicDisagreementMs": 5.0
+    },
+    {
+     "seconds": [
+      210.629,
+      211.194
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 2,
+     "extra": 1,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      91.25,
+      98.75,
+      104.375
+     ],
+     "spans": [
+      14
+     ],
+     "harmonicDisagreementMs": 6.25
+    }
+   ]
+  },
+  "m15_sdevine-portrait_04": {
+   "player": "Steven Devine",
+   "work": "Sonata Op 5 No 6 in C Minor- Grave (Johann Christian Bach)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/sdevine-portrait/",
+   "sha256": "6809f3be148f56420a548916fa27e0cd57b58259377edda3bdbb8ac5ec5adf78",
+   "seconds_scanned": 187.837125,
+   "accepted": [
+    {
+     "seconds": [
+      4.554,
+      4.959
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      78.75,
+      80.0,
+      82.5
+     ],
+     "spans": [
+      26
+     ],
+     "harmonicDisagreementMs": 10.0
+    }
+   ]
+  },
+  "m15_sdevine-portrait_09": {
+   "player": "Steven Devine",
+   "work": "Sonata No 1 in F Major- Andante (Thomas Arne)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/sdevine-portrait/",
+   "sha256": "b400f3029a56af67f7d28f675c90bf25429d100a603aa679171947e7a7a37fef",
+   "seconds_scanned": 227.114125,
+   "accepted": [
+    {
+     "seconds": [
+      158.604,
+      159.344
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      127.5,
+      155.0,
+      177.5
+     ],
+     "spans": [
+      25
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  },
+  "m15_sdevine-portrait_12": {
+   "player": "Steven Devine",
+   "work": "Sonata No 4 in C Minor- Allemande (Joseph Kelway)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/sdevine-portrait/",
+   "sha256": "b13972bbdd4c37ed42d95e0b1f5710f6a46a9bc95f6b8c36eb1cf21255ad6591",
+   "seconds_scanned": 371.460625,
+   "accepted": [
+    {
+     "seconds": [
+      366.954,
+      367.954
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 7,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 1,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 2,
+     "quartilesMs": [
+      51.875,
+      122.5,
+      200.625
+     ],
+     "spans": [
+      19,
+      19
+     ],
+     "harmonicDisagreementMs": 6.25
+    }
+   ]
+  },
+  "m15_sdevine-portrait_23": {
+   "player": "Steven Devine",
+   "work": "Suite No 5 in E Major- Air and Variations (George Frideric Handel)",
+   "license": "CC BY-NC-SA 1.0",
+   "url": "https://magnatune.com/artists/albums/sdevine-portrait/",
+   "sha256": "db95e5141adb232041f9919f3c2a192be0a8764c072d96e1dc88856fcd2bf38d",
+   "seconds_scanned": 254.7561875,
+   "accepted": [
+    {
+     "seconds": [
+      149.779,
+      150.489
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 6,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      128.75,
+      132.5,
+      140.0
+     ],
+     "spans": [
+      23
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  }
+ }
+}

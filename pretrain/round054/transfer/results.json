@@ -1,0 +1,1560 @@
+{
+ "investigate": false,
+ "pins": {
+  "local/rhythm/micro-05/performance/cells.jsonl": "f1c8b110225027a091f315f7f8b1d6b69f0de8f2bb3b4a79abab0c502368da03",
+  "local/round022/gesture/rows.jsonl": "7c29769b84f1e339f532b9e5693b01ac4b99af494093e9f5e1a2fdb274847f70",
+  "local/work/acord.zip": "4cb6efca4bb28b596aa97934e41084909b1fd7bb43e2caa0c11f1e9e04dbfe8c",
+  "local/work/aligned.json": "ba605458b160fabceb1692aaa047043f9b1a34dab3abdd76b483834e6a6a3c7f",
+  "player/align.py": "cd5e7578e85f2f32db9ce0349c51e2f8225802116704a3ee65fee9932bd7ba20",
+  "pretrain/round025/opening/learn.py": "bcda1e920bd92680810324d38d11aa326eb5335212e4077e6c8e6672c7b5ed50",
+  "pretrain/round025/opening/touch25.json": "8dcf0aa062691186d9368a2be1942e0f5b4ca3d405d4b43870bf778f58f03b0e",
+  "pretrain/round025/opening/touch25.py": "376613e5bd7f96eb12147468379c44e2b4d593dbdc232233417a47cd230202e7",
+  "pretrain/round048/roll/inventory.py": "fcbd1a9ce8956cb1750a73c76295a1b0ac6e0e58841f7150e905ca25e729077e",
+  "pretrain/round054/transfer/PLAN.md": "8e15390f41c23a403d41910596c586b7900751d05f90f66dd092af5a17a3ebb4",
+  "pretrain/round054/transfer/check.py": "0e1c3de599a930cab705b5fd6513fffb4ff8c086affeb73aee73b9f5cd02e23b"
+ },
+ "works": {
+  "4": {
+   "all": {
+    "donors": {
+     "alt": {
+      "better": 3,
+      "by_rotation": [
+       0.4963757,
+       0.5040301,
+       0.4683648,
+       0.4911123
+      ],
+      "mean_brier": 0.1622225,
+      "mean_loss": 0.4899707
+     },
+     "foreign": {
+      "better": 2,
+      "by_rotation": [
+       0.4897863,
+       0.5350572,
+       0.5115826,
+       0.4959649,
+       0.5177686,
+       0.5217651
+      ],
+      "mean_brier": 0.1702055,
+      "mean_loss": 0.5119874
+     }
+    },
+    "earliest_ties": 7,
+    "gains": {
+     "exclude_recent": {
+      "brier": 0.0133716,
+      "loss": 0.0331217,
+      "musicians": 3,
+      "omit_one_min": -0.0037462,
+      "per_musician": [
+       -0.0032954,
+       0.0500401,
+       -0.0624868,
+       0.0266387,
+       0.2543288,
+       -0.0037585,
+       -0.0296151
+      ]
+     },
+     "foreign": {
+      "brier": -0.0033149,
+      "loss": -0.0078582,
+      "musicians": 2,
+      "omit_one_min": -0.0176773,
+      "per_musician": [
+       -0.0354597,
+       0.0510561,
+       -0.0495568,
+       -0.0064126,
+       0.0,
+       -0.0281521,
+       0.0135174
+      ]
+     },
+     "hidden": {
+      "brier": -0.0031393,
+      "loss": -0.0064824,
+      "musicians": 2,
+      "omit_one_min": -0.0128181,
+      "per_musician": [
+       -0.0142654,
+       0.0177567,
+       -0.0442098,
+       -0.0064126,
+       0.0,
+       -0.0297778,
+       0.0315319
+      ]
+     },
+     "recent": {
+      "brier": -0.0028543,
+      "loss": -0.0043302,
+      "musicians": 2,
+      "omit_one_min": -0.016163,
+      "per_musician": [
+       -0.0020908,
+       0.0582875,
+       -0.0610449,
+       -0.0525328,
+       0.0666662,
+       -0.0048869,
+       -0.0347101
+      ]
+     },
+     "swap": {
+      "brier": 1.88e-05,
+      "loss": -0.0012688,
+      "musicians": 4,
+      "omit_one_min": -0.0046399,
+      "per_musician": [
+       0.0030682,
+       -0.0032514,
+       0.0013062,
+       0.0067488,
+       0.0,
+       -0.0357114,
+       0.0189577
+      ]
+     }
+    },
+    "investigate": false,
+    "metrics": {
+     "archive": {
+      "brier": 0.144597,
+      "ece": 0.012873,
+      "loss": 0.4526135,
+      "mean": 0.2482157
+     },
+     "archive_hidden": {
+      "brier": 0.159595,
+      "ece": 0.041663,
+      "loss": 0.4832099,
+      "mean": 0.2080581
+     },
+     "archive_recent": {
+      "brier": 0.1578196,
+      "ece": 0.07236,
+      "loss": 0.4807907,
+      "mean": 0.2444118
+     },
+     "archive_without_early": {
+      "brier": 0.1640011,
+      "ece": 0.038106,
+      "loss": 0.5002608,
+      "mean": 0.2731719
+     },
+     "clock": {
+      "brier": 0.1672195,
+      "ece": 0.0383012,
+      "loss": 0.5059769,
+      "mean": 0.2331307
+     },
+     "contiguous_with_early": {
+      "brier": 0.1520934,
+      "ece": 0.0230245,
+      "loss": 0.4670665,
+      "mean": 0.2327183
+     },
+     "drop16": {
+      "brier": 0.1647552,
+      "ece": 0.0410999,
+      "loss": 0.4964119,
+      "mean": 0.2475181
+     },
+     "drop8": {
+      "brier": 0.1676855,
+      "ece": 0.0376015,
+      "loss": 0.5058175,
+      "mean": 0.2446851
+     },
+     "exclude_long": {
+      "brier": 0.1858817,
+      "ece": 0.07067,
+      "loss": 0.5499775,
+      "mean": 0.2540355
+     },
+     "exclude_recent": {
+      "brier": 0.1992533,
+      "ece": 0.0947734,
+      "loss": 0.5830992,
+      "mean": 0.2708207
+     },
+     "foreign": {
+      "brier": 0.1618633,
+      "ece": 0.031986,
+      "loss": 0.4897863,
+      "mean": 0.2429613
+     },
+     "hidden": {
+      "brier": 0.162039,
+      "ece": 0.0239298,
+      "loss": 0.4911622,
+      "mean": 0.2186876
+     },
+     "long": {
+      "brier": 0.1651782,
+      "ece": 0.0385022,
+      "loss": 0.4976446,
+      "mean": 0.2478502
+     },
+     "recent": {
+      "brier": 0.1623239,
+      "ece": 0.0314788,
+      "loss": 0.4933143,
+      "mean": 0.2635602
+     },
+     "swap": {
+      "brier": 0.165197,
+      "ece": 0.0500221,
+      "loss": 0.4963757,
+      "mean": 0.2450406
+     }
+    },
+    "n": 318,
+    "new_history_diagnostics": {
+     "any_across_gap": 187,
+     "any_prior_early": 118
+    },
+    "players": 7,
+    "rate": 0.2367517,
+    "sites": 68,
+    "switch": {
+     "foreign": 0.0601147,
+     "hidden": 0.0390053,
+     "recent": 0.0666221,
+     "swap": 0.0463718
+    },
+    "takes": 34,
+    "up": 92,
+    "up_players": 6
+   },
+   "duration": {
+    "earliest_ties": 1,
+    "metrics": {
+     "foreign": {
+      "brier": 0.1499196,
+      "ece": 0.0736936,
+      "loss": 0.4657622,
+      "mean": 0.2243738
+     },
+     "hidden": {
+      "brier": 0.1466964,
+      "ece": 0.062436,
+      "loss": 0.4614432,
+      "mean": 0.1996244
+     },
+     "long": {
+      "brier": 0.1596772,
+      "ece": 0.0821815,
+      "loss": 0.4856924,
+      "mean": 0.2733289
+     },
+     "recent": {
+      "brier": 0.1514489,
+      "ece": 0.0488055,
+      "loss": 0.4739409,
+      "mean": 0.2540891
+     },
+     "swap": {
+      "brier": 0.1504251,
+      "ece": 0.0619738,
+      "loss": 0.4661889,
+      "mean": 0.2462425
+     }
+    },
+    "n": 85,
+    "players": 6,
+    "rate": 0.2052836,
+    "sites": 30,
+    "takes": 27,
+    "up": 28,
+    "up_players": 4
+   },
+   "eligible": {
+    "donors": {
+     "alt": {
+      "better": 3,
+      "by_rotation": [
+       0.642496,
+       0.7313045,
+       0.5976963,
+       0.6852915
+      ],
+      "mean_brier": 0.2315396,
+      "mean_loss": 0.6641971
+     },
+     "foreign": {
+      "better": 3,
+      "by_rotation": [
+       0.6296465,
+       0.72512,
+       0.7405476,
+       0.6433438,
+       0.68118,
+       0.7371638
+      ],
+      "mean_brier": 0.238837,
+      "mean_loss": 0.6928336
+     }
+    },
+    "earliest_ties": 1,
+    "gains": {
+     "exclude_recent": {
+      "brier": -0.0154728,
+      "loss": -0.0263256,
+      "musicians": 2,
+      "omit_one_min": -0.0816297,
+      "per_musician": [
+       -0.0126303,
+       0.1011203,
+       -0.336546,
+       0.2501953,
+       -0.1439821,
+       -0.0161106
+      ]
+     },
+     "foreign": {
+      "brier": -0.0305745,
+      "loss": -0.0576629,
+      "musicians": 3,
+      "omit_one_min": -0.0985278,
+      "per_musician": [
+       -0.0819803,
+       0.065419,
+       -0.3373127,
+       0.0548967,
+       -0.1936615,
+       0.1466618
+      ]
+     },
+     "hidden": {
+      "brier": -0.0100686,
+      "loss": -0.0040164,
+      "musicians": 4,
+      "omit_one_min": -0.018051,
+      "per_musician": [
+       -0.0231285,
+       0.0445417,
+       -0.196063,
+       0.0548967,
+       0.029498,
+       0.0661569
+      ]
+     },
+     "recent": {
+      "brier": -0.0274384,
+      "loss": -0.0583853,
+      "musicians": 2,
+      "omit_one_min": -0.0875851,
+      "per_musician": [
+       -0.0070581,
+       0.0876136,
+       -0.3055402,
+       0.0471232,
+       -0.1354032,
+       -0.0370471
+      ]
+     },
+     "swap": {
+      "brier": -0.0220317,
+      "loss": -0.0448133,
+      "musicians": 3,
+      "omit_one_min": -0.0750958,
+      "per_musician": [
+       -0.0166806,
+       0.011811,
+       -0.2206979,
+       0.1065993,
+       -0.1808222,
+       0.0309105
+      ]
+     }
+    },
+    "investigate": false,
+    "metrics": {
+     "archive": {
+      "brier": 0.2338494,
+      "ece": 0.189376,
+      "loss": 0.652814,
+      "mean": 0.2901501
+     },
+     "archive_hidden": {
+      "brier": 0.2422932,
+      "ece": 0.165749,
+      "loss": 0.6973631,
+      "mean": 0.2119647
+     },
+     "archive_recent": {
+      "brier": 0.2290426,
+      "ece": 0.1089681,
+      "loss": 0.6511445,
+      "mean": 0.2513674
+     },
+     "archive_without_early": {
+      "brier": 0.2473592,
+      "ece": 0.2425238,
+      "loss": 0.6849545,
+      "mean": 0.3243455
+     },
+     "clock": {
+      "brier": 0.2294465,
+      "ece": 0.1333369,
+      "loss": 0.6537382,
+      "mean": 0.2216631
+     },
+     "contiguous_with_early": {
+      "brier": 0.2377673,
+      "ece": 0.1917855,
+      "loss": 0.662497,
+      "mean": 0.2891227
+     },
+     "drop16": {
+      "brier": 0.2436752,
+      "ece": 0.2396331,
+      "loss": 0.6761404,
+      "mean": 0.3153965
+     },
+     "drop8": {
+      "brier": 0.2682416,
+      "ece": 0.2551262,
+      "loss": 0.752014,
+      "mean": 0.3000977
+     },
+     "exclude_long": {
+      "brier": 0.2575133,
+      "ece": 0.2189501,
+      "loss": 0.718327,
+      "mean": 0.3009081
+     },
+     "exclude_recent": {
+      "brier": 0.2420405,
+      "ece": 0.1302247,
+      "loss": 0.6920015,
+      "mean": 0.2387965
+     },
+     "foreign": {
+      "brier": 0.2168164,
+      "ece": 0.1171109,
+      "loss": 0.6296465,
+      "mean": 0.2378891
+     },
+     "hidden": {
+      "brier": 0.2373224,
+      "ece": 0.1668926,
+      "loss": 0.6832929,
+      "mean": 0.2204942
+     },
+     "long": {
+      "brier": 0.2473909,
+      "ece": 0.2453298,
+      "loss": 0.6873093,
+      "mean": 0.3135563
+     },
+     "recent": {
+      "brier": 0.2199525,
+      "ece": 0.0903529,
+      "loss": 0.628924,
+      "mean": 0.2646471
+     },
+     "swap": {
+      "brier": 0.2253593,
+      "ece": 0.1755005,
+      "loss": 0.642496,
+      "mean": 0.2496293
+     }
+    },
+    "n": 48,
+    "new_history_diagnostics": {
+     "any_across_gap": 8,
+     "any_prior_early": 31
+    },
+    "players": 6,
+    "rate": 0.355,
+    "sites": 26,
+    "switch": {
+     "foreign": 0.1308429,
+     "hidden": 0.1271516,
+     "recent": 0.1198093,
+     "swap": 0.127033
+    },
+    "takes": 19,
+    "up": 28,
+    "up_players": 4
+   },
+   "mechanical": {
+    "earliest_ties": 1,
+    "metrics": {
+     "foreign": {
+      "brier": 0.2168164,
+      "ece": 0.1171109,
+      "loss": 0.6296465,
+      "mean": 0.2378891
+     },
+     "hidden": {
+      "brier": 0.2373224,
+      "ece": 0.1668926,
+      "loss": 0.6832929,
+      "mean": 0.2204942
+     },
+     "long": {
+      "brier": 0.2473909,
+      "ece": 0.2453298,
+      "loss": 0.6873093,
+      "mean": 0.3135563
+     },
+     "recent": {
+      "brier": 0.2199525,
+      "ece": 0.0903529,
+      "loss": 0.628924,
+      "mean": 0.2646471
+     },
+     "swap": {
+      "brier": 0.2253593,
+      "ece": 0.1755005,
+      "loss": 0.642496,
+      "mean": 0.2496293
+     }
+    },
+    "n": 48,
+    "players": 6,
+    "rate": 0.355,
+    "sites": 26,
+    "takes": 19,
+    "up": 28,
+    "up_players": 4
+   },
+   "old": {
+    "earliest_ties": 1,
+    "metrics": {
+     "foreign": {
+      "brier": 0.1483143,
+      "ece": 0.0705931,
+      "loss": 0.4610975,
+      "mean": 0.2212796
+     },
+     "hidden": {
+      "brier": 0.1448925,
+      "ece": 0.0559327,
+      "loss": 0.4561331,
+      "mean": 0.1960098
+     },
+     "long": {
+      "brier": 0.1583259,
+      "ece": 0.0840396,
+      "loss": 0.482921,
+      "mean": 0.2718657
+     },
+     "recent": {
+      "brier": 0.1494513,
+      "ece": 0.0464359,
+      "loss": 0.4686874,
+      "mean": 0.2506206
+     },
+     "swap": {
+      "brier": 0.14856,
+      "ece": 0.0600593,
+      "loss": 0.4603374,
+      "mean": 0.2420282
+     }
+    },
+    "n": 89,
+    "players": 6,
+    "rate": 0.2041847,
+    "sites": 32,
+    "takes": 27,
+    "up": 28,
+    "up_players": 4
+   },
+   "parent": {
+    "donors": {
+     "alt": {
+      "better": 1,
+      "by_rotation": [
+       0.7920433,
+       0.8429321,
+       0.6777896,
+       0.8115759
+      ],
+      "mean_brier": 0.2787564,
+      "mean_loss": 0.7810852
+     },
+     "foreign": {
+      "better": 1,
+      "by_rotation": [
+       0.6543671,
+       0.9456128,
+       0.949358,
+       0.8641143,
+       0.812717,
+       0.906414
+      ],
+      "mean_brier": 0.3000046,
+      "mean_loss": 0.8554305
+     }
+    },
+    "earliest_ties": 1,
+    "gains": {
+     "exclude_recent": {
+      "brier": -0.0071412,
+      "loss": -0.0196978,
+      "musicians": 3,
+      "omit_one_min": -0.0724609,
+      "per_musician": [
+       -0.0126303,
+       0.1011203,
+       -0.336546,
+       0.2441175,
+       0.0961206,
+       -0.2103691
+      ]
+     },
+     "foreign": {
+      "brier": -0.057266,
+      "loss": -0.129038,
+      "musicians": 2,
+      "omit_one_min": -0.1679294,
+      "per_musician": [
+       -0.0819803,
+       0.065419,
+       -0.3373127,
+       0.0321982,
+       -0.4385018,
+       -0.0140503
+      ]
+     },
+     "hidden": {
+      "brier": 0.0106984,
+      "loss": 0.0467585,
+      "musicians": 3,
+      "omit_one_min": -0.0347169,
+      "per_musician": [
+       -0.0231285,
+       0.0445417,
+       -0.196063,
+       0.0321982,
+       0.4541359,
+       -0.0311331
+      ]
+     },
+     "recent": {
+      "brier": -0.014328,
+      "loss": -0.0352475,
+      "musicians": 3,
+      "omit_one_min": -0.0679549,
+      "per_musician": [
+       -0.0070581,
+       0.0876136,
+       -0.3055402,
+       0.0934519,
+       0.1282899,
+       -0.2082418
+      ]
+     },
+     "swap": {
+      "brier": -0.0010561,
+      "loss": 0.0086382,
+      "musicians": 3,
+      "omit_one_min": -0.0804613,
+      "per_musician": [
+       -0.0166806,
+       0.011811,
+       -0.2206979,
+       0.0968265,
+       0.4541359,
+       -0.2735656
+      ]
+     }
+    },
+    "investigate": false,
+    "metrics": {
+     "archive": {
+      "brier": 0.2769314,
+      "ece": 0.2270886,
+      "loss": 0.7580784,
+      "mean": 0.2781267
+     },
+     "archive_hidden": {
+      "brier": 0.3043509,
+      "ece": 0.2559178,
+      "loss": 0.8478713,
+      "mean": 0.2126134
+     },
+     "archive_recent": {
+      "brier": 0.2837743,
+      "ece": 0.214159,
+      "loss": 0.7745226,
+      "mean": 0.2511429
+     },
+     "archive_without_early": {
+      "brier": 0.2916127,
+      "ece": 0.283488,
+      "loss": 0.7920451,
+      "mean": 0.3095333
+     },
+     "clock": {
+      "brier": 0.2870652,
+      "ece": 0.2367371,
+      "loss": 0.7885697,
+      "mean": 0.2174296
+     },
+     "contiguous_with_early": {
+      "brier": 0.2776393,
+      "ece": 0.227104,
+      "loss": 0.7584583,
+      "mean": 0.2794657
+     },
+     "drop16": {
+      "brier": 0.2827248,
+      "ece": 0.2784846,
+      "loss": 0.7702833,
+      "mean": 0.3019699
+     },
+     "drop8": {
+      "brier": 0.3281185,
+      "ece": 0.3050574,
+      "loss": 0.9184706,
+      "mean": 0.273407
+     },
+     "exclude_long": {
+      "brier": 0.3029841,
+      "ece": 0.2843924,
+      "loss": 0.8329474,
+      "mean": 0.2878127
+     },
+     "exclude_recent": {
+      "brier": 0.2958429,
+      "ece": 0.2379822,
+      "loss": 0.8132496,
+      "mean": 0.2377632
+     },
+     "foreign": {
+      "brier": 0.2301386,
+      "ece": 0.1935245,
+      "loss": 0.6543671,
+      "mean": 0.2606422
+     },
+     "hidden": {
+      "brier": 0.2981029,
+      "ece": 0.2504149,
+      "loss": 0.8301636,
+      "mean": 0.2217073
+     },
+     "long": {
+      "brier": 0.2874046,
+      "ece": 0.2838444,
+      "loss": 0.7834051,
+      "mean": 0.2991978
+     },
+     "recent": {
+      "brier": 0.2730766,
+      "ece": 0.1888263,
+      "loss": 0.7481576,
+      "mean": 0.2653404
+     },
+     "swap": {
+      "brier": 0.2863485,
+      "ece": 0.2644579,
+      "loss": 0.7920433,
+      "mean": 0.2535208
+     }
+    },
+    "n": 40,
+    "new_history_diagnostics": {
+     "any_across_gap": 7,
+     "any_prior_early": 27
+    },
+    "players": 6,
+    "rate": 0.4541667,
+    "sites": 25,
+    "switch": {
+     "foreign": 0.1295166,
+     "hidden": 0.1129888,
+     "recent": 0.108637,
+     "swap": 0.1126364
+    },
+    "takes": 16,
+    "up": 23,
+    "up_players": 4
+   }
+  },
+  "5": {
+   "all": {
+    "donors": {
+     "alt": {
+      "better": 0,
+      "by_rotation": [
+       0.4814653,
+       0.4875006,
+       0.4805341,
+       0.4819779
+      ],
+      "mean_brier": 0.1584494,
+      "mean_loss": 0.4828695
+     },
+     "foreign": {
+      "better": 0,
+      "by_rotation": [
+       0.5133396,
+       0.5590403,
+       0.5258625,
+       0.4840468,
+       0.5222887,
+       0.545261
+      ],
+      "mean_brier": 0.1759628,
+      "mean_loss": 0.5249732
+     }
+    },
+    "earliest_ties": 5,
+    "gains": {
+     "exclude_recent": {
+      "brier": 0.038975,
+      "loss": 0.0977343,
+      "musicians": 7,
+      "omit_one_min": 0.0607358,
+      "per_musician": [
+       0.0780887,
+       0.0343096,
+       0.0022354,
+       0.0580994,
+       0.3197249,
+       0.0461623,
+       0.1455197
+      ]
+     },
+     "foreign": {
+      "brier": 0.0212346,
+      "loss": 0.0499924,
+      "musicians": 6,
+      "omit_one_min": 0.0372822,
+      "per_musician": [
+       -0.0448199,
+       0.0956107,
+       0.0480391,
+       0.0270882,
+       0.003378,
+       0.0943969,
+       0.126254
+      ]
+     },
+     "hidden": {
+      "brier": 0.0134293,
+      "loss": 0.0327517,
+      "musicians": 7,
+      "omit_one_min": 0.0183719,
+      "per_musician": [
+       0.0313844,
+       0.0178323,
+       0.024308,
+       0.0276183,
+       0.0038,
+       0.0052885,
+       0.1190305
+      ]
+     },
+     "recent": {
+      "brier": 0.01968,
+      "loss": 0.0495114,
+      "musicians": 7,
+      "omit_one_min": 0.0405577,
+      "per_musician": [
+       0.083353,
+       0.0279747,
+       0.0019779,
+       0.0226172,
+       0.0706967,
+       0.0367267,
+       0.1032335
+      ]
+     },
+     "swap": {
+      "brier": 0.0079892,
+      "loss": 0.0181182,
+      "musicians": 5,
+      "omit_one_min": 0.0020026,
+      "per_musician": [
+       0.0131945,
+       0.0031074,
+       -0.0160483,
+       0.0227611,
+       0.0023337,
+       -0.0133329,
+       0.114812
+      ]
+     }
+    },
+    "investigate": true,
+    "metrics": {
+     "archive": {
+      "brier": 0.1340751,
+      "ece": 0.0333238,
+      "loss": 0.4205177,
+      "mean": 0.2456118
+     },
+     "archive_hidden": {
+      "brier": 0.1542494,
+      "ece": 0.0394886,
+      "loss": 0.4736193,
+      "mean": 0.2430029
+     },
+     "archive_recent": {
+      "brier": 0.156994,
+      "ece": 0.0455413,
+      "loss": 0.483245,
+      "mean": 0.2717471
+     },
+     "archive_without_early": {
+      "brier": 0.1436503,
+      "ece": 0.0857409,
+      "loss": 0.4487252,
+      "mean": 0.3100575
+     },
+     "clock": {
+      "brier": 0.1649187,
+      "ece": 0.0422071,
+      "loss": 0.5013991,
+      "mean": 0.2720252
+     },
+     "contiguous_with_early": {
+      "brier": 0.145158,
+      "ece": 0.0308801,
+      "loss": 0.4477224,
+      "mean": 0.254775
+     },
+     "drop16": {
+      "brier": 0.1520395,
+      "ece": 0.0799294,
+      "loss": 0.4671924,
+      "mean": 0.3057632
+     },
+     "drop8": {
+      "brier": 0.152352,
+      "ece": 0.0754795,
+      "loss": 0.4675598,
+      "mean": 0.3018978
+     },
+     "exclude_long": {
+      "brier": 0.1728041,
+      "ece": 0.0863471,
+      "loss": 0.5178082,
+      "mean": 0.3159192
+     },
+     "exclude_recent": {
+      "brier": 0.2117791,
+      "ece": 0.0913275,
+      "loss": 0.6155425,
+      "mean": 0.3211456
+     },
+     "foreign": {
+      "brier": 0.1715896,
+      "ece": 0.0691479,
+      "loss": 0.5133396,
+      "mean": 0.2969849
+     },
+     "hidden": {
+      "brier": 0.1637843,
+      "ece": 0.049877,
+      "loss": 0.4960989,
+      "mean": 0.279695
+     },
+     "long": {
+      "brier": 0.1503551,
+      "ece": 0.0793727,
+      "loss": 0.4633471,
+      "mean": 0.3052649
+     },
+     "recent": {
+      "brier": 0.1700351,
+      "ece": 0.0813245,
+      "loss": 0.5128585,
+      "mean": 0.3111426
+     },
+     "swap": {
+      "brier": 0.1583442,
+      "ece": 0.0703919,
+      "loss": 0.4814653,
+      "mean": 0.2981041
+     }
+    },
+    "n": 377,
+    "new_history_diagnostics": {
+     "any_across_gap": 182,
+     "any_prior_early": 218
+    },
+    "players": 7,
+    "rate": 0.2298181,
+    "sites": 102,
+    "switch": {
+     "foreign": 0.0804504,
+     "hidden": 0.0514701,
+     "recent": 0.076094,
+     "swap": 0.0523447
+    },
+    "takes": 35,
+    "up": 112,
+    "up_players": 5
+   },
+   "duration": {
+    "earliest_ties": 1,
+    "metrics": {
+     "foreign": {
+      "brier": 0.1743629,
+      "ece": 0.09393,
+      "loss": 0.5244825,
+      "mean": 0.3197721
+     },
+     "hidden": {
+      "brier": 0.1588648,
+      "ece": 0.0956617,
+      "loss": 0.4885298,
+      "mean": 0.2838091
+     },
+     "long": {
+      "brier": 0.1360698,
+      "ece": 0.0721083,
+      "loss": 0.4248911,
+      "mean": 0.309421
+     },
+     "recent": {
+      "brier": 0.1629235,
+      "ece": 0.0724027,
+      "loss": 0.5002497,
+      "mean": 0.3194217
+     },
+     "swap": {
+      "brier": 0.1534906,
+      "ece": 0.0995251,
+      "loss": 0.4720298,
+      "mean": 0.3081402
+     }
+    },
+    "n": 158,
+    "players": 7,
+    "rate": 0.2574556,
+    "sites": 70,
+    "takes": 32,
+    "up": 57,
+    "up_players": 5
+   },
+   "eligible": {
+    "donors": {
+     "alt": {
+      "better": 0,
+      "by_rotation": [
+       0.5361747,
+       0.5989035,
+       0.541352,
+       0.5358072
+      ],
+      "mean_brier": 0.1854915,
+      "mean_loss": 0.5530594
+     },
+     "foreign": {
+      "better": 0,
+      "by_rotation": [
+       0.574485,
+       0.7740619,
+       0.6476108,
+       0.5614084,
+       0.5646826,
+       0.6739528
+      ],
+      "mean_brier": 0.2179034,
+      "mean_loss": 0.6327002
+     }
+    },
+    "earliest_ties": 1,
+    "gains": {
+     "exclude_recent": {
+      "brier": 0.0712106,
+      "loss": 0.1679461,
+      "musicians": 7,
+      "omit_one_min": 0.1488045,
+      "per_musician": [
+       0.1972354,
+       0.0569977,
+       0.0498193,
+       0.2228881,
+       0.2827954,
+       0.1094774,
+       0.2564092
+      ]
+     },
+     "foreign": {
+      "brier": 0.0339872,
+      "loss": 0.0964411,
+      "musicians": 6,
+      "omit_one_min": 0.0685029,
+      "per_musician": [
+       0.0208333,
+       0.0652597,
+       0.0194983,
+       0.1060556,
+       -0.0452832,
+       0.2446538,
+       0.2640703
+      ]
+     },
+     "hidden": {
+      "brier": 0.0434465,
+      "loss": 0.1140363,
+      "musicians": 6,
+      "omit_one_min": 0.0927646,
+      "per_musician": [
+       0.1414158,
+       0.0246051,
+       0.1136449,
+       0.1127027,
+       -0.041532,
+       0.2057513,
+       0.2416665
+      ]
+     },
+     "recent": {
+      "brier": 0.0370857,
+      "loss": 0.097898,
+      "musicians": 6,
+      "omit_one_min": 0.0809134,
+      "per_musician": [
+       0.1998051,
+       0.0500528,
+       0.0506521,
+       0.0836428,
+       -0.0109917,
+       0.1189601,
+       0.1931646
+      ]
+     },
+     "swap": {
+      "brier": 0.0203791,
+      "loss": 0.0581309,
+      "musicians": 4,
+      "omit_one_min": 0.031138,
+      "per_musician": [
+       0.0189606,
+       -0.0049556,
+       -0.0449377,
+       0.0804232,
+       -0.068414,
+       0.2057513,
+       0.2200883
+      ]
+     }
+    },
+    "investigate": true,
+    "metrics": {
+     "archive": {
+      "brier": 0.186186,
+      "ece": 0.1312979,
+      "loss": 0.5330054,
+      "mean": 0.254448
+     },
+     "archive_hidden": {
+      "brier": 0.2000876,
+      "ece": 0.1169685,
+      "loss": 0.5957213,
+      "mean": 0.2681315
+     },
+     "archive_recent": {
+      "brier": 0.1918747,
+      "ece": 0.1152134,
+      "loss": 0.5742552,
+      "mean": 0.296191
+     },
+     "archive_without_early": {
+      "brier": 0.1626134,
+      "ece": 0.0739534,
+      "loss": 0.4834739,
+      "mean": 0.3111467
+     },
+     "clock": {
+      "brier": 0.2173583,
+      "ece": 0.0979748,
+      "loss": 0.6218246,
+      "mean": 0.2871252
+     },
+     "contiguous_with_early": {
+      "brier": 0.1840238,
+      "ece": 0.125374,
+      "loss": 0.5262446,
+      "mean": 0.259726
+     },
+     "drop16": {
+      "brier": 0.1672721,
+      "ece": 0.0861798,
+      "loss": 0.4943161,
+      "mean": 0.3212327
+     },
+     "drop8": {
+      "brier": 0.1638756,
+      "ece": 0.076535,
+      "loss": 0.4858136,
+      "mean": 0.3098613
+     },
+     "exclude_long": {
+      "brier": 0.1669364,
+      "ece": 0.1301583,
+      "loss": 0.4987768,
+      "mean": 0.3224854
+     },
+     "exclude_recent": {
+      "brier": 0.238147,
+      "ece": 0.1027759,
+      "loss": 0.6667229,
+      "mean": 0.3418557
+     },
+     "foreign": {
+      "brier": 0.1942382,
+      "ece": 0.0960649,
+      "loss": 0.574485,
+      "mean": 0.302896
+     },
+     "hidden": {
+      "brier": 0.2036975,
+      "ece": 0.1200047,
+      "loss": 0.5920802,
+      "mean": 0.2924288
+     },
+     "long": {
+      "brier": 0.160251,
+      "ece": 0.0736291,
+      "loss": 0.4780439,
+      "mean": 0.316375
+     },
+     "recent": {
+      "brier": 0.1973367,
+      "ece": 0.0793594,
+      "loss": 0.5759418,
+      "mean": 0.3266235
+     },
+     "swap": {
+      "brier": 0.1806301,
+      "ece": 0.1389155,
+      "loss": 0.5361747,
+      "mean": 0.3055291
+     }
+    },
+    "n": 103,
+    "new_history_diagnostics": {
+     "any_across_gap": 22,
+     "any_prior_early": 66
+    },
+    "players": 7,
+    "rate": 0.3851,
+    "sites": 53,
+    "switch": {
+     "foreign": 0.1155491,
+     "hidden": 0.1061687,
+     "recent": 0.1217654,
+     "swap": 0.0821839
+    },
+    "takes": 26,
+    "up": 57,
+    "up_players": 5
+   },
+   "mechanical": {
+    "earliest_ties": 1,
+    "metrics": {
+     "foreign": {
+      "brier": 0.1938231,
+      "ece": 0.0940661,
+      "loss": 0.5736031,
+      "mean": 0.3033516
+     },
+     "hidden": {
+      "brier": 0.2027225,
+      "ece": 0.1211076,
+      "loss": 0.5900108,
+      "mean": 0.2925445
+     },
+     "long": {
+      "brier": 0.1606355,
+      "ece": 0.0784343,
+      "loss": 0.4786806,
+      "mean": 0.3154497
+     },
+     "recent": {
+      "brier": 0.1958933,
+      "ece": 0.0751413,
+      "loss": 0.5729567,
+      "mean": 0.32719
+     },
+     "swap": {
+      "brier": 0.1784053,
+      "ece": 0.1452589,
+      "loss": 0.5314973,
+      "mean": 0.306641
+     }
+    },
+    "n": 101,
+    "players": 7,
+    "rate": 0.3803381,
+    "sites": 52,
+    "takes": 26,
+    "up": 55,
+    "up_players": 5
+   },
+   "old": {
+    "earliest_ties": 1,
+    "metrics": {
+     "foreign": {
+      "brier": 0.1739443,
+      "ece": 0.0870897,
+      "loss": 0.52321,
+      "mean": 0.3124453
+     },
+     "hidden": {
+      "brier": 0.1597609,
+      "ece": 0.0791401,
+      "loss": 0.4870223,
+      "mean": 0.2749597
+     },
+     "long": {
+      "brier": 0.1305516,
+      "ece": 0.0709594,
+      "loss": 0.4103976,
+      "mean": 0.3052311
+     },
+     "recent": {
+      "brier": 0.1638464,
+      "ece": 0.0672336,
+      "loss": 0.5001653,
+      "mean": 0.3081524
+     },
+     "swap": {
+      "brier": 0.1491115,
+      "ece": 0.0899176,
+      "loss": 0.4581836,
+      "mean": 0.298764
+     }
+    },
+    "n": 168,
+    "players": 7,
+    "rate": 0.2624556,
+    "sites": 71,
+    "takes": 33,
+    "up": 60,
+    "up_players": 5
+   },
+   "parent": {
+    "donors": {
+     "alt": {
+      "better": 0,
+      "by_rotation": [
+       0.5247433,
+       0.5891376,
+       0.539049,
+       0.5323831
+      ],
+      "mean_brier": 0.1831429,
+      "mean_loss": 0.5463282
+     },
+     "foreign": {
+      "better": 0,
+      "by_rotation": [
+       0.5580633,
+       0.7119965,
+       0.6274249,
+       0.5535655,
+       0.5473151,
+       0.6617436
+      ],
+      "mean_brier": 0.2082268,
+      "mean_loss": 0.6100182
+     }
+    },
+    "earliest_ties": 1,
+    "gains": {
+     "exclude_recent": {
+      "brier": 0.0576824,
+      "loss": 0.1364543,
+      "musicians": 7,
+      "omit_one_min": 0.1113729,
+      "per_musician": [
+       0.1788716,
+       0.0584362,
+       0.0040751,
+       0.2869426,
+       0.2827954,
+       0.1094774,
+       0.0345818
+      ]
+     },
+     "foreign": {
+      "brier": 0.022723,
+      "loss": 0.074148,
+      "musicians": 5,
+      "omit_one_min": 0.0457304,
+      "per_musician": [
+       0.0158657,
+       0.1169864,
+       -0.040795,
+       0.1769914,
+       -0.0452832,
+       0.2446538,
+       0.0506171
+      ]
+     },
+     "hidden": {
+      "brier": 0.0318268,
+      "loss": 0.0883651,
+      "musicians": 6,
+      "omit_one_min": 0.0688007,
+      "per_musician": [
+       0.1400716,
+       0.0256075,
+       0.063077,
+       0.1660578,
+       -0.041532,
+       0.2057513,
+       0.0595222
+      ]
+     },
+     "recent": {
+      "brier": 0.0220985,
+      "loss": 0.0648469,
+      "musicians": 5,
+      "omit_one_min": 0.0452667,
+      "per_musician": [
+       0.1823282,
+       0.0507624,
+       0.0063307,
+       0.11417,
+       -0.0109917,
+       0.1189601,
+       -0.0076315
+      ]
+     },
+     "swap": {
+      "brier": 0.0127939,
+      "loss": 0.0408281,
+      "musicians": 4,
+      "omit_one_min": 0.0133409,
+      "per_musician": [
+       0.0127263,
+       -0.0075181,
+       -0.0927864,
+       0.0997944,
+       -0.068414,
+       0.2057513,
+       0.1362431
+      ]
+     }
+    },
+    "investigate": true,
+    "metrics": {
+     "archive": {
+      "brier": 0.1872412,
+      "ece": 0.1119968,
+      "loss": 0.5372893,
+      "mean": 0.2475611
+     },
+     "archive_hidden": {
+      "brier": 0.1944546,
+      "ece": 0.0983091,
+      "loss": 0.5830021,
+      "mean": 0.2653105
+     },
+     "archive_recent": {
+      "brier": 0.181295,
+      "ece": 0.0832249,
+      "loss": 0.5491994,
+      "mean": 0.2924823
+     },
+     "archive_without_early": {
+      "brier": 0.1658195,
+      "ece": 0.0772684,
+      "loss": 0.4896398,
+      "mean": 0.3009113
+     },
+     "clock": {
+      "brier": 0.1993011,
+      "ece": 0.076318,
+      "loss": 0.5809029,
+      "mean": 0.2854722
+     },
+     "contiguous_with_early": {
+      "brier": 0.1853588,
+      "ece": 0.1076186,
+      "loss": 0.5311051,
+      "mean": 0.2519392
+     },
+     "drop16": {
+      "brier": 0.1693722,
+      "ece": 0.0682363,
+      "loss": 0.4982628,
+      "mean": 0.307633
+     },
+     "drop8": {
+      "brier": 0.1721181,
+      "ece": 0.0805628,
+      "loss": 0.5025365,
+      "mean": 0.29475
+     },
+     "exclude_long": {
+      "brier": 0.1687285,
+      "ece": 0.1131725,
+      "loss": 0.5025679,
+      "mean": 0.3104399
+     },
+     "exclude_recent": {
+      "brier": 0.2264109,
+      "ece": 0.0853991,
+      "loss": 0.6390222,
+      "mean": 0.3371459
+     },
+     "foreign": {
+      "brier": 0.1859843,
+      "ece": 0.0682621,
+      "loss": 0.5580633,
+      "mean": 0.3086227
+     },
+     "hidden": {
+      "brier": 0.1950881,
+      "ece": 0.0908879,
+      "loss": 0.5722803,
+      "mean": 0.2883729
+     },
+     "long": {
+      "brier": 0.1632613,
+      "ece": 0.072989,
+      "loss": 0.4839152,
+      "mean": 0.3050135
+     },
+     "recent": {
+      "brier": 0.1853598,
+      "ece": 0.0893636,
+      "loss": 0.5487621,
+      "mean": 0.3211191
+     },
+     "swap": {
+      "brier": 0.1760552,
+      "ece": 0.0918682,
+      "loss": 0.5247433,
+      "mean": 0.3018717
+     }
+    },
+    "n": 85,
+    "new_history_diagnostics": {
+     "any_across_gap": 17,
+     "any_prior_early": 56
+    },
+    "players": 7,
+    "rate": 0.3595578,
+    "sites": 51,
+    "switch": {
+     "foreign": 0.1183743,
+     "hidden": 0.1021892,
+     "recent": 0.1164829,
+     "swap": 0.0793856
+    },
+    "takes": 24,
+    "up": 45,
+    "up_players": 5
+   }
+  }
+ }
+}

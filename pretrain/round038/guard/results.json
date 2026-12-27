@@ -1,0 +1,249 @@
+{
+ "reference": {
+  "manifest": "88a8436f0fa14ea7307d7c2110e26196c87476a2aa0b23147017de40a07188fb",
+  "sha": "cda27cae649ac189f9c8e60b292e66689ec0b6e799395072eee7c58099a21157",
+  "zip": "1381c4849d4257bfe8f5f8aafb67e65f43bcc8429a8dae0976a691e6e0ebc8c6"
+ },
+ "candidate": {
+  "manifest": "157c6566fe360ff8ad834339a38d169d8103e995c55041cd3c43fd531dcbb28f",
+  "sha": "16c2763d2d439c70541414cd3bc30b8d56c8cb533f382ff9dd4e9e32dbae57ab",
+  "zip": "782938bdeb41d9b4dfa7d118158bf5b725aef2a4eae5547788a2d6f9babbe669"
+ },
+ "sources": "30bc5c12f6d1c82acb49059166a09bfa7ea3c4bace438699385bb4c4b5d17940",
+ "files": {
+  "check.py": "9a68a2ffb372596a7a4a6f9b03eb61ade92bd8f341e66ce5bd30af02b09c9a93",
+  "negative.py": "5a3839dd4b226903ac70c620b00412b8d543b7ba2e2501311fe866d719516c27",
+  "PLAN.md": "06f7b13137f27da3b873740cad91669dc52cc25e59298f889964d94f6f7ecee3",
+  "guard.py": "a0b0cd2a13ed2ba300064d55d60a1c3541013b2d6aee272c836055859eeaf3fc",
+  "panel.py": "3eadb94de9736655243fca84a58276b413648bf7691c9b1e5a8f8a71a4e5870e"
+ },
+ "tests": 95,
+ "errors": 0,
+ "summary": {
+  "panel": {
+   "requests": 45,
+   "sites": 76,
+   "status": {
+    "declined": 34,
+    "played": 42
+   },
+   "declines": {
+    "alteration or unison / finger assignment / step": 5,
+    "committed line": 17,
+    "alteration or unison / host transfer / step": 1,
+    "finger assignment / finger boundary": 1,
+    "alteration or unison / finger boundary / step": 2,
+    "no room for return": 2,
+    "finger assignment / finger boundary / step": 3,
+    "finger assignment / host transfer / step": 1,
+    "finger assignment / no room for return / step": 1,
+    "no room for return / step": 1
+   },
+   "available37": 42,
+   "lost": 0,
+   "lost_reasons": {},
+   "hosts": {
+    "3": 25,
+    "5": 17
+   },
+   "directions": {
+    "-1": 14,
+    "1": 28
+   },
+   "requests_played": 31
+  },
+  "Cm": {
+   "requests": 4,
+   "sites": 12,
+   "status": {
+    "declined": 10,
+    "played": 2
+   },
+   "declines": {
+    "committed line": 9,
+    "support ended": 1
+   },
+   "available37": 0,
+   "lost": 0,
+   "lost_reasons": {},
+   "hosts": {
+    "5": 2
+   },
+   "directions": {
+    "1": 2
+   },
+   "requests_played": 2
+  },
+  "protected": {
+   "requests": 4,
+   "sites": 6,
+   "status": {
+    "declined": 6
+   },
+   "declines": {
+    "no arrival": 1,
+    "no written arrival": 2,
+    "omitted": 3
+   },
+   "available37": 0,
+   "lost": 0,
+   "lost_reasons": {},
+   "hosts": {},
+   "directions": {},
+   "requests_played": 0
+  },
+  "after requests": {
+   "requests": 1,
+   "sites": 1,
+   "status": {
+    "ordinary": 1
+   },
+   "declines": {},
+   "available37": 0,
+   "lost": 0,
+   "lost_reasons": {},
+   "hosts": {},
+   "directions": {},
+   "requests_played": 0
+  },
+  "split": {
+   "exposed": {
+    "requests": 17,
+    "sites": 40,
+    "status": {
+     "declined": 18,
+     "played": 22
+    },
+    "declines": {
+     "alteration or unison / finger assignment / step": 5,
+     "committed line": 11,
+     "alteration or unison / host transfer / step": 1,
+     "finger assignment / finger boundary": 1
+    },
+    "available37": 22,
+    "lost": 0,
+    "lost_reasons": {},
+    "hosts": {
+     "3": 13,
+     "5": 9
+    },
+    "directions": {
+     "-1": 10,
+     "1": 12
+    },
+    "requests_played": 15
+   },
+   "fresh": {
+    "requests": 28,
+    "sites": 36,
+    "status": {
+     "played": 20,
+     "declined": 16
+    },
+    "declines": {
+     "alteration or unison / finger boundary / step": 2,
+     "committed line": 6,
+     "no room for return": 2,
+     "finger assignment / finger boundary / step": 3,
+     "finger assignment / host transfer / step": 1,
+     "finger assignment / no room for return / step": 1,
+     "no room for return / step": 1
+    },
+    "available37": 20,
+    "lost": 0,
+    "lost_reasons": {},
+    "hosts": {
+     "3": 12,
+     "5": 8
+    },
+    "directions": {
+     "1": 16,
+     "-1": 4
+    },
+    "requests_played": 16
+   }
+  },
+  "previously_active": {
+   "requests": 39,
+   "sites": 62,
+   "status": {
+    "declined": 29,
+    "played": 33
+   },
+   "declines": {
+    "alteration or unison / finger assignment / step": 5,
+    "committed line": 14,
+    "alteration or unison / host transfer / step": 1,
+    "finger assignment / finger boundary": 1,
+    "alteration or unison / finger boundary / step": 1,
+    "no room for return": 2,
+    "finger assignment / finger boundary / step": 3,
+    "finger assignment / host transfer / step": 1,
+    "finger assignment / no room for return / step": 1
+   },
+   "available37": 33,
+   "lost": 0,
+   "lost_reasons": {},
+   "hosts": {
+    "3": 22,
+    "5": 11
+   },
+   "directions": {
+    "-1": 12,
+    "1": 21
+   },
+   "requests_played": 26
+  },
+  "previously_plain": {
+   "requests": 14,
+   "sites": 14,
+   "status": {
+    "played": 9,
+    "declined": 5
+   },
+   "declines": {
+    "alteration or unison / finger boundary / step": 1,
+    "committed line": 3,
+    "no room for return / step": 1
+   },
+   "available37": 9,
+   "lost": 0,
+   "lost_reasons": {},
+   "hosts": {
+    "5": 6,
+    "3": 3
+   },
+   "directions": {
+    "1": 7,
+    "-1": 2
+   },
+   "requests_played": 9
+  },
+  "adversarial": {
+   "controls": 52,
+   "sites": 42,
+   "strict_witnesses": 72,
+   "rejected": {
+    "outer contacts": 144,
+    "early arrival": 72,
+    "principal release": 72,
+    "neighbor timing": 72,
+    "common tone": 72,
+    "one host": 72,
+    "bass": 72,
+    "later": 72,
+    "earlier or left": 72,
+    "clock": 72,
+    "neighbor finger": 72,
+    "finger or transfer elsewhere": 72,
+    "omitted": 72,
+    "committed line": 72,
+    "diatonic step": 72,
+    "opposite third": 72,
+    "status vs MIDI": 144
+   },
+   "tested": "a0b0cd2a13ed2ba300064d55d60a1c3541013b2d6aee272c836055859eeaf3fc"
+  }
+ },
+ "rows": "f03801f1f79f84f6a35fdf208375fe8922e244c57ea90b8edd2c70f265f0b3f2"
+}

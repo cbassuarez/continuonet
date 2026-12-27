@@ -1,0 +1,136 @@
+{
+ "player": "player-649a11f52f6e",
+ "pin": "f68801bb8d232f8f3782417deda3c9dd82f798d339ea88d51a1268694a7aaf5b",
+ "counts": {
+  "takes": 64,
+  "targets": 239,
+  "earlier_sites": 211,
+  "screened": 1055,
+  "requested": 49,
+  "accepted": 32,
+  "one_flag": 28,
+  "strict_one_flag": 26,
+  "pairs": 34,
+  "changed": 34,
+  "possible": 0,
+  "same_flag": 4
+ },
+ "declines": {
+  "committed line": 800,
+  "grip or carry count": 170,
+  "prepared contact": 27,
+  "short event": 14,
+  "voicing": 6,
+  "short grip or early release": 1,
+  "no diatonic semitone within grip": 2,
+  "outgoing tie": 3
+ },
+ "by_lag": {
+  "8": {
+   "pairs": 23,
+   "strict": 21,
+   "targets": 12,
+   "changed": 23,
+   "possible": 0,
+   "minimum": 0.09665886899724097,
+   "maximum": 0.17083892590545213,
+   "modes": {
+    "crush": 11,
+    "passing": 12
+   }
+  },
+  "16": {
+   "pairs": 11,
+   "strict": 11,
+   "targets": 6,
+   "changed": 11,
+   "possible": 0,
+   "minimum": 0.05425164718882458,
+   "maximum": 0.11146249257078433,
+   "modes": {
+    "crush": 4,
+    "passing": 5,
+    "held_up": 1,
+    "held_down": 1
+   }
+  }
+ },
+ "examples": [
+  {
+   "case": "steps",
+   "seed": 25126,
+   "mode": "crush",
+   "cue": 3,
+   "target": 11,
+   "lag": 8,
+   "strict": true,
+   "source": "aa7ec2c1af585a9ded1722ffdfa41d8e4cbafb4bccf1cb37f81034a9d196ddf8",
+   "stroke": "f769361ac53d8a41aa4fe0026c5cc7ee679d54265f1451978982d46f4ff515c2",
+   "flags": [
+    0,
+    1
+   ],
+   "correction": [
+    0.3988354106776516,
+    0.5696743365831037
+   ],
+   "delta": 0.17083892590545213,
+   "controls": {
+    "recent": 0.44163186390986864,
+    "timing": 0.29272310575777416,
+    "prior-muted": 0.6339873441709275,
+    "cue-muted": 0.4815080659943789
+   },
+   "uncorrected": [
+    0
+   ],
+   "draws": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "possible": false
+  },
+  {
+   "case": "steps",
+   "seed": 25126,
+   "mode": "crush",
+   "cue": 3,
+   "target": 19,
+   "lag": 16,
+   "strict": true,
+   "source": "aa7ec2c1af585a9ded1722ffdfa41d8e4cbafb4bccf1cb37f81034a9d196ddf8",
+   "stroke": "f769361ac53d8a41aa4fe0026c5cc7ee679d54265f1451978982d46f4ff515c2",
+   "flags": [
+    0,
+    1
+   ],
+   "correction": [
+    1.057855950117315,
+    1.1645318397149744
+   ],
+   "delta": 0.10667588959765939,
+   "controls": {
+    "recent": 0.4296893420158289,
+    "timing": 0.4723863008144985,
+    "prior-muted": 0.7985392571839288,
+    "cue-muted": 1.110455886796157
+   },
+   "uncorrected": [
+    0
+   ],
+   "draws": [
+    [
+     0
+    ],
+    [
+     0
+    ]
+   ],
+   "possible": false
+  }
+ ]
+}

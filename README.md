@@ -1,8 +1,52 @@
-# Continuo
+# ContinuoNet
 
 A research player for figured bass. Give it a short sequence or a ground with repeats. It returns the realized notes, their attacks and releases, a tempo map and a possible fingering.
 
 The project is in development. The reproducible reference here is the R008 study of two-note grips. The right hand can keep a complete harmony with just two keys above the bass, omit an implicit fifth or admit a third key. Some inputs can still raise `reader.NoReading`. The audible style of repeated material and the treatment of key releases remain open questions.
+
+The [local research player](pretrain/round089/README.md) is R089. The site's original UI and Python use one reader. A repeated note or neighbor can cross a barline, a broken chord can move through several harmonies, and the player can ornament the final chord itself. [Play locally](http://127.0.0.1:8823/labs/continuonet/) or [run the server](dev/README.md). The historical instructions below still reproduce R008.
+
+* [Listen to the D minor comparison](local/round089/continuonet-r089-hold-major.wav) or [play the second reading](http://127.0.0.1:8823/listen/source-r089-hold-major). The right hand carries D over the bar and strikes it again before the A major chord. [R090](pretrain/round090/README.md) checks the same hand in four other keys.
+* [Compare V and v in C minor](http://127.0.0.1:8823/listen/source-r089-trill-minor) using the [major arrival](http://127.0.0.1:8823/listen/source-r089-trill-major) on the same bass. [R075](pretrain/round075/README.md) covers memory and [R076](pretrain/round076/README.md) covers the score evidence.
+
+* [Hear the hand brush up, fall and return](local/round069/continuonet-r069-up.wav) or [follow a brush across the barline](http://127.0.0.1:8818/listen/source-r069-neighbor). [R069](pretrain/round069/README.md) also brings the seventh in before the bass releases.
+* [Hear a turn beneath the held G](local/round068/continuonet-r068-major.wav) or [play the complete example](http://127.0.0.1:8817/listen/source-r068-major). [Endings over a held key](pretrain/round068/README.md).
+* [Hear the closing shake on organ](local/round067/continuonet-r067-flourish.wav) or [play the two-stage finish on harpsichord](http://127.0.0.1:8816/listen/source-r067-major). [Endings and the bass](pretrain/round067/README.md).
+* [Hear a rising roll build into a chord](local/round066/continuonet-r066-accrue.wav) or [play the complete passage](http://127.0.0.1:8815/listen/source-r066-ring). [Contact study](pretrain/round066/release/README.md).
+* [Hear three keys enter together](local/round065/continuonet-r065-block-entry.wav) or [follow the returning pairs](http://127.0.0.1:8814/listen/source-r065-brush). [Group size study](pretrain/round065/size/README.md).
+* [Hear the hand change direction](local/round064/continuonet-r064-binding-path.wav) or [compare two and eight previous movements](local/round064/continuonet-r064-repeat-memory.wav). [Play the full repeat](http://127.0.0.1:8813/listen/source-r064-repeat) · [Movement study](pretrain/round064/line/README.md).
+* [Compare the same 47 strokes at two different levels of timing variation](local/round063/continuonet-through-time.wav) or [follow the right hand](http://127.0.0.1:8811/listen/source-r063-through). [Pace study](pretrain/round063/pace/README.md).
+* [Play three successive dyads](http://127.0.0.1:8810/listen/source-r062-together) or [follow the upper hand over three bass notes](http://127.0.0.1:8810/listen/source-r062-through). [Hear the changing grip](local/round062/continuonet-together-group.wav) · [Grouping study](pretrain/round062/written/README.md).
+
+* [Hear the return under a held top note](local/round061/continuonet-held.wav) or [play it with the score](http://127.0.0.1:8809/listen/return-r061-held). [Compare bass releases](local/round061/continuonet-bass.wav) and [G major with G minor over G](local/round061/continuonet-thirds.wav). [What the recordings support](pretrain/round061/sound/README.md).
+* [Play the full wave with alternating strokes](http://127.0.0.1:8808/listen/return-r060-wave) or [hear the automatic arpeggiando](local/round060/continuonet-wave.wav). [Recording references and timestamps](pretrain/round060/recordings/README.md) · [Compare range and timing memory](pretrain/round060/README.md).
+* [Play the free-running arpeggio](http://127.0.0.1:8807/listen/source-r059-wave) or compare [the wave](local/round059/continuonet-wave-comparison.wav), [a trill](local/round059/continuonet-opening-comparison.wav) and [the final chord](local/round059/continuonet-ending-comparison.wav) before and after R059. [Timing and listening guide](pretrain/round059/README.md).
+* Previous checkpoint · [Hear the wave, alternating brushes and closing flourish](local/round058/continuonet-wave.wav) or [play the automatic reading](http://127.0.0.1:8806/listen/source-r058-wave). [Listening guide](pretrain/round058/README.md) · [Second-generation assessment](pretrain/round058/STATUS.md).
+* [Why the extra pulse choices stayed experimental](pretrain/round057/README.md) and [what the recordings say about repeated sweeps](pretrain/round057/brush/README.md).
+* [Hear the same ground in 3/4 and 6/8](local/round056/continuonet-meter.wav) and [isolate the new forecast in 6/8](local/round056/continuonet-compound.wav). [The pulse study](pretrain/round056/README.md) separates correct grouping from audible emphasis. [Previous player](pretrain/round055/README.md).
+* [Hear the inner voice cross the bar, then add the other parts](pretrain/round055/LISTEN.md). [Compare five actual endings](local/round055/continuonet-endings.wav) and [see how recorded endings informed the player](pretrain/round054/close/README.md).
+* [Follow one automatic performance](http://127.0.0.1:8804/listen/return-r054-auto-54349) or [compare the four rolling patterns](local/round055/continuonet-rolling.wav). [Read the hand and cadence tests](pretrain/round055/trials/README.md).
+* [Hear the major and minor arrivals](pretrain/round053/README.md#listen) and [see what the extra request actually changed](pretrain/round053/answer/README.md). The [archive inventory](pretrain/round053/scale/README.md) separates fitted parameters, training evidence and keyboard samples.
+* [Compare three ordinary rolls](pretrain/round052/README.md#listen). The middle and top keys can move independently in time. [Fresh held-out lines](pretrain/round052/transfer/README.md) show how seldom the change applies.
+* [Listen to a performed roll change the order of notes nine or ten bass entries later](pretrain/round053/voices/README.md). [Full-statement recognition](pretrain/round051/README.md) and [earlier cue interventions](pretrain/round051/performed/README.md) answer different questions.
+
+* [Compare two dance decisions](pretrain/round050/README.md#listen) at the same tempo. The reader now receives the dance name. [The broader test](pretrain/round050/contrast/README.md) found little audible separation.
+* [Compare six rises](pretrain/round049/README.md#listen). The [timing study](pretrain/round048/roll/README.md) measures the two gaps independently. The [fresh exercises](pretrain/round049/transfer/README.md) show where both timings fit.
+* [Hear seven upper gestures](pretrain/round048/README.md#listen), including a held spread, crushed note, passing step, hand redistribution and alternating sweeps. [The contact audit](pretrain/round048/contact/README.md) checks every other finger.
+* [Compare four bass turns](pretrain/round047/README.md#listen) and listen for the following bass. The [new requests](pretrain/round047/transfer/README.md) check what happens to the other voices. The [timing model](pretrain/round047/predict/README.md) estimates how much sound remains.
+* [Hear the preparation change](pretrain/round046/README.md#listen) before a major or minor arrival. The [targeted test](pretrain/round046/challenge/README.md) includes both successful repairs and a refusal.
+* [Hear a turn above a held note](pretrain/round045/README.md#listen). The [hand model](pretrain/round045/learn/README.md) learns to assign three fingers around existing contacts. See the [precision](pretrain/round045/precision/README.md) and [scaling](pretrain/round045/scale/README.md) experiments.
+* [Compare the endings](pretrain/round044/README.md#listen) on harpsichord and organ. Follow the change from the half cadence into the tonic. The [contact measurements](pretrain/round044/support/EXPOSURE.md) distinguish a sounding harmony from a single finger holding on.
+* [Hear the seventh stay through the bass change](pretrain/round043/README.md#listen). The [first test on new lines](pretrain/round043/transfer/README.md) found six earlier motions lost in the process.
+* [Compare returns eight and sixteen bass positions later](pretrain/round042/README.md#listen). These examples were rare. [The independent returns](pretrain/round042/transfer/README.md) kept the same pitches.
+* [Compare five plain and ornamented arrivals](pretrain/round041/README.md#listen), including both qualities of G over a G bass in C minor. See [what the predictor heard](pretrain/round041/guard/README.md) and [how often the hand could keep the gesture](pretrain/round040/transfer/README.md).
+* [Hear a held thumb through the bass change](pretrain/round039/README.md#listen). The [unseen bass lines](pretrain/round039/transfer/README.md) show both the gain in correct joins and the loss of activity later in the phrase.
+* [Hear D–E♭–D in an inner voice or at the top](pretrain/round038/README.md#listen) over the G major and G minor arrivals in C minor. [Compare the learned and simple finger choices](pretrain/round038/transfer/README.md).
+* [Listen to one arrival played plainly, with an isolated turn and with a longer line](pretrain/round037/README.md#listen). The [listening server](http://127.0.0.1:8786/labs/continuonet/) uses the same R036 model.
+* [Hear the third arrive earlier](pretrain/round036/README.md#listen) and [compare eight fresh bass lines](pretrain/round035/transfer/README.md).
+* [Listen to two recovered endings and the dance pairs](pretrain/round034/README.md#listen). The [dance study](pretrain/round033/README.md) measures when a second upper key enters.
+* [Follow a left-hand ornament into the next phrase](pretrain/round031/README.md#listen) or [hear how a stroke can change an ornament eight or sixteen events later](pretrain/round030/README.md#listen).
+* [Compare major and minor half cadences](pretrain/round028/README.md#listen) and [inspect the remaining interrupted sevenths](pretrain/round036/controls/README.md).
 
 ## Play a ground
 
@@ -44,6 +88,8 @@ A colon attaches a figure to the bass, an asterisk sets duration in quarters, an
 
 ## Optional studies
 
+[The local lab](dev/README.md) runs the site interface with a fixed player. [R022](pretrain/round022/README.md) combines the experimental cadence, hand movement, meter and arpeggiation studies in a separate native checkpoint. Building that checkpoint requires the private R021 trial.
+
 [Voice re-entry after two upper keys](pretrain/reentry/README.md) includes a separate inference path, fitted weights, training code, evaluations and tests. Use `reader.reentry` to try it. The reference entry point still plays the earlier readings.
 
 [Key releases](pretrain/releases/README.md) includes extraction and fitting from the original ACoRD archive. The selected predictor failed the held check.
@@ -52,7 +98,7 @@ A colon attaches a figure to the bass, an asterisk sets duration in quarters, an
 
 [Holding a common note across a bass change](pretrain/carry/README.md) tests whether a previous choice to lift or carry affects another statement of the ground. Run the optional study with `reader.sustain`. Short detached notes and even groups of five increased on the second bank, so the reference stays unchanged.
 
-## What runs here
+## What runs in the reference
 
 - `reader.chains` selects sounding support using actual previous contacts. `reader.local` preserves the prior local reader, and `reader.realize` includes the additional lead and historical line model.
 - The learned parameters in [the weights manifest](player/checkpoint.json) run without source datasets. `check_chains.py` and `check_reader.py` verify whole performance hashes, held tones and the earlier checkpoints.

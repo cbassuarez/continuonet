@@ -1,0 +1,10 @@
+# What is the recurrent correction using?
+
+The primary 16-unit fit cleared the initial numerical gates. Freeze its development choice at update 15, also for the musician exclusions. Check the following rivals on the same two evaluation works. Keep the summary and actual written information fixed for the intervention tests. The recurrent state alone changes. These are supplementary diagnostics on data we have now seen.
+
+1. Compare to exactly the last four completed events with the recurrent state reset immediately before those four for each target. Separately preserve only realized activity in the recurrent input or only time and score. A source whose ordered history is reversed up to the present is an additional negative control. Preserve the most recent four in this control.
+2. Replace the state immediately before the last four events by the state at the same position from the same player's next take, cycling within player when needed. Leave the most recent events and summary fixed. Assess only paired observations. If the actual take consistently wins, the effect can depend on this performance. A reversal weakens such an interpretation.
+3. Refit both summary coefficients and the primary recurrent correction while excluding each musician from the training data. Use the same masks, nominal size per work, number of updates and penalties. Measure whether the full state improves held loss, including the matched subset. No training on any of these folds for runtime use.
+4. Assess quantization using an independently stepped scalar implementation from a saved int8 tensor bundle and a round-trip through compressed deployment weights. The reconstructed recurrent logit should agree within 1e-10 of array calculations and give exactly the same sampled decisions with shared thresholds.
+
+Treat a failure of either exact short context or the other-take control on either held work as a reason to retain opt-in behavior. A new decision still needs a physical performance test even if all statistical controls pass.

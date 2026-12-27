@@ -1,0 +1,127 @@
+{
+  "pulses": {
+    "3/4": {
+      "pulse_q": 1.0,
+      "group": "simple_triple",
+      "pulse_sixteenths": [
+        0,
+        4,
+        8
+      ]
+    },
+    "6/8": {
+      "pulse_q": 1.5,
+      "group": "compound_duple",
+      "pulse_sixteenths": [
+        0,
+        6
+      ]
+    },
+    "3/2": {
+      "pulse_q": 2.0,
+      "group": "simple_triple",
+      "pulse_sixteenths": [
+        0,
+        8,
+        16
+      ]
+    },
+    "12/8": {
+      "pulse_q": 1.5,
+      "group": "compound_quadruple",
+      "pulse_sixteenths": [
+        0,
+        6,
+        12,
+        18
+      ]
+    },
+    "4/4": {
+      "pulse_q": 1.0,
+      "group": "simple_quadruple",
+      "pulse_sixteenths": [
+        0,
+        4,
+        8,
+        12
+      ]
+    },
+    "2/2": {
+      "pulse_q": 2.0,
+      "group": "simple_duple",
+      "pulse_sixteenths": [
+        0,
+        8
+      ]
+    },
+    "3/8": {
+      "pulse_q": 0.5,
+      "group": "simple_triple",
+      "pulse_sixteenths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "9/8": {
+      "pulse_q": 1.5,
+      "group": "compound_triple",
+      "pulse_sixteenths": [
+        0,
+        6,
+        12
+      ]
+    },
+    "6/4": {
+      "pulse_q": 3.0,
+      "group": "compound_duple",
+      "pulse_sixteenths": [
+        0,
+        12
+      ]
+    }
+  },
+  "endings": true,
+  "experiment": {
+    "groups": 97,
+    "observations": 51907,
+    "replayed": true
+  },
+  "playback": {
+    "3/4": {
+      "sha256": "a0a45044b8f816d33be369ec32959e451cc908ce6cd3c6f7d42a10bc8a00699e",
+      "at_half_bar": "subdivision",
+      "pulse_q": 1.0,
+      "first": "turnaround",
+      "second": "stop"
+    },
+    "6/8": {
+      "sha256": "55ea3172665da1fc5e9ef91dde7d9dceeab8b40e2f7b6fc16e350b6671b55ca2",
+      "at_half_bar": "pulse",
+      "pulse_q": 1.5,
+      "first": "turnaround",
+      "second": "stop"
+    },
+    "3/2": {
+      "sha256": "b4ef9805af7385400b9d9b762b231e376a4917b71cd144835d5a468d10267af1",
+      "at_half_bar": "subdivision",
+      "pulse_q": 2.0,
+      "first": "turnaround",
+      "second": "stop"
+    },
+    "12/8": {
+      "sha256": "745083f812eaa5cada33e9a2fbe4528626f977981630112c9375d7a81a70cd5a",
+      "at_half_bar": "secondary",
+      "pulse_q": 1.5,
+      "first": "turnaround",
+      "second": "stop"
+    },
+    "2/2": {
+      "sha256": "cca989f1a3fdd524f575ed690c78cdb6092852f12d5dd005fdbb364b45b75db8",
+      "at_half_bar": "pulse",
+      "pulse_q": 2.0,
+      "first": "turnaround",
+      "second": "stop"
+    }
+  }
+}

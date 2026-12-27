@@ -1,0 +1,657 @@
+{
+  "exclusions": {
+    "BWV809/minuet": {},
+    "BWV809/sarabande": {},
+    "BWV812/minuet": {},
+    "BWV812/sarabande": {},
+    "BWV813/minuet": {},
+    "BWV813/sarabande": {},
+    "BWV814/minuet": {},
+    "BWV814/sarabande": {},
+    "BWV815/minuet": {
+      "meter": 1
+    },
+    "BWV815/sarabande": {
+      "meter": 1
+    },
+    "BWV817/minuet": {},
+    "BWV817/sarabande": {},
+    "BWV825/minuet": {},
+    "BWV825/sarabande": {},
+    "BWV828/minuet": {},
+    "BWV828/sarabande": {},
+    "BWV829/minuet": {
+      "empty": 4
+    },
+    "BWV829/sarabande": {
+      "short_or_overfull": 1
+    },
+    "Corrette2/minuet": {},
+    "Corrette2/sarabande": {},
+    "Corrette3/minuet": {},
+    "Corrette3/sarabande": {}
+  },
+  "forecast": {
+    "core": {
+      "base": {
+        "brier": 0.0906695395596248,
+        "loss": 0.3170989266161065
+      },
+      "interaction": {
+        "brier": 0.08771173503657256,
+        "loss": 0.3054715984551593
+      },
+      "passed": true,
+      "title": {
+        "brier": 0.08998123497246363,
+        "loss": 0.3175304091856894
+      }
+    },
+    "fitted": {
+      "base": [
+        -2.937991191269525,
+        0.40380879375404516,
+        -0.15257220193512167,
+        0.19693339598837425,
+        0.6100300039801638,
+        1.213126522646205
+      ],
+      "interaction": [
+        -3.1039955404067894,
+        0.26281966057378986,
+        -0.1910738516443315,
+        0.28184943606363116,
+        0.5367612654968542,
+        1.0933676736140203,
+        0.11732559589421962,
+        0.691296246554613
+      ],
+      "title": [
+        -2.9471256364705685,
+        0.4011049399722953,
+        -0.1559546877149289,
+        0.26015302907280097,
+        0.5432522050838527,
+        1.1024157948706887,
+        0.2125722005503937
+      ]
+    },
+    "outside": {
+      "base": {
+        "brier": 0.1588070949624505,
+        "loss": 0.5888046170227581
+      },
+      "interaction": {
+        "brier": 0.15707326430480117,
+        "loss": 0.6055456420046894
+      },
+      "passed": false,
+      "title": {
+        "brier": 0.15647071119803602,
+        "loss": 0.5674889922636879
+      }
+    },
+    "passed": false,
+    "per_suite": {
+      "BWV809": {
+        "base": {
+          "brier": 0.10507847682606197,
+          "loss": 0.34226912339066085
+        },
+        "interaction": {
+          "brier": 0.09101230754313558,
+          "loss": 0.28866854978930706
+        },
+        "title": {
+          "brier": 0.103290633738408,
+          "loss": 0.3378549167745605
+        }
+      },
+      "BWV812": {
+        "base": {
+          "brier": 0.14217264194616408,
+          "loss": 0.5004494199087122
+        },
+        "interaction": {
+          "brier": 0.1288999729726505,
+          "loss": 0.429286117814006
+        },
+        "title": {
+          "brier": 0.1381527239692185,
+          "loss": 0.49354083359989354
+        }
+      },
+      "BWV813": {
+        "base": {
+          "brier": 0.06837267414138781,
+          "loss": 0.2596002619874669
+        },
+        "interaction": {
+          "brier": 0.06636434801840695,
+          "loss": 0.23986990431701294
+        },
+        "title": {
+          "brier": 0.06886170667104895,
+          "loss": 0.26784191232142773
+        }
+      },
+      "BWV814": {
+        "base": {
+          "brier": 0.05868263815245954,
+          "loss": 0.2304607805927928
+        },
+        "interaction": {
+          "brier": 0.055046430637116825,
+          "loss": 0.2017026964287041
+        },
+        "title": {
+          "brier": 0.05835188209223888,
+          "loss": 0.23181973456434934
+        }
+      },
+      "BWV815": {
+        "base": {
+          "brier": 0.06693050285022573,
+          "loss": 0.23492070313514515
+        },
+        "interaction": {
+          "brier": 0.0664147636595925,
+          "loss": 0.259601438119668
+        },
+        "title": {
+          "brier": 0.06664712586797952,
+          "loss": 0.23704116584592563
+        }
+      },
+      "BWV817": {
+        "base": {
+          "brier": 0.13098851711397208,
+          "loss": 0.3941095166887886
+        },
+        "interaction": {
+          "brier": 0.12189035547912895,
+          "loss": 0.3751592590322519
+        },
+        "title": {
+          "brier": 0.1302703374359686,
+          "loss": 0.39037912478673664
+        }
+      },
+      "BWV825": {
+        "base": {
+          "brier": 0.05378769945631503,
+          "loss": 0.22757955970193144
+        },
+        "interaction": {
+          "brier": 0.05854566673491277,
+          "loss": 0.21712814431516764
+        },
+        "title": {
+          "brier": 0.05549374133821864,
+          "loss": 0.23407694886195218
+        }
+      },
+      "BWV829": {
+        "base": {
+          "brier": 0.09934316599041214,
+          "loss": 0.3474020475233541
+        },
+        "interaction": {
+          "brier": 0.11352003524763649,
+          "loss": 0.43235667782515697
+        },
+        "title": {
+          "brier": 0.098781728666628,
+          "loss": 0.34768863673066963
+        }
+      },
+      "Corrette2": {
+        "base": {
+          "brier": 0.16478231222038592,
+          "loss": 0.6109371066551895
+        },
+        "interaction": {
+          "brier": 0.16362090984570213,
+          "loss": 0.6442830657605406
+        },
+        "title": {
+          "brier": 0.1617136136254568,
+          "loss": 0.581297800181704
+        }
+      },
+      "Corrette3": {
+        "base": {
+          "brier": 0.1528318777045151,
+          "loss": 0.5666721273903266
+        },
+        "interaction": {
+          "brier": 0.15052561876390025,
+          "loss": 0.5668082182488383
+        },
+        "title": {
+          "brier": 0.15122780877061523,
+          "loss": 0.5536801843456719
+        }
+      }
+    }
+  },
+  "gate": false,
+  "plan": "1b3cb0501ab16fd509440f76f3a5f0e3802e29b21a8921de992051582b4be75d",
+  "primary": {
+    "bach": {
+      "at_least_observed": 3,
+      "fraction": 0.01171875,
+      "pairs": 8,
+      "positive": 7,
+      "shift": 0.2873900405150405,
+      "swaps": 256,
+      "ties": 0
+    },
+    "corrette": {
+      "at_least_observed": 3,
+      "fraction": 0.75,
+      "pairs": 2,
+      "positive": 1,
+      "shift": -0.031196581196581197,
+      "swaps": 4,
+      "ties": 0
+    },
+    "excluded": [
+      "BWV828"
+    ],
+    "pair_pass": false
+  },
+  "sensitivity": {
+    "distinct_all": {
+      "bach": {
+        "at_least_observed": 11,
+        "fraction": 0.021484375,
+        "pairs": 9,
+        "positive": 7,
+        "shift": 0.16041372627540737,
+        "swaps": 512,
+        "ties": 0
+      },
+      "corrette": {
+        "at_least_observed": 4,
+        "fraction": 1.0,
+        "pairs": 2,
+        "positive": 0,
+        "shift": -0.09684949553370606,
+        "swaps": 4,
+        "ties": 0
+      },
+      "excluded": [],
+      "pair_pass": false
+    },
+    "no_shared": {
+      "bach": {
+        "at_least_observed": 3,
+        "fraction": 0.01171875,
+        "pairs": 8,
+        "positive": 7,
+        "shift": 0.2873900405150405,
+        "swaps": 256,
+        "ties": 0
+      },
+      "corrette": {
+        "at_least_observed": 3,
+        "fraction": 0.75,
+        "pairs": 2,
+        "positive": 1,
+        "shift": -0.031196581196581197,
+        "swaps": 4,
+        "ties": 0
+      },
+      "excluded": [
+        "BWV828"
+      ],
+      "pair_pass": false
+    },
+    "relaxed": {
+      "bach": {
+        "at_least_observed": 1,
+        "fraction": 0.00390625,
+        "pairs": 8,
+        "positive": 8,
+        "shift": 0.4012789294039294,
+        "swaps": 256,
+        "ties": 0
+      },
+      "corrette": {
+        "at_least_observed": 3,
+        "fraction": 0.75,
+        "pairs": 2,
+        "positive": 1,
+        "shift": -0.031196581196581197,
+        "swaps": 4,
+        "ties": 0
+      },
+      "excluded": [
+        "BWV828"
+      ],
+      "pair_pass": false
+    }
+  },
+  "suites": {
+    "BWV809": {
+      "effect": 0.5769230769230769,
+      "minuet": {
+        "carry": [
+          1,
+          0
+        ],
+        "complete": 160,
+        "distinct_used": 14,
+        "eligible": [
+          13,
+          13
+        ],
+        "shift": -0.07692307692307693
+      },
+      "sarabande": {
+        "carry": [
+          0,
+          4
+        ],
+        "complete": 48,
+        "distinct_used": 8,
+        "eligible": [
+          8,
+          8
+        ],
+        "shift": 0.5
+      }
+    },
+    "BWV812": {
+      "effect": 0.5972222222222222,
+      "minuet": {
+        "carry": [
+          2,
+          0
+        ],
+        "complete": 128,
+        "distinct_used": 9,
+        "eligible": [
+          9,
+          7
+        ],
+        "shift": -0.2222222222222222
+      },
+      "sarabande": {
+        "carry": [
+          0,
+          3
+        ],
+        "complete": 48,
+        "distinct_used": 8,
+        "eligible": [
+          6,
+          8
+        ],
+        "shift": 0.375
+      }
+    },
+    "BWV813": {
+      "effect": 0.25,
+      "minuet": {
+        "carry": [
+          1,
+          0
+        ],
+        "complete": 64,
+        "distinct_used": 8,
+        "eligible": [
+          8,
+          7
+        ],
+        "shift": -0.125
+      },
+      "sarabande": {
+        "carry": [
+          0,
+          1
+        ],
+        "complete": 48,
+        "distinct_used": 8,
+        "eligible": [
+          4,
+          8
+        ],
+        "shift": 0.125
+      }
+    },
+    "BWV814": {
+      "effect": 0.26666666666666666,
+      "minuet": {
+        "carry": [
+          1,
+          0
+        ],
+        "complete": 156,
+        "distinct_used": 10,
+        "eligible": [
+          10,
+          9
+        ],
+        "shift": -0.1
+      },
+      "sarabande": {
+        "carry": [
+          0,
+          1
+        ],
+        "complete": 48,
+        "distinct_used": 8,
+        "eligible": [
+          7,
+          6
+        ],
+        "shift": 0.16666666666666666
+      }
+    },
+    "BWV815": {
+      "effect": 0.125,
+      "minuet": {
+        "carry": [
+          0,
+          1
+        ],
+        "complete": 32,
+        "distinct_used": 8,
+        "eligible": [
+          8,
+          8
+        ],
+        "shift": 0.125
+      },
+      "sarabande": {
+        "carry": [
+          0,
+          2
+        ],
+        "complete": 48,
+        "distinct_used": 8,
+        "eligible": [
+          8,
+          8
+        ],
+        "shift": 0.25
+      }
+    },
+    "BWV817": {
+      "effect": 0.48214285714285715,
+      "minuet": {
+        "carry": [
+          0,
+          1
+        ],
+        "complete": 48,
+        "distinct_used": 7,
+        "eligible": [
+          7,
+          7
+        ],
+        "shift": 0.14285714285714285
+      },
+      "sarabande": {
+        "carry": [
+          0,
+          5
+        ],
+        "complete": 48,
+        "distinct_used": 8,
+        "eligible": [
+          8,
+          8
+        ],
+        "shift": 0.625
+      }
+    },
+    "BWV825": {
+      "effect": 0.16783216783216784,
+      "minuet": {
+        "carry": [
+          1,
+          0
+        ],
+        "complete": 146,
+        "distinct_used": 11,
+        "eligible": [
+          11,
+          10
+        ],
+        "shift": -0.09090909090909091
+      },
+      "sarabande": {
+        "carry": [
+          0,
+          1
+        ],
+        "complete": 56,
+        "distinct_used": 13,
+        "eligible": [
+          13,
+          13
+        ],
+        "shift": 0.07692307692307693
+      }
+    },
+    "BWV828": {
+      "effect": null,
+      "minuet": {
+        "carry": [
+          1,
+          0
+        ],
+        "complete": 56,
+        "distinct_used": 5,
+        "eligible": [
+          5,
+          3
+        ],
+        "shift": null
+      },
+      "sarabande": {
+        "carry": [
+          0,
+          1
+        ],
+        "complete": 76,
+        "distinct_used": 11,
+        "eligible": [
+          10,
+          10
+        ],
+        "shift": 0.1
+      }
+    },
+    "BWV829": {
+      "effect": -0.16666666666666666,
+      "minuet": {
+        "carry": [
+          1,
+          0
+        ],
+        "complete": 100,
+        "distinct_used": 11,
+        "eligible": [
+          10,
+          10
+        ],
+        "shift": -0.1
+      },
+      "sarabande": {
+        "carry": [
+          4,
+          0
+        ],
+        "complete": 80,
+        "distinct_used": 16,
+        "eligible": [
+          15,
+          12
+        ],
+        "shift": -0.26666666666666666
+      }
+    },
+    "Corrette2": {
+      "effect": -0.09096459096459096,
+      "minuet": {
+        "carry": [
+          1,
+          0
+        ],
+        "complete": 48,
+        "distinct_used": 14,
+        "eligible": [
+          14,
+          13
+        ],
+        "shift": -0.07142857142857142
+      },
+      "sarabande": {
+        "carry": [
+          5,
+          2
+        ],
+        "complete": 16,
+        "distinct_used": 14,
+        "eligible": [
+          13,
+          9
+        ],
+        "shift": -0.1623931623931624
+      }
+    },
+    "Corrette3": {
+      "effect": 0.02857142857142857,
+      "minuet": {
+        "carry": [
+          3,
+          0
+        ],
+        "complete": 47,
+        "distinct_used": 14,
+        "eligible": [
+          14,
+          11
+        ],
+        "shift": -0.21428571428571427
+      },
+      "sarabande": {
+        "carry": [
+          4,
+          1
+        ],
+        "complete": 16,
+        "distinct_used": 14,
+        "eligible": [
+          14,
+          10
+        ],
+        "shift": -0.18571428571428572
+      }
+    }
+  }
+}

@@ -1,0 +1,333 @@
+{
+  "budget": 120,
+  "checks": {
+    "derivative_max_error": {
+      "E": 6.473404711576647e-13,
+      "V": 2.9807168018536334e-12,
+      "W": 4.188243502012412e-12,
+      "b": 1.36321683108509e-12,
+      "decay": 3.0348951975643634e-13
+    },
+    "tiny_after": 0.13905984408930203,
+    "tiny_before": 0.18428470609575068
+  },
+  "l2": [
+    0.0003,
+    0.003
+  ],
+  "models": {
+    "back8": {
+      "dev": 0.4776826144695382,
+      "files": {
+        "back8.int8.npz": {
+          "bytes": 4298,
+          "sha256": "1f06312938fb0eefa343bb523ece80a02d742c8e441e23dd65148e422bcf7604"
+        },
+        "back8.npz": {
+          "bytes": 5796,
+          "sha256": "806c4d370d224a62bec8d8a99005cad26b9580d114ba9375ae95d7287a833572"
+        }
+      },
+      "l2": 0.003,
+      "parameters": 372,
+      "step": 5,
+      "train": 0.25439108441537095
+    },
+    "current": {
+      "dev": 0.4851973808522134,
+      "files": {
+        "current.int8.npz": {
+          "bytes": 2280,
+          "sha256": "3c571905a18f9395e412a937733783c2aadedb3dcb9b7e61a11e572917654892"
+        },
+        "current.npz": {
+          "bytes": 2546,
+          "sha256": "5774ec4d0a9144dc663f430ad324c175ed7debedaf88813e5065f49d1edec0d9"
+        }
+      },
+      "l2": 0.0003,
+      "parameters": 92,
+      "step": 10,
+      "train": 0.2553935978780688
+    },
+    "long": {
+      "dev": 0.48646877647844555,
+      "files": {
+        "long.int8.npz": {
+          "bytes": 4303,
+          "sha256": "48b14bdf41a8fd2838466a2d78386c5676e8f86c7ca6b051114d6eb2b63a775e"
+        },
+        "long.npz": {
+          "bytes": 5823,
+          "sha256": "b8fedc0ae1bb034ebdbeb097df1195de45582981c636322d2b3c32093ac67006"
+        }
+      },
+      "l2": 0.003,
+      "parameters": 372,
+      "step": 5,
+      "train": 0.25237524591885907
+    },
+    "permuted": {
+      "dev": 0.5434089948366938,
+      "files": {
+        "permuted.int8.npz": {
+          "bytes": 4305,
+          "sha256": "0c6a248a2843cbc787959b52cc9ce1fb37f22c1cfde0afe11e64e3df00d535a6"
+        },
+        "permuted.npz": {
+          "bytes": 5830,
+          "sha256": "613a90ab1d67b26b0438f9896a085e8c1c530c939f3a7afd85b239ebfd809569"
+        }
+      },
+      "l2": 0.003,
+      "parameters": 372,
+      "step": 35,
+      "train": 0.2866576331541053
+    },
+    "recent": {
+      "dev": 0.47456749038746504,
+      "files": {
+        "recent.int8.npz": {
+          "bytes": 2873,
+          "sha256": "e0276732ff98855d107d022a0ff8929dcc1aaf2a1585722d9b3f8fd6128d9f2c"
+        },
+        "recent.npz": {
+          "bytes": 3713,
+          "sha256": "4f1fa97a59a0e4462598c1796671d1e18f0322828c0e97e411d0b6b27805f303"
+        }
+      },
+      "l2": 0.003,
+      "parameters": 180,
+      "step": 5,
+      "train": 0.25547945730965366
+    },
+    "score": {
+      "dev": 0.5572066764903563,
+      "files": {
+        "score.int8.npz": {
+          "bytes": 1990,
+          "sha256": "9e1f51df899e06b45deaead58a3e34bfe03ece86e26ac984cc8ddfe7e0e5e731"
+        },
+        "score.npz": {
+          "bytes": 2006,
+          "sha256": "3f11c7b938446291d1435413ca4d313a1b902735c78a68bf4062d9e5d8a77099"
+        }
+      },
+      "l2": 0.0003,
+      "parameters": 56,
+      "step": 5,
+      "train": 0.2780550868151115
+    }
+  },
+  "numpy": "2.4.2",
+  "plan": "32f81242c9145861d3a80b07ee201a68c6a827862dd0dabff4bd58581c039b6d",
+  "priors": [
+    0.938767157940396,
+    0.022607152927600706,
+    0.030042149173874044,
+    0.008583539958118478
+  ],
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "seed": 22031,
+  "source": {
+    "dev": {
+      "accented": {
+        "breath": 20,
+        "full": 10,
+        "near": 305,
+        "thin": 22
+      },
+      "archive_sha256": "4cb6efca4bb28b596aa97934e41084909b1fd7bb43e2caa0c11f1e9e04dbfe8c",
+      "by_player": {
+        "1809": {
+          "breath": 9,
+          "full": 23,
+          "near": 226,
+          "thin": 32
+        },
+        "4054": {
+          "full": 2,
+          "near": 406
+        },
+        "6974": {
+          "breath": 25,
+          "full": 14,
+          "near": 301,
+          "thin": 21
+        },
+        "8352": {
+          "breath": 9,
+          "full": 2,
+          "near": 231,
+          "thin": 22
+        },
+        "8627": {
+          "breath": 1,
+          "full": 1,
+          "near": 166
+        },
+        "8780": {
+          "breath": 7,
+          "full": 15,
+          "near": 198,
+          "thin": 20
+        },
+        "9404": {
+          "breath": 24,
+          "full": 7,
+          "near": 346,
+          "thin": 27
+        }
+      },
+      "by_work": {
+        "4": {
+          "breath": 75,
+          "full": 64,
+          "near": 1874,
+          "thin": 122
+        }
+      },
+      "counts": {
+        "annotated_takes": 7,
+        "estimated_takes": 28,
+        "joins": 3710,
+        "used": 2135
+      },
+      "dependencies": {
+        "player/align.py": "cd5e7578e85f2f32db9ce0349c51e2f8225802116704a3ee65fee9932bd7ba20",
+        "player/corpus.py": "5b50d92d4b4f39f34fec3351490c07cb7409eff9e99eb52fceb85a04312799ec",
+        "player/legacy/score.py": "31dc359e9392627590831679d3b958e5d1407ba4b353311b52a1d8633fdd2647",
+        "pretrain/round022/movement/extract22.py": "737b1c8bcb04a45c9705bb092373420813a73e295fadeecce224dd5336b12a6f",
+        "pretrain/round022/movement/movement22.py": "f9ae96888fcf00e1f7c97dfc60ab9fada1a451165a62bb5f973e714375a58a66"
+      },
+      "excluded": {
+        "ambiguous_grip": 568,
+        "missing_anchor": 236,
+        "rest": 278,
+        "score_break": 347,
+        "time": 146
+      },
+      "outcomes": {
+        "breath": 75,
+        "full": 64,
+        "near": 1874,
+        "thin": 122
+      },
+      "players": 7,
+      "sha256": "4f87af5253b2026bf75cbbe5ffd84ef181074adca20878b46031bfa1c4022287",
+      "split": "dev",
+      "works": [
+        4
+      ]
+    },
+    "train": {
+      "accented": {
+        "breath": 139,
+        "full": 29,
+        "near": 2353,
+        "thin": 97
+      },
+      "archive_sha256": "4cb6efca4bb28b596aa97934e41084909b1fd7bb43e2caa0c11f1e9e04dbfe8c",
+      "by_player": {
+        "1809": {
+          "breath": 17,
+          "full": 7,
+          "near": 1145,
+          "thin": 19
+        },
+        "4054": {
+          "breath": 9,
+          "full": 9,
+          "near": 1259,
+          "thin": 5
+        },
+        "6974": {
+          "breath": 52,
+          "full": 15,
+          "near": 653,
+          "thin": 37
+        },
+        "8352": {
+          "breath": 26,
+          "full": 5,
+          "near": 792,
+          "thin": 38
+        },
+        "8627": {
+          "breath": 9,
+          "full": 2,
+          "near": 641,
+          "thin": 2
+        },
+        "8780": {
+          "breath": 47,
+          "full": 14,
+          "near": 865,
+          "thin": 16
+        },
+        "9404": {
+          "breath": 60,
+          "full": 16,
+          "near": 1135,
+          "thin": 52
+        }
+      },
+      "by_work": {
+        "1": {
+          "breath": 57,
+          "full": 19,
+          "near": 1918,
+          "thin": 61
+        },
+        "2": {
+          "breath": 124,
+          "full": 36,
+          "near": 2607,
+          "thin": 92
+        },
+        "3": {
+          "breath": 39,
+          "full": 13,
+          "near": 1965,
+          "thin": 16
+        }
+      },
+      "counts": {
+        "annotated_takes": 21,
+        "estimated_takes": 84,
+        "joins": 9835,
+        "used": 6947
+      },
+      "dependencies": {
+        "player/align.py": "cd5e7578e85f2f32db9ce0349c51e2f8225802116704a3ee65fee9932bd7ba20",
+        "player/corpus.py": "5b50d92d4b4f39f34fec3351490c07cb7409eff9e99eb52fceb85a04312799ec",
+        "player/legacy/score.py": "31dc359e9392627590831679d3b958e5d1407ba4b353311b52a1d8633fdd2647",
+        "pretrain/round022/movement/extract22.py": "737b1c8bcb04a45c9705bb092373420813a73e295fadeecce224dd5336b12a6f",
+        "pretrain/round022/movement/movement22.py": "f9ae96888fcf00e1f7c97dfc60ab9fada1a451165a62bb5f973e714375a58a66"
+      },
+      "excluded": {
+        "ambiguous_grip": 1092,
+        "missing_anchor": 288,
+        "rest": 746,
+        "score_break": 126,
+        "time": 636
+      },
+      "outcomes": {
+        "breath": 220,
+        "full": 68,
+        "near": 6490,
+        "thin": 169
+      },
+      "players": 7,
+      "sha256": "a0b468db667260374c5ca4976a44d3273512993d93bb31cdf046dede4a07e84e",
+      "split": "train",
+      "works": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "training_code": "270cc63b8ac50ad03eff6bfeda642affa4aae3fa8dcd8e41f6a803eb9370299c",
+  "width": 12
+}

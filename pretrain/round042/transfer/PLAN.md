@@ -1,0 +1,7 @@
+# Two ordinary statements
+
+Freeze twelve original lines before any reads. Six have eight bass entries and six have sixteen. Repeat each on both keyboards with four predetermined seed pairs. This gives 96 scheduled returns. Two earlier seeds share one following seed so a recent four-position prefix can agree while an earlier observation differs. Keep every rejection. Do not retry a seed, supply a study, inject a previous gesture or change an observation.
+
+Use ordinary reader.chains. The first request keeps one statement, with the opening two entries as preview. Give the second request its actual returned state after a JSON round trip and close the repeated line on the written tonic. Test complete MIDI and finger evidence, both actual segments, combined keyboard with the returned pause, all promises at the cut, every written retained seventh, actual terminal resolution, and history digests. Compare the R041 and R042 first statements directly, then compare measured second statements. Distinguish changes to an earlier prefix from the first affected event, later gestures, final cadence, a refusal or a change of accepted seed.
+
+Report natural agreement of earlier written contexts separately from exact agreement of played keys. Matching a prefix controls recent performance. It does not by itself prove causal use of a specific earlier event. These are paired mechanical comparisons with the same 12 lines, no human or historical evidence.

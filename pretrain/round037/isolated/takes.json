@@ -1,0 +1,182 @@
+{
+ "checkpoint": "cda27cae649ac189f9c8e60b292e66689ec0b6e799395072eee7c58099a21157",
+ "cases": {
+  "answer-organ-88-still": {
+   "seed": 28003,
+   "events": 15,
+   "contacts": 88,
+   "sha256": "3003a5b56101839146705095c656d5d37c510e4d19ace865554f10cb3e42173a",
+   "instrument": "organ"
+  },
+  "answer-organ-88-turn": {
+   "seed": 28003,
+   "events": 15,
+   "contacts": 90,
+   "sha256": "0bb6026cfcd30bb737481c72bf950bf94454ea1e27b93703cd4732945be6ef14",
+   "instrument": "organ"
+  },
+  "answer-organ-19-still": {
+   "seed": 35071,
+   "events": 21,
+   "contacts": 104,
+   "sha256": "2ed517d9830537f8290de0f302753ef5f714c66f7079f5b32f607cfb14ec84b3",
+   "instrument": "organ"
+  },
+  "answer-organ-19-turn": {
+   "seed": 35071,
+   "events": 21,
+   "contacts": 106,
+   "sha256": "2931e844ed5473e04d2886043c890bf81eb5e3b8e0e169b5d9a6cca474176d9a",
+   "instrument": "organ"
+  },
+  "answer-harpsichord-25-still": {
+   "seed": 35071,
+   "events": 11,
+   "contacts": 77,
+   "sha256": "d8189b536ffbeb05dce48daf68bb1f50b131fc01781d74b9006d3ad7724b7b7d",
+   "instrument": "harpsichord"
+  },
+  "answer-harpsichord-25-turn": {
+   "seed": 35071,
+   "events": 11,
+   "contacts": 79,
+   "sha256": "a3e640b2fee1b5c2bd57d8c05d7035dee0a2422ed826a770e956c12703c306cc",
+   "instrument": "harpsichord"
+  }
+ },
+ "probes": [
+  [
+   "answer-organ-88-still",
+   "answer-organ-88-turn",
+   4,
+   0,
+   1.2722,
+   "organ"
+  ],
+  [
+   "answer-organ-19-still",
+   "answer-organ-19-turn",
+   13,
+   0,
+   0.6207,
+   "organ"
+  ],
+  [
+   "answer-harpsichord-25-still",
+   "answer-harpsichord-25-turn",
+   4,
+   0,
+   1.105,
+   "harpsichord"
+  ]
+ ],
+ "comparisons": {},
+ "studyOnly": true,
+ "turns": {
+  "answer-organ-88": {
+   "role": 3,
+   "sign": 1,
+   "midi": "0bb6026cfcd30bb737481c72bf950bf94454ea1e27b93703cd4732945be6ef14",
+   "notes": [
+    [
+     5760,
+     6374,
+     80
+    ],
+    [
+     6394,
+     6547,
+     81
+    ],
+    [
+     6567,
+     7680,
+     80
+    ]
+   ],
+   "fingers": [
+    4,
+    5
+   ],
+   "departure_ms": 446.517,
+   "third_ms": 0.0,
+   "length_ms": 1352.228,
+   "start": 4.224953,
+   "alternate": 4.671469954166667,
+   "resume": 4.79331133125
+  },
+  "answer-organ-19": {
+   "role": 5,
+   "sign": -1,
+   "midi": "2931e844ed5473e04d2886043c890bf81eb5e3b8e0e169b5d9a6cca474176d9a",
+   "notes": [
+    [
+     16333,
+     16627,
+     67
+    ],
+    [
+     16646,
+     16794,
+     65
+    ],
+    [
+     16813,
+     17280,
+     67
+    ]
+   ],
+   "fingers": [
+    5,
+    4
+   ],
+   "departure_ms": 237.944,
+   "third_ms": 6.569,
+   "length_ms": 700.693,
+   "start": 11.833958,
+   "alternate": 12.071901664583335,
+   "resume": 12.193793051041668
+  },
+  "answer-harpsichord-25": {
+   "role": 5,
+   "sign": -1,
+   "midi": "a3e640b2fee1b5c2bd57d8c05d7035dee0a2422ed826a770e956c12703c306cc",
+   "notes": [
+    [
+     7233,
+     7661,
+     71
+    ],
+    [
+     7678,
+     7809,
+     69
+    ],
+    [
+     7826,
+     8368,
+     71
+    ]
+   ],
+   "fingers": [
+    4,
+    3
+   ],
+   "departure_ms": 393.348,
+   "third_ms": 15.635,
+   "length_ms": 1184.982,
+   "start": 6.0415575,
+   "alternate": 6.434905691666667,
+   "resume": 6.556695508333333
+  }
+ },
+ "fragments": {
+  "answer-organ-88-still": "k=Am&m=4%2F4&n=3&s=28003&b=A2*2+C3%3A6*1+D3*1+%7C+F3%3A763*2+E3%3A85%233*2&i=organ&q=86&t=micro&r=italian&c=key&e=1&p=AQMPAIwCjgGSAaECjgK5ApABiwGaAp4CqAKbAZUBxALKGy0AhgJRDIUBVAOEA0wC8AFPjAEVTRcaTxwTURcSUxUMMBCFAVEAKEwEdVMnHVEgGk8eIDIliQFNAHVRAHVKRTA1TZ8CTACBBVEAIEoLiQJTFxlRGx5PIB1RIJ8BNKQB_gFQAI4CRwKMAi2MArcCUQBJSAVMVE1IUUtLTRYeTyYbVBRETQsYTBkTShcOMBGPAUwARkgBelEAfE1ID08SDk0RD0wSDzIShgFKABRFA8gBTQGAAUwSDkoTEkgWEEcZDEgVGTUeiQJKAJoCTEdBRxUZSCQZUQ06RxISRR9XTBOvAzRJnAJEAIECRxXsAS2JApYCUQBKSAaMAlRHRlFHqAIwlAGZAUgBkwFMCYoBMpEBjAFBBo8BTQaJAUoDvAM1hgGyAkwAhgVFBK0CNMACxAJHAcMCRAK_Ag",
+  "answer-organ-88-turn": "k=Am&m=4%2F4&n=3&s=28003&b=A2*2+C3%3A6*1+D3*1+%7C+F3%3A763*2+E3%3A85%233*2&i=organ&q=86&t=micro&r=italian&c=key&e=1&p=AQMPAIwCjgGSAaECjgK5ApABiwGaAp4CqAKbAZUBxALKGy0AhgJRDIUBVAOEA0wC8AFPjAEVTRcaTxwTURcSUxUMMBCFAVEAKEwEdVMnHVEgGk8eIDIliQFNAHVRAHVKRTA1TZ8CTACBBVEAIEoLiQJTFxlRGx5PIB1RIJ8BNKQB_gFQAFZHAowCUVcWUBmcAS2cAbcCUQBJSAVMVE1IUUtLTRYeTyYbVBRETQsYTBkTShcOMBGPAUwARkgBelEAfE1ID08SDk0RD0wSDzIShgFKABRFA8gBTQGAAUwSDkoTEkgWEEcZDEgVGTUeiQJKAJoCTEdBRxUZSCQZUQ06RxISRR9XTBOvAzRJnAJEAIECRxXsAS2JApYCUQBKSAaMAlRHRlFHqAIwlAGZAUgBkwFMCYoBMpEBjAFBBo8BTQaJAUoDvAM1hgGyAkwAhgVFBK0CNMACxAJHAcMCRAK_Ag",
+  "answer-organ-19-still": "k=Fm&m=3%2F4&n=3&s=35071&b=F2*1+Ab2%3A6*1+Bb2*1+%7C+Eb3*2+Ab2*1+%7C+Db3%3A763*2+C3%3A853*1&i=organ&q=88&t=micro&r=french&c=key&e=1&p=AQMVAIwBigGGAYICkwGTAosBnAGNAY4BigKWAZkCjAGdAYQBiwGSApABtgKCHikAiwFEBYsCSALGAUEClgIsgwGFAU1FNy5FfUYAQD0JMkk5QTNEgAJGADs_DIIDQwDhAUQ0HEYgHEshfCyBAYoBSAMPRhURSBgRSRYYSx8PSREbMR2RAkgAvgNGA8sBQQH6AUToASIwJ4MBQwCLAT8CiQEpiQGSAUEDuwJEAxlNHx9LJyJJLB8sJIwBSABDRgEWRBdvTTBELkWNAT0VckYAdTN5-gE_BZsDRgMpQwLrAUgqIkkrGkggGUYlIEQlHEYhGywglQFEAJYBPAjOBjGOAZcCQQyAAkYAgAIwjQKLAT8BggFDAYoBKYoBlAFEAFBBCFtIS0U_ESFBIkAsF4MBSAd0RCUUQxcTQRYTPxUTLhaDAUEARj0CSklEHz8HFz0YIkYCYTMkkAJDCPUBPwHyAUQ8GEYfG0slfyyJAY8BSAAPPwR3RAZ8RhoKSCQPSyQIMSSjAjwA5wNGArQCQQKfAjCyArEBPwCwAUMAsQE",
+  "answer-organ-19-turn": "k=Fm&m=3%2F4&n=3&s=35071&b=F2*1+Ab2%3A6*1+Bb2*1+%7C+Eb3*2+Ab2*1+%7C+Db3%3A763*2+C3%3A853*1&i=organ&q=88&t=micro&r=french&c=key&e=1&p=AQMVAIwBigGGAYICkwGTAosBnAGNAY4BigKWAZkCjAGdAYQBiwGSApABtgKCHikAiwFEBYsCSALGAUEClgIsgwGFAU1FNy5FfUYAQD0JMkk5QTNEgAJGADs_DIIDQwDhAUQ0HEYgHEshfCyBAYoBSAMPRhURSBgRSRYYSx8PSREbMR2RAkgAvgNGA8sBQQH6AUToASIwJ4MBQwCLAT8CiQEpiQGSAUEDuwJEAxlNHx9LJyJJLB8sJIwBSABDRgEWRBdvTTBELkWNAT0VckYAdTN5-gE_BZsDRgMpQwLrAUgqIkkrGkggGUYlIEQlHEYhGywglQFEAJYBPAjOBjGOAZcCQQyAAkYAgAIwjQKLAT8BggFDAStBLRZDGUQpRJQBRABQQQhbSEtFPxEhQSJALBeDAUgHdEQlFEMXE0EWEz8VEy4WgwFBAEY9AkpJRB8_Bxc9GCJGAmEzJJACQwj1AT8B8gFEPBhGHxtLJX8siQGPAUgADz8Ed0QGfEYaCkgkD0skCDEkowI8AOcDRgK0AkECnwIwsgKxAT8AsAFDALEB",
+  "answer-harpsichord-25-still": "k=Am&m=6%2F8&n=2&s=35071&b=A2*3+%7C+D3*1.5+C3%3A6*1.5+%7C+F3%3A763*1.5+E3%3A853*1.5&i=harpsichord&q=76&t=micro&r=italian&c=key&f=A2*3&e=1&p=AQILAN4D8wHqAf0B7QH5A_0B6wHsAZEC5xstANoDRQ9ZQBelA0dOHEUgVkwLTkhQTUMZGkEhFUwVVUMLGkUh1AFIK0kyScsBSgBMQQjRAU1JIUMbEkoPIkUEFEcVGk0OTEgTEUcaITAk6AFFALsBTAXNAUACjgFBlQEhQCv0BzUj_AFKAKUBRQfNAUyiAVI0VKUBQwO-AUcDuwEt5wGpA0gAZEUJ2AJMXGFIZWRKZSVMMy5HCxFFGBRID2VDCxlBHBdDGiEyJPsBQQDjAUUAMEM6IkoRmAFFGi5HMR5IJRhHHSAwJeoBRQDdAkwCugFACLkKNeEByAFKAJkBR3YZSB0ZTApNRxMZRR0bNB_8AUMA8AFHAJECLZEC3gRFANsEOQjVBDwFzgQ",
+  "answer-harpsichord-25-turn": "k=Am&m=6%2F8&n=2&s=35071&b=A2*3+%7C+D3*1.5+C3%3A6*1.5+%7C+F3%3A763*1.5+E3%3A853*1.5&i=harpsichord&q=76&t=micro&r=italian&c=key&f=A2*3&e=1&p=AQILAN4D8wHqAf0B7QH5A_0B6wHsAZEC5xstANoDRQ9ZQBelA0dOHEUgVkwLTkhQTUMZGkEhFUwVVUMLGkUh1AFIK0kyScsBSgBMQQjRAU1JIUMbEkoPIkUEFEcVGk0OTEgTEUcaITAk6AFFALsBTAXNAUACjgFBlQEhQCv0BzUj_AFKAKUBRQfNAUyiAVI0VKUBQwO-AUcDRkVJFkcYWi2GAakDSABkRQnYAkxcYUhlZEplJUwzLkcLEUUYFEgPZUMLGUEcF0MaITIk-wFBAOMBRQAwQzoiShGYAUUaLkcxHkglGEcdIDAl6gFFAN0CTAK6AUAIuQo14QHIAUoAmQFHdhlIHRlMCk1HExlFHRs0H_wBQwDwAUcAkQItkQLeBEUA2wQ5CNUEPAXOBA"
+ },
+ "rounding_ms": 2.4980937500003186
+}

@@ -1,0 +1,77 @@
+{
+  "parent": {
+    "PDMX.csv": "30392ccf38bb63ce70e7afae70f9c88c",
+    "mxl.tar.gz": "49ffd75ecf5489c0be6d41182eb11ff7"
+  },
+  "old": "b1ec2360477897111768d91f214a6fd55d1351718ad57b77e8b927d39ea16ab8",
+  "sha256": "c2dbb74f2b3d374d8da432f3020aab3ac9209f8b8a52a8e7c6127bbbc69abce0",
+  "files": 361,
+  "decisions": {
+    "prior_match": 6,
+    "kept": 143,
+    "too_short": 5,
+    "AssertionError": 8,
+    "TypeError": 2,
+    "no_clean_bass": 5,
+    "edition_match": 190,
+    "ValueError": 2
+  },
+  "summary": {
+    "train_lower": {
+      "files": 84,
+      "groups": 84,
+      "attacks": 50653,
+      "labels": {
+        "plain": 50633,
+        "trill": 9,
+        "mordent": 4,
+        "grace": 7
+      }
+    },
+    "train_upper": {
+      "files": 84,
+      "groups": 84,
+      "attacks": 49889,
+      "labels": {
+        "plain": 49567,
+        "grace": 186,
+        "trill": 123,
+        "mordent": 11,
+        "other": 2
+      }
+    },
+    "external_lower": {
+      "files": 36,
+      "groups": 4,
+      "attacks": 3139,
+      "labels": {
+        "plain": 3100,
+        "trill": 25,
+        "other": 8,
+        "mordent": 5,
+        "grace": 1
+      }
+    },
+    "external_upper": {
+      "files": 34,
+      "groups": 4,
+      "attacks": 3506,
+      "labels": {
+        "plain": 3258,
+        "other": 50,
+        "grace": 45,
+        "trill": 121,
+        "mordent": 32
+      }
+    },
+    "fresh_lower": {
+      "files": 23,
+      "groups": 23,
+      "attacks": 3502,
+      "labels": {
+        "plain": 3496,
+        "trill": 6
+      }
+    }
+  }
+}

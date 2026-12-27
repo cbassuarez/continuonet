@@ -1,0 +1,412 @@
+{
+ "checkpoint": "9dbbd899f0ff193633ff8dbf000e1f6b631e9c3e11c460e1bfcd568ec7f43060",
+ "pairs": [
+  {
+   "name": "steps",
+   "ids": [
+    "plain-r042-steps",
+    "return-r042-steps"
+   ],
+   "event": 11,
+   "instrument": "harpsichord",
+   "sound": {
+    "start": 8.625,
+    "stop": 10.3,
+    "target": 9.43,
+    "gate": 35500,
+    "peak": 0.4001865088939667,
+    "prefix": 8.940696716308594e-8,
+    "difference": 0.36937831342220306,
+    "control": 1.7881393432617188e-7,
+    "rms": 0.0800060112255254
+   },
+   "changes": [
+    0.805,
+    3.51
+   ]
+  },
+  {
+   "ids": [
+    "r042-8-arc-a",
+    "r042-8-arc-b"
+   ],
+   "name": "8-arc",
+   "event": 9,
+   "lag": 8,
+   "cue": 1,
+   "seed": 320060,
+   "instrument": "harpsichord",
+   "identicalIntervening": 27,
+   "pitches": [
+    [
+     69,
+     74,
+     77
+    ],
+    [
+     69,
+     74,
+     77,
+     76,
+     74,
+     72,
+     71,
+     69
+    ]
+   ],
+   "cueSound": {
+    "start": 0,
+    "stop": 1.87,
+    "target": 1.03,
+    "gate": 45423,
+    "peak": 0.5082079768180847,
+    "prefix": 1.1920928955078125e-7,
+    "difference": 0.6292698383331299,
+    "control": 1.4901161193847656e-7,
+    "rms": 0.104503794053906
+   },
+   "sound": {
+    "start": 7.69,
+    "stop": 9.56,
+    "target": 8.7,
+    "gate": 44541,
+    "peak": 0.47273778915405273,
+    "prefix": 5.960464477539063e-8,
+    "difference": 0.4875573366880417,
+    "control": 1.1920928955078125e-7,
+    "rms": 0.10054861925568002
+   },
+   "changes": [
+    6.74,
+    9.64
+   ]
+  },
+  {
+   "ids": [
+    "r042-8-organ-a",
+    "r042-8-organ-b"
+   ],
+   "name": "8-organ",
+   "event": 9,
+   "lag": 8,
+   "cue": 1,
+   "seed": 320085,
+   "instrument": "organ",
+   "identicalIntervening": 50,
+   "pitches": [
+    [
+     75
+    ],
+    [
+     77,
+     75,
+     77,
+     75,
+     77,
+     75
+    ]
+   ],
+   "cueSound": {
+    "start": 0,
+    "stop": 2.11,
+    "target": 1.415,
+    "gate": 62402,
+    "peak": 0.32692739367485046,
+    "prefix": 8.940696716308594e-8,
+    "difference": 0.15054110437631607,
+    "control": 1.1920928955078125e-7,
+    "rms": 0.061796200694271046
+   },
+   "sound": {
+    "start": 8.625,
+    "stop": 10.705,
+    "target": 9.92,
+    "gate": 57110,
+    "peak": 0.31612369418144226,
+    "prefix": 7.450580596923828e-8,
+    "difference": 0.24327446892857552,
+    "control": 2.086162567138672e-7,
+    "rms": 0.08758902794074369
+   },
+   "changes": [
+    13.145,
+    16.255
+   ]
+  },
+  {
+   "ids": [
+    "r042-16-rise-a",
+    "r042-16-rise-b"
+   ],
+   "name": "16-rise",
+   "event": 17,
+   "lag": 16,
+   "cue": 1,
+   "seed": 427025,
+   "instrument": "harpsichord",
+   "identicalIntervening": 85,
+   "pitches": [
+    [
+     79,
+     72,
+     75
+    ],
+    [
+     72,
+     79,
+     77,
+     75
+    ]
+   ],
+   "cueSound": {
+    "start": 0,
+    "stop": 2.11,
+    "target": 1.415,
+    "gate": 62402,
+    "peak": 0.4260048568248749,
+    "prefix": 8.940696716308594e-8,
+    "difference": 0.3295481577515602,
+    "control": 5.662441253662109e-7,
+    "rms": 0.05987248949076675
+   },
+   "sound": {
+    "start": 17.25,
+    "stop": 19.495,
+    "target": 18.67,
+    "gate": 62622,
+    "peak": 0.4450235962867737,
+    "prefix": 2.086162567138672e-7,
+    "difference": 0.5214887112379074,
+    "control": 0.0000011026859283447266,
+    "rms": 0.08060341992592393
+   },
+   "changes": [
+    19.81,
+    23.085
+   ]
+  }
+ ],
+ "jobs": {
+  "plain-r042-steps": {
+   "codecError": 0.0024936968750006727,
+   "entries": []
+  },
+  "return-r042-steps": {
+   "codecError": 0.0024936968750006727,
+   "entries": []
+  },
+  "r042-8-arc-a": {
+   "codecError": 0.002458156250000343,
+   "entries": [
+    {
+     "seed": 30101,
+     "keep": 4,
+     "pause": 0,
+     "source": "5c754e1aa75d6c71896fd4b8c944850edb86807f6a480a2084ba53d6ad2f7690",
+     "hand": "614677af1dcf946ca43565b409011c2244c0f33db275318454189f000e7fbe3b"
+    },
+    {
+     "seed": 310001,
+     "keep": 4,
+     "pause": 48,
+     "source": "b017ec784b9dfd8e012d39c3e669c77e0d7e02ee8b87b7b75a29f634cf88bb77",
+     "hand": "2e48e8c15e80f81479ca96b28b596587ac5ccdc7e8cfda0f15a713511cd3d6d9"
+    },
+    {
+     "seed": 320060,
+     "keep": null,
+     "pause": 73,
+     "source": "ead02dfb0b48b0145845c95bb297bfde4edc483f2b1bbc06ebc59e7236ca2363",
+     "hand": "06cff6a4ca4764351946697f98c146962f75ee31272d77daeb613059d2df8796"
+    }
+   ],
+   "drift": 0
+  },
+  "r042-8-arc-b": {
+   "codecError": 0.0024424458333331955,
+   "entries": [
+    {
+     "seed": 30101,
+     "keep": 4,
+     "pause": 0,
+     "source": "b90db56a017d8f582bba4e6e9217951af954262a1dc7d52d2049510bedf746e3",
+     "hand": "e4e07d432af5c741d812704b64cbab51962ad243e4876b41b070dcd79c3aa3f8"
+    },
+    {
+     "seed": 310001,
+     "keep": 4,
+     "pause": 48,
+     "source": "b017ec784b9dfd8e012d39c3e669c77e0d7e02ee8b87b7b75a29f634cf88bb77",
+     "hand": "74c782e935846878ce735304b7da085d662b5bed2e155d9c9e959d44b542ec27"
+    },
+    {
+     "seed": 320060,
+     "keep": null,
+     "pause": 73,
+     "source": "2d383c2a13744884d8d69b77538f32221483042e6ed625d83a27b97bfde056bb",
+     "hand": "47ebc3915f0339326b9efcebb5e7ba3ac947d4c4aaaf1068374bb3e6ef739645"
+    }
+   ],
+   "drift": 0
+  },
+  "r042-8-organ-a": {
+   "codecError": 0.0024879499999990173,
+   "entries": [
+    {
+     "seed": 30134,
+     "keep": 4,
+     "pause": 0,
+     "source": "7a6b1298fc101f18e0e24d628f427044d91e0ea28699302db2ebbe78c1e11c57",
+     "hand": "8f20b5528b6b0068413726be80cf72ad641929084b7abf2deedde46cd7e30f59"
+    },
+    {
+     "seed": 310511,
+     "keep": 4,
+     "pause": 47,
+     "source": "34c11de49b15b705756de07300a00e426279104c8d9c332f434b8da7f9b5fa1f",
+     "hand": "9ab9cbf9c34690d1aa0bc48643de76e6fb3af50d3c20a567c24b86bbb1089ebc"
+    },
+    {
+     "seed": 320085,
+     "keep": null,
+     "pause": 46,
+     "source": "2db856536c04483d593532bf9d6c283e4a30f9da717ce695871e8d615a963bc2",
+     "hand": "87e5ac9701672359def71501807c2c9c3f4467e2faaa28b33e45426b35be76ec"
+    }
+   ],
+   "drift": 0
+  },
+  "r042-8-organ-b": {
+   "codecError": 0.0024879499999990173,
+   "entries": [
+    {
+     "seed": 30134,
+     "keep": 4,
+     "pause": 0,
+     "source": "ab35c94a33a9bff9a9a74643588dea1969b40a9af8049ebdf0f8f5156cde3b6e",
+     "hand": "fb62d249d131eee07425944c6dea9cb5355085f855c5e7fc3cfb47c6f9053412"
+    },
+    {
+     "seed": 310511,
+     "keep": 4,
+     "pause": 47,
+     "source": "34c11de49b15b705756de07300a00e426279104c8d9c332f434b8da7f9b5fa1f",
+     "hand": "68e1db22d959cb0a8ea0e93d24ca1e6f740718a83ff6b1f96b345bcc6e054bb5"
+    },
+    {
+     "seed": 320085,
+     "keep": null,
+     "pause": 46,
+     "source": "b952c8411ac000b941e65b183b5aa753d3909485d543e132004acdf39aa27b38",
+     "hand": "13077a2a71bf3f92569205f0d4df8e4bfdadcdc3599d69c6918cf69e41a833d8"
+    }
+   ],
+   "drift": 0
+  },
+  "r042-16-rise-a": {
+   "codecError": 0.002483000000000679,
+   "entries": [
+    {
+     "seed": 30134,
+     "keep": 4,
+     "pause": 0,
+     "source": "4a15ee0fb238b52939f1b0cad57ec1ae7fec2e87b3ee476ea987a0820361e1fd",
+     "hand": "cbad3147619bc560664d3beb263538913d38efaf078480d428860ef57d5cb4d8"
+    },
+    {
+     "seed": 310501,
+     "keep": 4,
+     "pause": 0,
+     "source": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+     "hand": "a1c6b6e7ad6cfc23b2a6525da57cb710adc4c2f42913a0e6a4e8cf28f8c1870b"
+    },
+    {
+     "seed": 310502,
+     "keep": 4,
+     "pause": 0,
+     "source": "6847e1d90d460e4bd67becc5720f9f0393ddd3a2a289710784d1ced364a2fe86",
+     "hand": "59c466fd20d6a42e4c39d3339a5e001327f2d0a64686710c8b3ca38370aee9cf"
+    },
+    {
+     "seed": 310503,
+     "keep": 4,
+     "pause": 0,
+     "source": "2b2a585d899cd7b25f7e298ed8922db35c255f2521b0c23f913fa1fa2e0eab93",
+     "hand": "d29b296508ddf5a79741a0e3c488862be787f1b3c1946f81f88067331d2e07eb"
+    },
+    {
+     "seed": 427025,
+     "keep": null,
+     "pause": 0,
+     "source": "529c31a0d4866ae37eeb245ddff04ff9e4d85173ed2e0cc5c8ec5ac1ca3f5528",
+     "hand": "93f3de2cb2ee081eeeb4187908180f0702658585d1a21263e03a5e5f08b202bc"
+    }
+   ],
+   "drift": 0
+  },
+  "r042-16-rise-b": {
+   "codecError": 0.002483000000000679,
+   "entries": [
+    {
+     "seed": 30134,
+     "keep": 4,
+     "pause": 0,
+     "source": "6921f6cb5a610d88250cd449ef1d4c8a989c5ed42e2c1da9fdcbd05d94d22491",
+     "hand": "36c87459cf95af09054dd7e2f611dc57051d929199c7c0840e27543ff3b3d4f7"
+    },
+    {
+     "seed": 310501,
+     "keep": 4,
+     "pause": 0,
+     "source": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+     "hand": "e0ee3e1617f280a1ce358f5109d7ab13c27af7b33acab22a46bf85cf40870aa6"
+    },
+    {
+     "seed": 310502,
+     "keep": 4,
+     "pause": 0,
+     "source": "6847e1d90d460e4bd67becc5720f9f0393ddd3a2a289710784d1ced364a2fe86",
+     "hand": "49f1cccfa8803c298146a380b35aecc43e63ec413f96b6502697ce93ac1f37ad"
+    },
+    {
+     "seed": 310503,
+     "keep": 4,
+     "pause": 0,
+     "source": "2b2a585d899cd7b25f7e298ed8922db35c255f2521b0c23f913fa1fa2e0eab93",
+     "hand": "7a6859087b6e04c66ff99f144ba30e671353b8dfa1dab72ddaf0d6512470c410"
+    },
+    {
+     "seed": 427025,
+     "keep": null,
+     "pause": 0,
+     "source": "89084b28e1e4084df51467859ef9a2b3ef639734b5e616e0620b82ec8c188a0c",
+     "hand": "872d9008187fe7646d8b0a7d323eed4f6b182658de72bf657d67f6b4a45b13fa"
+    }
+   ],
+   "drift": 0
+  }
+ },
+ "files": {
+  "steps": {
+   "duration": 5.03,
+   "sha256": "9adf8bab68b64b77686fbaad4f17f40572e3c14bea5c926a45c2394edc4dd870"
+  },
+  "8-arc": {
+   "duration": 5.42,
+   "sha256": "fc3cfade3c9b80dbef374940eeec2c1354327068c405bd72d4f35e39c448b833"
+  },
+  "8-organ": {
+   "duration": 5.84,
+   "sha256": "a34e5e06d2e776acf03ba65d4abf2a006e1ece05755e4ed4a5390f25e2787439"
+  },
+  "16-rise": {
+   "duration": 6.17,
+   "sha256": "178bfa5a777d6fff3546bef60cee6a0f3cf6e057cabc3c462590d0b9ca9455a8"
+  },
+  "continuonet-memory": {
+   "duration": 24.56,
+   "sha256": "e9f654b322517dc477be2141f2585d7fdbe8d16704e9c771415ee48cdb47861e"
+  }
+ },
+ "errors": []
+}

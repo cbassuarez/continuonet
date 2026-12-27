@@ -1,0 +1,554 @@
+{
+ "audit": {
+  "1": {
+   "anticipatory": 187,
+   "bad_width_or_repeat": 1,
+   "free": 126,
+   "inner": 24,
+   "not_overlapping": 6,
+   "observed": 292,
+   "other": 125,
+   "released": 17,
+   "takes": 35,
+   "three": 873,
+   "two_candidates": 486,
+   "windows": 2716
+  },
+  "2": {
+   "anticipatory": 464,
+   "bad_width_or_repeat": 3,
+   "free": 194,
+   "inner": 52,
+   "not_overlapping": 11,
+   "observed": 591,
+   "other": 329,
+   "released": 16,
+   "takes": 35,
+   "three": 1278,
+   "two_candidates": 1069,
+   "windows": 3671
+  },
+  "3": {
+   "anticipatory": 351,
+   "free": 83,
+   "inner": 12,
+   "not_overlapping": 13,
+   "observed": 221,
+   "other": 124,
+   "released": 2,
+   "takes": 35,
+   "three": 1284,
+   "two_candidates": 585,
+   "windows": 2647
+  },
+  "4": {
+   "anticipatory": 290,
+   "bad_width_or_repeat": 18,
+   "free": 116,
+   "inner": 29,
+   "not_overlapping": 2,
+   "observed": 421,
+   "other": 261,
+   "released": 15,
+   "takes": 35,
+   "three": 908,
+   "two_candidates": 731,
+   "windows": 2826
+  },
+  "5": {
+   "anticipatory": 590,
+   "bad_width_or_repeat": 4,
+   "free": 232,
+   "inner": 82,
+   "not_overlapping": 14,
+   "observed": 588,
+   "other": 259,
+   "released": 15,
+   "takes": 35,
+   "three": 1363,
+   "two_candidates": 1196,
+   "windows": 4262
+  }
+ },
+ "inputs": {
+  "local/round022/gesture/rows.jsonl": "7c29769b84f1e339f532b9e5693b01ac4b99af494093e9f5e1a2fdb274847f70",
+  "local/work/acord.zip": "4cb6efca4bb28b596aa97934e41084909b1fd7bb43e2caa0c11f1e9e04dbfe8c",
+  "local/work/aligned.json": "ba605458b160fabceb1692aaa047043f9b1a34dab3abdd76b483834e6a6a3c7f",
+  "player/align.py": "cd5e7578e85f2f32db9ce0349c51e2f8225802116704a3ee65fee9932bd7ba20",
+  "player/corpus.py": "5b50d92d4b4f39f34fec3351490c07cb7409eff9e99eb52fceb85a04312799ec",
+  "player/legacy/score.py": "31dc359e9392627590831679d3b958e5d1407ba4b353311b52a1d8633fdd2647",
+  "pretrain/microrhythm/pair_scan.py": "565b2c989e3f1cc85263ce244ef017412c1da7f85f87ee974c649d3ca5f8b3b2"
+ },
+ "sensitivity": {
+  "1": {
+   "anticipated": {
+    "compact": 31
+   },
+   "post": {
+    "compact": 22,
+    "down": 1,
+    "up": 1
+   },
+   "post80": {
+    "compact": 19,
+    "down": 1
+   }
+  },
+  "2": {
+   "anticipated": {
+    "compact": 83,
+    "up": 1
+   },
+   "post": {
+    "compact": 46,
+    "down": 1,
+    "up": 5
+   },
+   "post80": {
+    "compact": 43,
+    "down": 1,
+    "up": 3
+   }
+  },
+  "3": {
+   "anticipated": {
+    "compact": 43,
+    "up": 1
+   },
+   "post": {
+    "compact": 12
+   },
+   "post80": {
+    "compact": 11
+   }
+  },
+  "4": {
+   "anticipated": {
+    "compact": 38
+   },
+   "post": {
+    "compact": 27,
+    "up": 2
+   },
+   "post80": {
+    "compact": 19
+   }
+  },
+  "5": {
+   "anticipated": {
+    "compact": 117,
+    "up": 2
+   },
+   "post": {
+    "compact": 81,
+    "up": 1
+   },
+   "post80": {
+    "compact": 72,
+    "up": 1
+   }
+  }
+ },
+ "support": {
+  "1": {
+   "all": {
+    "compact": {
+     "n": 203,
+     "players": 6,
+     "sites": 61
+    },
+    "down": {
+     "n": 6,
+     "players": 3,
+     "sites": 5
+    },
+    "up": {
+     "n": 83,
+     "players": 6,
+     "sites": 33
+    }
+   },
+   "free": {
+    "compact": {
+     "n": 101,
+     "players": 6,
+     "sites": 47
+    },
+    "down": {
+     "n": 2,
+     "players": 2,
+     "sites": 2
+    },
+    "up": {
+     "n": 23,
+     "players": 5,
+     "sites": 16
+    }
+   },
+   "inner": {
+    "compact": {
+     "n": 22,
+     "players": 3,
+     "sites": 17
+    },
+    "down": {
+     "n": 1,
+     "players": 1,
+     "sites": 1
+    },
+    "up": {
+     "n": 1,
+     "players": 1,
+     "sites": 1
+    }
+   },
+   "other": {
+    "compact": {
+     "n": 71,
+     "players": 6,
+     "sites": 39
+    },
+    "down": {
+     "n": 3,
+     "players": 1,
+     "sites": 3
+    },
+    "up": {
+     "n": 51,
+     "players": 5,
+     "sites": 25
+    }
+   },
+   "released": {
+    "compact": {
+     "n": 9,
+     "players": 2,
+     "sites": 8
+    },
+    "up": {
+     "n": 8,
+     "players": 1,
+     "sites": 7
+    }
+   },
+   "sites": 67,
+   "takes": 35
+  },
+  "2": {
+   "all": {
+    "compact": {
+     "n": 398,
+     "players": 7,
+     "sites": 96
+    },
+    "down": {
+     "n": 9,
+     "players": 3,
+     "sites": 9
+    },
+    "up": {
+     "n": 184,
+     "players": 7,
+     "sites": 63
+    }
+   },
+   "free": {
+    "compact": {
+     "n": 141,
+     "players": 7,
+     "sites": 73
+    },
+    "down": {
+     "n": 1,
+     "players": 1,
+     "sites": 1
+    },
+    "up": {
+     "n": 52,
+     "players": 6,
+     "sites": 35
+    }
+   },
+   "inner": {
+    "compact": {
+     "n": 46,
+     "players": 5,
+     "sites": 34
+    },
+    "down": {
+     "n": 1,
+     "players": 1,
+     "sites": 1
+    },
+    "up": {
+     "n": 5,
+     "players": 2,
+     "sites": 4
+    }
+   },
+   "other": {
+    "compact": {
+     "n": 206,
+     "players": 6,
+     "sites": 77
+    },
+    "down": {
+     "n": 6,
+     "players": 2,
+     "sites": 6
+    },
+    "up": {
+     "n": 117,
+     "players": 6,
+     "sites": 51
+    }
+   },
+   "released": {
+    "compact": {
+     "n": 5,
+     "players": 4,
+     "sites": 5
+    },
+    "down": {
+     "n": 1,
+     "players": 1,
+     "sites": 1
+    },
+    "up": {
+     "n": 10,
+     "players": 4,
+     "sites": 9
+    }
+   },
+   "sites": 100,
+   "takes": 32
+  },
+  "3": {
+   "all": {
+    "compact": {
+     "n": 201,
+     "players": 7,
+     "sites": 62
+    },
+    "down": {
+     "n": 9,
+     "players": 4,
+     "sites": 7
+    },
+    "up": {
+     "n": 11,
+     "players": 5,
+     "sites": 9
+    }
+   },
+   "free": {
+    "compact": {
+     "n": 78,
+     "players": 5,
+     "sites": 40
+    },
+    "down": {
+     "n": 1,
+     "players": 1,
+     "sites": 1
+    },
+    "up": {
+     "n": 4,
+     "players": 2,
+     "sites": 4
+    }
+   },
+   "inner": {
+    "compact": {
+     "n": 12,
+     "players": 3,
+     "sites": 11
+    }
+   },
+   "other": {
+    "compact": {
+     "n": 110,
+     "players": 6,
+     "sites": 52
+    },
+    "down": {
+     "n": 7,
+     "players": 2,
+     "sites": 5
+    },
+    "up": {
+     "n": 7,
+     "players": 4,
+     "sites": 5
+    }
+   },
+   "released": {
+    "compact": {
+     "n": 1,
+     "players": 1,
+     "sites": 1
+    },
+    "down": {
+     "n": 1,
+     "players": 1,
+     "sites": 1
+    }
+   },
+   "sites": 66,
+   "takes": 32
+  },
+  "4": {
+   "all": {
+    "compact": {
+     "n": 257,
+     "players": 6,
+     "sites": 78
+    },
+    "down": {
+     "n": 9,
+     "players": 4,
+     "sites": 5
+    },
+    "up": {
+     "n": 155,
+     "players": 6,
+     "sites": 50
+    }
+   },
+   "free": {
+    "compact": {
+     "n": 83,
+     "players": 6,
+     "sites": 47
+    },
+    "up": {
+     "n": 33,
+     "players": 5,
+     "sites": 21
+    }
+   },
+   "inner": {
+    "compact": {
+     "n": 27,
+     "players": 4,
+     "sites": 19
+    },
+    "up": {
+     "n": 2,
+     "players": 2,
+     "sites": 2
+    }
+   },
+   "other": {
+    "compact": {
+     "n": 140,
+     "players": 6,
+     "sites": 62
+    },
+    "down": {
+     "n": 9,
+     "players": 4,
+     "sites": 5
+    },
+    "up": {
+     "n": 112,
+     "players": 6,
+     "sites": 45
+    }
+   },
+   "released": {
+    "compact": {
+     "n": 7,
+     "players": 3,
+     "sites": 7
+    },
+    "up": {
+     "n": 8,
+     "players": 1,
+     "sites": 5
+    }
+   },
+   "sites": 83,
+   "takes": 32
+  },
+  "5": {
+   "all": {
+    "compact": {
+     "n": 424,
+     "players": 7,
+     "sites": 104
+    },
+    "down": {
+     "n": 10,
+     "players": 5,
+     "sites": 9
+    },
+    "up": {
+     "n": 154,
+     "players": 6,
+     "sites": 60
+    }
+   },
+   "free": {
+    "compact": {
+     "n": 184,
+     "players": 7,
+     "sites": 80
+    },
+    "down": {
+     "n": 3,
+     "players": 3,
+     "sites": 3
+    },
+    "up": {
+     "n": 45,
+     "players": 5,
+     "sites": 31
+    }
+   },
+   "inner": {
+    "compact": {
+     "n": 81,
+     "players": 6,
+     "sites": 37
+    },
+    "up": {
+     "n": 1,
+     "players": 1,
+     "sites": 1
+    }
+   },
+   "other": {
+    "compact": {
+     "n": 147,
+     "players": 7,
+     "sites": 71
+    },
+    "down": {
+     "n": 7,
+     "players": 2,
+     "sites": 6
+    },
+    "up": {
+     "n": 105,
+     "players": 6,
+     "sites": 47
+    }
+   },
+   "released": {
+    "compact": {
+     "n": 12,
+     "players": 3,
+     "sites": 10
+    },
+    "up": {
+     "n": 3,
+     "players": 2,
+     "sites": 3
+    }
+   },
+   "sites": 112,
+   "takes": 34
+  }
+ }
+}

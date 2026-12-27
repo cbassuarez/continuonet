@@ -1,0 +1,7 @@
+## Secondary check after seeing sparse longer single-harmony counts
+
+With no training runs of ≥6 in the single-harmony screen, check how many longer arpeggios span real bass changes. Retain the same screen for every attack against the then-current written harmony. Combine only verified contiguous measured bass intervals, never skip attacks at a change, use the same 45 ms anticipation and compact filter. Count runs of ≥6 with a change of bass, with a direction reversal or repeated key, and with all successive gaps between 60 and 260 ms. Report the handful separately, no refits or recovered claims. Overlapping single-bass evidence remains in the primary comparison.
+
+## Secondary implementation check after the broad timing comparisons
+
+Use the exact pinned R048 fresh attacks on 004 and 005 and the sealed R049 twelve timing atoms. Compare their two-gap energy score with that from retaining widths and substituting the four pooled fractions drawn independently, from multiplying both R049 gaps by the estimated pooled and within-player beat scaling factors, and from retaining empirical training width-and-split triples. Keep each model separate. Use observed quarter duration as an oracle for scaling and the previous verified interval as a causal check where possible. No replacement on a 240 ms overrun. Measure lost mass by timing alone, do not simulate a hypothetical player's acceptance. A broad prediction does not license changes to the original fresh setting unless score and support survive there.

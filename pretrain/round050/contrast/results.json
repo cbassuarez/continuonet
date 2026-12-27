@@ -1,0 +1,520 @@
+{
+ "archive": "e6a92a90f964bddeca40fd9a7005a5454688708e02c7f2b83783f4bd3ef4d691",
+ "exercises": [
+  "C3 A2 D3 | E3:6 F3 G2",
+  "F3 E3:6 A2 | D3 F3 G2",
+  "F3*1.5 E3:6*1.5 | A2*1.5 D3*1.5 | F3*1.5 G2*1.5",
+  "C3*2 E3:6*2 F3*2 | A2*2 D3*2 G2*2"
+ ],
+ "3/4": {
+  "counts": {
+   "requested": 80,
+   "played": 80,
+   "bass_changed": 0,
+   "other_left_changed": 0,
+   "right_changed": 0,
+   "approved": 80,
+   "midi_changed": 0,
+   "tempo_changed": 0,
+   "assignments_changed": 0,
+   "head1_shared": 77,
+   "head1_p_changed": 74,
+   "head2_shared": 44,
+   "head2_p_changed": 20
+  },
+  "aliases": {
+   "chacona": {
+    "canonical": "chaconne",
+    "error": null,
+    "identical": true,
+    "sha": "a76cead983d60ddcf04a3822764fb8cf9a0d49d1eec6f5fa6781cb58ab1d5383"
+   },
+   "chacone": {
+    "canonical": "chaconne",
+    "error": null,
+    "identical": true,
+    "sha": "a76cead983d60ddcf04a3822764fb8cf9a0d49d1eec6f5fa6781cb58ab1d5383"
+   },
+   "ciaccona": {
+    "canonical": "chaconne",
+    "error": null,
+    "identical": true,
+    "sha": "a76cead983d60ddcf04a3822764fb8cf9a0d49d1eec6f5fa6781cb58ab1d5383"
+   },
+   "ciacona": {
+    "canonical": "chaconne",
+    "error": null,
+    "identical": true,
+    "sha": "a76cead983d60ddcf04a3822764fb8cf9a0d49d1eec6f5fa6781cb58ab1d5383"
+   },
+   "pasacalle": {
+    "canonical": "passacaille",
+    "error": null,
+    "identical": true,
+    "sha": "a76cead983d60ddcf04a3822764fb8cf9a0d49d1eec6f5fa6781cb58ab1d5383"
+   },
+   "passacaglia": {
+    "canonical": "passacaille",
+    "error": null,
+    "identical": true,
+    "sha": "a76cead983d60ddcf04a3822764fb8cf9a0d49d1eec6f5fa6781cb58ab1d5383"
+   },
+   "passacalio": {
+    "canonical": "passacaille",
+    "error": null,
+    "identical": true,
+    "sha": "a76cead983d60ddcf04a3822764fb8cf9a0d49d1eec6f5fa6781cb58ab1d5383"
+   }
+  },
+  "contrasts": [],
+  "failed": []
+ },
+ "6/8": {
+  "counts": {
+   "requested": 80,
+   "played": 80,
+   "bass_changed": 0,
+   "other_left_changed": 1,
+   "right_changed": 2,
+   "approved": 80,
+   "midi_changed": 2,
+   "tempo_changed": 2,
+   "assignments_changed": 2,
+   "head1_shared": 77,
+   "head1_p_changed": 75,
+   "head2_shared": 43,
+   "head2_p_changed": 18
+  },
+  "aliases": {
+   "giga": {
+    "canonical": "gigue",
+    "error": null,
+    "identical": true,
+    "sha": "869b76ad7de22d1b6b56496b1f3addb4e5d73144a27c5934087dcab0db823097"
+   },
+   "jig": {
+    "canonical": "gigue",
+    "error": null,
+    "identical": true,
+    "sha": "869b76ad7de22d1b6b56496b1f3addb4e5d73144a27c5934087dcab0db823097"
+   },
+   "siciliana": {
+    "canonical": "sicilienne",
+    "error": null,
+    "identical": true,
+    "sha": "869b76ad7de22d1b6b56496b1f3addb4e5d73144a27c5934087dcab0db823097"
+   },
+   "siciliano": {
+    "canonical": "sicilienne",
+    "error": null,
+    "identical": true,
+    "sha": "869b76ad7de22d1b6b56496b1f3addb4e5d73144a27c5934087dcab0db823097"
+   },
+   "siciliene": {
+    "canonical": "sicilienne",
+    "error": null,
+    "identical": true,
+    "sha": "869b76ad7de22d1b6b56496b1f3addb4e5d73144a27c5934087dcab0db823097"
+   }
+  },
+  "contrasts": [
+   {
+    "id": "1-6-50115",
+    "cfg": {
+     "bpm": 80,
+     "finish": "C3*3",
+     "florid": 1,
+     "instrument": "harpsichord",
+     "key": "C",
+     "meter": "6/8",
+     "passes": 1,
+     "school": "continuo",
+     "seed": 50115,
+     "text": "C3 A2 D3 | E3:6 F3 G2",
+     "timing": "micro"
+    },
+    "decision": {
+     "sha": [
+      "646d3e63ff76730425561eb09552d0ded19b2192431ff92d49f2cde6a14afb19",
+      "6245bc1bcdfbbf531d879fc82f02c0cbc2af1285b492353bca11802c0dd24f84"
+     ],
+     "slot": 2,
+     "head": 1,
+     "votes": [
+      {
+       "chosen": 2,
+       "head": 1,
+       "slot": 2,
+       "stage": "vote",
+       "tilt": [
+        0.0,
+        0.0,
+        0.3986067153262517
+       ]
+      },
+      {
+       "chosen": 1,
+       "head": 1,
+       "slot": 2,
+       "stage": "vote",
+       "tilt": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "noise": [
+      -1.3615747387261043,
+      3.9201628935358466,
+      2.358927702410538
+     ],
+     "logits": [
+      [
+       0.24907498357432095,
+       -3.370761100014524,
+       -1.4689451877076751
+      ],
+      [
+       0.24907498357432095,
+       -3.370761100014524,
+       -1.867551903033927
+      ]
+     ],
+     "local_retries": [
+      [],
+      []
+     ]
+    },
+    "slot_changes": [
+     2,
+     3,
+     5,
+     6
+    ],
+    "event_clock_diff_ms": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     -9.452,
+     -8.843,
+     -8.689
+    ],
+    "max_abs_clock_diff_ms": 10.745,
+    "lead_ms": 1605.156,
+    "actions_at_first": [
+     [
+      [
+       2,
+       57,
+       1940,
+       2109,
+       "practice"
+      ],
+      [
+       2,
+       62,
+       2069,
+       2648,
+       "spread"
+      ],
+      [
+       2,
+       65,
+       2086,
+       2688,
+       "spread"
+      ],
+      [
+       2,
+       59,
+       2133,
+       2269,
+       "practice"
+      ],
+      [
+       2,
+       57,
+       2293,
+       2377,
+       "practice"
+      ],
+      [
+       2,
+       55,
+       2401,
+       2543,
+       "practice"
+      ],
+      [
+       2,
+       57,
+       2567,
+       2848,
+       "practice"
+      ]
+     ],
+     [
+      [
+       2,
+       57,
+       1940,
+       2691,
+       "spread"
+      ],
+      [
+       2,
+       62,
+       2069,
+       2648,
+       "spread"
+      ],
+      [
+       2,
+       65,
+       2086,
+       2688,
+       "spread"
+      ]
+     ]
+    ],
+    "later_assignment_equal": false,
+    "left_differences": [
+     [
+      [
+       5816,
+       8600,
+       36,
+       1
+      ]
+     ],
+     [
+      [
+       5821,
+       8600,
+       36,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "1-6-50117",
+    "cfg": {
+     "bpm": 80,
+     "finish": "C3*3",
+     "florid": 1,
+     "instrument": "harpsichord",
+     "key": "C",
+     "meter": "6/8",
+     "passes": 1,
+     "school": "continuo",
+     "seed": 50117,
+     "text": "C3 A2 D3 | E3:6 F3 G2",
+     "timing": "micro"
+    },
+    "decision": {
+     "sha": [
+      "32a71853f85a2182603741a2d6bb1be934102db030daacbbb00f365779592a4f",
+      "6de1e0c4e218b9b515922e89ddd592bb866859dae79aaeda2f95e2d0335b0004"
+     ],
+     "slot": 0,
+     "head": 2,
+     "votes": [
+      {
+       "chosen": 2,
+       "head": 2,
+       "slot": 0,
+       "stage": "vote",
+       "tilt": [
+        -0.18063060550747514,
+        -0.11903052818974018,
+        0.2870650944166807
+       ]
+      },
+      {
+       "chosen": 1,
+       "head": 2,
+       "slot": 0,
+       "stage": "vote",
+       "tilt": [
+        -0.14117661416890362,
+        -0.07820116649685084,
+        0.21454389826318157
+       ]
+      }
+     ],
+     "noise": [
+      -1.4899988810078917,
+      0.29289772095307814,
+      -0.5375983688811695
+     ],
+     "logits": [
+      [
+       0.19739214254824913,
+       0.5988397898052579,
+       1.48612958450477
+      ],
+      [
+       0.2368461338868207,
+       0.6396691514981472,
+       1.4136083883512707
+      ]
+     ],
+     "local_retries": [
+      [],
+      [
+       {
+        "reasons": [
+         {
+          "reason": "meter"
+         }
+        ],
+        "slot": 0,
+        "stage": "committed",
+        "trial": 1
+       },
+       {
+        "reasons": [
+         {
+          "reason": "meter"
+         }
+        ],
+        "slot": 0,
+        "stage": "committed",
+        "trial": 1
+       },
+       {
+        "reasons": [
+         {
+          "reason": "meter"
+         }
+        ],
+        "slot": 0,
+        "stage": "committed",
+        "trial": 1
+       }
+      ]
+     ]
+    },
+    "slot_changes": [
+     0
+    ],
+    "event_clock_diff_ms": [
+     0.0,
+     0.0,
+     -8.302,
+     -9.323,
+     -9.47,
+     -9.512,
+     -9.844
+    ],
+    "max_abs_clock_diff_ms": 10.126,
+    "lead_ms": 0.0,
+    "actions_at_first": [
+     [
+      [
+       0,
+       76,
+       5,
+       249,
+       "practice"
+      ],
+      [
+       0,
+       67,
+       14,
+       960,
+       "spread"
+      ],
+      [
+       0,
+       72,
+       28,
+       1805,
+       "spread"
+      ],
+      [
+       0,
+       77,
+       270,
+       422,
+       "practice"
+      ],
+      [
+       0,
+       76,
+       443,
+       618,
+       "practice"
+      ],
+      [
+       0,
+       74,
+       639,
+       735,
+       "practice"
+      ],
+      [
+       0,
+       76,
+       756,
+       1805,
+       "practice"
+      ]
+     ],
+     [
+      [
+       0,
+       67,
+       5,
+       960,
+       "place"
+      ],
+      [
+       0,
+       72,
+       5,
+       1805,
+       "place"
+      ],
+      [
+       0,
+       76,
+       5,
+       1805,
+       "place"
+      ]
+     ]
+    ],
+    "later_assignment_equal": true,
+    "left_differences": [
+     [],
+     []
+    ]
+   }
+  ],
+  "failed": []
+ },
+ "3/4 extra": {
+  "counts": {
+   "requested": 24,
+   "played": 24,
+   "bass_changed": 0,
+   "other_left_changed": 0,
+   "right_changed": 0,
+   "approved": 24,
+   "midi_changed": 0,
+   "tempo_changed": 0,
+   "assignments_changed": 0,
+   "head1_shared": 22,
+   "head1_p_changed": 20,
+   "head2_shared": 10,
+   "head2_p_changed": 2
+  },
+  "aliases": {},
+  "contrasts": [],
+  "failed": []
+ }
+}

@@ -1,0 +1,7 @@
+# R041 · Remember the part that actually moved
+
+An engineering repair after R040. All five panels are now exposed. Keep the nearest-tick experiment and its failures intact. No fits, changes of school or new chances to draw notes.
+
+1. Enforce the literal minimum joint interval and the minimum terminal press in integer clock units. Round a minimum number of ticks up. Verify all other dates on the candidate against the actual onset and release of its contacts.
+2. An ornament detector designed to find short fragments in an unknown texture sometimes remembered a neighboring voice, an unmarked slot or only the last two notes. After a recovered line the hand actually has three voice tracks. Require exactly one moving track. Find its family from those committed contacts, using the existing sign classes. The learned memory should get this part and this family even when the first note is long. Keep the old measurement alongside. Require independent ledger agreement after the entire performance. If the observation cannot be proved, keep the ordinary corrected reading.
+3. Check the effect on future decisions separately. Compare all exposed scores with the previous reading, exact timing alone and the native memory. Require no unaccounted changes, no new lost cadence, the same pitches afterward, no earlier release changes, the same bass and registration. Audit streams, explicit studies, evidence mutation, worker and staff independently. Keep the existing player and a single public entry point.

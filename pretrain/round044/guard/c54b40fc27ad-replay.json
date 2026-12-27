@@ -1,0 +1,291 @@
+{
+ "seal": "c54b40fc27ad6211be11c3c23b002db4ff2e3cf69b1465fb53830df6bd52f3ec",
+ "script": "42eae5b9c68741182e41048c30175b9bdefd2f6617aad5e6d5e98b32d99c9a29",
+ "reference": "9eddc3b89cc65f2d8c1b31758a9d3dc597bef01dcb3bc8b06d9bafd4dd8d56e7",
+ "jobs": 49,
+ "errors": {
+  "fault-420113": "Traceback (most recent call last):\n  File \"/Users/seb/continuonet/pretrain/round044/guard/replay.py\", line 51, in main\n    result=check(name,cfg,ref)\n  File \"/Users/seb/continuonet/pretrain/round044/guard/replay.py\", line 35, in check\n    rows=f.prior.chain(name,configs)\n  File \"/Users/seb/continuonet/pretrain/round043/guard/check.py\", line 160, in chain\n    try:p,v=proof.request(cfg,token)\n            ~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/Users/seb/continuonet/pretrain/round044/guard/replay.py\", line 31, in call\n    assert 'back44' not in p['round024']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "fault-420130": "Traceback (most recent call last):\n  File \"/Users/seb/continuonet/pretrain/round044/guard/replay.py\", line 51, in main\n    result=check(name,cfg,ref)\n  File \"/Users/seb/continuonet/pretrain/round044/guard/replay.py\", line 35, in check\n    rows=f.prior.chain(name,configs)\n  File \"/Users/seb/continuonet/pretrain/round043/guard/check.py\", line 160, in chain\n    try:p,v=proof.request(cfg,token)\n            ~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/Users/seb/continuonet/pretrain/round044/guard/replay.py\", line 31, in call\n    assert 'back44' not in p['round024']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+ },
+ "rows": {
+  "explicit-study": {
+   "jobs": 1,
+   "evidence": "489f2dc48ef314bc736ed666b711ecc5621f1deeab5abd825504b2c05a722a41",
+   "midi": "d6ce20f5645c9c1730ef8957434ff1abc87b91ebf2385977947460bd4baefa8a",
+   "ranks": 0,
+   "retained": 0,
+   "decision": null,
+   "mode": null
+  },
+  "explicit-answer": {
+   "jobs": 1,
+   "evidence": "489f2dc48ef314bc736ed666b711ecc5621f1deeab5abd825504b2c05a722a41",
+   "midi": "d6ce20f5645c9c1730ef8957434ff1abc87b91ebf2385977947460bd4baefa8a",
+   "ranks": 0,
+   "retained": 0,
+   "decision": null,
+   "mode": null
+  },
+  "explicit-off": {
+   "jobs": 1,
+   "evidence": "d18ad0f6382d5cd30b62212381a8931733b71deb3177d1139561b24af77e7b5e",
+   "midi": "d6ce20f5645c9c1730ef8957434ff1abc87b91ebf2385977947460bd4baefa8a",
+   "ranks": 0,
+   "retained": 0,
+   "decision": null,
+   "mode": null
+  },
+  "explicit-marked": {
+   "jobs": 1,
+   "evidence": "d18ad0f6382d5cd30b62212381a8931733b71deb3177d1139561b24af77e7b5e",
+   "midi": "d6ce20f5645c9c1730ef8957434ff1abc87b91ebf2385977947460bd4baefa8a",
+   "ranks": 0,
+   "retained": 0,
+   "decision": null,
+   "mode": null
+  },
+  "explicit-breath": {
+   "jobs": 1,
+   "evidence": "d18ad0f6382d5cd30b62212381a8931733b71deb3177d1139561b24af77e7b5e",
+   "midi": "d6ce20f5645c9c1730ef8957434ff1abc87b91ebf2385977947460bd4baefa8a",
+   "ranks": 0,
+   "retained": 0,
+   "decision": null,
+   "mode": null
+  },
+  "explicit-echo": {
+   "jobs": 1,
+   "evidence": "d18ad0f6382d5cd30b62212381a8931733b71deb3177d1139561b24af77e7b5e",
+   "midi": "d6ce20f5645c9c1730ef8957434ff1abc87b91ebf2385977947460bd4baefa8a",
+   "ranks": 0,
+   "retained": 0,
+   "decision": null,
+   "mode": null
+  },
+  "explicit-upper": {
+   "jobs": 1,
+   "evidence": "d18ad0f6382d5cd30b62212381a8931733b71deb3177d1139561b24af77e7b5e",
+   "midi": "d6ce20f5645c9c1730ef8957434ff1abc87b91ebf2385977947460bd4baefa8a",
+   "ranks": 0,
+   "retained": 0,
+   "decision": null,
+   "mode": null
+  },
+  "explicit-stroke": {
+   "jobs": 1,
+   "evidence": "d18ad0f6382d5cd30b62212381a8931733b71deb3177d1139561b24af77e7b5e",
+   "midi": "d6ce20f5645c9c1730ef8957434ff1abc87b91ebf2385977947460bd4baefa8a",
+   "ranks": 0,
+   "retained": 0,
+   "decision": null,
+   "mode": null
+  },
+  "explicit-recall": {
+   "jobs": 1,
+   "evidence": "001246e5614f871531f208b0b84103823a354ffea08684f42cd3adc1580bf3ad",
+   "midi": "b1e71f95cbb9e72652dc96803f26c13195a55a97c80df08c61550efc8aeaa2bb",
+   "ranks": 0,
+   "retained": 2,
+   "decision": null,
+   "mode": "reserve"
+  },
+  "explicit-projected": {
+   "jobs": 1,
+   "evidence": "d9aa0eecff5e4cb9ca8ce05991b279b60096d8ba54c10c3d1b07d3d522f3748b",
+   "midi": "b1e71f95cbb9e72652dc96803f26c13195a55a97c80df08c61550efc8aeaa2bb",
+   "ranks": 0,
+   "retained": 2,
+   "decision": null,
+   "mode": "reserve"
+  },
+  "explicit-preview": {
+   "jobs": 1,
+   "evidence": "62fff99d15d6c1b86be56399c13639b0790a9e71e87bafc64d06c1b3af0a2acb",
+   "midi": "d6ce20f5645c9c1730ef8957434ff1abc87b91ebf2385977947460bd4baefa8a",
+   "ranks": 0,
+   "retained": 1,
+   "decision": null,
+   "mode": "ordinary"
+  },
+  "explicit-split": {
+   "jobs": 1,
+   "evidence": "f2fd1cc8c7ff8bcd58759498dce8671dcf6af951c2e19614753a8c9c1660f940",
+   "midi": "d6ce20f5645c9c1730ef8957434ff1abc87b91ebf2385977947460bd4baefa8a",
+   "ranks": 0,
+   "retained": 1,
+   "decision": null,
+   "mode": "ordinary"
+  },
+  "explicit-retained": {
+   "jobs": 1,
+   "evidence": "7cd83e8fb7895b6b9309cb405c1741704ba55da1970c0005eb09e6d74dce25d9",
+   "midi": "b1e71f95cbb9e72652dc96803f26c13195a55a97c80df08c61550efc8aeaa2bb",
+   "ranks": 0,
+   "retained": 2,
+   "decision": null,
+   "mode": "reserve"
+  },
+  "fault-420117": {
+   "jobs": 1,
+   "evidence": "a216f17c788b2886c00162650ba748bcc0c63344d3583155561956b082da71b1",
+   "midi": "b2c9251d31d79805d60be4309aa24f93c3d25462be0f05421fdaf563731df412",
+   "ranks": 0,
+   "retained": 0,
+   "decision": null,
+   "mode": null
+  },
+  "prior-420100": {
+   "jobs": 1,
+   "evidence": "873b914642f7d565c7639604e1cc49ab72891608cf7df4b92f1e916b7831ab6d",
+   "midi": "9551cf34259c781cc23965f7f6a7ce29c08c5a5d90f4cde28c352e34a25c648a",
+   "ranks": 0,
+   "retained": 0,
+   "decision": "unchanged",
+   "mode": null
+  },
+  "prior-420101": {
+   "jobs": 1,
+   "evidence": "99b8763a5e14e3d425b240fa1f551c261e43327eb505a56b556d66f56a4efc6b",
+   "midi": "861be1ee4603c4982729b6a4a36820321a7db63aa6679caa9ee6f173f88a48ef",
+   "ranks": 0,
+   "retained": 0,
+   "decision": null,
+   "mode": null
+  },
+  "prior-420131": {
+   "jobs": 1,
+   "evidence": "d206a365c3f025b7a3dc1dcacb6c5a218a95fbddb7ef29e68ff8ce285f00de28",
+   "midi": "3f85d09c63b5242f1b2c3eac6061ac5f679bd921d6ccd8e6c30f97fbfe99af4f",
+   "ranks": 0,
+   "retained": 0,
+   "decision": "unchanged",
+   "mode": null
+  },
+  "prior-420200": {
+   "jobs": 1,
+   "evidence": "92194006d4be6a9299975266454654bdb3dbfd62010bb0ee190dddf3532b91cf",
+   "midi": "2a3334b2f9983f49afbf89456dd2a5a48a79c19f7e003edbd300d795cd9db6c5",
+   "ranks": 0,
+   "retained": 0,
+   "decision": null,
+   "mode": null
+  },
+  "prior-420201": {
+   "jobs": 1,
+   "evidence": "2b83ff8cf338fd7a4b8f29a6fbe217e5089b0b00a97e8eb4bad3c9d8db9dec09",
+   "midi": "4fbfaf7478d07729422732719920f05f9e65cf360a60c2ddfab3f49cde83afa2",
+   "ranks": 0,
+   "retained": 0,
+   "decision": "unchanged",
+   "mode": null
+  },
+  "prior-420230": {
+   "jobs": 1,
+   "evidence": "1282c6a528aa8cd71996233f2f440131a599f84b361d65241a0a8adc8b488a1d",
+   "midi": "ca3bca772804d63459f42c015496c5ffeceb6a58f6dadc0c1f5a38a830b3f161",
+   "ranks": 0,
+   "retained": 0,
+   "decision": "unchanged",
+   "mode": null
+  },
+  "prior-420231": {
+   "jobs": 1,
+   "evidence": "e31e2f1815ab5295858e20a743929b3e84901da6b9ccdd73af14d48ca0bd464b",
+   "midi": "296f204707cb0036192d46726038e7903e7b3188871e317031261ff3fa8826d4",
+   "ranks": 0,
+   "retained": 0,
+   "decision": null,
+   "mode": null
+  },
+  "stream-32": {
+   "jobs": 2,
+   "evidence": "cc81f9c6c389737c53c2509b64e75a79d76657186dd9f97111d2ab4c8d807b9f",
+   "midi": "e805c991c7f2debd8c99cf7a51e5365ff5a62d7787af62f12a12fe1f26803fae",
+   "ranks": 1,
+   "retained": 2,
+   "decision": "unchanged",
+   "mode": "reserve"
+  },
+  "stream-39": {
+   "jobs": 2,
+   "evidence": "cc163a8822f9336ef4212b561f53682b70d0b490c1fe1c84016e4eff87d3ea37",
+   "midi": "6fc32ab8b71802c290a27c8ddca11fa7ea0fcffa2be35bec6fa880ec9108a977",
+   "ranks": 2,
+   "retained": 2,
+   "decision": "unchanged",
+   "mode": "near"
+  },
+  "r042-8-arc-a": {
+   "jobs": 3,
+   "evidence": "31732058e2f01807b892a3175940e8d9da6db6f2b842760acd9b41278d3c5c13",
+   "midi": "ead02dfb0b48b0145845c95bb297bfde4edc483f2b1bbc06ebc59e7236ca2363",
+   "ranks": 0,
+   "retained": 0,
+   "decision": "accepted",
+   "mode": "ordinary"
+  },
+  "r042-8-arc-b": {
+   "jobs": 3,
+   "evidence": "f2a96f585e5689d2ef044449787e1314fa1531d4d90838194d1c562486f233c9",
+   "midi": "2d383c2a13744884d8d69b77538f32221483042e6ed625d83a27b97bfde056bb",
+   "ranks": 0,
+   "retained": 0,
+   "decision": "unchanged",
+   "mode": "ordinary"
+  },
+  "r042-8-organ-a": {
+   "jobs": 3,
+   "evidence": "34cd5c2cdb38a0b8914d39b6bd479db1b2ca5a892081bd97f500d7dc178b721f",
+   "midi": "2db856536c04483d593532bf9d6c283e4a30f9da717ce695871e8d615a963bc2",
+   "ranks": 2,
+   "retained": 0,
+   "decision": "unchanged",
+   "mode": "near"
+  },
+  "r042-8-organ-b": {
+   "jobs": 3,
+   "evidence": "5deed579ab403e75f8ba41997772be686f0713c4064cffea4ab5213b727391e7",
+   "midi": "b952c8411ac000b941e65b183b5aa753d3909485d543e132004acdf39aa27b38",
+   "ranks": 2,
+   "retained": 0,
+   "decision": "accepted",
+   "mode": "near"
+  },
+  "r042-16-rise-a": {
+   "jobs": 5,
+   "evidence": "244c445895e27b2634e30d1141d9ff4dc0921d90e9589bc10d464008301f57bc",
+   "midi": "529c31a0d4866ae37eeb245ddff04ff9e4d85173ed2e0cc5c8ec5ac1ca3f5528",
+   "ranks": 5,
+   "retained": 0,
+   "decision": "unchanged",
+   "mode": "near"
+  },
+  "r042-16-rise-b": {
+   "jobs": 5,
+   "evidence": "53bd9c4d10d08dd732a17922218ca6ee2dc091dba96db04d78197bbbb563833b",
+   "midi": "89084b28e1e4084df51467859ef9a2b3ef639734b5e616e0620b82ec8c188a0c",
+   "ranks": 5,
+   "retained": 0,
+   "decision": "accepted",
+   "mode": "near"
+  },
+  "return-r042-steps": {
+   "jobs": 1,
+   "evidence": "b56154725a2c305b03bc340b2bd951e49ef3c521e3428d0a71a0f7b2c6a4fdad",
+   "midi": "42ea6884077d993718c9fca1138dac7a629f55f434d00cf707a7c67bca042837",
+   "ranks": 0,
+   "retained": 0,
+   "decision": "accepted",
+   "mode": null
+  },
+  "plain-r042-steps": {
+   "jobs": 1,
+   "evidence": "1b6e33c2193fe07492697f81ffa6b76eb2fd37385b69a072b1de9193718da1fb",
+   "midi": "fabc15f68246c0a82e429bce4dfe37b2ca1ebfdbefc6f670cf087d139a0f96ad",
+   "ranks": 0,
+   "retained": 0,
+   "decision": null,
+   "mode": null
+  }
+ }
+}

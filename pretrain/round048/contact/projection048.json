@@ -1,0 +1,98 @@
+{
+  "affected_offers": [
+    {
+      "earlier_choice": 2,
+      "event": 2,
+      "heard": 1,
+      "initial": 0,
+      "job": "r046-10",
+      "mode": "held_up",
+      "replay_choice": 2,
+      "target": 18
+    },
+    {
+      "earlier_choice": 2,
+      "event": 2,
+      "heard": 1,
+      "initial": 0,
+      "job": "r046-10",
+      "mode": "held_down",
+      "replay_choice": 2,
+      "target": 18
+    }
+  ],
+  "examples": {
+    "alternate": {
+      "different": [
+        0
+      ],
+      "event": 0,
+      "job": "r024-minor-harpsichord",
+      "mode": "alternate",
+      "reference": "a41677eef70350463e35a7eae82fcc1e43b52ea005bfac5e4347c29081e24751",
+      "seconds": 0.0,
+      "variant": "5d0468658a882a7f172ac342f87a68594b18a96a825378c1d39204f6af3ad06e"
+    },
+    "crush": {
+      "different": [
+        1
+      ],
+      "event": 1,
+      "job": "r030-2-arc",
+      "mode": "crush",
+      "reference": "a57eb37f4eb3c1812ea9aefce85da8320f487e0219ffbd85c3f5cf3db6f96e91",
+      "seconds": 1.02998,
+      "variant": "ac99877d58c1e4522710c29ac55ca7e33e374ffccb1a11dfc70b2aa158efb04b"
+    },
+    "held_down": {
+      "different": [
+        1
+      ],
+      "event": 1,
+      "job": "r030-67-rise",
+      "mode": "held_down",
+      "reference": "7a6b1298fc101f18e0e24d628f427044d91e0ea28699302db2ebbe78c1e11c57",
+      "seconds": 1.4157,
+      "variant": "d74bde51984eedd5c5b74bce1107bcb231410f7d2942bc707100e9d06eaa1bf4"
+    },
+    "held_up": {
+      "different": [
+        1
+      ],
+      "event": 1,
+      "job": "r030-67-rise",
+      "mode": "held_up",
+      "reference": "7a6b1298fc101f18e0e24d628f427044d91e0ea28699302db2ebbe78c1e11c57",
+      "seconds": 1.4157,
+      "variant": "ab35c94a33a9bff9a9a74643588dea1969b40a9af8049ebdf0f8f5156cde3b6e"
+    },
+    "passing": {
+      "different": [
+        1
+      ],
+      "event": 1,
+      "job": "r030-2-arc",
+      "mode": "passing",
+      "reference": "a57eb37f4eb3c1812ea9aefce85da8320f487e0219ffbd85c3f5cf3db6f96e91",
+      "seconds": 1.02998,
+      "variant": "f3c4f89363cf6f4c5bfdd13a174b517004f0c9ab69a5813a27604b0bdf324518"
+    },
+    "redistribute": {
+      "different": [
+        1
+      ],
+      "event": 1,
+      "job": "r030-2-arc",
+      "mode": "redistribute",
+      "reference": "a57eb37f4eb3c1812ea9aefce85da8320f487e0219ffbd85c3f5cf3db6f96e91",
+      "seconds": 1.02998,
+      "variant": "5784f8ef770e033b4f1f2f6aa926e86852a94a9decec7183f4b6b750aea68afe"
+    }
+  },
+  "projection": {
+    "explicit": 59,
+    "host_activity": 38,
+    "ordinary": 44,
+    "unchanged": 249
+  }
+}

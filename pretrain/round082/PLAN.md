@@ -1,0 +1,7 @@
+# Keep the first attack and its history
+
+Build on the R081 audit. It counts simultaneous events by their physical identity. One change of release order is enough to make two lists of such notes look different. Keep all comparison keys, including assignment and transfer, and canonicalize their order after the permitted lift. Keep candidate annotations private until that candidate passes every check. No release annotations on a declined attempt.
+
+During a proposal, ask the keybed for the original closing octave at its original tick before its collision test. Do this only when the same optional octave would already be played. Keep the performed gates of notes already struck. Respect the old obligations, fixed transfers, handoffs and unplayed attacks. Nothing alters a returned performance. If a shared unison is already committed, subsequent pair lookup cannot assume it has a row in the ordinary three-key graph. Keep that join fixed.
+
+Read the six-key panel and 3.12 as development. Check against R079 on the actual earlier sound, the entire lower hand, the third on arrival, the outward whole step, joint time, all written octaves, unaffected readings and previous solutions. Compare working R081 repairs too. The old controls-10 in the 400-case suite is the C minor 6 with the exposed A flat. Check it individually. Keep further testing independent of this panel and both listening references.

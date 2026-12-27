@@ -1,0 +1,210 @@
+{
+ "checkpoint": "1a7ca55fea43e4c991a9a9455643edceb291b6ba5802f8066b9032fef69ee93c",
+ "pairs": [
+  {
+   "ids": [
+    "return-517916-plain",
+    "return-517916-rise"
+   ],
+   "cue": 7,
+   "event": 16,
+   "lag": 12,
+   "instrument": "harpsichord",
+   "name": "answer-517916",
+   "identicalIntervening": 33,
+   "pitches": [
+    [
+     58,
+     62,
+     67
+    ],
+    [
+     58,
+     67,
+     62
+    ]
+   ],
+   "cueSound": {
+    "start": 4.885,
+    "stop": 6.44,
+    "target": 5.695,
+    "gate": 35721,
+    "peak": 0.43708404898643494,
+    "prefix": 5.960464477539063e-8,
+    "difference": 0.41517361626029015,
+    "control": 3.5762786865234375e-7,
+    "rms": 0.0837683548102888
+   },
+   "cues": [
+    0.81,
+    3.395
+   ],
+   "sound": {
+    "start": 12.13,
+    "stop": 13.78,
+    "target": 12.965,
+    "gate": 36823,
+    "peak": 0.5144871473312378,
+    "prefix": 7.450580596923828e-8,
+    "difference": 0.5975876748561859,
+    "control": 1.4901161193847656e-7,
+    "rms": 0.10488001302325571
+   },
+   "changes": [
+    6.425,
+    9.105
+   ]
+  },
+  {
+   "ids": [
+    "return-517949-plain",
+    "return-517949-rise"
+   ],
+   "cue": 6,
+   "event": 16,
+   "lag": 12,
+   "instrument": "harpsichord",
+   "name": "answer-517949",
+   "identicalIntervening": 38,
+   "pitches": [
+    [
+     58,
+     67,
+     70
+    ],
+    [
+     58,
+     70,
+     67
+    ]
+   ],
+   "cueSound": {
+    "start": 3.965,
+    "stop": 5.605,
+    "target": 4.705,
+    "gate": 32634,
+    "peak": 0.45763713121414185,
+    "prefix": 3.725290298461914e-8,
+    "difference": 0.3753136396408081,
+    "control": 9.238719940185547e-7,
+    "rms": 0.06030637066327556
+   },
+   "cues": [
+    12.01,
+    14.68
+   ],
+   "sound": {
+    "start": 12.28,
+    "stop": 13.93,
+    "target": 13.11,
+    "gate": 36603,
+    "peak": 0.48290592432022095,
+    "prefix": 1.1920928955078125e-7,
+    "difference": 0.4931795746088028,
+    "control": 2.384185791015625e-7,
+    "rms": 0.144632586838299
+   },
+   "changes": [
+    17.86,
+    20.54
+   ]
+  }
+ ],
+ "jobs": {
+  "return-517916-plain": {
+   "codecError": 0.0024890000000041823,
+   "entries": [
+    {
+     "seed": 517916,
+     "keep": 12,
+     "pause": 0,
+     "source": "2c16d28b46511e3a89eb7dd633d8fffff4985a15b803d55ee062e8093a489a05",
+     "hand": "7808f979b67ee37fb2dc147ce4cc15d2dcb81b7a73d055fd0375093a38155d06"
+    },
+    {
+     "seed": 511915,
+     "keep": null,
+     "pause": 25,
+     "source": "e3ff94775eccb69db6af45b89cc30b5f106c34c86c219a21d10f03102caf1abe",
+     "hand": "e35ee76a55229fa7ff953f51983f1b7d0445b417069220c917b1a7666fe5cb03"
+    }
+   ],
+   "drift": 0
+  },
+  "return-517916-rise": {
+   "codecError": 0.0024890000000041823,
+   "entries": [
+    {
+     "seed": 517916,
+     "keep": 12,
+     "pause": 0,
+     "source": "66d71e9f04dcfe355ad3bf378c8756f09e37c68cddaceba1db21935ee3c6421a",
+     "hand": "258ff41c5849ce6d8971ac88d2cd7ff141f646df5351d75c1728e48b63966736"
+    },
+    {
+     "seed": 511915,
+     "keep": null,
+     "pause": 25,
+     "source": "a24c56bca82e52c3108a5383ef0d2830483560f0b20446a294fbf9fa72b9f587",
+     "hand": "2402fa106fbe9f8ac156c8df03ba1b3eac8a6022127c8d25c5f049c8b5365604"
+    }
+   ],
+   "drift": 0
+  },
+  "return-517949-plain": {
+   "codecError": 0.0024907395833331236,
+   "entries": [
+    {
+     "seed": 517949,
+     "keep": 12,
+     "pause": 0,
+     "source": "75c0828dc6333df98e9bcbf6e8d1ba3ad1e28b64a9d45a4adfc8393d8e3bd034",
+     "hand": "4f4119e6b39d9b75c40fcb10733694386a9902008afc87553993323011e59507"
+    },
+    {
+     "seed": 511915,
+     "keep": null,
+     "pause": 34,
+     "source": "8056c796e875c877e4f2a2811cd8c9826e3911cd72993ef0ecf599bcd849722b",
+     "hand": "29fa4be8e013096b4f394b840280be7ac8c92bc63b704d105488ada567425ece"
+    }
+   ],
+   "drift": 0
+  },
+  "return-517949-rise": {
+   "codecError": 0.002487703124999907,
+   "entries": [
+    {
+     "seed": 517949,
+     "keep": 12,
+     "pause": 0,
+     "source": "7fc273b78e4747deb6805f2cf33311382f3d5cfcee64ebb16b74a9086013984f",
+     "hand": "f6580936311e5419a79ae0026067754e7c7d6a7c095d23fe3271210aff046373"
+    },
+    {
+     "seed": 511915,
+     "keep": null,
+     "pause": 34,
+     "source": "254f60b2d41df9b8bff3a3388d6b8a80f44f313436407a811fc09926ba4e1120",
+     "hand": "8abf8e27c80512ecb399a87b5779ef9737c5d2f42c89e99e61063cd3f6d832c2"
+    }
+   ],
+   "drift": 0
+  }
+ },
+ "files": {
+  "answer-517916": {
+   "duration": 4.98,
+   "sha256": "bd3034ac49e5804348bb5aa130d8c59cc5b63ac358c781e3ee66d9a5e90c6efb"
+  },
+  "answer-517949": {
+   "duration": 4.98,
+   "sha256": "46b447ac499cfc8bc815c47c3d51429c61ec323dcd80b39fd615f39e1de4013f"
+  },
+  "continuonet-played-returns": {
+   "duration": 22.01,
+   "sha256": "29e7e42f6eee548653649b99bff3faa7afbd0bfb22d7099a98086409650aa8b5"
+  }
+ },
+ "errors": []
+}

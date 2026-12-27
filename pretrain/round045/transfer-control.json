@@ -1,0 +1,2206 @@
+{
+ "archive": "84285b9549e36048c94be14ba5810b7a326161519a8fa328bda4c99ffff861e4",
+ "source": "5cecfc01bc394c9ebca8ec52f490ae6d14087a88a40467df9ab5948ab79e1215",
+ "counts": {
+  "n": 96,
+  "tested": 76,
+  "trained": 8,
+  "trained_first": 7,
+  "trained_change_finger": 1,
+  "trained_same_midi": 8,
+  "trained_same_hand": 8,
+  "ordered": 8,
+  "ordered_first": 7,
+  "ordered_change_finger": 1,
+  "ordered_same_midi": 8,
+  "ordered_same_hand": 6,
+  "adjacent": 7,
+  "adjacent_first": 7,
+  "adjacent_change_finger": 0,
+  "adjacent_same_midi": 7,
+  "adjacent_same_hand": 6
+ },
+ "changes": [
+  {
+   "panel": "transfer",
+   "index": 5,
+   "final": {
+    "midi": "af8665f855b5503a3284ed54b78290c05743dd40e8fa96b1babe57c965b3c477",
+    "hands": "ac08e0df5f3917d40fd7d194f02abcb432179986c00a35f6236eb92fc4a68042",
+    "proposal": {
+     "slot": 11,
+     "role": 3,
+     "rank": 1,
+     "source_rank": 2,
+     "original": [
+      [
+       70,
+       21161,
+       22211
+      ],
+      [
+       72,
+       22236,
+       22381
+      ],
+      [
+       70,
+       22386,
+       22471
+      ]
+     ],
+     "notes": [
+      [
+       21236,
+       22211,
+       70
+      ],
+      [
+       22236,
+       22381,
+       72
+      ],
+      [
+       22386,
+       22878,
+       70
+      ]
+     ],
+     "steps": [
+      0,
+      1,
+      0
+     ],
+     "shift": 0,
+     "position": 0,
+     "count": 4,
+     "octave": 0,
+     "fingers": [
+      3,
+      4,
+      3
+     ],
+     "previous": 3,
+     "choice": 0,
+     "adjacent": true,
+     "reference": "8c977d07d9f4ab38280c7f070f90e90ed174d495da0d5ad7b64efd7b7f46d6b3",
+     "draft": "e967a968a62ef5d7928cb1c048cc33f21c479e0cc476352d1255c387a0413b25",
+     "refusals": []
+    },
+    "physical": 88
+   },
+   "attempts": 1,
+   "selected": {
+    "reference": {
+     "midi": "8c977d07d9f4ab38280c7f070f90e90ed174d495da0d5ad7b64efd7b7f46d6b3",
+     "hands": "38a44440d82f5c639ff2fb5da9370b9c25d4e0cbb7440671be0d916f126b4c20",
+     "proposal": null,
+     "physical": 86
+    },
+    "trained": {
+     "midi": "af8665f855b5503a3284ed54b78290c05743dd40e8fa96b1babe57c965b3c477",
+     "hands": "ac08e0df5f3917d40fd7d194f02abcb432179986c00a35f6236eb92fc4a68042",
+     "proposal": {
+      "slot": 11,
+      "role": 3,
+      "rank": 1,
+      "source_rank": 2,
+      "original": [
+       [
+        70,
+        21161,
+        22211
+       ],
+       [
+        72,
+        22236,
+        22381
+       ],
+       [
+        70,
+        22386,
+        22471
+       ]
+      ],
+      "notes": [
+       [
+        21236,
+        22211,
+        70
+       ],
+       [
+        22236,
+        22381,
+        72
+       ],
+       [
+        22386,
+        22878,
+        70
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 0,
+      "position": 0,
+      "count": 4,
+      "octave": 0,
+      "fingers": [
+       3,
+       4,
+       3
+      ],
+      "previous": 3,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "8c977d07d9f4ab38280c7f070f90e90ed174d495da0d5ad7b64efd7b7f46d6b3",
+      "draft": "e967a968a62ef5d7928cb1c048cc33f21c479e0cc476352d1255c387a0413b25",
+      "refusals": []
+     },
+     "physical": 88
+    },
+    "adjacent": {
+     "midi": "af8665f855b5503a3284ed54b78290c05743dd40e8fa96b1babe57c965b3c477",
+     "hands": "ac08e0df5f3917d40fd7d194f02abcb432179986c00a35f6236eb92fc4a68042",
+     "proposal": {
+      "slot": 11,
+      "role": 3,
+      "rank": 1,
+      "source_rank": 2,
+      "original": [
+       [
+        70,
+        21161,
+        22211
+       ],
+       [
+        72,
+        22236,
+        22381
+       ],
+       [
+        70,
+        22386,
+        22471
+       ]
+      ],
+      "notes": [
+       [
+        21236,
+        22211,
+        70
+       ],
+       [
+        22236,
+        22381,
+        72
+       ],
+       [
+        22386,
+        22878,
+        70
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 0,
+      "position": 0,
+      "count": 4,
+      "octave": 0,
+      "fingers": [
+       3,
+       4,
+       3
+      ],
+      "previous": 3,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "8c977d07d9f4ab38280c7f070f90e90ed174d495da0d5ad7b64efd7b7f46d6b3",
+      "draft": "e967a968a62ef5d7928cb1c048cc33f21c479e0cc476352d1255c387a0413b25",
+      "refusals": []
+     },
+     "physical": 88
+    },
+    "ordered": {
+     "midi": "af8665f855b5503a3284ed54b78290c05743dd40e8fa96b1babe57c965b3c477",
+     "hands": "ac08e0df5f3917d40fd7d194f02abcb432179986c00a35f6236eb92fc4a68042",
+     "proposal": {
+      "slot": 11,
+      "role": 3,
+      "rank": 1,
+      "source_rank": 2,
+      "original": [
+       [
+        70,
+        21161,
+        22211
+       ],
+       [
+        72,
+        22236,
+        22381
+       ],
+       [
+        70,
+        22386,
+        22471
+       ]
+      ],
+      "notes": [
+       [
+        21236,
+        22211,
+        70
+       ],
+       [
+        22236,
+        22381,
+        72
+       ],
+       [
+        22386,
+        22878,
+        70
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 0,
+      "position": 0,
+      "count": 4,
+      "octave": 0,
+      "fingers": [
+       3,
+       4,
+       3
+      ],
+      "previous": 3,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "8c977d07d9f4ab38280c7f070f90e90ed174d495da0d5ad7b64efd7b7f46d6b3",
+      "draft": "e967a968a62ef5d7928cb1c048cc33f21c479e0cc476352d1255c387a0413b25",
+      "refusals": []
+     },
+     "physical": 88
+    }
+   }
+  },
+  {
+   "panel": "transfer",
+   "index": 7,
+   "final": {
+    "midi": "9e4dc6fa5e761ce2eee355ed1ba653d116f60bc157504356d7a3a32cd2f432d0",
+    "hands": "6c6d00ca63dfbb9b8afae4d46a186b027e798b0f522028d0187af10f2be550d8",
+    "proposal": {
+     "slot": 5,
+     "role": 5,
+     "rank": 2,
+     "source_rank": 2,
+     "original": [
+      [
+       74,
+       9600,
+       10783
+      ],
+      [
+       75,
+       10800,
+       11031
+      ],
+      [
+       74,
+       11040,
+       11256
+      ]
+     ],
+     "notes": [
+      [
+       9655,
+       10783,
+       74
+      ],
+      [
+       10800,
+       11031,
+       75
+      ],
+      [
+       11040,
+       11402,
+       74
+      ]
+     ],
+     "steps": [
+      0,
+      1,
+      0
+     ],
+     "shift": 0,
+     "position": 0,
+     "count": 4,
+     "octave": 0,
+     "fingers": [
+      3,
+      4,
+      3
+     ],
+     "previous": 5,
+     "choice": 0,
+     "adjacent": false,
+     "reference": "c1eaebfa20b4644ccd634a37df5bd1ff482097f7be2a746445a0e847a22725ea",
+     "draft": "80782792d3d2dbe181b07ec2d6a6d9aa0642edf6d54fde1b81fa8b748b4e2707",
+     "refusals": []
+    },
+    "physical": 97
+   },
+   "attempts": 1,
+   "selected": {
+    "reference": {
+     "midi": "c1eaebfa20b4644ccd634a37df5bd1ff482097f7be2a746445a0e847a22725ea",
+     "hands": "43cc75a8b036b255254acf4e27308450a012c3e49f254cd8f8873d879bfe3aad",
+     "proposal": null,
+     "physical": 95
+    },
+    "trained": {
+     "midi": "9e4dc6fa5e761ce2eee355ed1ba653d116f60bc157504356d7a3a32cd2f432d0",
+     "hands": "6c6d00ca63dfbb9b8afae4d46a186b027e798b0f522028d0187af10f2be550d8",
+     "proposal": {
+      "slot": 5,
+      "role": 5,
+      "rank": 2,
+      "source_rank": 2,
+      "original": [
+       [
+        74,
+        9600,
+        10783
+       ],
+       [
+        75,
+        10800,
+        11031
+       ],
+       [
+        74,
+        11040,
+        11256
+       ]
+      ],
+      "notes": [
+       [
+        9655,
+        10783,
+        74
+       ],
+       [
+        10800,
+        11031,
+        75
+       ],
+       [
+        11040,
+        11402,
+        74
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 0,
+      "position": 0,
+      "count": 4,
+      "octave": 0,
+      "fingers": [
+       3,
+       4,
+       3
+      ],
+      "previous": 5,
+      "choice": 0,
+      "adjacent": false,
+      "reference": "c1eaebfa20b4644ccd634a37df5bd1ff482097f7be2a746445a0e847a22725ea",
+      "draft": "80782792d3d2dbe181b07ec2d6a6d9aa0642edf6d54fde1b81fa8b748b4e2707",
+      "refusals": []
+     },
+     "physical": 97
+    },
+    "adjacent": {
+     "midi": "c1eaebfa20b4644ccd634a37df5bd1ff482097f7be2a746445a0e847a22725ea",
+     "hands": "43cc75a8b036b255254acf4e27308450a012c3e49f254cd8f8873d879bfe3aad",
+     "proposal": null,
+     "physical": 95
+    },
+    "ordered": {
+     "midi": "9e4dc6fa5e761ce2eee355ed1ba653d116f60bc157504356d7a3a32cd2f432d0",
+     "hands": "d80329d6c158745583739390d57da96c83a6b950de7cac842500c9904e285858",
+     "proposal": {
+      "slot": 5,
+      "role": 5,
+      "rank": 2,
+      "source_rank": 2,
+      "original": [
+       [
+        74,
+        9600,
+        10783
+       ],
+       [
+        75,
+        10800,
+        11031
+       ],
+       [
+        74,
+        11040,
+        11256
+       ]
+      ],
+      "notes": [
+       [
+        9655,
+        10783,
+        74
+       ],
+       [
+        10800,
+        11031,
+        75
+       ],
+       [
+        11040,
+        11402,
+        74
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 0,
+      "position": 0,
+      "count": 4,
+      "octave": 0,
+      "fingers": [
+       3,
+       5,
+       4
+      ],
+      "previous": 5,
+      "choice": 1,
+      "adjacent": false,
+      "reference": "c1eaebfa20b4644ccd634a37df5bd1ff482097f7be2a746445a0e847a22725ea",
+      "draft": "80782792d3d2dbe181b07ec2d6a6d9aa0642edf6d54fde1b81fa8b748b4e2707",
+      "refusals": []
+     },
+     "physical": 97
+    }
+   }
+  },
+  {
+   "panel": "transfer",
+   "index": 19,
+   "final": {
+    "midi": "083c0f00274254751d771a62d3f5992d142b97dd6dcc47ebd53dd29aaa4abc33",
+    "hands": "67df045c3a43ccead179c8053299a84f6c46d76fda33961e01004123b8abfb78",
+    "proposal": {
+     "slot": 23,
+     "role": 5,
+     "rank": 0,
+     "source_rank": 0,
+     "original": [
+      [
+       61,
+       45156,
+       45294
+      ],
+      [
+       62,
+       45327,
+       45462
+      ],
+      [
+       61,
+       45495,
+       45590
+      ]
+     ],
+     "notes": [
+      [
+       45134,
+       45313,
+       61
+      ],
+      [
+       45346,
+       45481,
+       62
+      ],
+      [
+       45514,
+       46021,
+       61
+      ]
+     ],
+     "steps": [
+      0,
+      1,
+      0
+     ],
+     "shift": 19,
+     "position": 0,
+     "count": 5,
+     "octave": 0,
+     "fingers": [
+      1,
+      2,
+      1
+     ],
+     "previous": 1,
+     "choice": 0,
+     "adjacent": true,
+     "reference": "5110db5d4c649307cf42c3779326a446ccf35442e726c370d983bfa5a3577dae",
+     "draft": "6e79b1e271ac1be3f216719bf16134f51967fc8157924cf73867305f5e400ef7",
+     "refusals": [
+      [
+       7,
+       "no ordered fingering"
+      ],
+      [
+       23,
+       "no ordered fingering"
+      ]
+     ]
+    },
+    "physical": 152
+   },
+   "attempts": 1,
+   "selected": {
+    "reference": {
+     "midi": "5110db5d4c649307cf42c3779326a446ccf35442e726c370d983bfa5a3577dae",
+     "hands": "1615b16ae3e7b32e9addbf659572982f5ab74a5e1e62587daa151477d0dfb9ef",
+     "proposal": null,
+     "physical": 150
+    },
+    "trained": {
+     "midi": "083c0f00274254751d771a62d3f5992d142b97dd6dcc47ebd53dd29aaa4abc33",
+     "hands": "67df045c3a43ccead179c8053299a84f6c46d76fda33961e01004123b8abfb78",
+     "proposal": {
+      "slot": 23,
+      "role": 5,
+      "rank": 0,
+      "source_rank": 0,
+      "original": [
+       [
+        61,
+        45156,
+        45294
+       ],
+       [
+        62,
+        45327,
+        45462
+       ],
+       [
+        61,
+        45495,
+        45590
+       ]
+      ],
+      "notes": [
+       [
+        45134,
+        45313,
+        61
+       ],
+       [
+        45346,
+        45481,
+        62
+       ],
+       [
+        45514,
+        46021,
+        61
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 19,
+      "position": 0,
+      "count": 5,
+      "octave": 0,
+      "fingers": [
+       1,
+       2,
+       1
+      ],
+      "previous": 1,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "5110db5d4c649307cf42c3779326a446ccf35442e726c370d983bfa5a3577dae",
+      "draft": "6e79b1e271ac1be3f216719bf16134f51967fc8157924cf73867305f5e400ef7",
+      "refusals": [
+       [
+        7,
+        "no ordered fingering"
+       ],
+       [
+        23,
+        "no ordered fingering"
+       ]
+      ]
+     },
+     "physical": 152
+    },
+    "adjacent": {
+     "midi": "083c0f00274254751d771a62d3f5992d142b97dd6dcc47ebd53dd29aaa4abc33",
+     "hands": "67df045c3a43ccead179c8053299a84f6c46d76fda33961e01004123b8abfb78",
+     "proposal": {
+      "slot": 23,
+      "role": 5,
+      "rank": 0,
+      "source_rank": 0,
+      "original": [
+       [
+        61,
+        45156,
+        45294
+       ],
+       [
+        62,
+        45327,
+        45462
+       ],
+       [
+        61,
+        45495,
+        45590
+       ]
+      ],
+      "notes": [
+       [
+        45134,
+        45313,
+        61
+       ],
+       [
+        45346,
+        45481,
+        62
+       ],
+       [
+        45514,
+        46021,
+        61
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 19,
+      "position": 0,
+      "count": 5,
+      "octave": 0,
+      "fingers": [
+       1,
+       2,
+       1
+      ],
+      "previous": 1,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "5110db5d4c649307cf42c3779326a446ccf35442e726c370d983bfa5a3577dae",
+      "draft": "6e79b1e271ac1be3f216719bf16134f51967fc8157924cf73867305f5e400ef7",
+      "refusals": [
+       [
+        7,
+        "no ordered fingering"
+       ],
+       [
+        23,
+        "no ordered fingering"
+       ]
+      ]
+     },
+     "physical": 152
+    },
+    "ordered": {
+     "midi": "083c0f00274254751d771a62d3f5992d142b97dd6dcc47ebd53dd29aaa4abc33",
+     "hands": "67df045c3a43ccead179c8053299a84f6c46d76fda33961e01004123b8abfb78",
+     "proposal": {
+      "slot": 23,
+      "role": 5,
+      "rank": 0,
+      "source_rank": 0,
+      "original": [
+       [
+        61,
+        45156,
+        45294
+       ],
+       [
+        62,
+        45327,
+        45462
+       ],
+       [
+        61,
+        45495,
+        45590
+       ]
+      ],
+      "notes": [
+       [
+        45134,
+        45313,
+        61
+       ],
+       [
+        45346,
+        45481,
+        62
+       ],
+       [
+        45514,
+        46021,
+        61
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 19,
+      "position": 0,
+      "count": 5,
+      "octave": 0,
+      "fingers": [
+       1,
+       2,
+       1
+      ],
+      "previous": 1,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "5110db5d4c649307cf42c3779326a446ccf35442e726c370d983bfa5a3577dae",
+      "draft": "6e79b1e271ac1be3f216719bf16134f51967fc8157924cf73867305f5e400ef7",
+      "refusals": [
+       [
+        7,
+        "no ordered fingering"
+       ],
+       [
+        23,
+        "no ordered fingering"
+       ]
+      ]
+     },
+     "physical": 152
+    }
+   }
+  },
+  {
+   "panel": "transfer",
+   "index": 33,
+   "final": {
+    "midi": "c04ea634ac592f73add11fc9d1bf14529ad704ecf7d06d5baeef5151ec76a4e1",
+    "hands": "7e767cefd07bcbed643440def49750cd82c23e5a67f2f841ad91996f3c5be05f",
+    "proposal": {
+     "slot": 7,
+     "role": 5,
+     "rank": 0,
+     "source_rank": 0,
+     "original": [
+      [
+       66,
+       9613,
+       9761
+      ],
+      [
+       67,
+       9808,
+       9943
+      ],
+      [
+       66,
+       9993,
+       10199
+      ]
+     ],
+     "notes": [
+      [
+       9610,
+       9985,
+       66
+      ],
+      [
+       10032,
+       10167,
+       67
+      ],
+      [
+       10217,
+       11520,
+       66
+      ]
+     ],
+     "steps": [
+      0,
+      1,
+      0
+     ],
+     "shift": 224,
+     "position": 0,
+     "count": 7,
+     "octave": 0,
+     "fingers": [
+      1,
+      3,
+      2
+     ],
+     "previous": 2,
+     "choice": 1,
+     "adjacent": true,
+     "reference": "c38f5a5597a1858fdfa89b6c412e072db320d54f85d29a1bf7f2bcc068c20930",
+     "draft": "6277c9006cbee230289e1b4ebdf619a784674704cdbddca40169e138b52b4c28",
+     "refusals": []
+    },
+    "physical": 138
+   },
+   "attempts": 1,
+   "selected": {
+    "reference": {
+     "midi": "c38f5a5597a1858fdfa89b6c412e072db320d54f85d29a1bf7f2bcc068c20930",
+     "hands": "e485ea2f39c23a2ec45e1eceeb95305312e97dc400627db65e434d90e14ef1bd",
+     "proposal": null,
+     "physical": 136
+    },
+    "trained": {
+     "midi": "c04ea634ac592f73add11fc9d1bf14529ad704ecf7d06d5baeef5151ec76a4e1",
+     "hands": "7e767cefd07bcbed643440def49750cd82c23e5a67f2f841ad91996f3c5be05f",
+     "proposal": {
+      "slot": 7,
+      "role": 5,
+      "rank": 0,
+      "source_rank": 0,
+      "original": [
+       [
+        66,
+        9613,
+        9761
+       ],
+       [
+        67,
+        9808,
+        9943
+       ],
+       [
+        66,
+        9993,
+        10199
+       ]
+      ],
+      "notes": [
+       [
+        9610,
+        9985,
+        66
+       ],
+       [
+        10032,
+        10167,
+        67
+       ],
+       [
+        10217,
+        11520,
+        66
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 224,
+      "position": 0,
+      "count": 7,
+      "octave": 0,
+      "fingers": [
+       1,
+       3,
+       2
+      ],
+      "previous": 2,
+      "choice": 1,
+      "adjacent": true,
+      "reference": "c38f5a5597a1858fdfa89b6c412e072db320d54f85d29a1bf7f2bcc068c20930",
+      "draft": "6277c9006cbee230289e1b4ebdf619a784674704cdbddca40169e138b52b4c28",
+      "refusals": []
+     },
+     "physical": 138
+    },
+    "adjacent": {
+     "midi": "c04ea634ac592f73add11fc9d1bf14529ad704ecf7d06d5baeef5151ec76a4e1",
+     "hands": "8e791f68d36265bf05fa47a38a2d63a0970a578d846d64937ce62d6144e4d18e",
+     "proposal": {
+      "slot": 7,
+      "role": 5,
+      "rank": 0,
+      "source_rank": 0,
+      "original": [
+       [
+        66,
+        9613,
+        9761
+       ],
+       [
+        67,
+        9808,
+        9943
+       ],
+       [
+        66,
+        9993,
+        10199
+       ]
+      ],
+      "notes": [
+       [
+        9610,
+        9985,
+        66
+       ],
+       [
+        10032,
+        10167,
+        67
+       ],
+       [
+        10217,
+        11520,
+        66
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 224,
+      "position": 0,
+      "count": 7,
+      "octave": 0,
+      "fingers": [
+       2,
+       3,
+       2
+      ],
+      "previous": 2,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "c38f5a5597a1858fdfa89b6c412e072db320d54f85d29a1bf7f2bcc068c20930",
+      "draft": "6277c9006cbee230289e1b4ebdf619a784674704cdbddca40169e138b52b4c28",
+      "refusals": []
+     },
+     "physical": 138
+    },
+    "ordered": {
+     "midi": "c04ea634ac592f73add11fc9d1bf14529ad704ecf7d06d5baeef5151ec76a4e1",
+     "hands": "8e791f68d36265bf05fa47a38a2d63a0970a578d846d64937ce62d6144e4d18e",
+     "proposal": {
+      "slot": 7,
+      "role": 5,
+      "rank": 0,
+      "source_rank": 0,
+      "original": [
+       [
+        66,
+        9613,
+        9761
+       ],
+       [
+        67,
+        9808,
+        9943
+       ],
+       [
+        66,
+        9993,
+        10199
+       ]
+      ],
+      "notes": [
+       [
+        9610,
+        9985,
+        66
+       ],
+       [
+        10032,
+        10167,
+        67
+       ],
+       [
+        10217,
+        11520,
+        66
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 224,
+      "position": 0,
+      "count": 7,
+      "octave": 0,
+      "fingers": [
+       2,
+       3,
+       2
+      ],
+      "previous": 2,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "c38f5a5597a1858fdfa89b6c412e072db320d54f85d29a1bf7f2bcc068c20930",
+      "draft": "6277c9006cbee230289e1b4ebdf619a784674704cdbddca40169e138b52b4c28",
+      "refusals": []
+     },
+     "physical": 138
+    }
+   }
+  },
+  {
+   "panel": "transfer",
+   "index": 38,
+   "final": {
+    "midi": "b77a5978d501f0b7ea4b66f024ecfb707dcb494e21f6685ca94eff6cacf98cf0",
+    "hands": "faad9c062c0ecdd847fef67055906aae68fbc960ca5253c8782f4586b00c7db9",
+    "proposal": {
+     "slot": 7,
+     "role": 5,
+     "rank": 1,
+     "source_rank": 0,
+     "original": [
+      [
+       66,
+       9927,
+       10057
+      ],
+      [
+       67,
+       10074,
+       10285
+      ],
+      [
+       66,
+       10302,
+       11309
+      ]
+     ],
+     "notes": [
+      [
+       9609,
+       10057,
+       66
+      ],
+      [
+       10074,
+       10285,
+       67
+      ],
+      [
+       10302,
+       11520,
+       66
+      ]
+     ],
+     "steps": [
+      0,
+      1,
+      0
+     ],
+     "shift": 0,
+     "position": 2,
+     "count": 5,
+     "octave": 0,
+     "fingers": [
+      3,
+      4,
+      3
+     ],
+     "previous": 3,
+     "choice": 0,
+     "adjacent": true,
+     "reference": "0705204449abf506eb0e18b75958394fd8b42e93888bb2672e6337f3e0c0e643",
+     "draft": "56f28820aa91be84e61dde1de1fada024c2a1b3cd76cc3cd80645b5049d01c9d",
+     "refusals": []
+    },
+    "physical": 135
+   },
+   "attempts": 2,
+   "selected": {
+    "reference": {
+     "midi": "0705204449abf506eb0e18b75958394fd8b42e93888bb2672e6337f3e0c0e643",
+     "hands": "fcf0a9823c5abee2dd0e47e3a1535dc091abf42060695e1c488fd6741b045e95",
+     "proposal": null,
+     "physical": 133
+    },
+    "trained": {
+     "midi": "b77a5978d501f0b7ea4b66f024ecfb707dcb494e21f6685ca94eff6cacf98cf0",
+     "hands": "faad9c062c0ecdd847fef67055906aae68fbc960ca5253c8782f4586b00c7db9",
+     "proposal": {
+      "slot": 7,
+      "role": 5,
+      "rank": 1,
+      "source_rank": 0,
+      "original": [
+       [
+        66,
+        9927,
+        10057
+       ],
+       [
+        67,
+        10074,
+        10285
+       ],
+       [
+        66,
+        10302,
+        11309
+       ]
+      ],
+      "notes": [
+       [
+        9609,
+        10057,
+        66
+       ],
+       [
+        10074,
+        10285,
+        67
+       ],
+       [
+        10302,
+        11520,
+        66
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 0,
+      "position": 2,
+      "count": 5,
+      "octave": 0,
+      "fingers": [
+       3,
+       4,
+       3
+      ],
+      "previous": 3,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "0705204449abf506eb0e18b75958394fd8b42e93888bb2672e6337f3e0c0e643",
+      "draft": "56f28820aa91be84e61dde1de1fada024c2a1b3cd76cc3cd80645b5049d01c9d",
+      "refusals": []
+     },
+     "physical": 135
+    },
+    "adjacent": {
+     "midi": "b77a5978d501f0b7ea4b66f024ecfb707dcb494e21f6685ca94eff6cacf98cf0",
+     "hands": "faad9c062c0ecdd847fef67055906aae68fbc960ca5253c8782f4586b00c7db9",
+     "proposal": {
+      "slot": 7,
+      "role": 5,
+      "rank": 1,
+      "source_rank": 0,
+      "original": [
+       [
+        66,
+        9927,
+        10057
+       ],
+       [
+        67,
+        10074,
+        10285
+       ],
+       [
+        66,
+        10302,
+        11309
+       ]
+      ],
+      "notes": [
+       [
+        9609,
+        10057,
+        66
+       ],
+       [
+        10074,
+        10285,
+        67
+       ],
+       [
+        10302,
+        11520,
+        66
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 0,
+      "position": 2,
+      "count": 5,
+      "octave": 0,
+      "fingers": [
+       3,
+       4,
+       3
+      ],
+      "previous": 3,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "0705204449abf506eb0e18b75958394fd8b42e93888bb2672e6337f3e0c0e643",
+      "draft": "56f28820aa91be84e61dde1de1fada024c2a1b3cd76cc3cd80645b5049d01c9d",
+      "refusals": []
+     },
+     "physical": 135
+    },
+    "ordered": {
+     "midi": "b77a5978d501f0b7ea4b66f024ecfb707dcb494e21f6685ca94eff6cacf98cf0",
+     "hands": "faad9c062c0ecdd847fef67055906aae68fbc960ca5253c8782f4586b00c7db9",
+     "proposal": {
+      "slot": 7,
+      "role": 5,
+      "rank": 1,
+      "source_rank": 0,
+      "original": [
+       [
+        66,
+        9927,
+        10057
+       ],
+       [
+        67,
+        10074,
+        10285
+       ],
+       [
+        66,
+        10302,
+        11309
+       ]
+      ],
+      "notes": [
+       [
+        9609,
+        10057,
+        66
+       ],
+       [
+        10074,
+        10285,
+        67
+       ],
+       [
+        10302,
+        11520,
+        66
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 0,
+      "position": 2,
+      "count": 5,
+      "octave": 0,
+      "fingers": [
+       3,
+       4,
+       3
+      ],
+      "previous": 3,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "0705204449abf506eb0e18b75958394fd8b42e93888bb2672e6337f3e0c0e643",
+      "draft": "56f28820aa91be84e61dde1de1fada024c2a1b3cd76cc3cd80645b5049d01c9d",
+      "refusals": []
+     },
+     "physical": 135
+    }
+   }
+  },
+  {
+   "panel": "transfer",
+   "index": 61,
+   "final": {
+    "midi": "3241d63fef3ecb5788e3666b46c20a231eb669a50282a4d0f5e0af68f0c9d977",
+    "hands": "995d8a79d2c04e1e3e7c9e3e4ffb3e6ff24f4f4a7747206839ed30bef014596d",
+    "proposal": {
+     "slot": 13,
+     "role": 3,
+     "rank": 2,
+     "source_rank": 2,
+     "original": [
+      [
+       70,
+       16080,
+       16289
+      ],
+      [
+       68,
+       16300,
+       16469
+      ],
+      [
+       70,
+       16485,
+       16623
+      ]
+     ],
+     "notes": [
+      [
+       15909,
+       16289,
+       70
+      ],
+      [
+       16300,
+       16469,
+       68
+      ],
+      [
+       16485,
+       16876,
+       70
+      ]
+     ],
+     "steps": [
+      0,
+      -1,
+      0
+     ],
+     "shift": 0,
+     "position": 2,
+     "count": 9,
+     "octave": 0,
+     "fingers": [
+      4,
+      3,
+      4
+     ],
+     "previous": 4,
+     "choice": 0,
+     "adjacent": true,
+     "reference": "f672ac233cb4f605918a20165420d840e0d0df275be943c3f93269fd214cc2d3",
+     "draft": "fd13d098306b93f9d5de5ea9d58ec099d90372b331fe6b1fded434e8e23e3b90",
+     "refusals": [
+      [
+       13,
+       "no ordered fingering"
+      ]
+     ]
+    },
+    "physical": 96
+   },
+   "attempts": 1,
+   "selected": {
+    "reference": {
+     "midi": "f672ac233cb4f605918a20165420d840e0d0df275be943c3f93269fd214cc2d3",
+     "hands": "b0ebf622619f9dee55d1413301619eaf39270178570ac221d9d8a4bdd16e35ff",
+     "proposal": null,
+     "physical": 94
+    },
+    "trained": {
+     "midi": "3241d63fef3ecb5788e3666b46c20a231eb669a50282a4d0f5e0af68f0c9d977",
+     "hands": "995d8a79d2c04e1e3e7c9e3e4ffb3e6ff24f4f4a7747206839ed30bef014596d",
+     "proposal": {
+      "slot": 13,
+      "role": 3,
+      "rank": 2,
+      "source_rank": 2,
+      "original": [
+       [
+        70,
+        16080,
+        16289
+       ],
+       [
+        68,
+        16300,
+        16469
+       ],
+       [
+        70,
+        16485,
+        16623
+       ]
+      ],
+      "notes": [
+       [
+        15909,
+        16289,
+        70
+       ],
+       [
+        16300,
+        16469,
+        68
+       ],
+       [
+        16485,
+        16876,
+        70
+       ]
+      ],
+      "steps": [
+       0,
+       -1,
+       0
+      ],
+      "shift": 0,
+      "position": 2,
+      "count": 9,
+      "octave": 0,
+      "fingers": [
+       4,
+       3,
+       4
+      ],
+      "previous": 4,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "f672ac233cb4f605918a20165420d840e0d0df275be943c3f93269fd214cc2d3",
+      "draft": "fd13d098306b93f9d5de5ea9d58ec099d90372b331fe6b1fded434e8e23e3b90",
+      "refusals": [
+       [
+        13,
+        "no ordered fingering"
+       ]
+      ]
+     },
+     "physical": 96
+    },
+    "adjacent": {
+     "midi": "3241d63fef3ecb5788e3666b46c20a231eb669a50282a4d0f5e0af68f0c9d977",
+     "hands": "995d8a79d2c04e1e3e7c9e3e4ffb3e6ff24f4f4a7747206839ed30bef014596d",
+     "proposal": {
+      "slot": 13,
+      "role": 3,
+      "rank": 2,
+      "source_rank": 2,
+      "original": [
+       [
+        70,
+        16080,
+        16289
+       ],
+       [
+        68,
+        16300,
+        16469
+       ],
+       [
+        70,
+        16485,
+        16623
+       ]
+      ],
+      "notes": [
+       [
+        15909,
+        16289,
+        70
+       ],
+       [
+        16300,
+        16469,
+        68
+       ],
+       [
+        16485,
+        16876,
+        70
+       ]
+      ],
+      "steps": [
+       0,
+       -1,
+       0
+      ],
+      "shift": 0,
+      "position": 2,
+      "count": 9,
+      "octave": 0,
+      "fingers": [
+       4,
+       3,
+       4
+      ],
+      "previous": 4,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "f672ac233cb4f605918a20165420d840e0d0df275be943c3f93269fd214cc2d3",
+      "draft": "fd13d098306b93f9d5de5ea9d58ec099d90372b331fe6b1fded434e8e23e3b90",
+      "refusals": [
+       [
+        13,
+        "no ordered fingering"
+       ]
+      ]
+     },
+     "physical": 96
+    },
+    "ordered": {
+     "midi": "3241d63fef3ecb5788e3666b46c20a231eb669a50282a4d0f5e0af68f0c9d977",
+     "hands": "995d8a79d2c04e1e3e7c9e3e4ffb3e6ff24f4f4a7747206839ed30bef014596d",
+     "proposal": {
+      "slot": 13,
+      "role": 3,
+      "rank": 2,
+      "source_rank": 2,
+      "original": [
+       [
+        70,
+        16080,
+        16289
+       ],
+       [
+        68,
+        16300,
+        16469
+       ],
+       [
+        70,
+        16485,
+        16623
+       ]
+      ],
+      "notes": [
+       [
+        15909,
+        16289,
+        70
+       ],
+       [
+        16300,
+        16469,
+        68
+       ],
+       [
+        16485,
+        16876,
+        70
+       ]
+      ],
+      "steps": [
+       0,
+       -1,
+       0
+      ],
+      "shift": 0,
+      "position": 2,
+      "count": 9,
+      "octave": 0,
+      "fingers": [
+       4,
+       3,
+       4
+      ],
+      "previous": 4,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "f672ac233cb4f605918a20165420d840e0d0df275be943c3f93269fd214cc2d3",
+      "draft": "fd13d098306b93f9d5de5ea9d58ec099d90372b331fe6b1fded434e8e23e3b90",
+      "refusals": [
+       [
+        13,
+        "no ordered fingering"
+       ]
+      ]
+     },
+     "physical": 96
+    }
+   }
+  },
+  {
+   "panel": "transfer",
+   "index": 84,
+   "final": {
+    "midi": "ef70e3157501cf14aa93723d48e6bcad8cbcef5a0c605041d5d56e2f863e52a8",
+    "hands": "a3a306c9d5ec989efd69a6f9cf3509359247da53717a295ae80c0561a1740e1b",
+    "proposal": {
+     "slot": 6,
+     "role": 5,
+     "rank": 2,
+     "source_rank": 2,
+     "original": [
+      [
+       78,
+       8640,
+       8859
+      ],
+      [
+       79,
+       8873,
+       9089
+      ],
+      [
+       78,
+       9120,
+       9306
+      ]
+     ],
+     "notes": [
+      [
+       7680,
+       8859,
+       78
+      ],
+      [
+       8873,
+       9089,
+       79
+      ],
+      [
+       9120,
+       9600,
+       78
+      ]
+     ],
+     "steps": [
+      0,
+      1,
+      0
+     ],
+     "shift": 0,
+     "position": 4,
+     "count": 8,
+     "octave": 0,
+     "fingers": [
+      4,
+      5,
+      4
+     ],
+     "previous": 4,
+     "choice": 0,
+     "adjacent": true,
+     "reference": "3e70132495d4abd8f24234d71db3b27b27f300cea1aec925dc12ff128006997b",
+     "draft": "b10bb8321b180d5456815709a739762d0f15d418ee0e3192a7f8762408ea39dd",
+     "refusals": []
+    },
+    "physical": 85
+   },
+   "attempts": 1,
+   "selected": {
+    "reference": {
+     "midi": "3e70132495d4abd8f24234d71db3b27b27f300cea1aec925dc12ff128006997b",
+     "hands": "e94bec57fa5c321ab3d6b16ee65738aff7dda940e084f635fb4dd6559946fd58",
+     "proposal": null,
+     "physical": 83
+    },
+    "trained": {
+     "midi": "ef70e3157501cf14aa93723d48e6bcad8cbcef5a0c605041d5d56e2f863e52a8",
+     "hands": "a3a306c9d5ec989efd69a6f9cf3509359247da53717a295ae80c0561a1740e1b",
+     "proposal": {
+      "slot": 6,
+      "role": 5,
+      "rank": 2,
+      "source_rank": 2,
+      "original": [
+       [
+        78,
+        8640,
+        8859
+       ],
+       [
+        79,
+        8873,
+        9089
+       ],
+       [
+        78,
+        9120,
+        9306
+       ]
+      ],
+      "notes": [
+       [
+        7680,
+        8859,
+        78
+       ],
+       [
+        8873,
+        9089,
+        79
+       ],
+       [
+        9120,
+        9600,
+        78
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 0,
+      "position": 4,
+      "count": 8,
+      "octave": 0,
+      "fingers": [
+       4,
+       5,
+       4
+      ],
+      "previous": 4,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "3e70132495d4abd8f24234d71db3b27b27f300cea1aec925dc12ff128006997b",
+      "draft": "b10bb8321b180d5456815709a739762d0f15d418ee0e3192a7f8762408ea39dd",
+      "refusals": []
+     },
+     "physical": 85
+    },
+    "adjacent": {
+     "midi": "ef70e3157501cf14aa93723d48e6bcad8cbcef5a0c605041d5d56e2f863e52a8",
+     "hands": "a3a306c9d5ec989efd69a6f9cf3509359247da53717a295ae80c0561a1740e1b",
+     "proposal": {
+      "slot": 6,
+      "role": 5,
+      "rank": 2,
+      "source_rank": 2,
+      "original": [
+       [
+        78,
+        8640,
+        8859
+       ],
+       [
+        79,
+        8873,
+        9089
+       ],
+       [
+        78,
+        9120,
+        9306
+       ]
+      ],
+      "notes": [
+       [
+        7680,
+        8859,
+        78
+       ],
+       [
+        8873,
+        9089,
+        79
+       ],
+       [
+        9120,
+        9600,
+        78
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 0,
+      "position": 4,
+      "count": 8,
+      "octave": 0,
+      "fingers": [
+       4,
+       5,
+       4
+      ],
+      "previous": 4,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "3e70132495d4abd8f24234d71db3b27b27f300cea1aec925dc12ff128006997b",
+      "draft": "b10bb8321b180d5456815709a739762d0f15d418ee0e3192a7f8762408ea39dd",
+      "refusals": []
+     },
+     "physical": 85
+    },
+    "ordered": {
+     "midi": "ef70e3157501cf14aa93723d48e6bcad8cbcef5a0c605041d5d56e2f863e52a8",
+     "hands": "a3a306c9d5ec989efd69a6f9cf3509359247da53717a295ae80c0561a1740e1b",
+     "proposal": {
+      "slot": 6,
+      "role": 5,
+      "rank": 2,
+      "source_rank": 2,
+      "original": [
+       [
+        78,
+        8640,
+        8859
+       ],
+       [
+        79,
+        8873,
+        9089
+       ],
+       [
+        78,
+        9120,
+        9306
+       ]
+      ],
+      "notes": [
+       [
+        7680,
+        8859,
+        78
+       ],
+       [
+        8873,
+        9089,
+        79
+       ],
+       [
+        9120,
+        9600,
+        78
+       ]
+      ],
+      "steps": [
+       0,
+       1,
+       0
+      ],
+      "shift": 0,
+      "position": 4,
+      "count": 8,
+      "octave": 0,
+      "fingers": [
+       4,
+       5,
+       4
+      ],
+      "previous": 4,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "3e70132495d4abd8f24234d71db3b27b27f300cea1aec925dc12ff128006997b",
+      "draft": "b10bb8321b180d5456815709a739762d0f15d418ee0e3192a7f8762408ea39dd",
+      "refusals": []
+     },
+     "physical": 85
+    }
+   }
+  },
+  {
+   "panel": "transfer",
+   "index": 93,
+   "final": {
+    "midi": "e02123fced06bb344bd1464d654a482e2bea41be393288e708ad19a31c654806",
+    "hands": "2bacbd70dd78865823653644fb8903527ecfd79efb0c3baedf766ca783080ca3",
+    "proposal": {
+     "slot": 7,
+     "role": 3,
+     "rank": 2,
+     "source_rank": 2,
+     "original": [
+      [
+       79,
+       6809,
+       7224
+      ],
+      [
+       77,
+       7249,
+       7459
+      ],
+      [
+       79,
+       7487,
+       7635
+      ]
+     ],
+     "notes": [
+      [
+       6757,
+       7224,
+       79
+      ],
+      [
+       7249,
+       7459,
+       77
+      ],
+      [
+       7487,
+       7680,
+       79
+      ]
+     ],
+     "steps": [
+      0,
+      -1,
+      0
+     ],
+     "shift": 0,
+     "position": 0,
+     "count": 3,
+     "octave": 0,
+     "fingers": [
+      4,
+      3,
+      4
+     ],
+     "previous": 4,
+     "choice": 0,
+     "adjacent": true,
+     "reference": "47b05004c78baa0f768db5cd117551482da324942760af14466de8662d769203",
+     "draft": "120e9779eccd07f498885721a17d8f1fb844981583c1011a25490e535a518958",
+     "refusals": []
+    },
+    "physical": 117
+   },
+   "attempts": 1,
+   "selected": {
+    "reference": {
+     "midi": "47b05004c78baa0f768db5cd117551482da324942760af14466de8662d769203",
+     "hands": "4a497a24f5da1b59aecfcd14d2663c68862a2ee8b63acddd606ae058630ee79e",
+     "proposal": null,
+     "physical": 115
+    },
+    "trained": {
+     "midi": "e02123fced06bb344bd1464d654a482e2bea41be393288e708ad19a31c654806",
+     "hands": "2bacbd70dd78865823653644fb8903527ecfd79efb0c3baedf766ca783080ca3",
+     "proposal": {
+      "slot": 7,
+      "role": 3,
+      "rank": 2,
+      "source_rank": 2,
+      "original": [
+       [
+        79,
+        6809,
+        7224
+       ],
+       [
+        77,
+        7249,
+        7459
+       ],
+       [
+        79,
+        7487,
+        7635
+       ]
+      ],
+      "notes": [
+       [
+        6757,
+        7224,
+        79
+       ],
+       [
+        7249,
+        7459,
+        77
+       ],
+       [
+        7487,
+        7680,
+        79
+       ]
+      ],
+      "steps": [
+       0,
+       -1,
+       0
+      ],
+      "shift": 0,
+      "position": 0,
+      "count": 3,
+      "octave": 0,
+      "fingers": [
+       4,
+       3,
+       4
+      ],
+      "previous": 4,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "47b05004c78baa0f768db5cd117551482da324942760af14466de8662d769203",
+      "draft": "120e9779eccd07f498885721a17d8f1fb844981583c1011a25490e535a518958",
+      "refusals": []
+     },
+     "physical": 117
+    },
+    "adjacent": {
+     "midi": "e02123fced06bb344bd1464d654a482e2bea41be393288e708ad19a31c654806",
+     "hands": "2bacbd70dd78865823653644fb8903527ecfd79efb0c3baedf766ca783080ca3",
+     "proposal": {
+      "slot": 7,
+      "role": 3,
+      "rank": 2,
+      "source_rank": 2,
+      "original": [
+       [
+        79,
+        6809,
+        7224
+       ],
+       [
+        77,
+        7249,
+        7459
+       ],
+       [
+        79,
+        7487,
+        7635
+       ]
+      ],
+      "notes": [
+       [
+        6757,
+        7224,
+        79
+       ],
+       [
+        7249,
+        7459,
+        77
+       ],
+       [
+        7487,
+        7680,
+        79
+       ]
+      ],
+      "steps": [
+       0,
+       -1,
+       0
+      ],
+      "shift": 0,
+      "position": 0,
+      "count": 3,
+      "octave": 0,
+      "fingers": [
+       4,
+       3,
+       4
+      ],
+      "previous": 4,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "47b05004c78baa0f768db5cd117551482da324942760af14466de8662d769203",
+      "draft": "120e9779eccd07f498885721a17d8f1fb844981583c1011a25490e535a518958",
+      "refusals": []
+     },
+     "physical": 117
+    },
+    "ordered": {
+     "midi": "e02123fced06bb344bd1464d654a482e2bea41be393288e708ad19a31c654806",
+     "hands": "2bacbd70dd78865823653644fb8903527ecfd79efb0c3baedf766ca783080ca3",
+     "proposal": {
+      "slot": 7,
+      "role": 3,
+      "rank": 2,
+      "source_rank": 2,
+      "original": [
+       [
+        79,
+        6809,
+        7224
+       ],
+       [
+        77,
+        7249,
+        7459
+       ],
+       [
+        79,
+        7487,
+        7635
+       ]
+      ],
+      "notes": [
+       [
+        6757,
+        7224,
+        79
+       ],
+       [
+        7249,
+        7459,
+        77
+       ],
+       [
+        7487,
+        7680,
+        79
+       ]
+      ],
+      "steps": [
+       0,
+       -1,
+       0
+      ],
+      "shift": 0,
+      "position": 0,
+      "count": 3,
+      "octave": 0,
+      "fingers": [
+       4,
+       3,
+       4
+      ],
+      "previous": 4,
+      "choice": 0,
+      "adjacent": true,
+      "reference": "47b05004c78baa0f768db5cd117551482da324942760af14466de8662d769203",
+      "draft": "120e9779eccd07f498885721a17d8f1fb844981583c1011a25490e535a518958",
+      "refusals": []
+     },
+     "physical": 117
+    }
+   }
+  }
+ ]
+}

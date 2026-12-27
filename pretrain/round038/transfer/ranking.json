@@ -1,0 +1,496 @@
+{
+ "pins": {
+  "controls38.py": "0a9544086eb281ba5f7f9518b9399eceff71955aadf4f4201495261dd4c646b1",
+  "controls38.json": "240e6e23a08f118e8dd46718c122930b48aa1333c3b961ae9febe198329f9894",
+  "rank38.py": "13c12fc83497367806e9332a25290e57ff526b684321d023e92c3e649f9cd5c6",
+  "rank38.json": "0e366456ff98eda9062751280f10394c21feb0d8ce6dd7edc08534db2aaa9a78",
+  "observations": "cb394c12595588bad926d89f9aed65bf8bd461766565f8f7c4db4235d445b50a",
+  "evaluation": "1813a1d4102accb5d9faab8795ce3e41d2e3b910647c7eeee7ba2a5f18cf7373",
+  "predictions": "2d67be653241d4e6bd5b3a300421ab9975decbeb5dd67d2176a19e66277d33e2"
+ },
+ "overall": {
+  "sites": 192,
+  "proposed": 99,
+  "success": 87,
+  "routes": 294,
+  "ranking": {
+   "original": {
+    "first": 36,
+    "shape_first": 0.30009920634920634,
+    "calls": 179,
+    "per_written": 0.9322916666666666,
+    "per_proposed": 1.8080808080808082,
+    "no_success_calls": 23
+   },
+   "free": {
+    "first": 86,
+    "shape_first": 0.8453373015873016,
+    "calls": 111,
+    "per_written": 0.578125,
+    "per_proposed": 1.121212121212121,
+    "no_success_calls": 23
+   },
+   "pooled": {
+    "first": 36,
+    "shape_first": 0.30009920634920634,
+    "calls": 179,
+    "per_written": 0.9322916666666666,
+    "per_proposed": 1.8080808080808082,
+    "no_success_calls": 23
+   },
+   "route": {
+    "first": 60,
+    "shape_first": 0.5573412698412699,
+    "calls": 144,
+    "per_written": 0.75,
+    "per_proposed": 1.4545454545454546,
+    "no_success_calls": 23
+   },
+   "hand_rule": {
+    "first": 86,
+    "shape_first": 0.8453373015873016,
+    "calls": 111,
+    "per_written": 0.578125,
+    "per_proposed": 1.121212121212121,
+    "no_success_calls": 23
+   },
+   "no_fingers": {
+    "first": 60,
+    "shape_first": 0.5573412698412699,
+    "calls": 144,
+    "per_written": 0.75,
+    "per_proposed": 1.4545454545454546,
+    "no_success_calls": 23
+   },
+   "shuffled": {
+    "first": 52,
+    "shape_first": 0.5259920634920635,
+    "calls": 165,
+    "per_written": 0.859375,
+    "per_proposed": 1.6666666666666667,
+    "no_success_calls": 23
+   },
+   "float": {
+    "first": 87,
+    "shape_first": 0.8572420634920634,
+    "calls": 110,
+    "per_written": 0.5729166666666666,
+    "per_proposed": 1.1111111111111112,
+    "no_success_calls": 23
+   },
+   "byte": {
+    "first": 87,
+    "shape_first": 0.8572420634920634,
+    "calls": 110,
+    "per_written": 0.5729166666666666,
+    "per_proposed": 1.1111111111111112,
+    "no_success_calls": 23
+   }
+  },
+  "losses": {
+   "pooled": {
+    "predicted": 0.429015122192945,
+    "observed": 0.3992775541688585,
+    "logloss": 0.6745342503572419,
+    "brier": 0.24073931185777994
+   },
+   "route": {
+    "predicted": 0.4293072586546163,
+    "observed": 0.3992775541688585,
+    "logloss": 0.6435171339217055,
+    "brier": 0.2258453863632626
+   },
+   "hand_rule": {
+    "predicted": 0.3997018965665428,
+    "observed": 0.3992775541688585,
+    "logloss": 0.03898205835353193,
+    "brier": 0.007286554707989644
+   },
+   "no_fingers": {
+    "predicted": 0.4533826405372286,
+    "observed": 0.3992775541688585,
+    "logloss": 0.6758155687914559,
+    "brier": 0.23874638384127878
+   },
+   "shuffled": {
+    "predicted": 0.40546499086927484,
+    "observed": 0.3992775541688585,
+    "logloss": 0.6613870674969783,
+    "brier": 0.2342543238352602
+   },
+   "float": {
+    "predicted": 0.40640114533221805,
+    "observed": 0.3992775541688585,
+    "logloss": 0.036922138291487744,
+    "brier": 0.007202320457419525
+   },
+   "byte": {
+    "predicted": 0.40637699410438116,
+    "observed": 0.3992775541688585,
+    "logloss": 0.03676369580428011,
+    "brier": 0.007199859843090073
+   }
+  },
+  "first_changed": 0,
+  "played_changed": 0,
+  "max_probability_change": 0.0028987809904448963
+ },
+ "by_shape": {
+  "Cm-2/4": {
+   "sites": 16,
+   "proposed": 10,
+   "success": 10,
+   "order": {
+    "original": [
+     6,
+     14
+    ],
+    "free": [
+     10,
+     10
+    ],
+    "float": [
+     10,
+     10
+    ],
+    "byte": [
+     10,
+     10
+    ]
+   }
+  },
+  "Cm-3/4": {
+   "sites": 16,
+   "proposed": 10,
+   "success": 9,
+   "order": {
+    "original": [
+     7,
+     12
+    ],
+    "free": [
+     9,
+     10
+    ],
+    "float": [
+     9,
+     10
+    ],
+    "byte": [
+     9,
+     10
+    ]
+   }
+  },
+  "Cm-4/4": {
+   "sites": 16,
+   "proposed": 12,
+   "success": 9,
+   "order": {
+    "original": [
+     5,
+     19
+    ],
+    "free": [
+     9,
+     12
+    ],
+    "float": [
+     9,
+     12
+    ],
+    "byte": [
+     9,
+     12
+    ]
+   }
+  },
+  "Cm-6/8": {
+   "sites": 16,
+   "proposed": 12,
+   "success": 10,
+   "order": {
+    "original": [
+     8,
+     14
+    ],
+    "free": [
+     10,
+     12
+    ],
+    "float": [
+     10,
+     12
+    ],
+    "byte": [
+     10,
+     12
+    ]
+   }
+  },
+  "Em-2/4": {
+   "sites": 16,
+   "proposed": 2,
+   "success": 1,
+   "order": {
+    "original": [
+     0,
+     6
+    ],
+    "free": [
+     1,
+     4
+    ],
+    "float": [
+     1,
+     4
+    ],
+    "byte": [
+     1,
+     4
+    ]
+   }
+  },
+  "Em-3/4": {
+   "sites": 16,
+   "proposed": 10,
+   "success": 10,
+   "order": {
+    "original": [
+     2,
+     18
+    ],
+    "free": [
+     10,
+     10
+    ],
+    "float": [
+     10,
+     10
+    ],
+    "byte": [
+     10,
+     10
+    ]
+   }
+  },
+  "Em-4/4": {
+   "sites": 16,
+   "proposed": 7,
+   "success": 4,
+   "order": {
+    "original": [
+     0,
+     18
+    ],
+    "free": [
+     4,
+     12
+    ],
+    "float": [
+     4,
+     12
+    ],
+    "byte": [
+     4,
+     12
+    ]
+   }
+  },
+  "Em-6/8": {
+   "sites": 16,
+   "proposed": 7,
+   "success": 6,
+   "order": {
+    "original": [
+     1,
+     17
+    ],
+    "free": [
+     5,
+     10
+    ],
+    "float": [
+     6,
+     9
+    ],
+    "byte": [
+     6,
+     9
+    ]
+   }
+  },
+  "Gm-2/4": {
+   "sites": 16,
+   "proposed": 7,
+   "success": 7,
+   "order": {
+    "original": [
+     0,
+     14
+    ],
+    "free": [
+     7,
+     7
+    ],
+    "float": [
+     7,
+     7
+    ],
+    "byte": [
+     7,
+     7
+    ]
+   }
+  },
+  "Gm-3/4": {
+   "sites": 16,
+   "proposed": 8,
+   "success": 7,
+   "order": {
+    "original": [
+     5,
+     13
+    ],
+    "free": [
+     7,
+     10
+    ],
+    "float": [
+     7,
+     10
+    ],
+    "byte": [
+     7,
+     10
+    ]
+   }
+  },
+  "Gm-4/4": {
+   "sites": 16,
+   "proposed": 6,
+   "success": 6,
+   "order": {
+    "original": [
+     0,
+     13
+    ],
+    "free": [
+     6,
+     6
+    ],
+    "float": [
+     6,
+     6
+    ],
+    "byte": [
+     6,
+     6
+    ]
+   }
+  },
+  "Gm-6/8": {
+   "sites": 16,
+   "proposed": 8,
+   "success": 8,
+   "order": {
+    "original": [
+     2,
+     21
+    ],
+    "free": [
+     8,
+     8
+    ],
+    "float": [
+     8,
+     8
+    ],
+    "byte": [
+     8,
+     8
+    ]
+   }
+  }
+ },
+ "first_pair": {
+  "harpsichord": {
+   "instrument": "harpsichord",
+   "design": "Cm-3/4",
+   "seed": 38183,
+   "slot": 15,
+   "same": true,
+   "V": {
+    "index": 10,
+    "slot": 15,
+    "shape": "Cm-3/4",
+    "first": [
+     5,
+     1
+    ],
+    "first_hit": true,
+    "calls": 1,
+    "chosen": [
+     5,
+     1
+    ],
+    "midi": "614e11fbd2a07e566863996e8af4e5a91e302a5f5963b904a03fcfac8f5ca521"
+   },
+   "v": {
+    "index": 11,
+    "slot": 15,
+    "shape": "Cm-3/4",
+    "first": [
+     5,
+     1
+    ],
+    "first_hit": true,
+    "calls": 1,
+    "chosen": [
+     5,
+     1
+    ],
+    "midi": "a999398f6555ea7ba2e08b53b7e8f3212343d52ac7221a862fb12affde6f85e4"
+   }
+  },
+  "organ": {
+   "instrument": "organ",
+   "design": "Cm-3/4",
+   "seed": 38183,
+   "slot": 15,
+   "same": true,
+   "V": {
+    "index": 14,
+    "slot": 15,
+    "shape": "Cm-3/4",
+    "first": [
+     5,
+     1
+    ],
+    "first_hit": true,
+    "calls": 1,
+    "chosen": [
+     5,
+     1
+    ],
+    "midi": "9295618e10809ebed7286122f1fb31e47a9484409e2a5302cc38550bfdfa1134"
+   },
+   "v": {
+    "index": 15,
+    "slot": 15,
+    "shape": "Cm-3/4",
+    "first": [
+     5,
+     1
+    ],
+    "first_hit": true,
+    "calls": 1,
+    "chosen": [
+     5,
+     1
+    ],
+    "midi": "70e327ab2ebbc4faa6fdea637146d8d0afbb296d2342c6b5fc7944fdc1c02d89"
+   }
+  }
+ }
+}

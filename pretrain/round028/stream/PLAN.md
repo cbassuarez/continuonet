@@ -1,0 +1,14 @@
+# A fixed transport feasibility test
+
+Use only the R028 archive 63e9d31926b2. Lock the six exercises and 36 new seed pairs before making any requests. The exercises include the user's C minor 763 to major and minor G endings, original keyboard grounds in 2/4, 3/4, 4/4 and 6/8, descent and wide changes. Three pairs per instrument per exercise. Each pair gets one direct request per segment, with no fallback or reroll. Retry neither side. Keep declines and clipped failures. The two captured browser failures serve separately as prior positive and negative controls. These are exercise variants and repeated seeds on related lines, with no claim of independent works or preference.
+
+Use a two-pass first request with its next opening bar as lookahead. Match the transport by dropping attacks on or after cut minus 10 ms and clipping retained releases at the next bass. Append a separately seeded one-pass final request with a home closing bar. Keep all source digests, cuts, dropped near-boundary attacks, truncated releases and transfer counts. Verify originals before retaining the clipped prefix. Test clipped segments in isolation as well. A broken transfer, recomputed transfer center mismatch or any other clipped failure blocks promotion. Keep musical faults in a separate column even where the physical witness succeeds.
+
+For all matching requests compare four methods.
+
+1. Use all original contacts without adding time.
+2. At zero added time re-solve the incoming right hand while preserving the earlier assignments, every transfer in both segments, and the entire left hand. Also test allowing a new incoming left fingering, never changing bass notes or timing.
+3. Try the original fingers with a silent translation of the incoming segment in 1 ms steps up to 80 ms, with no edits within either segment.
+4. Combine each of those pauses with incoming-only fingering. Retain the smallest whole-ms passing delay, preferring right-only when feasible. Show the separate 20/40/60/80 ms results.
+
+Use exact clock arithmetic. Check every accepted choice with the archive key scan, recorded assignment verifier, split-interval physical checks and explicit prefix, left-key and transfer identity. Finger selection minimizes assignment changes then native pair cost. Refuse on search cap. Keep the entire incoming reading available for planning and report how far into it fingers changed. The authority for eligibility remains the actual verifier. An unchanged reading passing all checks takes precedence. For aggregate disjoint outcomes use unchanged, then incoming-only, then delay-only, then combination-only, then unresolved. Record the smallest delay separately. Report contacts and counts by instrument, line and failure type. Include a negative check for deliberately disturbed past fingers and transfer timing. No timing suggestion here constitutes a musical or perceptual evaluation.

@@ -1,0 +1,4198 @@
+{
+ "analysis": "e73abf26f34a53d10a3725e27be90ad8e3f7e4b8121d0099b91dff4746a1ff99",
+ "pins": [
+  {
+   "player": "player-9dbbd899f0ff",
+   "archive": "4017f725191dc6b4c4c6f5b03cb23b09becde88aebfc262e3c32e0edeecf95d6",
+   "capture": "3b344724b5fe2377c769628bb6a3703bfb2fdad214a8e290c2e36b23e8cf2d5e",
+   "driver": "c1e1c2d49006a2d2f157cbf320f995692214a61f051b5ecf520d31df47b131bd",
+   "frozen": "9208133c96a516cec487238291ab75fbc1d2b6c1138e23f9093d4167eb578ede",
+   "dependencies": {
+    "capture.py": "20551ad22cd0777e14ea56b7fc8b01dec99c329069af3dc7c233b295cfd08c1a",
+    "audit.py": "0e81f7d6dfb70952c800cb253d69f1fce0254b9c34f25f3097a6de51dacc8f99",
+    "compare.py": "7cce5da2f2970379f3c7810dc9c4e83402b87f154e5c0309795f1813ab42f800",
+    "collateral.py": "7367928a914b6a9bc2ec3ff4733eb5e06c07e8fe9bd068b2b9711765a975ecf2"
+   },
+   "method": "f58f8a3507cb27b36cba7304ebe9d06ffe4fdb76fb423b7bfac15e81fe78eff6"
+  },
+  {
+   "player": "player-c54b40fc27ad",
+   "archive": "15caaca97244f158b611135b8696e0b0d29934012b5eef3ea75dd7070da0b1b9",
+   "capture": "4cf1995c5905806313b02a6a73807c57d3c46cf0f72994af4f426ee835f357ae",
+   "driver": "c1e1c2d49006a2d2f157cbf320f995692214a61f051b5ecf520d31df47b131bd",
+   "frozen": "9208133c96a516cec487238291ab75fbc1d2b6c1138e23f9093d4167eb578ede",
+   "dependencies": {
+    "capture.py": "20551ad22cd0777e14ea56b7fc8b01dec99c329069af3dc7c233b295cfd08c1a",
+    "audit.py": "0e81f7d6dfb70952c800cb253d69f1fce0254b9c34f25f3097a6de51dacc8f99",
+    "compare.py": "7cce5da2f2970379f3c7810dc9c4e83402b87f154e5c0309795f1813ab42f800",
+    "collateral.py": "7367928a914b6a9bc2ec3ff4733eb5e06c07e8fe9bd068b2b9711765a975ecf2"
+   },
+   "method": "f58f8a3507cb27b36cba7304ebe9d06ffe4fdb76fb423b7bfac15e81fe78eff6"
+  },
+  {
+   "player": "player-6dd3c984d187",
+   "archive": "84285b9549e36048c94be14ba5810b7a326161519a8fa328bda4c99ffff861e4",
+   "capture": "92bc9ccb9cb0fab32dec3c26f8c54ddb495052709e599cdb7fd7b9fc394c1805",
+   "driver": "c1e1c2d49006a2d2f157cbf320f995692214a61f051b5ecf520d31df47b131bd",
+   "frozen": "9208133c96a516cec487238291ab75fbc1d2b6c1138e23f9093d4167eb578ede",
+   "dependencies": {
+    "capture.py": "20551ad22cd0777e14ea56b7fc8b01dec99c329069af3dc7c233b295cfd08c1a",
+    "audit.py": "0e81f7d6dfb70952c800cb253d69f1fce0254b9c34f25f3097a6de51dacc8f99",
+    "compare.py": "7cce5da2f2970379f3c7810dc9c4e83402b87f154e5c0309795f1813ab42f800",
+    "collateral.py": "7367928a914b6a9bc2ec3ff4733eb5e06c07e8fe9bd068b2b9711765a975ecf2"
+   },
+   "method": "f58f8a3507cb27b36cba7304ebe9d06ffe4fdb76fb423b7bfac15e81fe78eff6"
+  }
+ ],
+ "order": [
+  "player-9dbbd899f0ff",
+  "player-c54b40fc27ad",
+  "player-6dd3c984d187"
+ ],
+ "totals": [
+  {
+   "requests": 96,
+   "played": 96,
+   "clean": 96,
+   "recognized_all": 96,
+   "native": 83,
+   "whole": 83,
+   "right": 8423,
+   "due": 240,
+   "joins": 240,
+   "complete": 214,
+   "native_joins": 214,
+   "held": 222,
+   "ms80": 193,
+   "issues": {
+    "ranks": 12,
+    "third": 4,
+    "coverage": 11,
+    "tie": 18
+   },
+   "declined": [],
+   "incomplete": [
+    8,
+    9,
+    22,
+    23,
+    35,
+    64,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94
+   ],
+   "issues_by_index": [
+    {
+     "index": 8,
+     "slot": 5,
+     "issues": [
+      "ranks",
+      "third",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 8,
+     "slot": 12,
+     "issues": [
+      "third"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 9,
+     "slot": 5,
+     "issues": [
+      "ranks",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 22,
+     "slot": 6,
+     "issues": [
+      "tie"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 22,
+     "slot": 14,
+     "issues": [
+      "ranks",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 22,
+     "slot": 22,
+     "issues": [
+      "ranks",
+      "tie",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 23,
+     "slot": 6,
+     "issues": [
+      "tie"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 23,
+     "slot": 14,
+     "issues": [
+      "ranks",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 23,
+     "slot": 22,
+     "issues": [
+      "ranks",
+      "tie",
+      "third",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 35,
+     "slot": 6,
+     "issues": [
+      "tie"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 35,
+     "slot": 14,
+     "issues": [
+      "third"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 64,
+     "slot": 6,
+     "issues": [
+      "ranks",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 64,
+     "slot": 14,
+     "issues": [
+      "ranks",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 88,
+     "slot": 6,
+     "issues": [
+      "tie"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 88,
+     "slot": 14,
+     "issues": [
+      "tie"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 88,
+     "slot": 22,
+     "issues": [
+      "ranks",
+      "tie",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 89,
+     "slot": 6,
+     "issues": [
+      "tie"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 89,
+     "slot": 14,
+     "issues": [
+      "ranks",
+      "tie"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 89,
+     "slot": 22,
+     "issues": [
+      "tie"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 90,
+     "slot": 6,
+     "issues": [
+      "tie"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 90,
+     "slot": 14,
+     "issues": [
+      "tie"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 90,
+     "slot": 22,
+     "issues": [
+      "ranks",
+      "tie",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 91,
+     "slot": 6,
+     "issues": [
+      "tie"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 92,
+     "slot": 14,
+     "issues": [
+      "ranks",
+      "tie",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 93,
+     "slot": 14,
+     "issues": [
+      "tie"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 94,
+     "slot": 14,
+     "issues": [
+      "tie"
+     ],
+     "native": "Incomplete retained seventh"
+    }
+   ],
+   "failures": {},
+   "motions": {
+    "terminal": 27,
+    "turnaround": 68
+   },
+   "outgoing": 95,
+   "terminal_probe": {},
+   "by_role": {
+    "repeat": {
+     "joins": 144,
+     "correct": 123,
+     "supported": 109
+    },
+    "before_tonic": {
+     "joins": 48,
+     "correct": 43,
+     "supported": 37
+    },
+    "terminal": {
+     "joins": 48,
+     "correct": 48,
+     "supported": 47
+    }
+   },
+   "whole_at_80ms": 65,
+   "transfers": 108,
+   "slots": 1768,
+   "counts": {
+    "right": 8423,
+    "nonbasic": 5914,
+    "outside": 2319,
+    "offgrip": 3216,
+    "middle": 3672,
+    "moves": 4181,
+    "turns": 1172,
+    "moving_slots": 1091,
+    "turn_slots": 741,
+    "marked_slots": 1180
+   },
+   "kinds": {
+    "division": 178,
+    "diminution-S": 444,
+    "strand": 1933,
+    "spread": 844,
+    "voice-A": 210,
+    "diminution-T": 955,
+    "resolution": 701,
+    "place": 964,
+    "practice": 300,
+    "diminution-A": 1613,
+    "grace04": 16,
+    "voice-T": 138,
+    "voice-S": 108,
+    "close07": 19
+   },
+   "flags": {
+    "untagged": 0,
+    "invalid": 0,
+    "wrong_slot": 0
+   },
+   "categories": {
+    "body": {
+     "right": 6656,
+     "nonbasic": 5069,
+     "outside": 1962,
+     "offgrip": 2734,
+     "middle": 3163,
+     "moves": 3560,
+     "turns": 970,
+     "moving_slots": 912,
+     "turn_slots": 614,
+     "marked_slots": 994
+    },
+    "approach": {
+     "right": 979,
+     "nonbasic": 618,
+     "outside": 250,
+     "offgrip": 353,
+     "middle": 375,
+     "moves": 448,
+     "turns": 141,
+     "moving_slots": 131,
+     "turn_slots": 92,
+     "marked_slots": 136
+    },
+    "arrival": {
+     "right": 688,
+     "nonbasic": 227,
+     "outside": 107,
+     "offgrip": 129,
+     "middle": 134,
+     "moves": 173,
+     "turns": 61,
+     "moving_slots": 48,
+     "turn_slots": 35,
+     "marked_slots": 50
+    },
+    "finish": {
+     "right": 100,
+     "nonbasic": 0,
+     "outside": 0,
+     "offgrip": 0,
+     "middle": 0,
+     "moves": 0,
+     "turns": 0,
+     "moving_slots": 0,
+     "turn_slots": 0,
+     "marked_slots": 0
+    }
+   }
+  },
+  {
+   "requests": 96,
+   "played": 96,
+   "clean": 96,
+   "recognized_all": 96,
+   "native": 93,
+   "whole": 93,
+   "right": 8361,
+   "due": 240,
+   "joins": 240,
+   "complete": 233,
+   "native_joins": 233,
+   "held": 238,
+   "ms80": 211,
+   "issues": {
+    "ranks": 5,
+    "third": 2,
+    "coverage": 5,
+    "tie": 2
+   },
+   "declined": [],
+   "incomplete": [
+    8,
+    22,
+    64
+   ],
+   "issues_by_index": [
+    {
+     "index": 8,
+     "slot": 5,
+     "issues": [
+      "ranks",
+      "third",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 8,
+     "slot": 12,
+     "issues": [
+      "third"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 22,
+     "slot": 6,
+     "issues": [
+      "tie"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 22,
+     "slot": 14,
+     "issues": [
+      "ranks",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 22,
+     "slot": 22,
+     "issues": [
+      "ranks",
+      "tie",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 64,
+     "slot": 6,
+     "issues": [
+      "ranks",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 64,
+     "slot": 14,
+     "issues": [
+      "ranks",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    }
+   ],
+   "failures": {},
+   "motions": {
+    "terminal": 27,
+    "turnaround": 68
+   },
+   "outgoing": 95,
+   "terminal_probe": {},
+   "by_role": {
+    "repeat": {
+     "joins": 144,
+     "correct": 138,
+     "supported": 123
+    },
+    "before_tonic": {
+     "joins": 48,
+     "correct": 47,
+     "supported": 41
+    },
+    "terminal": {
+     "joins": 48,
+     "correct": 48,
+     "supported": 47
+    }
+   },
+   "whole_at_80ms": 74,
+   "transfers": 105,
+   "slots": 1768,
+   "counts": {
+    "right": 8361,
+    "nonbasic": 5855,
+    "outside": 2290,
+    "offgrip": 3179,
+    "middle": 3640,
+    "moves": 4147,
+    "turns": 1164,
+    "moving_slots": 1074,
+    "turn_slots": 732,
+    "marked_slots": 1160
+   },
+   "kinds": {
+    "division": 170,
+    "diminution-S": 441,
+    "strand": 1964,
+    "spread": 834,
+    "voice-A": 202,
+    "diminution-T": 912,
+    "resolution": 697,
+    "place": 975,
+    "practice": 298,
+    "diminution-A": 1587,
+    "grace04": 22,
+    "voice-T": 136,
+    "voice-S": 104,
+    "close07": 19
+   },
+   "flags": {
+    "untagged": 0,
+    "invalid": 0,
+    "wrong_slot": 0
+   },
+   "categories": {
+    "body": {
+     "right": 6692,
+     "nonbasic": 5117,
+     "outside": 1984,
+     "offgrip": 2761,
+     "middle": 3189,
+     "moves": 3605,
+     "turns": 981,
+     "moving_slots": 918,
+     "turn_slots": 619,
+     "marked_slots": 997
+    },
+    "approach": {
+     "right": 951,
+     "nonbasic": 580,
+     "outside": 225,
+     "offgrip": 324,
+     "middle": 356,
+     "moves": 421,
+     "turns": 137,
+     "moving_slots": 124,
+     "turn_slots": 88,
+     "marked_slots": 129
+    },
+    "arrival": {
+     "right": 619,
+     "nonbasic": 158,
+     "outside": 81,
+     "offgrip": 94,
+     "middle": 95,
+     "moves": 121,
+     "turns": 46,
+     "moving_slots": 32,
+     "turn_slots": 25,
+     "marked_slots": 34
+    },
+    "finish": {
+     "right": 99,
+     "nonbasic": 0,
+     "outside": 0,
+     "offgrip": 0,
+     "middle": 0,
+     "moves": 0,
+     "turns": 0,
+     "moving_slots": 0,
+     "turn_slots": 0,
+     "marked_slots": 0
+    }
+   }
+  },
+  {
+   "requests": 96,
+   "played": 96,
+   "clean": 96,
+   "recognized_all": 96,
+   "native": 93,
+   "whole": 93,
+   "right": 8377,
+   "due": 240,
+   "joins": 240,
+   "complete": 233,
+   "native_joins": 233,
+   "held": 238,
+   "ms80": 211,
+   "issues": {
+    "ranks": 5,
+    "third": 2,
+    "coverage": 5,
+    "tie": 2
+   },
+   "declined": [],
+   "incomplete": [
+    8,
+    22,
+    64
+   ],
+   "issues_by_index": [
+    {
+     "index": 8,
+     "slot": 5,
+     "issues": [
+      "ranks",
+      "third",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 8,
+     "slot": 12,
+     "issues": [
+      "third"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 22,
+     "slot": 6,
+     "issues": [
+      "tie"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 22,
+     "slot": 14,
+     "issues": [
+      "ranks",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 22,
+     "slot": 22,
+     "issues": [
+      "ranks",
+      "tie",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 64,
+     "slot": 6,
+     "issues": [
+      "ranks",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    },
+    {
+     "index": 64,
+     "slot": 14,
+     "issues": [
+      "ranks",
+      "coverage"
+     ],
+     "native": "Incomplete retained seventh"
+    }
+   ],
+   "failures": {},
+   "motions": {
+    "terminal": 27,
+    "turnaround": 68
+   },
+   "outgoing": 95,
+   "terminal_probe": {},
+   "by_role": {
+    "repeat": {
+     "joins": 144,
+     "correct": 138,
+     "supported": 123
+    },
+    "before_tonic": {
+     "joins": 48,
+     "correct": 47,
+     "supported": 41
+    },
+    "terminal": {
+     "joins": 48,
+     "correct": 48,
+     "supported": 47
+    }
+   },
+   "whole_at_80ms": 74,
+   "transfers": 105,
+   "slots": 1768,
+   "counts": {
+    "right": 8377,
+    "nonbasic": 5879,
+    "outside": 2298,
+    "offgrip": 3187,
+    "middle": 3656,
+    "moves": 4163,
+    "turns": 1172,
+    "moving_slots": 1082,
+    "turn_slots": 740,
+    "marked_slots": 1168
+   },
+   "kinds": {
+    "division": 170,
+    "diminution-S": 453,
+    "strand": 1964,
+    "spread": 830,
+    "voice-A": 202,
+    "diminution-T": 918,
+    "resolution": 696,
+    "place": 972,
+    "practice": 298,
+    "diminution-A": 1593,
+    "grace04": 22,
+    "voice-T": 136,
+    "voice-S": 104,
+    "close07": 19
+   },
+   "flags": {
+    "untagged": 0,
+    "invalid": 0,
+    "wrong_slot": 0
+   },
+   "categories": {
+    "body": {
+     "right": 6692,
+     "nonbasic": 5117,
+     "outside": 1984,
+     "offgrip": 2761,
+     "middle": 3189,
+     "moves": 3605,
+     "turns": 981,
+     "moving_slots": 918,
+     "turn_slots": 619,
+     "marked_slots": 997
+    },
+    "approach": {
+     "right": 951,
+     "nonbasic": 580,
+     "outside": 225,
+     "offgrip": 324,
+     "middle": 356,
+     "moves": 421,
+     "turns": 137,
+     "moving_slots": 124,
+     "turn_slots": 88,
+     "marked_slots": 129
+    },
+    "arrival": {
+     "right": 635,
+     "nonbasic": 182,
+     "outside": 89,
+     "offgrip": 102,
+     "middle": 111,
+     "moves": 137,
+     "turns": 54,
+     "moving_slots": 40,
+     "turn_slots": 33,
+     "marked_slots": 42
+    },
+    "finish": {
+     "right": 99,
+     "nonbasic": 0,
+     "outside": 0,
+     "offgrip": 0,
+     "middle": 0,
+     "moves": 0,
+     "turns": 0,
+     "moving_slots": 0,
+     "turn_slots": 0,
+     "marked_slots": 0
+    }
+   }
+  }
+ ],
+ "arrival_by_initial_state": {
+  "corrected": {
+   "n": 19,
+   "arrival": {
+    "right": {
+     "before": 38,
+     "after": 38,
+     "more": 0,
+     "less": 0,
+     "equal": 19
+    },
+    "nonbasic": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 19
+    },
+    "outside": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 19
+    },
+    "offgrip": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 19
+    },
+    "middle": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 19
+    },
+    "moves": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 19
+    },
+    "turns": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 19
+    },
+    "moving_slots": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 19
+    },
+    "turn_slots": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 19
+    },
+    "marked_slots": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 19
+    }
+   }
+  },
+  "previously_intact": {
+   "n": 214,
+   "arrival": {
+    "right": {
+     "before": 543,
+     "after": 559,
+     "more": 8,
+     "less": 0,
+     "equal": 206
+    },
+    "nonbasic": {
+     "before": 132,
+     "after": 156,
+     "more": 8,
+     "less": 0,
+     "equal": 206
+    },
+    "outside": {
+     "before": 67,
+     "after": 75,
+     "more": 8,
+     "less": 0,
+     "equal": 206
+    },
+    "offgrip": {
+     "before": 78,
+     "after": 86,
+     "more": 8,
+     "less": 0,
+     "equal": 206
+    },
+    "middle": {
+     "before": 82,
+     "after": 98,
+     "more": 8,
+     "less": 0,
+     "equal": 206
+    },
+    "moves": {
+     "before": 101,
+     "after": 117,
+     "more": 8,
+     "less": 0,
+     "equal": 206
+    },
+    "turns": {
+     "before": 38,
+     "after": 46,
+     "more": 8,
+     "less": 0,
+     "equal": 206
+    },
+    "moving_slots": {
+     "before": 27,
+     "after": 35,
+     "more": 8,
+     "less": 0,
+     "equal": 206
+    },
+    "turn_slots": {
+     "before": 21,
+     "after": 29,
+     "more": 8,
+     "less": 0,
+     "equal": 206
+    },
+    "marked_slots": {
+     "before": 29,
+     "after": 37,
+     "more": 8,
+     "less": 0,
+     "equal": 206
+    }
+   }
+  },
+  "still_faulty": {
+   "n": 7,
+   "arrival": {
+    "right": {
+     "before": 38,
+     "after": 38,
+     "more": 0,
+     "less": 0,
+     "equal": 7
+    },
+    "nonbasic": {
+     "before": 26,
+     "after": 26,
+     "more": 0,
+     "less": 0,
+     "equal": 7
+    },
+    "outside": {
+     "before": 14,
+     "after": 14,
+     "more": 0,
+     "less": 0,
+     "equal": 7
+    },
+    "offgrip": {
+     "before": 16,
+     "after": 16,
+     "more": 0,
+     "less": 0,
+     "equal": 7
+    },
+    "middle": {
+     "before": 13,
+     "after": 13,
+     "more": 0,
+     "less": 0,
+     "equal": 7
+    },
+    "moves": {
+     "before": 20,
+     "after": 20,
+     "more": 0,
+     "less": 0,
+     "equal": 7
+    },
+    "turns": {
+     "before": 8,
+     "after": 8,
+     "more": 0,
+     "less": 0,
+     "equal": 7
+    },
+    "moving_slots": {
+     "before": 5,
+     "after": 5,
+     "more": 0,
+     "less": 0,
+     "equal": 7
+    },
+    "turn_slots": {
+     "before": 4,
+     "after": 4,
+     "more": 0,
+     "less": 0,
+     "equal": 7
+    },
+    "marked_slots": {
+     "before": 5,
+     "after": 5,
+     "more": 0,
+     "less": 0,
+     "equal": 7
+    }
+   }
+  }
+ },
+ "baseline": {
+  "common": 96,
+  "same": 86,
+  "changed": [
+   9,
+   23,
+   35,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94
+  ],
+  "complete_gains": 10,
+  "complete_losses": 0,
+  "unpaired": [],
+  "motions": {
+   "kept": 95,
+   "lost": 0,
+   "added": 0,
+   "changes": []
+  },
+  "changed_preserving": {
+   "registration": 10,
+   "clock": 9,
+   "lower": 9,
+   "lower_keys": 9
+  },
+  "changed_cost": {
+   "attacks": {
+    "old": 1074,
+    "new": 1012,
+    "dropped": 482,
+    "added": 420
+   },
+   "contacts": {
+    "old": 1074,
+    "new": 1012,
+    "dropped": 581,
+    "added": 519
+   }
+  },
+  "changes_at_joins": {
+   "total": 30,
+   "gained": 19,
+   "lost": 0,
+   "ties": {
+    "boundaries": 8,
+    "identical": 5,
+    "new": 16,
+    "register": 1
+   },
+   "gain80": 18,
+   "loss80": 0
+  },
+  "changed_upper_slots": 159,
+  "changed_pitch_slots": 108,
+  "label_only": 0,
+  "passages": {
+   "right": {
+    "before": 8423,
+    "after": 8361,
+    "more": 1,
+    "less": 8,
+    "equal": 87
+   },
+   "nonbasic": {
+    "before": 5914,
+    "after": 5855,
+    "more": 1,
+    "less": 9,
+    "equal": 86
+   },
+   "outside": {
+    "before": 2319,
+    "after": 2290,
+    "more": 2,
+    "less": 8,
+    "equal": 86
+   },
+   "offgrip": {
+    "before": 3216,
+    "after": 3179,
+    "more": 1,
+    "less": 8,
+    "equal": 87
+   },
+   "middle": {
+    "before": 3672,
+    "after": 3640,
+    "more": 2,
+    "less": 8,
+    "equal": 86
+   },
+   "moves": {
+    "before": 4181,
+    "after": 4147,
+    "more": 2,
+    "less": 8,
+    "equal": 86
+   },
+   "turns": {
+    "before": 1172,
+    "after": 1164,
+    "more": 4,
+    "less": 4,
+    "equal": 88
+   },
+   "moving_slots": {
+    "before": 1091,
+    "after": 1074,
+    "more": 0,
+    "less": 8,
+    "equal": 88
+   },
+   "turn_slots": {
+    "before": 741,
+    "after": 732,
+    "more": 2,
+    "less": 5,
+    "equal": 89
+   },
+   "marked_slots": {
+    "before": 1180,
+    "after": 1160,
+    "more": 0,
+    "less": 8,
+    "equal": 88
+   }
+  },
+  "slots": {
+   "right": {
+    "before": 8423,
+    "after": 8361,
+    "more": 35,
+    "less": 61,
+    "equal": 1672
+   },
+   "nonbasic": {
+    "before": 5914,
+    "after": 5855,
+    "more": 36,
+    "less": 46,
+    "equal": 1686
+   },
+   "outside": {
+    "before": 2319,
+    "after": 2290,
+    "more": 31,
+    "less": 38,
+    "equal": 1699
+   },
+   "offgrip": {
+    "before": 3216,
+    "after": 3179,
+    "more": 30,
+    "less": 42,
+    "equal": 1696
+   },
+   "middle": {
+    "before": 3672,
+    "after": 3640,
+    "more": 34,
+    "less": 48,
+    "equal": 1686
+   },
+   "moves": {
+    "before": 4181,
+    "after": 4147,
+    "more": 36,
+    "less": 45,
+    "equal": 1687
+   },
+   "turns": {
+    "before": 1172,
+    "after": 1164,
+    "more": 23,
+    "less": 29,
+    "equal": 1716
+   },
+   "moving_slots": {
+    "before": 1091,
+    "after": 1074,
+    "more": 15,
+    "less": 32,
+    "equal": 1721
+   },
+   "turn_slots": {
+    "before": 741,
+    "after": 732,
+    "more": 16,
+    "less": 25,
+    "equal": 1727
+   },
+   "marked_slots": {
+    "before": 1180,
+    "after": 1160,
+    "more": 11,
+    "less": 31,
+    "equal": 1726
+   }
+  },
+  "by_role": {
+   "body": {
+    "right": {
+     "before": 6656,
+     "after": 6692,
+     "more": 31,
+     "less": 24,
+     "equal": 1185
+    },
+    "nonbasic": {
+     "before": 5069,
+     "after": 5117,
+     "more": 31,
+     "less": 17,
+     "equal": 1192
+    },
+    "outside": {
+     "before": 1962,
+     "after": 1984,
+     "more": 28,
+     "less": 13,
+     "equal": 1199
+    },
+    "offgrip": {
+     "before": 2734,
+     "after": 2761,
+     "more": 27,
+     "less": 13,
+     "equal": 1200
+    },
+    "middle": {
+     "before": 3163,
+     "after": 3189,
+     "more": 29,
+     "less": 20,
+     "equal": 1191
+    },
+    "moves": {
+     "before": 3560,
+     "after": 3605,
+     "more": 31,
+     "less": 17,
+     "equal": 1192
+    },
+    "turns": {
+     "before": 970,
+     "after": 981,
+     "more": 21,
+     "less": 13,
+     "equal": 1206
+    },
+    "moving_slots": {
+     "before": 912,
+     "after": 918,
+     "more": 13,
+     "less": 7,
+     "equal": 1220
+    },
+    "turn_slots": {
+     "before": 614,
+     "after": 619,
+     "more": 15,
+     "less": 10,
+     "equal": 1215
+    },
+    "marked_slots": {
+     "before": 994,
+     "after": 997,
+     "more": 9,
+     "less": 6,
+     "equal": 1225
+    }
+   },
+   "approach": {
+    "right": {
+     "before": 979,
+     "after": 951,
+     "more": 4,
+     "less": 12,
+     "equal": 224
+    },
+    "nonbasic": {
+     "before": 618,
+     "after": 580,
+     "more": 5,
+     "less": 13,
+     "equal": 222
+    },
+    "outside": {
+     "before": 250,
+     "after": 225,
+     "more": 3,
+     "less": 12,
+     "equal": 225
+    },
+    "offgrip": {
+     "before": 353,
+     "after": 324,
+     "more": 3,
+     "less": 13,
+     "equal": 224
+    },
+    "middle": {
+     "before": 375,
+     "after": 356,
+     "more": 5,
+     "less": 12,
+     "equal": 223
+    },
+    "moves": {
+     "before": 448,
+     "after": 421,
+     "more": 5,
+     "less": 12,
+     "equal": 223
+    },
+    "turns": {
+     "before": 141,
+     "after": 137,
+     "more": 2,
+     "less": 6,
+     "equal": 232
+    },
+    "moving_slots": {
+     "before": 131,
+     "after": 124,
+     "more": 2,
+     "less": 9,
+     "equal": 229
+    },
+    "turn_slots": {
+     "before": 92,
+     "after": 88,
+     "more": 1,
+     "less": 5,
+     "equal": 234
+    },
+    "marked_slots": {
+     "before": 136,
+     "after": 129,
+     "more": 2,
+     "less": 9,
+     "equal": 229
+    }
+   },
+   "arrival": {
+    "right": {
+     "before": 688,
+     "after": 619,
+     "more": 0,
+     "less": 24,
+     "equal": 216
+    },
+    "nonbasic": {
+     "before": 227,
+     "after": 158,
+     "more": 0,
+     "less": 16,
+     "equal": 224
+    },
+    "outside": {
+     "before": 107,
+     "after": 81,
+     "more": 0,
+     "less": 13,
+     "equal": 227
+    },
+    "offgrip": {
+     "before": 129,
+     "after": 94,
+     "more": 0,
+     "less": 16,
+     "equal": 224
+    },
+    "middle": {
+     "before": 134,
+     "after": 95,
+     "more": 0,
+     "less": 16,
+     "equal": 224
+    },
+    "moves": {
+     "before": 173,
+     "after": 121,
+     "more": 0,
+     "less": 16,
+     "equal": 224
+    },
+    "turns": {
+     "before": 61,
+     "after": 46,
+     "more": 0,
+     "less": 10,
+     "equal": 230
+    },
+    "moving_slots": {
+     "before": 48,
+     "after": 32,
+     "more": 0,
+     "less": 16,
+     "equal": 224
+    },
+    "turn_slots": {
+     "before": 35,
+     "after": 25,
+     "more": 0,
+     "less": 10,
+     "equal": 230
+    },
+    "marked_slots": {
+     "before": 50,
+     "after": 34,
+     "more": 0,
+     "less": 16,
+     "equal": 224
+    }
+   },
+   "finish": {
+    "right": {
+     "before": 100,
+     "after": 99,
+     "more": 0,
+     "less": 1,
+     "equal": 47
+    },
+    "nonbasic": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "outside": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "offgrip": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "middle": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "moves": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "turns": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "moving_slots": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "turn_slots": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "marked_slots": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    }
+   }
+  },
+  "initially_faulty": {
+   "n": 13,
+   "modes": {
+    "unresolved": 3,
+    "reserve": 10
+   },
+   "same": {
+    "same": 3,
+    "clock": 12,
+    "lower": 12,
+    "lower_keys": 12,
+    "prefix_clock": 13,
+    "prefix_lower": 13,
+    "prefix_keys": 4,
+    "prefix_fingers": 4,
+    "registration": 13,
+    "pinned": 9
+   },
+   "whole_gained": 10,
+   "whole_lost": 0,
+   "attacks": {
+    "old": 1485,
+    "new": 1423,
+    "dropped": 482,
+    "added": 420
+   },
+   "contacts": {
+    "old": 1485,
+    "new": 1423,
+    "dropped": 581,
+    "added": 519
+   },
+   "earlier_attacks": {
+    "old": 472,
+    "new": 467,
+    "dropped": 54,
+    "added": 49
+   },
+   "earlier_contacts": {
+    "old": 472,
+    "new": 467,
+    "dropped": 74,
+    "added": 69
+   },
+   "joins": 39,
+   "gains": 19,
+   "losses": 0,
+   "ties": {
+    "identical": 12,
+    "boundaries": 8,
+    "still missing": 2,
+    "new": 16,
+    "register": 1
+   },
+   "previously_correct_ties": {
+    "identical": 7,
+    "boundaries": 6
+   },
+   "correct_unchanged": 4,
+   "gained80": 18,
+   "lost80": 0,
+   "discrepancies": {}
+  },
+  "already_intact": {
+   "n": 83,
+   "modes": {
+    "none": 83
+   },
+   "same": {
+    "same": 83,
+    "clock": 83,
+    "lower": 83,
+    "lower_keys": 83,
+    "prefix_clock": 83,
+    "prefix_lower": 83,
+    "prefix_keys": 83,
+    "prefix_fingers": 83,
+    "registration": 83,
+    "pinned": 0
+   },
+   "whole_gained": 0,
+   "whole_lost": 0,
+   "attacks": {
+    "old": 6938,
+    "new": 6938,
+    "dropped": 0,
+    "added": 0
+   },
+   "contacts": {
+    "old": 6938,
+    "new": 6938,
+    "dropped": 0,
+    "added": 0
+   },
+   "earlier_attacks": {
+    "old": 6938,
+    "new": 6938,
+    "dropped": 0,
+    "added": 0
+   },
+   "earlier_contacts": {
+    "old": 6938,
+    "new": 6938,
+    "dropped": 0,
+    "added": 0
+   },
+   "joins": 201,
+   "gains": 0,
+   "losses": 0,
+   "ties": {
+    "identical": 201
+   },
+   "previously_correct_ties": {
+    "identical": 201
+   },
+   "correct_unchanged": 201,
+   "gained80": 0,
+   "lost80": 0,
+   "discrepancies": {}
+  }
+ },
+ "from42": {
+  "common": 96,
+  "same": 79,
+  "changed": [
+   5,
+   7,
+   9,
+   19,
+   23,
+   33,
+   35,
+   38,
+   61,
+   84,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94
+  ],
+  "complete_gains": 10,
+  "complete_losses": 0,
+  "unpaired": [],
+  "motions": {
+   "kept": 95,
+   "lost": 0,
+   "added": 0,
+   "changes": []
+  },
+  "changed_preserving": {
+   "registration": 17,
+   "clock": 16,
+   "lower": 16,
+   "lower_keys": 16
+  },
+  "changed_cost": {
+   "attacks": {
+    "old": 1716,
+    "new": 1670,
+    "dropped": 480,
+    "added": 434
+   },
+   "contacts": {
+    "old": 1716,
+    "new": 1670,
+    "dropped": 587,
+    "added": 541
+   }
+  },
+  "changes_at_joins": {
+   "total": 47,
+   "gained": 19,
+   "lost": 0,
+   "ties": {
+    "identical": 22,
+    "boundaries": 8,
+    "new": 16,
+    "register": 1
+   },
+   "gain80": 18,
+   "loss80": 0
+  },
+  "changed_upper_slots": 166,
+  "changed_pitch_slots": 114,
+  "label_only": 0,
+  "passages": {
+   "right": {
+    "before": 8423,
+    "after": 8377,
+    "more": 8,
+    "less": 8,
+    "equal": 80
+   },
+   "nonbasic": {
+    "before": 5914,
+    "after": 5879,
+    "more": 8,
+    "less": 9,
+    "equal": 79
+   },
+   "outside": {
+    "before": 2319,
+    "after": 2298,
+    "more": 9,
+    "less": 8,
+    "equal": 79
+   },
+   "offgrip": {
+    "before": 3216,
+    "after": 3187,
+    "more": 8,
+    "less": 8,
+    "equal": 80
+   },
+   "middle": {
+    "before": 3672,
+    "after": 3656,
+    "more": 9,
+    "less": 8,
+    "equal": 79
+   },
+   "moves": {
+    "before": 4181,
+    "after": 4163,
+    "more": 9,
+    "less": 8,
+    "equal": 79
+   },
+   "turns": {
+    "before": 1172,
+    "after": 1172,
+    "more": 11,
+    "less": 4,
+    "equal": 81
+   },
+   "moving_slots": {
+    "before": 1091,
+    "after": 1082,
+    "more": 7,
+    "less": 8,
+    "equal": 81
+   },
+   "turn_slots": {
+    "before": 741,
+    "after": 740,
+    "more": 9,
+    "less": 5,
+    "equal": 82
+   },
+   "marked_slots": {
+    "before": 1180,
+    "after": 1168,
+    "more": 7,
+    "less": 8,
+    "equal": 81
+   }
+  },
+  "slots": {
+   "right": {
+    "before": 8423,
+    "after": 8377,
+    "more": 42,
+    "less": 60,
+    "equal": 1666
+   },
+   "nonbasic": {
+    "before": 5914,
+    "after": 5879,
+    "more": 43,
+    "less": 45,
+    "equal": 1680
+   },
+   "outside": {
+    "before": 2319,
+    "after": 2298,
+    "more": 38,
+    "less": 37,
+    "equal": 1693
+   },
+   "offgrip": {
+    "before": 3216,
+    "after": 3187,
+    "more": 37,
+    "less": 41,
+    "equal": 1690
+   },
+   "middle": {
+    "before": 3672,
+    "after": 3656,
+    "more": 41,
+    "less": 47,
+    "equal": 1680
+   },
+   "moves": {
+    "before": 4181,
+    "after": 4163,
+    "more": 43,
+    "less": 44,
+    "equal": 1681
+   },
+   "turns": {
+    "before": 1172,
+    "after": 1172,
+    "more": 30,
+    "less": 28,
+    "equal": 1710
+   },
+   "moving_slots": {
+    "before": 1091,
+    "after": 1082,
+    "more": 22,
+    "less": 31,
+    "equal": 1715
+   },
+   "turn_slots": {
+    "before": 741,
+    "after": 740,
+    "more": 23,
+    "less": 24,
+    "equal": 1721
+   },
+   "marked_slots": {
+    "before": 1180,
+    "after": 1168,
+    "more": 18,
+    "less": 30,
+    "equal": 1720
+   }
+  },
+  "by_role": {
+   "body": {
+    "right": {
+     "before": 6656,
+     "after": 6692,
+     "more": 31,
+     "less": 24,
+     "equal": 1185
+    },
+    "nonbasic": {
+     "before": 5069,
+     "after": 5117,
+     "more": 31,
+     "less": 17,
+     "equal": 1192
+    },
+    "outside": {
+     "before": 1962,
+     "after": 1984,
+     "more": 28,
+     "less": 13,
+     "equal": 1199
+    },
+    "offgrip": {
+     "before": 2734,
+     "after": 2761,
+     "more": 27,
+     "less": 13,
+     "equal": 1200
+    },
+    "middle": {
+     "before": 3163,
+     "after": 3189,
+     "more": 29,
+     "less": 20,
+     "equal": 1191
+    },
+    "moves": {
+     "before": 3560,
+     "after": 3605,
+     "more": 31,
+     "less": 17,
+     "equal": 1192
+    },
+    "turns": {
+     "before": 970,
+     "after": 981,
+     "more": 21,
+     "less": 13,
+     "equal": 1206
+    },
+    "moving_slots": {
+     "before": 912,
+     "after": 918,
+     "more": 13,
+     "less": 7,
+     "equal": 1220
+    },
+    "turn_slots": {
+     "before": 614,
+     "after": 619,
+     "more": 15,
+     "less": 10,
+     "equal": 1215
+    },
+    "marked_slots": {
+     "before": 994,
+     "after": 997,
+     "more": 9,
+     "less": 6,
+     "equal": 1225
+    }
+   },
+   "approach": {
+    "right": {
+     "before": 979,
+     "after": 951,
+     "more": 4,
+     "less": 12,
+     "equal": 224
+    },
+    "nonbasic": {
+     "before": 618,
+     "after": 580,
+     "more": 5,
+     "less": 13,
+     "equal": 222
+    },
+    "outside": {
+     "before": 250,
+     "after": 225,
+     "more": 3,
+     "less": 12,
+     "equal": 225
+    },
+    "offgrip": {
+     "before": 353,
+     "after": 324,
+     "more": 3,
+     "less": 13,
+     "equal": 224
+    },
+    "middle": {
+     "before": 375,
+     "after": 356,
+     "more": 5,
+     "less": 12,
+     "equal": 223
+    },
+    "moves": {
+     "before": 448,
+     "after": 421,
+     "more": 5,
+     "less": 12,
+     "equal": 223
+    },
+    "turns": {
+     "before": 141,
+     "after": 137,
+     "more": 2,
+     "less": 6,
+     "equal": 232
+    },
+    "moving_slots": {
+     "before": 131,
+     "after": 124,
+     "more": 2,
+     "less": 9,
+     "equal": 229
+    },
+    "turn_slots": {
+     "before": 92,
+     "after": 88,
+     "more": 1,
+     "less": 5,
+     "equal": 234
+    },
+    "marked_slots": {
+     "before": 136,
+     "after": 129,
+     "more": 2,
+     "less": 9,
+     "equal": 229
+    }
+   },
+   "arrival": {
+    "right": {
+     "before": 688,
+     "after": 635,
+     "more": 7,
+     "less": 23,
+     "equal": 210
+    },
+    "nonbasic": {
+     "before": 227,
+     "after": 182,
+     "more": 7,
+     "less": 15,
+     "equal": 218
+    },
+    "outside": {
+     "before": 107,
+     "after": 89,
+     "more": 7,
+     "less": 12,
+     "equal": 221
+    },
+    "offgrip": {
+     "before": 129,
+     "after": 102,
+     "more": 7,
+     "less": 15,
+     "equal": 218
+    },
+    "middle": {
+     "before": 134,
+     "after": 111,
+     "more": 7,
+     "less": 15,
+     "equal": 218
+    },
+    "moves": {
+     "before": 173,
+     "after": 137,
+     "more": 7,
+     "less": 15,
+     "equal": 218
+    },
+    "turns": {
+     "before": 61,
+     "after": 54,
+     "more": 7,
+     "less": 9,
+     "equal": 224
+    },
+    "moving_slots": {
+     "before": 48,
+     "after": 40,
+     "more": 7,
+     "less": 15,
+     "equal": 218
+    },
+    "turn_slots": {
+     "before": 35,
+     "after": 33,
+     "more": 7,
+     "less": 9,
+     "equal": 224
+    },
+    "marked_slots": {
+     "before": 50,
+     "after": 42,
+     "more": 7,
+     "less": 15,
+     "equal": 218
+    }
+   },
+   "finish": {
+    "right": {
+     "before": 100,
+     "after": 99,
+     "more": 0,
+     "less": 1,
+     "equal": 47
+    },
+    "nonbasic": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "outside": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "offgrip": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "middle": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "moves": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "turns": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "moving_slots": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "turn_slots": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "marked_slots": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    }
+   }
+  },
+  "initially_faulty": {
+   "n": 13,
+   "modes": {
+    "unresolved": 3,
+    "reserve": 10
+   },
+   "same": {
+    "same": 3,
+    "clock": 12,
+    "lower": 12,
+    "lower_keys": 12,
+    "prefix_clock": 13,
+    "prefix_lower": 13,
+    "prefix_keys": 4,
+    "prefix_fingers": 4,
+    "registration": 13,
+    "pinned": 9
+   },
+   "whole_gained": 10,
+   "whole_lost": 0,
+   "attacks": {
+    "old": 1485,
+    "new": 1425,
+    "dropped": 480,
+    "added": 420
+   },
+   "contacts": {
+    "old": 1485,
+    "new": 1425,
+    "dropped": 580,
+    "added": 520
+   },
+   "earlier_attacks": {
+    "old": 472,
+    "new": 469,
+    "dropped": 52,
+    "added": 49
+   },
+   "earlier_contacts": {
+    "old": 472,
+    "new": 469,
+    "dropped": 73,
+    "added": 70
+   },
+   "joins": 39,
+   "gains": 19,
+   "losses": 0,
+   "ties": {
+    "identical": 12,
+    "boundaries": 8,
+    "still missing": 2,
+    "new": 16,
+    "register": 1
+   },
+   "previously_correct_ties": {
+    "identical": 7,
+    "boundaries": 6
+   },
+   "correct_unchanged": 4,
+   "gained80": 18,
+   "lost80": 0,
+   "discrepancies": {}
+  },
+  "already_intact": {
+   "n": 83,
+   "modes": {
+    "none": 83
+   },
+   "same": {
+    "same": 76,
+    "clock": 83,
+    "lower": 83,
+    "lower_keys": 83,
+    "prefix_clock": 83,
+    "prefix_lower": 83,
+    "prefix_keys": 76,
+    "prefix_fingers": 76,
+    "registration": 83,
+    "pinned": 0
+   },
+   "whole_gained": 0,
+   "whole_lost": 0,
+   "attacks": {
+    "old": 6938,
+    "new": 6952,
+    "dropped": 0,
+    "added": 14
+   },
+   "contacts": {
+    "old": 6938,
+    "new": 6952,
+    "dropped": 7,
+    "added": 21
+   },
+   "earlier_attacks": {
+    "old": 6938,
+    "new": 6952,
+    "dropped": 0,
+    "added": 14
+   },
+   "earlier_contacts": {
+    "old": 6938,
+    "new": 6952,
+    "dropped": 7,
+    "added": 21
+   },
+   "joins": 201,
+   "gains": 0,
+   "losses": 0,
+   "ties": {
+    "identical": 201
+   },
+   "previously_correct_ties": {
+    "identical": 201
+   },
+   "correct_unchanged": 194,
+   "gained80": 0,
+   "lost80": 0,
+   "discrepancies": {}
+  }
+ },
+ "from44": {
+  "common": 96,
+  "same": 88,
+  "changed": [
+   5,
+   7,
+   19,
+   33,
+   38,
+   61,
+   84,
+   93
+  ],
+  "complete_gains": 0,
+  "complete_losses": 0,
+  "unpaired": [],
+  "motions": {
+   "kept": 95,
+   "lost": 0,
+   "added": 0,
+   "changes": []
+  },
+  "changed_preserving": {
+   "registration": 8,
+   "clock": 8,
+   "lower": 8,
+   "lower_keys": 8
+  },
+  "changed_cost": {
+   "attacks": {
+    "old": 732,
+    "new": 748,
+    "dropped": 0,
+    "added": 16
+   },
+   "contacts": {
+    "old": 732,
+    "new": 748,
+    "dropped": 8,
+    "added": 24
+   }
+  },
+  "changes_at_joins": {
+   "total": 20,
+   "gained": 0,
+   "lost": 0,
+   "ties": {
+    "identical": 20
+   },
+   "gain80": 0,
+   "loss80": 0
+  },
+  "changed_upper_slots": 8,
+  "changed_pitch_slots": 8,
+  "label_only": 0,
+  "passages": {
+   "right": {
+    "before": 8361,
+    "after": 8377,
+    "more": 8,
+    "less": 0,
+    "equal": 88
+   },
+   "nonbasic": {
+    "before": 5855,
+    "after": 5879,
+    "more": 8,
+    "less": 0,
+    "equal": 88
+   },
+   "outside": {
+    "before": 2290,
+    "after": 2298,
+    "more": 8,
+    "less": 0,
+    "equal": 88
+   },
+   "offgrip": {
+    "before": 3179,
+    "after": 3187,
+    "more": 8,
+    "less": 0,
+    "equal": 88
+   },
+   "middle": {
+    "before": 3640,
+    "after": 3656,
+    "more": 8,
+    "less": 0,
+    "equal": 88
+   },
+   "moves": {
+    "before": 4147,
+    "after": 4163,
+    "more": 8,
+    "less": 0,
+    "equal": 88
+   },
+   "turns": {
+    "before": 1164,
+    "after": 1172,
+    "more": 8,
+    "less": 0,
+    "equal": 88
+   },
+   "moving_slots": {
+    "before": 1074,
+    "after": 1082,
+    "more": 8,
+    "less": 0,
+    "equal": 88
+   },
+   "turn_slots": {
+    "before": 732,
+    "after": 740,
+    "more": 8,
+    "less": 0,
+    "equal": 88
+   },
+   "marked_slots": {
+    "before": 1160,
+    "after": 1168,
+    "more": 8,
+    "less": 0,
+    "equal": 88
+   }
+  },
+  "slots": {
+   "right": {
+    "before": 8361,
+    "after": 8377,
+    "more": 8,
+    "less": 0,
+    "equal": 1760
+   },
+   "nonbasic": {
+    "before": 5855,
+    "after": 5879,
+    "more": 8,
+    "less": 0,
+    "equal": 1760
+   },
+   "outside": {
+    "before": 2290,
+    "after": 2298,
+    "more": 8,
+    "less": 0,
+    "equal": 1760
+   },
+   "offgrip": {
+    "before": 3179,
+    "after": 3187,
+    "more": 8,
+    "less": 0,
+    "equal": 1760
+   },
+   "middle": {
+    "before": 3640,
+    "after": 3656,
+    "more": 8,
+    "less": 0,
+    "equal": 1760
+   },
+   "moves": {
+    "before": 4147,
+    "after": 4163,
+    "more": 8,
+    "less": 0,
+    "equal": 1760
+   },
+   "turns": {
+    "before": 1164,
+    "after": 1172,
+    "more": 8,
+    "less": 0,
+    "equal": 1760
+   },
+   "moving_slots": {
+    "before": 1074,
+    "after": 1082,
+    "more": 8,
+    "less": 0,
+    "equal": 1760
+   },
+   "turn_slots": {
+    "before": 732,
+    "after": 740,
+    "more": 8,
+    "less": 0,
+    "equal": 1760
+   },
+   "marked_slots": {
+    "before": 1160,
+    "after": 1168,
+    "more": 8,
+    "less": 0,
+    "equal": 1760
+   }
+  },
+  "by_role": {
+   "body": {
+    "right": {
+     "before": 6692,
+     "after": 6692,
+     "more": 0,
+     "less": 0,
+     "equal": 1240
+    },
+    "nonbasic": {
+     "before": 5117,
+     "after": 5117,
+     "more": 0,
+     "less": 0,
+     "equal": 1240
+    },
+    "outside": {
+     "before": 1984,
+     "after": 1984,
+     "more": 0,
+     "less": 0,
+     "equal": 1240
+    },
+    "offgrip": {
+     "before": 2761,
+     "after": 2761,
+     "more": 0,
+     "less": 0,
+     "equal": 1240
+    },
+    "middle": {
+     "before": 3189,
+     "after": 3189,
+     "more": 0,
+     "less": 0,
+     "equal": 1240
+    },
+    "moves": {
+     "before": 3605,
+     "after": 3605,
+     "more": 0,
+     "less": 0,
+     "equal": 1240
+    },
+    "turns": {
+     "before": 981,
+     "after": 981,
+     "more": 0,
+     "less": 0,
+     "equal": 1240
+    },
+    "moving_slots": {
+     "before": 918,
+     "after": 918,
+     "more": 0,
+     "less": 0,
+     "equal": 1240
+    },
+    "turn_slots": {
+     "before": 619,
+     "after": 619,
+     "more": 0,
+     "less": 0,
+     "equal": 1240
+    },
+    "marked_slots": {
+     "before": 997,
+     "after": 997,
+     "more": 0,
+     "less": 0,
+     "equal": 1240
+    }
+   },
+   "approach": {
+    "right": {
+     "before": 951,
+     "after": 951,
+     "more": 0,
+     "less": 0,
+     "equal": 240
+    },
+    "nonbasic": {
+     "before": 580,
+     "after": 580,
+     "more": 0,
+     "less": 0,
+     "equal": 240
+    },
+    "outside": {
+     "before": 225,
+     "after": 225,
+     "more": 0,
+     "less": 0,
+     "equal": 240
+    },
+    "offgrip": {
+     "before": 324,
+     "after": 324,
+     "more": 0,
+     "less": 0,
+     "equal": 240
+    },
+    "middle": {
+     "before": 356,
+     "after": 356,
+     "more": 0,
+     "less": 0,
+     "equal": 240
+    },
+    "moves": {
+     "before": 421,
+     "after": 421,
+     "more": 0,
+     "less": 0,
+     "equal": 240
+    },
+    "turns": {
+     "before": 137,
+     "after": 137,
+     "more": 0,
+     "less": 0,
+     "equal": 240
+    },
+    "moving_slots": {
+     "before": 124,
+     "after": 124,
+     "more": 0,
+     "less": 0,
+     "equal": 240
+    },
+    "turn_slots": {
+     "before": 88,
+     "after": 88,
+     "more": 0,
+     "less": 0,
+     "equal": 240
+    },
+    "marked_slots": {
+     "before": 129,
+     "after": 129,
+     "more": 0,
+     "less": 0,
+     "equal": 240
+    }
+   },
+   "arrival": {
+    "right": {
+     "before": 619,
+     "after": 635,
+     "more": 8,
+     "less": 0,
+     "equal": 232
+    },
+    "nonbasic": {
+     "before": 158,
+     "after": 182,
+     "more": 8,
+     "less": 0,
+     "equal": 232
+    },
+    "outside": {
+     "before": 81,
+     "after": 89,
+     "more": 8,
+     "less": 0,
+     "equal": 232
+    },
+    "offgrip": {
+     "before": 94,
+     "after": 102,
+     "more": 8,
+     "less": 0,
+     "equal": 232
+    },
+    "middle": {
+     "before": 95,
+     "after": 111,
+     "more": 8,
+     "less": 0,
+     "equal": 232
+    },
+    "moves": {
+     "before": 121,
+     "after": 137,
+     "more": 8,
+     "less": 0,
+     "equal": 232
+    },
+    "turns": {
+     "before": 46,
+     "after": 54,
+     "more": 8,
+     "less": 0,
+     "equal": 232
+    },
+    "moving_slots": {
+     "before": 32,
+     "after": 40,
+     "more": 8,
+     "less": 0,
+     "equal": 232
+    },
+    "turn_slots": {
+     "before": 25,
+     "after": 33,
+     "more": 8,
+     "less": 0,
+     "equal": 232
+    },
+    "marked_slots": {
+     "before": 34,
+     "after": 42,
+     "more": 8,
+     "less": 0,
+     "equal": 232
+    }
+   },
+   "finish": {
+    "right": {
+     "before": 99,
+     "after": 99,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "nonbasic": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "outside": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "offgrip": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "middle": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "moves": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "turns": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "moving_slots": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "turn_slots": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    },
+    "marked_slots": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 48
+    }
+   }
+  }
+ },
+ "changes": [
+  {
+   "index": 5,
+   "design": "Cm-4/4",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "passes": 2,
+   "was_complete": true,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 72,
+    "new": 74,
+    "dropped": 0,
+    "added": 2
+   },
+   "contacts": {
+    "old": 72,
+    "new": 74,
+    "dropped": 1,
+    "added": 3
+   },
+   "joins": [
+    {
+     "slot": 4,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 67,
+     "new_root": 67,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 1111.702,
+     "new_support": 1111.702,
+     "key_contact": true,
+     "right": {
+      "old": 4,
+      "new": 4,
+      "dropped": 0,
+      "added": 0
+     }
+    },
+    {
+     "slot": 10,
+     "role": "before_tonic",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 67,
+     "new_root": 67,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 1304.8,
+     "new_support": 879.292,
+     "key_contact": false,
+     "right": {
+      "old": 5,
+      "new": 7,
+      "dropped": 0,
+      "added": 2
+     }
+    }
+   ],
+   "mode": "none",
+   "lower": true,
+   "clock": true,
+   "registration": true,
+   "lower_keys": true,
+   "before": "8c977d07d9f4ab38280c7f070f90e90ed174d495da0d5ad7b64efd7b7f46d6b3",
+   "after": "af8665f855b5503a3284ed54b78290c05743dd40e8fa96b1babe57c965b3c477",
+   "marks": {
+    "index": 5,
+    "kept": 1,
+    "lost": [],
+    "added": []
+   },
+   "slot_changes": [
+    {
+     "slot": 11,
+     "role": "arrival",
+     "pitch_sequence_changed": true,
+     "keys_changed": true,
+     "old_keys": [
+      74,
+      70
+     ],
+     "new_keys": [
+      74,
+      70,
+      72,
+      70
+     ],
+     "metrics": {
+      "right": [
+       2,
+       4
+      ],
+      "nonbasic": [
+       0,
+       3
+      ],
+      "outside": [
+       0,
+       1
+      ],
+      "offgrip": [
+       0,
+       1
+      ],
+      "middle": [
+       0,
+       2
+      ],
+      "moves": [
+       0,
+       2
+      ],
+      "turns": [
+       0,
+       1
+      ],
+      "moving_slots": [
+       0,
+       1
+      ],
+      "turn_slots": [
+       0,
+       1
+      ],
+      "marked_slots": [
+       0,
+       1
+      ]
+     },
+     "join_ok": [
+      true,
+      true
+     ],
+     "held_pitch": [
+      67,
+      67
+     ]
+    }
+   ],
+   "count_delta": {
+    "right": 2,
+    "nonbasic": 3,
+    "outside": 1,
+    "offgrip": 1,
+    "middle": 2,
+    "moves": 2,
+    "turns": 1,
+    "moving_slots": 1,
+    "turn_slots": 1,
+    "marked_slots": 1
+   },
+   "transfers": [
+    1,
+    1
+   ]
+  },
+  {
+   "index": 7,
+   "design": "Cm-4/4",
+   "degree": "v",
+   "instrument": "organ",
+   "passes": 2,
+   "was_complete": true,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 81,
+    "new": 83,
+    "dropped": 0,
+    "added": 2
+   },
+   "contacts": {
+    "old": 81,
+    "new": 83,
+    "dropped": 1,
+    "added": 3
+   },
+   "joins": [
+    {
+     "slot": 4,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 67,
+     "new_root": 67,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 1208.609,
+     "new_support": 882.477,
+     "key_contact": false,
+     "right": {
+      "old": 6,
+      "new": 8,
+      "dropped": 0,
+      "added": 2
+     }
+    },
+    {
+     "slot": 10,
+     "role": "before_tonic",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 67,
+     "new_root": 67,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 325.128,
+     "new_support": 325.128,
+     "key_contact": true,
+     "right": {
+      "old": 10,
+      "new": 10,
+      "dropped": 0,
+      "added": 0
+     }
+    }
+   ],
+   "mode": "none",
+   "lower": true,
+   "clock": true,
+   "registration": true,
+   "lower_keys": true,
+   "before": "c1eaebfa20b4644ccd634a37df5bd1ff482097f7be2a746445a0e847a22725ea",
+   "after": "9e4dc6fa5e761ce2eee355ed1ba653d116f60bc157504356d7a3a32cd2f432d0",
+   "marks": {
+    "index": 7,
+    "kept": 1,
+    "lost": [],
+    "added": []
+   },
+   "slot_changes": [
+    {
+     "slot": 5,
+     "role": "arrival",
+     "pitch_sequence_changed": true,
+     "keys_changed": true,
+     "old_keys": [
+      70,
+      74
+     ],
+     "new_keys": [
+      70,
+      74,
+      75,
+      74
+     ],
+     "metrics": {
+      "right": [
+       2,
+       4
+      ],
+      "nonbasic": [
+       0,
+       3
+      ],
+      "outside": [
+       0,
+       1
+      ],
+      "offgrip": [
+       0,
+       1
+      ],
+      "middle": [
+       0,
+       2
+      ],
+      "moves": [
+       0,
+       2
+      ],
+      "turns": [
+       0,
+       1
+      ],
+      "moving_slots": [
+       0,
+       1
+      ],
+      "turn_slots": [
+       0,
+       1
+      ],
+      "marked_slots": [
+       0,
+       1
+      ]
+     },
+     "join_ok": [
+      true,
+      true
+     ],
+     "held_pitch": [
+      67,
+      67
+     ]
+    }
+   ],
+   "count_delta": {
+    "right": 2,
+    "nonbasic": 3,
+    "outside": 1,
+    "offgrip": 1,
+    "middle": 2,
+    "moves": 2,
+    "turns": 1,
+    "moving_slots": 1,
+    "turn_slots": 1,
+    "marked_slots": 1
+   },
+   "transfers": [
+    0,
+    0
+   ]
+  },
+  {
+   "index": 19,
+   "design": "Bm-4/4",
+   "degree": "v",
+   "instrument": "organ",
+   "passes": 3,
+   "was_complete": true,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 124,
+    "new": 126,
+    "dropped": 0,
+    "added": 2
+   },
+   "contacts": {
+    "old": 124,
+    "new": 126,
+    "dropped": 1,
+    "added": 3
+   },
+   "joins": [
+    {
+     "slot": 6,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 66,
+     "new_root": 66,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 711.228,
+     "new_support": 711.228,
+     "key_contact": true,
+     "right": {
+      "old": 4,
+      "new": 4,
+      "dropped": 0,
+      "added": 0
+     }
+    },
+    {
+     "slot": 14,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 66,
+     "new_root": 66,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 305.19,
+     "new_support": 305.19,
+     "key_contact": true,
+     "right": {
+      "old": 9,
+      "new": 9,
+      "dropped": 0,
+      "added": 0
+     }
+    },
+    {
+     "slot": 22,
+     "role": "before_tonic",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 66,
+     "new_root": 66,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 790.519,
+     "new_support": 457.526,
+     "key_contact": false,
+     "right": {
+      "old": 7,
+      "new": 9,
+      "dropped": 0,
+      "added": 2
+     }
+    }
+   ],
+   "mode": "none",
+   "lower": true,
+   "clock": true,
+   "registration": true,
+   "lower_keys": true,
+   "before": "5110db5d4c649307cf42c3779326a446ccf35442e726c370d983bfa5a3577dae",
+   "after": "083c0f00274254751d771a62d3f5992d142b97dd6dcc47ebd53dd29aaa4abc33",
+   "marks": {
+    "index": 19,
+    "kept": 0,
+    "lost": [],
+    "added": []
+   },
+   "slot_changes": [
+    {
+     "slot": 23,
+     "role": "arrival",
+     "pitch_sequence_changed": true,
+     "keys_changed": true,
+     "old_keys": [
+      61,
+      69
+     ],
+     "new_keys": [
+      61,
+      69,
+      62,
+      61
+     ],
+     "metrics": {
+      "right": [
+       2,
+       4
+      ],
+      "nonbasic": [
+       0,
+       3
+      ],
+      "outside": [
+       0,
+       1
+      ],
+      "offgrip": [
+       0,
+       1
+      ],
+      "middle": [
+       0,
+       2
+      ],
+      "moves": [
+       0,
+       2
+      ],
+      "turns": [
+       0,
+       1
+      ],
+      "moving_slots": [
+       0,
+       1
+      ],
+      "turn_slots": [
+       0,
+       1
+      ],
+      "marked_slots": [
+       0,
+       1
+      ]
+     },
+     "join_ok": [
+      true,
+      true
+     ],
+     "held_pitch": [
+      66,
+      66
+     ]
+    }
+   ],
+   "count_delta": {
+    "right": 2,
+    "nonbasic": 3,
+    "outside": 1,
+    "offgrip": 1,
+    "middle": 2,
+    "moves": 2,
+    "turns": 1,
+    "moving_slots": 1,
+    "turn_slots": 1,
+    "marked_slots": 1
+   },
+   "transfers": [
+    0,
+    0
+   ]
+  },
+  {
+   "index": 33,
+   "design": "Em-3/4",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "passes": 3,
+   "was_complete": true,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 111,
+    "new": 113,
+    "dropped": 0,
+    "added": 2
+   },
+   "contacts": {
+    "old": 111,
+    "new": 113,
+    "dropped": 1,
+    "added": 3
+   },
+   "joins": [
+    {
+     "slot": 6,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 71,
+     "new_root": 71,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 660.951,
+     "new_support": 660.951,
+     "key_contact": false,
+     "right": {
+      "old": 5,
+      "new": 7,
+      "dropped": 0,
+      "added": 2
+     }
+    },
+    {
+     "slot": 14,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 59,
+     "new_root": 59,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 257.278,
+     "new_support": 257.278,
+     "key_contact": true,
+     "right": {
+      "old": 8,
+      "new": 8,
+      "dropped": 0,
+      "added": 0
+     }
+    },
+    {
+     "slot": 22,
+     "role": "before_tonic",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 71,
+     "new_root": 71,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 98.068,
+     "new_support": 98.068,
+     "key_contact": true,
+     "right": {
+      "old": 5,
+      "new": 5,
+      "dropped": 0,
+      "added": 0
+     }
+    }
+   ],
+   "mode": "none",
+   "lower": true,
+   "clock": true,
+   "registration": true,
+   "lower_keys": true,
+   "before": "c38f5a5597a1858fdfa89b6c412e072db320d54f85d29a1bf7f2bcc068c20930",
+   "after": "c04ea634ac592f73add11fc9d1bf14529ad704ecf7d06d5baeef5151ec76a4e1",
+   "marks": {
+    "index": 33,
+    "kept": 0,
+    "lost": [],
+    "added": []
+   },
+   "slot_changes": [
+    {
+     "slot": 7,
+     "role": "arrival",
+     "pitch_sequence_changed": true,
+     "keys_changed": true,
+     "old_keys": [
+      66,
+      74
+     ],
+     "new_keys": [
+      66,
+      74,
+      67,
+      66
+     ],
+     "metrics": {
+      "right": [
+       2,
+       4
+      ],
+      "nonbasic": [
+       0,
+       3
+      ],
+      "outside": [
+       0,
+       1
+      ],
+      "offgrip": [
+       0,
+       1
+      ],
+      "middle": [
+       0,
+       2
+      ],
+      "moves": [
+       0,
+       2
+      ],
+      "turns": [
+       0,
+       1
+      ],
+      "moving_slots": [
+       0,
+       1
+      ],
+      "turn_slots": [
+       0,
+       1
+      ],
+      "marked_slots": [
+       0,
+       1
+      ]
+     },
+     "join_ok": [
+      true,
+      true
+     ],
+     "held_pitch": [
+      71,
+      71
+     ]
+    }
+   ],
+   "count_delta": {
+    "right": 2,
+    "nonbasic": 3,
+    "outside": 1,
+    "offgrip": 1,
+    "middle": 2,
+    "moves": 2,
+    "turns": 1,
+    "moving_slots": 1,
+    "turn_slots": 1,
+    "marked_slots": 1
+   },
+   "transfers": [
+    0,
+    0
+   ]
+  },
+  {
+   "index": 38,
+   "design": "Em-3/4",
+   "degree": "V",
+   "instrument": "organ",
+   "passes": 3,
+   "was_complete": true,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 107,
+    "new": 109,
+    "dropped": 0,
+    "added": 2
+   },
+   "contacts": {
+    "old": 107,
+    "new": 109,
+    "dropped": 1,
+    "added": 3
+   },
+   "joins": [
+    {
+     "slot": 6,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 71,
+     "new_root": 71,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 689.032,
+     "new_support": 689.032,
+     "key_contact": false,
+     "right": {
+      "old": 4,
+      "new": 6,
+      "dropped": 0,
+      "added": 2
+     }
+    },
+    {
+     "slot": 14,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 71,
+     "new_root": 71,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 676.25,
+     "new_support": 676.25,
+     "key_contact": true,
+     "right": {
+      "old": 5,
+      "new": 5,
+      "dropped": 0,
+      "added": 0
+     }
+    },
+    {
+     "slot": 22,
+     "role": "before_tonic",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 71,
+     "new_root": 71,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 254.81,
+     "new_support": 254.81,
+     "key_contact": true,
+     "right": {
+      "old": 7,
+      "new": 7,
+      "dropped": 0,
+      "added": 0
+     }
+    }
+   ],
+   "mode": "none",
+   "lower": true,
+   "clock": true,
+   "registration": true,
+   "lower_keys": true,
+   "before": "0705204449abf506eb0e18b75958394fd8b42e93888bb2672e6337f3e0c0e643",
+   "after": "b77a5978d501f0b7ea4b66f024ecfb707dcb494e21f6685ca94eff6cacf98cf0",
+   "marks": {
+    "index": 38,
+    "kept": 3,
+    "lost": [],
+    "added": []
+   },
+   "slot_changes": [
+    {
+     "slot": 7,
+     "role": "arrival",
+     "pitch_sequence_changed": true,
+     "keys_changed": true,
+     "old_keys": [
+      63,
+      66
+     ],
+     "new_keys": [
+      63,
+      66,
+      67,
+      66
+     ],
+     "metrics": {
+      "right": [
+       2,
+       4
+      ],
+      "nonbasic": [
+       0,
+       3
+      ],
+      "outside": [
+       0,
+       1
+      ],
+      "offgrip": [
+       0,
+       1
+      ],
+      "middle": [
+       0,
+       2
+      ],
+      "moves": [
+       0,
+       2
+      ],
+      "turns": [
+       0,
+       1
+      ],
+      "moving_slots": [
+       0,
+       1
+      ],
+      "turn_slots": [
+       0,
+       1
+      ],
+      "marked_slots": [
+       0,
+       1
+      ]
+     },
+     "join_ok": [
+      true,
+      true
+     ],
+     "held_pitch": [
+      71,
+      71
+     ]
+    }
+   ],
+   "count_delta": {
+    "right": 2,
+    "nonbasic": 3,
+    "outside": 1,
+    "offgrip": 1,
+    "middle": 2,
+    "moves": 2,
+    "turns": 1,
+    "moving_slots": 1,
+    "turn_slots": 1,
+    "marked_slots": 1
+   },
+   "transfers": [
+    1,
+    1
+   ]
+  },
+  {
+   "index": 61,
+   "design": "Cm-6/8",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "passes": 2,
+   "was_complete": true,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 78,
+    "new": 80,
+    "dropped": 0,
+    "added": 2
+   },
+   "contacts": {
+    "old": 78,
+    "new": 80,
+    "dropped": 1,
+    "added": 3
+   },
+   "joins": [
+    {
+     "slot": 5,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 79,
+     "new_root": 79,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 154.696,
+     "new_support": 154.696,
+     "key_contact": true,
+     "right": {
+      "old": 11,
+      "new": 11,
+      "dropped": 0,
+      "added": 0
+     }
+    },
+    {
+     "slot": 12,
+     "role": "before_tonic",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 67,
+     "new_root": 67,
+     "old_ms80": false,
+     "new_ms80": false,
+     "old_support": 11.514,
+     "new_support": 11.514,
+     "key_contact": false,
+     "right": {
+      "old": 13,
+      "new": 15,
+      "dropped": 0,
+      "added": 2
+     }
+    }
+   ],
+   "mode": "none",
+   "lower": true,
+   "clock": true,
+   "registration": true,
+   "lower_keys": true,
+   "before": "f672ac233cb4f605918a20165420d840e0d0df275be943c3f93269fd214cc2d3",
+   "after": "3241d63fef3ecb5788e3666b46c20a231eb669a50282a4d0f5e0af68f0c9d977",
+   "marks": {
+    "index": 61,
+    "kept": 0,
+    "lost": [],
+    "added": []
+   },
+   "slot_changes": [
+    {
+     "slot": 13,
+     "role": "arrival",
+     "pitch_sequence_changed": true,
+     "keys_changed": true,
+     "old_keys": [
+      62,
+      70
+     ],
+     "new_keys": [
+      62,
+      70,
+      68,
+      70
+     ],
+     "metrics": {
+      "right": [
+       2,
+       4
+      ],
+      "nonbasic": [
+       0,
+       3
+      ],
+      "outside": [
+       0,
+       1
+      ],
+      "offgrip": [
+       0,
+       1
+      ],
+      "middle": [
+       0,
+       2
+      ],
+      "moves": [
+       0,
+       2
+      ],
+      "turns": [
+       0,
+       1
+      ],
+      "moving_slots": [
+       0,
+       1
+      ],
+      "turn_slots": [
+       0,
+       1
+      ],
+      "marked_slots": [
+       0,
+       1
+      ]
+     },
+     "join_ok": [
+      true,
+      true
+     ],
+     "held_pitch": [
+      67,
+      67
+     ]
+    }
+   ],
+   "count_delta": {
+    "right": 2,
+    "nonbasic": 3,
+    "outside": 1,
+    "offgrip": 1,
+    "middle": 2,
+    "moves": 2,
+    "turns": 1,
+    "moving_slots": 1,
+    "turn_slots": 1,
+    "marked_slots": 1
+   },
+   "transfers": [
+    0,
+    0
+   ]
+  },
+  {
+   "index": 84,
+   "design": "Em-2/4",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "passes": 2,
+   "was_complete": true,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 69,
+    "new": 71,
+    "dropped": 0,
+    "added": 2
+   },
+   "contacts": {
+    "old": 69,
+    "new": 71,
+    "dropped": 1,
+    "added": 3
+   },
+   "joins": [
+    {
+     "slot": 5,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 71,
+     "new_root": 71,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 1109.028,
+     "new_support": 934.42,
+     "key_contact": false,
+     "right": {
+      "old": 4,
+      "new": 6,
+      "dropped": 0,
+      "added": 2
+     }
+    },
+    {
+     "slot": 12,
+     "role": "terminal",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 71,
+     "new_root": 71,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 1266.411,
+     "new_support": 1266.411,
+     "key_contact": true,
+     "right": {
+      "old": 4,
+      "new": 4,
+      "dropped": 0,
+      "added": 0
+     }
+    }
+   ],
+   "mode": "none",
+   "lower": true,
+   "clock": true,
+   "registration": true,
+   "lower_keys": true,
+   "before": "3e70132495d4abd8f24234d71db3b27b27f300cea1aec925dc12ff128006997b",
+   "after": "ef70e3157501cf14aa93723d48e6bcad8cbcef5a0c605041d5d56e2f863e52a8",
+   "marks": {
+    "index": 84,
+    "kept": 1,
+    "lost": [],
+    "added": []
+   },
+   "slot_changes": [
+    {
+     "slot": 6,
+     "role": "arrival",
+     "pitch_sequence_changed": true,
+     "keys_changed": true,
+     "old_keys": [
+      78,
+      75
+     ],
+     "new_keys": [
+      78,
+      75,
+      79,
+      78
+     ],
+     "metrics": {
+      "right": [
+       2,
+       4
+      ],
+      "nonbasic": [
+       0,
+       3
+      ],
+      "outside": [
+       0,
+       1
+      ],
+      "offgrip": [
+       0,
+       1
+      ],
+      "middle": [
+       0,
+       2
+      ],
+      "moves": [
+       0,
+       2
+      ],
+      "turns": [
+       0,
+       1
+      ],
+      "moving_slots": [
+       0,
+       1
+      ],
+      "turn_slots": [
+       0,
+       1
+      ],
+      "marked_slots": [
+       0,
+       1
+      ]
+     },
+     "join_ok": [
+      true,
+      true
+     ],
+     "held_pitch": [
+      71,
+      71
+     ]
+    }
+   ],
+   "count_delta": {
+    "right": 2,
+    "nonbasic": 3,
+    "outside": 1,
+    "offgrip": 1,
+    "middle": 2,
+    "moves": 2,
+    "turns": 1,
+    "moving_slots": 1,
+    "turn_slots": 1,
+    "marked_slots": 1
+   },
+   "transfers": [
+    0,
+    0
+   ]
+  },
+  {
+   "index": 93,
+   "design": "Am-2/4",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "passes": 3,
+   "was_complete": true,
+   "now_complete": true,
+   "same": false,
+   "right": {
+    "old": 90,
+    "new": 92,
+    "dropped": 0,
+    "added": 2
+   },
+   "contacts": {
+    "old": 90,
+    "new": 92,
+    "dropped": 1,
+    "added": 3
+   },
+   "joins": [
+    {
+     "slot": 6,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 76,
+     "new_root": 76,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 586.994,
+     "new_support": 371.445,
+     "key_contact": false,
+     "right": {
+      "old": 3,
+      "new": 5,
+      "dropped": 0,
+      "added": 2
+     }
+    },
+    {
+     "slot": 14,
+     "role": "repeat",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 76,
+     "new_root": 76,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 465.816,
+     "new_support": 465.816,
+     "key_contact": true,
+     "right": {
+      "old": 4,
+      "new": 4,
+      "dropped": 0,
+      "added": 0
+     }
+    },
+    {
+     "slot": 22,
+     "role": "before_tonic",
+     "before": true,
+     "after": true,
+     "faults": [],
+     "remaining": [],
+     "tie": "identical",
+     "old_root": 76,
+     "new_root": 76,
+     "old_ms80": true,
+     "new_ms80": true,
+     "old_support": 349.285,
+     "new_support": 349.285,
+     "key_contact": true,
+     "right": {
+      "old": 6,
+      "new": 6,
+      "dropped": 0,
+      "added": 0
+     }
+    }
+   ],
+   "mode": "reserve",
+   "lower": true,
+   "clock": true,
+   "registration": true,
+   "lower_keys": true,
+   "before": "47b05004c78baa0f768db5cd117551482da324942760af14466de8662d769203",
+   "after": "e02123fced06bb344bd1464d654a482e2bea41be393288e708ad19a31c654806",
+   "marks": {
+    "index": 93,
+    "kept": 1,
+    "lost": [],
+    "added": []
+   },
+   "slot_changes": [
+    {
+     "slot": 7,
+     "role": "arrival",
+     "pitch_sequence_changed": true,
+     "keys_changed": true,
+     "old_keys": [
+      71,
+      79
+     ],
+     "new_keys": [
+      71,
+      79,
+      77,
+      79
+     ],
+     "metrics": {
+      "right": [
+       2,
+       4
+      ],
+      "nonbasic": [
+       0,
+       3
+      ],
+      "outside": [
+       0,
+       1
+      ],
+      "offgrip": [
+       0,
+       1
+      ],
+      "middle": [
+       0,
+       2
+      ],
+      "moves": [
+       0,
+       2
+      ],
+      "turns": [
+       0,
+       1
+      ],
+      "moving_slots": [
+       0,
+       1
+      ],
+      "turn_slots": [
+       0,
+       1
+      ],
+      "marked_slots": [
+       0,
+       1
+      ]
+     },
+     "join_ok": [
+      true,
+      true
+     ],
+     "held_pitch": [
+      76,
+      76
+     ]
+    }
+   ],
+   "count_delta": {
+    "right": 2,
+    "nonbasic": 3,
+    "outside": 1,
+    "offgrip": 1,
+    "middle": 2,
+    "moves": 2,
+    "turns": 1,
+    "moving_slots": 1,
+    "turn_slots": 1,
+    "marked_slots": 1
+   },
+   "transfers": [
+    0,
+    0
+   ]
+  }
+ ]
+}

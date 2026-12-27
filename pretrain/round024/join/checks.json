@@ -1,0 +1,257 @@
+{
+  "cases": {
+    "harpsichord": {
+      "offers": {
+        "breath": {
+          "after": [
+            53,
+            57,
+            62
+          ],
+          "before": [
+            67,
+            72,
+            76
+          ],
+          "midi": "8c683a9010f2b8007896590937d0075153934d2ff6032e5ede750ab2311e647c",
+          "observed": {
+            "breath": true,
+            "choice": "breath",
+            "gap_ms": 90.974,
+            "grip": "full",
+            "joint": "full_breath"
+          },
+          "selected": "breath"
+        },
+        "near": {
+          "after": [
+            65,
+            69,
+            74
+          ],
+          "before": [
+            67,
+            72,
+            76
+          ],
+          "midi": "8cc15a9a4c2e8d89187ad96e0ce9767ef8ae6a36fda3748b50c7db14fe22e64c",
+          "observed": {
+            "breath": false,
+            "choice": "near",
+            "gap_ms": 12.604,
+            "grip": "full",
+            "joint": "near"
+          },
+          "selected": "near"
+        },
+        "shift": {
+          "after": [
+            53,
+            57,
+            62
+          ],
+          "before": [
+            67,
+            72,
+            76
+          ],
+          "midi": "0182f604359e2c6e583010dabb25005baafb98adafbd04e6934808e1c9ad653b",
+          "observed": {
+            "breath": true,
+            "choice": "breath",
+            "gap_ms": 80.25,
+            "grip": "full",
+            "joint": "full_breath"
+          },
+          "selected": "shift"
+        },
+        "thin": {
+          "after": [
+            53,
+            62
+          ],
+          "before": [
+            67,
+            72,
+            76
+          ],
+          "midi": "92924629a24afb9977d68c6a3576c26d29e09306659ed187f5486c6ded9c3dd4",
+          "observed": {
+            "breath": true,
+            "choice": "breath",
+            "gap_ms": 80.25,
+            "grip": "thin",
+            "joint": "thin_breath"
+          },
+          "selected": "thin"
+        }
+      },
+      "probabilities": {
+        "current": {
+          "full": 0.002475142404656489,
+          "full_breath": 0.0007981050614897286,
+          "near": 0.966392665207515,
+          "thin": 0.017806501980640616,
+          "thin_breath": 0.012527585345698153
+        },
+        "recent_float": {
+          "full": 0.00735800265624032,
+          "full_breath": 0.0016375454976238248,
+          "near": 0.9361343807955265,
+          "thin": 0.02916607295710748,
+          "thin_breath": 0.025703998093501868
+        }
+      }
+    },
+    "organ": {
+      "offers": {
+        "breath": {
+          "after": [
+            53,
+            57,
+            62
+          ],
+          "before": [
+            67,
+            72,
+            76
+          ],
+          "midi": "84b86ea6f3a75af82ad1319b7e0ea732d5cc34176eb0d6685d2bc8ab09a13942",
+          "observed": {
+            "breath": true,
+            "choice": "breath",
+            "gap_ms": 90.731,
+            "grip": "full",
+            "joint": "full_breath"
+          },
+          "selected": "breath"
+        },
+        "near": {
+          "after": [
+            65,
+            69,
+            74
+          ],
+          "before": [
+            67,
+            72,
+            76
+          ],
+          "midi": "26c957b930e14424ca7204e562054c0fc09085265c88faf1a8b8d67ea3cc4763",
+          "observed": {
+            "breath": false,
+            "choice": "near",
+            "gap_ms": 12.62,
+            "grip": "full",
+            "joint": "near"
+          },
+          "selected": "near"
+        },
+        "shift": {
+          "after": [
+            53,
+            57,
+            62
+          ],
+          "before": [
+            67,
+            72,
+            76
+          ],
+          "midi": "39e81e71d487a9d7184ed3be3fd93ba20cd3ff42c86b35cb3c408beb60fedb3c",
+          "observed": {
+            "breath": true,
+            "choice": "breath",
+            "gap_ms": 80.76,
+            "grip": "full",
+            "joint": "full_breath"
+          },
+          "selected": "shift"
+        },
+        "thin": {
+          "after": [
+            53,
+            62
+          ],
+          "before": [
+            67,
+            72,
+            76
+          ],
+          "midi": "26bfe70fee1f67d673201cd5fafe24ffefa1fef11dee72d02d56692218fc6b93",
+          "observed": {
+            "breath": true,
+            "choice": "breath",
+            "gap_ms": 80.76,
+            "grip": "thin",
+            "joint": "thin_breath"
+          },
+          "selected": "thin"
+        }
+      },
+      "probabilities": {
+        "current": {
+          "full": 0.002475142404656489,
+          "full_breath": 0.0007981050614897286,
+          "near": 0.966392665207515,
+          "thin": 0.017806501980640616,
+          "thin_breath": 0.012527585345698153
+        },
+        "recent_float": {
+          "full": 0.00735800265624032,
+          "full_breath": 0.0016375454976238248,
+          "near": 0.9361343807955265,
+          "thin": 0.02916607295710748,
+          "thin_breath": 0.025703998093501868
+        }
+      }
+    }
+  },
+  "player": "1aad0e02855e4326d4b712bb9f53666cf43f6bb239516e235f7cf9f5cc425627",
+  "tests": {
+    "boundary": [
+      {
+        "gap": 44999,
+        "label": "thin",
+        "size": 2
+      },
+      {
+        "gap": 45000,
+        "label": "thin_breath",
+        "size": 2
+      },
+      {
+        "gap": 250000,
+        "label": "thin_breath",
+        "size": 2
+      },
+      {
+        "gap": 250001,
+        "label": null,
+        "size": 2
+      },
+      {
+        "gap": 44999,
+        "label": "full",
+        "size": 3
+      },
+      {
+        "gap": 45000,
+        "label": "full_breath",
+        "size": 3
+      },
+      {
+        "gap": 45000,
+        "label": "near",
+        "size": 2
+      }
+    ],
+    "held": {
+      "breath": false,
+      "choice": "thin",
+      "gap_ms": 0.0,
+      "grip": "thin",
+      "joint": "thin"
+    }
+  }
+}

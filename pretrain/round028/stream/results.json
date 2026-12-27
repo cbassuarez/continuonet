@@ -1,0 +1,3739 @@
+{
+ "checkpoint": "63e9d31926b2a6bec6e54eb638330598ce42ef7ac6e789843cad75aef802dfcd",
+ "controls": {
+  "major": {
+   "first": {
+    "approaches": [
+     {
+      "degree": "V",
+      "event": 3,
+      "faults": []
+     },
+     {
+      "degree": "V",
+      "event": 7,
+      "faults": []
+     }
+    ],
+    "clipped": [],
+    "cut": 15360,
+    "failures": [],
+    "kept": 57,
+    "kept_hash": "56d6bc55632108bd390b48a5203003c92ad44479e9057ca2fa063149063b3867",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 470812,
+    "source": "950109ab7dc05ddddd0ed3c58ab8a88377cd28f78fc01d99d7bc25c87687d739",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "harpsichord",
+   "name": "major",
+   "offers": {},
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "continuo",
+   "second": {
+    "approaches": [
+     {
+      "degree": "V",
+      "event": 3,
+      "faults": []
+     }
+    ],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 28,
+    "kept_hash": "de1a9d5b978c4e6f7452ac6ecf34c52acadff61d888d0e3e8e4eaa1f800ea393",
+    "left": 6,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 972532,
+    "source": "1a2fdef7b0a75f5f0fb22060e874c65c8a0abb61f45ae89368bf54e4064f33ff",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "unresolved",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 94.0,
+    "keys": true,
+    "pressure": [
+     "crossing or extension",
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": []
+   }
+  },
+  "minor": {
+   "first": {
+    "approaches": [
+     {
+      "degree": "v",
+      "event": 3,
+      "faults": []
+     },
+     {
+      "degree": "v",
+      "event": 7,
+      "faults": []
+     }
+    ],
+    "clipped": [
+     [
+      67,
+      1578,
+      2
+     ]
+    ],
+    "cut": 15360,
+    "failures": [
+     "transfer window"
+    ],
+    "kept": 63,
+    "kept_hash": "0fcfe91229ac06f75d5f82b7867a9ef5519802d80d8ff3f7f08114bb47f85854",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 500705,
+    "source": "ec6eec1b5094a5ee88871c38b2d3ba5ebc117604d5c1f09acc7287867302f87c",
+    "transfers": 3,
+    "unresolved": 0
+   },
+   "instrument": "harpsichord",
+   "name": "minor",
+   "school": "continuo",
+   "second": {
+    "approaches": [
+     {
+      "degree": "v",
+      "event": 3,
+      "faults": []
+     }
+    ],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 26,
+    "kept_hash": "704eedb1d42e3cabdebc99b6396a05ac7fbd0a2e1c22d920f5d463a4385b9ec3",
+    "left": 5,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 854555,
+    "source": "ad718909c6dbd1fabbde978531956a4e24307078b6f2305219c4c46f8a8cd468",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "segment rejection",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 46.520425,
+    "keys": false,
+    "pressure": [
+     "key release",
+     "same finger flight",
+     "largest key release"
+    ],
+    "violations": [
+     {
+      "attack_ms": 1478.4236,
+      "from_s": 11.29314,
+      "from_track": "right",
+      "midi": 74,
+      "reset_ms": 1.4796,
+      "to_s": 12.77156,
+      "to_track": "right"
+     }
+    ]
+   }
+  }
+ },
+ "instrument": {
+  "harpsichord": {
+   "at_most": {
+    "0": {
+     "both": 3,
+     "fixed": 2,
+     "right": 2
+    },
+    "20": {
+     "both": 5,
+     "fixed": 3,
+     "right": 3
+    },
+    "40": {
+     "both": 8,
+     "fixed": 8,
+     "right": 8
+    },
+    "60": {
+     "both": 10,
+     "fixed": 10,
+     "right": 10
+    },
+    "80": {
+     "both": 12,
+     "fixed": 12,
+     "right": 12
+    }
+   },
+   "clipped": 13,
+   "dropped": 0,
+   "eligible": 17,
+   "missing": 0,
+   "outcomes": {
+    "both allowed": 1,
+    "delay only": 9,
+    "segment rejection": 1,
+    "unchanged": 2,
+    "unresolved": 5
+   },
+   "played": 18,
+   "rejections": {
+    "fixed left conflict": 2,
+    "no right witness": 12
+   },
+   "reported_faults": 1,
+   "requests": 18,
+   "segment_rejections": {
+    "transfer window": 1
+   },
+   "transfer_pairs": 6,
+   "transfers": 8,
+   "unresolved": 0,
+   "zero_faults": {
+    "crossing or extension": 10,
+    "key release": 3,
+    "largest crossing or extension": 3,
+    "largest key release": 1,
+    "largest same finger flight": 11,
+    "same finger flight": 13,
+    "same finger interval": 1
+   },
+   "zero_fingers": 3,
+   "zero_keys": 15
+  },
+  "organ": {
+   "at_most": {
+    "0": {
+     "both": 5,
+     "fixed": 3,
+     "right": 4
+    },
+    "20": {
+     "both": 6,
+     "fixed": 4,
+     "right": 5
+    },
+    "40": {
+     "both": 8,
+     "fixed": 6,
+     "right": 8
+    },
+    "60": {
+     "both": 10,
+     "fixed": 9,
+     "right": 10
+    },
+    "80": {
+     "both": 12,
+     "fixed": 12,
+     "right": 12
+    }
+   },
+   "clipped": 13,
+   "dropped": 0,
+   "eligible": 14,
+   "missing": 0,
+   "outcomes": {
+    "both allowed": 1,
+    "delay only": 7,
+    "right only": 1,
+    "segment rejection": 4,
+    "unchanged": 3,
+    "unresolved": 2
+   },
+   "played": 18,
+   "rejections": {
+    "fixed left conflict": 1,
+    "no right witness": 7
+   },
+   "reported_faults": 1,
+   "requests": 18,
+   "segment_rejections": {
+    "transfer window": 4
+   },
+   "transfer_pairs": 10,
+   "transfers": 14,
+   "unresolved": 0,
+   "zero_faults": {
+    "crossing or extension": 9,
+    "key release": 6,
+    "largest crossing or extension": 4,
+    "largest key release": 4,
+    "largest same finger flight": 6,
+    "same finger flight": 11
+   },
+   "zero_fingers": 4,
+   "zero_keys": 12
+  }
+ },
+ "lock": "50a1d5753fc6a758a937ed8f7b81be9e5534d24473ef6b92f23d2aad19daf77e",
+ "name": {
+  "763-V": {
+   "at_most": {
+    "0": {
+     "both": 1,
+     "fixed": 1,
+     "right": 1
+    },
+    "20": {
+     "both": 1,
+     "fixed": 1,
+     "right": 1
+    },
+    "40": {
+     "both": 1,
+     "fixed": 1,
+     "right": 1
+    },
+    "60": {
+     "both": 2,
+     "fixed": 1,
+     "right": 2
+    },
+    "80": {
+     "both": 3,
+     "fixed": 3,
+     "right": 3
+    }
+   },
+   "clipped": 6,
+   "dropped": 0,
+   "eligible": 3,
+   "missing": 0,
+   "outcomes": {
+    "delay only": 2,
+    "segment rejection": 3,
+    "unchanged": 1
+   },
+   "played": 6,
+   "rejections": {
+    "no right witness": 2
+   },
+   "reported_faults": 1,
+   "requests": 6,
+   "segment_rejections": {
+    "transfer window": 3
+   },
+   "transfer_pairs": 6,
+   "transfers": 11,
+   "unresolved": 0,
+   "zero_faults": {
+    "crossing or extension": 2,
+    "key release": 2,
+    "largest key release": 1,
+    "largest same finger flight": 2,
+    "same finger flight": 3
+   },
+   "zero_fingers": 1,
+   "zero_keys": 4
+  },
+  "763-v": {
+   "at_most": {
+    "0": {
+     "both": 3,
+     "fixed": 3,
+     "right": 3
+    },
+    "20": {
+     "both": 4,
+     "fixed": 4,
+     "right": 4
+    },
+    "40": {
+     "both": 5,
+     "fixed": 4,
+     "right": 5
+    },
+    "60": {
+     "both": 6,
+     "fixed": 6,
+     "right": 6
+    },
+    "80": {
+     "both": 6,
+     "fixed": 6,
+     "right": 6
+    }
+   },
+   "clipped": 4,
+   "dropped": 0,
+   "eligible": 6,
+   "missing": 0,
+   "outcomes": {
+    "delay only": 3,
+    "unchanged": 3
+   },
+   "played": 6,
+   "rejections": {
+    "no right witness": 2
+   },
+   "reported_faults": 1,
+   "requests": 6,
+   "segment_rejections": {},
+   "transfer_pairs": 1,
+   "transfers": 1,
+   "unresolved": 0,
+   "zero_faults": {
+    "crossing or extension": 2,
+    "key release": 1,
+    "largest crossing or extension": 1,
+    "largest key release": 1,
+    "largest same finger flight": 1,
+    "same finger flight": 2
+   },
+   "zero_fingers": 4,
+   "zero_keys": 5
+  },
+  "compound": {
+   "at_most": {
+    "0": {
+     "both": 1,
+     "fixed": 0,
+     "right": 0
+    },
+    "20": {
+     "both": 2,
+     "fixed": 1,
+     "right": 1
+    },
+    "40": {
+     "both": 3,
+     "fixed": 3,
+     "right": 3
+    },
+    "60": {
+     "both": 4,
+     "fixed": 4,
+     "right": 4
+    },
+    "80": {
+     "both": 4,
+     "fixed": 4,
+     "right": 4
+    }
+   },
+   "clipped": 4,
+   "dropped": 0,
+   "eligible": 6,
+   "missing": 0,
+   "outcomes": {
+    "both allowed": 1,
+    "delay only": 3,
+    "unresolved": 2
+   },
+   "played": 6,
+   "rejections": {
+    "fixed left conflict": 1,
+    "no right witness": 3
+   },
+   "reported_faults": 0,
+   "requests": 6,
+   "segment_rejections": {},
+   "transfer_pairs": 1,
+   "transfers": 1,
+   "unresolved": 0,
+   "zero_faults": {
+    "crossing or extension": 3,
+    "key release": 2,
+    "largest crossing or extension": 1,
+    "largest key release": 2,
+    "largest same finger flight": 3,
+    "same finger flight": 5
+   },
+   "zero_fingers": 1,
+   "zero_keys": 4
+  },
+  "descent": {
+   "at_most": {
+    "0": {
+     "both": 1,
+     "fixed": 0,
+     "right": 1
+    },
+    "20": {
+     "both": 1,
+     "fixed": 0,
+     "right": 1
+    },
+    "40": {
+     "both": 1,
+     "fixed": 1,
+     "right": 1
+    },
+    "60": {
+     "both": 2,
+     "fixed": 2,
+     "right": 2
+    },
+    "80": {
+     "both": 3,
+     "fixed": 3,
+     "right": 3
+    }
+   },
+   "clipped": 4,
+   "dropped": 0,
+   "eligible": 5,
+   "missing": 0,
+   "outcomes": {
+    "delay only": 2,
+    "right only": 1,
+    "segment rejection": 1,
+    "unresolved": 2
+   },
+   "played": 6,
+   "rejections": {
+    "no right witness": 4
+   },
+   "reported_faults": 0,
+   "requests": 6,
+   "segment_rejections": {
+    "transfer window": 1
+   },
+   "transfer_pairs": 3,
+   "transfers": 3,
+   "unresolved": 0,
+   "zero_faults": {
+    "crossing or extension": 4,
+    "key release": 1,
+    "largest crossing or extension": 2,
+    "largest key release": 1,
+    "largest same finger flight": 3,
+    "same finger flight": 5
+   },
+   "zero_fingers": 0,
+   "zero_keys": 5
+  },
+  "low": {
+   "at_most": {
+    "0": {
+     "both": 1,
+     "fixed": 0,
+     "right": 0
+    },
+    "20": {
+     "both": 1,
+     "fixed": 0,
+     "right": 0
+    },
+    "40": {
+     "both": 3,
+     "fixed": 2,
+     "right": 3
+    },
+    "60": {
+     "both": 3,
+     "fixed": 3,
+     "right": 3
+    },
+    "80": {
+     "both": 3,
+     "fixed": 3,
+     "right": 3
+    }
+   },
+   "clipped": 5,
+   "dropped": 0,
+   "eligible": 5,
+   "missing": 0,
+   "outcomes": {
+    "both allowed": 1,
+    "delay only": 2,
+    "segment rejection": 1,
+    "unresolved": 2
+   },
+   "played": 6,
+   "rejections": {
+    "fixed left conflict": 1,
+    "no right witness": 3
+   },
+   "reported_faults": 0,
+   "requests": 6,
+   "segment_rejections": {
+    "transfer window": 1
+   },
+   "transfer_pairs": 1,
+   "transfers": 1,
+   "unresolved": 0,
+   "zero_faults": {
+    "crossing or extension": 4,
+    "key release": 3,
+    "largest crossing or extension": 2,
+    "largest same finger flight": 4,
+    "same finger flight": 5,
+    "same finger interval": 1
+   },
+   "zero_fingers": 0,
+   "zero_keys": 3
+  },
+  "triple": {
+   "at_most": {
+    "0": {
+     "both": 1,
+     "fixed": 1,
+     "right": 1
+    },
+    "20": {
+     "both": 2,
+     "fixed": 1,
+     "right": 1
+    },
+    "40": {
+     "both": 3,
+     "fixed": 3,
+     "right": 3
+    },
+    "60": {
+     "both": 3,
+     "fixed": 3,
+     "right": 3
+    },
+    "80": {
+     "both": 5,
+     "fixed": 5,
+     "right": 5
+    }
+   },
+   "clipped": 3,
+   "dropped": 0,
+   "eligible": 6,
+   "missing": 0,
+   "outcomes": {
+    "delay only": 4,
+    "unchanged": 1,
+    "unresolved": 1
+   },
+   "played": 6,
+   "rejections": {
+    "fixed left conflict": 1,
+    "no right witness": 5
+   },
+   "reported_faults": 0,
+   "requests": 6,
+   "segment_rejections": {},
+   "transfer_pairs": 4,
+   "transfers": 5,
+   "unresolved": 0,
+   "zero_faults": {
+    "crossing or extension": 4,
+    "largest crossing or extension": 1,
+    "largest same finger flight": 4,
+    "same finger flight": 4
+   },
+   "zero_fingers": 1,
+   "zero_keys": 6
+  }
+ },
+ "rows": [
+  {
+   "first": {
+    "approaches": [
+     {
+      "degree": "V",
+      "event": 3,
+      "faults": []
+     },
+     {
+      "degree": "V",
+      "event": 7,
+      "faults": []
+     }
+    ],
+    "clipped": [
+     [
+      67,
+      1536,
+      2
+     ]
+    ],
+    "cut": 15360,
+    "failures": [],
+    "kept": 61,
+    "kept_hash": "10ee110d111f79513e6780e940f9adfbaedf2ecaa211ca09373aa66097e17072",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284701,
+    "source": "5a365fa9b70ecde1b8c7b91d666eceddb3c30ea63738e6029939667a4e9fc57d",
+    "transfers": 1,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "harpsichord",
+   "name": "763-V",
+   "offers": {
+    "both": {
+     "edits": [],
+     "hash": "a3e423d0b0a505e3c76ea6838b87e8730ec3dd045f6b4e9fcbb3210c82173622",
+     "last_ms": 0,
+     "ms": 68
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "a3e423d0b0a505e3c76ea6838b87e8730ec3dd045f6b4e9fcbb3210c82173622",
+     "last_ms": 0,
+     "ms": 68
+    },
+    "right": {
+     "edits": [],
+     "hash": "a3e423d0b0a505e3c76ea6838b87e8730ec3dd045f6b4e9fcbb3210c82173622",
+     "last_ms": 0,
+     "ms": 68
+    }
+   },
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "continuo",
+   "second": {
+    "approaches": [
+     {
+      "degree": "V",
+      "event": 3,
+      "faults": []
+     }
+    ],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 30,
+    "kept_hash": "1499f83c034d06de7536c4481e3e8b484f961a485025d97584130651420917a9",
+    "left": 6,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285701,
+    "source": "48583815c6c52abf98d8d2c0f38f55faf47b3c2cdac1f9658c056f29e086031f",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "delay only",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 67.29375,
+    "keys": true,
+    "pressure": [
+     "crossing or extension",
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [
+     {
+      "degree": "V",
+      "event": 3,
+      "faults": []
+     },
+     {
+      "degree": "V",
+      "event": 7,
+      "faults": []
+     }
+    ],
+    "clipped": [
+     [
+      67,
+      1536,
+      2
+     ]
+    ],
+    "cut": 15360,
+    "failures": [
+     "transfer window"
+    ],
+    "kept": 57,
+    "kept_hash": "b552cdd532d89f514903ded8a8a80047f98631cf1cb7e6a51f18c5bf86b80c4c",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284702,
+    "source": "796382145adb1feeead4bf3bdda6cc21eae98896a1ea77fb44aef99f348e149e",
+    "transfers": 2,
+    "unresolved": 0
+   },
+   "instrument": "harpsichord",
+   "name": "763-V",
+   "school": "couperin",
+   "second": {
+    "approaches": [
+     {
+      "degree": "V",
+      "event": 3,
+      "faults": []
+     }
+    ],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 29,
+    "kept_hash": "b0eca159b59323782692e69f93488e38695e560bda7caf5fd47e8275d2017de2",
+    "left": 6,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285702,
+    "source": "722e293f48c40c08aa8bc213d95b67cd6b8e97ddbfeeaae47b35b6222ea34298",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "segment rejection",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 0,
+    "keys": true,
+    "pressure": [],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [
+     {
+      "degree": "V",
+      "event": 3,
+      "faults": []
+     },
+     {
+      "degree": "V",
+      "event": 7,
+      "faults": []
+     }
+    ],
+    "clipped": [
+     [
+      67,
+      1866,
+      2
+     ]
+    ],
+    "cut": 15360,
+    "failures": [],
+    "kept": 61,
+    "kept_hash": "3fe42040e79bf5572d952dc48cc2648ad65fd2fe1673c5cd09c23130ee44e0ba",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284703,
+    "source": "f1e57ef69513a399a5f7df7879a951f0c50a38102a5ea393be8f615fba03adb2",
+    "transfers": 1,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "harpsichord",
+   "name": "763-V",
+   "offers": {
+    "both": {
+     "edits": [],
+     "hash": "c52a237e9c78200e2a9f7c9e63cc7844c342e9c618c2a6046c50e351a76bb51a",
+     "last_ms": 0,
+     "ms": 0
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "c52a237e9c78200e2a9f7c9e63cc7844c342e9c618c2a6046c50e351a76bb51a",
+     "last_ms": 0,
+     "ms": 0
+    },
+    "right": {
+     "edits": [],
+     "hash": "c52a237e9c78200e2a9f7c9e63cc7844c342e9c618c2a6046c50e351a76bb51a",
+     "last_ms": 0,
+     "ms": 0
+    }
+   },
+   "rejections": [],
+   "school": "diruta",
+   "second": {
+    "approaches": [
+     {
+      "degree": "V",
+      "event": 3,
+      "faults": []
+     }
+    ],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 33,
+    "kept_hash": "5514ba4914a7336404f8d593cd8b92651a87fd8e45ae793a24ea351234222802",
+    "left": 5,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285703,
+    "source": "12b7fd4ae6a2fa5926bba4e579a9e184f5407f1b8eaefb48c8239e049425ed47",
+    "transfers": 1,
+    "unresolved": 0
+   },
+   "status": "unchanged",
+   "zero": {
+    "assigned": true,
+    "bound_ms": 0,
+    "keys": true,
+    "pressure": [],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [
+     {
+      "degree": "V",
+      "event": 3,
+      "faults": []
+     },
+     {
+      "degree": "V",
+      "event": 7,
+      "faults": []
+     }
+    ],
+    "clipped": [
+     [
+      67,
+      1834,
+      2
+     ]
+    ],
+    "cut": 15360,
+    "failures": [
+     "transfer window"
+    ],
+    "kept": 49,
+    "kept_hash": "9b141b91917f03fa11b7759b7e6cde2f5eca1ed91d5c76391e335f7589907887",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284704,
+    "source": "1734764483d9cdcccf6b8f1a1e8050570c9f843420491a3affa8136a5ef3e7aa",
+    "transfers": 3,
+    "unresolved": 0
+   },
+   "instrument": "organ",
+   "name": "763-V",
+   "school": "continuo",
+   "second": {
+    "approaches": [
+     {
+      "degree": "V",
+      "event": 3,
+      "faults": [
+       "held seventh",
+       "third line",
+       "sixth line"
+      ]
+     }
+    ],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 29,
+    "kept_hash": "e1ac368bdea6ad467f60105cf09e48e80e21208b94ac77b95ae0e142f299331b",
+    "left": 5,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285704,
+    "source": "63fc63f050807067f6c559b9126b93d557757b07e357f6b891f76a2a916f9362",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "segment rejection",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 0,
+    "keys": true,
+    "pressure": [],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [
+     {
+      "degree": "V",
+      "event": 3,
+      "faults": []
+     },
+     {
+      "degree": "V",
+      "event": 7,
+      "faults": []
+     }
+    ],
+    "clipped": [
+     [
+      67,
+      1920,
+      2
+     ]
+    ],
+    "cut": 15360,
+    "failures": [],
+    "kept": 54,
+    "kept_hash": "b30c6ad64f326e45936fe8b179559f3cc2db4c433f7b0cdfbc9eb3f0d650b712",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284705,
+    "source": "565397e837f8c125f9462a0d53e79df8bb52a257838fb96b5341673af3d8b3e3",
+    "transfers": 2,
+    "unresolved": 0
+   },
+   "first_key_ms": 12,
+   "instrument": "organ",
+   "name": "763-V",
+   "offers": {
+    "both": {
+     "edits": [
+      [
+       0,
+       60,
+       "R",
+       1,
+       2
+      ],
+      [
+       1613,
+       63,
+       "R",
+       2,
+       3
+      ]
+     ],
+     "hash": "7ae38cb563cd33549a702fec759df30fee597db1c9daf62a4ddd887b8325747a",
+     "last_ms": 1269.471325,
+     "ms": 48
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "e568b801816005ad2794bd684661d7408113aab3ce59b33f5532a8fbc1fb1553",
+     "last_ms": 0,
+     "ms": 64
+    },
+    "right": {
+     "edits": [
+      [
+       0,
+       60,
+       "R",
+       1,
+       2
+      ],
+      [
+       1613,
+       63,
+       "R",
+       2,
+       3
+      ]
+     ],
+     "hash": "7ae38cb563cd33549a702fec759df30fee597db1c9daf62a4ddd887b8325747a",
+     "last_ms": 1269.471325,
+     "ms": 48
+    }
+   },
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "couperin",
+   "second": {
+    "approaches": [
+     {
+      "degree": "V",
+      "event": 3,
+      "faults": []
+     }
+    ],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 19,
+    "kept_hash": "0c78f8564c6640cab7b1e10887e649dd3bb37500d02bfbfa0d38ecd36c649493",
+    "left": 6,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285705,
+    "source": "9b77bbc6388ee8ebf74245bf3bc278aee7061eb4cfdc738019a8d77b46a140b9",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "delay only",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 64.0,
+    "keys": false,
+    "pressure": [
+     "crossing or extension",
+     "key release",
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": [
+     {
+      "attack_ms": 1813.2948,
+      "from_s": 11.04607,
+      "from_track": "right",
+      "midi": 67,
+      "reset_ms": 36.9902,
+      "to_s": 12.85936,
+      "to_track": "right"
+     }
+    ]
+   }
+  },
+  {
+   "first": {
+    "approaches": [
+     {
+      "degree": "V",
+      "event": 3,
+      "faults": []
+     },
+     {
+      "degree": "V",
+      "event": 7,
+      "faults": []
+     }
+    ],
+    "clipped": [
+     [
+      67,
+      1834,
+      2
+     ]
+    ],
+    "cut": 15360,
+    "failures": [
+     "transfer window"
+    ],
+    "kept": 56,
+    "kept_hash": "623bc9ee29b1cfebcc2d1e593d3bf1899031d127f435594e59f6786c6dd168a6",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284706,
+    "source": "15c683a83152382db6ad444c74e14396e190b6364d6a3db0a826beec1495e1d2",
+    "transfers": 1,
+    "unresolved": 0
+   },
+   "instrument": "organ",
+   "name": "763-V",
+   "school": "diruta",
+   "second": {
+    "approaches": [
+     {
+      "degree": "V",
+      "event": 3,
+      "faults": []
+     }
+    ],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 21,
+    "kept_hash": "740997e8e6bb704c57dc9bdc6b599e37023ef5904d794bd5701269caea350aeb",
+    "left": 6,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285706,
+    "source": "863473dacc9f274275d41581d5a4860e4a01a3d09a59133d29cd114a5cae1c71",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "segment rejection",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 48.0,
+    "keys": false,
+    "pressure": [
+     "key release",
+     "same finger flight",
+     "largest key release"
+    ],
+    "violations": [
+     {
+      "attack_ms": 3110.086,
+      "from_s": 9.55776,
+      "from_track": "right",
+      "midi": 67,
+      "reset_ms": 0.0,
+      "to_s": 12.66785,
+      "to_track": "right"
+     }
+    ]
+   }
+  },
+  {
+   "first": {
+    "approaches": [
+     {
+      "degree": "v",
+      "event": 3,
+      "faults": []
+     },
+     {
+      "degree": "v",
+      "event": 7,
+      "faults": []
+     }
+    ],
+    "clipped": [
+     [
+      67,
+      1776,
+      2
+     ]
+    ],
+    "cut": 15360,
+    "failures": [],
+    "kept": 58,
+    "kept_hash": "4e8dab43c7d6a8439b867c5f317347bdb81f804ce7f5706a8e1c73cbf8ed6161",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284707,
+    "source": "bfabc18e13a257a1f2c30b8a1dc405749ed423366c39f3325bee51bddf495162",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "harpsichord",
+   "name": "763-v",
+   "offers": {
+    "both": {
+     "edits": [],
+     "hash": "1d49764dfc0a8e4634ece3be02bb2708a845e712c383158215a85613d7cb96df",
+     "last_ms": 0,
+     "ms": 45
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "1d49764dfc0a8e4634ece3be02bb2708a845e712c383158215a85613d7cb96df",
+     "last_ms": 0,
+     "ms": 45
+    },
+    "right": {
+     "edits": [],
+     "hash": "1d49764dfc0a8e4634ece3be02bb2708a845e712c383158215a85613d7cb96df",
+     "last_ms": 0,
+     "ms": 45
+    }
+   },
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "continuo",
+   "second": {
+    "approaches": [
+     {
+      "degree": "v",
+      "event": 3,
+      "faults": []
+     }
+    ],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 26,
+    "kept_hash": "822a1639e43d3dcdcdc1dd5f0bae134f31cc35431326a1885b769489205c5c74",
+    "left": 6,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285707,
+    "source": "425586590759103901a01f8c551b10b80c49be41f6d1c280759d80cc37eabeeb",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "delay only",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 44.924086458333335,
+    "keys": true,
+    "pressure": [
+     "crossing or extension",
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [
+     {
+      "degree": "v",
+      "event": 3,
+      "faults": []
+     },
+     {
+      "degree": "v",
+      "event": 7,
+      "faults": [
+       "held seventh",
+       "third line",
+       "sixth line"
+      ]
+     }
+    ],
+    "clipped": [],
+    "cut": 15360,
+    "failures": [],
+    "kept": 70,
+    "kept_hash": "c890058c69845ce460978c1a693fae7251dffdf2631bd992044b4918b67bd295",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284708,
+    "source": "9479f19051fd87b56696aca9a97c050669ab5723257c6871ab7fb6866b84cfa2",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "harpsichord",
+   "name": "763-v",
+   "offers": {
+    "both": {
+     "edits": [],
+     "hash": "183927e1e9736d1367c487018b4f3c31305326b2b581e54e9c3a46ab6a76a9ca",
+     "last_ms": 0,
+     "ms": 0
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "183927e1e9736d1367c487018b4f3c31305326b2b581e54e9c3a46ab6a76a9ca",
+     "last_ms": 0,
+     "ms": 0
+    },
+    "right": {
+     "edits": [],
+     "hash": "183927e1e9736d1367c487018b4f3c31305326b2b581e54e9c3a46ab6a76a9ca",
+     "last_ms": 0,
+     "ms": 0
+    }
+   },
+   "rejections": [],
+   "school": "couperin",
+   "second": {
+    "approaches": [
+     {
+      "degree": "v",
+      "event": 3,
+      "faults": []
+     }
+    ],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 43,
+    "kept_hash": "bf74fea4e162188b440994700db0b1aaa80e4ad219b1211720eff5882f5b97c8",
+    "left": 6,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285708,
+    "source": "60c1aab13a26482d460c5a8399c82708d8b8dabe83add1df1a214c12e8a3df1e",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "unchanged",
+   "zero": {
+    "assigned": true,
+    "bound_ms": 0,
+    "keys": true,
+    "pressure": [],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [
+     {
+      "degree": "v",
+      "event": 3,
+      "faults": []
+     },
+     {
+      "degree": "v",
+      "event": 7,
+      "faults": []
+     }
+    ],
+    "clipped": [
+     [
+      67,
+      1915,
+      2
+     ]
+    ],
+    "cut": 15360,
+    "failures": [],
+    "kept": 61,
+    "kept_hash": "83582264881ea74ce79b0b03b272611ac45cb18fc3152da8fb2514c417379f9a",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284709,
+    "source": "1b9d26b7960bdb3e7438a75f61918da06a6c4baf16fb8e032c1a24c94d40b3d8",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 18,
+   "instrument": "harpsichord",
+   "name": "763-v",
+   "offers": {
+    "both": {
+     "edits": [],
+     "hash": "a1168eaad5641322b74dab32d646c46387f85e33d8f42374ace04eee4a36d303",
+     "last_ms": 0,
+     "ms": 18
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "a1168eaad5641322b74dab32d646c46387f85e33d8f42374ace04eee4a36d303",
+     "last_ms": 0,
+     "ms": 18
+    },
+    "right": {
+     "edits": [],
+     "hash": "a1168eaad5641322b74dab32d646c46387f85e33d8f42374ace04eee4a36d303",
+     "last_ms": 0,
+     "ms": 18
+    }
+   },
+   "rejections": [],
+   "school": "diruta",
+   "second": {
+    "approaches": [
+     {
+      "degree": "v",
+      "event": 3,
+      "faults": []
+     }
+    ],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 31,
+    "kept_hash": "92a6b28072b56872808e1569ecd5ef96907d63f52c000d34fe0eb77dd55bd1df",
+    "left": 6,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285709,
+    "source": "2fa971a26b0f8fc4458a933923d17c388858767eaf4828d7314d23374d22e732",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "delay only",
+   "zero": {
+    "assigned": true,
+    "bound_ms": 17.72521875,
+    "keys": false,
+    "pressure": [
+     "key release",
+     "largest key release"
+    ],
+    "violations": [
+     {
+      "attack_ms": 3223.9708,
+      "from_s": 9.52794,
+      "from_track": "right",
+      "midi": 67,
+      "reset_ms": 30.2748,
+      "to_s": 12.75191,
+      "to_track": "right"
+     }
+    ]
+   }
+  },
+  {
+   "first": {
+    "approaches": [
+     {
+      "degree": "v",
+      "event": 3,
+      "faults": []
+     },
+     {
+      "degree": "v",
+      "event": 7,
+      "faults": []
+     }
+    ],
+    "clipped": [
+     [
+      79,
+      1920,
+      2
+     ]
+    ],
+    "cut": 15360,
+    "failures": [],
+    "kept": 46,
+    "kept_hash": "48296fafbe68cc47c6529d1c9688d22cc5ff39df996e6551ba69ec8def511741",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284710,
+    "source": "bac12d9208c3437434fcb71ea26ec4848dcd78a4599a15da90733ccc024a7460",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "organ",
+   "name": "763-v",
+   "offers": {
+    "both": {
+     "edits": [],
+     "hash": "1b79f8435784acd376a62a08f545731312b76aa79d5d8e78836845634162d714",
+     "last_ms": 0,
+     "ms": 0
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "1b79f8435784acd376a62a08f545731312b76aa79d5d8e78836845634162d714",
+     "last_ms": 0,
+     "ms": 0
+    },
+    "right": {
+     "edits": [],
+     "hash": "1b79f8435784acd376a62a08f545731312b76aa79d5d8e78836845634162d714",
+     "last_ms": 0,
+     "ms": 0
+    }
+   },
+   "rejections": [],
+   "school": "continuo",
+   "second": {
+    "approaches": [
+     {
+      "degree": "v",
+      "event": 3,
+      "faults": []
+     }
+    ],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 27,
+    "kept_hash": "dc708b9860251bbc2b7f7fadee3268bd2f62c72175e2e532221b310e7c39b08b",
+    "left": 6,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285710,
+    "source": "fb137769c528f353dffeb8e93d1e6bb74e4a9ef5d1eebb2c490bcea20de45b41",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "unchanged",
+   "zero": {
+    "assigned": true,
+    "bound_ms": 0,
+    "keys": true,
+    "pressure": [],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [
+     {
+      "degree": "v",
+      "event": 3,
+      "faults": []
+     },
+     {
+      "degree": "v",
+      "event": 7,
+      "faults": []
+     }
+    ],
+    "clipped": [],
+    "cut": 15360,
+    "failures": [],
+    "kept": 59,
+    "kept_hash": "52c55b15a9c2ecceb8c0843f058521de1d74fbcd1f1fb3975b28c731b79c8b9d",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284711,
+    "source": "2317e95c097f6b0a7facb0e01a481a36ef541485e78c130711a5dca9ac224562",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "organ",
+   "name": "763-v",
+   "offers": {
+    "both": {
+     "edits": [
+      [
+       0,
+       67,
+       "R",
+       4,
+       3
+      ]
+     ],
+     "hash": "7ae8d78ff71d94081c228a174c99f35f14d74e5ca5a7f9772fff327560dd069e",
+     "last_ms": 0.0,
+     "ms": 40
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "95303dd4f9bc6544a1f1ec974c1850306054a07d0ab88362ed1cf09c8eab301a",
+     "last_ms": 0,
+     "ms": 50
+    },
+    "right": {
+     "edits": [
+      [
+       0,
+       67,
+       "R",
+       4,
+       3
+      ]
+     ],
+     "hash": "7ae8d78ff71d94081c228a174c99f35f14d74e5ca5a7f9772fff327560dd069e",
+     "last_ms": 0.0,
+     "ms": 40
+    }
+   },
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "couperin",
+   "second": {
+    "approaches": [
+     {
+      "degree": "v",
+      "event": 3,
+      "faults": []
+     }
+    ],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 29,
+    "kept_hash": "fd030376295c7575aafc91dd41e7326d5ece54c8b623a9c70ad49422cbfceb86",
+    "left": 6,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285711,
+    "source": "b144205fc20deb6a1ba691017365037961f5782548359b7dfaaab2d1fdcc5ebb",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "delay only",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 49.652184375,
+    "keys": true,
+    "pressure": [
+     "crossing or extension",
+     "same finger flight",
+     "largest crossing or extension"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [
+     {
+      "degree": "v",
+      "event": 3,
+      "faults": []
+     },
+     {
+      "degree": "v",
+      "event": 7,
+      "faults": []
+     }
+    ],
+    "clipped": [
+     [
+      67,
+      1025,
+      2
+     ]
+    ],
+    "cut": 15360,
+    "failures": [],
+    "kept": 51,
+    "kept_hash": "8265084a3d40575810aad6145062ee1337f3fd3b0684a246007437e93dd5b141",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284712,
+    "source": "7c4b2602e63f71a157915e696a70b0c566dac69582e75bbb44a9a4df771eccdf",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "organ",
+   "name": "763-v",
+   "offers": {
+    "both": {
+     "edits": [],
+     "hash": "bc675da411a954ac8f73fecad40b6969d98f4b5427676c4e42181f8f3cf5cb81",
+     "last_ms": 0,
+     "ms": 0
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "bc675da411a954ac8f73fecad40b6969d98f4b5427676c4e42181f8f3cf5cb81",
+     "last_ms": 0,
+     "ms": 0
+    },
+    "right": {
+     "edits": [],
+     "hash": "bc675da411a954ac8f73fecad40b6969d98f4b5427676c4e42181f8f3cf5cb81",
+     "last_ms": 0,
+     "ms": 0
+    }
+   },
+   "rejections": [],
+   "school": "diruta",
+   "second": {
+    "approaches": [
+     {
+      "degree": "v",
+      "event": 3,
+      "faults": []
+     }
+    ],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 28,
+    "kept_hash": "1585ea3108812750f5ba2d8148c7ecef1ce9ca5fd44c9e93dfadb3aca3c98fa5",
+    "left": 6,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285712,
+    "source": "04060bb01d8dc47361f35f227bd0fd9c2adf872dc656ea19647569d8a8e47aa4",
+    "transfers": 1,
+    "unresolved": 0
+   },
+   "status": "unchanged",
+   "zero": {
+    "assigned": true,
+    "bound_ms": 0,
+    "keys": true,
+    "pressure": [],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [
+     [
+      79,
+      1906,
+      2
+     ]
+    ],
+    "cut": 11520,
+    "failures": [],
+    "kept": 74,
+    "kept_hash": "8244dfd27e4b97e2fac8084b92d1a71fca5c8070a41c2510085f5a2f4753fe72",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284713,
+    "source": "e5adb686f113c34a5e6709d6299bd5d00a74903866bdcc43581e060533bf6e69",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "harpsichord",
+   "name": "descent",
+   "offers": {},
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "continuo",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 7680,
+    "failures": [],
+    "kept": 44,
+    "kept_hash": "c982da87d2c3eb8a482d3e6bc84fabdc22555a237738a2ffb072c68fde2ab43a",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285713,
+    "source": "ca453c3e3be4bfbde59dde1c8e1ecac22f75fd32ffa078540cd95b028dfae363",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "unresolved",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 120.0,
+    "keys": true,
+    "pressure": [
+     "crossing or extension",
+     "same finger flight",
+     "largest crossing or extension"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [
+     [
+      67,
+      1906,
+      2
+     ]
+    ],
+    "cut": 11520,
+    "failures": [],
+    "kept": 76,
+    "kept_hash": "f609694c92d10871ca400a052a053374c107b5dad7f9ecc243197c7a284bcb58",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284714,
+    "source": "619544e1347d7724fb7727b0cfc6daa8f17ef4696c80690c6271a8c6ba0fc5c6",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "harpsichord",
+   "name": "descent",
+   "offers": {},
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "couperin",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 7680,
+    "failures": [],
+    "kept": 26,
+    "kept_hash": "8662fd8086dc97fcaa824cf04ecd52230d9e81d91f48992e59d994bc2a7b1a49",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285714,
+    "source": "9e863f4c6a50d8cf308e211e51705a415e9391886bcab9e34b7aa9613c5d3336",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "unresolved",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 94.0,
+    "keys": true,
+    "pressure": [
+     "crossing or extension",
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 72,
+    "kept_hash": "a14fa17bf106202388c1b1f9a9a7375bf57784cf1b187f435d938be67ec65e8d",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284715,
+    "source": "19afaf55b474211d93bb6f7c198814bb4df600948e1987a16fd1badee706d91f",
+    "transfers": 1,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "harpsichord",
+   "name": "descent",
+   "offers": {
+    "both": {
+     "edits": [],
+     "hash": "7220f0fc73c1a716fe2a9cb3b92a20004732d15a919189125436c223d53d2b7a",
+     "last_ms": 0,
+     "ms": 44
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "7220f0fc73c1a716fe2a9cb3b92a20004732d15a919189125436c223d53d2b7a",
+     "last_ms": 0,
+     "ms": 44
+    },
+    "right": {
+     "edits": [],
+     "hash": "7220f0fc73c1a716fe2a9cb3b92a20004732d15a919189125436c223d53d2b7a",
+     "last_ms": 0,
+     "ms": 44
+    }
+   },
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "diruta",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 7680,
+    "failures": [],
+    "kept": 23,
+    "kept_hash": "624fae471455e2cf618d3b19f34bbd83bc7b2bcc6c07697cd642cf2d1b50d91c",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285715,
+    "source": "a5598953d30b44422b4cb970ef0f94524340e02c02fe1848007d2b632734a669",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "delay only",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 44.0,
+    "keys": true,
+    "pressure": [
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [
+     [
+      67,
+      1906,
+      2
+     ]
+    ],
+    "cut": 11520,
+    "failures": [],
+    "kept": 64,
+    "kept_hash": "eb277cb0cf62d67b2280c4f0b63544436b87e6efd30cc2aa3b39c71295b3c1a3",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284716,
+    "source": "b2eaecb4e8c88194dcf7b5cc61f5fff78aa54f2b0102f0e5eb1e283a6f6afeee",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "organ",
+   "name": "descent",
+   "offers": {
+    "both": {
+     "edits": [
+      [
+       0,
+       76,
+       "R",
+       4,
+       5
+      ]
+     ],
+     "hash": "e49d6ddc943f8974f0a15d8da493492a5d1711213e7589f1456f866477a962b3",
+     "last_ms": 0.0,
+     "ms": 0
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "274b579fbe184325e2ec5b53ab593d57a9bf8deb05875e71a854386702940082",
+     "last_ms": 0,
+     "ms": 34
+    },
+    "right": {
+     "edits": [
+      [
+       0,
+       76,
+       "R",
+       4,
+       5
+      ]
+     ],
+     "hash": "e49d6ddc943f8974f0a15d8da493492a5d1711213e7589f1456f866477a962b3",
+     "last_ms": 0.0,
+     "ms": 0
+    }
+   },
+   "rejections": [],
+   "school": "continuo",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 7680,
+    "failures": [],
+    "kept": 22,
+    "kept_hash": "4bc93010137c2a2bdbb7d07faccbfb430155744a592f93feeeb41bf5d42966b4",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285716,
+    "source": "d635a1a2e37e4e6690d611421bea23686b82d0ccc0a7f455b11d90b088447415",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "right only",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 34.0,
+    "keys": true,
+    "pressure": [
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 56,
+    "kept_hash": "69942f343179aea4afe1feb0de255a06c387aec94919ed02c0c2ff068ea09a0e",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284717,
+    "source": "02f381449724c62c57188ca6f31c0ac051b0e655c5287cd3792689a5ddf0212d",
+    "transfers": 1,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "organ",
+   "name": "descent",
+   "offers": {
+    "both": {
+     "edits": [],
+     "hash": "3a74baa074f136f63a1f779976d529e3dfb8281275ef5d1c9336d810533e8a6d",
+     "last_ms": 0,
+     "ms": 68
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "3a74baa074f136f63a1f779976d529e3dfb8281275ef5d1c9336d810533e8a6d",
+     "last_ms": 0,
+     "ms": 68
+    },
+    "right": {
+     "edits": [],
+     "hash": "3a74baa074f136f63a1f779976d529e3dfb8281275ef5d1c9336d810533e8a6d",
+     "last_ms": 0,
+     "ms": 68
+    }
+   },
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "couperin",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 7680,
+    "failures": [],
+    "kept": 25,
+    "kept_hash": "6f2b5b40fdf739a4c8f7febfcf51951e3fe377aad171b9debdd4bc74f850eb0e",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285717,
+    "source": "7d2210b2c44238db8ad065561732e0f2db8625e2badce913cc1562cf60e9569e",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "delay only",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 67.019084375,
+    "keys": true,
+    "pressure": [
+     "crossing or extension",
+     "largest crossing or extension"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [
+     [
+      67,
+      129,
+      2
+     ]
+    ],
+    "cut": 11520,
+    "failures": [
+     "transfer window"
+    ],
+    "kept": 82,
+    "kept_hash": "44bd27506876b0a577f958077be7da6dcd08b57a9ae52f0148651fad0041a4b3",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284718,
+    "source": "dce63b69011da45537381a87bb762d0743aca65b65bc3971313609f39f47e0e4",
+    "transfers": 1,
+    "unresolved": 0
+   },
+   "instrument": "organ",
+   "name": "descent",
+   "school": "diruta",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 7680,
+    "failures": [],
+    "kept": 22,
+    "kept_hash": "8005dedd6b6b4f216c94438fe90cebd833c1b589aafbd4a5bd75f5791f41770b",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285718,
+    "source": "3706011298cd48a058d3d0ac0d1c76845c1e3f986262e7f552a525fbf93462f4",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "segment rejection",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 27.81958125,
+    "keys": false,
+    "pressure": [
+     "crossing or extension",
+     "key release",
+     "same finger flight",
+     "largest key release"
+    ],
+    "violations": [
+     {
+      "attack_ms": 733.0324,
+      "from_s": 7.83043,
+      "from_track": "right",
+      "midi": 67,
+      "reset_ms": 20.1804,
+      "to_s": 8.56346,
+      "to_track": "right"
+     }
+    ]
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [
+     [
+      69,
+      2851,
+      2
+     ]
+    ],
+    "cut": 17280,
+    "failures": [],
+    "kept": 71,
+    "kept_hash": "ee2a81c2e3a6002797ba97df88f8ec9639e7293f1bdd0e6a197c42210fc70da8",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284719,
+    "source": "67c3ad30ee1d64992889bed9493b1a7d691fc1ef33911c674da236ee2c40fa93",
+    "transfers": 1,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "harpsichord",
+   "name": "triple",
+   "offers": {
+    "both": {
+     "edits": [
+      [
+       0,
+       50,
+       "L",
+       1,
+       2
+      ]
+     ],
+     "hash": "6ce106b3eb394695575ae07e51df121e6a059ff4ae5e3a484586ae8413f14db2",
+     "last_ms": 0.0,
+     "ms": 7
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "f2979ba6a391e44beb1f1a3f7a9868035908ec3961545361be5f4aae1d7d23ba",
+     "last_ms": 0,
+     "ms": 29
+    },
+    "right": {
+     "edits": [],
+     "hash": "f2979ba6a391e44beb1f1a3f7a9868035908ec3961545361be5f4aae1d7d23ba",
+     "last_ms": 0,
+     "ms": 29
+    }
+   },
+   "rejections": [
+    "fixed left conflict",
+    "no right witness"
+   ],
+   "school": "continuo",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 48,
+    "kept_hash": "17315b56a558ce0c01e43bfe8c4a1be600e727873c0b4ea596fc0996f9829103",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285719,
+    "source": "3cf57485a4a05be8d84b0e0b4d270052ec05088e20f25fbb2f881de3f76ef434",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "delay only",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 28.843584375,
+    "keys": true,
+    "pressure": [
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 17280,
+    "failures": [],
+    "kept": 94,
+    "kept_hash": "7585515d9dd0b9b83231e8185ea1ee040044af54ec45d9af49a10d2d6fe58e21",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284720,
+    "source": "108ab5c7b3e3e3e42d1dfc0860767aebe4e3efa7ce9ecda4757afe159c471e7b",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "harpsichord",
+   "name": "triple",
+   "offers": {
+    "both": {
+     "edits": [],
+     "hash": "29f41dcb2461d827ba46c6cc58bf8ef16bbb5171498d4c537d29b936f0540584",
+     "last_ms": 0,
+     "ms": 40
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "29f41dcb2461d827ba46c6cc58bf8ef16bbb5171498d4c537d29b936f0540584",
+     "last_ms": 0,
+     "ms": 40
+    },
+    "right": {
+     "edits": [],
+     "hash": "29f41dcb2461d827ba46c6cc58bf8ef16bbb5171498d4c537d29b936f0540584",
+     "last_ms": 0,
+     "ms": 40
+    }
+   },
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "couperin",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 38,
+    "kept_hash": "1c6e6a5d6ff413dac179222aaa5e666f3ae083901334864696b6dc7adc571ebe",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285720,
+    "source": "1c3e086309953544a1b576328e33027ecdaefc4457bf5cbdc32015b1257e0bff",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "delay only",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 40.0,
+    "keys": true,
+    "pressure": [
+     "crossing or extension",
+     "largest crossing or extension"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [
+     [
+      81,
+      2851,
+      2
+     ]
+    ],
+    "cut": 17280,
+    "failures": [],
+    "kept": 67,
+    "kept_hash": "7c0b3d048888292ef07f4d6d11f18f4f95d526d8c31b79adb9510cb5cb8e302a",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284721,
+    "source": "a34f89b1b756799eec814c9fa3567c80c9a6a2b4500610f444f0c74295355131",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "harpsichord",
+   "name": "triple",
+   "offers": {
+    "both": {
+     "edits": [],
+     "hash": "480fa08f6e847c4fb932454c20387fd7809d9a2bc1a566b59568e13ee82c93ea",
+     "last_ms": 0,
+     "ms": 64
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "480fa08f6e847c4fb932454c20387fd7809d9a2bc1a566b59568e13ee82c93ea",
+     "last_ms": 0,
+     "ms": 64
+    },
+    "right": {
+     "edits": [],
+     "hash": "480fa08f6e847c4fb932454c20387fd7809d9a2bc1a566b59568e13ee82c93ea",
+     "last_ms": 0,
+     "ms": 64
+    }
+   },
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "diruta",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 34,
+    "kept_hash": "187c8de7b7fea751d45cce5904febd6991b65090d85a23ba8bd19bd663d887ba",
+    "left": 7,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285721,
+    "source": "a82f0d65014fdc56b26498de0731b7248a05e657a99a5df037d876cf2b30fe36",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "delay only",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 64.0,
+    "keys": true,
+    "pressure": [
+     "crossing or extension",
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 17280,
+    "failures": [],
+    "kept": 84,
+    "kept_hash": "b0f117e1fd299aba35ce0ed6cc4b2e24c145f3dba76c565bed91595e1fa50a02",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284722,
+    "source": "6465b8ce528f54654d586ca296bb52c5f4b2ebc7fa95eaef5c7669721f02d0fe",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "organ",
+   "name": "triple",
+   "offers": {
+    "both": {
+     "edits": [],
+     "hash": "ce3555283e232349531800f1a27b399380ed5ab55b834d2f954b306ecdab7601",
+     "last_ms": 0,
+     "ms": 64
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "ce3555283e232349531800f1a27b399380ed5ab55b834d2f954b306ecdab7601",
+     "last_ms": 0,
+     "ms": 64
+    },
+    "right": {
+     "edits": [],
+     "hash": "ce3555283e232349531800f1a27b399380ed5ab55b834d2f954b306ecdab7601",
+     "last_ms": 0,
+     "ms": 64
+    }
+   },
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "continuo",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 41,
+    "kept_hash": "ef28a69575781fefedb21b9983b34b4ab4e6d663d5b522723b6c1e97205bdb8b",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285722,
+    "source": "9a8268dabd9145d3eaad1bc6f15de4062a19239e7e121db1176d81055480b1f8",
+    "transfers": 2,
+    "unresolved": 0
+   },
+   "status": "delay only",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 64.0,
+    "keys": true,
+    "pressure": [
+     "crossing or extension",
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 17280,
+    "failures": [],
+    "kept": 84,
+    "kept_hash": "9d7da12f1887198b8f625256d2968f0754fdd67609a56322a6a15ac500325e6a",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284723,
+    "source": "41df403ae44d4127a4336ae39359ced160f39c89c24dc98857ab38e9850459e1",
+    "transfers": 1,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "organ",
+   "name": "triple",
+   "offers": {},
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "couperin",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 29,
+    "kept_hash": "29b423005490c6deaa9223eafa0304ee043c6a6601bde5c0f685d61fd6800b1e",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285723,
+    "source": "f3399086fc27616f6a155d5076331dd4a3696b50c4eb10ba6fbf850eb3b26c2b",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "unresolved",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 134.0,
+    "keys": true,
+    "pressure": [
+     "crossing or extension",
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [
+     [
+      69,
+      2851,
+      2
+     ]
+    ],
+    "cut": 17280,
+    "failures": [],
+    "kept": 75,
+    "kept_hash": "3fe5921ea0cefe96f74690620e996607a6c9f639a5608b6912849ea92c80dd9c",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284724,
+    "source": "78945fface05e7d49b73961df3517edb90aae6b519bed82e660dc7aa46a9a0c4",
+    "transfers": 1,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "organ",
+   "name": "triple",
+   "offers": {
+    "both": {
+     "edits": [],
+     "hash": "462c2e68efdf2ca64536805af660c2339aa2acc591d1ab09a67fdc780b620798",
+     "last_ms": 0,
+     "ms": 0
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "462c2e68efdf2ca64536805af660c2339aa2acc591d1ab09a67fdc780b620798",
+     "last_ms": 0,
+     "ms": 0
+    },
+    "right": {
+     "edits": [],
+     "hash": "462c2e68efdf2ca64536805af660c2339aa2acc591d1ab09a67fdc780b620798",
+     "last_ms": 0,
+     "ms": 0
+    }
+   },
+   "rejections": [],
+   "school": "diruta",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 39,
+    "kept_hash": "ebce395f236a9810963444e84849912bb5e4cda0ed479609125f1099fac49e8a",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285724,
+    "source": "c1bb53e211bafe6dfc8f71d2c08576a08a0e95c2defb7b8c591523880dc4672c",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "unchanged",
+   "zero": {
+    "assigned": true,
+    "bound_ms": 0,
+    "keys": true,
+    "pressure": [],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [
+     [
+      71,
+      1152,
+      2
+     ]
+    ],
+    "cut": 17280,
+    "failures": [],
+    "kept": 80,
+    "kept_hash": "f210079b0d4bd5706c108ce1d9226547174c69a7bd302cb1ab7a905ed9239c32",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284725,
+    "source": "ae396225daedea1306e0ff319e9f3f1e9de5d1c2450eb75482f6495a34a9ebb5",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "harpsichord",
+   "name": "compound",
+   "offers": {},
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "continuo",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 33,
+    "kept_hash": "8418881b04f0c8c57e22601ac3a16bc24d28c27273088eaa229a3cd68aba9250",
+    "left": 7,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285725,
+    "source": "b4ef5e2471f9b38bf121c3e6bf632f284250bac80702eb02758f460077cba2f0",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "unresolved",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 89.0,
+    "keys": true,
+    "pressure": [
+     "crossing or extension",
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 17280,
+    "failures": [],
+    "kept": 84,
+    "kept_hash": "941a998a32e0c083096fac3dde2909a1b20d1bc8b83294a302dd545eb46d20ab",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284726,
+    "source": "72eb51f059d6bef13990e862a44c96cbdc8da9621695d127f2b872708524354d",
+    "transfers": 1,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "harpsichord",
+   "name": "compound",
+   "offers": {
+    "both": {
+     "edits": [
+      [
+       0,
+       40,
+       "L",
+       1,
+       2
+      ]
+     ],
+     "hash": "5f3bfc6cc50399273d29a11bd3a0b40144ae9be6ca70874208d86c22c2e8ff99",
+     "last_ms": 0.0,
+     "ms": 0
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "00917029e88fbe3a373514005696db17b9a1d37108eadbeba03e1a712665d37c",
+     "last_ms": 0,
+     "ms": 32
+    },
+    "right": {
+     "edits": [],
+     "hash": "00917029e88fbe3a373514005696db17b9a1d37108eadbeba03e1a712665d37c",
+     "last_ms": 0,
+     "ms": 32
+    }
+   },
+   "rejections": [
+    "fixed left conflict"
+   ],
+   "school": "couperin",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 30,
+    "kept_hash": "9a17b296a2bd73a963e9b1124adfcf426867bbf1e69403ec7a7481f0c43ed345",
+    "left": 7,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285726,
+    "source": "2d982f27dd1487e757ec663fb72e16ac5c45e5ac63dcf184d26a197e7291400d",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "both allowed",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 31.007432291666667,
+    "keys": true,
+    "pressure": [
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 17280,
+    "failures": [],
+    "kept": 78,
+    "kept_hash": "5ad7f660be3985712471e61629892e04b255d96b934b620a1c726b3d261eed69",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284727,
+    "source": "802589b9bf993ec9d90246f7d32341876d86cafe73d237504f26e84b510a8a6c",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "harpsichord",
+   "name": "compound",
+   "offers": {
+    "both": {
+     "edits": [],
+     "hash": "137c8d3ea793912c6f3b56a240d1d4bb47bb56a11c911d741a787502472b24c2",
+     "last_ms": 0,
+     "ms": 40
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "137c8d3ea793912c6f3b56a240d1d4bb47bb56a11c911d741a787502472b24c2",
+     "last_ms": 0,
+     "ms": 40
+    },
+    "right": {
+     "edits": [],
+     "hash": "137c8d3ea793912c6f3b56a240d1d4bb47bb56a11c911d741a787502472b24c2",
+     "last_ms": 0,
+     "ms": 40
+    }
+   },
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "diruta",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 39,
+    "kept_hash": "483558dac38fd4a859e4a2147f93fd488db6093d3dae8ee40093adcf74b49746",
+    "left": 7,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285727,
+    "source": "c741ded4dafed36ba4e2260d2dbc3efd936a24cebf0fe4b7999714c7241ddf05",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "delay only",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 40.0,
+    "keys": true,
+    "pressure": [
+     "crossing or extension",
+     "same finger flight",
+     "largest crossing or extension"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [
+     [
+      71,
+      1375,
+      2
+     ]
+    ],
+    "cut": 17280,
+    "failures": [],
+    "kept": 84,
+    "kept_hash": "23598dee5145ae99ad9f495c1a7d4f605a15d0729910fcf22bb1d6e4b2be1dfa",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284728,
+    "source": "c3aecb170d850304a29948b9a5a4db97b667896471674344416a4822b8b484d3",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 48,
+   "instrument": "organ",
+   "name": "compound",
+   "offers": {
+    "both": {
+     "edits": [],
+     "hash": "38f9f115d88fa1f164d8dfb3ef0bb83d4d995c280f29c270f2c120cd9e9d5f27",
+     "last_ms": 0,
+     "ms": 48
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "38f9f115d88fa1f164d8dfb3ef0bb83d4d995c280f29c270f2c120cd9e9d5f27",
+     "last_ms": 0,
+     "ms": 48
+    },
+    "right": {
+     "edits": [],
+     "hash": "38f9f115d88fa1f164d8dfb3ef0bb83d4d995c280f29c270f2c120cd9e9d5f27",
+     "last_ms": 0,
+     "ms": 48
+    }
+   },
+   "rejections": [],
+   "school": "continuo",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 55,
+    "kept_hash": "1a5e1eee8fd1eb055bb121f98a004db40a8d251a2403a752e59b8f2d648f98d7",
+    "left": 7,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285728,
+    "source": "6ebc632f164f2a0a4bf40615b8b328dcb03b0e7b8cc88cfd6284dd3baee3cdd8",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "delay only",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 48.0,
+    "keys": false,
+    "pressure": [
+     "key release",
+     "same finger flight",
+     "largest key release"
+    ],
+    "violations": [
+     {
+      "attack_ms": 178.765,
+      "from_s": 13.2441,
+      "from_track": "right",
+      "midi": 78,
+      "reset_ms": 0.0,
+      "to_s": 13.42287,
+      "to_track": "right"
+     }
+    ]
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [
+     [
+      71,
+      1375,
+      2
+     ]
+    ],
+    "cut": 17280,
+    "failures": [],
+    "kept": 92,
+    "kept_hash": "71f5869cf8ef5ddb78cb71cab4c216f10f1ded8e7184de3cfc5939142301f547",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284729,
+    "source": "601bda376c2cff04ad1314e42a2854550f113d44f6d7bf92e6b98ed3feaed1a7",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "organ",
+   "name": "compound",
+   "offers": {},
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "couperin",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 31,
+    "kept_hash": "32a76c62157c2bdba094db381bf1f615cfb409e84b9037e1c584b7d5b1222fe1",
+    "left": 7,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285729,
+    "source": "4d658afa21751be268785203ad87836ede54170a6800fd778dd0db213ae2cd63",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "unresolved",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 119.0,
+    "keys": true,
+    "pressure": [
+     "crossing or extension",
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [
+     [
+      71,
+      1429,
+      2
+     ]
+    ],
+    "cut": 17280,
+    "failures": [],
+    "kept": 76,
+    "kept_hash": "b79ee49813ac45fb85bcbbd6ba904ed08b3753e6e43ff477a82c6e18104038b4",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284730,
+    "source": "fee40fdb661d24b57cf69c89bd4682dad7b496e14a622d32a84518c90da0952e",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 3,
+   "instrument": "organ",
+   "name": "compound",
+   "offers": {
+    "both": {
+     "edits": [],
+     "hash": "85ad64c89a54576cfdf23509f4920c53b965d0a5ea63bbe6b9219eef1a19017b",
+     "last_ms": 0,
+     "ms": 3
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "85ad64c89a54576cfdf23509f4920c53b965d0a5ea63bbe6b9219eef1a19017b",
+     "last_ms": 0,
+     "ms": 3
+    },
+    "right": {
+     "edits": [],
+     "hash": "85ad64c89a54576cfdf23509f4920c53b965d0a5ea63bbe6b9219eef1a19017b",
+     "last_ms": 0,
+     "ms": 3
+    }
+   },
+   "rejections": [],
+   "school": "diruta",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 26,
+    "kept_hash": "238566f3b1e0a3a1ee5f4e0065c3354b9b90a79e9190d89d74d0a4faddf59114",
+    "left": 7,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285730,
+    "source": "251502ac6748810ef81e620f617c372a954a231b11635083f2693f9edb7d9ea0",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "delay only",
+   "zero": {
+    "assigned": true,
+    "bound_ms": 2.0116197916666665,
+    "keys": false,
+    "pressure": [
+     "key release",
+     "largest key release"
+    ],
+    "violations": [
+     {
+      "attack_ms": 1112.1029,
+      "from_s": 12.41503,
+      "from_track": "right",
+      "midi": 71,
+      "reset_ms": 45.9884,
+      "to_s": 13.52713,
+      "to_track": "right"
+     }
+    ]
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [
+     [
+      66,
+      1536,
+      2
+     ]
+    ],
+    "cut": 15360,
+    "failures": [],
+    "kept": 80,
+    "kept_hash": "fa2833df2736216c72a17384a6822ace2bdf319a433bdde655e95c8a4e66379e",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284731,
+    "source": "267cc516714b1aca856653feea9ab41c5dd20cc52a675b268c1ad46ae4b0a7dd",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "harpsichord",
+   "name": "low",
+   "offers": {},
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "continuo",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 24,
+    "kept_hash": "0fa412f81f9a3e149366ed1b87a8670c7f91ed76e3de4403a6991fec2f0bc8c8",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285731,
+    "source": "22df404a282977d9db720405af4c22686d74e5ebf099255a2ceadf18880a2a5d",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "unresolved",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 94.0,
+    "keys": true,
+    "pressure": [
+     "crossing or extension",
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [
+     [
+      66,
+      1680,
+      2
+     ]
+    ],
+    "cut": 15360,
+    "failures": [],
+    "kept": 89,
+    "kept_hash": "0793e9e5d842ea3c852f76f4cfaf296592b1f5148c9bbe54de56e8166d038edd",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284732,
+    "source": "f5a0fc21c42aa62fc56f7e4357cb50f0263ab0d08cc9fe8a1fac49c7e3134831",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 30,
+   "instrument": "harpsichord",
+   "name": "low",
+   "offers": {
+    "both": {
+     "edits": [
+      [
+       0,
+       71,
+       "R",
+       4,
+       3
+      ]
+     ],
+     "hash": "b355cdea599b7a4209f3b9fd7195b21c4ab97005d394e58866e6f4ec4498b3d9",
+     "last_ms": 0.0,
+     "ms": 30
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "f83a4f4f19b53fa9cbe357e79d22d1ffefc1d5f06005720d47bf2cb133f06489",
+     "last_ms": 0,
+     "ms": 35
+    },
+    "right": {
+     "edits": [
+      [
+       0,
+       71,
+       "R",
+       4,
+       3
+      ]
+     ],
+     "hash": "b355cdea599b7a4209f3b9fd7195b21c4ab97005d394e58866e6f4ec4498b3d9",
+     "last_ms": 0.0,
+     "ms": 30
+    }
+   },
+   "rejections": [],
+   "school": "couperin",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 38,
+    "kept_hash": "f3ac336a7173d2a5331f38ffac24c1dd112c4634d135bd8c703783a7fce493e0",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285732,
+    "source": "15136c6c9adac7d6019112d5c69f091416694a404e82c1607a218a391a12e4b4",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "delay only",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 34.7341625,
+    "keys": false,
+    "pressure": [
+     "key release",
+     "same finger flight",
+     "same finger interval",
+     "largest same finger flight"
+    ],
+    "violations": [
+     {
+      "attack_ms": 679.3657,
+      "from_s": 9.99576,
+      "from_track": "right",
+      "midi": 66,
+      "reset_ms": 18.8227,
+      "to_s": 10.67513,
+      "to_track": "right"
+     }
+    ]
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [
+     [
+      78,
+      1536,
+      2
+     ]
+    ],
+    "cut": 15360,
+    "failures": [],
+    "kept": 80,
+    "kept_hash": "db365c668ee9581a08a745b28ecbdc7ee181e8d12527f79f151bcc7cdb316cd9",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284733,
+    "source": "314facb2cbf5633031febb20631071738a68dcbb74c2e2f0ee83833a50277a41",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 37,
+   "instrument": "harpsichord",
+   "name": "low",
+   "offers": {},
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "diruta",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 45,
+    "kept_hash": "158d228ed1438f5be0703a673ac962ebda5db3e2ad292f833281cb5c43e16d40",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285733,
+    "source": "ead419448f6127b6be7b6289ecb7b2d798a9f4561fc3b15c7ac7d94e85d61e30",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "unresolved",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 127.20432604166666,
+    "keys": false,
+    "pressure": [
+     "crossing or extension",
+     "key release",
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": [
+     {
+      "attack_ms": 664.5617,
+      "from_s": 10.21041,
+      "from_track": "written_bass",
+      "midi": 54,
+      "reset_ms": 11.5919,
+      "to_s": 10.87497,
+      "to_track": "right"
+     }
+    ]
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 15360,
+    "failures": [],
+    "kept": 78,
+    "kept_hash": "dd94593a28735836cb22c90147f5b97963a7e1d977c01c9a6bd8f03cdcfbd61e",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284734,
+    "source": "7179d833e37c735ab672462e910b84e8426cec4d0f9acc4dafb4e4a4f5702cba",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "organ",
+   "name": "low",
+   "offers": {
+    "both": {
+     "edits": [
+      [
+       0,
+       78,
+       "R",
+       2,
+       4
+      ]
+     ],
+     "hash": "2af70071d152ead614a60c740b7db65650aea09af5dbddba3b98c357958d2f63",
+     "last_ms": 0.0,
+     "ms": 40
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "be068284f7e539f230ebccd21143e4aba2e6cfcfed970c4e11209dd3b323dadb",
+     "last_ms": 0,
+     "ms": 48
+    },
+    "right": {
+     "edits": [
+      [
+       0,
+       78,
+       "R",
+       2,
+       4
+      ]
+     ],
+     "hash": "2af70071d152ead614a60c740b7db65650aea09af5dbddba3b98c357958d2f63",
+     "last_ms": 0.0,
+     "ms": 40
+    }
+   },
+   "rejections": [
+    "no right witness"
+   ],
+   "school": "continuo",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 33,
+    "kept_hash": "d45f3862d5aeb9469834ce83bdfc7ffc77093d51f188b34b9d02b26f9fb20e3b",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285734,
+    "source": "2ec14bb37c8ddba618a7d136687f3399c56dac340ac4acf9d449213d5ea73d03",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "delay only",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 48.0,
+    "keys": true,
+    "pressure": [
+     "crossing or extension",
+     "largest crossing or extension"
+    ],
+    "violations": []
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [
+     [
+      78,
+      97,
+      2
+     ]
+    ],
+    "cut": 15360,
+    "failures": [
+     "transfer window"
+    ],
+    "kept": 79,
+    "kept_hash": "da08ec8fae6524db43e69aea359f222e28b544da1281041031b43ace4d1b7d33",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284735,
+    "source": "886dbb0dd5c692f809b7502f2d7e240a14585bae41c923fed4bbfd923733084f",
+    "transfers": 1,
+    "unresolved": 0
+   },
+   "instrument": "organ",
+   "name": "low",
+   "school": "couperin",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 28,
+    "kept_hash": "cf5d5ca10380d884f193638bd36af90a81d7f7bd363038f7b2b9d7a7b3fbe4f9",
+    "left": 7,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285735,
+    "source": "64732c73cffa8b39a321b732a7ed33b841e1bdcc8283bc2b5c1508d49ade784a",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "segment rejection",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 122.05578125,
+    "keys": false,
+    "pressure": [
+     "crossing or extension",
+     "key release",
+     "same finger flight",
+     "largest crossing or extension"
+    ],
+    "violations": [
+     {
+      "attack_ms": 753.1249,
+      "from_s": 10.9569,
+      "from_track": "written_bass",
+      "midi": 54,
+      "reset_ms": 37.4417,
+      "to_s": 11.71002,
+      "to_track": "right"
+     }
+    ]
+   }
+  },
+  {
+   "first": {
+    "approaches": [],
+    "clipped": [
+     [
+      66,
+      1834,
+      2
+     ]
+    ],
+    "cut": 15360,
+    "failures": [],
+    "kept": 81,
+    "kept_hash": "2a394907b750050c6649c98c502d160d661e1e1b08c696aa6b19311978a27edb",
+    "left": 12,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 284736,
+    "source": "edfe6c2c2043fba01f52edf060a3719d0d5b1979533ac6ce2bdef54c3b25854a",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "first_key_ms": 0,
+   "instrument": "organ",
+   "name": "low",
+   "offers": {
+    "both": {
+     "edits": [
+      [
+       0,
+       47,
+       "L",
+       1,
+       2
+      ]
+     ],
+     "hash": "827801dded35c3c31c1a9f45618efb95a6851e03798384b1b76725a6068133d8",
+     "last_ms": 0.0,
+     "ms": 0
+    },
+    "fixed": {
+     "edits": [],
+     "hash": "7a4bfc13c81a6a0e6919fdbbbc20cd161b5c0d15c4f09af69acca5a603acfaa2",
+     "last_ms": 0,
+     "ms": 29
+    },
+    "right": {
+     "edits": [],
+     "hash": "7a4bfc13c81a6a0e6919fdbbbc20cd161b5c0d15c4f09af69acca5a603acfaa2",
+     "last_ms": 0,
+     "ms": 29
+    }
+   },
+   "rejections": [
+    "fixed left conflict"
+   ],
+   "school": "diruta",
+   "second": {
+    "approaches": [],
+    "clipped": [],
+    "cut": 11520,
+    "failures": [],
+    "kept": 33,
+    "kept_hash": "b7164a64c2e83f6b913a58182119516615ba563fa2d68179d1b7414cb5e06444",
+    "left": 8,
+    "missing": 0,
+    "near_drop": [],
+    "seed": 285736,
+    "source": "960920480c1cb46dfde1a40cb34dfd10c32858d8480ba49157b7698de8750c03",
+    "transfers": 0,
+    "unresolved": 0
+   },
+   "status": "both allowed",
+   "zero": {
+    "assigned": false,
+    "bound_ms": 28.033754166666668,
+    "keys": true,
+    "pressure": [
+     "same finger flight",
+     "largest same finger flight"
+    ],
+    "violations": []
+   }
+  }
+ ],
+ "school": {
+  "continuo": {
+   "at_most": {
+    "0": {
+     "both": 2,
+     "fixed": 1,
+     "right": 2
+    },
+    "20": {
+     "both": 3,
+     "fixed": 1,
+     "right": 2
+    },
+    "40": {
+     "both": 4,
+     "fixed": 3,
+     "right": 4
+    },
+    "60": {
+     "both": 6,
+     "fixed": 6,
+     "right": 6
+    },
+    "80": {
+     "both": 8,
+     "fixed": 8,
+     "right": 8
+    }
+   },
+   "clipped": 10,
+   "dropped": 0,
+   "eligible": 11,
+   "missing": 0,
+   "outcomes": {
+    "delay only": 6,
+    "right only": 1,
+    "segment rejection": 1,
+    "unchanged": 1,
+    "unresolved": 3
+   },
+   "played": 12,
+   "rejections": {
+    "fixed left conflict": 1,
+    "no right witness": 8
+   },
+   "reported_faults": 1,
+   "requests": 12,
+   "segment_rejections": {
+    "transfer window": 1
+   },
+   "transfer_pairs": 4,
+   "transfers": 7,
+   "unresolved": 0,
+   "zero_faults": {
+    "crossing or extension": 7,
+    "key release": 1,
+    "largest crossing or extension": 2,
+    "largest key release": 1,
+    "largest same finger flight": 7,
+    "same finger flight": 9
+   },
+   "zero_fingers": 1,
+   "zero_keys": 11
+  },
+  "couperin": {
+   "at_most": {
+    "0": {
+     "both": 2,
+     "fixed": 1,
+     "right": 1
+    },
+    "20": {
+     "both": 2,
+     "fixed": 1,
+     "right": 1
+    },
+    "40": {
+     "both": 5,
+     "fixed": 4,
+     "right": 5
+    },
+    "60": {
+     "both": 6,
+     "fixed": 5,
+     "right": 6
+    },
+    "80": {
+     "both": 7,
+     "fixed": 7,
+     "right": 7
+    }
+   },
+   "clipped": 6,
+   "dropped": 0,
+   "eligible": 10,
+   "missing": 0,
+   "outcomes": {
+    "both allowed": 1,
+    "delay only": 5,
+    "segment rejection": 2,
+    "unchanged": 1,
+    "unresolved": 3
+   },
+   "played": 12,
+   "rejections": {
+    "fixed left conflict": 1,
+    "no right witness": 7
+   },
+   "reported_faults": 1,
+   "requests": 12,
+   "segment_rejections": {
+    "transfer window": 2
+   },
+   "transfer_pairs": 6,
+   "transfers": 8,
+   "unresolved": 0,
+   "zero_faults": {
+    "crossing or extension": 8,
+    "key release": 3,
+    "largest crossing or extension": 4,
+    "largest same finger flight": 6,
+    "same finger flight": 8,
+    "same finger interval": 1
+   },
+   "zero_fingers": 1,
+   "zero_keys": 9
+  },
+  "diruta": {
+   "at_most": {
+    "0": {
+     "both": 4,
+     "fixed": 3,
+     "right": 3
+    },
+    "20": {
+     "both": 6,
+     "fixed": 5,
+     "right": 5
+    },
+    "40": {
+     "both": 7,
+     "fixed": 7,
+     "right": 7
+    },
+    "60": {
+     "both": 8,
+     "fixed": 8,
+     "right": 8
+    },
+    "80": {
+     "both": 9,
+     "fixed": 9,
+     "right": 9
+    }
+   },
+   "clipped": 10,
+   "dropped": 0,
+   "eligible": 10,
+   "missing": 0,
+   "outcomes": {
+    "both allowed": 1,
+    "delay only": 5,
+    "segment rejection": 2,
+    "unchanged": 3,
+    "unresolved": 1
+   },
+   "played": 12,
+   "rejections": {
+    "fixed left conflict": 1,
+    "no right witness": 4
+   },
+   "reported_faults": 0,
+   "requests": 12,
+   "segment_rejections": {
+    "transfer window": 2
+   },
+   "transfer_pairs": 6,
+   "transfers": 7,
+   "unresolved": 0,
+   "zero_faults": {
+    "crossing or extension": 4,
+    "key release": 5,
+    "largest crossing or extension": 1,
+    "largest key release": 4,
+    "largest same finger flight": 4,
+    "same finger flight": 7
+   },
+   "zero_fingers": 5,
+   "zero_keys": 7
+  }
+ },
+ "total": {
+  "at_most": {
+   "0": {
+    "both": 8,
+    "fixed": 5,
+    "right": 6
+   },
+   "20": {
+    "both": 11,
+    "fixed": 7,
+    "right": 8
+   },
+   "40": {
+    "both": 16,
+    "fixed": 14,
+    "right": 16
+   },
+   "60": {
+    "both": 20,
+    "fixed": 19,
+    "right": 20
+   },
+   "80": {
+    "both": 24,
+    "fixed": 24,
+    "right": 24
+   }
+  },
+  "clipped": 26,
+  "dropped": 0,
+  "eligible": 31,
+  "missing": 0,
+  "outcomes": {
+   "both allowed": 2,
+   "delay only": 16,
+   "right only": 1,
+   "segment rejection": 5,
+   "unchanged": 5,
+   "unresolved": 7
+  },
+  "played": 36,
+  "rejections": {
+   "fixed left conflict": 3,
+   "no right witness": 19
+  },
+  "reported_faults": 2,
+  "requests": 36,
+  "segment_rejections": {
+   "transfer window": 5
+  },
+  "transfer_pairs": 16,
+  "transfers": 22,
+  "unresolved": 0,
+  "zero_faults": {
+   "crossing or extension": 19,
+   "key release": 9,
+   "largest crossing or extension": 7,
+   "largest key release": 5,
+   "largest same finger flight": 17,
+   "same finger flight": 24,
+   "same finger interval": 1
+  },
+  "zero_fingers": 7,
+  "zero_keys": 27
+ }
+}

@@ -1,0 +1,3 @@
+# Final bind check
+
+Both decision points together repaired the sevenths, but on case 44 the extra audit found that a bound MIDI 62 at slot 12 landed in the wrong rank. It sounded exactly on time. That is insufficient. The preceding inversion need not be illegal for a later backward change to invalidate an expected landing. Present every active target grip to the previous gesture, including where that inversion does not need repair. Check already selected slots again after preparation. Decline any rank mismatch before accepting an alternative. Compare each of the same six fresh whole jobs and record all material changes, no further search expansion. These cases are exposed and have informed this procedure.

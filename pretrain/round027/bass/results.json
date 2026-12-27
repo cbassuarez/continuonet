@@ -1,0 +1,3609 @@
+{
+ "any_all": {
+  "sources": {
+   "added": {
+    "exposed": 5126,
+    "groups": 20,
+    "marked": 9,
+    "compared_groups": 1,
+    "compared_marks": 9,
+    "pairs": 166,
+    "scores": {
+     "joint": {
+      "accuracy": 0.721771,
+      "loss": 0.620417,
+      "brier": 0.213799,
+      "confidence": 0.659733,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.690786,
+      "loss": 0.660042,
+      "brier": 0.231542,
+      "confidence": 0.641241,
+      "ties": 0.0
+     },
+     "upper": {
+      "accuracy": 0.745709,
+      "loss": 0.595314,
+      "brier": 0.202191,
+      "confidence": 0.573658,
+      "ties": 0.111111
+     },
+     "shuffle": {
+      "accuracy": 0.826649,
+      "loss": 0.608714,
+      "brier": 0.208208,
+      "confidence": 0.567086,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.684734,
+      "loss": 0.630145,
+      "brier": 0.218209,
+      "confidence": 0.648326,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.667209,
+      "loss": 0.648314,
+      "brier": 0.224326,
+      "confidence": 0.667241,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.727823,
+      "loss": 0.604634,
+      "brier": 0.207503,
+      "confidence": 0.640994,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.714363,
+      "loss": 0.639588,
+      "brier": 0.223539,
+      "confidence": 0.62803,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.67028,
+      "loss": 0.464171,
+      "brier": 0.174344,
+      "confidence": 0.834932,
+      "ties": 0.111111
+     },
+     "s01": {
+      "accuracy": 0.693406,
+      "loss": 0.523973,
+      "brier": 0.182043,
+      "confidence": 0.791932,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 0.718428,
+      "loss": 0.507154,
+      "brier": 0.170591,
+      "confidence": 0.760167,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.78103,
+      "loss": 0.439333,
+      "brier": 0.145879,
+      "confidence": 0.794306,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.490334,
+      "loss": 0.653148,
+      "brier": 0.231427,
+      "confidence": 0.570767,
+      "ties": 0.012827
+     }
+    },
+    "better_than_bass": 1
+   },
+   "bach_en_fr_suites": {
+    "exposed": 19019,
+    "groups": 12,
+    "marked": 133,
+    "compared_groups": 11,
+    "compared_marks": 126,
+    "pairs": 5213,
+    "scores": {
+     "joint": {
+      "accuracy": 0.691571,
+      "loss": 0.529746,
+      "brier": 0.180441,
+      "confidence": 0.698941,
+      "ties": 0.000797
+     },
+     "bass": {
+      "accuracy": 0.689889,
+      "loss": 0.520218,
+      "brier": 0.176254,
+      "confidence": 0.700381,
+      "ties": 0.003205
+     },
+     "upper": {
+      "accuracy": 0.513429,
+      "loss": 0.712903,
+      "brier": 0.259595,
+      "confidence": 0.541735,
+      "ties": 0.058033
+     },
+     "shuffle": {
+      "accuracy": 0.431703,
+      "loss": 0.718259,
+      "brier": 0.262333,
+      "confidence": 0.556749,
+      "ties": 0.000797
+     },
+     "drop_R024": {
+      "accuracy": 0.682669,
+      "loss": 0.536065,
+      "brier": 0.182513,
+      "confidence": 0.690219,
+      "ties": 0.000797
+     },
+     "drop_S01": {
+      "accuracy": 0.749949,
+      "loss": 0.500509,
+      "brier": 0.165616,
+      "confidence": 0.689558,
+      "ties": 0.000797
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.70225,
+      "loss": 0.535565,
+      "brier": 0.181405,
+      "confidence": 0.68149,
+      "ties": 0.000797
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.660562,
+      "loss": 0.581143,
+      "brier": 0.201719,
+      "confidence": 0.689958,
+      "ties": 0.000797
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.494993,
+      "loss": 0.897726,
+      "brier": 0.306786,
+      "confidence": 0.667129,
+      "ties": 0.065616
+     },
+     "s01": {
+      "accuracy": 0.79356,
+      "loss": 0.482023,
+      "brier": 0.15685,
+      "confidence": 0.80979,
+      "ties": 0.00302
+     },
+     "lower": {
+      "accuracy": 0.801105,
+      "loss": 0.454356,
+      "brier": 0.150221,
+      "confidence": 0.788986,
+      "ties": 0.00302
+     },
+     "transfer": {
+      "accuracy": 0.755557,
+      "loss": 0.491478,
+      "brier": 0.160996,
+      "confidence": 0.805546,
+      "ties": 0.00302
+     },
+     "lower_clock": {
+      "accuracy": 0.539225,
+      "loss": 0.678594,
+      "brier": 0.242372,
+      "confidence": 0.577358,
+      "ties": 0.043897
+     }
+    },
+    "better_than_bass": 6
+   },
+   "buxtehude": {
+    "exposed": 1508,
+    "groups": 2,
+    "marked": 14,
+    "compared_groups": 2,
+    "compared_marks": 13,
+    "pairs": 373,
+    "scores": {
+     "joint": {
+      "accuracy": 0.553764,
+      "loss": 0.820715,
+      "brier": 0.284259,
+      "confidence": 0.655028,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.57296,
+      "loss": 0.843512,
+      "brier": 0.287796,
+      "confidence": 0.663989,
+      "ties": 0.0
+     },
+     "upper": {
+      "accuracy": 0.568408,
+      "loss": 0.680992,
+      "brier": 0.244013,
+      "confidence": 0.536636,
+      "ties": 0.022499
+     },
+     "shuffle": {
+      "accuracy": 0.334105,
+      "loss": 0.766557,
+      "brier": 0.285957,
+      "confidence": 0.562214,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.585788,
+      "loss": 0.791557,
+      "brier": 0.27374,
+      "confidence": 0.649302,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.492826,
+      "loss": 0.877799,
+      "brier": 0.317241,
+      "confidence": 0.658315,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.565094,
+      "loss": 0.789838,
+      "brier": 0.280525,
+      "confidence": 0.641238,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.592942,
+      "loss": 0.822393,
+      "brier": 0.282462,
+      "confidence": 0.654759,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.447638,
+      "loss": 0.929492,
+      "brier": 0.320424,
+      "confidence": 0.656719,
+      "ties": 0.039409
+     },
+     "s01": {
+      "accuracy": 0.520351,
+      "loss": 0.811183,
+      "brier": 0.282399,
+      "confidence": 0.720748,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 0.568453,
+      "loss": 0.764733,
+      "brier": 0.263165,
+      "confidence": 0.711185,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.537534,
+      "loss": 0.782599,
+      "brier": 0.268895,
+      "confidence": 0.737794,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.624758,
+      "loss": 0.69524,
+      "brier": 0.248469,
+      "confidence": 0.58005,
+      "ties": 0.015691
+     }
+    },
+    "better_than_bass": 1
+   },
+   "couperin_clavecin": {
+    "exposed": 479,
+    "groups": 1,
+    "marked": 30,
+    "compared_groups": 1,
+    "compared_marks": 30,
+    "pairs": 402,
+    "scores": {
+     "joint": {
+      "accuracy": 0.314543,
+      "loss": 0.832512,
+      "brier": 0.314004,
+      "confidence": 0.621599,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.362435,
+      "loss": 0.810652,
+      "brier": 0.303733,
+      "confidence": 0.61767,
+      "ties": 0.0
+     },
+     "upper": {
+      "accuracy": 0.478454,
+      "loss": 0.733285,
+      "brier": 0.269054,
+      "confidence": 0.55624,
+      "ties": 0.025283
+     },
+     "shuffle": {
+      "accuracy": 0.552681,
+      "loss": 0.696898,
+      "brier": 0.251675,
+      "confidence": 0.564352,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.300506,
+      "loss": 0.840885,
+      "brier": 0.319469,
+      "confidence": 0.620396,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.364311,
+      "loss": 0.846913,
+      "brier": 0.32007,
+      "confidence": 0.612539,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.327426,
+      "loss": 0.820624,
+      "brier": 0.3092,
+      "confidence": 0.612658,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.500109,
+      "loss": 0.74872,
+      "brier": 0.273576,
+      "confidence": 0.609028,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.287979,
+      "loss": 1.155315,
+      "brier": 0.366248,
+      "confidence": 0.664867,
+      "ties": 0.044695
+     },
+     "s01": {
+      "accuracy": 0.346773,
+      "loss": 1.191103,
+      "brier": 0.415202,
+      "confidence": 0.754276,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 0.446191,
+      "loss": 1.010833,
+      "brier": 0.35719,
+      "confidence": 0.742449,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.431978,
+      "loss": 1.087186,
+      "brier": 0.37752,
+      "confidence": 0.760835,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.461131,
+      "loss": 0.732591,
+      "brier": 0.269292,
+      "confidence": 0.565476,
+      "ties": 0.029404
+     }
+    },
+    "better_than_bass": 0
+   },
+   "cpe_bach_keyboard": {
+    "exposed": 11188,
+    "groups": 32,
+    "marked": 51,
+    "compared_groups": 7,
+    "compared_marks": 37,
+    "pairs": 6489,
+    "scores": {
+     "joint": {
+      "accuracy": 0.63421,
+      "loss": 0.681684,
+      "brier": 0.243131,
+      "confidence": 0.646479,
+      "ties": 0.001179
+     },
+     "bass": {
+      "accuracy": 0.617499,
+      "loss": 0.684773,
+      "brier": 0.245842,
+      "confidence": 0.637039,
+      "ties": 0.001752
+     },
+     "upper": {
+      "accuracy": 0.673083,
+      "loss": 0.658929,
+      "brier": 0.23313,
+      "confidence": 0.572981,
+      "ties": 0.087996
+     },
+     "shuffle": {
+      "accuracy": 0.438817,
+      "loss": 0.731808,
+      "brier": 0.268786,
+      "confidence": 0.5596,
+      "ties": 0.001179
+     },
+     "drop_R024": {
+      "accuracy": 0.61427,
+      "loss": 0.697838,
+      "brier": 0.250806,
+      "confidence": 0.636668,
+      "ties": 0.001179
+     },
+     "drop_S01": {
+      "accuracy": 0.614741,
+      "loss": 0.647663,
+      "brier": 0.228952,
+      "confidence": 0.647335,
+      "ties": 0.001179
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.630982,
+      "loss": 0.668222,
+      "brier": 0.236763,
+      "confidence": 0.6374,
+      "ties": 0.001179
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.487272,
+      "loss": 0.70876,
+      "brier": 0.257521,
+      "confidence": 0.640222,
+      "ties": 0.001179
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.535257,
+      "loss": 0.962341,
+      "brier": 0.254676,
+      "confidence": 0.763454,
+      "ties": 0.112781
+     },
+     "s01": {
+      "accuracy": 0.47124,
+      "loss": 0.960761,
+      "brier": 0.336809,
+      "confidence": 0.706456,
+      "ties": 0.001752
+     },
+     "lower": {
+      "accuracy": 0.444829,
+      "loss": 0.841266,
+      "brier": 0.305796,
+      "confidence": 0.697628,
+      "ties": 0.001752
+     },
+     "transfer": {
+      "accuracy": 0.487089,
+      "loss": 0.830743,
+      "brier": 0.2932,
+      "confidence": 0.720061,
+      "ties": 0.001752
+     },
+     "lower_clock": {
+      "accuracy": 0.357403,
+      "loss": 0.701809,
+      "brier": 0.254869,
+      "confidence": 0.57495,
+      "ties": 0.015744
+     }
+    },
+    "better_than_bass": 4
+   },
+   "handel_keyboard": {
+    "exposed": 473,
+    "groups": 1,
+    "marked": 0,
+    "compared_groups": 0,
+    "compared_marks": 0,
+    "pairs": 0
+   },
+   "rameau": {
+    "exposed": 1631,
+    "groups": 2,
+    "marked": 25,
+    "compared_groups": 2,
+    "compared_marks": 23,
+    "pairs": 1992,
+    "scores": {
+     "joint": {
+      "accuracy": 0.646811,
+      "loss": 0.629244,
+      "brier": 0.218192,
+      "confidence": 0.675105,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.638395,
+      "loss": 0.64727,
+      "brier": 0.226152,
+      "confidence": 0.660373,
+      "ties": 0.001096
+     },
+     "upper": {
+      "accuracy": 0.623793,
+      "loss": 0.651665,
+      "brier": 0.229663,
+      "confidence": 0.541197,
+      "ties": 0.045661
+     },
+     "shuffle": {
+      "accuracy": 0.389959,
+      "loss": 0.743849,
+      "brier": 0.274862,
+      "confidence": 0.559069,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.645105,
+      "loss": 0.619482,
+      "brier": 0.213655,
+      "confidence": 0.660577,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.530949,
+      "loss": 0.704003,
+      "brier": 0.252509,
+      "confidence": 0.639669,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.629746,
+      "loss": 0.645537,
+      "brier": 0.226074,
+      "confidence": 0.66236,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.715259,
+      "loss": 0.562841,
+      "brier": 0.190233,
+      "confidence": 0.692763,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.436278,
+      "loss": 0.91134,
+      "brier": 0.327906,
+      "confidence": 0.671363,
+      "ties": 0.047745
+     },
+     "s01": {
+      "accuracy": 0.810042,
+      "loss": 0.458571,
+      "brier": 0.144278,
+      "confidence": 0.760453,
+      "ties": 0.001096
+     },
+     "lower": {
+      "accuracy": 0.863006,
+      "loss": 0.395534,
+      "brier": 0.121524,
+      "confidence": 0.758027,
+      "ties": 0.001096
+     },
+     "transfer": {
+      "accuracy": 0.819136,
+      "loss": 0.415631,
+      "brier": 0.133688,
+      "confidence": 0.775649,
+      "ties": 0.001096
+     },
+     "lower_clock": {
+      "accuracy": 0.73396,
+      "loss": 0.594294,
+      "brier": 0.205113,
+      "confidence": 0.62374,
+      "ties": 0.017831
+     }
+    },
+    "better_than_bass": 2
+   },
+   "scarlatti_dev": {
+    "exposed": 4894,
+    "groups": 21,
+    "marked": 39,
+    "compared_groups": 2,
+    "compared_marks": 31,
+    "pairs": 2011,
+    "scores": {
+     "joint": {
+      "accuracy": 0.975622,
+      "loss": 0.439138,
+      "brier": 0.133771,
+      "confidence": 0.656922,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.478358,
+      "loss": 0.61211,
+      "brier": 0.220025,
+      "confidence": 0.673831,
+      "ties": 0.0
+     },
+     "upper": {
+      "accuracy": 0.915174,
+      "loss": 0.447387,
+      "brier": 0.138071,
+      "confidence": 0.658362,
+      "ties": 0.013433
+     },
+     "shuffle": {
+      "accuracy": 0.847512,
+      "loss": 0.585938,
+      "brier": 0.19698,
+      "confidence": 0.571472,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.976119,
+      "loss": 0.418859,
+      "brier": 0.12403,
+      "confidence": 0.667945,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.448507,
+      "loss": 0.606625,
+      "brier": 0.211374,
+      "confidence": 0.600453,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.469403,
+      "loss": 0.576717,
+      "brier": 0.198464,
+      "confidence": 0.614546,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.996517,
+      "loss": 0.345228,
+      "brier": 0.092216,
+      "confidence": 0.715776,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.60597,
+      "loss": 0.380566,
+      "brier": 0.141614,
+      "confidence": 0.793367,
+      "ties": 0.013433
+     },
+     "s01": {
+      "accuracy": 0.492786,
+      "loss": 0.568981,
+      "brier": 0.216291,
+      "confidence": 0.771328,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 0.5,
+      "loss": 0.600883,
+      "brier": 0.234267,
+      "confidence": 0.805292,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.494279,
+      "loss": 0.802704,
+      "brier": 0.313843,
+      "confidence": 0.858241,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.904478,
+      "loss": 0.522274,
+      "brier": 0.166322,
+      "confidence": 0.599228,
+      "ties": 0.00995
+     }
+    },
+    "better_than_bass": 1
+   },
+   "scarlatti_late": {
+    "exposed": 3502,
+    "groups": 23,
+    "marked": 6,
+    "compared_groups": 2,
+    "compared_marks": 6,
+    "pairs": 68,
+    "scores": {
+     "joint": {
+      "accuracy": 0.502604,
+      "loss": 0.665606,
+      "brier": 0.238452,
+      "confidence": 0.626011,
+      "ties": 0.015625
+     },
+     "bass": {
+      "accuracy": 0.518229,
+      "loss": 0.698077,
+      "brier": 0.253194,
+      "confidence": 0.632046,
+      "ties": 0.015625
+     },
+     "upper": {
+      "accuracy": 0.583333,
+      "loss": 0.692475,
+      "brier": 0.249704,
+      "confidence": 0.528636,
+      "ties": 0.25
+     },
+     "shuffle": {
+      "accuracy": 0.59809,
+      "loss": 0.688032,
+      "brier": 0.247414,
+      "confidence": 0.525229,
+      "ties": 0.015625
+     },
+     "drop_R024": {
+      "accuracy": 0.502604,
+      "loss": 0.683889,
+      "brier": 0.246612,
+      "confidence": 0.622127,
+      "ties": 0.015625
+     },
+     "drop_S01": {
+      "accuracy": 0.549479,
+      "loss": 0.684472,
+      "brier": 0.24628,
+      "confidence": 0.62138,
+      "ties": 0.015625
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.549479,
+      "loss": 0.646828,
+      "brier": 0.228908,
+      "confidence": 0.605187,
+      "ties": 0.015625
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.502604,
+      "loss": 0.662826,
+      "brier": 0.237292,
+      "confidence": 0.620454,
+      "ties": 0.015625
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.71875,
+      "loss": 0.972542,
+      "brier": 0.274208,
+      "confidence": 0.610013,
+      "ties": 0.25
+     },
+     "s01": {
+      "accuracy": 0.565104,
+      "loss": 0.730589,
+      "brier": 0.266138,
+      "confidence": 0.738767,
+      "ties": 0.015625
+     },
+     "lower": {
+      "accuracy": 0.502604,
+      "loss": 0.703656,
+      "brier": 0.257151,
+      "confidence": 0.719373,
+      "ties": 0.015625
+     },
+     "transfer": {
+      "accuracy": 0.502604,
+      "loss": 0.73922,
+      "brier": 0.270462,
+      "confidence": 0.729751,
+      "ties": 0.015625
+     },
+     "lower_clock": {
+      "accuracy": 0.552083,
+      "loss": 0.685697,
+      "brier": 0.246288,
+      "confidence": 0.516545,
+      "ties": 0.125
+     }
+    },
+    "better_than_bass": 1
+   }
+  },
+  "held_with_contrasts": 7,
+  "held_mean": {
+   "joint": {
+    "accuracy": 0.580753,
+    "loss": 0.682846,
+    "brier": 0.241754,
+    "confidence": 0.654699,
+    "ties": 0.002515
+   },
+   "bass": {
+    "accuracy": 0.584313,
+    "loss": 0.694935,
+    "brier": 0.246359,
+    "confidence": 0.650391,
+    "ties": 0.003097
+   },
+   "upper": {
+    "accuracy": 0.59803,
+    "loss": 0.67508,
+    "brier": 0.24105,
+    "confidence": 0.550155,
+    "ties": 0.085798
+   },
+   "shuffle": {
+    "accuracy": 0.510286,
+    "loss": 0.707731,
+    "brier": 0.257034,
+    "confidence": 0.556328,
+    "ties": 0.002515
+   },
+   "drop_R024": {
+    "accuracy": 0.573668,
+    "loss": 0.685694,
+    "brier": 0.243572,
+    "confidence": 0.646802,
+    "ties": 0.002515
+   },
+   "drop_S01": {
+    "accuracy": 0.567066,
+    "loss": 0.701382,
+    "brier": 0.250713,
+    "confidence": 0.648005,
+    "ties": 0.002515
+   },
+   "drop_scarlatti_train": {
+    "accuracy": 0.5904,
+    "loss": 0.673035,
+    "brier": 0.238626,
+    "confidence": 0.64019,
+    "ties": 0.002515
+   },
+   "drop_wf_bach_sonatas": {
+    "accuracy": 0.596159,
+    "loss": 0.675182,
+    "brier": 0.238049,
+    "confidence": 0.647888,
+    "ties": 0.002515
+   },
+   "chance": {
+    "accuracy": 0.5,
+    "loss": 0.693147,
+    "brier": 0.25,
+    "confidence": 0.5,
+    "ties": 1.0
+   },
+   "quiet": {
+    "accuracy": 0.513025,
+    "loss": 0.89899,
+    "brier": 0.289227,
+    "confidence": 0.695497,
+    "ties": 0.095908
+   },
+   "s01": {
+    "accuracy": 0.600068,
+    "loss": 0.736886,
+    "brier": 0.254817,
+    "confidence": 0.754632,
+    "ties": 0.003071
+   },
+   "lower": {
+    "accuracy": 0.620659,
+    "loss": 0.668219,
+    "brier": 0.232234,
+    "confidence": 0.739688,
+    "ties": 0.003071
+   },
+   "transfer": {
+    "accuracy": 0.616418,
+    "loss": 0.683741,
+    "brier": 0.235806,
+    "confidence": 0.760563,
+    "ties": 0.003071
+   },
+   "lower_clock": {
+    "accuracy": 0.536985,
+    "loss": 0.677339,
+    "brier": 0.242547,
+    "confidence": 0.572698,
+    "ties": 0.037199
+   }
+  }
+ },
+ "any_strict": {
+  "sources": {
+   "added": {
+    "exposed": 862,
+    "groups": 20,
+    "marked": 5,
+    "compared_groups": 1,
+    "compared_marks": 3,
+    "pairs": 61,
+    "scores": {
+     "joint": {
+      "accuracy": 0.546081,
+      "loss": 0.741688,
+      "brier": 0.270308,
+      "confidence": 0.683493,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.464255,
+      "loss": 0.786081,
+      "brier": 0.289591,
+      "confidence": 0.671959,
+      "ties": 0.0
+     },
+     "upper": {
+      "accuracy": 0.813092,
+      "loss": 0.57279,
+      "brier": 0.19067,
+      "confidence": 0.583614,
+      "ties": 0.0
+     },
+     "shuffle": {
+      "accuracy": 0.803618,
+      "loss": 0.583846,
+      "brier": 0.196289,
+      "confidence": 0.569301,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.538329,
+      "loss": 0.728341,
+      "brier": 0.265377,
+      "confidence": 0.666609,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.49354,
+      "loss": 0.817858,
+      "brier": 0.299986,
+      "confidence": 0.670313,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.575366,
+      "loss": 0.710887,
+      "brier": 0.258183,
+      "confidence": 0.666532,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.546081,
+      "loss": 0.733736,
+      "brier": 0.268521,
+      "confidence": 0.659137,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.820844,
+      "loss": 0.302644,
+      "brier": 0.115075,
+      "confidence": 0.925904,
+      "ties": 0.0
+     },
+     "s01": {
+      "accuracy": 0.530577,
+      "loss": 0.800496,
+      "brier": 0.295952,
+      "confidence": 0.73369,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 0.561585,
+      "loss": 0.665075,
+      "brier": 0.240178,
+      "confidence": 0.704054,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.627907,
+      "loss": 0.67144,
+      "brier": 0.241196,
+      "confidence": 0.707488,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.508613,
+      "loss": 0.62515,
+      "brier": 0.218724,
+      "confidence": 0.60339,
+      "ties": 0.052541
+     }
+    },
+    "better_than_bass": 1
+   },
+   "bach_en_fr_suites": {
+    "exposed": 5293,
+    "groups": 12,
+    "marked": 33,
+    "compared_groups": 6,
+    "compared_marks": 33,
+    "pairs": 539,
+    "scores": {
+     "joint": {
+      "accuracy": 0.749812,
+      "loss": 0.552626,
+      "brier": 0.185626,
+      "confidence": 0.654476,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.744085,
+      "loss": 0.550802,
+      "brier": 0.18472,
+      "confidence": 0.649066,
+      "ties": 0.001754
+     },
+     "upper": {
+      "accuracy": 0.508169,
+      "loss": 0.68867,
+      "brier": 0.247736,
+      "confidence": 0.541389,
+      "ties": 0.038595
+     },
+     "shuffle": {
+      "accuracy": 0.501735,
+      "loss": 0.693728,
+      "brier": 0.250317,
+      "confidence": 0.554295,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.688086,
+      "loss": 0.577609,
+      "brier": 0.197203,
+      "confidence": 0.647156,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.723454,
+      "loss": 0.553078,
+      "brier": 0.184683,
+      "confidence": 0.628804,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.74559,
+      "loss": 0.565327,
+      "brier": 0.190657,
+      "confidence": 0.641378,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.734045,
+      "loss": 0.564696,
+      "brier": 0.19135,
+      "confidence": 0.649613,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.598072,
+      "loss": 0.74441,
+      "brier": 0.264025,
+      "confidence": 0.701014,
+      "ties": 0.039226
+     },
+     "s01": {
+      "accuracy": 0.640198,
+      "loss": 0.731429,
+      "brier": 0.24793,
+      "confidence": 0.753096,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 0.698656,
+      "loss": 0.608059,
+      "brier": 0.204714,
+      "confidence": 0.735351,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.671355,
+      "loss": 0.669466,
+      "brier": 0.225922,
+      "confidence": 0.759704,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.606057,
+      "loss": 0.649141,
+      "brier": 0.228156,
+      "confidence": 0.580987,
+      "ties": 0.042253
+     }
+    },
+    "better_than_bass": 4
+   },
+   "buxtehude": {
+    "exposed": 382,
+    "groups": 2,
+    "marked": 7,
+    "compared_groups": 2,
+    "compared_marks": 7,
+    "pairs": 157,
+    "scores": {
+     "joint": {
+      "accuracy": 0.323551,
+      "loss": 0.932676,
+      "brier": 0.333418,
+      "confidence": 0.653021,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.479348,
+      "loss": 0.969619,
+      "brier": 0.340634,
+      "confidence": 0.663824,
+      "ties": 0.0
+     },
+     "upper": {
+      "accuracy": 0.598285,
+      "loss": 0.669248,
+      "brier": 0.238283,
+      "confidence": 0.536436,
+      "ties": 0.038203
+     },
+     "shuffle": {
+      "accuracy": 0.387959,
+      "loss": 0.758658,
+      "brier": 0.281907,
+      "confidence": 0.565825,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.523551,
+      "loss": 0.874338,
+      "brier": 0.309481,
+      "confidence": 0.642678,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.265391,
+      "loss": 1.064334,
+      "brier": 0.400578,
+      "confidence": 0.668718,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.319739,
+      "loss": 0.901749,
+      "brier": 0.331219,
+      "confidence": 0.640971,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.56087,
+      "loss": 0.864052,
+      "brier": 0.299492,
+      "confidence": 0.653984,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.37076,
+      "loss": 1.252043,
+      "brier": 0.410335,
+      "confidence": 0.696335,
+      "ties": 0.039827
+     },
+     "s01": {
+      "accuracy": 0.454625,
+      "loss": 0.838075,
+      "brier": 0.299934,
+      "confidence": 0.727659,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 0.508075,
+      "loss": 0.804995,
+      "brier": 0.283696,
+      "confidence": 0.716925,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.53786,
+      "loss": 0.790544,
+      "brier": 0.271855,
+      "confidence": 0.748087,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.578647,
+      "loss": 0.774675,
+      "brier": 0.285661,
+      "confidence": 0.577045,
+      "ties": 0.040391
+     }
+    },
+    "better_than_bass": 1
+   },
+   "couperin_clavecin": {
+    "exposed": 101,
+    "groups": 1,
+    "marked": 16,
+    "compared_groups": 1,
+    "compared_marks": 15,
+    "pairs": 87,
+    "scores": {
+     "joint": {
+      "accuracy": 0.504127,
+      "loss": 0.708919,
+      "brier": 0.257633,
+      "confidence": 0.594359,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.608889,
+      "loss": 0.686311,
+      "brier": 0.246611,
+      "confidence": 0.596814,
+      "ties": 0.0
+     },
+     "upper": {
+      "accuracy": 0.53746,
+      "loss": 0.695162,
+      "brier": 0.251103,
+      "confidence": 0.532566,
+      "ties": 0.028571
+     },
+     "shuffle": {
+      "accuracy": 0.333968,
+      "loss": 0.720428,
+      "brier": 0.263676,
+      "confidence": 0.547998,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.47746,
+      "loss": 0.742964,
+      "brier": 0.27421,
+      "confidence": 0.587013,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.535238,
+      "loss": 0.731343,
+      "brier": 0.267802,
+      "confidence": 0.585128,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.497778,
+      "loss": 0.721407,
+      "brier": 0.263576,
+      "confidence": 0.589796,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.723175,
+      "loss": 0.59695,
+      "brier": 0.203647,
+      "confidence": 0.591399,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.388571,
+      "loss": 0.715839,
+      "brier": 0.254638,
+      "confidence": 0.627903,
+      "ties": 0.057143
+     },
+     "s01": {
+      "accuracy": 0.234921,
+      "loss": 1.040503,
+      "brier": 0.39146,
+      "confidence": 0.672183,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 0.530159,
+      "loss": 0.816391,
+      "brier": 0.296285,
+      "confidence": 0.645475,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.311111,
+      "loss": 0.943853,
+      "brier": 0.340067,
+      "confidence": 0.666506,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.319365,
+      "loss": 0.753873,
+      "brier": 0.279817,
+      "confidence": 0.564427,
+      "ties": 0.019048
+     }
+    },
+    "better_than_bass": 0
+   },
+   "cpe_bach_keyboard": {
+    "exposed": 2774,
+    "groups": 32,
+    "marked": 26,
+    "compared_groups": 4,
+    "compared_marks": 24,
+    "pairs": 1697,
+    "scores": {
+     "joint": {
+      "accuracy": 0.643216,
+      "loss": 0.764402,
+      "brier": 0.27824,
+      "confidence": 0.625156,
+      "ties": 0.000483
+     },
+     "bass": {
+      "accuracy": 0.626828,
+      "loss": 0.758711,
+      "brier": 0.277084,
+      "confidence": 0.612033,
+      "ties": 0.000965
+     },
+     "upper": {
+      "accuracy": 0.630485,
+      "loss": 0.675731,
+      "brier": 0.241841,
+      "confidence": 0.566672,
+      "ties": 0.00889
+     },
+     "shuffle": {
+      "accuracy": 0.296581,
+      "loss": 0.808203,
+      "brier": 0.305986,
+      "confidence": 0.573578,
+      "ties": 0.000483
+     },
+     "drop_R024": {
+      "accuracy": 0.613665,
+      "loss": 0.771797,
+      "brier": 0.283026,
+      "confidence": 0.618561,
+      "ties": 0.000483
+     },
+     "drop_S01": {
+      "accuracy": 0.619989,
+      "loss": 0.76631,
+      "brier": 0.273944,
+      "confidence": 0.633659,
+      "ties": 0.000483
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.655963,
+      "loss": 0.724721,
+      "brier": 0.260465,
+      "confidence": 0.626093,
+      "ties": 0.000483
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.394848,
+      "loss": 0.789653,
+      "brier": 0.295331,
+      "confidence": 0.630267,
+      "ties": 0.000483
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.29139,
+      "loss": 1.763224,
+      "brier": 0.43663,
+      "confidence": 0.786138,
+      "ties": 0.010675
+     },
+     "s01": {
+      "accuracy": 0.320533,
+      "loss": 0.996504,
+      "brier": 0.356051,
+      "confidence": 0.670144,
+      "ties": 0.000965
+     },
+     "lower": {
+      "accuracy": 0.362205,
+      "loss": 0.934461,
+      "brier": 0.348493,
+      "confidence": 0.680382,
+      "ties": 0.000965
+     },
+     "transfer": {
+      "accuracy": 0.41285,
+      "loss": 0.889731,
+      "brier": 0.320374,
+      "confidence": 0.679245,
+      "ties": 0.000965
+     },
+     "lower_clock": {
+      "accuracy": 0.291129,
+      "loss": 0.717263,
+      "brier": 0.262075,
+      "confidence": 0.569165,
+      "ties": 0.012926
+     }
+    },
+    "better_than_bass": 1
+   },
+   "handel_keyboard": {
+    "exposed": 43,
+    "groups": 1,
+    "marked": 0,
+    "compared_groups": 0,
+    "compared_marks": 0,
+    "pairs": 0
+   },
+   "rameau": {
+    "exposed": 786,
+    "groups": 2,
+    "marked": 13,
+    "compared_groups": 2,
+    "compared_marks": 11,
+    "pairs": 536,
+    "scores": {
+     "joint": {
+      "accuracy": 0.655117,
+      "loss": 0.646509,
+      "brier": 0.224632,
+      "confidence": 0.676176,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.633029,
+      "loss": 0.640233,
+      "brier": 0.222614,
+      "confidence": 0.66303,
+      "ties": 0.0
+     },
+     "upper": {
+      "accuracy": 0.460214,
+      "loss": 0.695943,
+      "brier": 0.251406,
+      "confidence": 0.531721,
+      "ties": 0.040704
+     },
+     "shuffle": {
+      "accuracy": 0.497062,
+      "loss": 0.69021,
+      "brier": 0.248475,
+      "confidence": 0.551441,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.646555,
+      "loss": 0.637978,
+      "brier": 0.220505,
+      "confidence": 0.661499,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.555978,
+      "loss": 0.714184,
+      "brier": 0.257423,
+      "confidence": 0.627464,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.607649,
+      "loss": 0.660801,
+      "brier": 0.232293,
+      "confidence": 0.665541,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.721834,
+      "loss": 0.591084,
+      "brier": 0.201107,
+      "confidence": 0.683894,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.512044,
+      "loss": 0.754983,
+      "brier": 0.27262,
+      "confidence": 0.653517,
+      "ties": 0.040704
+     },
+     "s01": {
+      "accuracy": 0.853597,
+      "loss": 0.4273,
+      "brier": 0.129451,
+      "confidence": 0.781617,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 0.928059,
+      "loss": 0.328378,
+      "brier": 0.093697,
+      "confidence": 0.803394,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.904699,
+      "loss": 0.313537,
+      "brier": 0.091345,
+      "confidence": 0.833504,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.846441,
+      "loss": 0.478749,
+      "brier": 0.151466,
+      "confidence": 0.650068,
+      "ties": 0.033891
+     }
+    },
+    "better_than_bass": 1
+   },
+   "scarlatti_dev": {
+    "exposed": 1291,
+    "groups": 21,
+    "marked": 25,
+    "compared_groups": 2,
+    "compared_marks": 25,
+    "pairs": 817,
+    "scores": {
+     "joint": {
+      "accuracy": 0.957721,
+      "loss": 0.457908,
+      "brier": 0.140351,
+      "confidence": 0.643519,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.457721,
+      "loss": 0.632697,
+      "brier": 0.227411,
+      "confidence": 0.659421,
+      "ties": 0.0
+     },
+     "upper": {
+      "accuracy": 0.940564,
+      "loss": 0.446502,
+      "brier": 0.137601,
+      "confidence": 0.654453,
+      "ties": 0.020833
+     },
+     "shuffle": {
+      "accuracy": 0.814338,
+      "loss": 0.589997,
+      "brier": 0.198993,
+      "confidence": 0.566963,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.957721,
+      "loss": 0.433068,
+      "brier": 0.129019,
+      "confidence": 0.657225,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.425245,
+      "loss": 0.631375,
+      "brier": 0.222129,
+      "confidence": 0.592408,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.457721,
+      "loss": 0.596406,
+      "brier": 0.206044,
+      "confidence": 0.602264,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 1.0,
+      "loss": 0.364307,
+      "brier": 0.097551,
+      "confidence": 0.699685,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.587623,
+      "loss": 0.386155,
+      "brier": 0.144483,
+      "confidence": 0.783334,
+      "ties": 0.020833
+     },
+     "s01": {
+      "accuracy": 0.485907,
+      "loss": 0.572533,
+      "brier": 0.218201,
+      "confidence": 0.772741,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 0.5,
+      "loss": 0.602527,
+      "brier": 0.23488,
+      "confidence": 0.804168,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.5,
+      "loss": 0.795169,
+      "brier": 0.311599,
+      "confidence": 0.863048,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.871936,
+      "loss": 0.545141,
+      "brier": 0.177356,
+      "confidence": 0.585752,
+      "ties": 0.018382
+     }
+    },
+    "better_than_bass": 1
+   },
+   "scarlatti_late": {
+    "exposed": 1133,
+    "groups": 23,
+    "marked": 0,
+    "compared_groups": 0,
+    "compared_marks": 0,
+    "pairs": 0
+   }
+  },
+  "held_with_contrasts": 6,
+  "held_mean": {
+   "joint": {
+    "accuracy": 0.570317,
+    "loss": 0.72447,
+    "brier": 0.258309,
+    "confidence": 0.64778,
+    "ties": 8e-05
+   },
+   "bass": {
+    "accuracy": 0.592739,
+    "loss": 0.731959,
+    "brier": 0.260209,
+    "confidence": 0.642787,
+    "ties": 0.000453
+   },
+   "upper": {
+    "accuracy": 0.591284,
+    "loss": 0.666257,
+    "brier": 0.23684,
+    "confidence": 0.548733,
+    "ties": 0.025827
+   },
+   "shuffle": {
+    "accuracy": 0.470154,
+    "loss": 0.709179,
+    "brier": 0.257775,
+    "confidence": 0.560407,
+    "ties": 8e-05
+   },
+   "drop_R024": {
+    "accuracy": 0.581274,
+    "loss": 0.722171,
+    "brier": 0.2583,
+    "confidence": 0.637253,
+    "ties": 8e-05
+   },
+   "drop_S01": {
+    "accuracy": 0.532265,
+    "loss": 0.774518,
+    "brier": 0.280736,
+    "confidence": 0.635681,
+    "ties": 8e-05
+   },
+   "drop_scarlatti_train": {
+    "accuracy": 0.567014,
+    "loss": 0.714149,
+    "brier": 0.256066,
+    "confidence": 0.638385,
+    "ties": 8e-05
+   },
+   "drop_wf_bach_sonatas": {
+    "accuracy": 0.613475,
+    "loss": 0.690028,
+    "brier": 0.243241,
+    "confidence": 0.644716,
+    "ties": 8e-05
+   },
+   "chance": {
+    "accuracy": 0.5,
+    "loss": 0.693147,
+    "brier": 0.25,
+    "confidence": 0.5,
+    "ties": 1.0
+   },
+   "quiet": {
+    "accuracy": 0.496947,
+    "loss": 0.922191,
+    "brier": 0.292221,
+    "confidence": 0.731802,
+    "ties": 0.031262
+   },
+   "s01": {
+    "accuracy": 0.505742,
+    "loss": 0.805718,
+    "brier": 0.286796,
+    "confidence": 0.723065,
+    "ties": 0.000161
+   },
+   "lower": {
+    "accuracy": 0.598123,
+    "loss": 0.692893,
+    "brier": 0.24451,
+    "confidence": 0.714263,
+    "ties": 0.000161
+   },
+   "transfer": {
+    "accuracy": 0.57763,
+    "loss": 0.713095,
+    "brier": 0.24846,
+    "confidence": 0.732422,
+    "ties": 0.000161
+   },
+   "lower_clock": {
+    "accuracy": 0.525042,
+    "loss": 0.666475,
+    "brier": 0.23765,
+    "confidence": 0.590847,
+    "ties": 0.033508
+   }
+  }
+ },
+ "mordent_all": {
+  "sources": {
+   "added": {
+    "exposed": 5126,
+    "groups": 20,
+    "marked": 6,
+    "compared_groups": 1,
+    "compared_marks": 6,
+    "pairs": 157,
+    "scores": {
+     "joint": {
+      "accuracy": 0.582656,
+      "loss": 0.712167,
+      "brier": 0.257844,
+      "confidence": 0.666227,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.536179,
+      "loss": 0.74297,
+      "brier": 0.270798,
+      "confidence": 0.655814,
+      "ties": 0.0
+     },
+     "upper": {
+      "accuracy": 0.757453,
+      "loss": 0.5957,
+      "brier": 0.202219,
+      "confidence": 0.5777,
+      "ties": 0.0
+     },
+     "shuffle": {
+      "accuracy": 0.739973,
+      "loss": 0.637695,
+      "brier": 0.222503,
+      "confidence": 0.561912,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.5271,
+      "loss": 0.722981,
+      "brier": 0.262746,
+      "confidence": 0.65157,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.500813,
+      "loss": 0.784567,
+      "brier": 0.287015,
+      "confidence": 0.656941,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.591734,
+      "loss": 0.661532,
+      "brier": 0.23583,
+      "confidence": 0.65497,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.571545,
+      "loss": 0.70212,
+      "brier": 0.254357,
+      "confidence": 0.642995,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.644309,
+      "loss": 0.466689,
+      "brier": 0.180344,
+      "confidence": 0.872469,
+      "ties": 0.0
+     },
+     "s01": {
+      "accuracy": 0.759485,
+      "loss": 0.447758,
+      "brier": 0.149049,
+      "confidence": 0.768883,
+      "ties": 0.0
+     },
+     "s01_live": {
+      "accuracy": 0.759485,
+      "loss": 0.438174,
+      "brier": 0.14551,
+      "confidence": 0.766791,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 0.794851,
+      "loss": 0.422305,
+      "brier": 0.133228,
+      "confidence": 0.751798,
+      "ties": 0.0
+     },
+     "lower_live": {
+      "accuracy": 0.794851,
+      "loss": 0.419423,
+      "brier": 0.132076,
+      "confidence": 0.750747,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.837263,
+      "loss": 0.386544,
+      "brier": 0.119347,
+      "confidence": 0.770815,
+      "ties": 0.0
+     },
+     "transfer_live": {
+      "accuracy": 0.848374,
+      "loss": 0.384404,
+      "brier": 0.118593,
+      "confidence": 0.770217,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.591192,
+      "loss": 0.647655,
+      "brier": 0.229526,
+      "confidence": 0.641738,
+      "ties": 0.019241
+     },
+     "lower_clock_live": {
+      "accuracy": 0.591192,
+      "loss": 0.647692,
+      "brier": 0.229544,
+      "confidence": 0.641403,
+      "ties": 0.019241
+     }
+    },
+    "better_than_bass": 1
+   },
+   "bach_en_fr_suites": {
+    "exposed": 19019,
+    "groups": 12,
+    "marked": 33,
+    "compared_groups": 8,
+    "compared_marks": 33,
+    "pairs": 928,
+    "scores": {
+     "joint": {
+      "accuracy": 0.569822,
+      "loss": 0.66975,
+      "brier": 0.239904,
+      "confidence": 0.63979,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.586901,
+      "loss": 0.662014,
+      "brier": 0.236134,
+      "confidence": 0.638055,
+      "ties": 0.006289
+     },
+     "upper": {
+      "accuracy": 0.491435,
+      "loss": 0.699686,
+      "brier": 0.253124,
+      "confidence": 0.537049,
+      "ties": 0.079413
+     },
+     "shuffle": {
+      "accuracy": 0.387193,
+      "loss": 0.732586,
+      "brier": 0.269266,
+      "confidence": 0.553545,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.520487,
+      "loss": 0.680049,
+      "brier": 0.244834,
+      "confidence": 0.629594,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.587515,
+      "loss": 0.68355,
+      "brier": 0.243803,
+      "confidence": 0.622976,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.57112,
+      "loss": 0.670961,
+      "brier": 0.239915,
+      "confidence": 0.629233,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.543008,
+      "loss": 0.65765,
+      "brier": 0.236034,
+      "confidence": 0.640654,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.608127,
+      "loss": 0.805403,
+      "brier": 0.270171,
+      "confidence": 0.64787,
+      "ties": 0.095717
+     },
+     "s01": {
+      "accuracy": 0.548598,
+      "loss": 0.85213,
+      "brier": 0.292075,
+      "confidence": 0.731658,
+      "ties": 0.005594
+     },
+     "s01_live": {
+      "accuracy": 0.541036,
+      "loss": 0.808165,
+      "brier": 0.283887,
+      "confidence": 0.722876,
+      "ties": 0.005594
+     },
+     "lower": {
+      "accuracy": 0.601942,
+      "loss": 0.692249,
+      "brier": 0.243018,
+      "confidence": 0.704494,
+      "ties": 0.005594
+     },
+     "lower_live": {
+      "accuracy": 0.601942,
+      "loss": 0.676985,
+      "brier": 0.239216,
+      "confidence": 0.70085,
+      "ties": 0.005594
+     },
+     "transfer": {
+      "accuracy": 0.615968,
+      "loss": 0.798815,
+      "brier": 0.271555,
+      "confidence": 0.712069,
+      "ties": 0.005594
+     },
+     "transfer_live": {
+      "accuracy": 0.59826,
+      "loss": 0.768187,
+      "brier": 0.266932,
+      "confidence": 0.707667,
+      "ties": 0.005594
+     },
+     "lower_clock": {
+      "accuracy": 0.653117,
+      "loss": 0.611414,
+      "brier": 0.212114,
+      "confidence": 0.623903,
+      "ties": 0.100506
+     },
+     "lower_clock_live": {
+      "accuracy": 0.653117,
+      "loss": 0.611674,
+      "brier": 0.212237,
+      "confidence": 0.623429,
+      "ties": 0.100506
+     }
+    },
+    "better_than_bass": 3
+   },
+   "buxtehude": {
+    "exposed": 1508,
+    "groups": 2,
+    "marked": 5,
+    "compared_groups": 1,
+    "compared_marks": 5,
+    "pairs": 67,
+    "scores": {
+     "joint": {
+      "accuracy": 0.667655,
+      "loss": 0.568128,
+      "brier": 0.192709,
+      "confidence": 0.653554,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.736886,
+      "loss": 0.547223,
+      "brier": 0.18348,
+      "confidence": 0.662226,
+      "ties": 0.0
+     },
+     "upper": {
+      "accuracy": 0.565391,
+      "loss": 0.700623,
+      "brier": 0.253608,
+      "confidence": 0.537379,
+      "ties": 0.049756
+     },
+     "shuffle": {
+      "accuracy": 0.466604,
+      "loss": 0.762818,
+      "brier": 0.283845,
+      "confidence": 0.571442,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.793546,
+      "loss": 0.546086,
+      "brier": 0.181816,
+      "confidence": 0.638692,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.545891,
+      "loss": 0.674714,
+      "brier": 0.241516,
+      "confidence": 0.673027,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.65227,
+      "loss": 0.581193,
+      "brier": 0.19783,
+      "confidence": 0.645974,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.681351,
+      "loss": 0.588053,
+      "brier": 0.202366,
+      "confidence": 0.660191,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.328043,
+      "loss": 1.034609,
+      "brier": 0.351307,
+      "confidence": 0.637882,
+      "ties": 0.093659
+     },
+     "s01": {
+      "accuracy": 0.729193,
+      "loss": 0.571924,
+      "brier": 0.193218,
+      "confidence": 0.680526,
+      "ties": 0.0
+     },
+     "s01_live": {
+      "accuracy": 0.729193,
+      "loss": 0.57281,
+      "brier": 0.193533,
+      "confidence": 0.678812,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 0.679375,
+      "loss": 0.624159,
+      "brier": 0.21701,
+      "confidence": 0.65849,
+      "ties": 0.0
+     },
+     "lower_live": {
+      "accuracy": 0.679375,
+      "loss": 0.624913,
+      "brier": 0.217332,
+      "confidence": 0.658248,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.690694,
+      "loss": 0.595985,
+      "brier": 0.207632,
+      "confidence": 0.69977,
+      "ties": 0.0
+     },
+     "transfer_live": {
+      "accuracy": 0.690694,
+      "loss": 0.596205,
+      "brier": 0.207688,
+      "confidence": 0.69969,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.617448,
+      "loss": 0.648699,
+      "brier": 0.22764,
+      "confidence": 0.66041,
+      "ties": 0.04
+     },
+     "lower_clock_live": {
+      "accuracy": 0.617448,
+      "loss": 0.648587,
+      "brier": 0.227588,
+      "confidence": 0.660138,
+      "ties": 0.04
+     }
+    },
+    "better_than_bass": 0
+   },
+   "couperin_clavecin": {
+    "exposed": 479,
+    "groups": 1,
+    "marked": 1,
+    "compared_groups": 1,
+    "compared_marks": 1,
+    "pairs": 9,
+    "scores": {
+     "joint": {
+      "accuracy": 0.0,
+      "loss": 0.869708,
+      "brier": 0.336542,
+      "confidence": 0.57815,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.222222,
+      "loss": 0.825573,
+      "brier": 0.315191,
+      "confidence": 0.56591,
+      "ties": 0.0
+     },
+     "upper": {
+      "accuracy": 0.666667,
+      "loss": 0.690343,
+      "brier": 0.248603,
+      "confidence": 0.531042,
+      "ties": 0.0
+     },
+     "shuffle": {
+      "accuracy": 0.555556,
+      "loss": 0.683112,
+      "brier": 0.244991,
+      "confidence": 0.516751,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.111111,
+      "loss": 0.837178,
+      "brier": 0.320672,
+      "confidence": 0.567774,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.111111,
+      "loss": 0.849927,
+      "brier": 0.327107,
+      "confidence": 0.571236,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.111111,
+      "loss": 0.838495,
+      "brier": 0.321702,
+      "confidence": 0.56947,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.111111,
+      "loss": 0.823788,
+      "brier": 0.314244,
+      "confidence": 0.569026,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.111111,
+      "loss": 0.71218,
+      "brier": 0.260691,
+      "confidence": 0.553634,
+      "ties": 0.0
+     },
+     "s01": {
+      "accuracy": 0.444444,
+      "loss": 0.670376,
+      "brier": 0.239512,
+      "confidence": 0.613144,
+      "ties": 0.0
+     },
+     "s01_live": {
+      "accuracy": 0.444444,
+      "loss": 0.663935,
+      "brier": 0.236509,
+      "confidence": 0.612112,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 1.0,
+      "loss": 0.373643,
+      "brier": 0.105985,
+      "confidence": 0.699531,
+      "ties": 0.0
+     },
+     "lower_live": {
+      "accuracy": 1.0,
+      "loss": 0.373362,
+      "brier": 0.105819,
+      "confidence": 0.699641,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.888889,
+      "loss": 0.429551,
+      "brier": 0.130569,
+      "confidence": 0.686972,
+      "ties": 0.0
+     },
+     "transfer_live": {
+      "accuracy": 0.888889,
+      "loss": 0.428802,
+      "brier": 0.130195,
+      "confidence": 0.686592,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.222222,
+      "loss": 0.727831,
+      "brier": 0.267405,
+      "confidence": 0.562581,
+      "ties": 0.0
+     },
+     "lower_clock_live": {
+      "accuracy": 0.222222,
+      "loss": 0.726038,
+      "brier": 0.266521,
+      "confidence": 0.561851,
+      "ties": 0.0
+     }
+    },
+    "better_than_bass": 0
+   },
+   "cpe_bach_keyboard": {
+    "exposed": 11188,
+    "groups": 32,
+    "marked": 29,
+    "compared_groups": 5,
+    "compared_marks": 29,
+    "pairs": 6045,
+    "scores": {
+     "joint": {
+      "accuracy": 0.384915,
+      "loss": 0.900895,
+      "brier": 0.341206,
+      "confidence": 0.664559,
+      "ties": 0.004752
+     },
+     "bass": {
+      "accuracy": 0.418202,
+      "loss": 0.827673,
+      "brier": 0.311097,
+      "confidence": 0.648775,
+      "ties": 0.004852
+     },
+     "upper": {
+      "accuracy": 0.473528,
+      "loss": 0.762403,
+      "brier": 0.282225,
+      "confidence": 0.585858,
+      "ties": 0.054532
+     },
+     "shuffle": {
+      "accuracy": 0.483504,
+      "loss": 0.705791,
+      "brier": 0.256263,
+      "confidence": 0.549501,
+      "ties": 0.004752
+     },
+     "drop_R024": {
+      "accuracy": 0.346842,
+      "loss": 0.909774,
+      "brier": 0.346805,
+      "confidence": 0.651922,
+      "ties": 0.004752
+     },
+     "drop_S01": {
+      "accuracy": 0.390341,
+      "loss": 0.824848,
+      "brier": 0.309806,
+      "confidence": 0.625009,
+      "ties": 0.004752
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.385807,
+      "loss": 0.884629,
+      "brier": 0.334451,
+      "confidence": 0.65643,
+      "ties": 0.004752
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.415658,
+      "loss": 0.829876,
+      "brier": 0.310977,
+      "confidence": 0.664994,
+      "ties": 0.004752
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.529844,
+      "loss": 1.494028,
+      "brier": 0.322741,
+      "confidence": 0.802168,
+      "ties": 0.060197
+     },
+     "s01": {
+      "accuracy": 0.407605,
+      "loss": 1.120554,
+      "brier": 0.393393,
+      "confidence": 0.739198,
+      "ties": 0.004852
+     },
+     "s01_live": {
+      "accuracy": 0.40819,
+      "loss": 1.113571,
+      "brier": 0.391726,
+      "confidence": 0.738171,
+      "ties": 0.004852
+     },
+     "lower": {
+      "accuracy": 0.501701,
+      "loss": 0.855423,
+      "brier": 0.308366,
+      "confidence": 0.715549,
+      "ties": 0.004852
+     },
+     "lower_live": {
+      "accuracy": 0.501859,
+      "loss": 0.853959,
+      "brier": 0.307902,
+      "confidence": 0.715193,
+      "ties": 0.004852
+     },
+     "transfer": {
+      "accuracy": 0.5142,
+      "loss": 0.954838,
+      "brier": 0.330104,
+      "confidence": 0.747812,
+      "ties": 0.004852
+     },
+     "transfer_live": {
+      "accuracy": 0.5142,
+      "loss": 0.953135,
+      "brier": 0.329681,
+      "confidence": 0.74749,
+      "ties": 0.004852
+     },
+     "lower_clock": {
+      "accuracy": 0.649101,
+      "loss": 0.593871,
+      "brier": 0.206921,
+      "confidence": 0.660888,
+      "ties": 0.037345
+     },
+     "lower_clock_live": {
+      "accuracy": 0.651841,
+      "loss": 0.593642,
+      "brier": 0.206802,
+      "confidence": 0.660678,
+      "ties": 0.037345
+     }
+    },
+    "better_than_bass": 2
+   },
+   "handel_keyboard": {
+    "exposed": 473,
+    "groups": 1,
+    "marked": 0,
+    "compared_groups": 0,
+    "compared_marks": 0,
+    "pairs": 0
+   },
+   "rameau": {
+    "exposed": 1631,
+    "groups": 2,
+    "marked": 0,
+    "compared_groups": 0,
+    "compared_marks": 0,
+    "pairs": 0
+   },
+   "scarlatti_dev": {
+    "exposed": 4894,
+    "groups": 21,
+    "marked": 0,
+    "compared_groups": 0,
+    "compared_marks": 0,
+    "pairs": 0
+   },
+   "scarlatti_late": {
+    "exposed": 3502,
+    "groups": 23,
+    "marked": 0,
+    "compared_groups": 0,
+    "compared_marks": 0,
+    "pairs": 0
+   }
+  },
+  "held_with_contrasts": 5,
+  "held_mean": {
+   "joint": {
+    "accuracy": 0.441009,
+    "loss": 0.74413,
+    "brier": 0.273641,
+    "confidence": 0.640456,
+    "ties": 0.00095
+   },
+   "bass": {
+    "accuracy": 0.500078,
+    "loss": 0.721091,
+    "brier": 0.26334,
+    "confidence": 0.634156,
+    "ties": 0.002228
+   },
+   "upper": {
+    "accuracy": 0.590895,
+    "loss": 0.689751,
+    "brier": 0.247956,
+    "confidence": 0.553806,
+    "ties": 0.03674
+   },
+   "shuffle": {
+    "accuracy": 0.526566,
+    "loss": 0.704401,
+    "brier": 0.255373,
+    "confidence": 0.55063,
+    "ties": 0.00095
+   },
+   "drop_R024": {
+    "accuracy": 0.459817,
+    "loss": 0.739214,
+    "brier": 0.271375,
+    "confidence": 0.627911,
+    "ties": 0.00095
+   },
+   "drop_S01": {
+    "accuracy": 0.427134,
+    "loss": 0.763521,
+    "brier": 0.281849,
+    "confidence": 0.629838,
+    "ties": 0.00095
+   },
+   "drop_scarlatti_train": {
+    "accuracy": 0.462409,
+    "loss": 0.727362,
+    "brier": 0.265946,
+    "confidence": 0.631216,
+    "ties": 0.00095
+   },
+   "drop_wf_bach_sonatas": {
+    "accuracy": 0.464535,
+    "loss": 0.720297,
+    "brier": 0.263596,
+    "confidence": 0.635572,
+    "ties": 0.00095
+   },
+   "chance": {
+    "accuracy": 0.5,
+    "loss": 0.693147,
+    "brier": 0.25,
+    "confidence": 0.5,
+    "ties": 1.0
+   },
+   "quiet": {
+    "accuracy": 0.444287,
+    "loss": 0.902582,
+    "brier": 0.277051,
+    "confidence": 0.702805,
+    "ties": 0.049915
+   },
+   "s01": {
+    "accuracy": 0.577865,
+    "loss": 0.732548,
+    "brier": 0.253449,
+    "confidence": 0.706682,
+    "ties": 0.002089
+   },
+   "s01_live": {
+    "accuracy": 0.57647,
+    "loss": 0.719331,
+    "brier": 0.250233,
+    "confidence": 0.703752,
+    "ties": 0.002089
+   },
+   "lower": {
+    "accuracy": 0.715574,
+    "loss": 0.593556,
+    "brier": 0.201521,
+    "confidence": 0.705972,
+    "ties": 0.002089
+   },
+   "lower_live": {
+    "accuracy": 0.715605,
+    "loss": 0.589728,
+    "brier": 0.200469,
+    "confidence": 0.704936,
+    "ties": 0.002089
+   },
+   "transfer": {
+    "accuracy": 0.709403,
+    "loss": 0.633147,
+    "brier": 0.211842,
+    "confidence": 0.723488,
+    "ties": 0.002089
+   },
+   "transfer_live": {
+    "accuracy": 0.708083,
+    "loss": 0.626147,
+    "brier": 0.210618,
+    "confidence": 0.722331,
+    "ties": 0.002089
+   },
+   "lower_clock": {
+    "accuracy": 0.546616,
+    "loss": 0.645894,
+    "brier": 0.228721,
+    "confidence": 0.629904,
+    "ties": 0.039418
+   },
+   "lower_clock_live": {
+    "accuracy": 0.547164,
+    "loss": 0.645527,
+    "brier": 0.228538,
+    "confidence": 0.6295,
+    "ties": 0.039418
+   }
+  }
+ },
+ "mordent_strict": {
+  "sources": {
+   "added": {
+    "exposed": 862,
+    "groups": 20,
+    "marked": 3,
+    "compared_groups": 1,
+    "compared_marks": 3,
+    "pairs": 61,
+    "scores": {
+     "joint": {
+      "accuracy": 0.546081,
+      "loss": 0.741688,
+      "brier": 0.270308,
+      "confidence": 0.683493,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.464255,
+      "loss": 0.786081,
+      "brier": 0.289591,
+      "confidence": 0.671959,
+      "ties": 0.0
+     },
+     "upper": {
+      "accuracy": 0.813092,
+      "loss": 0.57279,
+      "brier": 0.19067,
+      "confidence": 0.583614,
+      "ties": 0.0
+     },
+     "shuffle": {
+      "accuracy": 0.803618,
+      "loss": 0.583846,
+      "brier": 0.196289,
+      "confidence": 0.569301,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.538329,
+      "loss": 0.728341,
+      "brier": 0.265377,
+      "confidence": 0.666609,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.49354,
+      "loss": 0.817858,
+      "brier": 0.299986,
+      "confidence": 0.670313,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.575366,
+      "loss": 0.710887,
+      "brier": 0.258183,
+      "confidence": 0.666532,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.546081,
+      "loss": 0.733736,
+      "brier": 0.268521,
+      "confidence": 0.659137,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.820844,
+      "loss": 0.302644,
+      "brier": 0.115075,
+      "confidence": 0.925904,
+      "ties": 0.0
+     },
+     "s01": {
+      "accuracy": 0.598622,
+      "loss": 0.617741,
+      "brier": 0.221956,
+      "confidence": 0.734807,
+      "ties": 0.0
+     },
+     "s01_live": {
+      "accuracy": 0.598622,
+      "loss": 0.60864,
+      "brier": 0.218259,
+      "confidence": 0.732829,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 0.680448,
+      "loss": 0.510063,
+      "brier": 0.172994,
+      "confidence": 0.721559,
+      "ties": 0.0
+     },
+     "lower_live": {
+      "accuracy": 0.680448,
+      "loss": 0.508305,
+      "brier": 0.172221,
+      "confidence": 0.72092,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.672696,
+      "loss": 0.530878,
+      "brier": 0.182898,
+      "confidence": 0.742052,
+      "ties": 0.0
+     },
+     "transfer_live": {
+      "accuracy": 0.672696,
+      "loss": 0.528989,
+      "brier": 0.182107,
+      "confidence": 0.741426,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.510336,
+      "loss": 0.686733,
+      "brier": 0.246513,
+      "confidence": 0.6409,
+      "ties": 0.052541
+     },
+     "lower_clock_live": {
+      "accuracy": 0.510336,
+      "loss": 0.686668,
+      "brier": 0.246492,
+      "confidence": 0.640592,
+      "ties": 0.052541
+     }
+    },
+    "better_than_bass": 1
+   },
+   "bach_en_fr_suites": {
+    "exposed": 5293,
+    "groups": 12,
+    "marked": 17,
+    "compared_groups": 5,
+    "compared_marks": 17,
+    "pairs": 235,
+    "scores": {
+     "joint": {
+      "accuracy": 0.56402,
+      "loss": 0.688522,
+      "brier": 0.248235,
+      "confidence": 0.632367,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.598494,
+      "loss": 0.671084,
+      "brier": 0.239821,
+      "confidence": 0.623052,
+      "ties": 0.002632
+     },
+     "upper": {
+      "accuracy": 0.477924,
+      "loss": 0.708336,
+      "brier": 0.257229,
+      "confidence": 0.544023,
+      "ties": 0.034152
+     },
+     "shuffle": {
+      "accuracy": 0.441952,
+      "loss": 0.713969,
+      "brier": 0.260261,
+      "confidence": 0.547452,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.47174,
+      "loss": 0.728719,
+      "brier": 0.266988,
+      "confidence": 0.619671,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.676959,
+      "loss": 0.639166,
+      "brier": 0.224435,
+      "confidence": 0.613129,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.558772,
+      "loss": 0.690008,
+      "brier": 0.248783,
+      "confidence": 0.624414,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.564547,
+      "loss": 0.676705,
+      "brier": 0.24364,
+      "confidence": 0.639108,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.742895,
+      "loss": 0.61558,
+      "brier": 0.204526,
+      "confidence": 0.691416,
+      "ties": 0.034152
+     },
+     "s01": {
+      "accuracy": 0.5025,
+      "loss": 0.918447,
+      "brier": 0.322927,
+      "confidence": 0.70565,
+      "ties": 0.0
+     },
+     "s01_live": {
+      "accuracy": 0.5025,
+      "loss": 0.913208,
+      "brier": 0.322919,
+      "confidence": 0.701419,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 0.6075,
+      "loss": 0.718044,
+      "brier": 0.252785,
+      "confidence": 0.675165,
+      "ties": 0.0
+     },
+     "lower_live": {
+      "accuracy": 0.6075,
+      "loss": 0.717186,
+      "brier": 0.253007,
+      "confidence": 0.674422,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.563611,
+      "loss": 0.797734,
+      "brier": 0.279435,
+      "confidence": 0.687375,
+      "ties": 0.0
+     },
+     "transfer_live": {
+      "accuracy": 0.530278,
+      "loss": 0.794851,
+      "brier": 0.279787,
+      "confidence": 0.68514,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.666952,
+      "loss": 0.605998,
+      "brier": 0.208632,
+      "confidence": 0.641517,
+      "ties": 0.068436
+     },
+     "lower_clock_live": {
+      "accuracy": 0.666952,
+      "loss": 0.60641,
+      "brier": 0.208821,
+      "confidence": 0.641064,
+      "ties": 0.068436
+     }
+    },
+    "better_than_bass": 3
+   },
+   "buxtehude": {
+    "exposed": 382,
+    "groups": 2,
+    "marked": 3,
+    "compared_groups": 1,
+    "compared_marks": 3,
+    "pairs": 11,
+    "scores": {
+     "joint": {
+      "accuracy": 0.266667,
+      "loss": 0.697777,
+      "brier": 0.255378,
+      "confidence": 0.619132,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.6,
+      "loss": 0.678941,
+      "brier": 0.245357,
+      "confidence": 0.631427,
+      "ties": 0.0
+     },
+     "upper": {
+      "accuracy": 0.5,
+      "loss": 0.698326,
+      "brier": 0.252601,
+      "confidence": 0.53354,
+      "ties": 0.066667
+     },
+     "shuffle": {
+      "accuracy": 0.4,
+      "loss": 0.782034,
+      "brier": 0.293107,
+      "confidence": 0.581826,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.666667,
+      "loss": 0.623511,
+      "brier": 0.219922,
+      "confidence": 0.599993,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.266667,
+      "loss": 0.905151,
+      "brier": 0.348816,
+      "confidence": 0.646884,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.266667,
+      "loss": 0.72953,
+      "brier": 0.268697,
+      "confidence": 0.612175,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.6,
+      "loss": 0.621233,
+      "brier": 0.219837,
+      "confidence": 0.630996,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.233333,
+      "loss": 1.670233,
+      "brier": 0.515884,
+      "confidence": 0.717559,
+      "ties": 0.066667
+     },
+     "s01": {
+      "accuracy": 0.8,
+      "loss": 0.570385,
+      "brier": 0.195442,
+      "confidence": 0.698746,
+      "ties": 0.0
+     },
+     "s01_live": {
+      "accuracy": 0.8,
+      "loss": 0.570851,
+      "brier": 0.195467,
+      "confidence": 0.698024,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 0.8,
+      "loss": 0.578844,
+      "brier": 0.195509,
+      "confidence": 0.674413,
+      "ties": 0.0
+     },
+     "lower_live": {
+      "accuracy": 0.8,
+      "loss": 0.579816,
+      "brier": 0.195912,
+      "confidence": 0.674203,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.8,
+      "loss": 0.530425,
+      "brier": 0.179087,
+      "confidence": 0.71805,
+      "ties": 0.0
+     },
+     "transfer_live": {
+      "accuracy": 0.8,
+      "loss": 0.530519,
+      "brier": 0.179036,
+      "confidence": 0.718242,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.633333,
+      "loss": 0.690716,
+      "brier": 0.245143,
+      "confidence": 0.631201,
+      "ties": 0.066667
+     },
+     "lower_clock_live": {
+      "accuracy": 0.633333,
+      "loss": 0.690197,
+      "brier": 0.244937,
+      "confidence": 0.630979,
+      "ties": 0.066667
+     }
+    },
+    "better_than_bass": 0
+   },
+   "couperin_clavecin": {
+    "exposed": 101,
+    "groups": 1,
+    "marked": 1,
+    "compared_groups": 1,
+    "compared_marks": 1,
+    "pairs": 7,
+    "scores": {
+     "joint": {
+      "accuracy": 0.0,
+      "loss": 0.897869,
+      "brier": 0.350182,
+      "confidence": 0.589988,
+      "ties": 0.0
+     },
+     "bass": {
+      "accuracy": 0.285714,
+      "loss": 0.8364,
+      "brier": 0.32035,
+      "confidence": 0.571861,
+      "ties": 0.0
+     },
+     "upper": {
+      "accuracy": 0.571429,
+      "loss": 0.709767,
+      "brier": 0.258268,
+      "confidence": 0.529232,
+      "ties": 0.0
+     },
+     "shuffle": {
+      "accuracy": 0.571429,
+      "loss": 0.682079,
+      "brier": 0.244473,
+      "confidence": 0.513619,
+      "ties": 0.0
+     },
+     "drop_R024": {
+      "accuracy": 0.0,
+      "loss": 0.876648,
+      "brier": 0.340025,
+      "confidence": 0.581363,
+      "ties": 0.0
+     },
+     "drop_S01": {
+      "accuracy": 0.142857,
+      "loss": 0.857882,
+      "brier": 0.330815,
+      "confidence": 0.574327,
+      "ties": 0.0
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.0,
+      "loss": 0.867703,
+      "brier": 0.336066,
+      "confidence": 0.578676,
+      "ties": 0.0
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.142857,
+      "loss": 0.819153,
+      "brier": 0.311758,
+      "confidence": 0.569247,
+      "ties": 0.0
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.142857,
+      "loss": 0.707007,
+      "brier": 0.258443,
+      "confidence": 0.563752,
+      "ties": 0.0
+     },
+     "s01": {
+      "accuracy": 0.285714,
+      "loss": 0.733255,
+      "brier": 0.270387,
+      "confidence": 0.606203,
+      "ties": 0.0
+     },
+     "s01_live": {
+      "accuracy": 0.285714,
+      "loss": 0.726535,
+      "brier": 0.267245,
+      "confidence": 0.603878,
+      "ties": 0.0
+     },
+     "lower": {
+      "accuracy": 1.0,
+      "loss": 0.407898,
+      "brier": 0.121891,
+      "confidence": 0.677694,
+      "ties": 0.0
+     },
+     "lower_live": {
+      "accuracy": 1.0,
+      "loss": 0.40764,
+      "brier": 0.121716,
+      "confidence": 0.677757,
+      "ties": 0.0
+     },
+     "transfer": {
+      "accuracy": 0.857143,
+      "loss": 0.469455,
+      "brier": 0.149708,
+      "confidence": 0.669361,
+      "ties": 0.0
+     },
+     "transfer_live": {
+      "accuracy": 0.857143,
+      "loss": 0.468588,
+      "brier": 0.149259,
+      "confidence": 0.668799,
+      "ties": 0.0
+     },
+     "lower_clock": {
+      "accuracy": 0.285714,
+      "loss": 0.70876,
+      "brier": 0.257934,
+      "confidence": 0.566686,
+      "ties": 0.0
+     },
+     "lower_clock_live": {
+      "accuracy": 0.285714,
+      "loss": 0.707161,
+      "brier": 0.257147,
+      "confidence": 0.566067,
+      "ties": 0.0
+     }
+    },
+    "better_than_bass": 0
+   },
+   "cpe_bach_keyboard": {
+    "exposed": 2774,
+    "groups": 32,
+    "marked": 22,
+    "compared_groups": 2,
+    "compared_marks": 22,
+    "pairs": 1657,
+    "scores": {
+     "joint": {
+      "accuracy": 0.602222,
+      "loss": 0.709008,
+      "brier": 0.255324,
+      "confidence": 0.643097,
+      "ties": 0.000965
+     },
+     "bass": {
+      "accuracy": 0.622077,
+      "loss": 0.696541,
+      "brier": 0.249571,
+      "confidence": 0.630938,
+      "ties": 0.001931
+     },
+     "upper": {
+      "accuracy": 0.603076,
+      "loss": 0.664641,
+      "brier": 0.236324,
+      "confidence": 0.578054,
+      "ties": 0.017781
+     },
+     "shuffle": {
+      "accuracy": 0.461582,
+      "loss": 0.702714,
+      "brier": 0.25473,
+      "confidence": 0.545859,
+      "ties": 0.000965
+     },
+     "drop_R024": {
+      "accuracy": 0.556278,
+      "loss": 0.751327,
+      "brier": 0.274261,
+      "confidence": 0.637074,
+      "ties": 0.000965
+     },
+     "drop_S01": {
+      "accuracy": 0.608399,
+      "loss": 0.670845,
+      "brier": 0.239235,
+      "confidence": 0.618604,
+      "ties": 0.000965
+     },
+     "drop_scarlatti_train": {
+      "accuracy": 0.640874,
+      "loss": 0.671046,
+      "brier": 0.23861,
+      "confidence": 0.630166,
+      "ties": 0.000965
+     },
+     "drop_wf_bach_sonatas": {
+      "accuracy": 0.592327,
+      "loss": 0.714194,
+      "brier": 0.256961,
+      "confidence": 0.650412,
+      "ties": 0.000965
+     },
+     "chance": {
+      "accuracy": 0.5,
+      "loss": 0.693147,
+      "brier": 0.25,
+      "confidence": 0.5,
+      "ties": 1.0
+     },
+     "quiet": {
+      "accuracy": 0.490675,
+      "loss": 1.44481,
+      "brier": 0.341708,
+      "confidence": 0.814167,
+      "ties": 0.021349
+     },
+     "s01": {
+      "accuracy": 0.434848,
+      "loss": 1.107173,
+      "brier": 0.378328,
+      "confidence": 0.737422,
+      "ties": 0.001931
+     },
+     "s01_live": {
+      "accuracy": 0.435813,
+      "loss": 1.103668,
+      "brier": 0.377566,
+      "confidence": 0.736807,
+      "ties": 0.001931
+     },
+     "lower": {
+      "accuracy": 0.638493,
+      "loss": 0.649213,
+      "brier": 0.227391,
+      "confidence": 0.700975,
+      "ties": 0.001931
+     },
+     "lower_live": {
+      "accuracy": 0.640378,
+      "loss": 0.648531,
+      "brier": 0.22714,
+      "confidence": 0.70075,
+      "ties": 0.001931
+     },
+     "transfer": {
+      "accuracy": 0.618177,
+      "loss": 0.711581,
+      "brier": 0.248592,
+      "confidence": 0.726597,
+      "ties": 0.001931
+     },
+     "transfer_live": {
+      "accuracy": 0.618177,
+      "loss": 0.710884,
+      "brier": 0.248372,
+      "confidence": 0.72637,
+      "ties": 0.001931
+     },
+     "lower_clock": {
+      "accuracy": 0.587659,
+      "loss": 0.594526,
+      "brier": 0.205934,
+      "confidence": 0.648458,
+      "ties": 0.012695
+     },
+     "lower_clock_live": {
+      "accuracy": 0.587659,
+      "loss": 0.594271,
+      "brier": 0.205809,
+      "confidence": 0.648217,
+      "ties": 0.012695
+     }
+    },
+    "better_than_bass": 0
+   },
+   "handel_keyboard": {
+    "exposed": 43,
+    "groups": 1,
+    "marked": 0,
+    "compared_groups": 0,
+    "compared_marks": 0,
+    "pairs": 0
+   },
+   "rameau": {
+    "exposed": 786,
+    "groups": 2,
+    "marked": 0,
+    "compared_groups": 0,
+    "compared_marks": 0,
+    "pairs": 0
+   },
+   "scarlatti_dev": {
+    "exposed": 1291,
+    "groups": 21,
+    "marked": 0,
+    "compared_groups": 0,
+    "compared_marks": 0,
+    "pairs": 0
+   },
+   "scarlatti_late": {
+    "exposed": 1133,
+    "groups": 23,
+    "marked": 0,
+    "compared_groups": 0,
+    "compared_marks": 0,
+    "pairs": 0
+   }
+  },
+  "held_with_contrasts": 5,
+  "held_mean": {
+   "joint": {
+    "accuracy": 0.395798,
+    "loss": 0.746973,
+    "brier": 0.275885,
+    "confidence": 0.633616,
+    "ties": 0.000193
+   },
+   "bass": {
+    "accuracy": 0.514108,
+    "loss": 0.733809,
+    "brier": 0.268938,
+    "confidence": 0.625847,
+    "ties": 0.000912
+   },
+   "upper": {
+    "accuracy": 0.593104,
+    "loss": 0.670772,
+    "brier": 0.239018,
+    "confidence": 0.553692,
+    "ties": 0.02372
+   },
+   "shuffle": {
+    "accuracy": 0.535716,
+    "loss": 0.692928,
+    "brier": 0.249772,
+    "confidence": 0.551611,
+    "ties": 0.000193
+   },
+   "drop_R024": {
+    "accuracy": 0.446603,
+    "loss": 0.741709,
+    "brier": 0.273314,
+    "confidence": 0.620942,
+    "ties": 0.000193
+   },
+   "drop_S01": {
+    "accuracy": 0.437684,
+    "loss": 0.778181,
+    "brier": 0.288657,
+    "confidence": 0.624652,
+    "ties": 0.000193
+   },
+   "drop_scarlatti_train": {
+    "accuracy": 0.408336,
+    "loss": 0.733835,
+    "brier": 0.270068,
+    "confidence": 0.622393,
+    "ties": 0.000193
+   },
+   "drop_wf_bach_sonatas": {
+    "accuracy": 0.489162,
+    "loss": 0.713004,
+    "brier": 0.260143,
+    "confidence": 0.62978,
+    "ties": 0.000193
+   },
+   "chance": {
+    "accuracy": 0.5,
+    "loss": 0.693147,
+    "brier": 0.25,
+    "confidence": 0.5,
+    "ties": 1.0
+   },
+   "quiet": {
+    "accuracy": 0.486121,
+    "loss": 0.948055,
+    "brier": 0.287127,
+    "confidence": 0.74256,
+    "ties": 0.024434
+   },
+   "s01": {
+    "accuracy": 0.524337,
+    "loss": 0.7894,
+    "brier": 0.277808,
+    "confidence": 0.696565,
+    "ties": 0.000386
+   },
+   "s01_live": {
+    "accuracy": 0.52453,
+    "loss": 0.78458,
+    "brier": 0.276291,
+    "confidence": 0.694591,
+    "ties": 0.000386
+   },
+   "lower": {
+    "accuracy": 0.745288,
+    "loss": 0.572812,
+    "brier": 0.194114,
+    "confidence": 0.689961,
+    "ties": 0.000386
+   },
+   "lower_live": {
+    "accuracy": 0.745665,
+    "loss": 0.572296,
+    "brier": 0.193999,
+    "confidence": 0.689611,
+    "ties": 0.000386
+   },
+   "transfer": {
+    "accuracy": 0.702325,
+    "loss": 0.608015,
+    "brier": 0.207944,
+    "confidence": 0.708687,
+    "ties": 0.000386
+   },
+   "transfer_live": {
+    "accuracy": 0.695659,
+    "loss": 0.606766,
+    "brier": 0.207712,
+    "confidence": 0.707996,
+    "ties": 0.000386
+   },
+   "lower_clock": {
+    "accuracy": 0.536799,
+    "loss": 0.657346,
+    "brier": 0.232831,
+    "confidence": 0.625752,
+    "ties": 0.040068
+   },
+   "lower_clock_live": {
+    "accuracy": 0.536799,
+    "loss": 0.656941,
+    "brier": 0.232641,
+    "confidence": 0.625384,
+    "ties": 0.040068
+   }
+  }
+ },
+ "gate": {
+  "eligible_sources_beating_bass": [],
+  "matched_or_better": [
+   "bass",
+   "upper",
+   "shuffle",
+   "chance",
+   "quiet",
+   "s01",
+   "s01_live",
+   "lower",
+   "lower_live",
+   "transfer",
+   "transfer_live",
+   "lower_clock",
+   "lower_clock_live"
+  ],
+  "passed": false
+ },
+ "training": {
+  "exposed": 55183,
+  "groups": 119,
+  "comparisons": {
+   "S01": 51,
+   "R024": 13,
+   "scarlatti_train": 15,
+   "wf_bach_sonatas": 27
+  },
+  "groups_with_marks": 19,
+  "mordent_comparisons": {
+   "S01": 17,
+   "R024": 3
+  },
+  "strict_mordent_comparisons": {
+   "R024": 2,
+   "S01": 4
+  }
+ }
+}

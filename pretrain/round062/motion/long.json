@@ -1,0 +1,3710 @@
+{
+ "seal": "ae3ed565dea608f018dcd69e99add1f188f3263f384bbb588aeb40071280b807",
+ "parent": "0fdacacdd5dd59dce3ecfb170740304a12d92041d0d7689f362451d00bc5282a",
+ "panel": "long",
+ "summary": {
+  "jobs": 240,
+  "ending": 21,
+  "changed": 61,
+  "roll": 118,
+  "groups": 6738,
+  "added": 64,
+  "attacks": 6802,
+  "declined": 43,
+  "eligible": 5968,
+  "joined_after_join": 0,
+  "joined_after_one": 64,
+  "bridge": 29,
+  "turn_changed": 45,
+  "with_join": 34,
+  "multiple": 8,
+  "multiple_basses": 2
+ },
+ "deltas": {
+  "midi": 61,
+  "hands": 61,
+  "tempo": 6,
+  "bass": 0,
+  "left": 5,
+  "registration": 0,
+  "lost_motion": 0,
+  "lost_prior": 0,
+  "lost_support": 0
+ },
+ "issues": [],
+ "changed": [
+  "0-wave",
+  "1-wave",
+  "2-wave",
+  "2-neighbor",
+  "2-repeat",
+  "3-wave",
+  "3-neighbor",
+  "3-repeat",
+  "4-wave",
+  "5-wave",
+  "6-wave",
+  "6-circle",
+  "6-fan",
+  "6-arc",
+  "7-wave",
+  "7-circle",
+  "7-fan",
+  "7-arc",
+  "8-wave",
+  "8-arc",
+  "8-neighbor",
+  "8-repeat",
+  "9-wave",
+  "9-arc",
+  "9-neighbor",
+  "9-repeat",
+  "12-wave",
+  "12-fan",
+  "12-arc",
+  "13-wave",
+  "13-fan",
+  "13-arc",
+  "16-wave",
+  "16-circle",
+  "16-fan",
+  "16-arc",
+  "16-neighbor",
+  "16-repeat",
+  "17-wave",
+  "17-circle",
+  "17-fan",
+  "17-arc",
+  "17-neighbor",
+  "17-repeat",
+  "18-wave",
+  "18-neighbor",
+  "18-repeat",
+  "19-wave",
+  "19-neighbor",
+  "19-repeat",
+  "20-wave",
+  "20-repeat",
+  "21-wave",
+  "21-repeat",
+  "22-ordinary",
+  "22-wave",
+  "22-neighbor",
+  "22-repeat",
+  "23-wave",
+  "23-neighbor",
+  "23-repeat"
+ ],
+ "rolls": [
+  {
+   "job": "0-wave",
+   "index": 2,
+   "old": "3ec1731c421ea71ad2ca3c70c3c3797f8e4d69b63b415fb62d3a7071640452f0",
+   "new": "72f61b165fb4fe1bafdc553b59e555665ef116c2ca33f90941b5aa20ae6a5950",
+   "eligible": 56,
+   "mode": "wave",
+   "groups": 62,
+   "added": 0,
+   "seams": [
+    105.3006375
+   ],
+   "attacks": 62,
+   "contact_ms": [],
+   "gaps": [
+    79.958,
+    84.039,
+    106.63
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 23,
+   "anchors": "fd7f75e2fba706852fda3722a5109d62a6f6dcfed40b6dbe5b48443d886d967e"
+  },
+  {
+   "job": "0-circle",
+   "index": 3,
+   "old": "0fa28ccd033ce41efe886942ae7e38e29a42a60444f7268a8b8bc8b2e6fc7c12",
+   "new": "0fa28ccd033ce41efe886942ae7e38e29a42a60444f7268a8b8bc8b2e6fc7c12",
+   "eligible": 55,
+   "mode": "circle",
+   "groups": 61,
+   "added": 0,
+   "seams": [
+    92.94778333333333
+   ],
+   "attacks": 61,
+   "contact_ms": [],
+   "gaps": [
+    80.425,
+    85.791,
+    104.039
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 38,
+   "anchors": "a65a60de0f453f9d1328f2961acf7121bab0b96050bf3932fe694ebe3050744a"
+  },
+  {
+   "job": "0-fan",
+   "index": 4,
+   "old": "a08e3bb707c2797141b93ceb52c02790306302f649f16afd018fe0dac8f30214",
+   "new": "a08e3bb707c2797141b93ceb52c02790306302f649f16afd018fe0dac8f30214",
+   "eligible": 56,
+   "mode": "fan",
+   "groups": 62,
+   "added": 0,
+   "seams": [
+    86.204515625
+   ],
+   "attacks": 62,
+   "contact_ms": [],
+   "gaps": [
+    78.993,
+    84.039,
+    107.892
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 40,
+   "anchors": "c051ad0e87a5f41cfef66d8973580625336822e48e0f92a3802fa876ed1312df"
+  },
+  {
+   "job": "0-arc",
+   "index": 5,
+   "old": "66c0785341d98dba55a78e8813862c117833e97add97aa4f956799143d0e59b0",
+   "new": "66c0785341d98dba55a78e8813862c117833e97add97aa4f956799143d0e59b0",
+   "eligible": 56,
+   "mode": "arc",
+   "groups": 62,
+   "added": 0,
+   "seams": [
+    129.09336041666666
+   ],
+   "attacks": 62,
+   "contact_ms": [],
+   "gaps": [
+    78.991,
+    83.136,
+    129.093
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 20,
+   "anchors": "60d65d9c1dff71cd6814b26afe29fa91f6870b65c876b99754ecbe3a38251b12"
+  },
+  {
+   "job": "1-wave",
+   "index": 12,
+   "old": "1d15760d047f5d0ea66ed340b6ac36931bcd33fb6db9e7c63ebc7418300092ac",
+   "new": "2463ad32082152a8d6954e61f25367f44a1ee2f9482aeb475aa0acac81c369a1",
+   "eligible": 56,
+   "mode": "wave",
+   "groups": 62,
+   "added": 0,
+   "seams": [
+    105.3006375
+   ],
+   "attacks": 62,
+   "contact_ms": [],
+   "gaps": [
+    79.958,
+    84.039,
+    106.63
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 23,
+   "anchors": "fd7f75e2fba706852fda3722a5109d62a6f6dcfed40b6dbe5b48443d886d967e"
+  },
+  {
+   "job": "1-circle",
+   "index": 13,
+   "old": "1880c1c4c94b44d93908169c6dd8445f8e922a51846a4e7d263477ca6140b133",
+   "new": "1880c1c4c94b44d93908169c6dd8445f8e922a51846a4e7d263477ca6140b133",
+   "eligible": 55,
+   "mode": "circle",
+   "groups": 61,
+   "added": 0,
+   "seams": [
+    92.94778333333333
+   ],
+   "attacks": 61,
+   "contact_ms": [],
+   "gaps": [
+    80.425,
+    85.791,
+    104.039
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 38,
+   "anchors": "a65a60de0f453f9d1328f2961acf7121bab0b96050bf3932fe694ebe3050744a"
+  },
+  {
+   "job": "1-fan",
+   "index": 14,
+   "old": "2e4bcdb4deba20a9edffda9d085ea294c5e4809fe290afdd51f4696508de5927",
+   "new": "2e4bcdb4deba20a9edffda9d085ea294c5e4809fe290afdd51f4696508de5927",
+   "eligible": 56,
+   "mode": "fan",
+   "groups": 62,
+   "added": 0,
+   "seams": [
+    86.204515625
+   ],
+   "attacks": 62,
+   "contact_ms": [],
+   "gaps": [
+    78.993,
+    84.039,
+    107.892
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 40,
+   "anchors": "c051ad0e87a5f41cfef66d8973580625336822e48e0f92a3802fa876ed1312df"
+  },
+  {
+   "job": "1-arc",
+   "index": 15,
+   "old": "c9cd6eb3658f2b3b85031295476bc223ff3919de8c5777f4aad1c4a7635918d3",
+   "new": "c9cd6eb3658f2b3b85031295476bc223ff3919de8c5777f4aad1c4a7635918d3",
+   "eligible": 56,
+   "mode": "arc",
+   "groups": 62,
+   "added": 0,
+   "seams": [
+    129.09336041666666
+   ],
+   "attacks": 62,
+   "contact_ms": [],
+   "gaps": [
+    78.991,
+    83.136,
+    129.093
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 20,
+   "anchors": "60d65d9c1dff71cd6814b26afe29fa91f6870b65c876b99754ecbe3a38251b12"
+  },
+  {
+   "job": "2-wave",
+   "index": 22,
+   "old": "9eb1a112327df957e417bd43a9900819d77f449aa3ae4f482709172a14852a61",
+   "new": "a7ec9c7db19fcf49eadb39b57374e3ea7461f277a79adedf444d287d22a6ef43",
+   "eligible": 48,
+   "joined_after_one": 1,
+   "mode": "wave",
+   "groups": 54,
+   "added": 1,
+   "seams": [
+    83.96967916666667
+   ],
+   "attacks": 55,
+   "contact_ms": [
+    136.94,
+    136.94,
+    136.94
+   ],
+   "gaps": [
+    79.121,
+    85.053,
+    112.235
+   ],
+   "extras": [
+    [
+     1,
+     5504,
+     59
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 23,
+   "anchors": "59bf9bdf4b98c0532b0fa7eafea142dd620a87f96b707431f25068a78a5a97f7"
+  },
+  {
+   "job": "2-circle",
+   "index": 23,
+   "old": "44d3eae906930e07a91fdfd0d2cbb97db9cc934067eb8e65fda036686ea9bd84",
+   "new": "44d3eae906930e07a91fdfd0d2cbb97db9cc934067eb8e65fda036686ea9bd84",
+   "eligible": 48,
+   "declined": 1,
+   "mode": "circle",
+   "groups": 54,
+   "added": 0,
+   "seams": [
+    103.94428333333333
+   ],
+   "attacks": 54,
+   "contact_ms": [],
+   "gaps": [
+    79.126,
+    85.93,
+    103.944
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 34,
+   "anchors": "658a9090d0f77eab74d171ec2616ccd6933fbc5988075f511c07f17d48e4becb"
+  },
+  {
+   "job": "2-fan",
+   "index": 24,
+   "old": "73ff69300a026b188bc731508666d3f35a6dfe9c44d4bdc6df6ac623136bfb2b",
+   "new": "73ff69300a026b188bc731508666d3f35a6dfe9c44d4bdc6df6ac623136bfb2b",
+   "eligible": 45,
+   "mode": "fan",
+   "groups": 51,
+   "added": 0,
+   "seams": [
+    109.32178958333333
+   ],
+   "attacks": 51,
+   "contact_ms": [],
+   "gaps": [
+    79.792,
+    88.262,
+    111.849
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 33,
+   "anchors": "d8d01bdc2944cad0234fd91e4a49ea7866a208db2af93c2813afd6faa8f2cc4b"
+  },
+  {
+   "job": "2-arc",
+   "index": 25,
+   "old": "470af8f0b2ca41c6d4961a61f208012f7c616b66bd5999b13c94eb75dde85b61",
+   "new": "470af8f0b2ca41c6d4961a61f208012f7c616b66bd5999b13c94eb75dde85b61",
+   "eligible": 48,
+   "declined": 1,
+   "mode": "arc",
+   "groups": 54,
+   "added": 0,
+   "seams": [
+    120.25580104166667
+   ],
+   "attacks": 54,
+   "contact_ms": [],
+   "gaps": [
+    79.884,
+    84.176,
+    120.256
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 18,
+   "anchors": "37ede9fb6f9cd64f585ab32c7bef515529908d4b72e3afe6a248462c85c91df5"
+  },
+  {
+   "job": "2-neighbor",
+   "index": 26,
+   "old": "7a85f8d1262d0fc68371fd3597aee9a37ffd5f89640c389a2c7282ec8e8bd27b",
+   "new": "14395c9ba9d8517e503f5f43c3cffd1cbde5bb31a6373e0bdcc5bc3917e8eb64",
+   "eligible": 46,
+   "bridge": 1,
+   "joined_after_one": 1,
+   "mode": "wave",
+   "groups": 54,
+   "added": 1,
+   "seams": [
+    83.96967916666667
+   ],
+   "attacks": 55,
+   "contact_ms": [
+    109.552,
+    109.552,
+    109.552
+   ],
+   "gaps": [
+    79.121,
+    85.053,
+    112.235
+   ],
+   "extras": [
+    [
+     1,
+     5504,
+     67
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 21,
+   "anchors": "f2280433f0deba22f18e489e81da994e25a7c8fc8a7c35af9b41d40a922dd061"
+  },
+  {
+   "job": "2-repeat",
+   "index": 27,
+   "old": "c405ad33946e222938b2a7f0d396c81d550b1edb56958fba4e71fbe3475a5c82",
+   "new": "f1fe1945c6f0db10c9a7ad64db6a227d7cfbced2f8625e6d1fa6119764a87e92",
+   "eligible": 45,
+   "bridge": 1,
+   "joined_after_one": 1,
+   "mode": "wave",
+   "groups": 53,
+   "added": 1,
+   "seams": [
+    167.318809375
+   ],
+   "attacks": 54,
+   "contact_ms": [
+    109.775,
+    109.775,
+    109.775
+   ],
+   "gaps": [
+    79.282,
+    85.053,
+    167.319
+   ],
+   "extras": [
+    [
+     1,
+     5502,
+     59
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 18,
+   "anchors": "5f6072f4d68425ab2d1f48121e96ac7408bcf81e294844bd9a834af3428a0403"
+  },
+  {
+   "job": "3-wave",
+   "index": 32,
+   "old": "73340ad1353322000970d31d3fcc7c684d11ee78f7b680a4ef6395607f4b0cdc",
+   "new": "1f39fa41a9709347f64e6ecc131132f5abfeb462171674df5f1600e0d2dc8412",
+   "eligible": 48,
+   "joined_after_one": 1,
+   "mode": "wave",
+   "groups": 54,
+   "added": 1,
+   "seams": [
+    83.96967916666667
+   ],
+   "attacks": 55,
+   "contact_ms": [
+    136.94,
+    136.94,
+    136.94
+   ],
+   "gaps": [
+    79.121,
+    85.053,
+    112.235
+   ],
+   "extras": [
+    [
+     1,
+     5504,
+     59
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 23,
+   "anchors": "59bf9bdf4b98c0532b0fa7eafea142dd620a87f96b707431f25068a78a5a97f7"
+  },
+  {
+   "job": "3-circle",
+   "index": 33,
+   "old": "44c0ec2f8867654efc0fdf5f42223fb76c84e14b46e70918c6042d1f55582b8f",
+   "new": "44c0ec2f8867654efc0fdf5f42223fb76c84e14b46e70918c6042d1f55582b8f",
+   "eligible": 48,
+   "declined": 1,
+   "mode": "circle",
+   "groups": 54,
+   "added": 0,
+   "seams": [
+    103.94428333333333
+   ],
+   "attacks": 54,
+   "contact_ms": [],
+   "gaps": [
+    79.126,
+    85.93,
+    103.944
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 34,
+   "anchors": "658a9090d0f77eab74d171ec2616ccd6933fbc5988075f511c07f17d48e4becb"
+  },
+  {
+   "job": "3-fan",
+   "index": 34,
+   "old": "fac95972066d4ef9ac4c677440532ec2b814047a804d5e3abc8b935c3871895e",
+   "new": "fac95972066d4ef9ac4c677440532ec2b814047a804d5e3abc8b935c3871895e",
+   "eligible": 45,
+   "mode": "fan",
+   "groups": 51,
+   "added": 0,
+   "seams": [
+    109.32178958333333
+   ],
+   "attacks": 51,
+   "contact_ms": [],
+   "gaps": [
+    79.792,
+    88.262,
+    111.849
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 33,
+   "anchors": "d8d01bdc2944cad0234fd91e4a49ea7866a208db2af93c2813afd6faa8f2cc4b"
+  },
+  {
+   "job": "3-arc",
+   "index": 35,
+   "old": "6336506309dbae6e27bbcb88216668953c19d315127cfde4ad58ae35c7d0472c",
+   "new": "6336506309dbae6e27bbcb88216668953c19d315127cfde4ad58ae35c7d0472c",
+   "eligible": 48,
+   "declined": 1,
+   "mode": "arc",
+   "groups": 54,
+   "added": 0,
+   "seams": [
+    120.25580104166667
+   ],
+   "attacks": 54,
+   "contact_ms": [],
+   "gaps": [
+    79.884,
+    84.176,
+    120.256
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 18,
+   "anchors": "37ede9fb6f9cd64f585ab32c7bef515529908d4b72e3afe6a248462c85c91df5"
+  },
+  {
+   "job": "3-neighbor",
+   "index": 36,
+   "old": "29cb8774d68124eb17a69e2babb0c9d16282908f2459c4715a80615e0e127aad",
+   "new": "aa78479a6e41e904e946dce21742630ad6b178ab6a146d8d809c3a01f38f5f97",
+   "eligible": 46,
+   "bridge": 1,
+   "joined_after_one": 1,
+   "mode": "wave",
+   "groups": 54,
+   "added": 1,
+   "seams": [
+    83.96967916666667
+   ],
+   "attacks": 55,
+   "contact_ms": [
+    109.552,
+    109.552,
+    109.552
+   ],
+   "gaps": [
+    79.121,
+    85.053,
+    112.235
+   ],
+   "extras": [
+    [
+     1,
+     5504,
+     67
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 21,
+   "anchors": "f2280433f0deba22f18e489e81da994e25a7c8fc8a7c35af9b41d40a922dd061"
+  },
+  {
+   "job": "3-repeat",
+   "index": 37,
+   "old": "426b3a112a7bc08ee4ae8a1f5365b433b7ea9b87dfe2596ecec76dbd22210377",
+   "new": "47a0ebf7f9de83ab0b978243c134d339f3e6080b9cc614c16a08d1ac45067cf4",
+   "eligible": 45,
+   "bridge": 1,
+   "joined_after_one": 1,
+   "mode": "wave",
+   "groups": 53,
+   "added": 1,
+   "seams": [
+    167.318809375
+   ],
+   "attacks": 54,
+   "contact_ms": [
+    109.775,
+    109.775,
+    109.775
+   ],
+   "gaps": [
+    79.282,
+    85.053,
+    167.319
+   ],
+   "extras": [
+    [
+     1,
+     5502,
+     59
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 18,
+   "anchors": "5f6072f4d68425ab2d1f48121e96ac7408bcf81e294844bd9a834af3428a0403"
+  },
+  {
+   "job": "4-wave",
+   "index": 42,
+   "old": "905d9024daa28a5d38ce51d6bf06ace3fcae15b7bf50eba8bb03696e47350434",
+   "new": "c2425110c985813287ced93ba6667dad2117571ac4ea1855250778bf35b3890a",
+   "eligible": 49,
+   "mode": "wave",
+   "groups": 55,
+   "added": 0,
+   "seams": [
+    83.16300833333334
+   ],
+   "attacks": 55,
+   "contact_ms": [],
+   "gaps": [
+    79.766,
+    84.904,
+    115.494
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 20,
+   "anchors": "ba0c5be60ff83109b8c4eca6ad8dfe5580ab057f70fb850b4f1a655734902668"
+  },
+  {
+   "job": "4-circle",
+   "index": 43,
+   "old": "bad142debf43744f03ecb8dba2435f5a63841586a88171d4d19a0f23734b3109",
+   "new": "bad142debf43744f03ecb8dba2435f5a63841586a88171d4d19a0f23734b3109",
+   "eligible": 49,
+   "mode": "circle",
+   "groups": 55,
+   "added": 0,
+   "seams": [
+    81.73797291666666
+   ],
+   "attacks": 55,
+   "contact_ms": [],
+   "gaps": [
+    79.766,
+    85.318,
+    105.523
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 34,
+   "anchors": "05459a3c53b6c04dd95bdb4fc1f8aa8e13c5327b79bb68a838f4915a62ba3f21"
+  },
+  {
+   "job": "4-fan",
+   "index": 44,
+   "old": "7ca1c43597ef6f557b955c0b46a6cf7849a4eafc31b3d7cf1aca86bcc764264e",
+   "new": "7ca1c43597ef6f557b955c0b46a6cf7849a4eafc31b3d7cf1aca86bcc764264e",
+   "eligible": 50,
+   "mode": "fan",
+   "groups": 56,
+   "added": 0,
+   "seams": [
+    130.87552291666665
+   ],
+   "attacks": 56,
+   "contact_ms": [],
+   "gaps": [
+    78.935,
+    84.208,
+    130.876
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 36,
+   "anchors": "832950aaded115b613a9cdb2a7c043d7213f3a87af15f45c9ea76d9fd983009c"
+  },
+  {
+   "job": "4-arc",
+   "index": 45,
+   "old": "32a020341aada5ff70375da117fc640f7a1961d589173fe6912a242db4708dde",
+   "new": "32a020341aada5ff70375da117fc640f7a1961d589173fe6912a242db4708dde",
+   "eligible": 50,
+   "mode": "arc",
+   "groups": 56,
+   "added": 0,
+   "seams": [
+    83.59731041666667
+   ],
+   "attacks": 56,
+   "contact_ms": [],
+   "gaps": [
+    79.766,
+    84.194,
+    100.517
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 17,
+   "anchors": "88095e161ee46bb66777fd12ced43e5a3b040663ed347dc5bf88bb801409ebed"
+  },
+  {
+   "job": "5-wave",
+   "index": 52,
+   "old": "e2b60756fa5da6d4b44d188fbd556e8a311430ae33d6591d22e4b8381e34e999",
+   "new": "d0b0918ad0cb0d0fda9845230401cfbed1d20d315dccd72c61f95e51548256e5",
+   "eligible": 49,
+   "mode": "wave",
+   "groups": 55,
+   "added": 0,
+   "seams": [
+    83.16300833333334
+   ],
+   "attacks": 55,
+   "contact_ms": [],
+   "gaps": [
+    79.766,
+    84.904,
+    115.494
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 20,
+   "anchors": "ba0c5be60ff83109b8c4eca6ad8dfe5580ab057f70fb850b4f1a655734902668"
+  },
+  {
+   "job": "5-circle",
+   "index": 53,
+   "old": "665b2ae8e1005b67b0084ee880e1dfab77d6d29aeb4d04e962856fcd325c6363",
+   "new": "665b2ae8e1005b67b0084ee880e1dfab77d6d29aeb4d04e962856fcd325c6363",
+   "eligible": 49,
+   "mode": "circle",
+   "groups": 55,
+   "added": 0,
+   "seams": [
+    81.73797291666666
+   ],
+   "attacks": 55,
+   "contact_ms": [],
+   "gaps": [
+    79.766,
+    85.318,
+    105.523
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 34,
+   "anchors": "05459a3c53b6c04dd95bdb4fc1f8aa8e13c5327b79bb68a838f4915a62ba3f21"
+  },
+  {
+   "job": "5-fan",
+   "index": 54,
+   "old": "b83d7fc081d5e80e4cc2a30a7b4e95d7d629ef32f9eb879b28a1696360d1deed",
+   "new": "b83d7fc081d5e80e4cc2a30a7b4e95d7d629ef32f9eb879b28a1696360d1deed",
+   "eligible": 50,
+   "mode": "fan",
+   "groups": 56,
+   "added": 0,
+   "seams": [
+    130.87552291666665
+   ],
+   "attacks": 56,
+   "contact_ms": [],
+   "gaps": [
+    78.935,
+    84.208,
+    130.876
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 36,
+   "anchors": "832950aaded115b613a9cdb2a7c043d7213f3a87af15f45c9ea76d9fd983009c"
+  },
+  {
+   "job": "5-arc",
+   "index": 55,
+   "old": "60ebd8aed29dd7bfc44e278240960c96d6e6da5f2573aa66e83669f3c2a414dd",
+   "new": "60ebd8aed29dd7bfc44e278240960c96d6e6da5f2573aa66e83669f3c2a414dd",
+   "eligible": 50,
+   "mode": "arc",
+   "groups": 56,
+   "added": 0,
+   "seams": [
+    83.59731041666667
+   ],
+   "attacks": 56,
+   "contact_ms": [],
+   "gaps": [
+    79.766,
+    84.194,
+    100.517
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 17,
+   "anchors": "88095e161ee46bb66777fd12ced43e5a3b040663ed347dc5bf88bb801409ebed"
+  },
+  {
+   "job": "6-wave",
+   "index": 62,
+   "old": "725e439bc22ef509404a55b5cf96f96a763b54ecb0380604e32f43897ceb6ed3",
+   "new": "ed4c9db068213dfe1736eb3068d62f1f37dbdad180c4fd16575f9ab3cbf38e3a",
+   "eligible": 39,
+   "joined_after_one": 1,
+   "declined": 1,
+   "mode": "wave",
+   "groups": 45,
+   "added": 1,
+   "seams": [
+    82.837915625
+   ],
+   "attacks": 46,
+   "contact_ms": [
+    111.529,
+    111.529,
+    111.529
+   ],
+   "gaps": [
+    79.664,
+    83.745,
+    97.83
+   ],
+   "extras": [
+    [
+     0,
+     963,
+     67
+    ]
+   ],
+   "events_with_join": [
+    0
+   ],
+   "max_held": 3,
+   "directions": 17,
+   "anchors": "5f385d4b453564796c4c2f269725bcdcde018b5ea5d35664d284498b4b8f8fd3"
+  },
+  {
+   "job": "6-circle",
+   "index": 63,
+   "old": "a09cedf4aa0f4dcbf844242a302b4234dc737145cebe31e852f714826fe4c163",
+   "new": "48bb6c700b8dbc8363c043feb58481982efb1395ac6db986e39490fc5999e334",
+   "eligible": 38,
+   "joined_after_one": 3,
+   "declined": 1,
+   "mode": "circle",
+   "groups": 44,
+   "added": 3,
+   "seams": [
+    83.33548125
+   ],
+   "attacks": 47,
+   "contact_ms": [
+    108.758,
+    159.327,
+    186.344
+   ],
+   "gaps": [
+    79.172,
+    83.335,
+    105.295
+   ],
+   "extras": [
+    [
+     0,
+     1024,
+     67
+    ],
+    [
+     0,
+     1262,
+     67
+    ],
+    [
+     0,
+     1741,
+     67
+    ]
+   ],
+   "events_with_join": [
+    0
+   ],
+   "max_held": 4,
+   "directions": 28,
+   "anchors": "2f24ad3188947067bdbdd3bd8c800225f2f48f9cf8f998e0702d5e577d6705d2"
+  },
+  {
+   "job": "6-fan",
+   "index": 64,
+   "old": "4a185098f9831c205682174fde72cb9f06c435d83ca61a04b2d6ef6c5b12a8d6",
+   "new": "22e12e68ea535ebc2f841976bbafaeeef80919833118bb2ff3b847badd6fd10c",
+   "eligible": 38,
+   "joined_after_one": 7,
+   "mode": "fan",
+   "groups": 44,
+   "added": 7,
+   "seams": [
+    87.65926041666667
+   ],
+   "attacks": 51,
+   "contact_ms": [
+    110.144,
+    115.686,
+    149.629
+   ],
+   "gaps": [
+    81.049,
+    86.591,
+    119.149
+   ],
+   "extras": [
+    [
+     0,
+     989,
+     59
+    ],
+    [
+     0,
+     1248,
+     67
+    ],
+    [
+     0,
+     1493,
+     67
+    ],
+    [
+     0,
+     1741,
+     59
+    ],
+    [
+     0,
+     1981,
+     67
+    ],
+    [
+     0,
+     2226,
+     67
+    ],
+    [
+     0,
+     2523,
+     59
+    ]
+   ],
+   "events_with_join": [
+    0
+   ],
+   "max_held": 4,
+   "directions": 29,
+   "anchors": "5b68c704a79cc438260d141a30f6d4bca9ab899a6d48b807bc1ea13817a050d2"
+  },
+  {
+   "job": "6-arc",
+   "index": 65,
+   "old": "34a8c0b9f2e1f6e50dfee93c0b31ee773578466f1da25050d3b9f6b55024300d",
+   "new": "67354eee91f7f5558a0a3401721c527565daf2a94582b72e58f5e61fd41da676",
+   "eligible": 37,
+   "joined_after_one": 7,
+   "mode": "arc",
+   "groups": 43,
+   "added": 7,
+   "seams": [
+    129.99499166666666
+   ],
+   "attacks": 50,
+   "contact_ms": [
+    104.602,
+    109.451,
+    117.764
+   ],
+   "gaps": [
+    79.664,
+    85.758,
+    129.995
+   ],
+   "extras": [
+    [
+     0,
+     1031,
+     55
+    ],
+    [
+     0,
+     1266,
+     55
+    ],
+    [
+     0,
+     1507,
+     62
+    ],
+    [
+     0,
+     1758,
+     55
+    ],
+    [
+     0,
+     2002,
+     55
+    ],
+    [
+     0,
+     2241,
+     62
+    ],
+    [
+     0,
+     2473,
+     55
+    ]
+   ],
+   "events_with_join": [
+    0
+   ],
+   "max_held": 3,
+   "directions": 14,
+   "anchors": "c3090a1fafee6247c2343f6c312e5b4f5f8a52ee9627857312df1892939c5259"
+  },
+  {
+   "job": "7-wave",
+   "index": 72,
+   "old": "c0396433425fdd81b7d8dd15ad9d1d41981297c723f613dae84e30901155b64d",
+   "new": "fe208c655fb697de6010f22eff6b5d3b4330c51e543db8a64d74bfa703564a4a",
+   "eligible": 39,
+   "joined_after_one": 1,
+   "declined": 1,
+   "mode": "wave",
+   "groups": 45,
+   "added": 1,
+   "seams": [
+    82.837915625
+   ],
+   "attacks": 46,
+   "contact_ms": [
+    111.529,
+    111.529,
+    111.529
+   ],
+   "gaps": [
+    79.664,
+    83.745,
+    97.83
+   ],
+   "extras": [
+    [
+     0,
+     963,
+     67
+    ]
+   ],
+   "events_with_join": [
+    0
+   ],
+   "max_held": 3,
+   "directions": 17,
+   "anchors": "5f385d4b453564796c4c2f269725bcdcde018b5ea5d35664d284498b4b8f8fd3"
+  },
+  {
+   "job": "7-circle",
+   "index": 73,
+   "old": "8b479fb037349bbcc24099e3c73cc21de83f93ab762b4d163bad90803af99121",
+   "new": "ccc276a80fdd10e7d22a2231cdcc1992e290bce070c1b49512d46520bcd102b6",
+   "eligible": 38,
+   "joined_after_one": 3,
+   "declined": 1,
+   "mode": "circle",
+   "groups": 44,
+   "added": 3,
+   "seams": [
+    83.33548125
+   ],
+   "attacks": 47,
+   "contact_ms": [
+    108.758,
+    159.327,
+    186.344
+   ],
+   "gaps": [
+    79.172,
+    83.335,
+    105.295
+   ],
+   "extras": [
+    [
+     0,
+     1024,
+     67
+    ],
+    [
+     0,
+     1262,
+     67
+    ],
+    [
+     0,
+     1741,
+     67
+    ]
+   ],
+   "events_with_join": [
+    0
+   ],
+   "max_held": 4,
+   "directions": 28,
+   "anchors": "2f24ad3188947067bdbdd3bd8c800225f2f48f9cf8f998e0702d5e577d6705d2"
+  },
+  {
+   "job": "7-fan",
+   "index": 74,
+   "old": "719c1e92f79332ca2636c9069af0c57069c87ef5b81ad6c4b349f01c0b60d64c",
+   "new": "384486b67fe2fb696c65710c63e70bd6be792fa4c6c04bcabed6b9a4d48f44c1",
+   "eligible": 38,
+   "joined_after_one": 7,
+   "mode": "fan",
+   "groups": 44,
+   "added": 7,
+   "seams": [
+    87.65926041666667
+   ],
+   "attacks": 51,
+   "contact_ms": [
+    110.144,
+    115.686,
+    149.629
+   ],
+   "gaps": [
+    81.049,
+    86.591,
+    119.149
+   ],
+   "extras": [
+    [
+     0,
+     989,
+     59
+    ],
+    [
+     0,
+     1248,
+     67
+    ],
+    [
+     0,
+     1493,
+     67
+    ],
+    [
+     0,
+     1741,
+     59
+    ],
+    [
+     0,
+     1981,
+     67
+    ],
+    [
+     0,
+     2226,
+     67
+    ],
+    [
+     0,
+     2523,
+     59
+    ]
+   ],
+   "events_with_join": [
+    0
+   ],
+   "max_held": 4,
+   "directions": 29,
+   "anchors": "5b68c704a79cc438260d141a30f6d4bca9ab899a6d48b807bc1ea13817a050d2"
+  },
+  {
+   "job": "7-arc",
+   "index": 75,
+   "old": "031062514c754025773361c9eaf1e0eee3f14e8f50fb485179a6a0f3c6d4fdfe",
+   "new": "9ea0d0819931bb1d6c7a5c51168766674f395a05c08748faa566aa13d7d3e0f1",
+   "eligible": 37,
+   "joined_after_one": 7,
+   "mode": "arc",
+   "groups": 43,
+   "added": 7,
+   "seams": [
+    129.99499166666666
+   ],
+   "attacks": 50,
+   "contact_ms": [
+    104.602,
+    109.451,
+    117.764
+   ],
+   "gaps": [
+    79.664,
+    85.758,
+    129.995
+   ],
+   "extras": [
+    [
+     0,
+     1031,
+     55
+    ],
+    [
+     0,
+     1266,
+     55
+    ],
+    [
+     0,
+     1507,
+     62
+    ],
+    [
+     0,
+     1758,
+     55
+    ],
+    [
+     0,
+     2002,
+     55
+    ],
+    [
+     0,
+     2241,
+     62
+    ],
+    [
+     0,
+     2473,
+     55
+    ]
+   ],
+   "events_with_join": [
+    0
+   ],
+   "max_held": 3,
+   "directions": 14,
+   "anchors": "c3090a1fafee6247c2343f6c312e5b4f5f8a52ee9627857312df1892939c5259"
+  },
+  {
+   "job": "8-ordinary",
+   "index": 81,
+   "old": "778e7812f157aed15a4535abb959298a46a34f0f72ffa49f55dda0c45ab062eb",
+   "new": "778e7812f157aed15a4535abb959298a46a34f0f72ffa49f55dda0c45ab062eb",
+   "eligible": 87,
+   "declined": 2,
+   "bridge": 1,
+   "mode": "circle",
+   "groups": 97,
+   "added": 0,
+   "seams": [
+    170.12358125,
+    90.77831875
+   ],
+   "attacks": 97,
+   "contact_ms": [],
+   "gaps": [
+    79.456,
+    84.771,
+    170.124
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 61,
+   "anchors": "237af9a91f3080d079f2b3de8bba3c9d897a5321bd299cade0fe82c35668f0d2"
+  },
+  {
+   "job": "8-wave",
+   "index": 82,
+   "old": "79dcc82ff3c5a3eb21dcd10e44ca64fc273113dac496e3dbb097d6503893882c",
+   "new": "04c7dcdfc50eec61075a2d96be0a882e64d897a7f399cdbcddf3e23d337ee40e",
+   "eligible": 58,
+   "declined": 1,
+   "mode": "wave",
+   "groups": 64,
+   "added": 0,
+   "seams": [
+    108.91945
+   ],
+   "attacks": 64,
+   "contact_ms": [],
+   "gaps": [
+    79.301,
+    83.731,
+    118.559
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 28,
+   "anchors": "de289886d7c5bcc1a4f8cdb195eed6a9f1d44400aaf0e25a0cdfdb0df46699e0"
+  },
+  {
+   "job": "8-circle",
+   "index": 83,
+   "old": "87e1acdf95c6fe8039ea515e6211b4efd0adc7e180a69c78a00c5faa8c534563",
+   "new": "87e1acdf95c6fe8039ea515e6211b4efd0adc7e180a69c78a00c5faa8c534563",
+   "eligible": 59,
+   "declined": 1,
+   "mode": "circle",
+   "groups": 65,
+   "added": 0,
+   "seams": [
+    87.68539166666666
+   ],
+   "attacks": 65,
+   "contact_ms": [],
+   "gaps": [
+    79.294,
+    84.005,
+    99.707
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 42,
+   "anchors": "296c7d8325a0df7c253f6200f24ac3233b5e90fb0e398c0fecbb52dc8cd433b5"
+  },
+  {
+   "job": "8-fan",
+   "index": 84,
+   "old": "080d45ce2f464f652f8ff623e917198e4ace72c67c78c87a841b4bc033f00ba7",
+   "new": "080d45ce2f464f652f8ff623e917198e4ace72c67c78c87a841b4bc033f00ba7",
+   "eligible": 56,
+   "declined": 1,
+   "mode": "fan",
+   "groups": 62,
+   "added": 0,
+   "seams": [
+    88.64433333333334
+   ],
+   "attacks": 62,
+   "contact_ms": [],
+   "gaps": [
+    80.084,
+    85.757,
+    124.837
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 40,
+   "anchors": "e21fa1876d4b4b031d0909d04cad6402518333d585bdebaa8132a469ee9095f5"
+  },
+  {
+   "job": "8-arc",
+   "index": 85,
+   "old": "826fe22667a9b8586d7bde02137adb0c66a6bac99a79109b8e7ac1b2b79836af",
+   "new": "b46dea9bd293eb910937ece46a7d7bdb62c00374c099a1265e815a72cd9f6eeb",
+   "eligible": 57,
+   "joined_after_one": 1,
+   "mode": "arc",
+   "groups": 63,
+   "added": 1,
+   "seams": [
+    91.70528333333333
+   ],
+   "attacks": 64,
+   "contact_ms": [
+    139.102,
+    139.102,
+    139.102
+   ],
+   "gaps": [
+    80.355,
+    84.792,
+    116.981
+   ],
+   "extras": [
+    [
+     0,
+     1109,
+     76
+    ]
+   ],
+   "events_with_join": [
+    0
+   ],
+   "max_held": 3,
+   "directions": 20,
+   "anchors": "1e9fae511aedd2b8edbd4add40726dd936b3c89c452e198fe3899ba3e65a8ed5"
+  },
+  {
+   "job": "8-neighbor",
+   "index": 86,
+   "old": "1df25e2a99bbb660264b66ae911891f78d270f8ae11580a0e3a8dc6727bf18c0",
+   "new": "f7568ef59b02b684822eb9aede14ca2e7cb2d20b4e7716bcac41edcfff2e4c09",
+   "eligible": 56,
+   "declined": 1,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 64,
+   "added": 0,
+   "seams": [
+    125.407840625
+   ],
+   "attacks": 64,
+   "contact_ms": [],
+   "gaps": [
+    79.301,
+    83.731,
+    125.408
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 28,
+   "anchors": "af798d775ec7f819fea1a01f5dc86a10cea8456ed7c82daa8e698b53cbc39093"
+  },
+  {
+   "job": "8-repeat",
+   "index": 87,
+   "old": "a1e664e58055a3c1469565ba5d4bcf761998b808c06d89bc5114e3eb3c8137e2",
+   "new": "28d3926b9027f27983dbb81491ed27696d4b50329f0dcfcadaea6270a7a410d5",
+   "eligible": 56,
+   "declined": 1,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 64,
+   "added": 0,
+   "seams": [
+    156.91830208333334
+   ],
+   "attacks": 64,
+   "contact_ms": [],
+   "gaps": [
+    79.454,
+    83.731,
+    156.918
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 25,
+   "anchors": "87400d8024e1098f8cb0ac20b367405e34d6d352baf209713b8408c4827d4b2f"
+  },
+  {
+   "job": "9-wave",
+   "index": 92,
+   "old": "3daf3f2917f0427e7e02bb1ed69fe399f414bbc22bf34eb7c2759141bca449ca",
+   "new": "cafc617160f02d81ab1297e0e155624ae59296c4fa4c2c03f30a3b45de891b8c",
+   "eligible": 58,
+   "declined": 1,
+   "mode": "wave",
+   "groups": 64,
+   "added": 0,
+   "seams": [
+    108.91945
+   ],
+   "attacks": 64,
+   "contact_ms": [],
+   "gaps": [
+    79.301,
+    83.731,
+    118.559
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 28,
+   "anchors": "de289886d7c5bcc1a4f8cdb195eed6a9f1d44400aaf0e25a0cdfdb0df46699e0"
+  },
+  {
+   "job": "9-circle",
+   "index": 93,
+   "old": "55b06b72275d6a992eab3ac88370364fc9872b3e4aa6bf2725abe9aa3a6c26a8",
+   "new": "55b06b72275d6a992eab3ac88370364fc9872b3e4aa6bf2725abe9aa3a6c26a8",
+   "eligible": 59,
+   "declined": 1,
+   "mode": "circle",
+   "groups": 65,
+   "added": 0,
+   "seams": [
+    87.68539166666666
+   ],
+   "attacks": 65,
+   "contact_ms": [],
+   "gaps": [
+    79.294,
+    84.005,
+    99.707
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 42,
+   "anchors": "296c7d8325a0df7c253f6200f24ac3233b5e90fb0e398c0fecbb52dc8cd433b5"
+  },
+  {
+   "job": "9-fan",
+   "index": 94,
+   "old": "78bca707fd3861781a691e7bf4b39f112e46ef219611bb28a29530d325aaca91",
+   "new": "78bca707fd3861781a691e7bf4b39f112e46ef219611bb28a29530d325aaca91",
+   "eligible": 56,
+   "declined": 1,
+   "mode": "fan",
+   "groups": 62,
+   "added": 0,
+   "seams": [
+    88.64433333333334
+   ],
+   "attacks": 62,
+   "contact_ms": [],
+   "gaps": [
+    80.084,
+    85.757,
+    124.837
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 40,
+   "anchors": "e21fa1876d4b4b031d0909d04cad6402518333d585bdebaa8132a469ee9095f5"
+  },
+  {
+   "job": "9-arc",
+   "index": 95,
+   "old": "05e9f77be3ac9c369046a2a885aea1130b1aa6b36b25cca43181bc00bdc4be1d",
+   "new": "2076133317e80e99e821e156c44927c3ff049014a332cf65e1e121d34dacb7ae",
+   "eligible": 57,
+   "joined_after_one": 1,
+   "mode": "arc",
+   "groups": 63,
+   "added": 1,
+   "seams": [
+    91.70528333333333
+   ],
+   "attacks": 64,
+   "contact_ms": [
+    139.102,
+    139.102,
+    139.102
+   ],
+   "gaps": [
+    80.355,
+    84.792,
+    116.981
+   ],
+   "extras": [
+    [
+     0,
+     1109,
+     76
+    ]
+   ],
+   "events_with_join": [
+    0
+   ],
+   "max_held": 3,
+   "directions": 20,
+   "anchors": "1e9fae511aedd2b8edbd4add40726dd936b3c89c452e198fe3899ba3e65a8ed5"
+  },
+  {
+   "job": "9-neighbor",
+   "index": 96,
+   "old": "98a5cd5a1e65b8efc12d4925ab9ad0ac82dbc10ac76139fdf1509541e2127d61",
+   "new": "42250b8df596257c4cd0930890cd5836aba6225035da84ff745540d53feefbd0",
+   "eligible": 56,
+   "declined": 1,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 64,
+   "added": 0,
+   "seams": [
+    125.407840625
+   ],
+   "attacks": 64,
+   "contact_ms": [],
+   "gaps": [
+    79.301,
+    83.731,
+    125.408
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 28,
+   "anchors": "af798d775ec7f819fea1a01f5dc86a10cea8456ed7c82daa8e698b53cbc39093"
+  },
+  {
+   "job": "9-repeat",
+   "index": 97,
+   "old": "0af76a147a60898c26d395b9653dd0c8939ace5d81a06df14e62816f4b9488df",
+   "new": "09fb3b2e6e508cb86eb64910207ac36ae45325d4170feb05f3ee49121f52eee0",
+   "eligible": 56,
+   "declined": 1,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 64,
+   "added": 0,
+   "seams": [
+    156.91830208333334
+   ],
+   "attacks": 64,
+   "contact_ms": [],
+   "gaps": [
+    79.454,
+    83.731,
+    156.918
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 25,
+   "anchors": "87400d8024e1098f8cb0ac20b367405e34d6d352baf209713b8408c4827d4b2f"
+  },
+  {
+   "job": "10-wave",
+   "index": 102,
+   "old": "2dc8316ad08b3e85e05514a4099e132bcd85ac001aa0acaee9017f9384b2cbda",
+   "new": "2dc8316ad08b3e85e05514a4099e132bcd85ac001aa0acaee9017f9384b2cbda",
+   "eligible": 68,
+   "mode": "wave",
+   "groups": 74,
+   "added": 0,
+   "seams": [
+    140.53101041666667
+   ],
+   "attacks": 74,
+   "contact_ms": [],
+   "gaps": [
+    78.714,
+    84.337,
+    140.531
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 36,
+   "anchors": "303ba5869e6b4ec5411214537af057ebed10b26f5ac328e8dbdb94ed740dcca5"
+  },
+  {
+   "job": "10-circle",
+   "index": 103,
+   "old": "4df3b675171dbb5493706e5528ba065bf108663070d9963ebce2528af386d7a5",
+   "new": "4df3b675171dbb5493706e5528ba065bf108663070d9963ebce2528af386d7a5",
+   "eligible": 66,
+   "mode": "circle",
+   "groups": 72,
+   "added": 0,
+   "seams": [
+    135.75996041666667
+   ],
+   "attacks": 72,
+   "contact_ms": [],
+   "gaps": [
+    79.509,
+    86.109,
+    135.76
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 46,
+   "anchors": "d7e53d2ba7f554069eb8ac78462060f572296d45bdf0518623c50eaac722f336"
+  },
+  {
+   "job": "10-fan",
+   "index": 104,
+   "old": "6a9ba8ab95f4d2e939f1b794574d8809afb422e40fd6c8148bffb1b065a89ad1",
+   "new": "6a9ba8ab95f4d2e939f1b794574d8809afb422e40fd6c8148bffb1b065a89ad1",
+   "eligible": 68,
+   "mode": "fan",
+   "groups": 74,
+   "added": 0,
+   "seams": [
+    130.71250416666666
+   ],
+   "attacks": 74,
+   "contact_ms": [],
+   "gaps": [
+    79.015,
+    84.341,
+    130.713
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 49,
+   "anchors": "6d053619f6152bfe9dbf107e9d644209da9062ad19da4ca299e6be289ef8820f"
+  },
+  {
+   "job": "10-arc",
+   "index": 105,
+   "old": "dc5a84c14e726386ec42c5e162f4256bd475d0e13d7c9455efdc51f93e5ff7ea",
+   "new": "dc5a84c14e726386ec42c5e162f4256bd475d0e13d7c9455efdc51f93e5ff7ea",
+   "eligible": 67,
+   "mode": "arc",
+   "groups": 73,
+   "added": 0,
+   "seams": [
+    143.00851666666668
+   ],
+   "attacks": 73,
+   "contact_ms": [],
+   "gaps": [
+    79.896,
+    84.334,
+    143.009
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 35,
+   "anchors": "2c8842d598ff119043730af557fd5bdde00d484007a862d4285e5acff061e097"
+  },
+  {
+   "job": "10-neighbor",
+   "index": 106,
+   "old": "d94340e5280bbcabed1cf336948a4b6db275fe16e5fb757362e4b70b1baf7a1e",
+   "new": "d94340e5280bbcabed1cf336948a4b6db275fe16e5fb757362e4b70b1baf7a1e",
+   "eligible": 66,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 74,
+   "added": 0,
+   "seams": [
+    150.29632916666668
+   ],
+   "attacks": 74,
+   "contact_ms": [],
+   "gaps": [
+    78.714,
+    84.337,
+    150.296
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 37,
+   "anchors": "2b5fd92075007bd5d19c759267964851dfe401df8de2aec832e200023f7ecc65"
+  },
+  {
+   "job": "10-repeat",
+   "index": 107,
+   "old": "b57aea387f9c155029726b5526c1b11efccffee559dd52fd194eb299623669da",
+   "new": "b57aea387f9c155029726b5526c1b11efccffee559dd52fd194eb299623669da",
+   "eligible": 66,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 74,
+   "added": 0,
+   "seams": [
+    157.45632083333334
+   ],
+   "attacks": 74,
+   "contact_ms": [],
+   "gaps": [
+    78.714,
+    83.609,
+    157.456
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 37,
+   "anchors": "d1fffb818ebb036cba43a59b276910ef80e789687a3b5961d7e61a3b7965a3e0"
+  },
+  {
+   "job": "11-wave",
+   "index": 112,
+   "old": "0790992b39ac765d74c6d3a0e1490a556dd50f702c348f1801c515c25bc16424",
+   "new": "0790992b39ac765d74c6d3a0e1490a556dd50f702c348f1801c515c25bc16424",
+   "eligible": 68,
+   "mode": "wave",
+   "groups": 74,
+   "added": 0,
+   "seams": [
+    140.53101041666667
+   ],
+   "attacks": 74,
+   "contact_ms": [],
+   "gaps": [
+    78.714,
+    84.337,
+    140.531
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 36,
+   "anchors": "303ba5869e6b4ec5411214537af057ebed10b26f5ac328e8dbdb94ed740dcca5"
+  },
+  {
+   "job": "11-circle",
+   "index": 113,
+   "old": "c0b8e89e76064f9fe7317f1a664e6ecd13bba141c622a24ee3b0a57a817dccc4",
+   "new": "c0b8e89e76064f9fe7317f1a664e6ecd13bba141c622a24ee3b0a57a817dccc4",
+   "eligible": 66,
+   "mode": "circle",
+   "groups": 72,
+   "added": 0,
+   "seams": [
+    135.75996041666667
+   ],
+   "attacks": 72,
+   "contact_ms": [],
+   "gaps": [
+    79.509,
+    86.109,
+    135.76
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 46,
+   "anchors": "d7e53d2ba7f554069eb8ac78462060f572296d45bdf0518623c50eaac722f336"
+  },
+  {
+   "job": "11-fan",
+   "index": 114,
+   "old": "ebbd1e9cd7667820085a19cd01889019a4d9d0c86de15591490d95688dd71fc0",
+   "new": "ebbd1e9cd7667820085a19cd01889019a4d9d0c86de15591490d95688dd71fc0",
+   "eligible": 68,
+   "mode": "fan",
+   "groups": 74,
+   "added": 0,
+   "seams": [
+    130.71250416666666
+   ],
+   "attacks": 74,
+   "contact_ms": [],
+   "gaps": [
+    79.015,
+    84.341,
+    130.713
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 49,
+   "anchors": "6d053619f6152bfe9dbf107e9d644209da9062ad19da4ca299e6be289ef8820f"
+  },
+  {
+   "job": "11-arc",
+   "index": 115,
+   "old": "0f3e34aed45c6b2431470d2bea26f9ba6d981dc40afd0b853cf5a66aed4e8e5b",
+   "new": "0f3e34aed45c6b2431470d2bea26f9ba6d981dc40afd0b853cf5a66aed4e8e5b",
+   "eligible": 67,
+   "mode": "arc",
+   "groups": 73,
+   "added": 0,
+   "seams": [
+    143.00851666666668
+   ],
+   "attacks": 73,
+   "contact_ms": [],
+   "gaps": [
+    79.896,
+    84.334,
+    143.009
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 35,
+   "anchors": "2c8842d598ff119043730af557fd5bdde00d484007a862d4285e5acff061e097"
+  },
+  {
+   "job": "11-neighbor",
+   "index": 116,
+   "old": "52252424c83adab167b4aee82e02ad48b37446a4544a3759fc465861f9bf010d",
+   "new": "52252424c83adab167b4aee82e02ad48b37446a4544a3759fc465861f9bf010d",
+   "eligible": 66,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 74,
+   "added": 0,
+   "seams": [
+    150.29632916666668
+   ],
+   "attacks": 74,
+   "contact_ms": [],
+   "gaps": [
+    78.714,
+    84.337,
+    150.296
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 37,
+   "anchors": "2b5fd92075007bd5d19c759267964851dfe401df8de2aec832e200023f7ecc65"
+  },
+  {
+   "job": "11-repeat",
+   "index": 117,
+   "old": "1912d28e009a029b096dfd87a97997681b4df6bc0cb1d225988d65586f1981ea",
+   "new": "1912d28e009a029b096dfd87a97997681b4df6bc0cb1d225988d65586f1981ea",
+   "eligible": 66,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 74,
+   "added": 0,
+   "seams": [
+    157.45632083333334
+   ],
+   "attacks": 74,
+   "contact_ms": [],
+   "gaps": [
+    78.714,
+    83.609,
+    157.456
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 37,
+   "anchors": "d1fffb818ebb036cba43a59b276910ef80e789687a3b5961d7e61a3b7965a3e0"
+  },
+  {
+   "job": "12-wave",
+   "index": 122,
+   "old": "ca373da1f6d819d737b48ace24bc722d8995b2e70d7b23b572b358786ca141ac",
+   "new": "c595fd4fcf1105d013f5ceddd0c36118335551c76cca26cf45e6d02d417e364d",
+   "eligible": 58,
+   "declined": 2,
+   "joined_after_one": 1,
+   "mode": "wave",
+   "groups": 64,
+   "added": 1,
+   "seams": [
+    102.98867916666667
+   ],
+   "attacks": 65,
+   "contact_ms": [
+    113.746,
+    113.746,
+    113.746
+   ],
+   "gaps": [
+    79.031,
+    85.41,
+    112.915
+   ],
+   "extras": [
+    [
+     1,
+     5712,
+     62
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 27,
+   "anchors": "543da0436a307263e0026c833f7d9124482880bc680dbbce71507f02d55d2297"
+  },
+  {
+   "job": "12-circle",
+   "index": 123,
+   "old": "84822074a513899e6917914b4ca0c8b24e729c858a72330b2848a0c91f4d66ae",
+   "new": "84822074a513899e6917914b4ca0c8b24e729c858a72330b2848a0c91f4d66ae",
+   "eligible": 56,
+   "declined": 2,
+   "mode": "circle",
+   "groups": 62,
+   "added": 0,
+   "seams": [
+    129.80047395833333
+   ],
+   "attacks": 62,
+   "contact_ms": [],
+   "gaps": [
+    80.343,
+    86.858,
+    129.8
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 39,
+   "anchors": "a9f109e3a2b0dfcd167899f11f91b0213303bddeb25eb086ffedcb4e09dda687"
+  },
+  {
+   "job": "12-fan",
+   "index": 124,
+   "old": "9a83e1db4932aa91b9fde4321ba486625ca4802e380e791a86e86383dabf5759",
+   "new": "b8b82ae4081772fbf1e56e64d88c60f19148bcd427da1dfa9c7b1fd37363b524",
+   "eligible": 58,
+   "declined": 2,
+   "joined_after_one": 1,
+   "mode": "fan",
+   "groups": 64,
+   "added": 1,
+   "seams": [
+    106.56293229166667
+   ],
+   "attacks": 65,
+   "contact_ms": [
+    113.001,
+    113.001,
+    113.001
+   ],
+   "gaps": [
+    78.896,
+    84.936,
+    111.524
+   ],
+   "extras": [
+    [
+     1,
+     5779,
+     62
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 41,
+   "anchors": "a7d875b3a402181dff9b18ccd6a6320e0649310f697367dee6334beddcbdc407"
+  },
+  {
+   "job": "12-arc",
+   "index": 125,
+   "old": "96bd4dec19ecbfeccba00694db3b69f08296da512843e8b3782ce6fcb2476d87",
+   "new": "644219ed260838e239307cabb6609c9eb3a66e721302da77c2e55244e44dc966",
+   "eligible": 57,
+   "joined_after_one": 2,
+   "declined": 1,
+   "mode": "arc",
+   "groups": 63,
+   "added": 2,
+   "seams": [
+    86.976525
+   ],
+   "attacks": 65,
+   "contact_ms": [
+    107.124,
+    113.764,
+    120.404
+   ],
+   "gaps": [
+    80.343,
+    85.548,
+    118.705
+   ],
+   "extras": [
+    [
+     0,
+     3503,
+     64
+    ],
+    [
+     1,
+     5692,
+     62
+    ]
+   ],
+   "events_with_join": [
+    0,
+    1
+   ],
+   "max_held": 3,
+   "directions": 20,
+   "anchors": "99bad16c6469e5c07259b00130eb99c27021bfd0025a82a663da3186e7656e80"
+  },
+  {
+   "job": "13-wave",
+   "index": 132,
+   "old": "69426c794d5098c69568e0a0c4a619e97533586cc7ded2b15e5aae01db6ccd1b",
+   "new": "dc63178de356780b1848510d0826449e40131f7e99b2126d6808252ad5aa50ed",
+   "eligible": 58,
+   "joined_after_one": 1,
+   "declined": 1,
+   "mode": "wave",
+   "groups": 64,
+   "added": 1,
+   "seams": [
+    102.98867916666667
+   ],
+   "attacks": 65,
+   "contact_ms": [
+    114.363,
+    114.363,
+    114.363
+   ],
+   "gaps": [
+    79.031,
+    85.41,
+    112.915
+   ],
+   "extras": [
+    [
+     0,
+     3358,
+     72
+    ]
+   ],
+   "events_with_join": [
+    0
+   ],
+   "max_held": 3,
+   "directions": 31,
+   "anchors": "f6a8ade33f401452ace3cc1dc62cadb922d5453a72c387822cb2067ef26bf749"
+  },
+  {
+   "job": "13-circle",
+   "index": 133,
+   "old": "9f9247c5d1747c7201e3997bd3118bbd6d7dbd99c48786814600cf2b501c05f1",
+   "new": "9f9247c5d1747c7201e3997bd3118bbd6d7dbd99c48786814600cf2b501c05f1",
+   "eligible": 56,
+   "declined": 2,
+   "mode": "circle",
+   "groups": 62,
+   "added": 0,
+   "seams": [
+    129.80047395833333
+   ],
+   "attacks": 62,
+   "contact_ms": [],
+   "gaps": [
+    80.343,
+    86.858,
+    129.8
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 39,
+   "anchors": "a9f109e3a2b0dfcd167899f11f91b0213303bddeb25eb086ffedcb4e09dda687"
+  },
+  {
+   "job": "13-fan",
+   "index": 134,
+   "old": "097a450dbe3fc01a95052217f2d25db46d61038285254e90dc2328f2c45c8407",
+   "new": "9fb08503f8804ae0247e0c9192bf88f77737c5d340ef1ae435df9d783c38783f",
+   "eligible": 58,
+   "declined": 2,
+   "joined_after_one": 1,
+   "mode": "fan",
+   "groups": 64,
+   "added": 1,
+   "seams": [
+    106.56293229166667
+   ],
+   "attacks": 65,
+   "contact_ms": [
+    113.001,
+    113.001,
+    113.001
+   ],
+   "gaps": [
+    78.896,
+    84.936,
+    111.524
+   ],
+   "extras": [
+    [
+     1,
+     5779,
+     62
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 41,
+   "anchors": "a7d875b3a402181dff9b18ccd6a6320e0649310f697367dee6334beddcbdc407"
+  },
+  {
+   "job": "13-arc",
+   "index": 135,
+   "old": "581e3f307e0b840119208f36b9a772f673bc1da206184ec5ba1a018ca8ab4460",
+   "new": "b2a81757593762bbe1927a4f3bcf82f539b664de54f8088568b42f4b75318c89",
+   "eligible": 57,
+   "joined_after_one": 2,
+   "declined": 1,
+   "mode": "arc",
+   "groups": 63,
+   "added": 2,
+   "seams": [
+    86.976525
+   ],
+   "attacks": 65,
+   "contact_ms": [
+    107.124,
+    113.764,
+    120.404
+   ],
+   "gaps": [
+    80.343,
+    85.548,
+    118.705
+   ],
+   "extras": [
+    [
+     0,
+     3503,
+     64
+    ],
+    [
+     1,
+     5692,
+     62
+    ]
+   ],
+   "events_with_join": [
+    0,
+    1
+   ],
+   "max_held": 3,
+   "directions": 20,
+   "anchors": "99bad16c6469e5c07259b00130eb99c27021bfd0025a82a663da3186e7656e80"
+  },
+  {
+   "job": "16-wave",
+   "index": 162,
+   "old": "5d9268a78948eca58999c8803fb55283953ef10d7f39ecb1eed5647efafb3ab0",
+   "new": "c993f3f1d80c9446412908c787bea3feec9a9ae341c0899dea40af735a15fd60",
+   "eligible": 42,
+   "declined": 1,
+   "joined_after_one": 1,
+   "mode": "wave",
+   "groups": 48,
+   "added": 1,
+   "seams": [
+    107.41021666666667
+   ],
+   "attacks": 49,
+   "contact_ms": [
+    120.044,
+    120.044,
+    120.044
+   ],
+   "gaps": [
+    79.794,
+    84.791,
+    110.158
+   ],
+   "extras": [
+    [
+     1,
+     5407,
+     78
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 18,
+   "anchors": "a029bfd71363f575969bf80c029c42421f56393d80d198b7ca97cf41c2e5f1d1"
+  },
+  {
+   "job": "16-circle",
+   "index": 163,
+   "old": "808d9aada4c5d3763dcf8302d9dec6ad193d9cddcc349fc9a9715abaac2e629a",
+   "new": "cebb883213d6a27720337dc2c529ff22979291e90fe04cddcddceb28ce50dddb",
+   "eligible": 43,
+   "joined_after_one": 1,
+   "declined": 2,
+   "mode": "circle",
+   "groups": 49,
+   "added": 1,
+   "seams": [
+    84.20468958333333
+   ],
+   "attacks": 50,
+   "contact_ms": [
+    168.804,
+    168.804,
+    168.804
+   ],
+   "gaps": [
+    79.346,
+    84.762,
+    105.794
+   ],
+   "extras": [
+    [
+     0,
+     2568,
+     78
+    ]
+   ],
+   "events_with_join": [
+    0
+   ],
+   "max_held": 3,
+   "directions": 30,
+   "anchors": "8ec68fbebd94c0912a0f3fa8e969f91c6b248cab56bf0ed4675167cd38d263c6"
+  },
+  {
+   "job": "16-fan",
+   "index": 164,
+   "old": "ed1bfd63a87be46843bd613fecc30ee7ffbfd8135bc4a3cab8b824076f9e243c",
+   "new": "25302676544465b0b4a1c1638c589156f9bf706d80446fed904d5c5fb2b57671",
+   "eligible": 43,
+   "joined_after_one": 1,
+   "declined": 1,
+   "mode": "fan",
+   "groups": 49,
+   "added": 1,
+   "seams": [
+    118.786178125
+   ],
+   "attacks": 50,
+   "contact_ms": [
+    136.132,
+    136.132,
+    136.132
+   ],
+   "gaps": [
+    80.123,
+    87.467,
+    118.786
+   ],
+   "extras": [
+    [
+     0,
+     2630,
+     66
+    ]
+   ],
+   "events_with_join": [
+    0
+   ],
+   "max_held": 3,
+   "directions": 32,
+   "anchors": "1aa45648a5d77ab0fd9099bf4902e0a8bbe9bf0aae9b78b87fe0b40e41b8de52"
+  },
+  {
+   "job": "16-arc",
+   "index": 165,
+   "old": "2daa5f09c00558f7f9b69041c2208f42e058a7e31c92b60d42833b07495f991c",
+   "new": "071892da9e0f4f83cffd6d3ec6fc384bc146998c8901a2234322f0fd7f9fed86",
+   "eligible": 42,
+   "declined": 1,
+   "joined_after_one": 1,
+   "mode": "arc",
+   "groups": 48,
+   "added": 1,
+   "seams": [
+    80.53054791666666
+   ],
+   "attacks": 49,
+   "contact_ms": [
+    156.049,
+    156.049,
+    156.049
+   ],
+   "gaps": [
+    79.79,
+    84.791,
+    110.462
+   ],
+   "extras": [
+    [
+     1,
+     5407,
+     71
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 15,
+   "anchors": "9f5dd78757e120648fc666a3b6781500d3056090b10176b2604c3bed3b3ec38f"
+  },
+  {
+   "job": "16-neighbor",
+   "index": 166,
+   "old": "dd0bbf254df0b94555cf8415e730329623ba64e1357fe7bc990afbc328ff7979",
+   "new": "4cca57f7379319033ba1519f7d234a9e7164034e6bfe16b481b6980dd75eac25",
+   "eligible": 40,
+   "bridge": 1,
+   "joined_after_one": 1,
+   "mode": "wave",
+   "groups": 48,
+   "added": 1,
+   "seams": [
+    123.651403125
+   ],
+   "attacks": 49,
+   "contact_ms": [
+    120.044,
+    120.044,
+    120.044
+   ],
+   "gaps": [
+    79.794,
+    85.443,
+    123.651
+   ],
+   "extras": [
+    [
+     1,
+     5437,
+     66
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 18,
+   "anchors": "20d944a1587f8f7722f38f4afc6a03d3c0fe07f7c0e122d1a40c08a4df764543"
+  },
+  {
+   "job": "16-repeat",
+   "index": 167,
+   "old": "22966713f8e433e68d51b81b30bd1766000073a2acb8b6db43311190f13f1e39",
+   "new": "ab69d216adf3ed179ff9472127c646e483f23f48c173f5139417a151cd144885",
+   "eligible": 40,
+   "bridge": 1,
+   "joined_after_one": 1,
+   "mode": "wave",
+   "groups": 48,
+   "added": 1,
+   "seams": [
+    156.94824791666667
+   ],
+   "attacks": 49,
+   "contact_ms": [
+    120.274,
+    120.274,
+    120.274
+   ],
+   "gaps": [
+    79.947,
+    84.899,
+    156.948
+   ],
+   "extras": [
+    [
+     1,
+     5461,
+     66
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 17,
+   "anchors": "0148a9d831aa645d792baf6ee5d3235629d582b31147af48742ed29256e7666c"
+  },
+  {
+   "job": "17-wave",
+   "index": 172,
+   "old": "7e888c3f93f1e9ba28f4da80149ad75ff41a09fefcfc6be7c59045ac2d4bc0ca",
+   "new": "ebbb2cd256dca88864a44815aee7ef223c815a2c11fc4666d4b05d6d0ae4c972",
+   "eligible": 42,
+   "declined": 1,
+   "joined_after_one": 1,
+   "mode": "wave",
+   "groups": 48,
+   "added": 1,
+   "seams": [
+    107.41021666666667
+   ],
+   "attacks": 49,
+   "contact_ms": [
+    120.044,
+    120.044,
+    120.044
+   ],
+   "gaps": [
+    79.794,
+    84.791,
+    110.158
+   ],
+   "extras": [
+    [
+     1,
+     5407,
+     78
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 18,
+   "anchors": "a029bfd71363f575969bf80c029c42421f56393d80d198b7ca97cf41c2e5f1d1"
+  },
+  {
+   "job": "17-circle",
+   "index": 173,
+   "old": "f209195e6552c50972c659c71ae4e3e4ab095b967cfe8ca51cd13455b8fbdb1b",
+   "new": "c06967bd17260310856182acaeec76e81ff3b0e0e4a7261944d1b8c3227d5a38",
+   "eligible": 43,
+   "joined_after_one": 1,
+   "declined": 2,
+   "mode": "circle",
+   "groups": 49,
+   "added": 1,
+   "seams": [
+    84.20468958333333
+   ],
+   "attacks": 50,
+   "contact_ms": [
+    168.804,
+    168.804,
+    168.804
+   ],
+   "gaps": [
+    79.346,
+    84.762,
+    105.794
+   ],
+   "extras": [
+    [
+     0,
+     2568,
+     78
+    ]
+   ],
+   "events_with_join": [
+    0
+   ],
+   "max_held": 3,
+   "directions": 30,
+   "anchors": "8ec68fbebd94c0912a0f3fa8e969f91c6b248cab56bf0ed4675167cd38d263c6"
+  },
+  {
+   "job": "17-fan",
+   "index": 174,
+   "old": "312663c0849482c61ed5c189957eaba53d721f36797e4655ca65bb2c053da8db",
+   "new": "f195e0fdac76852826815cf89a074494ed4b35fb71246ff6315a3fac90c7d833",
+   "eligible": 43,
+   "joined_after_one": 1,
+   "declined": 1,
+   "mode": "fan",
+   "groups": 49,
+   "added": 1,
+   "seams": [
+    118.786178125
+   ],
+   "attacks": 50,
+   "contact_ms": [
+    136.132,
+    136.132,
+    136.132
+   ],
+   "gaps": [
+    80.123,
+    87.467,
+    118.786
+   ],
+   "extras": [
+    [
+     0,
+     2630,
+     66
+    ]
+   ],
+   "events_with_join": [
+    0
+   ],
+   "max_held": 3,
+   "directions": 32,
+   "anchors": "1aa45648a5d77ab0fd9099bf4902e0a8bbe9bf0aae9b78b87fe0b40e41b8de52"
+  },
+  {
+   "job": "17-arc",
+   "index": 175,
+   "old": "72703beccf9da017a2157178e1b2b18d7e125ff510f6b2b5c78ccc160602f1e1",
+   "new": "c2b6cce7f351ae30a12768969b9b96dff7f7a5690a103943b2acd83fc8aeeeae",
+   "eligible": 42,
+   "declined": 1,
+   "joined_after_one": 1,
+   "mode": "arc",
+   "groups": 48,
+   "added": 1,
+   "seams": [
+    80.53054791666666
+   ],
+   "attacks": 49,
+   "contact_ms": [
+    156.049,
+    156.049,
+    156.049
+   ],
+   "gaps": [
+    79.79,
+    84.791,
+    110.462
+   ],
+   "extras": [
+    [
+     1,
+     5407,
+     71
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 15,
+   "anchors": "9f5dd78757e120648fc666a3b6781500d3056090b10176b2604c3bed3b3ec38f"
+  },
+  {
+   "job": "17-neighbor",
+   "index": 176,
+   "old": "c8e2ed346cdd1e75e15174ed4d0494ba78d11f8784463d1b44cbf77d4f637f2c",
+   "new": "b6d307cc738365c0f1bf96efb7a2069ea44a66dd658f6ef9808c30f7f33ea4a9",
+   "eligible": 40,
+   "bridge": 1,
+   "joined_after_one": 1,
+   "mode": "wave",
+   "groups": 48,
+   "added": 1,
+   "seams": [
+    123.651403125
+   ],
+   "attacks": 49,
+   "contact_ms": [
+    120.044,
+    120.044,
+    120.044
+   ],
+   "gaps": [
+    79.794,
+    85.443,
+    123.651
+   ],
+   "extras": [
+    [
+     1,
+     5437,
+     66
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 18,
+   "anchors": "20d944a1587f8f7722f38f4afc6a03d3c0fe07f7c0e122d1a40c08a4df764543"
+  },
+  {
+   "job": "17-repeat",
+   "index": 177,
+   "old": "5b87793e288d9518ac41e481b4550b22970017676165ec8bcbccfc705915f7d4",
+   "new": "399149949bf3eb2d53a580109de602a6275264d9882aca5fc89aeb677db829d1",
+   "eligible": 40,
+   "bridge": 1,
+   "joined_after_one": 1,
+   "mode": "wave",
+   "groups": 48,
+   "added": 1,
+   "seams": [
+    156.94824791666667
+   ],
+   "attacks": 49,
+   "contact_ms": [
+    120.274,
+    120.274,
+    120.274
+   ],
+   "gaps": [
+    79.947,
+    84.899,
+    156.948
+   ],
+   "extras": [
+    [
+     1,
+     5461,
+     66
+    ]
+   ],
+   "events_with_join": [
+    1
+   ],
+   "max_held": 3,
+   "directions": 17,
+   "anchors": "0148a9d831aa645d792baf6ee5d3235629d582b31147af48742ed29256e7666c"
+  },
+  {
+   "job": "18-wave",
+   "index": 182,
+   "old": "fdb8cc797ed4a5db23f1455ca42b5545c5ef3b6a7f4d5fa58630ce0d0d435ca7",
+   "new": "9ddcd583e20cccabf73493bfc45e46317d6930429265fb070ce5210a20ba8e0f",
+   "eligible": 38,
+   "mode": "wave",
+   "groups": 44,
+   "added": 0,
+   "seams": [
+    129.59755
+   ],
+   "attacks": 44,
+   "contact_ms": [],
+   "gaps": [
+    79.926,
+    84.249,
+    129.598
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 15,
+   "anchors": "f603042b6ff591e8682f2a6f128b87d97f1dda1bad978b9032ea6d838e369323"
+  },
+  {
+   "job": "18-circle",
+   "index": 183,
+   "old": "f4df906e301ae1b13421f15ad997fbb1a4dc4a080e46fbabc982a9496875d242",
+   "new": "f4df906e301ae1b13421f15ad997fbb1a4dc4a080e46fbabc982a9496875d242",
+   "eligible": 37,
+   "mode": "circle",
+   "groups": 43,
+   "added": 0,
+   "seams": [
+    141.55960729166668
+   ],
+   "attacks": 43,
+   "contact_ms": [],
+   "gaps": [
+    80.587,
+    86.484,
+    141.56
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 27,
+   "anchors": "64160b8f8839763987f5d54ca437cb9dff68b839e938c0e460d24c1212e169da"
+  },
+  {
+   "job": "18-fan",
+   "index": 184,
+   "old": "65707222a7418aefd339c33a257dc2bed5bf7193c2a360689b8127de03e84404",
+   "new": "65707222a7418aefd339c33a257dc2bed5bf7193c2a360689b8127de03e84404",
+   "eligible": 37,
+   "mode": "fan",
+   "groups": 43,
+   "added": 0,
+   "seams": [
+    99.965425
+   ],
+   "attacks": 43,
+   "contact_ms": [],
+   "gaps": [
+    79.942,
+    86.8,
+    123.517
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 28,
+   "anchors": "5630428ec0c61c29c4123134a54d6aa46d248229e71dc2c780b58c969e3958c0"
+  },
+  {
+   "job": "18-arc",
+   "index": 185,
+   "old": "81c398825bd3274839e6128a469171d59ae03c472a4dee30f900ac4f88d23399",
+   "new": "81c398825bd3274839e6128a469171d59ae03c472a4dee30f900ac4f88d23399",
+   "eligible": 38,
+   "mode": "arc",
+   "groups": 44,
+   "added": 0,
+   "seams": [
+    81.28363541666667
+   ],
+   "attacks": 44,
+   "contact_ms": [],
+   "gaps": [
+    79.251,
+    87.14,
+    103.526
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 15,
+   "anchors": "5da5009cc4f30e3be02a659cb04789c8741e0895c1b931e002ad66f522d2d30a"
+  },
+  {
+   "job": "18-neighbor",
+   "index": 186,
+   "old": "d5df20e0c3d00b7ac3eddc2bab3f8028e2787b5d1bd2837ab3299ef555bc10b9",
+   "new": "bf692a3a33cea3b9afc8413fb189c6fbc22b14c88d24f065fa616b31eb6ae754",
+   "eligible": 36,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 44,
+   "added": 0,
+   "seams": [
+    140.73478125
+   ],
+   "attacks": 44,
+   "contact_ms": [],
+   "gaps": [
+    79.926,
+    84.249,
+    140.735
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 18,
+   "anchors": "516ec9921113d0fab9f4cf3b02897c27f2972be07779c4a0a7578932e3d1028f"
+  },
+  {
+   "job": "18-repeat",
+   "index": 187,
+   "old": "dca9366aff2f35ce858f1f8451180f37e7db3639e159003f3e7e35d710c81534",
+   "new": "1d84ff6ca0ae97dbc463f6572e3080040692fad725674138f3191a6fd3cba8ce",
+   "eligible": 36,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 44,
+   "added": 0,
+   "seams": [
+    156.53211145833333
+   ],
+   "attacks": 44,
+   "contact_ms": [],
+   "gaps": [
+    79.423,
+    84.249,
+    156.532
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 15,
+   "anchors": "a53f897a406718af8fd2d7ecf16ade0b72f7307050433f409fff7b2dd91d37fd"
+  },
+  {
+   "job": "19-wave",
+   "index": 192,
+   "old": "7a5df38587a9a59a106df6545f1b10dae2ab3a40aa8a02af1929864e39c8d122",
+   "new": "75f5fcf9680911d526c3e5459968135d9e7207b8714e73dea0dd46696e086161",
+   "eligible": 38,
+   "mode": "wave",
+   "groups": 44,
+   "added": 0,
+   "seams": [
+    129.59755
+   ],
+   "attacks": 44,
+   "contact_ms": [],
+   "gaps": [
+    79.926,
+    84.249,
+    129.598
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 15,
+   "anchors": "f603042b6ff591e8682f2a6f128b87d97f1dda1bad978b9032ea6d838e369323"
+  },
+  {
+   "job": "19-circle",
+   "index": 193,
+   "old": "e821ed65d89890ca083c48b8f90c6fe0105ecc943f8135de8efaadd9c8cbf73b",
+   "new": "e821ed65d89890ca083c48b8f90c6fe0105ecc943f8135de8efaadd9c8cbf73b",
+   "eligible": 37,
+   "mode": "circle",
+   "groups": 43,
+   "added": 0,
+   "seams": [
+    141.55960729166668
+   ],
+   "attacks": 43,
+   "contact_ms": [],
+   "gaps": [
+    80.587,
+    86.484,
+    141.56
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 27,
+   "anchors": "64160b8f8839763987f5d54ca437cb9dff68b839e938c0e460d24c1212e169da"
+  },
+  {
+   "job": "19-fan",
+   "index": 194,
+   "old": "cd4ee6fe1ab0e25c53bec6c99a644658d671a6c53c3216e16118d2ba41ca7e82",
+   "new": "cd4ee6fe1ab0e25c53bec6c99a644658d671a6c53c3216e16118d2ba41ca7e82",
+   "eligible": 37,
+   "mode": "fan",
+   "groups": 43,
+   "added": 0,
+   "seams": [
+    99.965425
+   ],
+   "attacks": 43,
+   "contact_ms": [],
+   "gaps": [
+    79.942,
+    86.8,
+    123.517
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 28,
+   "anchors": "5630428ec0c61c29c4123134a54d6aa46d248229e71dc2c780b58c969e3958c0"
+  },
+  {
+   "job": "19-arc",
+   "index": 195,
+   "old": "00e6a61c777fbf52a55f77e7b811e10b62e079578483eb2ad408ac682d6b57e1",
+   "new": "00e6a61c777fbf52a55f77e7b811e10b62e079578483eb2ad408ac682d6b57e1",
+   "eligible": 38,
+   "mode": "arc",
+   "groups": 44,
+   "added": 0,
+   "seams": [
+    81.28363541666667
+   ],
+   "attacks": 44,
+   "contact_ms": [],
+   "gaps": [
+    79.251,
+    87.14,
+    103.526
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 15,
+   "anchors": "5da5009cc4f30e3be02a659cb04789c8741e0895c1b931e002ad66f522d2d30a"
+  },
+  {
+   "job": "19-neighbor",
+   "index": 196,
+   "old": "e3a6a90f8425062342b9019a67690053203e80d8dc66c431f8f49ef29a58e655",
+   "new": "f53ca01c2bb0c205eb4382396249ae8f0eca3d9bd8a6cdf7dc8e3ac17f00cbc0",
+   "eligible": 36,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 44,
+   "added": 0,
+   "seams": [
+    140.73478125
+   ],
+   "attacks": 44,
+   "contact_ms": [],
+   "gaps": [
+    79.926,
+    84.249,
+    140.735
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 18,
+   "anchors": "516ec9921113d0fab9f4cf3b02897c27f2972be07779c4a0a7578932e3d1028f"
+  },
+  {
+   "job": "19-repeat",
+   "index": 197,
+   "old": "5e741ed261d71041090b3d92bd243397da39c5030b6664cfe2c2719af0faa120",
+   "new": "a45f963cbc88becc41218fa38d013815b7d79a2ddc81711f7751f5cd2a6d92f5",
+   "eligible": 36,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 44,
+   "added": 0,
+   "seams": [
+    156.53211145833333
+   ],
+   "attacks": 44,
+   "contact_ms": [],
+   "gaps": [
+    79.423,
+    84.249,
+    156.532
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 15,
+   "anchors": "a53f897a406718af8fd2d7ecf16ade0b72f7307050433f409fff7b2dd91d37fd"
+  },
+  {
+   "job": "20-wave",
+   "index": 202,
+   "old": "b8aee7e9c1adffb04ed66244d75b8f32b8751d89df0c7a9d958ec192d618bd3a",
+   "new": "2543df861e5d3611aa94a345d6289d3b2c3da8002d3ea5edc56481bc01760258",
+   "eligible": 53,
+   "mode": "wave",
+   "groups": 59,
+   "added": 0,
+   "seams": [
+    81.411078125
+   ],
+   "attacks": 59,
+   "contact_ms": [],
+   "gaps": [
+    79.492,
+    84.851,
+    108.967
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 28,
+   "anchors": "c342908712516424612ca15eff03d7a54c9c995d6ea92b018d8088f1dcd01752"
+  },
+  {
+   "job": "20-circle",
+   "index": 203,
+   "old": "b08999c2a1f351bd8ddef5905e2e2d38de6257ce79a1e93ba649a15aa41ce444",
+   "new": "b08999c2a1f351bd8ddef5905e2e2d38de6257ce79a1e93ba649a15aa41ce444",
+   "eligible": 53,
+   "mode": "circle",
+   "groups": 59,
+   "added": 0,
+   "seams": [
+    118.88519270833334
+   ],
+   "attacks": 59,
+   "contact_ms": [],
+   "gaps": [
+    79.233,
+    84.297,
+    118.885
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 38,
+   "anchors": "9f9ee1d85812dfe4f2f78d2a32899d6395db3e0e017b62120d40aee050825ea1"
+  },
+  {
+   "job": "20-fan",
+   "index": 204,
+   "old": "1e688f8b42578b2e2e70644747a0e0a744b6122d0dcf4a1c9c795d6ffa9884a0",
+   "new": "1e688f8b42578b2e2e70644747a0e0a744b6122d0dcf4a1c9c795d6ffa9884a0",
+   "eligible": 54,
+   "mode": "fan",
+   "groups": 60,
+   "added": 0,
+   "seams": [
+    83.172646875
+   ],
+   "attacks": 60,
+   "contact_ms": [],
+   "gaps": [
+    80.133,
+    83.065,
+    99.142
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 39,
+   "anchors": "73d714d7f0deef1f4b81eeaf745422b945266b1a71c0549ddb8cd204c24ca26b"
+  },
+  {
+   "job": "20-arc",
+   "index": 205,
+   "old": "0872c8cde96a6bba1efa13e6448e98ba6ec9242ce95ef86f8ce3c1dbbbc2c96a",
+   "new": "0872c8cde96a6bba1efa13e6448e98ba6ec9242ce95ef86f8ce3c1dbbbc2c96a",
+   "eligible": 53,
+   "mode": "arc",
+   "groups": 59,
+   "added": 0,
+   "seams": [
+    87.55467291666666
+   ],
+   "attacks": 59,
+   "contact_ms": [],
+   "gaps": [
+    79.492,
+    85.179,
+    106.697
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 24,
+   "anchors": "d705c8da78a045ad48108ebd7df15afc059466d672a7c76a7e5d30ee8f0adc13"
+  },
+  {
+   "job": "20-neighbor",
+   "index": 206,
+   "old": "5d0a407ddac9a019526cb68d97cf151544069d903c49a9cafaef62a320637034",
+   "new": "5d0a407ddac9a019526cb68d97cf151544069d903c49a9cafaef62a320637034",
+   "eligible": 51,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 59,
+   "added": 0,
+   "seams": [
+    81.411078125
+   ],
+   "attacks": 59,
+   "contact_ms": [],
+   "gaps": [
+    79.492,
+    84.851,
+    108.967
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 28,
+   "anchors": "211e8c245884dd727323e2a118919e8034fe722ea90cc0c0102e5590ba8e8853"
+  },
+  {
+   "job": "20-repeat",
+   "index": 207,
+   "old": "1fa132c7fc0ef65f42c25d1e72b78ea690ebc4c69567452c1a66bcefdd031cca",
+   "new": "b4438b2440e3216f40d7e4537e11ed63648f8d41eaf3253c5beeb01acfe38e61",
+   "eligible": 50,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 58,
+   "added": 0,
+   "seams": [
+    176.158790625
+   ],
+   "attacks": 58,
+   "contact_ms": [],
+   "gaps": [
+    79.492,
+    84.851,
+    176.159
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 26,
+   "anchors": "0081642d1a880e5985db7ed11c096f5b9f700b3a5e538feb0a8e33f06b600a1d"
+  },
+  {
+   "job": "21-wave",
+   "index": 212,
+   "old": "ca6abdd84d5f2c66c7820cd0b28819eb071838c601923b690aabf915d5dda024",
+   "new": "b8e202cb90b15bf2737dc321eceffb53302487f29cf152f9ff3054faa21b3b7c",
+   "eligible": 53,
+   "mode": "wave",
+   "groups": 59,
+   "added": 0,
+   "seams": [
+    81.411078125
+   ],
+   "attacks": 59,
+   "contact_ms": [],
+   "gaps": [
+    79.492,
+    84.851,
+    108.967
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 28,
+   "anchors": "c342908712516424612ca15eff03d7a54c9c995d6ea92b018d8088f1dcd01752"
+  },
+  {
+   "job": "21-circle",
+   "index": 213,
+   "old": "c9d10dc7a33b429116ee8e932e2a462c294101389ec4309101856aa11d51b309",
+   "new": "c9d10dc7a33b429116ee8e932e2a462c294101389ec4309101856aa11d51b309",
+   "eligible": 53,
+   "mode": "circle",
+   "groups": 59,
+   "added": 0,
+   "seams": [
+    118.88519270833334
+   ],
+   "attacks": 59,
+   "contact_ms": [],
+   "gaps": [
+    79.233,
+    84.297,
+    118.885
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 38,
+   "anchors": "9f9ee1d85812dfe4f2f78d2a32899d6395db3e0e017b62120d40aee050825ea1"
+  },
+  {
+   "job": "21-fan",
+   "index": 214,
+   "old": "b2562ee73acb3f83d23c3ef65219b914878789adfee7f92621d70e89ac04e87f",
+   "new": "b2562ee73acb3f83d23c3ef65219b914878789adfee7f92621d70e89ac04e87f",
+   "eligible": 54,
+   "mode": "fan",
+   "groups": 60,
+   "added": 0,
+   "seams": [
+    83.172646875
+   ],
+   "attacks": 60,
+   "contact_ms": [],
+   "gaps": [
+    80.133,
+    83.065,
+    99.142
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 39,
+   "anchors": "73d714d7f0deef1f4b81eeaf745422b945266b1a71c0549ddb8cd204c24ca26b"
+  },
+  {
+   "job": "21-arc",
+   "index": 215,
+   "old": "27526488a44539b3c22790eb5f55655acdaf53a054b2a5d307b75364b891c17b",
+   "new": "27526488a44539b3c22790eb5f55655acdaf53a054b2a5d307b75364b891c17b",
+   "eligible": 53,
+   "mode": "arc",
+   "groups": 59,
+   "added": 0,
+   "seams": [
+    87.55467291666666
+   ],
+   "attacks": 59,
+   "contact_ms": [],
+   "gaps": [
+    79.492,
+    85.179,
+    106.697
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 24,
+   "anchors": "d705c8da78a045ad48108ebd7df15afc059466d672a7c76a7e5d30ee8f0adc13"
+  },
+  {
+   "job": "21-neighbor",
+   "index": 216,
+   "old": "fd31822580000dd9ac6be73a97b1a89329d5c2edf5a114bd4ef613fb7fc0ec68",
+   "new": "fd31822580000dd9ac6be73a97b1a89329d5c2edf5a114bd4ef613fb7fc0ec68",
+   "eligible": 51,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 59,
+   "added": 0,
+   "seams": [
+    81.411078125
+   ],
+   "attacks": 59,
+   "contact_ms": [],
+   "gaps": [
+    79.492,
+    84.851,
+    108.967
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 28,
+   "anchors": "211e8c245884dd727323e2a118919e8034fe722ea90cc0c0102e5590ba8e8853"
+  },
+  {
+   "job": "21-repeat",
+   "index": 217,
+   "old": "6a9670dba3ee0320a36e1fa9fb5418baee256766aa6760fb96020e3c0b280df9",
+   "new": "6ded03737319e890714a7da5dc9ab4d453a974f14d68f48c9fb17cd3c7e93653",
+   "eligible": 50,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 58,
+   "added": 0,
+   "seams": [
+    176.158790625
+   ],
+   "attacks": 58,
+   "contact_ms": [],
+   "gaps": [
+    79.492,
+    84.851,
+    176.159
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 26,
+   "anchors": "0081642d1a880e5985db7ed11c096f5b9f700b3a5e538feb0a8e33f06b600a1d"
+  },
+  {
+   "job": "22-ordinary",
+   "index": 221,
+   "old": "30e8fb2b3f26373df1f82d0e2ba2d8882e6cc7e7c67d8f2575a1ebffa48e446a",
+   "new": "896495abb8cf83c2f05850b2d323bb244e8da98b7054163b3d4cb2cd367517fd",
+   "eligible": 73,
+   "mode": "wave",
+   "groups": 81,
+   "added": 0,
+   "seams": [
+    116.008953125,
+    83.31921354166667
+   ],
+   "attacks": 81,
+   "contact_ms": [],
+   "gaps": [
+    80.446,
+    84.403,
+    120.79
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 33,
+   "anchors": "e2059bdffe69a81038348da7e97217223494fd75a56e7f193582b15f93cea47a"
+  },
+  {
+   "job": "22-wave",
+   "index": 222,
+   "old": "f90afcb31bbc7bdba6ee8ed8ecf3b12b0f0be9024a1acd7a6b9a8b90232d80a8",
+   "new": "5e83a8dfccb4ef0b09d74c5fe217240b961c518718bcfb6c5c75df4586374cbb",
+   "eligible": 50,
+   "mode": "wave",
+   "groups": 56,
+   "added": 0,
+   "seams": [
+    116.008953125
+   ],
+   "attacks": 56,
+   "contact_ms": [],
+   "gaps": [
+    80.446,
+    84.061,
+    116.009
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 21,
+   "anchors": "e5061d70ccaf4d8eb06dcaa098c75bd42d988c1bea83817c639b0b6c94be310a"
+  },
+  {
+   "job": "22-circle",
+   "index": 223,
+   "old": "3fc5fcd1c04e0144e3ae7be3cc3b3170a73f6b02c71ba96c6d45fa44e297d63c",
+   "new": "3fc5fcd1c04e0144e3ae7be3cc3b3170a73f6b02c71ba96c6d45fa44e297d63c",
+   "eligible": 49,
+   "mode": "circle",
+   "groups": 55,
+   "added": 0,
+   "seams": [
+    147.06955
+   ],
+   "attacks": 55,
+   "contact_ms": [],
+   "gaps": [
+    79.542,
+    84.513,
+    147.07
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 34,
+   "anchors": "3319202c4f67c41841cef357262f8a902eb59d8f4890a4b385abc95e6811a4a7"
+  },
+  {
+   "job": "22-fan",
+   "index": 224,
+   "old": "f8d77f66a41b28477bb5577b848eed963c108d82f88cd33067b27e04348e2229",
+   "new": "f8d77f66a41b28477bb5577b848eed963c108d82f88cd33067b27e04348e2229",
+   "eligible": 50,
+   "mode": "fan",
+   "groups": 56,
+   "added": 0,
+   "seams": [
+    105.39206458333334
+   ],
+   "attacks": 56,
+   "contact_ms": [],
+   "gaps": [
+    79.542,
+    83.157,
+    105.392
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 36,
+   "anchors": "4b6c59fa4177bce7b3ff0f62c90f2b90decdaa8ef9648ef6d066893867fa47c5"
+  },
+  {
+   "job": "22-arc",
+   "index": 225,
+   "old": "be5a6367535507663ae6d227e93b650469f60406c3bb4fab38cfc4a28640698e",
+   "new": "be5a6367535507663ae6d227e93b650469f60406c3bb4fab38cfc4a28640698e",
+   "eligible": 48,
+   "mode": "arc",
+   "groups": 54,
+   "added": 0,
+   "seams": [
+    118.83713333333333
+   ],
+   "attacks": 54,
+   "contact_ms": [],
+   "gaps": [
+    79.683,
+    87.572,
+    118.837
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 18,
+   "anchors": "9513688c3234899a8585c19c49a1e177b9eb248f83da8d2cf73a3a7e2e0681cb"
+  },
+  {
+   "job": "22-neighbor",
+   "index": 226,
+   "old": "caf588f3ae5cdc3d015c4e836c976c1b7422c0b2ace900e9ff319e126dcc984a",
+   "new": "c05d83d43be5c7f06342fc495c6749d5cc11e834cdfe61ea53f56c7a79b35eae",
+   "eligible": 48,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 56,
+   "added": 0,
+   "seams": [
+    128.630003125
+   ],
+   "attacks": 56,
+   "contact_ms": [],
+   "gaps": [
+    79.67,
+    84.061,
+    128.63
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 22,
+   "anchors": "0e066ba815c738a42496df499ec720a01422368ba2f450e546f31550492651f8"
+  },
+  {
+   "job": "22-repeat",
+   "index": 227,
+   "old": "4596de9347e07bd89361740b162c1425a4dee3457bc40f1ee008789bdd7c0a10",
+   "new": "1dcbda89b21d666b97f5f59727e8d798e29a3c7d3a62318588effc71d03a0c2b",
+   "eligible": 48,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 56,
+   "added": 0,
+   "seams": [
+    157.12581354166667
+   ],
+   "attacks": 56,
+   "contact_ms": [],
+   "gaps": [
+    79.823,
+    84.061,
+    157.126
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 19,
+   "anchors": "fafd80d2b858689d7b5effc3080568f1cbcea5e019a8515c8ff56302619fd657"
+  },
+  {
+   "job": "23-wave",
+   "index": 232,
+   "old": "a8b4d32ae03fbf0530014323bdfbb3fda181574cce05368cec0249280d586e49",
+   "new": "b0abfcf745134f86c2a446bcfb69dd872cdc49cf315f25b7b8eeaa20bd90bd40",
+   "eligible": 50,
+   "mode": "wave",
+   "groups": 56,
+   "added": 0,
+   "seams": [
+    116.008953125
+   ],
+   "attacks": 56,
+   "contact_ms": [],
+   "gaps": [
+    80.446,
+    84.061,
+    116.009
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 21,
+   "anchors": "e5061d70ccaf4d8eb06dcaa098c75bd42d988c1bea83817c639b0b6c94be310a"
+  },
+  {
+   "job": "23-circle",
+   "index": 233,
+   "old": "821d4ed317de20f618b0f5154e8657e2197c0d831ee015b6d7c4288dcbb3dd57",
+   "new": "821d4ed317de20f618b0f5154e8657e2197c0d831ee015b6d7c4288dcbb3dd57",
+   "eligible": 49,
+   "mode": "circle",
+   "groups": 55,
+   "added": 0,
+   "seams": [
+    147.06955
+   ],
+   "attacks": 55,
+   "contact_ms": [],
+   "gaps": [
+    79.542,
+    84.513,
+    147.07
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 34,
+   "anchors": "3319202c4f67c41841cef357262f8a902eb59d8f4890a4b385abc95e6811a4a7"
+  },
+  {
+   "job": "23-fan",
+   "index": 234,
+   "old": "8e2438f0e44b52b4552fefe83579c845498c8144dab74d501a54f8b6ad0fdda5",
+   "new": "8e2438f0e44b52b4552fefe83579c845498c8144dab74d501a54f8b6ad0fdda5",
+   "eligible": 50,
+   "mode": "fan",
+   "groups": 56,
+   "added": 0,
+   "seams": [
+    105.39206458333334
+   ],
+   "attacks": 56,
+   "contact_ms": [],
+   "gaps": [
+    79.542,
+    83.157,
+    105.392
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 36,
+   "anchors": "4b6c59fa4177bce7b3ff0f62c90f2b90decdaa8ef9648ef6d066893867fa47c5"
+  },
+  {
+   "job": "23-arc",
+   "index": 235,
+   "old": "72c600b1e561c643d517fd5db28494c44d4a521c23d2997ba266822391c1eef5",
+   "new": "72c600b1e561c643d517fd5db28494c44d4a521c23d2997ba266822391c1eef5",
+   "eligible": 48,
+   "mode": "arc",
+   "groups": 54,
+   "added": 0,
+   "seams": [
+    118.83713333333333
+   ],
+   "attacks": 54,
+   "contact_ms": [],
+   "gaps": [
+    79.683,
+    87.572,
+    118.837
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 18,
+   "anchors": "9513688c3234899a8585c19c49a1e177b9eb248f83da8d2cf73a3a7e2e0681cb"
+  },
+  {
+   "job": "23-neighbor",
+   "index": 236,
+   "old": "07d74266217a6d4e77f1bcb875aab08c2e5f575db4e083fb93fd1b53e428bb77",
+   "new": "a460b2dcf4b8952819b64dfd78ae6b00a20c2b5683467377a3d21e8c393070d9",
+   "eligible": 48,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 56,
+   "added": 0,
+   "seams": [
+    128.630003125
+   ],
+   "attacks": 56,
+   "contact_ms": [],
+   "gaps": [
+    79.67,
+    84.061,
+    128.63
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 22,
+   "anchors": "0e066ba815c738a42496df499ec720a01422368ba2f450e546f31550492651f8"
+  },
+  {
+   "job": "23-repeat",
+   "index": 237,
+   "old": "75fd99bad28144ece12099e50b1b81521dffdfd7a0afbc2a73bc4f0b1ed12700",
+   "new": "3bd0f49257cb2dec27ad1696d11617eefe628c267c4a815ab813ddab9095677a",
+   "eligible": 48,
+   "bridge": 1,
+   "mode": "wave",
+   "groups": 56,
+   "added": 0,
+   "seams": [
+    157.12581354166667
+   ],
+   "attacks": 56,
+   "contact_ms": [],
+   "gaps": [
+    79.823,
+    84.061,
+    157.126
+   ],
+   "extras": [],
+   "events_with_join": [],
+   "max_held": 0,
+   "directions": 19,
+   "anchors": "fafd80d2b858689d7b5effc3080568f1cbcea5e019a8515c8ff56302619fd657"
+  }
+ ]
+}

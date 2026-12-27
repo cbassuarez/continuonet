@@ -1,0 +1,12 @@
+# R059 · Free timing inside the gesture
+
+```text
+I want the chord changes to keep speaking while an arpeggio runs through them. The sweep and the shake sound too slow and I can count their subdivisions. Let the moving fingers set their own pace and keep moving over changes of harmony. Keep the resolution audible and leave the last sonority time to ring. Show me the difference on the same bass and seed in the ordinary player.
+```
+
+This supersedes the proposed intervention on interior dance beats. The three independent studies of title, common keys and generated pulses stand separately. No new title preference. Compare to R058 before considering another model of dance.
+
+* A small displacement around a subdivision still follows the subdivision. Generate the extended roll in elapsed time, carrying a continuous clock over changes of harmony. Test several tempi and meters with the same seed. Within an uninterrupted run with room to continue, the underlying intervals must be independent of the written clock. Allow an extra moment to release or repeat a key. Keep a contrasting slower entry and turning motion. Do not weaken the return, lift or travel tests.
+* Preserve the measured short spreads. Distinguish an ordinary broken grip from a written division with specified proportions. Make free broken grips independent of the chord length where space allows. For moving endings preserve the arrival, use interattack timing in seconds and let the final grip ring. Keep the learned shake shape and adjust the playing speed using real trills. Do not train a wave speed on a three-key grip.
+* Target median continuous gaps under 100 ms and faster than the prior ordinary wave. For shakes target an interior median under 95 ms with individual variation, retaining time for preparation and release. Measure emitted notes at the actual tempo changes. Report any differences on the established 400 requests, required destinations and directed motions, and the previously delivered native and adapter examples. Distinguish a legal refusal from a silently changed note. Test forced as well as spontaneous rolls, endings and a regular mid-phrase trill. Check the site worker and listenable renders of the same cases. A changed hash alone counts for none of this.
+* The familiar panels and recorded works have been exposed in earlier rounds. This is a player adjustment to user direction. It cannot establish preference, generalization to other musicians or a historical rule. No blind ratings or new public controls.

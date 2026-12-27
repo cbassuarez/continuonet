@@ -1,0 +1,330 @@
+{
+ "checkpoint": "6dcb41c88097aab9dd162075bf7bd958661ee7ccadd4ab3804088933180908d3",
+ "cases": {
+  "source-r053-preserved": {
+   "id": 71103,
+   "seed": 71103,
+   "instrument": "harpsichord",
+   "sha256": "056e7e100ab9df97e21bbcfa9d1556a498e30d67892e6104f5baed730ff1bc7c",
+   "events": 13,
+   "seconds": 23.603948,
+   "contacts": 73,
+   "archive": "1b2a8b9c5ff365e130c173dfd7f357f60e95899e64d7e6f5b9415363ee8bceef",
+   "attacks": [
+    [
+     5760,
+     7680,
+     71
+    ],
+    [
+     5781,
+     7246,
+     74
+    ]
+   ],
+   "status": "declined"
+  },
+  "return-r053-preserved": {
+   "id": 71103,
+   "seed": 71103,
+   "instrument": "harpsichord",
+   "sha256": "ec0a88abe756a127b86c26deaabbfbfe947e4bd33d2cb29cf2590d2214e846ed",
+   "events": 13,
+   "seconds": 23.603948,
+   "contacts": 75,
+   "archive": "6dcb41c88097aab9dd162075bf7bd958661ee7ccadd4ab3804088933180908d3",
+   "attacks": [
+    [
+     5760,
+     7680,
+     71
+    ],
+    [
+     5781,
+     6206,
+     74
+    ],
+    [
+     6240,
+     6448,
+     75
+    ],
+    [
+     6463,
+     7246,
+     74
+    ]
+   ],
+   "status": "declined",
+   "reference": "ec0a88abe756a127b86c26deaabbfbfe947e4bd33d2cb29cf2590d2214e846ed"
+  },
+  "source-r053-return": {
+   "id": 71103,
+   "seed": 71103,
+   "instrument": "harpsichord",
+   "sha256": "f7cb095c80e4e68510f862db701ea5c65f19e66a2a2eefbb4d806bd4ed938b33",
+   "events": 13,
+   "seconds": 23.586571999999997,
+   "contacts": 75,
+   "archive": "6dcb41c88097aab9dd162075bf7bd958661ee7ccadd4ab3804088933180908d3",
+   "attacks": [
+    [
+     13454,
+     14926,
+     70
+    ],
+    [
+     13509,
+     14926,
+     62
+    ]
+   ],
+   "status": null
+  },
+  "return-r053-return": {
+   "id": 71103,
+   "seed": 71103,
+   "instrument": "harpsichord",
+   "sha256": "1cb7d727f47c65a3c31892a5f0f1214d69e56eb6af4a74e9603d8912c8f98c1f",
+   "events": 13,
+   "seconds": 23.586571999999997,
+   "contacts": 77,
+   "archive": "6dcb41c88097aab9dd162075bf7bd958661ee7ccadd4ab3804088933180908d3",
+   "attacks": [
+    [
+     13454,
+     14054,
+     70
+    ],
+    [
+     13509,
+     14926,
+     62
+    ],
+    [
+     14072,
+     14207,
+     72
+    ],
+    [
+     14225,
+     14926,
+     70
+    ]
+   ],
+   "status": "played",
+   "reference": "f7cb095c80e4e68510f862db701ea5c65f19e66a2a2eefbb4d806bd4ed938b33"
+  },
+  "source-r053-ending": {
+   "id": 71103,
+   "seed": 71103,
+   "instrument": "harpsichord",
+   "sha256": "f7cb095c80e4e68510f862db701ea5c65f19e66a2a2eefbb4d806bd4ed938b33",
+   "events": 13,
+   "seconds": 23.586571999999997,
+   "contacts": 75,
+   "archive": "6dcb41c88097aab9dd162075bf7bd958661ee7ccadd4ab3804088933180908d3",
+   "attacks": [
+    [
+     21143,
+     22509,
+     70
+    ],
+    [
+     21204,
+     22509,
+     62
+    ]
+   ],
+   "status": null
+  },
+  "return-r053-ending": {
+   "id": 71103,
+   "seed": 71103,
+   "instrument": "harpsichord",
+   "sha256": "1a3d0b4dc152501a107fc97b750b31c96ab76a44fd28daa1331a1f0a28cf48c9",
+   "events": 13,
+   "seconds": 23.586571999999997,
+   "contacts": 77,
+   "archive": "6dcb41c88097aab9dd162075bf7bd958661ee7ccadd4ab3804088933180908d3",
+   "attacks": [
+    [
+     21143,
+     21734,
+     70
+    ],
+    [
+     21204,
+     22509,
+     62
+    ],
+    [
+     21749,
+     21864,
+     68
+    ],
+    [
+     21879,
+     22509,
+     70
+    ]
+   ],
+   "status": "played",
+   "reference": "f7cb095c80e4e68510f862db701ea5c65f19e66a2a2eefbb4d806bd4ed938b33"
+  }
+ },
+ "memoryPairs": [
+  {
+   "event": 3,
+   "ids": [
+    "source-r053-preserved",
+    "return-r053-preserved"
+   ],
+   "name": "preserved"
+  },
+  {
+   "event": 7,
+   "ids": [
+    "source-r053-return",
+    "return-r053-return"
+   ],
+   "name": "return"
+  },
+  {
+   "event": 11,
+   "ids": [
+    "source-r053-ending",
+    "return-r053-ending"
+   ],
+   "name": "ending"
+  }
+ ],
+ "changes": {
+  "return-r053-preserved": {
+   "event": 3,
+   "start": 4.762,
+   "end": 6.305324,
+   "before": [
+    [
+     5760,
+     7680,
+     71
+    ],
+    [
+     5781,
+     7246,
+     74
+    ]
+   ],
+   "after": [
+    [
+     5760,
+     7680,
+     71
+    ],
+    [
+     5781,
+     6206,
+     74
+    ],
+    [
+     6240,
+     6448,
+     75
+    ],
+    [
+     6463,
+     7246,
+     74
+    ]
+   ]
+  },
+  "return-r053-return": {
+   "event": 7,
+   "start": 11.164615999999999,
+   "end": 12.695583999999998,
+   "before": [
+    [
+     13454,
+     14926,
+     70
+    ],
+    [
+     13509,
+     14926,
+     62
+    ]
+   ],
+   "after": [
+    [
+     13454,
+     14054,
+     70
+    ],
+    [
+     13509,
+     14926,
+     62
+    ],
+    [
+     14072,
+     14207,
+     72
+    ],
+    [
+     14225,
+     14926,
+     70
+    ]
+   ]
+  },
+  "return-r053-ending": {
+   "event": 11,
+   "start": 17.677107999999997,
+   "end": 19.482631999999995,
+   "before": [
+    [
+     21143,
+     22509,
+     70
+    ],
+    [
+     21204,
+     22509,
+     62
+    ]
+   ],
+   "after": [
+    [
+     21143,
+     21734,
+     70
+    ],
+    [
+     21204,
+     22509,
+     62
+    ],
+    [
+     21749,
+     21864,
+     68
+    ],
+    [
+     21879,
+     22509,
+     70
+    ]
+   ]
+  }
+ },
+ "workerCount": 6,
+ "fragments": {
+  "source-r053-preserved": "k=Cm&m=4%2F4&n=3&s=71103&b=C3*2+F2%3A6*2+%7C+Ab2%3A763*2+G2%3A85n3*2&i=harpsichord&q=76&t=micro&r=mixed&c=key&f=C3*4&e=1&p=AQMNAMICsALGArUC2AK8Ar8CtALbAr8CxgLxAvEkMADAAlQAtQFPWc8BS1l2Ug8iVCsmUjIfKSSuAkoAIVAAqQJLJRBKEw5LEQ5KEdEBRE5zLIgBxAJDAKoHSACFAk0EgwIrwgLnAUcAtQJKBOsBMLECuwJIANMBSwCXAU-ZAboBSkYfSCofRisfKSTSAUQASkEIswRKG0RGRRtNAUFIIyBKI40BRgEgRCNkLGmcAkMAmQdIAExNTk9IUaABK6ABlgJHALQCPgPsATCxApcCSADkAT8KmwJL3QFwKXRuQQ6lAkQC1QFKWkVNRz5DOhhKDUdEDBBDFBVEFhAsEYcCQwDXC0gA8wFBAaoCTfQBUCtRvwJHAPECPgqBAjDnAqQGSACgBiQLmgY_BpIG",
+  "return-r053-preserved": "k=Cm&m=4%2F4&n=3&s=71103&b=C3*2+F2%3A6*2+%7C+Ab2%3A763*2+G2%3A85n3*2&i=harpsichord&q=76&t=micro&r=mixed&c=key&f=C3*4&e=1&p=AQMNAMICsALGArUC2AK8Ar8CtALbAr8CxgLxAvEkMADAAlQAtQFPWc8BS1l2Ug8iVCsmUjIfKSSuAkoAIVAAqQJLJRBKEw5LEQ5KEdEBRE5zLIgBxAJDAKoHSACFAk0EgwIrwgLnAUcAtQJKBERLSiFKI34wxAG7AkgA0wFLAJcBT5kBugFKRh9IKh9GKx8pJNIBRABKQQizBEobREZFG00BQUgjIEojjQFGASBEI2QsaZwCQwCZB0gATE1OT0hRoAEroAGWAkcAtAI-A-wBMLEClwJIAOQBPwqbAkvdAXApdG5BDqUCRALVAUpaRU1HPkM6GEoNR0QMEEMUFUQWECwRhwJDANcLSADzAUEBqgJN9AFQK1G_AkcA8QI-CoECMOcCpAZIAKAGJAuaBj8GkgY",
+  "source-r053-return": "k=Cm&m=4%2F4&n=3&s=71103&b=C3*2+F2%3A6*2+%7C+Ab2%3A763*2+G2%3A853*2&i=harpsichord&q=76&t=micro&r=mixed&c=key&f=C3*4&e=1&p=AQMNAMICsALGArAC1AK-Ar8CsgLdAsECxgLqAu0kMADAAlQAtQFPWc8BS1l2Ug8iVCsmUjIfKSSuAkoAIVAAqQJLJRBKEw5LEQ5KEdEBRE5zLIgBxAJDAKIHSACFAk0EgwIrwgKzAUoCRUYE5gFIRiFKJHwwwAG6AksAlgFIC8YBT4wBuQFKRh5IKR5GKiApJNQBRABkQQmkAkobRE1GQkpHjQFGBRhIHBZGFxBIERJGFBNEFRosG50CQwCZB0gATUEBkQJNTVBIUaABK6ABkwJGAusBPgniATCnApkCSADlAT8LnwJL3gFwKXRvRBCHAkEglgRKO0VNRz9KR0hDJBJEExAsEYcCQwDYC0gA8wFN9QFQK1HnAkYFgQI-C_YBMNoCrAY_AKwGJAqjBkgGogY",
+  "return-r053-return": "k=Cm&m=4%2F4&n=3&s=71103&b=C3*2+F2%3A6*2+%7C+Ab2%3A763*2+G2%3A853*2&i=harpsichord&q=76&t=micro&r=mixed&c=key&f=C3*4&e=1&p=AQMNAMICsALGArAC1AK-Ar8CsgLdAsECxgLqAu0kMADAAlQAtQFPWc8BS1l2Ug8iVCsmUjIfKSSuAkoAIVAAqQJLJRBKEw5LEQ5KEdEBRE5zLIgBxAJDAKIHSACFAk0EgwIrwgKzAUoCRUYE5gFIRiFKJHwwwAG6AksAlgFIC8YBT4wBuQFKRh5IKR5GKiApJNQBRABkQQmkAkobRE1GQkpHjQFGBRhIHBZGFxBIERJGFBNEFRosG50CQwCZB0gATUEBkQJNTVBIUaABK6ABkwJGAmA-CeIBSFoVRhhwMLUBmQJIAOUBPwufAkveAXApdG9EEIcCQSCWBEo7RU1HP0pHSEMkEkQTECwRhwJDANgLSADzAU31AVArUecCRgWBAj4L9gEw2gKsBj8ArAYkCqMGSAaiBg",
+  "source-r053-ending": "k=Cm&m=4%2F4&n=3&s=71103&b=C3*2+F2%3A6*2+%7C+Ab2%3A763*2+G2%3A853*2&i=harpsichord&q=76&t=micro&r=mixed&c=key&f=C3*4&e=1&p=AQMNAMICsALGArAC1AK-Ar8CsgLdAsECxgLqAu0kMADAAlQAtQFPWc8BS1l2Ug8iVCsmUjIfKSSuAkoAIVAAqQJLJRBKEw5LEQ5KEdEBRE5zLIgBxAJDAKIHSACFAk0EgwIrwgKzAUoCRUYE5gFIRiFKJHwwwAG6AksAlgFIC8YBT4wBuQFKRh5IKR5GKiApJNQBRABkQQmkAkobRE1GQkpHjQFGBRhIHBZGFxBIERJGFBNEFRosG50CQwCZB0gATUEBkQJNTVBIUaABK6ABkwJGAusBPgniATCnApkCSADlAT8LnwJL3gFwKXRvRBCHAkEglgRKO0VNRz9KR0hDJBJEExAsEYcCQwDYC0gA8wFN9QFQK1HnAkYFgQI-C_YBMNoCrAY_AKwGJAqjBkgGogY",
+  "return-r053-ending": "k=Cm&m=4%2F4&n=3&s=71103&b=C3*2+F2%3A6*2+%7C+Ab2%3A763*2+G2%3A853*2&i=harpsichord&q=76&t=micro&r=mixed&c=key&f=C3*4&e=1&p=AQMNAMICsALGArAC1AK-Ar8CsgLdAsECxgLqAu0kMADAAlQAtQFPWc8BS1l2Ug8iVCsmUjIfKSSuAkoAIVAAqQJLJRBKEw5LEQ5KEdEBRE5zLIgBxAJDAKIHSACFAk0EgwIrwgKzAUoCRUYE5gFIRiFKJHwwwAG6AksAlgFIC8YBT4wBuQFKRh5IKR5GKiApJNQBRABkQQmkAkobRE1GQkpHjQFGBRhIHBZGFxBIERJGFBNEFRosG50CQwCZB0gATUEBkQJNTVBIUaABK6ABkwJGAusBPgniATCnApkCSADlAT8LnwJL3gFwKXRvRBCHAkEglgRKO0VNRz9KR0hDJBJEExAsEYcCQwDYC0gA8wFN9QFQK1HnAkYFbz4L9gFEZxVGGHcw2wGsBj8ArAYkCqMGSAaiBg"
+ }
+}

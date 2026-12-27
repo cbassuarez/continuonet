@@ -1,0 +1,482 @@
+{
+ "invalid_requests": 11,
+ "tamper_rejected": [
+  "old",
+  "cue",
+  "recent",
+  "midi",
+  "clock",
+  "omitted",
+  "identity",
+  "amount"
+ ],
+ "interruption_reset": true,
+ "earlier_evidence_independent_of_later_tap": true,
+ "hidden": {
+  "sha256": "fabc15f68246c0a82e429bce4dfe37b2ca1ebfdbefc6f670cf087d139a0f96ad",
+  "echo": {
+   "request": {
+    "event": 11,
+    "lag": 8,
+    "hide": true
+   },
+   "status": "hidden",
+   "events": [
+    11
+   ],
+   "rows": [
+    {
+     "event": 11,
+     "slot": 11,
+     "lag": 8,
+     "source_event": 3,
+     "gate": "free",
+     "old": 1,
+     "visible": null,
+     "recent": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "entry": "free",
+     "tilt": [
+      0.0,
+      -0.0,
+      0.0
+     ],
+     "target": 0
+    }
+   ]
+  }
+ },
+ "visible": {
+  "sha256": "c94fc946a6493d27a6e51f288043a15534107eab46b23e2194a75a87023793e7",
+  "echo": {
+   "request": {
+    "event": 11,
+    "lag": 8,
+    "hide": false
+   },
+   "status": "offered",
+   "events": [
+    11
+   ],
+   "rows": [
+    {
+     "event": 11,
+     "slot": 11,
+     "lag": 8,
+     "source_event": 3,
+     "gate": "ornament",
+     "old": 1,
+     "visible": 1,
+     "recent": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "entry": "ornament",
+     "tilt": [
+      0.0,
+      -0.4422148090768523,
+      0.4422148090768523
+     ],
+     "target": 1
+    }
+   ]
+  }
+ },
+ "blocked_identical_to_baseline": {
+  "light": "bcb36d8bea5111d669551dc62e6f869f7b3605a5baf0de990c75a6b18d334912",
+  "omit": "2fe23b6f8a92cc843780d46e78f947567eb9229ec9f982a82e2c22b89c10ccc3",
+  "off": "802b7eb70911b6899badf2e8c464c957f5f25ccac80dc2de4c9df08b810d55cc",
+  "finish": "fabc15f68246c0a82e429bce4dfe37b2ca1ebfdbefc6f670cf087d139a0f96ad",
+  "closing": "fabc15f68246c0a82e429bce4dfe37b2ca1ebfdbefc6f670cf087d139a0f96ad",
+  "single": "9db1834f6f0a57f328de2be1321c3e7a6434b95e3a5051245bd4cbb3eafc78d9",
+  "not_cycle": "328d3b9d84bef179b4a83ed4e8a8ab293c164373feb1f1321f4a3de45c12b804",
+  "length": "cef395dfbfe7779a2c0099b7c089f847665312fcf5079e7caa520e4f9c6f9f07",
+  "split": "833960976368c7b071e64b28d993d30bb9ba44c2a4b934ccecb0895916dc12c3"
+ },
+ "strict": [
+  {
+   "case": "steps",
+   "seed": 25121,
+   "request": {
+    "event": 8,
+    "lag": 8
+   },
+   "passed": true,
+   "checks": {
+    "piece": true,
+    "allocation": true,
+    "positions": true,
+    "grips": true,
+    "prefix": true,
+    "fingers": true,
+    "clock": true,
+    "left": true,
+    "left_fingers": true,
+    "opportunity": true,
+    "target": true
+   },
+   "changed": false,
+   "changed_attacks": false,
+   "all_grips": true,
+   "source": "7c9c2ed65e7260ba043998b575ef5c3f5ae0febb0811c64b372a54f5db9461a5",
+   "candidate": "7c9c2ed65e7260ba043998b575ef5c3f5ae0febb0811c64b372a54f5db9461a5"
+  },
+  {
+   "case": "steps",
+   "seed": 25123,
+   "request": {
+    "event": 18,
+    "lag": 8
+   },
+   "passed": true,
+   "checks": {
+    "piece": true,
+    "allocation": true,
+    "positions": true,
+    "grips": true,
+    "prefix": true,
+    "fingers": true,
+    "clock": true,
+    "left": true,
+    "left_fingers": true,
+    "opportunity": true,
+    "target": true
+   },
+   "changed": true,
+   "changed_attacks": true,
+   "all_grips": true,
+   "source": "66030176a5eda5446cd0efc5a4de4598453a3dbdbd724e488a4ac7774321f6cf",
+   "candidate": "ee4606e3de2da267e8fcdce1add44cf9e0c811b71338f36c421872e894520d95"
+  },
+  {
+   "case": "steps",
+   "seed": 25128,
+   "request": {
+    "event": 10,
+    "lag": 8
+   },
+   "passed": true,
+   "checks": {
+    "piece": true,
+    "allocation": true,
+    "positions": true,
+    "grips": true,
+    "prefix": true,
+    "fingers": true,
+    "clock": true,
+    "left": true,
+    "left_fingers": true,
+    "opportunity": true,
+    "target": true
+   },
+   "changed": true,
+   "changed_attacks": true,
+   "all_grips": true,
+   "source": "d598ba1355f944c11574e81b2a0c3b17195a9376371c6405d922022c76d83c73",
+   "candidate": "9f643cf45a6b3de41d8445649a3ebe0b947691ea2dab3a6f442661ccfa190f28"
+  },
+  {
+   "case": "steps",
+   "seed": 25132,
+   "request": {
+    "event": 8,
+    "lag": 8
+   },
+   "passed": false,
+   "checks": {
+    "piece": true,
+    "allocation": true,
+    "positions": true,
+    "grips": true,
+    "prefix": true,
+    "fingers": false,
+    "clock": true,
+    "left": false,
+    "left_fingers": false,
+    "opportunity": true,
+    "target": true
+   },
+   "changed": true,
+   "changed_attacks": true,
+   "all_grips": true,
+   "source": "3572b272ec27b568b70b038091882d7b0f1b24f309b16a0e0301b5c14c5b155f",
+   "candidate": "e333bbb8304117a03fb86863202d49f4054d69a03a8f47c62ff1a719e16afa12"
+  },
+  {
+   "case": "steps",
+   "seed": 25133,
+   "request": {
+    "event": 11,
+    "lag": 8
+   },
+   "passed": true,
+   "checks": {
+    "piece": true,
+    "allocation": true,
+    "positions": true,
+    "grips": true,
+    "prefix": true,
+    "fingers": true,
+    "clock": true,
+    "left": true,
+    "left_fingers": true,
+    "opportunity": true,
+    "target": true
+   },
+   "changed": true,
+   "changed_attacks": true,
+   "all_grips": true,
+   "source": "fabc15f68246c0a82e429bce4dfe37b2ca1ebfdbefc6f670cf087d139a0f96ad",
+   "candidate": "42ea6884077d993718c9fca1138dac7a629f55f434d00cf707a7c67bca042837"
+  },
+  {
+   "case": "steps",
+   "seed": 25143,
+   "request": {
+    "event": 13,
+    "lag": 8
+   },
+   "passed": true,
+   "checks": {
+    "piece": true,
+    "allocation": true,
+    "positions": true,
+    "grips": true,
+    "prefix": true,
+    "fingers": true,
+    "clock": true,
+    "left": true,
+    "left_fingers": true,
+    "opportunity": true,
+    "target": true
+   },
+   "changed": true,
+   "changed_attacks": true,
+   "all_grips": true,
+   "source": "f093867f9e2058b65f281cbe6a771d09b2989b7d536242073d784e143dbc4054",
+   "candidate": "8af96807c758db121a1b168719ed11b5a29169a715f6561671d029437b3b0fd5"
+  },
+  {
+   "case": "steps",
+   "seed": 25147,
+   "request": {
+    "event": 12,
+    "lag": 8
+   },
+   "passed": true,
+   "checks": {
+    "piece": true,
+    "allocation": true,
+    "positions": true,
+    "grips": true,
+    "prefix": true,
+    "fingers": true,
+    "clock": true,
+    "left": true,
+    "left_fingers": true,
+    "opportunity": true,
+    "target": true
+   },
+   "changed": true,
+   "changed_attacks": true,
+   "all_grips": true,
+   "source": "895ad9e5873fdc793e1bf63f9a6b33d351ee50f9cd733fae3d3a538bdb7464b4",
+   "candidate": "7a4cace5285489a0c8453b59d69aaab4c9a832f06434d8a668a1e6920a652bd7"
+  },
+  {
+   "case": "steps",
+   "seed": 25151,
+   "request": {
+    "event": 15,
+    "lag": 8
+   },
+   "passed": true,
+   "checks": {
+    "piece": true,
+    "allocation": true,
+    "positions": true,
+    "grips": true,
+    "prefix": true,
+    "fingers": true,
+    "clock": true,
+    "left": true,
+    "left_fingers": true,
+    "opportunity": true,
+    "target": true
+   },
+   "changed": true,
+   "changed_attacks": true,
+   "all_grips": false,
+   "source": "618ddf6abc3f5427637e7894d5a1e510c43b1208d41b5422667b5c79e132c847",
+   "candidate": "369e10a71a5d147d5a9879b6208723b9443d6addc4fc32704c947ced77d528fc"
+  },
+  {
+   "case": "steps",
+   "seed": 25151,
+   "request": {
+    "event": 16,
+    "lag": 8
+   },
+   "passed": false,
+   "checks": {
+    "piece": true,
+    "allocation": true,
+    "positions": true,
+    "grips": true,
+    "prefix": false,
+    "fingers": false,
+    "clock": true,
+    "left": false,
+    "left_fingers": false,
+    "opportunity": true,
+    "target": true
+   },
+   "changed": true,
+   "changed_attacks": true,
+   "all_grips": true,
+   "source": "618ddf6abc3f5427637e7894d5a1e510c43b1208d41b5422667b5c79e132c847",
+   "candidate": "eb479ecc2f7dc12d05fce59446fc27b8463c85ecb8ec51c359538f76d56324aa"
+  },
+  {
+   "case": "steps",
+   "seed": 25151,
+   "request": {
+    "event": 16,
+    "lag": 16
+   },
+   "passed": false,
+   "checks": {
+    "piece": true,
+    "allocation": true,
+    "positions": true,
+    "grips": true,
+    "prefix": false,
+    "fingers": false,
+    "clock": true,
+    "left": false,
+    "left_fingers": false,
+    "opportunity": true,
+    "target": true
+   },
+   "changed": true,
+   "changed_attacks": true,
+   "all_grips": true,
+   "source": "618ddf6abc3f5427637e7894d5a1e510c43b1208d41b5422667b5c79e132c847",
+   "candidate": "eb479ecc2f7dc12d05fce59446fc27b8463c85ecb8ec51c359538f76d56324aa"
+  },
+  {
+   "case": "steps",
+   "seed": 25152,
+   "request": {
+    "event": 8,
+    "lag": 8
+   },
+   "passed": false,
+   "checks": {
+    "piece": true,
+    "allocation": true,
+    "positions": true,
+    "grips": true,
+    "prefix": true,
+    "fingers": true,
+    "clock": true,
+    "left": false,
+    "left_fingers": false,
+    "opportunity": true,
+    "target": true
+   },
+   "changed": true,
+   "changed_attacks": true,
+   "all_grips": false,
+   "source": "fa80acfa702b7f9a86e9583437d3759aacae9ae9de1b11fd50d27415702497b9",
+   "candidate": "8da8deca20b9d51f9c802fcd660a298c5dcf8005f7954601c80a072ed173521c"
+  },
+  {
+   "case": "steps",
+   "seed": 25152,
+   "request": {
+    "event": 21,
+    "lag": 8
+   },
+   "passed": true,
+   "checks": {
+    "piece": true,
+    "allocation": true,
+    "positions": true,
+    "grips": true,
+    "prefix": true,
+    "fingers": true,
+    "clock": true,
+    "left": true,
+    "left_fingers": true,
+    "opportunity": true,
+    "target": true
+   },
+   "changed": true,
+   "changed_attacks": true,
+   "all_grips": true,
+   "source": "fa80acfa702b7f9a86e9583437d3759aacae9ae9de1b11fd50d27415702497b9",
+   "candidate": "951e13e727ada385f7aa43520aa96c90625aab280f0f37aaac134275ca46147d"
+  },
+  {
+   "case": "steps",
+   "seed": 25152,
+   "request": {
+    "event": 21,
+    "lag": 16
+   },
+   "passed": true,
+   "checks": {
+    "piece": true,
+    "allocation": true,
+    "positions": true,
+    "grips": true,
+    "prefix": true,
+    "fingers": true,
+    "clock": true,
+    "left": true,
+    "left_fingers": true,
+    "opportunity": true,
+    "target": true
+   },
+   "changed": true,
+   "changed_attacks": true,
+   "all_grips": true,
+   "source": "fa80acfa702b7f9a86e9583437d3759aacae9ae9de1b11fd50d27415702497b9",
+   "candidate": "951e13e727ada385f7aa43520aa96c90625aab280f0f37aaac134275ca46147d"
+  },
+  {
+   "case": "long",
+   "seed": 25123,
+   "request": {
+    "event": 18,
+    "lag": 8
+   },
+   "passed": true,
+   "checks": {
+    "piece": true,
+    "allocation": true,
+    "positions": true,
+    "grips": true,
+    "prefix": true,
+    "fingers": true,
+    "clock": true,
+    "left": true,
+    "left_fingers": true,
+    "opportunity": true,
+    "target": true
+   },
+   "changed": false,
+   "changed_attacks": false,
+   "all_grips": true,
+   "source": "43923dd827d304216cba8b2bf46dfc563cf57774b9d4ac45e8bb559eeca8b525",
+   "candidate": "43923dd827d304216cba8b2bf46dfc563cf57774b9d4ac45e8bb559eeca8b525"
+  }
+ ]
+}

@@ -1,0 +1,617 @@
+{
+ "summary": {
+  "checkpoint": "player-5e8929a885f9",
+  "archive": "00d7deb5434984e56b45cce8a995bfe560262829328411f35e4340a35c94683e",
+  "requests": 288,
+  "changed": 12,
+  "sevenths": 192,
+  "misses": [
+   19,
+   0
+  ],
+  "before_target": 1,
+  "lower": 10,
+  "clock": 10,
+  "delta": -82,
+  "modes": {
+   "reserve": 8,
+   "clarify": 3,
+   "withdraw": 1
+  },
+  "ledger": "7fe057436e2c26c62d2c5b0944514fc6bcbceb96e7f058a3c7bd39029820857a"
+ },
+ "cases": [
+  {
+   "seed": 420103,
+   "line": 1,
+   "instrument": "harpsichord",
+   "changed": true,
+   "log": {
+    "reference": "47df18192bda35db658fe5aa95b1551fd4ae68ad256ef2051f505bbca8d4b7c5",
+    "mode": "reserve",
+    "pinned": false,
+    "slots": [
+     6,
+     14
+    ],
+    "refusals": [
+     {
+      "mode": "ordinary",
+      "reason": "Incomplete retained seventh",
+      "pinned": false
+     },
+     {
+      "mode": "reserve",
+      "reason": "('No verified reading', [{'mode': 'free', 'stage': 'coverage', 'passed': False, 'sha256': '7230d1afa155e489d79ae2795596f803f2e598c4d6596de17a48ca6102df3987', 'contacts': 124, 'lite",
+      "pinned": true
+     },
+     {
+      "mode": "withdraw",
+      "reason": "('No verified reading', [{'mode': 'free', 'stage': 'coverage', 'passed': False, 'sha256': '98268b971d0e60ea9b4715fbaa566c1d8dc99ac54d14c014eedb6c72b0ce01cb', 'contacts': 113, 'lite",
+      "pinned": true
+     }
+    ],
+    "clock": false,
+    "lower": false
+   },
+   "source": "47df18192bda35db658fe5aa95b1551fd4ae68ad256ef2051f505bbca8d4b7c5",
+   "digest": "fa903dec3cfec5ec0e9dfe39fd3f95fb0d67a9bf5df7023611ce9eb8b0f27b86",
+   "hands": "d9761d98df9fd2693daa042f9f5d7afd96d667055478878212d67064681bc8b3",
+   "n": 122,
+   "elapsed": 20.185,
+   "count": 2,
+   "faults": [],
+   "prior": 1,
+   "earlier": false,
+   "first": 4746,
+   "cut": 11520,
+   "lower": false,
+   "clock": false,
+   "degree": [
+    "V",
+    "V"
+   ],
+   "upper": [
+    115,
+    105
+   ],
+   "upper_delta": -10
+  },
+  {
+   "seed": 420113,
+   "line": 1,
+   "instrument": "harpsichord",
+   "changed": true,
+   "log": {
+    "reference": "b55a19e23aea942268d0ed619b3a9a608da06249fbcd385d9e4b4ca16b0efc8c",
+    "mode": "clarify",
+    "pinned": true,
+    "slots": [
+     6,
+     14
+    ],
+    "refusals": [
+     {
+      "mode": "ordinary",
+      "reason": "Incomplete retained seventh",
+      "pinned": false
+     },
+     {
+      "mode": "reserve",
+      "reason": "Incomplete retained seventh",
+      "pinned": true
+     }
+    ],
+    "clock": true,
+    "lower": true
+   },
+   "source": "b55a19e23aea942268d0ed619b3a9a608da06249fbcd385d9e4b4ca16b0efc8c",
+   "digest": "1310f6eafb6e73ac6e947c1263a68cf79748e95185fe41856763caa541084abd",
+   "hands": "8da4cea4d7fbbee925563e17acadf9e27c374f8001771ccb0a2461e9acf55757",
+   "n": 112,
+   "elapsed": 2.274,
+   "count": 2,
+   "faults": [],
+   "prior": 2,
+   "earlier": false,
+   "first": 10697,
+   "cut": 11520,
+   "lower": true,
+   "clock": true,
+   "degree": [
+    "V",
+    "V"
+   ],
+   "upper": [
+    109,
+    95
+   ],
+   "upper_delta": -14
+  },
+  {
+   "seed": 420117,
+   "line": 1,
+   "instrument": "harpsichord",
+   "changed": true,
+   "log": {
+    "reference": "be1ca2e01d5127e8edca3497cd296ba9d6e4275fffa74e9a5beed24f0831b5c5",
+    "mode": "reserve",
+    "pinned": true,
+    "slots": [
+     6,
+     14
+    ],
+    "refusals": [
+     {
+      "mode": "ordinary",
+      "reason": "Incomplete retained seventh",
+      "pinned": false
+     }
+    ],
+    "clock": true,
+    "lower": true
+   },
+   "source": "be1ca2e01d5127e8edca3497cd296ba9d6e4275fffa74e9a5beed24f0831b5c5",
+   "digest": "b2c9251d31d79805d60be4309aa24f93c3d25462be0f05421fdaf563731df412",
+   "hands": "84f12377759cca04f0af261e5569cb2cb2b735c3a9beb1211a31b9d011706a43",
+   "n": 122,
+   "elapsed": 1.564,
+   "count": 2,
+   "faults": [],
+   "prior": 2,
+   "earlier": false,
+   "first": 7813,
+   "cut": 11520,
+   "lower": true,
+   "clock": true,
+   "degree": [
+    "V",
+    "V"
+   ],
+   "upper": [
+    106,
+    105
+   ],
+   "upper_delta": -1
+  },
+  {
+   "seed": 420118,
+   "line": 1,
+   "instrument": "harpsichord",
+   "changed": true,
+   "log": {
+    "reference": "219fc9421696dbc64ceb54b269e9db7171859b6329d0e9f29bed41423be3bef8",
+    "mode": "clarify",
+    "pinned": true,
+    "slots": [
+     6,
+     14
+    ],
+    "refusals": [
+     {
+      "mode": "ordinary",
+      "reason": "Incomplete retained seventh",
+      "pinned": false
+     },
+     {
+      "mode": "reserve",
+      "reason": "Incomplete retained seventh",
+      "pinned": true
+     }
+    ],
+    "clock": true,
+    "lower": true
+   },
+   "source": "219fc9421696dbc64ceb54b269e9db7171859b6329d0e9f29bed41423be3bef8",
+   "digest": "0710b2f6f572da4f5c6d98956f740ab1ed5da6125543d5d654bb11f3c3494ccd",
+   "hands": "836f16254019223b42b13e5126f8c4e5c7ec8acaba8a08232c5741b66c0c1ebe",
+   "n": 112,
+   "elapsed": 5.485,
+   "count": 2,
+   "faults": [],
+   "prior": 1,
+   "earlier": false,
+   "first": 5770,
+   "cut": 11520,
+   "lower": true,
+   "clock": true,
+   "degree": [
+    "V",
+    "V"
+   ],
+   "upper": [
+    108,
+    95
+   ],
+   "upper_delta": -13
+  },
+  {
+   "seed": 420120,
+   "line": 1,
+   "instrument": "harpsichord",
+   "changed": true,
+   "log": {
+    "reference": "5e1e36bbf6dde54bd65f7c14c996e0a90f6bdf5c49099311cf9e1fccd6e3338d",
+    "mode": "clarify",
+    "pinned": true,
+    "slots": [
+     6,
+     14
+    ],
+    "refusals": [
+     {
+      "mode": "ordinary",
+      "reason": "Incomplete retained seventh",
+      "pinned": false
+     },
+     {
+      "mode": "reserve",
+      "reason": "Incomplete retained seventh",
+      "pinned": true
+     }
+    ],
+    "clock": true,
+    "lower": true
+   },
+   "source": "5e1e36bbf6dde54bd65f7c14c996e0a90f6bdf5c49099311cf9e1fccd6e3338d",
+   "digest": "d301ec7cef5d55ae79b6236cfc38c9238a5a27a3b398998ce827c3ac7f145a66",
+   "hands": "b73a0d89cc32aa499307089bd7d96d0dbf31520e643cb5498d1d8e88b0e500d8",
+   "n": 116,
+   "elapsed": 3.817,
+   "count": 2,
+   "faults": [],
+   "prior": 2,
+   "earlier": true,
+   "first": 11520,
+   "cut": 11520,
+   "lower": true,
+   "clock": true,
+   "degree": [
+    "V",
+    "V"
+   ],
+   "upper": [
+    112,
+    98
+   ],
+   "upper_delta": -14
+  },
+  {
+   "seed": 420130,
+   "line": 1,
+   "instrument": "organ",
+   "changed": true,
+   "log": {
+    "reference": "e53b5a50d56bd1488e22bbaa97b9b6aed47c01680e052a6853265acfa5aa4ad9",
+    "mode": "withdraw",
+    "pinned": true,
+    "slots": [
+     6,
+     14
+    ],
+    "refusals": [
+     {
+      "mode": "ordinary",
+      "reason": "Incomplete retained seventh",
+      "pinned": false
+     },
+     {
+      "mode": "reserve",
+      "reason": "('No verified reading', [{'mode': 'free', 'stage': 'coverage', 'passed': False, 'sha256': '50d77952c47e8a700b00e7dd0ee901d7c5724eeae652970d9f4a0e196afd6349', 'contacts': 102, 'lite",
+      "pinned": true
+     }
+    ],
+    "clock": true,
+    "lower": true
+   },
+   "source": "e53b5a50d56bd1488e22bbaa97b9b6aed47c01680e052a6853265acfa5aa4ad9",
+   "digest": "dc1e40073e8c94cb5c1344c0d6c98224da2c5311fafe2ef4900a955a50b22d26",
+   "hands": "4f9a0b5993ba4d4502f26815e09a7461edb776b03b3694d2b3afd8639d29347a",
+   "n": 109,
+   "elapsed": 2.323,
+   "count": 2,
+   "faults": [],
+   "prior": 2,
+   "earlier": false,
+   "first": 7680,
+   "cut": 11520,
+   "lower": true,
+   "clock": true,
+   "degree": [
+    "V",
+    "V"
+   ],
+   "upper": [
+    106,
+    91
+   ],
+   "upper_delta": -15
+  },
+  {
+   "seed": 420150,
+   "line": 1,
+   "instrument": "organ",
+   "changed": true,
+   "log": {
+    "reference": "e5edd7df260c3545b34a4b717d7bc9d4a3635f5ad858c5bd6f1cc5e082c7c753",
+    "mode": "reserve",
+    "pinned": false,
+    "slots": [
+     6,
+     14
+    ],
+    "refusals": [
+     {
+      "mode": "ordinary",
+      "reason": "Incomplete retained seventh",
+      "pinned": false
+     },
+     {
+      "mode": "reserve",
+      "reason": "('No verified reading', [{'mode': 'free', 'stage': 'coverage', 'passed': False, 'sha256': '3691d33f08edf8ddc0c310f32a350eb2a5a44c1013853f2b071e9d0b29056b3d', 'contacts': 104, 'lite",
+      "pinned": true
+     },
+     {
+      "mode": "withdraw",
+      "reason": "('No verified reading', [{'mode': 'free', 'stage': 'coverage', 'passed': False, 'sha256': 'b136dc63e2afaa8123b07fa76c50938e1c52828b1126d96b22842c36298e4c73', 'contacts': 99, 'liter",
+      "pinned": true
+     }
+    ],
+    "clock": false,
+    "lower": false
+   },
+   "source": "e5edd7df260c3545b34a4b717d7bc9d4a3635f5ad858c5bd6f1cc5e082c7c753",
+   "digest": "557f0b2f38b3b068b0f1db7c91ec498ea07439e41334fdae9be374306ebf10ba",
+   "hands": "b5b7873c142f3e8a6c3cfefe148aab7e3bd9807528f8958c3b5dddc9587dc59f",
+   "n": 102,
+   "elapsed": 5.662,
+   "count": 2,
+   "faults": [],
+   "prior": 1,
+   "earlier": false,
+   "first": 960,
+   "cut": 11520,
+   "lower": false,
+   "clock": false,
+   "degree": [
+    "V",
+    "V"
+   ],
+   "upper": [
+    93,
+    84
+   ],
+   "upper_delta": -9
+  },
+  {
+   "seed": 420203,
+   "line": 2,
+   "instrument": "harpsichord",
+   "changed": true,
+   "log": {
+    "reference": "90a6d9edb74e7a3370b24857f0aa8d159b8d29181d57eeca72b0a47eb02fdaab",
+    "mode": "reserve",
+    "pinned": true,
+    "slots": [
+     6,
+     14
+    ],
+    "refusals": [
+     {
+      "mode": "ordinary",
+      "reason": "Incomplete retained seventh",
+      "pinned": false
+     }
+    ],
+    "clock": true,
+    "lower": true
+   },
+   "source": "90a6d9edb74e7a3370b24857f0aa8d159b8d29181d57eeca72b0a47eb02fdaab",
+   "digest": "2003f9041dbd31c0791e32e038f857392b8f2556299aa934aa41f35af9324d4f",
+   "hands": "1935405d391fcf25cdb9933d64822485f639946e569ce8b937771f916ccee58f",
+   "n": 109,
+   "elapsed": 1.766,
+   "count": 2,
+   "faults": [],
+   "prior": 1,
+   "earlier": false,
+   "first": 9813,
+   "cut": 26880,
+   "lower": true,
+   "clock": true,
+   "degree": [
+    "v",
+    "v"
+   ],
+   "upper": [
+    91,
+    92
+   ],
+   "upper_delta": 1
+  },
+  {
+   "seed": 420216,
+   "line": 2,
+   "instrument": "harpsichord",
+   "changed": true,
+   "log": {
+    "reference": "9e21745df281deb913e1952bdeb0d58b8bdea897a9177fc956cdbec677ec1205",
+    "mode": "reserve",
+    "pinned": true,
+    "slots": [
+     6,
+     14
+    ],
+    "refusals": [
+     {
+      "mode": "ordinary",
+      "reason": "Incomplete retained seventh",
+      "pinned": false
+     }
+    ],
+    "clock": true,
+    "lower": true
+   },
+   "source": "9e21745df281deb913e1952bdeb0d58b8bdea897a9177fc956cdbec677ec1205",
+   "digest": "d9c16f0ed54d1db684029c6f120fb5b57870ff5db7f854ff76609f4b6559f8a9",
+   "hands": "88c5d1900da7393bd7955790fde9fe3160b53bf5d43d3240ef81e58a96fc22fa",
+   "n": 116,
+   "elapsed": 5.442,
+   "count": 2,
+   "faults": [],
+   "prior": 2,
+   "earlier": false,
+   "first": 3206,
+   "cut": 11520,
+   "lower": true,
+   "clock": true,
+   "degree": [
+    "v",
+    "v"
+   ],
+   "upper": [
+    95,
+    99
+   ],
+   "upper_delta": 4
+  },
+  {
+   "seed": 420233,
+   "line": 2,
+   "instrument": "organ",
+   "changed": true,
+   "log": {
+    "reference": "914111eb81e621cc5d0b1a08c5cd01f3c1980ed29f341bb72958ac087b51a49c",
+    "mode": "reserve",
+    "pinned": true,
+    "slots": [
+     6,
+     14
+    ],
+    "refusals": [
+     {
+      "mode": "ordinary",
+      "reason": "Incomplete retained seventh",
+      "pinned": false
+     }
+    ],
+    "clock": true,
+    "lower": true
+   },
+   "source": "914111eb81e621cc5d0b1a08c5cd01f3c1980ed29f341bb72958ac087b51a49c",
+   "digest": "1eb950b49827f77a47761147e867e568c04482fc194c9e2a33d1bcc11183a1c6",
+   "hands": "f5bb84b968b7cd3634b25005b6a1a8cf4c62dffafca51791569f2feafe50512b",
+   "n": 114,
+   "elapsed": 4.136,
+   "count": 2,
+   "faults": [],
+   "prior": 2,
+   "earlier": false,
+   "first": 7680,
+   "cut": 11520,
+   "lower": true,
+   "clock": true,
+   "degree": [
+    "v",
+    "v"
+   ],
+   "upper": [
+    100,
+    96
+   ],
+   "upper_delta": -4
+  },
+  {
+   "seed": 420242,
+   "line": 2,
+   "instrument": "organ",
+   "changed": true,
+   "log": {
+    "reference": "65dffa6d02f8f119b2844444755f2e54a776b9b371d2905e186e09cc05312b23",
+    "mode": "reserve",
+    "pinned": true,
+    "slots": [
+     6,
+     14
+    ],
+    "refusals": [
+     {
+      "mode": "ordinary",
+      "reason": "Incomplete retained seventh",
+      "pinned": false
+     }
+    ],
+    "clock": true,
+    "lower": true
+   },
+   "source": "65dffa6d02f8f119b2844444755f2e54a776b9b371d2905e186e09cc05312b23",
+   "digest": "7123bca01f27e45d7922c2fb4920627934dfb7669de42b1381ea2d950072880c",
+   "hands": "ca43c1e3bde0e0f1864b2dc8caaddfd6c4995288fd0645a0e1429b4a5f12a065",
+   "n": 102,
+   "elapsed": 3.701,
+   "count": 2,
+   "faults": [],
+   "prior": 2,
+   "earlier": false,
+   "first": 3584,
+   "cut": 11520,
+   "lower": true,
+   "clock": true,
+   "degree": [
+    "v",
+    "v"
+   ],
+   "upper": [
+    90,
+    85
+   ],
+   "upper_delta": -5
+  },
+  {
+   "seed": 420249,
+   "line": 2,
+   "instrument": "organ",
+   "changed": true,
+   "log": {
+    "reference": "45ba3ebe5df5b6c9addd7a3da384e744c19ffb2fb17bf2416104ba2cf354acb7",
+    "mode": "reserve",
+    "pinned": true,
+    "slots": [
+     6,
+     14
+    ],
+    "refusals": [
+     {
+      "mode": "ordinary",
+      "reason": "Incomplete retained seventh",
+      "pinned": false
+     }
+    ],
+    "clock": true,
+    "lower": true
+   },
+   "source": "45ba3ebe5df5b6c9addd7a3da384e744c19ffb2fb17bf2416104ba2cf354acb7",
+   "digest": "03f37dfd3408d122a2e47f3dae654ae5dd64adaf16faacab6c3f633923e06532",
+   "hands": "1518a38c967cdfc0bea1d9464829f271f64306b466bffdcbf60cee05e747193d",
+   "n": 106,
+   "elapsed": 3.412,
+   "count": 2,
+   "faults": [],
+   "prior": 1,
+   "earlier": false,
+   "first": 0,
+   "cut": 11520,
+   "lower": true,
+   "clock": true,
+   "degree": [
+    "v",
+    "v"
+   ],
+   "upper": [
+    90,
+    88
+   ],
+   "upper_delta": -2
+  }
+ ]
+}

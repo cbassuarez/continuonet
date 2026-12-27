@@ -1,0 +1,670 @@
+[
+ {
+  "line": 1,
+  "seed": 420103,
+  "original": "47df18192bda35db658fe5aa95b1551fd4ae68ad256ef2051f505bbca8d4b7c5",
+  "defects": [
+   [
+    "third line",
+    "sixth line"
+   ]
+  ],
+  "search": {
+   "source": "47df18192bda35db658fe5aa95b1551fd4ae68ad256ef2051f505bbca8d4b7c5",
+   "selected": false,
+   "faults": [
+    {
+     "slot": 6,
+     "issues": [
+      "third line",
+      "sixth line"
+     ]
+    }
+   ],
+   "refusals": [
+    {
+     "reason": "ValueError: explicit figure below 20 percent coverage",
+     "suppressed": []
+    },
+    {
+     "reason": "ValueError: explicit figure below 20 percent coverage",
+     "suppressed": [
+      6
+     ]
+    },
+    {
+     "reason": "ValueError: explicit figure below 20 percent coverage",
+     "suppressed": [
+      6,
+      14
+     ]
+    }
+   ]
+  },
+  "mode": "reserve",
+  "clock": false,
+  "lower": false,
+  "earlier": false,
+  "difference": -10,
+  "registration": true,
+  "transport": "fa903dec3cfec5ec0e9dfe39fd3f95fb0d67a9bf5df7023611ce9eb8b0f27b86"
+ },
+ {
+  "line": 1,
+  "seed": 420113,
+  "original": "b55a19e23aea942268d0ed619b3a9a608da06249fbcd385d9e4b4ca16b0efc8c",
+  "defects": [
+   [
+    "held seventh",
+    "third line",
+    "sixth line"
+   ],
+   [
+    "arrival third",
+    "held seventh"
+   ]
+  ],
+  "search": {
+   "source": "b55a19e23aea942268d0ed619b3a9a608da06249fbcd385d9e4b4ca16b0efc8c",
+   "selected": false,
+   "faults": [
+    {
+     "slot": 6,
+     "issues": [
+      "held seventh",
+      "third line",
+      "sixth line"
+     ]
+    },
+    {
+     "slot": 14,
+     "issues": [
+      "arrival third",
+      "held seventh"
+     ]
+    }
+   ],
+   "refusals": [
+    {
+     "reason": "Incomplete arrival",
+     "suppressed": []
+    },
+    {
+     "reason": "Incomplete arrival",
+     "suppressed": [
+      6
+     ]
+    },
+    {
+     "reason": "Incomplete arrival",
+     "suppressed": [
+      6,
+      14
+     ]
+    }
+   ]
+  },
+  "mode": "clarify",
+  "clock": false,
+  "lower": false,
+  "earlier": false,
+  "difference": -14,
+  "registration": true,
+  "transport": "5378561098e8c095bdc827f2b5cd79b835f2957f53024b5bf1dc04f58f2f91ca"
+ },
+ {
+  "line": 1,
+  "seed": 420117,
+  "original": "be1ca2e01d5127e8edca3497cd296ba9d6e4275fffa74e9a5beed24f0831b5c5",
+  "defects": [
+   [
+    "held seventh"
+   ],
+   [
+    "held seventh"
+   ]
+  ],
+  "search": {
+   "source": "be1ca2e01d5127e8edca3497cd296ba9d6e4275fffa74e9a5beed24f0831b5c5",
+   "selected": false,
+   "faults": [
+    {
+     "slot": 6,
+     "issues": [
+      "held seventh"
+     ]
+    },
+    {
+     "slot": 14,
+     "issues": [
+      "held seventh"
+     ]
+    }
+   ],
+   "refusals": [
+    {
+     "reason": "Earlier action or left hand",
+     "suppressed": []
+    },
+    {
+     "reason": "Earlier action or left hand",
+     "suppressed": [
+      6
+     ]
+    },
+    {
+     "reason": "Earlier action or left hand",
+     "suppressed": [
+      6,
+      14
+     ]
+    }
+   ]
+  },
+  "mode": "reserve",
+  "clock": false,
+  "lower": false,
+  "earlier": true,
+  "difference": -10,
+  "registration": true,
+  "transport": "60668e6c536c85eec80b0ad2d2bf4543c9dce5823e4cb4860cfc5ffdb476c3ca"
+ },
+ {
+  "line": 1,
+  "seed": 420118,
+  "original": "219fc9421696dbc64ceb54b269e9db7171859b6329d0e9f29bed41423be3bef8",
+  "defects": [
+   [
+    "arrival third",
+    "held seventh"
+   ]
+  ],
+  "search": {
+   "source": "219fc9421696dbc64ceb54b269e9db7171859b6329d0e9f29bed41423be3bef8",
+   "selected": false,
+   "faults": [
+    {
+     "slot": 6,
+     "issues": [
+      "arrival third",
+      "held seventh"
+     ]
+    }
+   ],
+   "refusals": [
+    {
+     "reason": "Incomplete arrival",
+     "suppressed": []
+    },
+    {
+     "reason": "Incomplete arrival",
+     "suppressed": [
+      6
+     ]
+    },
+    {
+     "reason": "Incomplete arrival",
+     "suppressed": [
+      6,
+      14
+     ]
+    }
+   ]
+  },
+  "mode": "clarify",
+  "clock": false,
+  "lower": false,
+  "earlier": false,
+  "difference": -13,
+  "registration": true,
+  "transport": "c5a427c6a69b05570c630be14fce3ccec29e8732ecaf0fd30389191f7ddff700"
+ },
+ {
+  "line": 1,
+  "seed": 420120,
+  "original": "5e1e36bbf6dde54bd65f7c14c996e0a90f6bdf5c49099311cf9e1fccd6e3338d",
+  "defects": [
+   [
+    "arrival third"
+   ],
+   [
+    "held seventh",
+    "third line",
+    "sixth line"
+   ]
+  ],
+  "search": {
+   "source": "5e1e36bbf6dde54bd65f7c14c996e0a90f6bdf5c49099311cf9e1fccd6e3338d",
+   "selected": false,
+   "faults": [
+    {
+     "slot": 6,
+     "issues": [
+      "arrival third"
+     ]
+    },
+    {
+     "slot": 14,
+     "issues": [
+      "held seventh",
+      "third line",
+      "sixth line"
+     ]
+    }
+   ],
+   "refusals": [
+    {
+     "reason": "Incomplete arrival",
+     "suppressed": []
+    },
+    {
+     "reason": "Incomplete arrival",
+     "suppressed": [
+      6
+     ]
+    },
+    {
+     "reason": "Incomplete arrival",
+     "suppressed": [
+      6,
+      14
+     ]
+    }
+   ]
+  },
+  "mode": "clarify",
+  "clock": false,
+  "lower": false,
+  "earlier": true,
+  "difference": -14,
+  "registration": true,
+  "transport": "a9e0cc859ceeaa45d35124a63ba0274e37e1cba30bef634ec241e04c0f64a2ad"
+ },
+ {
+  "line": 1,
+  "seed": 420130,
+  "original": "e53b5a50d56bd1488e22bbaa97b9b6aed47c01680e052a6853265acfa5aa4ad9",
+  "defects": [
+   [
+    "held seventh",
+    "third line",
+    "sixth line"
+   ],
+   [
+    "held seventh",
+    "third line",
+    "sixth line"
+   ]
+  ],
+  "search": {
+   "source": "e53b5a50d56bd1488e22bbaa97b9b6aed47c01680e052a6853265acfa5aa4ad9",
+   "selected": false,
+   "faults": [
+    {
+     "slot": 6,
+     "issues": [
+      "held seventh",
+      "third line",
+      "sixth line"
+     ]
+    },
+    {
+     "slot": 14,
+     "issues": [
+      "held seventh",
+      "third line",
+      "sixth line"
+     ]
+    }
+   ],
+   "refusals": [
+    {
+     "reason": "ValueError: explicit figure below 20 percent coverage",
+     "suppressed": []
+    },
+    {
+     "reason": "ValueError: explicit figure below 20 percent coverage",
+     "suppressed": [
+      6,
+      14
+     ]
+    }
+   ]
+  },
+  "mode": "withdraw",
+  "clock": false,
+  "lower": false,
+  "earlier": false,
+  "difference": -15,
+  "registration": true,
+  "transport": "fb7efec35e15563839f1d33b2d7ba95aa082ff2375389112714dac30fd6de5f5"
+ },
+ {
+  "line": 1,
+  "seed": 420150,
+  "original": "e5edd7df260c3545b34a4b717d7bc9d4a3635f5ad858c5bd6f1cc5e082c7c753",
+  "defects": [
+   [
+    "third line",
+    "sixth line"
+   ]
+  ],
+  "search": {
+   "source": "e5edd7df260c3545b34a4b717d7bc9d4a3635f5ad858c5bd6f1cc5e082c7c753",
+   "selected": false,
+   "faults": [
+    {
+     "slot": 6,
+     "issues": [
+      "third line",
+      "sixth line"
+     ]
+    }
+   ],
+   "refusals": [
+    {
+     "reason": "ValueError: explicit figure below 20 percent coverage",
+     "suppressed": []
+    },
+    {
+     "reason": "ValueError: explicit figure below 20 percent coverage",
+     "suppressed": [
+      6
+     ]
+    },
+    {
+     "reason": "ValueError: explicit figure below 20 percent coverage",
+     "suppressed": [
+      6,
+      14
+     ]
+    }
+   ]
+  },
+  "mode": "reserve",
+  "clock": false,
+  "lower": false,
+  "earlier": false,
+  "difference": -9,
+  "registration": true,
+  "transport": "557f0b2f38b3b068b0f1db7c91ec498ea07439e41334fdae9be374306ebf10ba"
+ },
+ {
+  "line": 2,
+  "seed": 420203,
+  "original": "90a6d9edb74e7a3370b24857f0aa8d159b8d29181d57eeca72b0a47eb02fdaab",
+  "defects": [
+   [
+    "third line",
+    "sixth line"
+   ]
+  ],
+  "search": {
+   "source": "90a6d9edb74e7a3370b24857f0aa8d159b8d29181d57eeca72b0a47eb02fdaab",
+   "selected": false,
+   "faults": [
+    {
+     "slot": 14,
+     "issues": [
+      "third line",
+      "sixth line"
+     ]
+    }
+   ],
+   "refusals": [
+    {
+     "reason": "Earlier action or left hand",
+     "suppressed": []
+    },
+    {
+     "reason": "Earlier action or left hand",
+     "suppressed": [
+      14
+     ]
+    }
+   ]
+  },
+  "mode": "reserve",
+  "clock": false,
+  "lower": false,
+  "earlier": false,
+  "difference": 1,
+  "registration": true,
+  "transport": "27fe490e320c6995c68b42081fe5f80c24527adf819b1ceddf9145f37361b9d8"
+ },
+ {
+  "line": 2,
+  "seed": 420216,
+  "original": "9e21745df281deb913e1952bdeb0d58b8bdea897a9177fc956cdbec677ec1205",
+  "defects": [
+   [
+    "held seventh",
+    "third line",
+    "sixth line"
+   ],
+   [
+    "held seventh"
+   ]
+  ],
+  "search": {
+   "source": "9e21745df281deb913e1952bdeb0d58b8bdea897a9177fc956cdbec677ec1205",
+   "selected": false,
+   "faults": [
+    {
+     "slot": 6,
+     "issues": [
+      "held seventh",
+      "third line",
+      "sixth line"
+     ]
+    },
+    {
+     "slot": 14,
+     "issues": [
+      "held seventh"
+     ]
+    }
+   ],
+   "refusals": [
+    {
+     "reason": "Earlier action or left hand",
+     "suppressed": []
+    },
+    {
+     "reason": "Earlier action or left hand",
+     "suppressed": [
+      6
+     ]
+    },
+    {
+     "reason": "Earlier action or left hand",
+     "suppressed": [
+      6,
+      14
+     ]
+    }
+   ]
+  },
+  "mode": "reserve",
+  "clock": false,
+  "lower": false,
+  "earlier": false,
+  "difference": -3,
+  "registration": true,
+  "transport": "7c578e9be8f5e9b30d935688df2243f7ee68f7febdb1c7b6024e71883ff5854b"
+ },
+ {
+  "line": 2,
+  "seed": 420233,
+  "original": "914111eb81e621cc5d0b1a08c5cd01f3c1980ed29f341bb72958ac087b51a49c",
+  "defects": [
+   [
+    "held seventh",
+    "third line",
+    "sixth line"
+   ],
+   [
+    "held seventh",
+    "third line",
+    "sixth line"
+   ]
+  ],
+  "search": {
+   "source": "914111eb81e621cc5d0b1a08c5cd01f3c1980ed29f341bb72958ac087b51a49c",
+   "selected": false,
+   "faults": [
+    {
+     "slot": 6,
+     "issues": [
+      "held seventh",
+      "third line",
+      "sixth line"
+     ]
+    },
+    {
+     "slot": 14,
+     "issues": [
+      "held seventh",
+      "third line",
+      "sixth line"
+     ]
+    }
+   ],
+   "refusals": [
+    {
+     "reason": "Earlier action or left hand",
+     "suppressed": []
+    },
+    {
+     "reason": "ValueError: explicit figure below 20 percent coverage",
+     "suppressed": [
+      6
+     ]
+    },
+    {
+     "reason": "ValueError: explicit figure below 20 percent coverage",
+     "suppressed": [
+      6,
+      14
+     ]
+    }
+   ]
+  },
+  "mode": "reserve",
+  "clock": false,
+  "lower": false,
+  "earlier": false,
+  "difference": -4,
+  "registration": true,
+  "transport": "2231b7b0dade1fcadcf1c5cc4c7e57aa20b7724a20d01e1fc889ecc6520bdfa0"
+ },
+ {
+  "line": 2,
+  "seed": 420242,
+  "original": "65dffa6d02f8f119b2844444755f2e54a776b9b371d2905e186e09cc05312b23",
+  "defects": [
+   [
+    "third line",
+    "sixth line"
+   ],
+   [
+    "third line",
+    "sixth line"
+   ]
+  ],
+  "search": {
+   "source": "65dffa6d02f8f119b2844444755f2e54a776b9b371d2905e186e09cc05312b23",
+   "selected": false,
+   "faults": [
+    {
+     "slot": 6,
+     "issues": [
+      "third line",
+      "sixth line"
+     ]
+    },
+    {
+     "slot": 14,
+     "issues": [
+      "third line",
+      "sixth line"
+     ]
+    }
+   ],
+   "refusals": [
+    {
+     "reason": "Earlier action or left hand",
+     "suppressed": []
+    },
+    {
+     "reason": "Earlier action or left hand",
+     "suppressed": [
+      6
+     ]
+    },
+    {
+     "reason": "Earlier action or left hand",
+     "suppressed": [
+      6,
+      14
+     ]
+    }
+   ]
+  },
+  "mode": "reserve",
+  "clock": false,
+  "lower": false,
+  "earlier": false,
+  "difference": -10,
+  "registration": true,
+  "transport": "7b32e33319be2522a429d62efe6183ff3c258db00cc37e25060270832039726e"
+ },
+ {
+  "line": 2,
+  "seed": 420249,
+  "original": "45ba3ebe5df5b6c9addd7a3da384e744c19ffb2fb17bf2416104ba2cf354acb7",
+  "defects": [
+   [
+    "held seventh"
+   ]
+  ],
+  "search": {
+   "source": "45ba3ebe5df5b6c9addd7a3da384e744c19ffb2fb17bf2416104ba2cf354acb7",
+   "selected": false,
+   "faults": [
+    {
+     "slot": 6,
+     "issues": [
+      "held seventh"
+     ]
+    }
+   ],
+   "refusals": [
+    {
+     "reason": "ValueError: explicit figure below 20 percent coverage",
+     "suppressed": []
+    },
+    {
+     "reason": "Earlier action or left hand",
+     "suppressed": [
+      6
+     ]
+    },
+    {
+     "reason": "Earlier action or left hand",
+     "suppressed": [
+      6,
+      14
+     ]
+    }
+   ]
+  },
+  "mode": "reserve",
+  "clock": false,
+  "lower": false,
+  "earlier": false,
+  "difference": -2,
+  "registration": true,
+  "transport": "f9be39513f3a91c4f167748a4a24f36aecd545f6b655c6fba6f88ebb44f89bf3"
+ }
+]

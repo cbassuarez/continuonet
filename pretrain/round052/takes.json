@@ -1,0 +1,303 @@
+{
+ "checkpoint": "1b2a8b9c5ff365e130c173dfd7f357f60e95899e64d7e6f5b9415363ee8bceef",
+ "cases": {
+  "source-r052-opening": {
+   "id": 523691,
+   "seed": 523691,
+   "instrument": "harpsichord",
+   "sha256": "d95c4dfee12ce43c8c3be7edc5671786be52f0fd61e920b60b1a71459e6bc072",
+   "events": 12,
+   "seconds": 16.139834,
+   "contacts": 46,
+   "archive": "1a7ca55fea43e4c991a9a9455643edceb291b6ba5802f8066b9032fef69ee93c",
+   "attacks": [
+    [
+     72,
+     38.32067708333334
+    ],
+    [
+     77,
+     83.53907604166666
+    ],
+    [
+     81,
+     111.12996354166667
+    ]
+   ]
+  },
+  "return-r052-opening": {
+   "id": 523691,
+   "seed": 523691,
+   "instrument": "harpsichord",
+   "sha256": "f1e27ccc7b49be523feb6802c116c004a633980695dd1125321145854318fa04",
+   "events": 12,
+   "seconds": 16.139834,
+   "contacts": 46,
+   "archive": "1b2a8b9c5ff365e130c173dfd7f357f60e95899e64d7e6f5b9415363ee8bceef",
+   "attacks": [
+    [
+     72,
+     38.32067708333334
+    ],
+    [
+     77,
+     98.10093333333333
+    ],
+    [
+     81,
+     200.80034791666668
+    ]
+   ],
+   "reference": "d95c4dfee12ce43c8c3be7edc5671786be52f0fd61e920b60b1a71459e6bc072"
+  },
+  "source-r052-inner": {
+   "id": 523949,
+   "seed": 523949,
+   "instrument": "harpsichord",
+   "sha256": "c583b388739f1b47f17ff4e7703d354e72342b6737223d9a0f7591a958640e52",
+   "events": 9,
+   "seconds": 13.730466999999997,
+   "contacts": 48,
+   "archive": "1a7ca55fea43e4c991a9a9455643edceb291b6ba5802f8066b9032fef69ee93c",
+   "attacks": [
+    [
+     55,
+     25.677234375
+    ],
+    [
+     60,
+     65.52121875
+    ],
+    [
+     64,
+     91.198453125
+    ]
+   ]
+  },
+  "return-r052-inner": {
+   "id": 523949,
+   "seed": 523949,
+   "instrument": "harpsichord",
+   "sha256": "0db002eb7d951b8ba0e6cf62e4f6ad5eab73867dc9fb43117e4a2f9cbe42b5b3",
+   "events": 9,
+   "seconds": 13.730466999999997,
+   "contacts": 48,
+   "archive": "1b2a8b9c5ff365e130c173dfd7f357f60e95899e64d7e6f5b9415363ee8bceef",
+   "attacks": [
+    [
+     55,
+     25.677234375
+    ],
+    [
+     60,
+     69.948328125
+    ],
+    [
+     64,
+     160.261359375
+    ]
+   ],
+   "reference": "c583b388739f1b47f17ff4e7703d354e72342b6737223d9a0f7591a958640e52"
+  },
+  "source-r052-minor": {
+   "id": 524433,
+   "seed": 524433,
+   "instrument": "harpsichord",
+   "sha256": "7d034dfb67c8946c42f6e77137920f4288b53383717191f94d15f208fe0192ea",
+   "events": 17,
+   "seconds": 35.376972,
+   "contacts": 151,
+   "archive": "1a7ca55fea43e4c991a9a9455643edceb291b6ba5802f8066b9032fef69ee93c",
+   "attacks": [
+    [
+     55,
+     0
+    ],
+    [
+     63,
+     58.817191666666666
+    ],
+    [
+     67,
+     115.31265208333333
+    ]
+   ]
+  },
+  "return-r052-minor": {
+   "id": 524433,
+   "seed": 524433,
+   "instrument": "harpsichord",
+   "sha256": "c867b5766566b5f163d5c6e9b5c73ee4f687d65a10c616fb370d89569b42f1c6",
+   "events": 17,
+   "seconds": 35.376972,
+   "contacts": 151,
+   "archive": "1b2a8b9c5ff365e130c173dfd7f357f60e95899e64d7e6f5b9415363ee8bceef",
+   "attacks": [
+    [
+     55,
+     0
+    ],
+    [
+     63,
+     60.3650125
+    ],
+    [
+     67,
+     162.5211875
+    ]
+   ],
+   "reference": "7d034dfb67c8946c42f6e77137920f4288b53383717191f94d15f208fe0192ea"
+  }
+ },
+ "memoryPairs": [
+  {
+   "event": 0,
+   "ids": [
+    "source-r052-opening",
+    "return-r052-opening"
+   ],
+   "name": "opening"
+  },
+  {
+   "event": 3,
+   "ids": [
+    "source-r052-inner",
+    "return-r052-inner"
+   ],
+   "name": "inner"
+  },
+  {
+   "event": 2,
+   "ids": [
+    "source-r052-minor",
+    "return-r052-minor"
+   ],
+   "name": "minor"
+  }
+ ],
+ "changes": {
+  "return-r052-opening": {
+   "event": 0,
+   "start": 0,
+   "end": 1.471514,
+   "before": [
+    [
+     72,
+     38.32067708333334
+    ],
+    [
+     77,
+     83.53907604166666
+    ],
+    [
+     81,
+     111.12996354166667
+    ]
+   ],
+   "after": [
+    [
+     72,
+     38.32067708333334
+    ],
+    [
+     77,
+     98.10093333333333
+    ],
+    [
+     81,
+     200.80034791666668
+    ]
+   ],
+   "shifts": [
+    0,
+    14.56185729166667,
+    89.67038437500001
+   ]
+  },
+  "return-r052-inner": {
+   "event": 3,
+   "start": 4.997456,
+   "end": 6.6974659999999995,
+   "before": [
+    [
+     55,
+     25.677234375
+    ],
+    [
+     60,
+     65.52121875
+    ],
+    [
+     64,
+     91.198453125
+    ]
+   ],
+   "after": [
+    [
+     55,
+     25.677234375
+    ],
+    [
+     60,
+     69.948328125
+    ],
+    [
+     64,
+     160.261359375
+    ]
+   ],
+   "shifts": [
+    0,
+    4.427109375000001,
+    69.06290625000001
+   ]
+  },
+  "return-r052-minor": {
+   "event": 2,
+   "start": 4.532055,
+   "end": 6.760916999999999,
+   "before": [
+    [
+     55,
+     0
+    ],
+    [
+     63,
+     58.817191666666666
+    ],
+    [
+     67,
+     115.31265208333333
+    ]
+   ],
+   "after": [
+    [
+     55,
+     0
+    ],
+    [
+     63,
+     60.3650125
+    ],
+    [
+     67,
+     162.5211875
+    ]
+   ],
+   "shifts": [
+    0,
+    1.5478208333333328,
+    47.20853541666666
+   ]
+  }
+ },
+ "workerCount": 6,
+ "fragments": {
+  "source-r052-opening": "k=F&m=4%2F4&n=1&s=523691&b=F2*2+Bb2*2+%7C+G2*2+E3%3A6*2+%7C+D3*2+A2%3A6*2+%7C+Bb2*1+C3*1+D3*1+G2*1+%7C+C3*2+F2*2&i=harpsichord&q=78&t=micro&r=spanish&c=key&e=1&p=AQEMAKYCogKSAo4CzwK9AqABqwGkAZUB4QKcGSkA9gFICOMBTQnlAVEF2QEukAKgAkoH4QFNCdsBUgG2ASuRAooCSgaMAlIO_gFPANYDNP4BjQJIBtIBVATOATKEArcCSgOvAU0MgwZRE9IELa0CuQJIBpECLrcCnwFGBH9KCYEBMJMBqQFMAKsBQwKFAUgCgwEypwGjAUEAkgFNAKQBRWYyKz6UAUMGZEYGa0oHggEwggHWAkwA4QJDB4YCSAaQBkGGAhxDIyUpK78DTQC8AzUHtQNFAbMD",
+  "return-r052-opening": "k=F&m=4%2F4&n=1&s=523691&b=F2*2+Bb2*2+%7C+G2*2+E3%3A6*2+%7C+D3*2+A2%3A6*2+%7C+Bb2*1+C3*1+D3*1+G2*1+%7C+C3*2+F2*2&i=harpsichord&q=78&t=micro&r=spanish&c=key&e=1&p=AQEMAKYCogKSAo4CzwK9AqABqwGkAZUB4QKcGSkA9gFICOMBTQziAVEUxwEu_gGgAkoH4QFNCdsBUgG2ASuRAooCSgaMAlIO_gFPANYDNP4BjQJIBtIBVATOATKEArcCSgOvAU0MgwZRE9IELa0CuQJIBpECLrcCnwFGBH9KCYEBMJMBqQFMAKsBQwKFAUgCgwEypwGjAUEAkgFNAKQBRWYyKz6UAUMGZEYGa0oHggEwggHWAkwA4QJDB4YCSAaQBkGGAhxDIyUpK78DTQC8AzUHtQNFAbMD",
+  "source-r052-inner": "k=Dm&m=2%2F4&n=1&s=523949&b=D3*2+%7C+Bb2*2+%7C+F3*2+%7C+C3*2+%7C+G2*2+%7C+C3*1+E3%3A6*1+%7C+A2%3A5%233*2+%7C+D3*2&i=harpsichord&q=74&t=micro&r=french&c=key&e=1&p=AQEJAM8CxgLSAtQCzwKhAaMB8gK6FTIAzQI-ALcBOW-dAUBUCz4VEkEGLjwRITolFjwXIi4kxAI-AIUCOgHCAUEHvQI1vgLQAjwEvAE5CKUCQQGSAjDFArwCNwauATwIuQFABcECK8ECpQI3AqACPgQiOgCwAkMlI0EnIUAmHz4jGjwdFz4bdjB8oAE8A5MBNwOIAUACnwI0mQF_NwCGATxIJDolGTwfFC0X0AJJAPICQAaFAkUE3AUy6AL2AkoA9AImCukCQQTkAg",
+  "return-r052-inner": "k=Dm&m=2%2F4&n=1&s=523949&b=D3*2+%7C+Bb2*2+%7C+F3*2+%7C+C3*2+%7C+G2*2+%7C+C3*1+E3%3A6*1+%7C+A2%3A5%233*2+%7C+D3*2&i=harpsichord&q=74&t=micro&r=french&c=key&e=1&p=AQEJAM8CxgLSAtQCzwKhAaMB8gK6FTIAzQI-ALcBOW-dAUBUCz4VEkEGLjwRITolFjwXIi4kxAI-AIUCOgHCAUEHvQI1vgLQAjwEvAE5CKUCQQGSAjDFArwCNwauATwIuQFAE7MCK7MCpQI3AqACPgQiOgCwAkMlI0EnIUAmHz4jGjwdFz4bdjB8oAE8A5MBNwOIAUACnwI0mQF_NwCGATxIJDolGTwfFC0X0AJJAPICQAaFAkUE3AUy6AL2AkoA9AImCukCQQTkAg",
+  "source-r052-minor": "k=Cm&m=3%2F4&n=2&s=524433&b=C3*3+%7C+Ab2*3+%7C+Eb3*3+%7C+Bb2*3+%7C+F3*2+D3%3A6*1+%7C+Ab2%3A763*3+%7C+G2%3A853*3&i=harpsichord&q=78&t=micro&r=spanish&c=key&f=C3*3&e=1&p=AQIRALMD1wO-A8MDsQKaAcMDugPrA8UDvwPJA7oCowHEA5IEozcwALADPwAoNwuOAzwArwI-IiQ_KBk-HRo_HyJDJR5BIyA_IiVDJzk6JCI_H5IBOAkgOiEhLCTUAzwA-QI4BLkDREtJP04iQSckPygnPikkPyUjPicjPygnRCkjMyW7AzcA5QI_DNYBQwvWAi6nA8ADQQCWAT4DkwM6BY0DRo8BSERLIEYkIkEnJD8oIUEjcDVLrgI4CYwCPAiKAUMWI0QmI0EmIkQmJD4DHz8gD0EEIz4TIUMSIDwVMUQRIzImmQFBACE6CH0-CIABPxUiQSgnRighLCX2AjcAyAZBACI8B6EDQx8gQSUiPyUiQSYhQyQmQSggPyUiQSYhPyQjQScjQyUgKya2AzoC1gI-CeYCMK8DrQNIACY_CsUDQwYbRhglRAQXQxugA0gLI0YlJEgsJEsoIkgqHUYlJEgtPktSTyxSiAM_AIIGRAfcAkhEuQFLvQEkSCbWBEZBDkQUDkMTEUEVGTMa_AJDALQCQcACHEMdE0QYFEYVDEMTD0QREC4RpANGAO4CQQeTA0pFvQFNvwEhSiaYATWYAagCQQPFBkQClgJIIiNNJx1LJCVNKx9IJwhGJx5IJikyKaIBSgAjRgh9TSQfSiUnTSogLCjbAkMAsgxIAbUBSsEBH0srIkorIkssHEopH0grJyss_gNGAJIEPgmGAzCJBN8EPwDdBEgO1QQ",
+  "return-r052-minor": "k=Cm&m=3%2F4&n=2&s=524433&b=C3*3+%7C+Ab2*3+%7C+Eb3*3+%7C+Bb2*3+%7C+F3*2+D3%3A6*1+%7C+Ab2%3A763*3+%7C+G2%3A853*3&i=harpsichord&q=78&t=micro&r=spanish&c=key&f=C3*3&e=1&p=AQIRALMD1wO-A8MDsQKaAcMDugPrA8UDvwPJA7oCowHEA5IEozcwALADPwAoNwuOAzwArwI-IiQ_KBk-HRo_HyJDJR5BIyA_IiVDJzk6JCI_H5IBOAkgOiEhLCTUAzwA-QI4BLkDREtJP04iQSckPygnPikkPyUjPicjPygnRCkjMyW7AzcA5QI_DNYBQxXMAi6dA8ADQQCWAT4DkwM6BY0DRo8BSERLIEYkIkEnJD8oIUEjcDVLrgI4CYwCPAiKAUMWI0QmI0EmIkQmJD4DHz8gD0EEIz4TIUMSIDwVMUQRIzImmQFBACE6CH0-CIABPxUiQSgnRighLCX2AjcAyAZBACI8B6EDQx8gQSUiPyUiQSYhQyQmQSggPyUiQSYhPyQjQScjQyUgKya2AzoC1gI-CeYCMK8DrQNIACY_CsUDQwYbRhglRAQXQxugA0gLI0YlJEgsJEsoIkgqHUYlJEgtPktSTyxSiAM_AIIGRAfcAkhEuQFLvQEkSCbWBEZBDkQUDkMTEUEVGTMa_AJDALQCQcACHEMdE0QYFEYVDEMTD0QREC4RpANGAO4CQQeTA0pFvQFNvwEhSiaYATWYAagCQQPFBkQClgJIIiNNJx1LJCVNKx9IJwhGJx5IJikyKaIBSgAjRgh9TSQfSiUnTSogLCjbAkMAsgxIAbUBSsEBH0srIkorIkssHEopH0grJyss_gNGAJIEPgmGAzCJBN8EPwDdBEgO1QQ"
+ }
+}

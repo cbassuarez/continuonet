@@ -1,0 +1,1594 @@
+{
+ "archive": "4ee217df1fd48d93955a36c4fb3e89c5826b62b9984e1fa3788879ea41cfe259",
+ "gaps": "9677e2292ad4b3df0bb48ec7548f7489441f93c69525b29baed24d602d02a83e",
+ "code": "042e7a40fc6da8a57a03e2fb71804786e3a7e4663c72f5dfe2b15374d70efe7e",
+ "plan": "eb23289078a2e678c9a8142d92747254707332378e8bdab91b48877ed2f4fff4",
+ "cases": [
+  {
+   "index": 243,
+   "baseline": "78846ec2e3dd400c19cfa4a2d3396f01dfa64fe0a3af77349ca6c75302079070",
+   "first": null,
+   "results": [
+    {
+     "steps": 0,
+     "sha256": "78846ec2e3dd400c19cfa4a2d3396f01dfa64fe0a3af77349ca6c75302079070",
+     "attempts": [
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Incomplete arrival"
+      },
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Incomplete arrival"
+      },
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Incomplete arrival"
+      }
+     ],
+     "refusals": [
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": []
+      },
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": [
+        3
+       ]
+      },
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": [
+        3,
+        8
+       ]
+      }
+     ],
+     "selected": false
+    },
+    {
+     "steps": 1,
+     "sha256": "78846ec2e3dd400c19cfa4a2d3396f01dfa64fe0a3af77349ca6c75302079070",
+     "attempts": [
+      {
+       "cut": 2880,
+       "steps": 1,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Incomplete arrival"
+      },
+      {
+       "cut": 2880,
+       "steps": 1,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Incomplete arrival"
+      },
+      {
+       "cut": 2880,
+       "steps": 1,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Incomplete arrival"
+      }
+     ],
+     "refusals": [
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": []
+      },
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": [
+        3
+       ]
+      },
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": [
+        3,
+        8
+       ]
+      }
+     ],
+     "selected": false
+    },
+    {
+     "steps": 2,
+     "sha256": "78846ec2e3dd400c19cfa4a2d3396f01dfa64fe0a3af77349ca6c75302079070",
+     "attempts": [
+      {
+       "cut": 1920,
+       "steps": 2,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Incomplete arrival"
+      },
+      {
+       "cut": 1920,
+       "steps": 2,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Incomplete arrival"
+      },
+      {
+       "cut": 1920,
+       "steps": 2,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Incomplete arrival"
+      }
+     ],
+     "refusals": [
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": []
+      },
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": [
+        3
+       ]
+      },
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": [
+        3,
+        8
+       ]
+      }
+     ],
+     "selected": false
+    },
+    {
+     "steps": 3,
+     "sha256": "78846ec2e3dd400c19cfa4a2d3396f01dfa64fe0a3af77349ca6c75302079070",
+     "attempts": [
+      {
+       "cut": 0,
+       "steps": 3,
+       "original": 3840,
+       "whole": true,
+       "rejected": "Incomplete arrival"
+      },
+      {
+       "cut": 0,
+       "steps": 3,
+       "original": 3840,
+       "whole": true,
+       "rejected": "Incomplete arrival"
+      },
+      {
+       "cut": 0,
+       "steps": 3,
+       "original": 3840,
+       "whole": true,
+       "rejected": "Incomplete arrival"
+      }
+     ],
+     "refusals": [
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": []
+      },
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": [
+        3
+       ]
+      },
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": [
+        3,
+        8
+       ]
+      }
+     ],
+     "selected": false
+    }
+   ]
+  },
+  {
+   "index": 255,
+   "baseline": "533d1a972d3368f4d4bdc34bc1907aef6e6c0258be4d165db9ccf18d3d9d01ea",
+   "first": 1,
+   "results": [
+    {
+     "steps": 0,
+     "sha256": "533d1a972d3368f4d4bdc34bc1907aef6e6c0258be4d165db9ccf18d3d9d01ea",
+     "attempts": [
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Earlier action or left hand"
+      },
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Earlier finger"
+      },
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Earlier finger"
+      }
+     ],
+     "refusals": [
+      {
+       "reason": "Earlier action or left hand",
+       "suppressed": []
+      },
+      {
+       "reason": "Earlier finger",
+       "suppressed": [
+        3
+       ]
+      },
+      {
+       "reason": "Earlier finger",
+       "suppressed": [
+        3,
+        8
+       ]
+      }
+     ],
+     "selected": false
+    },
+    {
+     "steps": 1,
+     "sha256": "bc652d66b3b9d5e7289a97a1abb934a95f25f7a0fc591046a9160ce549a70e8d",
+     "attempts": [
+      {
+       "cut": 2880,
+       "steps": 1,
+       "original": 3840,
+       "whole": false,
+       "accepted": true
+      }
+     ],
+     "refusals": [],
+     "selected": true,
+     "held": [
+      {
+       "slot": 3,
+       "join": 5760,
+       "held": [
+        3840,
+        7594,
+        56
+       ],
+       "voices": [
+        [
+         56,
+         56
+        ],
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ]
+       ]
+      },
+      {
+       "slot": 8,
+       "join": 13440,
+       "held": [
+        11520,
+        15331,
+        68
+       ],
+       "voices": [
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ],
+        [
+         68,
+         68
+        ]
+       ]
+      }
+     ],
+     "earlyChangedFingerRecords": 1,
+     "earlyRemoved": [
+      [
+       2880,
+       3797,
+       57,
+       2
+      ]
+     ],
+     "earlyAdded": [
+      [
+       2880,
+       3794,
+       57,
+       2
+      ]
+     ],
+     "originalPriorContacts": 29,
+     "removed": 29,
+     "added": 23,
+     "newOmissions": []
+    },
+    {
+     "steps": 2,
+     "sha256": "bc652d66b3b9d5e7289a97a1abb934a95f25f7a0fc591046a9160ce549a70e8d",
+     "attempts": [
+      {
+       "cut": 1920,
+       "steps": 2,
+       "original": 3840,
+       "whole": false,
+       "accepted": true
+      }
+     ],
+     "refusals": [],
+     "selected": true,
+     "held": [
+      {
+       "slot": 3,
+       "join": 5760,
+       "held": [
+        3840,
+        7594,
+        56
+       ],
+       "voices": [
+        [
+         56,
+         56
+        ],
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ]
+       ]
+      },
+      {
+       "slot": 8,
+       "join": 13440,
+       "held": [
+        11520,
+        15331,
+        68
+       ],
+       "voices": [
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ],
+        [
+         68,
+         68
+        ]
+       ]
+      }
+     ],
+     "earlyChangedFingerRecords": 1,
+     "earlyRemoved": [
+      [
+       2880,
+       3797,
+       57,
+       2
+      ]
+     ],
+     "earlyAdded": [
+      [
+       2880,
+       3794,
+       57,
+       2
+      ]
+     ],
+     "originalPriorContacts": 29,
+     "removed": 29,
+     "added": 23,
+     "newOmissions": []
+    },
+    {
+     "steps": 3,
+     "sha256": "bc652d66b3b9d5e7289a97a1abb934a95f25f7a0fc591046a9160ce549a70e8d",
+     "attempts": [
+      {
+       "cut": 0,
+       "steps": 3,
+       "original": 3840,
+       "whole": true,
+       "accepted": true
+      }
+     ],
+     "refusals": [],
+     "selected": true,
+     "held": [
+      {
+       "slot": 3,
+       "join": 5760,
+       "held": [
+        3840,
+        7594,
+        56
+       ],
+       "voices": [
+        [
+         56,
+         56
+        ],
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ]
+       ]
+      },
+      {
+       "slot": 8,
+       "join": 13440,
+       "held": [
+        11520,
+        15331,
+        68
+       ],
+       "voices": [
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ],
+        [
+         68,
+         68
+        ]
+       ]
+      }
+     ],
+     "earlyChangedFingerRecords": 1,
+     "earlyRemoved": [
+      [
+       2880,
+       3797,
+       57,
+       2
+      ]
+     ],
+     "earlyAdded": [
+      [
+       2880,
+       3794,
+       57,
+       2
+      ]
+     ],
+     "originalPriorContacts": 29,
+     "removed": 29,
+     "added": 23,
+     "newOmissions": []
+    }
+   ]
+  },
+  {
+   "index": 259,
+   "baseline": "533d1a972d3368f4d4bdc34bc1907aef6e6c0258be4d165db9ccf18d3d9d01ea",
+   "first": 1,
+   "results": [
+    {
+     "steps": 0,
+     "sha256": "533d1a972d3368f4d4bdc34bc1907aef6e6c0258be4d165db9ccf18d3d9d01ea",
+     "attempts": [
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Earlier action or left hand"
+      },
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Earlier finger"
+      },
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Earlier finger"
+      }
+     ],
+     "refusals": [
+      {
+       "reason": "Earlier action or left hand",
+       "suppressed": []
+      },
+      {
+       "reason": "Earlier finger",
+       "suppressed": [
+        3
+       ]
+      },
+      {
+       "reason": "Earlier finger",
+       "suppressed": [
+        3,
+        8
+       ]
+      }
+     ],
+     "selected": false
+    },
+    {
+     "steps": 1,
+     "sha256": "bc652d66b3b9d5e7289a97a1abb934a95f25f7a0fc591046a9160ce549a70e8d",
+     "attempts": [
+      {
+       "cut": 2880,
+       "steps": 1,
+       "original": 3840,
+       "whole": false,
+       "accepted": true
+      }
+     ],
+     "refusals": [],
+     "selected": true,
+     "held": [
+      {
+       "slot": 3,
+       "join": 5760,
+       "held": [
+        3840,
+        7594,
+        56
+       ],
+       "voices": [
+        [
+         56,
+         56
+        ],
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ]
+       ]
+      },
+      {
+       "slot": 8,
+       "join": 13440,
+       "held": [
+        11520,
+        15331,
+        68
+       ],
+       "voices": [
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ],
+        [
+         68,
+         68
+        ]
+       ]
+      }
+     ],
+     "earlyChangedFingerRecords": 1,
+     "earlyRemoved": [
+      [
+       2880,
+       3797,
+       57,
+       2
+      ]
+     ],
+     "earlyAdded": [
+      [
+       2880,
+       3794,
+       57,
+       2
+      ]
+     ],
+     "originalPriorContacts": 29,
+     "removed": 29,
+     "added": 23,
+     "newOmissions": []
+    },
+    {
+     "steps": 2,
+     "sha256": "bc652d66b3b9d5e7289a97a1abb934a95f25f7a0fc591046a9160ce549a70e8d",
+     "attempts": [
+      {
+       "cut": 1920,
+       "steps": 2,
+       "original": 3840,
+       "whole": false,
+       "accepted": true
+      }
+     ],
+     "refusals": [],
+     "selected": true,
+     "held": [
+      {
+       "slot": 3,
+       "join": 5760,
+       "held": [
+        3840,
+        7594,
+        56
+       ],
+       "voices": [
+        [
+         56,
+         56
+        ],
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ]
+       ]
+      },
+      {
+       "slot": 8,
+       "join": 13440,
+       "held": [
+        11520,
+        15331,
+        68
+       ],
+       "voices": [
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ],
+        [
+         68,
+         68
+        ]
+       ]
+      }
+     ],
+     "earlyChangedFingerRecords": 1,
+     "earlyRemoved": [
+      [
+       2880,
+       3797,
+       57,
+       2
+      ]
+     ],
+     "earlyAdded": [
+      [
+       2880,
+       3794,
+       57,
+       2
+      ]
+     ],
+     "originalPriorContacts": 29,
+     "removed": 29,
+     "added": 23,
+     "newOmissions": []
+    },
+    {
+     "steps": 3,
+     "sha256": "bc652d66b3b9d5e7289a97a1abb934a95f25f7a0fc591046a9160ce549a70e8d",
+     "attempts": [
+      {
+       "cut": 0,
+       "steps": 3,
+       "original": 3840,
+       "whole": true,
+       "accepted": true
+      }
+     ],
+     "refusals": [],
+     "selected": true,
+     "held": [
+      {
+       "slot": 3,
+       "join": 5760,
+       "held": [
+        3840,
+        7594,
+        56
+       ],
+       "voices": [
+        [
+         56,
+         56
+        ],
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ]
+       ]
+      },
+      {
+       "slot": 8,
+       "join": 13440,
+       "held": [
+        11520,
+        15331,
+        68
+       ],
+       "voices": [
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ],
+        [
+         68,
+         68
+        ]
+       ]
+      }
+     ],
+     "earlyChangedFingerRecords": 1,
+     "earlyRemoved": [
+      [
+       2880,
+       3797,
+       57,
+       2
+      ]
+     ],
+     "earlyAdded": [
+      [
+       2880,
+       3794,
+       57,
+       2
+      ]
+     ],
+     "originalPriorContacts": 29,
+     "removed": 29,
+     "added": 23,
+     "newOmissions": []
+    }
+   ]
+  },
+  {
+   "index": 261,
+   "baseline": "0559a44cb08c4ae6d8d2ea8d547a2fcd3d7b2c2747d52fb7b1f15f07002a49e1",
+   "first": 1,
+   "results": [
+    {
+     "steps": 0,
+     "sha256": "0559a44cb08c4ae6d8d2ea8d547a2fcd3d7b2c2747d52fb7b1f15f07002a49e1",
+     "attempts": [
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Earlier action or left hand"
+      },
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Earlier finger"
+      },
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Earlier finger"
+      }
+     ],
+     "refusals": [
+      {
+       "reason": "Earlier action or left hand",
+       "suppressed": []
+      },
+      {
+       "reason": "Earlier finger",
+       "suppressed": [
+        3
+       ]
+      },
+      {
+       "reason": "Earlier finger",
+       "suppressed": [
+        3,
+        8
+       ]
+      }
+     ],
+     "selected": false
+    },
+    {
+     "steps": 1,
+     "sha256": "69bb38ab1241f5daf7a8b7919554010faaa57f295dd9bb875e7c8ca8fdc587ff",
+     "attempts": [
+      {
+       "cut": 2880,
+       "steps": 1,
+       "original": 3840,
+       "whole": false,
+       "accepted": true
+      }
+     ],
+     "refusals": [],
+     "selected": true,
+     "held": [
+      {
+       "slot": 3,
+       "join": 5760,
+       "held": [
+        3840,
+        7594,
+        56
+       ],
+       "voices": [
+        [
+         56,
+         56
+        ],
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ]
+       ]
+      },
+      {
+       "slot": 8,
+       "join": 13440,
+       "held": [
+        11520,
+        15331,
+        68
+       ],
+       "voices": [
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ],
+        [
+         68,
+         68
+        ]
+       ]
+      }
+     ],
+     "earlyChangedFingerRecords": 1,
+     "earlyRemoved": [
+      [
+       2880,
+       3797,
+       57,
+       2
+      ]
+     ],
+     "earlyAdded": [
+      [
+       2880,
+       3794,
+       57,
+       2
+      ]
+     ],
+     "originalPriorContacts": 29,
+     "removed": 29,
+     "added": 23,
+     "newOmissions": []
+    },
+    {
+     "steps": 2,
+     "sha256": "69bb38ab1241f5daf7a8b7919554010faaa57f295dd9bb875e7c8ca8fdc587ff",
+     "attempts": [
+      {
+       "cut": 1920,
+       "steps": 2,
+       "original": 3840,
+       "whole": false,
+       "accepted": true
+      }
+     ],
+     "refusals": [],
+     "selected": true,
+     "held": [
+      {
+       "slot": 3,
+       "join": 5760,
+       "held": [
+        3840,
+        7594,
+        56
+       ],
+       "voices": [
+        [
+         56,
+         56
+        ],
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ]
+       ]
+      },
+      {
+       "slot": 8,
+       "join": 13440,
+       "held": [
+        11520,
+        15331,
+        68
+       ],
+       "voices": [
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ],
+        [
+         68,
+         68
+        ]
+       ]
+      }
+     ],
+     "earlyChangedFingerRecords": 1,
+     "earlyRemoved": [
+      [
+       2880,
+       3797,
+       57,
+       2
+      ]
+     ],
+     "earlyAdded": [
+      [
+       2880,
+       3794,
+       57,
+       2
+      ]
+     ],
+     "originalPriorContacts": 29,
+     "removed": 29,
+     "added": 23,
+     "newOmissions": []
+    },
+    {
+     "steps": 3,
+     "sha256": "69bb38ab1241f5daf7a8b7919554010faaa57f295dd9bb875e7c8ca8fdc587ff",
+     "attempts": [
+      {
+       "cut": 0,
+       "steps": 3,
+       "original": 3840,
+       "whole": true,
+       "accepted": true
+      }
+     ],
+     "refusals": [],
+     "selected": true,
+     "held": [
+      {
+       "slot": 3,
+       "join": 5760,
+       "held": [
+        3840,
+        7594,
+        56
+       ],
+       "voices": [
+        [
+         56,
+         56
+        ],
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ]
+       ]
+      },
+      {
+       "slot": 8,
+       "join": 13440,
+       "held": [
+        11520,
+        15331,
+        68
+       ],
+       "voices": [
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ],
+        [
+         68,
+         68
+        ]
+       ]
+      }
+     ],
+     "earlyChangedFingerRecords": 1,
+     "earlyRemoved": [
+      [
+       2880,
+       3797,
+       57,
+       2
+      ]
+     ],
+     "earlyAdded": [
+      [
+       2880,
+       3794,
+       57,
+       2
+      ]
+     ],
+     "originalPriorContacts": 29,
+     "removed": 29,
+     "added": 23,
+     "newOmissions": []
+    }
+   ]
+  },
+  {
+   "index": 263,
+   "baseline": "0559a44cb08c4ae6d8d2ea8d547a2fcd3d7b2c2747d52fb7b1f15f07002a49e1",
+   "first": 1,
+   "results": [
+    {
+     "steps": 0,
+     "sha256": "0559a44cb08c4ae6d8d2ea8d547a2fcd3d7b2c2747d52fb7b1f15f07002a49e1",
+     "attempts": [
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Earlier action or left hand"
+      },
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Earlier finger"
+      },
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Earlier finger"
+      }
+     ],
+     "refusals": [
+      {
+       "reason": "Earlier action or left hand",
+       "suppressed": []
+      },
+      {
+       "reason": "Earlier finger",
+       "suppressed": [
+        3
+       ]
+      },
+      {
+       "reason": "Earlier finger",
+       "suppressed": [
+        3,
+        8
+       ]
+      }
+     ],
+     "selected": false
+    },
+    {
+     "steps": 1,
+     "sha256": "69bb38ab1241f5daf7a8b7919554010faaa57f295dd9bb875e7c8ca8fdc587ff",
+     "attempts": [
+      {
+       "cut": 2880,
+       "steps": 1,
+       "original": 3840,
+       "whole": false,
+       "accepted": true
+      }
+     ],
+     "refusals": [],
+     "selected": true,
+     "held": [
+      {
+       "slot": 3,
+       "join": 5760,
+       "held": [
+        3840,
+        7594,
+        56
+       ],
+       "voices": [
+        [
+         56,
+         56
+        ],
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ]
+       ]
+      },
+      {
+       "slot": 8,
+       "join": 13440,
+       "held": [
+        11520,
+        15331,
+        68
+       ],
+       "voices": [
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ],
+        [
+         68,
+         68
+        ]
+       ]
+      }
+     ],
+     "earlyChangedFingerRecords": 1,
+     "earlyRemoved": [
+      [
+       2880,
+       3797,
+       57,
+       2
+      ]
+     ],
+     "earlyAdded": [
+      [
+       2880,
+       3794,
+       57,
+       2
+      ]
+     ],
+     "originalPriorContacts": 29,
+     "removed": 29,
+     "added": 23,
+     "newOmissions": []
+    },
+    {
+     "steps": 2,
+     "sha256": "69bb38ab1241f5daf7a8b7919554010faaa57f295dd9bb875e7c8ca8fdc587ff",
+     "attempts": [
+      {
+       "cut": 1920,
+       "steps": 2,
+       "original": 3840,
+       "whole": false,
+       "accepted": true
+      }
+     ],
+     "refusals": [],
+     "selected": true,
+     "held": [
+      {
+       "slot": 3,
+       "join": 5760,
+       "held": [
+        3840,
+        7594,
+        56
+       ],
+       "voices": [
+        [
+         56,
+         56
+        ],
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ]
+       ]
+      },
+      {
+       "slot": 8,
+       "join": 13440,
+       "held": [
+        11520,
+        15331,
+        68
+       ],
+       "voices": [
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ],
+        [
+         68,
+         68
+        ]
+       ]
+      }
+     ],
+     "earlyChangedFingerRecords": 1,
+     "earlyRemoved": [
+      [
+       2880,
+       3797,
+       57,
+       2
+      ]
+     ],
+     "earlyAdded": [
+      [
+       2880,
+       3794,
+       57,
+       2
+      ]
+     ],
+     "originalPriorContacts": 29,
+     "removed": 29,
+     "added": 23,
+     "newOmissions": []
+    },
+    {
+     "steps": 3,
+     "sha256": "69bb38ab1241f5daf7a8b7919554010faaa57f295dd9bb875e7c8ca8fdc587ff",
+     "attempts": [
+      {
+       "cut": 0,
+       "steps": 3,
+       "original": 3840,
+       "whole": true,
+       "accepted": true
+      }
+     ],
+     "refusals": [],
+     "selected": true,
+     "held": [
+      {
+       "slot": 3,
+       "join": 5760,
+       "held": [
+        3840,
+        7594,
+        56
+       ],
+       "voices": [
+        [
+         56,
+         56
+        ],
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ]
+       ]
+      },
+      {
+       "slot": 8,
+       "join": 13440,
+       "held": [
+        11520,
+        15331,
+        68
+       ],
+       "voices": [
+        [
+         61,
+         60
+        ],
+        [
+         66,
+         63
+        ],
+        [
+         68,
+         68
+        ]
+       ]
+      }
+     ],
+     "earlyChangedFingerRecords": 1,
+     "earlyRemoved": [
+      [
+       2880,
+       3797,
+       57,
+       2
+      ]
+     ],
+     "earlyAdded": [
+      [
+       2880,
+       3794,
+       57,
+       2
+      ]
+     ],
+     "originalPriorContacts": 29,
+     "removed": 29,
+     "added": 23,
+     "newOmissions": []
+    }
+   ]
+  },
+  {
+   "index": 265,
+   "baseline": "f2ee3ef93ff3574adbe7f6bf5d829955ac995608516016a8026c0f841bdcffc4",
+   "first": null,
+   "results": [
+    {
+     "steps": 0,
+     "sha256": "f2ee3ef93ff3574adbe7f6bf5d829955ac995608516016a8026c0f841bdcffc4",
+     "attempts": [
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Incomplete arrival"
+      },
+      {
+       "cut": 3840,
+       "steps": 0,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Incomplete arrival"
+      }
+     ],
+     "refusals": [
+      {
+       "reason": "ValueError: explicit figure below 20 percent coverage",
+       "suppressed": []
+      },
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": [
+        3
+       ]
+      },
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": [
+        3,
+        8
+       ]
+      }
+     ],
+     "selected": false
+    },
+    {
+     "steps": 1,
+     "sha256": "f2ee3ef93ff3574adbe7f6bf5d829955ac995608516016a8026c0f841bdcffc4",
+     "attempts": [
+      {
+       "cut": 2880,
+       "steps": 1,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Incomplete arrival"
+      },
+      {
+       "cut": 2880,
+       "steps": 1,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Incomplete arrival"
+      }
+     ],
+     "refusals": [
+      {
+       "reason": "ValueError: explicit figure below 20 percent coverage",
+       "suppressed": []
+      },
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": [
+        3
+       ]
+      },
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": [
+        3,
+        8
+       ]
+      }
+     ],
+     "selected": false
+    },
+    {
+     "steps": 2,
+     "sha256": "f2ee3ef93ff3574adbe7f6bf5d829955ac995608516016a8026c0f841bdcffc4",
+     "attempts": [
+      {
+       "cut": 1920,
+       "steps": 2,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Incomplete arrival"
+      },
+      {
+       "cut": 1920,
+       "steps": 2,
+       "original": 3840,
+       "whole": false,
+       "rejected": "Incomplete arrival"
+      }
+     ],
+     "refusals": [
+      {
+       "reason": "ValueError: explicit figure below 20 percent coverage",
+       "suppressed": []
+      },
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": [
+        3
+       ]
+      },
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": [
+        3,
+        8
+       ]
+      }
+     ],
+     "selected": false
+    },
+    {
+     "steps": 3,
+     "sha256": "f2ee3ef93ff3574adbe7f6bf5d829955ac995608516016a8026c0f841bdcffc4",
+     "attempts": [
+      {
+       "cut": 0,
+       "steps": 3,
+       "original": 3840,
+       "whole": true,
+       "rejected": "Incomplete arrival"
+      },
+      {
+       "cut": 0,
+       "steps": 3,
+       "original": 3840,
+       "whole": true,
+       "rejected": "Incomplete arrival"
+      }
+     ],
+     "refusals": [
+      {
+       "reason": "ValueError: explicit figure below 20 percent coverage",
+       "suppressed": []
+      },
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": [
+        3
+       ]
+      },
+      {
+       "reason": "Incomplete arrival",
+       "suppressed": [
+        3,
+        8
+       ]
+      }
+     ],
+     "selected": false
+    }
+   ]
+  }
+ ]
+}

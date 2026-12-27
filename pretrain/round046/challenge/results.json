@@ -1,0 +1,1920 @@
+{
+ "pins": {
+  "prior": {
+   "player": "player-6dd3c984d187",
+   "archive": "84285b9549e36048c94be14ba5810b7a326161519a8fa328bda4c99ffff861e4",
+   "capture": "03711ad8060856cf3aacfadb21955b713e41f2b8d51591d218cc91ea80de8e3a",
+   "driver": "bbd1d00864433db3213f5ce50f21bd38791052471641e7791ff4eb9876f64155",
+   "reader": "536ef0085332e504e78140cfeeab162778ae6d18cf6bd42dc6a3b6d51b39da38",
+   "frozen": "f03ccb40c0b849e50fea3fbf2ab52e78860ea232484ab6a6899edf667d42c9b0"
+  },
+  "candidate": {
+   "player": "player-6c38808a3485",
+   "archive": "c72976bf240740682c77b42135452cd0d49a6e0e303481c51f882e0519324769",
+   "capture": "7484c3f9e953b5ea739dbf4cb2816801efe60b307832529da948c4fdc40a9525",
+   "driver": "bbd1d00864433db3213f5ce50f21bd38791052471641e7791ff4eb9876f64155",
+   "reader": "536ef0085332e504e78140cfeeab162778ae6d18cf6bd42dc6a3b6d51b39da38",
+   "frozen": "f03ccb40c0b849e50fea3fbf2ab52e78860ea232484ab6a6899edf667d42c9b0"
+  },
+  "method": "85afccbcf7b15e00b747e7fe29a54cf98f563d0368d8118de7a7e4ad1340f352",
+  "helpers": {
+   "round046/transfer/report46.py": "55d196255a814c0cb47018e44638431b35077b230b58cbd4ca120147a6eac447",
+   "round045/transfer/measure.py": "f58f8a3507cb27b36cba7304ebe9d06ffe4fdb76fb423b7bfac15e81fe78eff6",
+   "round045/transfer/pairs.py": "e73abf26f34a53d10a3725e27be90ad8e3f7e4b8121d0099b91dff4746a1ff99"
+  },
+  "inherited": {
+   "capture.py": "20551ad22cd0777e14ea56b7fc8b01dec99c329069af3dc7c233b295cfd08c1a",
+   "audit.py": "0e81f7d6dfb70952c800cb253d69f1fce0254b9c34f25f3097a6de51dacc8f99",
+   "compare.py": "7cce5da2f2970379f3c7810dc9c4e83402b87f154e5c0309795f1813ab42f800",
+   "collateral.py": "7367928a914b6a9bc2ec3ff4733eb5e06c07e8fe9bd068b2b9711765a975ecf2"
+  },
+  "comparison": "4d826ea56a8da2f327353fbc2e77da22227e0fd0f0eee6b2b1a02723858c0df9"
+ },
+ "r045": {
+  "requests": 32,
+  "played": 31,
+  "clean": 31,
+  "recognized_all": 31,
+  "native": 30,
+  "whole": 30,
+  "right": 3530,
+  "due": 96,
+  "joins": 93,
+  "complete": 91,
+  "native_joins": 91,
+  "held": 91,
+  "ms80": 85,
+  "issues": {
+   "ranks": 2,
+   "tie": 2,
+   "coverage": 1
+  },
+  "declined": [
+   30
+  ],
+  "incomplete": [
+   28
+  ],
+  "issues_by_index": [
+   {
+    "index": 28,
+    "slot": 16,
+    "issues": [
+     "ranks",
+     "tie"
+    ],
+    "native": "Incomplete retained seventh"
+   },
+   {
+    "index": 28,
+    "slot": 25,
+    "issues": [
+     "ranks",
+     "tie",
+     "coverage"
+    ],
+    "native": "Incomplete retained seventh"
+   }
+  ],
+  "failures": {
+   "30": "('No verified reading', [{'mode': 'free', 'stage': 'coverage', 'passed': False, 'sha256': 'a9aa3dfd5d9680f9db7343ce9b6b7e6e9a52ecf55664b39578ee9612d90c305f', 'contacts': 176, 'literal_hits': 54, 'melodic': 8, 'chord_touches': 0, 'checks': {'slots': 28, 'explicit': 54, 'missing': 0, 'hard': 0, 'weak': 1, 'explicit_ms': 57340.012, 'covered_ms': 44012.785, 'resolutions': 0, 'under_145ms': 0, 'reset_under_48ms': 0, 'hammer_pairs': 0, 'direct_single_repeats_500ms': 0, 'cadential_steps': 3, 'cadential_gaps': 0, 'verified_bridges': 7}, 'weak': [{'slot': 20, 'pc': 5, 'share': 0.16666666666666666}], 'reason': 'ValueError: explicit figure below 20 percent coverage'}, {'stage': 'coverage correction', 'passed': False, 'reason': \"'explicit': 54, 'missing': 0, 'hard': 0, 'weak': 1, 'explicit_ms': 57404.806, 'covered_ms': 45573.104, 'resolutions': 0, 'under_145ms': 0, 'reset_under_48ms': 0, 'hammer_pairs': 0, 'direct_single_repeats_500ms': 0, 'cadential_steps': 3, 'cadential_gaps': 0, 'verified_bridges': 6}, 'weak': [{'slot': 23, 'pc': 5, 'share': 0.1375}], 'reason': 'ValueError: explicit figure below 20 percent coverage'}])\"}])"
+  },
+  "motions": {
+   "turnaround": 30,
+   "terminal": 13,
+   "internal": 4
+  },
+  "outgoing": 43,
+  "terminal_probe": {},
+  "by_role": {
+   "repeat": {
+    "joins": 62,
+    "correct": 61,
+    "supported": 58
+   },
+   "before_tonic": {
+    "joins": 31,
+    "correct": 30,
+    "supported": 27
+   }
+  },
+  "whole_at_80ms": 25,
+  "transfers": 41,
+  "slots": 748,
+  "counts": {
+   "right": 3530,
+   "nonbasic": 2354,
+   "outside": 988,
+   "offgrip": 1263,
+   "middle": 1447,
+   "moves": 1708,
+   "turns": 560,
+   "moving_slots": 447,
+   "turn_slots": 343,
+   "marked_slots": 473
+  },
+  "kinds": {
+   "strand": 613,
+   "spread": 475,
+   "diminution-A": 638,
+   "division": 64,
+   "resolution": 294,
+   "diminution-S": 203,
+   "place": 407,
+   "voice-A": 143,
+   "practice": 185,
+   "diminution-T": 324,
+   "grace04": 31,
+   "voice-S": 64,
+   "voice-T": 84,
+   "close07": 5
+  },
+  "flags": {
+   "untagged": 0,
+   "invalid": 0,
+   "wrong_slot": 0
+  },
+  "categories": {
+   "body": {
+    "right": 2762,
+    "nonbasic": 1952,
+    "outside": 824,
+    "offgrip": 1046,
+    "middle": 1208,
+    "moves": 1407,
+    "turns": 420,
+    "moving_slots": 366,
+    "turn_slots": 274,
+    "marked_slots": 389
+   },
+   "approach": {
+    "right": 470,
+    "nonbasic": 350,
+    "outside": 146,
+    "offgrip": 195,
+    "middle": 207,
+    "moves": 266,
+    "turns": 126,
+    "moving_slots": 65,
+    "turn_slots": 57,
+    "marked_slots": 67
+   },
+   "arrival": {
+    "right": 226,
+    "nonbasic": 52,
+    "outside": 18,
+    "offgrip": 22,
+    "middle": 32,
+    "moves": 35,
+    "turns": 14,
+    "moving_slots": 16,
+    "turn_slots": 12,
+    "marked_slots": 17
+   },
+   "finish": {
+    "right": 72,
+    "nonbasic": 0,
+    "outside": 0,
+    "offgrip": 0,
+    "middle": 0,
+    "moves": 0,
+    "turns": 0,
+    "moving_slots": 0,
+    "turn_slots": 0,
+    "marked_slots": 0
+   }
+  },
+  "totals": {
+   "n": 32,
+   "played": 31,
+   "whole": 30,
+   "strict": 29,
+   "joins": 93,
+   "complete": 91,
+   "held": 91,
+   "carried": 56,
+   "available": 93,
+   "exact_third_at_probe": 93,
+   "latest_third_ticks": 134,
+   "third_misses": 0,
+   "support": 85
+  },
+  "by": {
+   "short=False": {
+    "n": 16,
+    "played": 16,
+    "whole": 16,
+    "strict": 16,
+    "joins": 48,
+    "complete": 48,
+    "held": 48,
+    "carried": 33,
+    "available": 48,
+    "exact_third_at_probe": 48,
+    "latest_third_ticks": 134,
+    "third_misses": 0,
+    "support": 43
+   },
+   "short=True": {
+    "n": 16,
+    "played": 15,
+    "whole": 14,
+    "strict": 13,
+    "joins": 45,
+    "complete": 43,
+    "held": 43,
+    "carried": 23,
+    "available": 45,
+    "exact_third_at_probe": 45,
+    "latest_third_ticks": 76,
+    "third_misses": 0,
+    "support": 42
+   },
+   "prepared=True": {
+    "n": 32,
+    "played": 31,
+    "whole": 30,
+    "strict": 29,
+    "joins": 93,
+    "complete": 91,
+    "held": 91,
+    "carried": 56,
+    "available": 93,
+    "exact_third_at_probe": 93,
+    "latest_third_ticks": 134,
+    "third_misses": 0,
+    "support": 85
+   },
+   "ending=before_tonic": {
+    "n": 32,
+    "played": 31,
+    "whole": 30,
+    "strict": 29,
+    "joins": 93,
+    "complete": 91,
+    "held": 91,
+    "carried": 56,
+    "available": 93,
+    "exact_third_at_probe": 93,
+    "latest_third_ticks": 134,
+    "third_misses": 0,
+    "support": 85
+   },
+   "degree=V": {
+    "n": 16,
+    "played": 15,
+    "whole": 14,
+    "strict": 13,
+    "joins": 45,
+    "complete": 43,
+    "held": 43,
+    "carried": 26,
+    "available": 45,
+    "exact_third_at_probe": 45,
+    "latest_third_ticks": 109,
+    "third_misses": 0,
+    "support": 39
+   },
+   "degree=v": {
+    "n": 16,
+    "played": 16,
+    "whole": 16,
+    "strict": 16,
+    "joins": 48,
+    "complete": 48,
+    "held": 48,
+    "carried": 30,
+    "available": 48,
+    "exact_third_at_probe": 48,
+    "latest_third_ticks": 134,
+    "third_misses": 0,
+    "support": 46
+   },
+   "instrument=harpsichord": {
+    "n": 16,
+    "played": 16,
+    "whole": 15,
+    "strict": 14,
+    "joins": 48,
+    "complete": 46,
+    "held": 46,
+    "carried": 30,
+    "available": 48,
+    "exact_third_at_probe": 48,
+    "latest_third_ticks": 134,
+    "third_misses": 0,
+    "support": 43
+   },
+   "instrument=organ": {
+    "n": 16,
+    "played": 15,
+    "whole": 15,
+    "strict": 15,
+    "joins": 45,
+    "complete": 45,
+    "held": 45,
+    "carried": 26,
+    "available": 45,
+    "exact_third_at_probe": 45,
+    "latest_third_ticks": 110,
+    "third_misses": 0,
+    "support": 42
+   }
+  },
+  "rehearsal": {
+   "none": 26,
+   "reserve": 5,
+   "unresolved": 1
+  },
+  "below_80ms": [
+   {
+    "index": 2,
+    "slot": 14,
+    "sides_ms": [
+     0,
+     1442.944
+    ]
+   },
+   {
+    "index": 4,
+    "slot": 12,
+    "sides_ms": [
+     0,
+     366.804
+    ]
+   },
+   {
+    "index": 4,
+    "slot": 19,
+    "sides_ms": [
+     0,
+     692.405
+    ]
+   },
+   {
+    "index": 6,
+    "slot": 19,
+    "sides_ms": [
+     0,
+     732.943
+    ]
+   },
+   {
+    "index": 7,
+    "slot": 19,
+    "sides_ms": [
+     0,
+     381.379
+    ]
+   },
+   {
+    "index": 17,
+    "slot": 6,
+    "sides_ms": [
+     75.668,
+     327.09
+    ]
+   }
+  ],
+  "lead46": [],
+  "written_failures": {},
+  "unkept": {
+   "20": [
+    {
+     "prior": [
+      5,
+      1,
+      60
+     ],
+     "tick": 7680,
+     "assigned": 62,
+     "attacked": true,
+     "witnessed": false,
+     "linked": true
+    },
+    {
+     "prior": [
+      12,
+      1,
+      60
+     ],
+     "tick": 17280,
+     "assigned": 62,
+     "attacked": true,
+     "witnessed": false,
+     "linked": true
+    }
+   ]
+  },
+  "bind_link_errors": {},
+  "misses": {},
+  "symbolic": 47,
+  "literal": 47,
+  "promises": 251,
+  "kept": 249,
+  "unavailable": 3,
+  "submitted": 32
+ },
+ "r046": {
+  "requests": 32,
+  "played": 31,
+  "clean": 31,
+  "recognized_all": 31,
+  "native": 31,
+  "whole": 31,
+  "right": 3539,
+  "due": 96,
+  "joins": 93,
+  "complete": 93,
+  "native_joins": 93,
+  "held": 93,
+  "ms80": 87,
+  "issues": {},
+  "declined": [
+   30
+  ],
+  "incomplete": [],
+  "issues_by_index": [],
+  "failures": {
+   "30": "('No verified reading', [{'mode': 'free', 'stage': 'coverage', 'passed': False, 'sha256': 'a9aa3dfd5d9680f9db7343ce9b6b7e6e9a52ecf55664b39578ee9612d90c305f', 'contacts': 176, 'literal_hits': 54, 'melodic': 8, 'chord_touches': 0, 'checks': {'slots': 28, 'explicit': 54, 'missing': 0, 'hard': 0, 'weak': 1, 'explicit_ms': 57340.012, 'covered_ms': 44012.785, 'resolutions': 0, 'under_145ms': 0, 'reset_under_48ms': 0, 'hammer_pairs': 0, 'direct_single_repeats_500ms': 0, 'cadential_steps': 3, 'cadential_gaps': 0, 'verified_bridges': 7}, 'weak': [{'slot': 20, 'pc': 5, 'share': 0.16666666666666666}], 'reason': 'ValueError: explicit figure below 20 percent coverage'}, {'stage': 'coverage correction', 'passed': False, 'reason': \"'explicit': 54, 'missing': 0, 'hard': 0, 'weak': 1, 'explicit_ms': 57404.806, 'covered_ms': 45573.104, 'resolutions': 0, 'under_145ms': 0, 'reset_under_48ms': 0, 'hammer_pairs': 0, 'direct_single_repeats_500ms': 0, 'cadential_steps': 3, 'cadential_gaps': 0, 'verified_bridges': 6}, 'weak': [{'slot': 23, 'pc': 5, 'share': 0.1375}], 'reason': 'ValueError: explicit figure below 20 percent coverage'}])\"}])"
+  },
+  "motions": {
+   "turnaround": 30,
+   "terminal": 13,
+   "internal": 4
+  },
+  "outgoing": 43,
+  "terminal_probe": {},
+  "by_role": {
+   "repeat": {
+    "joins": 62,
+    "correct": 62,
+    "supported": 59
+   },
+   "before_tonic": {
+    "joins": 31,
+    "correct": 31,
+    "supported": 28
+   }
+  },
+  "whole_at_80ms": 26,
+  "transfers": 40,
+  "slots": 748,
+  "counts": {
+   "right": 3539,
+   "nonbasic": 2371,
+   "outside": 988,
+   "offgrip": 1268,
+   "middle": 1449,
+   "moves": 1718,
+   "turns": 563,
+   "moving_slots": 452,
+   "turn_slots": 348,
+   "marked_slots": 478
+  },
+  "kinds": {
+   "strand": 632,
+   "spread": 468,
+   "diminution-A": 635,
+   "division": 64,
+   "resolution": 293,
+   "diminution-S": 212,
+   "place": 407,
+   "voice-A": 144,
+   "practice": 185,
+   "diminution-T": 319,
+   "grace04": 26,
+   "voice-S": 64,
+   "voice-T": 82,
+   "close07": 8
+  },
+  "flags": {
+   "untagged": 0,
+   "invalid": 0,
+   "wrong_slot": 0
+  },
+  "categories": {
+   "body": {
+    "right": 2777,
+    "nonbasic": 1972,
+    "outside": 828,
+    "offgrip": 1052,
+    "middle": 1216,
+    "moves": 1421,
+    "turns": 428,
+    "moving_slots": 369,
+    "turn_slots": 279,
+    "marked_slots": 392
+   },
+   "approach": {
+    "right": 466,
+    "nonbasic": 347,
+    "outside": 142,
+    "offgrip": 194,
+    "middle": 203,
+    "moves": 262,
+    "turns": 121,
+    "moving_slots": 67,
+    "turn_slots": 57,
+    "marked_slots": 69
+   },
+   "arrival": {
+    "right": 222,
+    "nonbasic": 49,
+    "outside": 17,
+    "offgrip": 21,
+    "middle": 30,
+    "moves": 33,
+    "turns": 13,
+    "moving_slots": 15,
+    "turn_slots": 11,
+    "marked_slots": 16
+   },
+   "finish": {
+    "right": 74,
+    "nonbasic": 3,
+    "outside": 1,
+    "offgrip": 1,
+    "middle": 0,
+    "moves": 2,
+    "turns": 1,
+    "moving_slots": 1,
+    "turn_slots": 1,
+    "marked_slots": 1
+   }
+  },
+  "totals": {
+   "n": 32,
+   "played": 31,
+   "whole": 31,
+   "strict": 31,
+   "joins": 93,
+   "complete": 93,
+   "held": 93,
+   "carried": 56,
+   "available": 92,
+   "exact_third_at_probe": 93,
+   "latest_third_ticks": 134,
+   "third_misses": 0,
+   "support": 87
+  },
+  "by": {
+   "short=False": {
+    "n": 16,
+    "played": 16,
+    "whole": 16,
+    "strict": 16,
+    "joins": 48,
+    "complete": 48,
+    "held": 48,
+    "carried": 33,
+    "available": 48,
+    "exact_third_at_probe": 48,
+    "latest_third_ticks": 134,
+    "third_misses": 0,
+    "support": 43
+   },
+   "short=True": {
+    "n": 16,
+    "played": 15,
+    "whole": 15,
+    "strict": 15,
+    "joins": 45,
+    "complete": 45,
+    "held": 45,
+    "carried": 23,
+    "available": 44,
+    "exact_third_at_probe": 45,
+    "latest_third_ticks": 76,
+    "third_misses": 0,
+    "support": 44
+   },
+   "prepared=True": {
+    "n": 32,
+    "played": 31,
+    "whole": 31,
+    "strict": 31,
+    "joins": 93,
+    "complete": 93,
+    "held": 93,
+    "carried": 56,
+    "available": 92,
+    "exact_third_at_probe": 93,
+    "latest_third_ticks": 134,
+    "third_misses": 0,
+    "support": 87
+   },
+   "ending=before_tonic": {
+    "n": 32,
+    "played": 31,
+    "whole": 31,
+    "strict": 31,
+    "joins": 93,
+    "complete": 93,
+    "held": 93,
+    "carried": 56,
+    "available": 92,
+    "exact_third_at_probe": 93,
+    "latest_third_ticks": 134,
+    "third_misses": 0,
+    "support": 87
+   },
+   "degree=V": {
+    "n": 16,
+    "played": 15,
+    "whole": 15,
+    "strict": 15,
+    "joins": 45,
+    "complete": 45,
+    "held": 45,
+    "carried": 26,
+    "available": 44,
+    "exact_third_at_probe": 45,
+    "latest_third_ticks": 109,
+    "third_misses": 0,
+    "support": 41
+   },
+   "degree=v": {
+    "n": 16,
+    "played": 16,
+    "whole": 16,
+    "strict": 16,
+    "joins": 48,
+    "complete": 48,
+    "held": 48,
+    "carried": 30,
+    "available": 48,
+    "exact_third_at_probe": 48,
+    "latest_third_ticks": 134,
+    "third_misses": 0,
+    "support": 46
+   },
+   "instrument=harpsichord": {
+    "n": 16,
+    "played": 16,
+    "whole": 16,
+    "strict": 16,
+    "joins": 48,
+    "complete": 48,
+    "held": 48,
+    "carried": 30,
+    "available": 47,
+    "exact_third_at_probe": 48,
+    "latest_third_ticks": 134,
+    "third_misses": 0,
+    "support": 45
+   },
+   "instrument=organ": {
+    "n": 16,
+    "played": 15,
+    "whole": 15,
+    "strict": 15,
+    "joins": 45,
+    "complete": 45,
+    "held": 45,
+    "carried": 26,
+    "available": 45,
+    "exact_third_at_probe": 45,
+    "latest_third_ticks": 110,
+    "third_misses": 0,
+    "support": 42
+   }
+  },
+  "rehearsal": {
+   "none": 26,
+   "reserve": 6
+  },
+  "below_80ms": [
+   {
+    "index": 2,
+    "slot": 14,
+    "sides_ms": [
+     0,
+     1442.944
+    ]
+   },
+   {
+    "index": 4,
+    "slot": 12,
+    "sides_ms": [
+     0,
+     366.804
+    ]
+   },
+   {
+    "index": 4,
+    "slot": 19,
+    "sides_ms": [
+     0,
+     692.405
+    ]
+   },
+   {
+    "index": 6,
+    "slot": 19,
+    "sides_ms": [
+     0,
+     732.943
+    ]
+   },
+   {
+    "index": 7,
+    "slot": 19,
+    "sides_ms": [
+     0,
+     381.379
+    ]
+   },
+   {
+    "index": 17,
+    "slot": 6,
+    "sides_ms": [
+     75.668,
+     327.09
+    ]
+   }
+  ],
+  "lead46": [
+   20,
+   28
+  ],
+  "written_failures": {},
+  "unkept": {},
+  "bind_link_errors": {},
+  "misses": {},
+  "symbolic": 47,
+  "literal": 47,
+  "promises": 252,
+  "kept": 252,
+  "unavailable": 3,
+  "submitted": 32
+ },
+ "paired": {
+  "common": 31,
+  "same": 29,
+  "changed": [
+   20,
+   28
+  ],
+  "complete_gains": 1,
+  "complete_losses": 0,
+  "unpaired": [
+   30
+  ],
+  "motions": {
+   "kept": 47,
+   "lost": 0,
+   "added": 0,
+   "changes": []
+  },
+  "changed_preserving": {
+   "registration": 2,
+   "clock": 2,
+   "lower": 2,
+   "lower_keys": 2
+  },
+  "changed_cost": {
+   "attacks": {
+    "old": 253,
+    "new": 262,
+    "dropped": 96,
+    "added": 105
+   },
+   "contacts": {
+    "old": 253,
+    "new": 262,
+    "dropped": 115,
+    "added": 124
+   }
+  },
+  "changes_at_joins": {
+   "total": 6,
+   "gained": 2,
+   "lost": 0,
+   "ties": {
+    "boundaries": 2,
+    "fingers": 1,
+    "identical": 1,
+    "new": 2
+   },
+   "gain80": 2,
+   "loss80": 0
+  },
+  "changed_upper_slots": 31,
+  "changed_pitch_slots": 21,
+  "label_only": 0,
+  "passages": {
+   "right": {
+    "before": 3530,
+    "after": 3539,
+    "more": 2,
+    "less": 0,
+    "equal": 29
+   },
+   "nonbasic": {
+    "before": 2354,
+    "after": 2371,
+    "more": 2,
+    "less": 0,
+    "equal": 29
+   },
+   "outside": {
+    "before": 988,
+    "after": 988,
+    "more": 1,
+    "less": 1,
+    "equal": 29
+   },
+   "offgrip": {
+    "before": 1263,
+    "after": 1268,
+    "more": 2,
+    "less": 0,
+    "equal": 29
+   },
+   "middle": {
+    "before": 1447,
+    "after": 1449,
+    "more": 1,
+    "less": 0,
+    "equal": 30
+   },
+   "moves": {
+    "before": 1708,
+    "after": 1718,
+    "more": 2,
+    "less": 0,
+    "equal": 29
+   },
+   "turns": {
+    "before": 560,
+    "after": 563,
+    "more": 1,
+    "less": 1,
+    "equal": 29
+   },
+   "moving_slots": {
+    "before": 447,
+    "after": 452,
+    "more": 2,
+    "less": 0,
+    "equal": 29
+   },
+   "turn_slots": {
+    "before": 343,
+    "after": 348,
+    "more": 2,
+    "less": 0,
+    "equal": 29
+   },
+   "marked_slots": {
+    "before": 473,
+    "after": 478,
+    "more": 2,
+    "less": 0,
+    "equal": 29
+   }
+  },
+  "slots": {
+   "right": {
+    "before": 3530,
+    "after": 3539,
+    "more": 10,
+    "less": 9,
+    "equal": 729
+   },
+   "nonbasic": {
+    "before": 2354,
+    "after": 2371,
+    "more": 10,
+    "less": 8,
+    "equal": 730
+   },
+   "outside": {
+    "before": 988,
+    "after": 988,
+    "more": 8,
+    "less": 8,
+    "equal": 732
+   },
+   "offgrip": {
+    "before": 1263,
+    "after": 1268,
+    "more": 10,
+    "less": 8,
+    "equal": 730
+   },
+   "middle": {
+    "before": 1447,
+    "after": 1449,
+    "more": 9,
+    "less": 8,
+    "equal": 731
+   },
+   "moves": {
+    "before": 1708,
+    "after": 1718,
+    "more": 10,
+    "less": 8,
+    "equal": 730
+   },
+   "turns": {
+    "before": 560,
+    "after": 563,
+    "more": 9,
+    "less": 6,
+    "equal": 733
+   },
+   "moving_slots": {
+    "before": 447,
+    "after": 452,
+    "more": 8,
+    "less": 3,
+    "equal": 737
+   },
+   "turn_slots": {
+    "before": 343,
+    "after": 348,
+    "more": 8,
+    "less": 3,
+    "equal": 737
+   },
+   "marked_slots": {
+    "before": 473,
+    "after": 478,
+    "more": 8,
+    "less": 3,
+    "equal": 737
+   }
+  },
+  "by_role": {
+   "body": {
+    "right": {
+     "before": 2762,
+     "after": 2777,
+     "more": 7,
+     "less": 4,
+     "equal": 520
+    },
+    "nonbasic": {
+     "before": 1952,
+     "after": 1972,
+     "more": 7,
+     "less": 4,
+     "equal": 520
+    },
+    "outside": {
+     "before": 824,
+     "after": 828,
+     "more": 6,
+     "less": 4,
+     "equal": 521
+    },
+    "offgrip": {
+     "before": 1046,
+     "after": 1052,
+     "more": 7,
+     "less": 4,
+     "equal": 520
+    },
+    "middle": {
+     "before": 1208,
+     "after": 1216,
+     "more": 7,
+     "less": 4,
+     "equal": 520
+    },
+    "moves": {
+     "before": 1407,
+     "after": 1421,
+     "more": 7,
+     "less": 4,
+     "equal": 520
+    },
+    "turns": {
+     "before": 420,
+     "after": 428,
+     "more": 7,
+     "less": 2,
+     "equal": 522
+    },
+    "moving_slots": {
+     "before": 366,
+     "after": 369,
+     "more": 5,
+     "less": 2,
+     "equal": 524
+    },
+    "turn_slots": {
+     "before": 274,
+     "after": 279,
+     "more": 6,
+     "less": 1,
+     "equal": 524
+    },
+    "marked_slots": {
+     "before": 389,
+     "after": 392,
+     "more": 5,
+     "less": 2,
+     "equal": 524
+    }
+   },
+   "approach": {
+    "right": {
+     "before": 470,
+     "after": 466,
+     "more": 2,
+     "less": 3,
+     "equal": 88
+    },
+    "nonbasic": {
+     "before": 350,
+     "after": 347,
+     "more": 2,
+     "less": 3,
+     "equal": 88
+    },
+    "outside": {
+     "before": 146,
+     "after": 142,
+     "more": 1,
+     "less": 3,
+     "equal": 89
+    },
+    "offgrip": {
+     "before": 195,
+     "after": 194,
+     "more": 2,
+     "less": 3,
+     "equal": 88
+    },
+    "middle": {
+     "before": 207,
+     "after": 203,
+     "more": 2,
+     "less": 3,
+     "equal": 88
+    },
+    "moves": {
+     "before": 266,
+     "after": 262,
+     "more": 2,
+     "less": 3,
+     "equal": 88
+    },
+    "turns": {
+     "before": 126,
+     "after": 121,
+     "more": 1,
+     "less": 3,
+     "equal": 89
+    },
+    "moving_slots": {
+     "before": 65,
+     "after": 67,
+     "more": 2,
+     "less": 0,
+     "equal": 91
+    },
+    "turn_slots": {
+     "before": 57,
+     "after": 57,
+     "more": 1,
+     "less": 1,
+     "equal": 91
+    },
+    "marked_slots": {
+     "before": 67,
+     "after": 69,
+     "more": 2,
+     "less": 0,
+     "equal": 91
+    }
+   },
+   "arrival": {
+    "right": {
+     "before": 226,
+     "after": 222,
+     "more": 0,
+     "less": 2,
+     "equal": 91
+    },
+    "nonbasic": {
+     "before": 52,
+     "after": 49,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    },
+    "outside": {
+     "before": 18,
+     "after": 17,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    },
+    "offgrip": {
+     "before": 22,
+     "after": 21,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    },
+    "middle": {
+     "before": 32,
+     "after": 30,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    },
+    "moves": {
+     "before": 35,
+     "after": 33,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    },
+    "turns": {
+     "before": 14,
+     "after": 13,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    },
+    "moving_slots": {
+     "before": 16,
+     "after": 15,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    },
+    "turn_slots": {
+     "before": 12,
+     "after": 11,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    },
+    "marked_slots": {
+     "before": 17,
+     "after": 16,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    }
+   },
+   "finish": {
+    "right": {
+     "before": 72,
+     "after": 74,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    },
+    "nonbasic": {
+     "before": 0,
+     "after": 3,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    },
+    "outside": {
+     "before": 0,
+     "after": 1,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    },
+    "offgrip": {
+     "before": 0,
+     "after": 1,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    },
+    "middle": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 31
+    },
+    "moves": {
+     "before": 0,
+     "after": 2,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    },
+    "turns": {
+     "before": 0,
+     "after": 1,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    },
+    "moving_slots": {
+     "before": 0,
+     "after": 1,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    },
+    "turn_slots": {
+     "before": 0,
+     "after": 1,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    },
+    "marked_slots": {
+     "before": 0,
+     "after": 1,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    }
+   }
+  },
+  "bind_comparison": {
+   "kept": 248,
+   "lost": 1,
+   "added": 4,
+   "changes": [
+    {
+     "index": 20,
+     "kept": 4,
+     "lost": [],
+     "added": [
+      [
+       5,
+       2,
+       67
+      ]
+     ],
+     "newly_fulfilled": [],
+     "abandoned_error": [
+      [
+       5,
+       1,
+       60
+      ],
+      [
+       12,
+       1,
+       60
+      ]
+     ]
+    },
+    {
+     "index": 28,
+     "kept": 6,
+     "lost": [
+      [
+       21,
+       0,
+       74
+      ]
+     ],
+     "added": [
+      [
+       17,
+       1,
+       76
+      ],
+      [
+       19,
+       0,
+       67
+      ],
+      [
+       26,
+       0,
+       64
+      ]
+     ],
+     "newly_fulfilled": [],
+     "abandoned_error": []
+    }
+   ]
+  },
+  "original_valid_same": 29,
+  "exact": {
+   "midi": 29,
+   "structure": 30,
+   "actions": 29,
+   "rows": 29,
+   "fingers": 29,
+   "tempo": 31,
+   "registration": 31,
+   "lines": 29,
+   "cadences": 31
+  },
+  "identical_lower": 31,
+  "identical_turns": [
+   5,
+   11,
+   12
+  ],
+  "strict_gains": [
+   20,
+   28
+  ],
+  "strict_losses": [],
+  "turn45": {
+   "same": 3
+  }
+ },
+ "remaining": [
+  {
+   "index": 30,
+   "design": "8-Dm-6/8",
+   "instrument": "organ",
+   "degree": "V",
+   "short": true,
+   "prepared": true,
+   "rehearsal": null,
+   "extended_attempt": 0,
+   "rejects": {},
+   "unkept": [],
+   "off_seam": [],
+   "bad_joins": []
+  }
+ ],
+ "extended_rejections": [],
+ "cases": [
+  {
+   "index": 20,
+   "design": "6-Gm-2/4",
+   "instrument": "harpsichord",
+   "degree": "V",
+   "before": false,
+   "after": true,
+   "before_mode": "reserve",
+   "after_mode": "reserve",
+   "lead46": true,
+   "attempts": {
+    "Incomplete retained seventh": 1,
+    "Changed gesture destination": 4
+   },
+   "marks": 3,
+   "lost": [],
+   "added": [],
+   "prior_errors": [
+    {
+     "prior": [
+      5,
+      1,
+      60
+     ],
+     "tick": 7680,
+     "assigned": 62,
+     "attacked": true,
+     "witnessed": false,
+     "linked": true
+    },
+    {
+     "prior": [
+      12,
+      1,
+      60
+     ],
+     "tick": 17280,
+     "assigned": 62,
+     "attacked": true,
+     "witnessed": false,
+     "linked": true
+    }
+   ],
+   "now_errors": [],
+   "prior_errors_resolved": [],
+   "valid_prior_withdrawn": [],
+   "valid_prior_kept": 4,
+   "valid_new": [
+    [
+     5,
+     2,
+     67
+    ]
+   ],
+   "original_notes": 126,
+   "new_notes": 130,
+   "bass_attacks_same": true,
+   "lower": true,
+   "tempo": true,
+   "right": {
+    "old": 104,
+    "new": 108,
+    "dropped": 22,
+    "added": 26
+   },
+   "contacts": {
+    "old": 104,
+    "new": 108,
+    "dropped": 29,
+    "added": 33
+   },
+   "movement": {
+    "right": 4,
+    "nonbasic": 5,
+    "outside": -3,
+    "offgrip": 2,
+    "middle": 2,
+    "moves": 2,
+    "turns": -2,
+    "moving_slots": 3,
+    "turn_slots": 1,
+    "marked_slots": 3
+   },
+   "sites": [
+    {
+     "slot": 5,
+     "issues": [],
+     "remaining": [],
+     "was_correct": true,
+     "now_correct": true,
+     "old_grips": [
+      [
+       53,
+       58,
+       62
+      ],
+      [
+       60,
+       62,
+       67
+      ],
+      [
+       57,
+       62,
+       66
+      ],
+      [
+       58,
+       62,
+       67
+      ]
+     ],
+     "new_grips": [
+      [
+       53,
+       58,
+       62
+      ],
+      [
+       60,
+       62,
+       67
+      ],
+      [
+       57,
+       62,
+       66
+      ],
+      [
+       58,
+       62,
+       67
+      ]
+     ],
+     "probe_ticks": [
+      0,
+      0
+     ],
+     "tied": [
+      true,
+      true
+     ],
+     "supported": [
+      true,
+      true
+     ],
+     "shortest_ms": [
+      423.755,
+      423.755
+     ]
+    },
+    {
+     "slot": 12,
+     "issues": [],
+     "remaining": [],
+     "was_correct": true,
+     "now_correct": true,
+     "old_grips": [
+      [
+       53,
+       58,
+       62
+      ],
+      [
+       60,
+       62,
+       67
+      ],
+      [
+       57,
+       62,
+       66
+      ],
+      [
+       58,
+       62,
+       67
+      ]
+     ],
+     "new_grips": [
+      [
+       53,
+       58,
+       62
+      ],
+      [
+       60,
+       62,
+       67
+      ],
+      [
+       57,
+       62,
+       66
+      ],
+      [
+       58,
+       62,
+       67
+      ]
+     ],
+     "probe_ticks": [
+      0,
+      0
+     ],
+     "tied": [
+      true,
+      true
+     ],
+     "supported": [
+      true,
+      true
+     ],
+     "shortest_ms": [
+      280.3,
+      279.347
+     ]
+    },
+    {
+     "slot": 19,
+     "issues": [],
+     "remaining": [],
+     "was_correct": true,
+     "now_correct": true,
+     "old_grips": [
+      [
+       53,
+       58,
+       62
+      ],
+      [
+       60,
+       62,
+       67
+      ],
+      [
+       57,
+       62,
+       66
+      ],
+      [
+       58,
+       62,
+       67
+      ]
+     ],
+     "new_grips": [
+      [
+       53,
+       58,
+       62
+      ],
+      [
+       60,
+       62,
+       67
+      ],
+      [
+       57,
+       62,
+       66
+      ],
+      [
+       58,
+       62,
+       67
+      ]
+     ],
+     "probe_ticks": [
+      0,
+      0
+     ],
+     "tied": [
+      true,
+      true
+     ],
+     "supported": [
+      true,
+      true
+     ],
+     "shortest_ms": [
+      358.389,
+      358.389
+     ]
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "design": "8-Dm-6/8",
+   "instrument": "harpsichord",
+   "degree": "V",
+   "before": false,
+   "after": true,
+   "before_mode": "unresolved",
+   "after_mode": "reserve",
+   "lead46": true,
+   "attempts": {
+    "Incomplete retained seventh": 1,
+    "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])": 4
+   },
+   "marks": 3,
+   "lost": [],
+   "added": [],
+   "prior_errors": [],
+   "now_errors": [],
+   "prior_errors_resolved": [],
+   "valid_prior_withdrawn": [
+    [
+     21,
+     0,
+     74
+    ]
+   ],
+   "valid_prior_kept": 6,
+   "valid_new": [
+    [
+     17,
+     1,
+     76
+    ],
+    [
+     19,
+     0,
+     67
+    ],
+    [
+     26,
+     0,
+     64
+    ]
+   ],
+   "original_notes": 177,
+   "new_notes": 182,
+   "bass_attacks_same": true,
+   "lower": true,
+   "tempo": true,
+   "right": {
+    "old": 149,
+    "new": 154,
+    "dropped": 74,
+    "added": 79
+   },
+   "contacts": {
+    "old": 149,
+    "new": 154,
+    "dropped": 86,
+    "added": 91
+   },
+   "movement": {
+    "right": 5,
+    "nonbasic": 12,
+    "outside": 3,
+    "offgrip": 3,
+    "middle": 0,
+    "moves": 8,
+    "turns": 5,
+    "moving_slots": 2,
+    "turn_slots": 4,
+    "marked_slots": 2
+   },
+   "sites": [
+    {
+     "slot": 7,
+     "issues": [],
+     "remaining": [],
+     "was_correct": true,
+     "now_correct": true,
+     "old_grips": [
+      [
+       69,
+       72,
+       77
+      ],
+      [
+       69,
+       74,
+       79
+      ],
+      [
+       69,
+       73,
+       76
+      ],
+      [
+       69,
+       74,
+       77
+      ]
+     ],
+     "new_grips": [
+      [
+       69,
+       72,
+       77
+      ],
+      [
+       69,
+       74,
+       79
+      ],
+      [
+       69,
+       73,
+       76
+      ],
+      [
+       69,
+       74,
+       77
+      ]
+     ],
+     "probe_ticks": [
+      0,
+      0
+     ],
+     "tied": [
+      true,
+      true
+     ],
+     "supported": [
+      true,
+      true
+     ],
+     "shortest_ms": [
+      151.331,
+      152.282
+     ]
+    },
+    {
+     "slot": 16,
+     "issues": [
+      "ranks",
+      "tie"
+     ],
+     "remaining": [],
+     "was_correct": false,
+     "now_correct": true,
+     "old_grips": [
+      [
+       69,
+       72,
+       77
+      ],
+      [
+       69,
+       74,
+       79
+      ],
+      [
+       73,
+       76,
+       81
+      ],
+      [
+       74,
+       77,
+       81
+      ]
+     ],
+     "new_grips": [
+      [
+       69,
+       72,
+       77
+      ],
+      [
+       74,
+       79,
+       81
+      ],
+      [
+       73,
+       76,
+       81
+      ],
+      [
+       74,
+       77,
+       81
+      ]
+     ],
+     "probe_ticks": [
+      0,
+      0
+     ],
+     "tied": [
+      false,
+      true
+     ],
+     "supported": [
+      false,
+      true
+     ],
+     "shortest_ms": [
+      0,
+      405.541
+     ]
+    },
+    {
+     "slot": 25,
+     "issues": [
+      "ranks",
+      "tie",
+      "coverage"
+     ],
+     "remaining": [],
+     "was_correct": false,
+     "now_correct": true,
+     "old_grips": [
+      [
+       72,
+       77,
+       81
+      ],
+      [
+       74,
+       79,
+       81
+      ],
+      [
+       64,
+       69,
+       73
+      ],
+      [
+       65,
+       69,
+       74
+      ]
+     ],
+     "new_grips": [
+      [
+       60,
+       65,
+       69
+      ],
+      [
+       67,
+       69,
+       74
+      ],
+      [
+       64,
+       69,
+       73
+      ],
+      [
+       65,
+       69,
+       74
+      ]
+     ],
+     "probe_ticks": [
+      0,
+      0
+     ],
+     "tied": [
+      false,
+      true
+     ],
+     "supported": [
+      false,
+      true
+     ],
+     "shortest_ms": [
+      0,
+      343.528
+     ]
+    }
+   ]
+  }
+ ]
+}

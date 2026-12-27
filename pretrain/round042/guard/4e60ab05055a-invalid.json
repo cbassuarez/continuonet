@@ -1,0 +1,178 @@
+{
+ "seal": "4e60ab05055a5a8e01478b1a6e4e4ff34e58de4beb1c560f9178a4bb06919610",
+ "script": "3352bb658ea63482a7c059f045ff5049ca8aa5302809eb850cff112c79564265",
+ "source": {
+  "midi": "7e4e29dc176733e2c1e0700e6eddf21a8ed17ff6a9dd109390428e6304aa1ca8",
+  "evidence": "442dd5150bec59a545fd350a209fe0e3d1038709e828f75cfb864fd279d764f7",
+  "offers": [
+   {
+    "event": 1,
+    "slot": 1,
+    "lag": 8,
+    "depth": 9,
+    "delta": 0.3088762285336351,
+    "baseline": 1,
+    "choice": 1,
+    "cue": 0
+   }
+  ]
+ },
+ "controls": {
+  "keep_'1'": {
+   "rejected": true,
+   "other_error": "TypeError",
+   "reason": "'>=' not supported between instances of 'int' and 'str'"
+  },
+  "keep_[]": {
+   "rejected": true,
+   "other_error": "TypeError",
+   "reason": "'>=' not supported between instances of 'int' and 'list'"
+  },
+  "keep_0": {
+   "rejected": true,
+   "reason": "('No verified reading', [{'stage': 'continued hand', 'attempts': [{'mode': 'ordinary', 'reason': 'Expected a cut before the lookahead'}, {'m"
+  },
+  "keep_True": {
+   "rejected": true,
+   "reason": "('No verified reading', [{'stage': 'continued hand', 'attempts': [{'mode': 'ordinary', 'reason': 'Expected a cut before the lookahead'}, {'m"
+  },
+  "keep_-1": {
+   "rejected": true,
+   "reason": "('No verified reading', [{'stage': 'continued hand', 'attempts': [{'mode': 'ordinary', 'reason': 'Expected a cut before the lookahead'}, {'m"
+  },
+  "keep_20": {
+   "rejected": true,
+   "reason": "('No verified reading', [{'stage': 'continued hand', 'attempts': [{'mode': 'ordinary', 'reason': 'Expected a cut before the lookahead'}, {'m"
+  },
+  "digest": {
+   "rejected": true,
+   "reason": "Damaged hand history"
+  },
+  "closed": {
+   "rejected": true,
+   "reason": "Not an open R029 return"
+  },
+  "invalid activity": {
+   "rejected": true,
+   "reason": "Invalid measured interval"
+  },
+  "depth": {
+   "rejected": true,
+   "reason": "Invalid performance history"
+  },
+  "width": {
+   "rejected": true,
+   "reason": "Malformed observation"
+  },
+  "bad instrument": {
+   "rejected": true,
+   "reason": "Invalid prior hand"
+  },
+  "nonfinite log": {
+   "rejected": true,
+   "reason": "Invalid measured interval"
+  },
+  "invalid meter": {
+   "rejected": false,
+   "offers": [
+    {
+     "event": 1,
+     "slot": 1,
+     "lag": 8,
+     "depth": 9,
+     "delta": 0.3088762285336351,
+     "baseline": 1,
+     "choice": 1,
+     "cue": 0
+    }
+   ],
+   "same": true
+  },
+  "invalid spelling type": {
+   "rejected": false,
+   "offers": [
+    {
+     "event": 1,
+     "slot": 1,
+     "lag": 8,
+     "depth": 9,
+     "delta": 0.3088762285336351,
+     "baseline": 1,
+     "choice": 1,
+     "cue": 0
+    }
+   ],
+   "same": true
+  },
+  "bool local": {
+   "rejected": false,
+   "offers": [
+    {
+     "event": 1,
+     "slot": 1,
+     "lag": 8,
+     "depth": 9,
+     "delta": 0.3088762285336351,
+     "baseline": 1,
+     "choice": 1,
+     "cue": 0
+    }
+   ],
+   "same": true
+  },
+  "duration mismatch": {
+   "rejected": false,
+   "offers": [
+    {
+     "event": 1,
+     "slot": 1,
+     "lag": 8,
+     "depth": 9,
+     "delta": 0.5188320082412201,
+     "baseline": 1,
+     "choice": 0,
+     "cue": 0
+    }
+   ],
+   "same": true
+  },
+  "accent mismatch": {
+   "rejected": false,
+   "offers": [
+    {
+     "event": 1,
+     "slot": 1,
+     "lag": 8,
+     "depth": 9,
+     "delta": 0.26029495563777355,
+     "baseline": 1,
+     "choice": 1,
+     "cue": 0
+    }
+   ],
+   "same": true
+  }
+ },
+ "skips": {
+  "barrier": {
+   "no_offer": true
+  },
+  "short": {
+   "no_offer": true
+  },
+  "other exact spelling": {
+   "no_offer": true
+  }
+ },
+ "failed": [
+  "keep_'1'",
+  "keep_[]",
+  "invalid meter",
+  "invalid spelling type",
+  "bool local",
+  "duration mismatch",
+  "accent mismatch"
+ ],
+ "repeat": true,
+ "tamper": true
+}

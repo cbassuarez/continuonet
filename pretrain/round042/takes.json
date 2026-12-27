@@ -1,0 +1,661 @@
+{
+ "checkpoint": "9dbbd899f0ff193633ff8dbf000e1f6b631e9c3e11c460e1bfcd568ec7f43060",
+ "workerCount": 1,
+ "cases": {
+  "plain-r042-steps": {
+   "seed": 25133,
+   "instrument": "harpsichord",
+   "contacts": 157,
+   "events": 25,
+   "seconds": 25.068193,
+   "sha256": "fabc15f68246c0a82e429bce4dfe37b2ca1ebfdbefc6f670cf087d139a0f96ad",
+   "schedule": "ce97456092e3fd70989a775d99bf5628015337f176d2f0630e53d2fc2d518f1c",
+   "memory": null
+  },
+  "return-r042-steps": {
+   "seed": 25133,
+   "instrument": "harpsichord",
+   "contacts": 163,
+   "events": 25,
+   "seconds": 25.068193,
+   "sha256": "42ea6884077d993718c9fca1138dac7a629f55f434d00cf707a7c67bca042837",
+   "schedule": "e7896f85822e90134780a8d6d374465d23e5e2f2571c6be9eb4bd933dfc2fca2",
+   "memory": {
+    "status": "accepted",
+    "reference": "fabc15f68246c0a82e429bce4dfe37b2ca1ebfdbefc6f670cf087d139a0f96ad",
+    "offers": [
+     {
+      "event": 9,
+      "slot": 9,
+      "lag": 8,
+      "depth": 9,
+      "delta": 0.708803037620769,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 1
+     },
+     {
+      "event": 11,
+      "slot": 11,
+      "lag": 8,
+      "depth": 11,
+      "delta": 0.7326646027225686,
+      "baseline": 0,
+      "choice": 2,
+      "cue": 1
+     },
+     {
+      "event": 12,
+      "slot": 12,
+      "lag": 8,
+      "depth": 12,
+      "delta": 0.6695685244858629,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 0
+     },
+     {
+      "event": 13,
+      "slot": 13,
+      "lag": 8,
+      "depth": 13,
+      "delta": 0.62417694986461,
+      "baseline": 2,
+      "choice": 2,
+      "cue": 1
+     },
+     {
+      "event": 14,
+      "slot": 14,
+      "lag": 8,
+      "depth": 14,
+      "delta": 0.7091009583444077,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 1
+     },
+     {
+      "event": 18,
+      "slot": 18,
+      "lag": 16,
+      "depth": 16,
+      "delta": 0.8921202566178104,
+      "baseline": 2,
+      "choice": 2,
+      "cue": 1
+     },
+     {
+      "event": 19,
+      "slot": 19,
+      "lag": 16,
+      "depth": 16,
+      "delta": 0.8721976439868885,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 1
+     },
+     {
+      "event": 20,
+      "slot": 20,
+      "lag": 16,
+      "depth": 16,
+      "delta": 0.7477607817715591,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 0
+     }
+    ],
+    "attempts": [
+     {
+      "event": 11
+     }
+    ],
+    "event": 11,
+    "lag": 8,
+    "before": [
+     69
+    ],
+    "after": [
+     69,
+     71,
+     69,
+     71,
+     69,
+     67,
+     69
+    ],
+    "activity": [
+     0,
+     1
+    ]
+   }
+  },
+  "r042-8-arc-a": {
+   "seed": 30101,
+   "instrument": "harpsichord",
+   "contacts": 48,
+   "events": 13,
+   "seconds": 15.047062,
+   "sha256": "e54125a24003edef93cd5af70bd3cb79d9f7ca5cbe35f5af976440aab387790a",
+   "schedule": "08c17d312fbff8bca8f41356adfd4fcfc8914d9a4a9a51f674fa79df9956666f",
+   "parts": [
+    {
+     "seed": 30101,
+     "keep": 4,
+     "pause": 0,
+     "source": "5c754e1aa75d6c71896fd4b8c944850edb86807f6a480a2084ba53d6ad2f7690",
+     "hand": "614677af1dcf946ca43565b409011c2244c0f33db275318454189f000e7fbe3b"
+    },
+    {
+     "seed": 310001,
+     "keep": 4,
+     "pause": 48,
+     "source": "b017ec784b9dfd8e012d39c3e669c77e0d7e02ee8b87b7b75a29f634cf88bb77",
+     "hand": "2e48e8c15e80f81479ca96b28b596587ac5ccdc7e8cfda0f15a713511cd3d6d9"
+    },
+    {
+     "seed": 320060,
+     "keep": null,
+     "pause": 73,
+     "source": "ead02dfb0b48b0145845c95bb297bfde4edc483f2b1bbc06ebc59e7236ca2363",
+     "hand": "06cff6a4ca4764351946697f98c146962f75ee31272d77daeb613059d2df8796"
+    }
+   ],
+   "audit": {
+    "events": 48,
+    "transfers": 0,
+    "duration": 15.047062,
+    "max_error_s": 1.7763568394002505e-15,
+    "witness": "2bc1492ac31e5f0fdbcf5c5bd53c0b5c6f2721ae286f9df979a4a3d2e77c9492"
+   },
+   "memory": {
+    "status": "accepted",
+    "reference": "2d383c2a13744884d8d69b77538f32221483042e6ed625d83a27b97bfde056bb",
+    "offers": [
+     {
+      "event": 1,
+      "slot": 1,
+      "lag": 8,
+      "depth": 9,
+      "delta": -0.1972271206691567,
+      "baseline": 2,
+      "choice": 0,
+      "cue": 0
+     }
+    ],
+    "attempts": [
+     {
+      "event": 1
+     }
+    ],
+    "event": 1,
+    "lag": 8,
+    "before": [
+     69,
+     74,
+     77,
+     76,
+     74,
+     72,
+     71,
+     69
+    ],
+    "after": [
+     69,
+     74,
+     77
+    ],
+    "activity": [
+     1,
+     0
+    ]
+   },
+   "upper": [
+    69,
+    74,
+    77
+   ]
+  },
+  "r042-8-arc-b": {
+   "seed": 30101,
+   "instrument": "harpsichord",
+   "contacts": 55,
+   "events": 13,
+   "seconds": 15.047062,
+   "sha256": "6bcdafcfed5ab196f87f8fc2c15e3e67b55cfe6e72287fffdb45b19c93e0a6dd",
+   "schedule": "2511a458f9c77ed0723d5a072f9527f2bf7a2e7df4100360f1925672600efc16",
+   "parts": [
+    {
+     "seed": 30101,
+     "keep": 4,
+     "pause": 0,
+     "source": "b90db56a017d8f582bba4e6e9217951af954262a1dc7d52d2049510bedf746e3",
+     "hand": "e4e07d432af5c741d812704b64cbab51962ad243e4876b41b070dcd79c3aa3f8"
+    },
+    {
+     "seed": 310001,
+     "keep": 4,
+     "pause": 48,
+     "source": "b017ec784b9dfd8e012d39c3e669c77e0d7e02ee8b87b7b75a29f634cf88bb77",
+     "hand": "74c782e935846878ce735304b7da085d662b5bed2e155d9c9e959d44b542ec27"
+    },
+    {
+     "seed": 320060,
+     "keep": null,
+     "pause": 73,
+     "source": "2d383c2a13744884d8d69b77538f32221483042e6ed625d83a27b97bfde056bb",
+     "hand": "47ebc3915f0339326b9efcebb5e7ba3ac947d4c4aaaf1068374bb3e6ef739645"
+    }
+   ],
+   "audit": {
+    "events": 55,
+    "transfers": 0,
+    "duration": 15.047062,
+    "max_error_s": 1.7763568394002505e-15,
+    "witness": "11d192b1d0c8f1783b03cd5f6a66acc9f96bcc8389da5760847370faaa6138fa"
+   },
+   "memory": {
+    "status": "unchanged",
+    "reference": "2d383c2a13744884d8d69b77538f32221483042e6ed625d83a27b97bfde056bb",
+    "offers": [
+     {
+      "event": 1,
+      "slot": 1,
+      "lag": 8,
+      "depth": 9,
+      "delta": -0.016959215533702627,
+      "baseline": 2,
+      "choice": 2,
+      "cue": 1
+     }
+    ],
+    "attempts": []
+   },
+   "upper": [
+    69,
+    74,
+    77,
+    76,
+    74,
+    72,
+    71,
+    69
+   ]
+  },
+  "r042-8-organ-a": {
+   "seed": 30134,
+   "instrument": "organ",
+   "contacts": 76,
+   "events": 13,
+   "seconds": 15.746172999999999,
+   "sha256": "a2de514535648038b5985fd2547e51f612733ceb2502bafa85979dab0851a4b5",
+   "schedule": "f56ef064bbd8888bdac51695f7a5e12a1696ecfbad4ea489a543789e8af12f62",
+   "parts": [
+    {
+     "seed": 30134,
+     "keep": 4,
+     "pause": 0,
+     "source": "7a6b1298fc101f18e0e24d628f427044d91e0ea28699302db2ebbe78c1e11c57",
+     "hand": "8f20b5528b6b0068413726be80cf72ad641929084b7abf2deedde46cd7e30f59"
+    },
+    {
+     "seed": 310511,
+     "keep": 4,
+     "pause": 47,
+     "source": "34c11de49b15b705756de07300a00e426279104c8d9c332f434b8da7f9b5fa1f",
+     "hand": "9ab9cbf9c34690d1aa0bc48643de76e6fb3af50d3c20a567c24b86bbb1089ebc"
+    },
+    {
+     "seed": 320085,
+     "keep": null,
+     "pause": 46,
+     "source": "2db856536c04483d593532bf9d6c283e4a30f9da717ce695871e8d615a963bc2",
+     "hand": "87e5ac9701672359def71501807c2c9c3f4467e2faaa28b33e45426b35be76ec"
+    }
+   ],
+   "audit": {
+    "events": 76,
+    "transfers": 0,
+    "duration": 15.746172999999999,
+    "max_error_s": 3.552713678800501e-15,
+    "witness": "4fff2fdba5a93ca1fcc1af01fb917b5b97858c4ca79a73b1d1f9646bdc7fb82d"
+   },
+   "memory": {
+    "status": "unchanged",
+    "reference": "2db856536c04483d593532bf9d6c283e4a30f9da717ce695871e8d615a963bc2",
+    "offers": [
+     {
+      "event": 1,
+      "slot": 1,
+      "lag": 8,
+      "depth": 9,
+      "delta": 0.2967740882796107,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 0
+     }
+    ],
+    "attempts": []
+   },
+   "upper": [
+    75
+   ]
+  },
+  "r042-8-organ-b": {
+   "seed": 30134,
+   "instrument": "organ",
+   "contacts": 81,
+   "events": 13,
+   "seconds": 15.746172999999999,
+   "sha256": "214aad93856c9c28eb7f8a8123cdd696bfbd82b23f6094f11141480da2033960",
+   "schedule": "ee07dd0aca4763ffecb7a846a681606ef19a879c7501b3366d4a6818c0dea3db",
+   "parts": [
+    {
+     "seed": 30134,
+     "keep": 4,
+     "pause": 0,
+     "source": "ab35c94a33a9bff9a9a74643588dea1969b40a9af8049ebdf0f8f5156cde3b6e",
+     "hand": "fb62d249d131eee07425944c6dea9cb5355085f855c5e7fc3cfb47c6f9053412"
+    },
+    {
+     "seed": 310511,
+     "keep": 4,
+     "pause": 47,
+     "source": "34c11de49b15b705756de07300a00e426279104c8d9c332f434b8da7f9b5fa1f",
+     "hand": "68e1db22d959cb0a8ea0e93d24ca1e6f740718a83ff6b1f96b345bcc6e054bb5"
+    },
+    {
+     "seed": 320085,
+     "keep": null,
+     "pause": 46,
+     "source": "b952c8411ac000b941e65b183b5aa753d3909485d543e132004acdf39aa27b38",
+     "hand": "13077a2a71bf3f92569205f0d4df8e4bfdadcdc3599d69c6918cf69e41a833d8"
+    }
+   ],
+   "audit": {
+    "events": 81,
+    "transfers": 0,
+    "duration": 15.746172999999999,
+    "max_error_s": 3.552713678800501e-15,
+    "witness": "1e15097b9a3d4daea100cd81bd14fb6c7f9f72f41874e950a1208fefc22e5f2b"
+   },
+   "memory": {
+    "status": "accepted",
+    "reference": "2db856536c04483d593532bf9d6c283e4a30f9da717ce695871e8d615a963bc2",
+    "offers": [
+     {
+      "event": 1,
+      "slot": 1,
+      "lag": 8,
+      "depth": 9,
+      "delta": 0.46730811001760386,
+      "baseline": 0,
+      "choice": 2,
+      "cue": 1
+     }
+    ],
+    "attempts": [
+     {
+      "event": 1
+     }
+    ],
+    "event": 1,
+    "lag": 8,
+    "before": [
+     75
+    ],
+    "after": [
+     77,
+     75,
+     77,
+     75,
+     77,
+     75
+    ],
+    "activity": [
+     0,
+     1
+    ]
+   },
+   "upper": [
+    77,
+    75,
+    77,
+    75,
+    77,
+    75
+   ]
+  },
+  "r042-16-rise-a": {
+   "seed": 30134,
+   "instrument": "harpsichord",
+   "contacts": 117,
+   "events": 21,
+   "seconds": 24.555791,
+   "sha256": "2ff7034929a9e58718dcbe9416085226c98363f25aa7f25e62040e3399f6c72f",
+   "schedule": "fd2880eec8bf623edc0308218412fc3b411471abf38c4d81ce68ac157f7c74bd",
+   "parts": [
+    {
+     "seed": 30134,
+     "keep": 4,
+     "pause": 0,
+     "source": "4a15ee0fb238b52939f1b0cad57ec1ae7fec2e87b3ee476ea987a0820361e1fd",
+     "hand": "cbad3147619bc560664d3beb263538913d38efaf078480d428860ef57d5cb4d8"
+    },
+    {
+     "seed": 310501,
+     "keep": 4,
+     "pause": 0,
+     "source": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+     "hand": "a1c6b6e7ad6cfc23b2a6525da57cb710adc4c2f42913a0e6a4e8cf28f8c1870b"
+    },
+    {
+     "seed": 310502,
+     "keep": 4,
+     "pause": 0,
+     "source": "6847e1d90d460e4bd67becc5720f9f0393ddd3a2a289710784d1ced364a2fe86",
+     "hand": "59c466fd20d6a42e4c39d3339a5e001327f2d0a64686710c8b3ca38370aee9cf"
+    },
+    {
+     "seed": 310503,
+     "keep": 4,
+     "pause": 0,
+     "source": "2b2a585d899cd7b25f7e298ed8922db35c255f2521b0c23f913fa1fa2e0eab93",
+     "hand": "d29b296508ddf5a79741a0e3c488862be787f1b3c1946f81f88067331d2e07eb"
+    },
+    {
+     "seed": 427025,
+     "keep": null,
+     "pause": 0,
+     "source": "529c31a0d4866ae37eeb245ddff04ff9e4d85173ed2e0cc5c8ec5ac1ca3f5528",
+     "hand": "93f3de2cb2ee081eeeb4187908180f0702658585d1a21263e03a5e5f08b202bc"
+    }
+   ],
+   "audit": {
+    "events": 117,
+    "transfers": 0,
+    "duration": 24.555791,
+    "max_error_s": 3.552713678800501e-15,
+    "witness": "98e0a1b2b0f90afbb584bead6ec1f8d256c7601d5081e41a765e7d325442778a"
+   },
+   "memory": {
+    "status": "unchanged",
+    "reference": "529c31a0d4866ae37eeb245ddff04ff9e4d85173ed2e0cc5c8ec5ac1ca3f5528",
+    "offers": [
+     {
+      "event": 1,
+      "slot": 1,
+      "lag": 16,
+      "depth": 16,
+      "delta": 0.8397580588108597,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 0
+     }
+    ],
+    "attempts": []
+   },
+   "upper": [
+    79,
+    72,
+    75
+   ]
+  },
+  "r042-16-rise-b": {
+   "seed": 30134,
+   "instrument": "harpsichord",
+   "contacts": 117,
+   "events": 21,
+   "seconds": 24.555791,
+   "sha256": "de7787f2c57c92eeb0791d90700e8436e280760ff4bec052022d8eb73d2b6952",
+   "schedule": "6c4fac85bd8de4425622b82e65327fac0b7823a730b70a5a58b49067a98b16e2",
+   "parts": [
+    {
+     "seed": 30134,
+     "keep": 4,
+     "pause": 0,
+     "source": "6921f6cb5a610d88250cd449ef1d4c8a989c5ed42e2c1da9fdcbd05d94d22491",
+     "hand": "36c87459cf95af09054dd7e2f611dc57051d929199c7c0840e27543ff3b3d4f7"
+    },
+    {
+     "seed": 310501,
+     "keep": 4,
+     "pause": 0,
+     "source": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+     "hand": "e0ee3e1617f280a1ce358f5109d7ab13c27af7b33acab22a46bf85cf40870aa6"
+    },
+    {
+     "seed": 310502,
+     "keep": 4,
+     "pause": 0,
+     "source": "6847e1d90d460e4bd67becc5720f9f0393ddd3a2a289710784d1ced364a2fe86",
+     "hand": "49f1cccfa8803c298146a380b35aecc43e63ec413f96b6502697ce93ac1f37ad"
+    },
+    {
+     "seed": 310503,
+     "keep": 4,
+     "pause": 0,
+     "source": "2b2a585d899cd7b25f7e298ed8922db35c255f2521b0c23f913fa1fa2e0eab93",
+     "hand": "7a6859087b6e04c66ff99f144ba30e671353b8dfa1dab72ddaf0d6512470c410"
+    },
+    {
+     "seed": 427025,
+     "keep": null,
+     "pause": 0,
+     "source": "89084b28e1e4084df51467859ef9a2b3ef639734b5e616e0620b82ec8c188a0c",
+     "hand": "872d9008187fe7646d8b0a7d323eed4f6b182658de72bf657d67f6b4a45b13fa"
+    }
+   ],
+   "audit": {
+    "events": 117,
+    "transfers": 0,
+    "duration": 24.555791,
+    "max_error_s": 3.552713678800501e-15,
+    "witness": "44bff297c3b812b98a1d8a8ce411dfa7e6d11ec56db9def7ec6d4da1036e0cc4"
+   },
+   "memory": {
+    "status": "accepted",
+    "reference": "529c31a0d4866ae37eeb245ddff04ff9e4d85173ed2e0cc5c8ec5ac1ca3f5528",
+    "offers": [
+     {
+      "event": 1,
+      "slot": 1,
+      "lag": 16,
+      "depth": 16,
+      "delta": 0.9557067792137021,
+      "baseline": 0,
+      "choice": 2,
+      "cue": 1
+     }
+    ],
+    "attempts": [
+     {
+      "event": 1
+     }
+    ],
+    "event": 1,
+    "lag": 16,
+    "before": [
+     79,
+     72,
+     75
+    ],
+    "after": [
+     72,
+     79,
+     77,
+     75
+    ],
+    "activity": [
+     0,
+     1
+    ]
+   },
+   "upper": [
+    72,
+    79,
+    77,
+    75
+   ]
+  }
+ },
+ "memoryPairs": [
+  {
+   "name": "steps",
+   "ids": [
+    "plain-r042-steps",
+    "return-r042-steps"
+   ],
+   "event": 11,
+   "instrument": "harpsichord"
+  },
+  {
+   "ids": [
+    "r042-8-arc-a",
+    "r042-8-arc-b"
+   ],
+   "name": "8-arc",
+   "event": 9,
+   "lag": 8,
+   "cue": 1,
+   "seed": 320060,
+   "instrument": "harpsichord"
+  },
+  {
+   "ids": [
+    "r042-8-organ-a",
+    "r042-8-organ-b"
+   ],
+   "name": "8-organ",
+   "event": 9,
+   "lag": 8,
+   "cue": 1,
+   "seed": 320085,
+   "instrument": "organ"
+  },
+  {
+   "ids": [
+    "r042-16-rise-a",
+    "r042-16-rise-b"
+   ],
+   "name": "16-rise",
+   "event": 17,
+   "lag": 16,
+   "cue": 1,
+   "seed": 427025,
+   "instrument": "harpsichord"
+  }
+ ],
+ "probes": [],
+ "comparisons": {},
+ "fragments": {
+  "plain-r042-steps": "k=C&m=2%2F2&n=3&s=25133&b=C3*1+D3*1+E3*1+F3*1+%7C+E3*1+D3*1+C3*1+D3*1&i=harpsichord&q=68&t=auto&r=mixed&c=key&f=C3*4&e=1&p=AQMZALQBqQGhAaUBtQGzAasBrgG0AaUBoQGuAbkBqwGqAakBtAGtAbsBvQHKAbkBugHKAZYnMAB2TAA6TxCVAVQHjgFNJxtMHxtKHhpIHRgyHKgBSgCpAU0EkgFRCi9TMxRUGxNTGhZRGhU0GZ8BTwCOAUMFHUUiE0cbEkgVEEoTDkgREEcSEzUUmgFFAKUBTQClAUhHXjRepgFDA50BTwSZATKuAbIBUQCzAUoDsAFNBCBPIw5NEg1PERJNFhJMFhFNFCEwJqoBTAhLVBl1TTYQTBQRShUSSBYRMhWcAUoAGlEEngFNA5MBSBcYRxsYSBkURxkXRR0iMCanAUMAtAFIA7EBTAarATKrAW5BCocBRQIxShp0RxoXSBsURxgVRRkWNBmgAUMAiwFHA5YBQANmNZsBrQFFDI4BNKIBuAFDBJABRwiCATKtAaoBQQARSgSIAUUAnwFAEBdBGngwfakBQAEZSAySAUwDjgFBERVDFhlFGhVHFwhFEBFDFxkyG6QBQQCHAUUDmQFKAWZIZx9KIRowHYgBTAC0AUAInwFIBmlHcR1IHhUyF2xKADNFARhBCYsBQxAWRRgVSAgWQw4USg4YRQdKTSULNCuBAUgAHkohDUgRDUAFOUoMD0gSYUMZKDVNfjwCgwFBCnFFCoIBNKcByQFDBZgBRwC9AUACuwFFngEQQxMRMhK4AUUAlAFKAFpBAo4BTVpcMF24AUwAYUgInAFDCVhPVE9FBRhDGS8yN8UBSgBqQQObAUUJiAFNYlkwXOsFQwDqBUgG5wVMBuQF",
+  "return-r042-steps": "k=C&m=2%2F2&n=3&s=25133&b=C3*1+D3*1+E3*1+F3*1+%7C+E3*1+D3*1+C3*1+D3*1&i=harpsichord&q=68&t=auto&r=mixed&c=key&f=C3*4&e=1&p=AQMZALQBqQGhAaUBtQGzAasBrgG0AaUBoQGuAbkBqwGqAakBtAGtAbsBvQHKAbkBugHKAZYnMAB2TAA6TxCVAVQHjgFNJxtMHxtKHhpIHRgyHKgBSgCpAU0EkgFRCi9TMxRUGxNTGhZRGhU0GZ8BTwCOAUMFHUUiE0cbEkgVEEoTDkgREEcSEzUUmgFFAKUBTQClAUhHXjRepgFDA50BTwSZATKuAbIBUQCzAUoDsAFNBCBPIw5NEg1PERJNFhJMFhFNFCEwJqoBTAhLVBl1TTYQTBQRShUSSBYRMhWcAUoAGlEEngFNA5MBSBcYRxsYSBkURxkXRR0iMCanAUMAtAFIA7EBTAarATKrAW5BCocBRQIxShp0RxoXSBsURxgVRRkWNBmgAUMAiwFHA5YBQANmNZsBrQFFBBVHGA9FEhJHFQ5FEiJDJhVFGRU0GrgBQwORAUcIgwEyrgGqAUEAEUoEiAFFAJ8BQBAXQRp4MH2pAUABGUgMkgFMA44BQREVQxYZRRoVRxcIRRARQxcZMhukAUEAhwFFA5kBSgFmSGcfSiEaMB2IAUwAtAFACJ8BSAZpR3EdSB4VMhdsSgAzRQEWQQmLAUMOFUUXE0gLFkMJE0oTGEUBUE0rCzQrgQFIAB1KIA5IEQ1ABjlKCw5IEWNDGyg1TX48AoMBQQpxRQqCATSnAckBQwWYAUcAvQFAArsBRZ8BD0MSETISuAFFAJQBSgBaQQKOAU1aXDBduAFMAGFICJwBQwlYT1RPRQUYQxkvMjfFAUoAakEDmwFFCYgBTWJZMFzrBUMA6gVIBucFTAbkBQ",
+  "r042-8-arc-a": "k=C&m=2%2F2&n=3&s=30101&b=C3*1+D3*1+F3*1+E3%3A6*1&i=harpsichord&q=68&t=micro&r=mixed&c=key&f=C3*4&e=1&p=AQMNAM4BqAGdAb0B0AHHAcsB0AHKAawBuAG5AcEXMAC1AUADuwE8BZ0BNwKbATLEAVo1AoQBOQJcPgdTNZ0BcjwBzwJBCpIBRQ2FATSFAbIBSAKxAUMBjgEwugFQSACxAUAsfjwsWjJ4xgE5ABM3FRY-F1w5ApQBQSroATVvZTkFnQE8CvMCNLwBngFDAMIBN3c6MFllSACiAU8CoAFMB5kBMsEBqgFFBswCSgWGAU0GxwI1mwF6SASVATS0Aa8BQwCWAUgn3wZPKEowatEFQwHPBUwQxQU",
+  "r042-8-arc-b": "k=C&m=2%2F2&n=3&s=30101&b=C3*1+D3*1+F3*1+E3%3A6*1&i=harpsichord&q=68&t=micro&r=mixed&c=key&f=C3*4&e=1&p=AQMNAM4BqAGdAb0B0AHHAcsB0AHKAawBuAG5AcEXMAC1AUADuwE8BZ0BNwKbATLEAVo1BA43EA85ETs1EFE-ERg1YnI8Ac8CQQqSAUUNhQE0hQGyAUgCsQFDAY4BMLoBUEgAsQFALH48LFoyeMYBOQATNxUWPhdcOQKUAUEq6AE1b2U5BZ0BPArzAjS8AZ4BQwDCATd3OjBZZUgAogFPAqABTAeZATLBAaoBRQB-ShEgTQb-AUwdGUocEkgWEkcVEkUWrgE1G3pIAXg0twGvAUMAlgFIJ98GTyhKMGrRBUMBzwVMEMUF",
+  "r042-8-organ-a": "k=Gm&m=3%2F4&n=3&s=30134&b=G2*2+C3*1+%7C+Bb2%3A6*2+D3*1&i=organ&q=84&t=micro&r=mixed&c=key&f=G2*3&e=1&p=AQMNAJsCiwGbApMBgAKkAZICswGDAp0BowK1Ac0YKwCZAkYDmAJPAIsEUQAZUhX-ATCDAooBSwmCAVQDfy5_mQJGA_0BSgmYA1FeH1IjRk9HRzJHiAFOAEBFA3ZRQh5OIiIrLPABTwD0AUYA9AFKAPQBMIACowFIBJMBSwWOAU8EFFEXEVIUFVQYDlIREFETFk8ZEC4XhQJDAmBKAB1PBIECSBwVRhgTRRkURhcbSB8hSiZgMmOoAU4AqgFFBJsBSgWhASuqAYACTwA8RgDoAUoAcVJBGE8dHkscF1IHgQFNExRLFRxKHTowPZQBSwiOAS6VAZECQwOLAkoGhQJPQB9NIiRPJ4kBMpEBqgFCALUBPge-BTkCOjpAGjkgRitMkwRDAJAENwWMBDoAjgQ",
+  "r042-8-organ-b": "k=Gm&m=3%2F4&n=3&s=30134&b=G2*2+C3*1+%7C+Bb2%3A6*2+D3*1&i=organ&q=84&t=micro&r=mixed&c=key&f=G2*3&e=1&p=AQMNAJsCiwGbApMBgAKkAZICswGDAp0BowK1Ac0YKwCZAkYDmAJPAIsEUQAZUhX-ATCDAooBSwSHAVQjZC5kmQJGA_0BSgmYA1FeH1IjRk9HRzJHiAFOAEBFA3ZRQh5OIiIrLPABTwD0AUYA9AFKAPQBMIACowFIBJMBSwWOAU8EFFEXEVIUFVQYDlIREFETFk8ZEC4XhQJDAmBKAB1PBIECSBwVRhgTRRkURhcbSB8hSiZgMmOoAU4AqgFFBJsBSgWhASuqAYACTwA8RgDoAUoAcVJBGE8dHkscF1IHgQFNExRLFRxKHTowPZQBTQMVSxcVTRcVSxgUTRYVSxgiLiaRAkMCjAJKBYcCT0IfTSIkTyeJATKRAaoBQgC1AT4HvgU5Ajo6QBo5IEYrTJMEQwCQBDcFjAQ6AI4E",
+  "r042-16-rise-a": "k=Gm&m=3%2F4&n=5&s=30134&b=G2*2+C3*1+%7C+Bb2%3A6*2+D3*1&i=harpsichord&q=84&t=micro&r=mixed&c=key&f=G2*3&e=1&p=AQUVAJsCiwGbAokBpAKdAawCmgGPAoYBkAKIAaYCjAGfAqsBnAKlAaQCnwGvJisAmQJGA5gCTwCJBFEAGVIV_gEwgwKKAUsJggFUA38uf5kCRgP9AUoQkQNRVyJSI0NPR0cyR4gBTgBARQZnUT8eTiIiKyKfAk8A2AFKCooCRgT6AVHNAR9PI3MwJpsBSAR5SwhxTUIiTyXWAi4qqQJDCOgBSgHnATKjAoQBTgCaAUoIkgFFAkBDRxxFIyUrJoICRgDvAU8A7wFKCuUBMIUChQFIC3tLDF9PCPECLmfuAUMD9AFKACVIKiFKKg9IEBFKEhBIERRKFRdLGA1KFUAyRIcBTgCIAUUCDkoEZEMODUURHEMgHEIiGish7QFPAIUCSgL3AUYF5AEwnwKIAUgKggFLCV1PBFYudYgCQwDmAUpauwFPWjIya6oBRQARTgCrAUoGiAFGDx1FIRZGGg9FEysrSOIBRgDvAU8ARUoF6wFSREFRaSFSI0YwR4kBTwV4SAScAUsEdy6YAfEBQwkpSgCEAkUqIU8WRUYMFkUXIUMijAFNKCFPJUEySYsBQgCfATkHVz4IuQU3Vh02IxQrF6wEQwCpBDcJoQQ6Ap4E",
+  "r042-16-rise-b": "k=Gm&m=3%2F4&n=5&s=30134&b=G2*2+C3*1+%7C+Bb2%3A6*2+D3*1&i=harpsichord&q=84&t=micro&r=mixed&c=key&f=G2*3&e=1&p=AQUVAJsCiwGbAokBpAKdAawCmgGPAoYBkAKIAaYCjAGfAqsBnAKlAaQCnwGvJisAmQJGA5gCTwCJBFEAGVIV_gEwgwKKAUsEhwFUI2QuZJkCRgP9AUoQkQNRVyJSI0NPR0cyR4gBTgBARQZnUT8eTiIiKyKfAk8A2AFKCooCRgT6AVHNAR9PI3MwJpsBSAR5SwhxTUIiTyXWAi4qqQJDCOgBSgHnATKjAoQBTgCaAUoIkgFFAkBDRxxFIyUrJoICRgDvAU8A7wFKCuUBMIUChQFIC3tLDF9PCPECLmfuAUMD9AFKACVIKiFKKg9IEBFKEhBIERRKFRdLGA1KFUAyRIcBTgCIAUUCDkoEZEMODUURHEMgHEIiGish7QFPAIUCSgL3AUYF5AEwnwKIAUgKggFLCV1PBFYudYgCQwDmAUpauwFPWjIya6oBRQARTgCrAUoGiAFGDx1FIRZGGg9FEysrSOIBRgDvAU8ARUoF6wFSREFRaSFSI0YwR4kBSAShAU8EqwJNAh1LF38uhAHxAUoCigJDBClFKh5GHxRFFR5DH5cBTTMhTyVBMkmLAUIAnwE5B1c-CLkFN1YdNiMUKxesBEMAqQQ3CaEEOgKeBA"
+ }
+}

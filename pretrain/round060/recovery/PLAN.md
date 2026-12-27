@@ -1,0 +1,5 @@
+# R060 · Three previously playable gestures
+
+The two repeat losses use the same bass and seed on two instruments. The provisional common key can disappear in the second grip. Trace both choices and test rotating the outgoing hand before any keys sound. For the flourish compare contacts and fingers at the terminal cutoff, then test restoring the exact earlier assignments in the existing final contacts. Use detached proposals only. Check whether the free broken-grip call was active.
+
+Independently, six new lines spanning 3/4, 4/4 and 6/8 with common tones in the first two grips, two instruments and fixed seeds. Try plain, two-slot wave plus repeated key, closing flourish. Count every delivered and refused gesture using native gates. No search on seeds, no filters. Count refusals retaining the plain schedule separately from rejected readings. R058 vs R059 first, R060 after seal. No changes to reader or source archives. The fresh lines are a limited challenge, not evidence of musical preference.

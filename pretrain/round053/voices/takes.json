@@ -1,0 +1,427 @@
+{
+ "checkpoint": "6dcb41c88097aab9dd162075bf7bd958661ee7ccadd4ab3804088933180908d3",
+ "cases": {
+  "return-517916-plain": {
+   "sha256": "df6a1024d6b41ff03d81ed09ef117a475315354234a895b0d04dcbde7a37cf9d",
+   "schedule": "eb525e386711dba0f5785c4576e8b5ebeb24dc8710e7046629782605a307c4bb",
+   "audit": {
+    "events": 116,
+    "transfers": 0,
+    "duration": 22.137009,
+    "max_error_s": 3.552713678800501e-15,
+    "witness": "15999ac2116e1e7582ff6a2e232dfe29c9e08884c4375ab729a9cf6a886a1f54"
+   },
+   "memory": {
+    "status": "unchanged",
+    "reference": "e3ff94775eccb69db6af45b89cc30b5f106c34c86c219a21d10f03102caf1abe",
+    "offers": [
+     {
+      "event": 1,
+      "slot": 1,
+      "lag": 12,
+      "depth": 13,
+      "delta": 0.44470045645186845,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 3,
+      "slot": 3,
+      "lag": 12,
+      "depth": 15,
+      "delta": 0.33587725422175396,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 1,
+      "kind": "ground51"
+     },
+     {
+      "event": 4,
+      "slot": 4,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.32416918151317126,
+      "baseline": 1,
+      "choice": 1,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 6,
+      "slot": 6,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.26756069178664404,
+      "baseline": 2,
+      "choice": 2,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 7,
+      "slot": 7,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.31292990991725506,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 8,
+      "slot": 8,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.2756970720165784,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 0,
+      "kind": "ground51"
+     }
+    ],
+    "attempts": []
+   }
+  },
+  "return-517916-rise": {
+   "sha256": "854f28c599a77029785043ea615f19d7e6d3d165d5cf0d72c4a52055bfcbfbbf",
+   "schedule": "1f3f57480d077c0f465d35a8b5513edaf66a47e4c59e66acc00cd4d493446643",
+   "audit": {
+    "events": 116,
+    "transfers": 0,
+    "duration": 22.137009,
+    "max_error_s": 3.552713678800501e-15,
+    "witness": "f4572ad38b6f485e6290719d0a819cc0d0b681f0b5a35eba7b0d9fc7237609d5"
+   },
+   "memory": {
+    "status": "accepted",
+    "reference": "e3ff94775eccb69db6af45b89cc30b5f106c34c86c219a21d10f03102caf1abe",
+    "offers": [
+     {
+      "event": 1,
+      "slot": 1,
+      "lag": 12,
+      "depth": 13,
+      "delta": 0.6146392600192128,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 3,
+      "slot": 3,
+      "lag": 12,
+      "depth": 15,
+      "delta": 0.5028006693074877,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 1,
+      "kind": "ground51"
+     },
+     {
+      "event": 4,
+      "slot": 4,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.48885321515494023,
+      "baseline": 1,
+      "choice": 0,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 6,
+      "slot": 6,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.4315960625560893,
+      "baseline": 2,
+      "choice": 2,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 7,
+      "slot": 7,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.4759476947427291,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 1,
+      "kind": "ground51"
+     },
+     {
+      "event": 8,
+      "slot": 8,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.43829667670251554,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 0,
+      "kind": "ground51"
+     }
+    ],
+    "attempts": [
+     {
+      "event": 4
+     }
+    ],
+    "event": 4,
+    "lag": 12,
+    "before": [
+     58,
+     62,
+     67
+    ],
+    "after": [
+     58,
+     67,
+     62
+    ],
+    "activity": [
+     0,
+     0
+    ]
+   }
+  },
+  "return-517949-plain": {
+   "sha256": "2a995ea75ca6fa1b47ada2a093d5082145c4f460f44f109012d7ff7033e35c63",
+   "schedule": "62da95d70acefbeeb2ff854112a459702f08bff47e072ac6f7c80662392544a9",
+   "audit": {
+    "events": 123,
+    "transfers": 0,
+    "duration": 22.260663,
+    "max_error_s": 3.552713678800501e-15,
+    "witness": "d77bff4132475bbcda7501921fbae4227b3fc8a70726940e608dfae995eb30d4"
+   },
+   "memory": {
+    "status": "unchanged",
+    "reference": "8056c796e875c877e4f2a2811cd8c9826e3911cd72993ef0ecf599bcd849722b",
+    "offers": [
+     {
+      "event": 1,
+      "slot": 1,
+      "lag": 12,
+      "depth": 13,
+      "delta": 0.41393355216728683,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 1,
+      "kind": "ground51"
+     },
+     {
+      "event": 2,
+      "slot": 2,
+      "lag": 12,
+      "depth": 14,
+      "delta": 0.3711382457174929,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 1,
+      "kind": "ground51"
+     },
+     {
+      "event": 3,
+      "slot": 3,
+      "lag": 12,
+      "depth": 15,
+      "delta": 0.3054665595241741,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 4,
+      "slot": 4,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.2941295881669656,
+      "baseline": 1,
+      "choice": 1,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 5,
+      "slot": 5,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.08127894454672842,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 7,
+      "slot": 7,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.12966374214517368,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 8,
+      "slot": 8,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.25988872942744573,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 1,
+      "kind": "ground51"
+     }
+    ],
+    "attempts": []
+   }
+  },
+  "return-517949-rise": {
+   "sha256": "eb805acb397c7b80089d9e969b4521a7901b789896b6e54ad86a3f0160e67c47",
+   "schedule": "cb443917eae9c76ed1311c9f2776e1ece165de98a8d91f5d591d88d9a47c4203",
+   "audit": {
+    "events": 123,
+    "transfers": 0,
+    "duration": 22.260663,
+    "max_error_s": 3.552713678800501e-15,
+    "witness": "95b707182f00ca866d9c26c4a9a754d76815985c3e094659b9577a232f24dd02"
+   },
+   "memory": {
+    "status": "accepted",
+    "reference": "8056c796e875c877e4f2a2811cd8c9826e3911cd72993ef0ecf599bcd849722b",
+    "offers": [
+     {
+      "event": 1,
+      "slot": 1,
+      "lag": 12,
+      "depth": 13,
+      "delta": 0.593394367649113,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 1,
+      "kind": "ground51"
+     },
+     {
+      "event": 2,
+      "slot": 2,
+      "lag": 12,
+      "depth": 14,
+      "delta": 0.548576722067372,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 1,
+      "kind": "ground51"
+     },
+     {
+      "event": 3,
+      "slot": 3,
+      "lag": 12,
+      "depth": 15,
+      "delta": 0.48106010844773667,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 4,
+      "slot": 4,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.46720777697271637,
+      "baseline": 1,
+      "choice": 0,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 5,
+      "slot": 5,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.26172952199251304,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 7,
+      "slot": 7,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.3080384195532826,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 8,
+      "slot": 8,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.4324308842175413,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 1,
+      "kind": "ground51"
+     }
+    ],
+    "attempts": [
+     {
+      "event": 4
+     }
+    ],
+    "event": 4,
+    "lag": 12,
+    "before": [
+     58,
+     67,
+     70
+    ],
+    "after": [
+     58,
+     70,
+     67
+    ],
+    "activity": [
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "memoryPairs": [
+  {
+   "ids": [
+    "return-517916-plain",
+    "return-517916-rise"
+   ],
+   "cue": 7,
+   "event": 16,
+   "lag": 12,
+   "instrument": "harpsichord",
+   "name": "answer-517916"
+  },
+  {
+   "ids": [
+    "return-517949-plain",
+    "return-517949-rise"
+   ],
+   "cue": 6,
+   "event": 16,
+   "lag": 12,
+   "instrument": "harpsichord",
+   "name": "answer-517949"
+  }
+ ]
+}

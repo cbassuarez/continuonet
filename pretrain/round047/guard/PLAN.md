@@ -1,0 +1,5 @@
+# Request integrity at the R047 bass turn
+
+Use only the original R031 seed 813 and the exposed R047 contact cases R028 72/11, R038 34/21 and R039 57/2. The latter distinguish a newly playable turn, a refusal that used to play over a different realization, and a same-note wrong-finger change. Compare each ordinary whole reading and empty continuation to its own plain request and the expected isolated application on that plan. Verify the played keys, every unrelated assignment, structure, clock, obligations, turn fingers, cuts and history. Keep prior dedicated studies on their older path. Digest and report earlier disagreements without insisting on their preservation.
+
+Repeat the small C reading before and after the turn, including preview, cut, token after a real earlier piece and pause, projection of a removed or damaged turn and a retained lower hand. Require no claimed but missing strike. Check retained physical rows against independent projected times and full merged hand verification. Require a clean reentry after interruption, rejection of altered evidence, invalid tokens and invalid mixed requests. One process per archive. No bridge or UI.

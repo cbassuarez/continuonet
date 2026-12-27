@@ -1,0 +1,918 @@
+{
+  "rows_sha256": "cece18323e3d3b13b8672c595101ca3837093f79b3a56de383c53499901b4feb",
+  "extractor": "6f330db969efad6199d26f6f3cae7859e7590dcb002041c3f3fa3a083b893a6b",
+  "analysis": "a1fcf45c5533787086855c5ea559aa1433e2f804018b2ecbc65bb5619816f00b",
+  "4": {
+    "all": {
+      "n": 957,
+      "sites": 36,
+      "players": 7,
+      "takes": 32,
+      "observed": 0.29583992,
+      "cap16": 0.46977631,
+      "cap8": 0.48368506,
+      "full": {
+        "loss": 0.46948872,
+        "brier": 0.1563933,
+        "ece": 0.11144442,
+        "pred": 0.18439549
+      },
+      "no_activity": {
+        "loss": 0.47045109,
+        "brier": 0.1573563,
+        "ece": 0.09585103,
+        "pred": 0.20461521,
+        "vs_full": {
+          "gain": 0.00096237,
+          "wins": 4,
+          "ties": 0,
+          "worst": -0.05159516,
+          "best": 0.02738136
+        }
+      },
+      "older_muted": {
+        "loss": 0.47192473,
+        "brier": 0.15733757,
+        "ece": 0.10099926,
+        "pred": 0.19484066,
+        "vs_full": {
+          "gain": 0.00243602,
+          "wins": 4,
+          "ties": 1,
+          "worst": -0.03826462,
+          "best": 0.029452
+        }
+      },
+      "prevalence": {
+        "loss": 0.65783942,
+        "brier": 0.22483241,
+        "ece": 0.12850585,
+        "pred": 0.16733406,
+        "vs_full": {
+          "gain": 0.1883507,
+          "wins": 7,
+          "ties": 0,
+          "worst": 0.01386633,
+          "best": 0.47490565
+        }
+      },
+      "recent4": {
+        "loss": 0.51105225,
+        "brier": 0.17228491,
+        "ece": 0.13929895,
+        "pred": 0.15654097,
+        "vs_full": {
+          "gain": 0.04156353,
+          "wins": 5,
+          "ties": 1,
+          "worst": -0.00264849,
+          "best": 0.1331189
+        }
+      },
+      "recent_fit": {
+        "loss": 0.59936139,
+        "brier": 0.20154318,
+        "ece": 0.17846187,
+        "pred": 0.11737805,
+        "vs_full": {
+          "gain": 0.12987268,
+          "wins": 5,
+          "ties": 0,
+          "worst": -0.00241025,
+          "best": 0.389536
+        }
+      },
+      "reverse": {
+        "loss": 0.46972662,
+        "brier": 0.15650771,
+        "ece": 0.1116896,
+        "pred": 0.18415031,
+        "vs_full": {
+          "gain": 0.0002379,
+          "wins": 4,
+          "ties": 1,
+          "worst": -9.967e-05,
+          "best": 0.00074614
+        }
+      },
+      "summary": {
+        "loss": 0.54127871,
+        "brier": 0.18353881,
+        "ece": 0.15442211,
+        "pred": 0.1414178,
+        "vs_full": {
+          "gain": 0.07178999,
+          "wins": 5,
+          "ties": 0,
+          "worst": -0.00418436,
+          "best": 0.22089602
+        }
+      },
+      "written25": 0.73797685
+    },
+    "lag8": {
+      "all": {
+        "n": 548,
+        "sites": 22,
+        "players": 6,
+        "takes": 30,
+        "observed": 0.34516205,
+        "cap16": 0.5147456,
+        "cap8": 0.54185441,
+        "full": {
+          "loss": 0.5141862,
+          "brier": 0.17491968,
+          "ece": 0.12582071,
+          "pred": 0.21934133
+        },
+        "no_activity": {
+          "loss": 0.51141714,
+          "brier": 0.17325653,
+          "ece": 0.10283181,
+          "pred": 0.25471579,
+          "vs_full": {
+            "gain": -0.00276906,
+            "wins": 3,
+            "ties": 0,
+            "worst": -0.08012034,
+            "best": 0.04045773
+          }
+        },
+        "older_muted": {
+          "loss": 0.51901951,
+          "brier": 0.17632935,
+          "ece": 0.10382507,
+          "pred": 0.24133698,
+          "vs_full": {
+            "gain": 0.00483332,
+            "wins": 4,
+            "ties": 0,
+            "worst": -0.06426944,
+            "best": 0.04476957
+          }
+        },
+        "prevalence": {
+          "loss": 0.7369837,
+          "brier": 0.257648,
+          "ece": 0.17782798,
+          "pred": 0.16733406,
+          "vs_full": {
+            "gain": 0.2227975,
+            "wins": 6,
+            "ties": 0,
+            "worst": 0.04945402,
+            "best": 0.56450968
+          }
+        },
+        "recent4": {
+          "loss": 0.58891123,
+          "brier": 0.20341619,
+          "ece": 0.17439726,
+          "pred": 0.17076479,
+          "vs_full": {
+            "gain": 0.07472504,
+            "wins": 5,
+            "ties": 0,
+            "worst": -0.00353447,
+            "best": 0.20728022
+          }
+        },
+        "recent_fit": {
+          "loss": 0.70315742,
+          "brier": 0.24133746,
+          "ece": 0.22375963,
+          "pred": 0.12140242,
+          "vs_full": {
+            "gain": 0.18897123,
+            "wins": 5,
+            "ties": 0,
+            "worst": -0.00198229,
+            "best": 0.48479281
+          }
+        },
+        "reverse": {
+          "loss": 0.51460491,
+          "brier": 0.17512201,
+          "ece": 0.12633129,
+          "pred": 0.21883075,
+          "vs_full": {
+            "gain": 0.00041871,
+            "wins": 4,
+            "ties": 0,
+            "worst": -0.00025752,
+            "best": 0.00106223
+          }
+        },
+        "summary": {
+          "loss": 0.62406865,
+          "brier": 0.21664703,
+          "ece": 0.19486607,
+          "pred": 0.15029598,
+          "vs_full": {
+            "gain": 0.10988245,
+            "wins": 5,
+            "ties": 0,
+            "worst": -0.00677859,
+            "best": 0.29406145
+          }
+        },
+        "written25": 0.83394886,
+        "cue_muted": {
+          "loss": 0.51374538,
+          "brier": 0.17449267,
+          "ece": 0.12232865,
+          "pred": 0.22283339,
+          "vs_full": {
+            "gain": -0.00044082,
+            "wins": 4,
+            "ties": 0,
+            "worst": -0.01193014,
+            "best": 0.00843451
+          }
+        },
+        "cap16_muted": 0.51433625
+      },
+      "views": {
+        "supported": {
+          "n": 420,
+          "sites": 17,
+          "players": 6,
+          "takes": 30,
+          "observed": 0.43948268,
+          "full": 0.62397221,
+          "recent4": 0.72415251,
+          "older_muted": 0.62699236,
+          "no_activity": 0.6184642,
+          "cue_muted": 0.62323074
+        },
+        "manual": {
+          "n": 110,
+          "sites": 22,
+          "players": 6,
+          "takes": 6,
+          "observed": 0.38535354,
+          "full": 0.66163245,
+          "recent4": 0.74272546,
+          "older_muted": 0.66654297,
+          "no_activity": 0.647756,
+          "cue_muted": 0.6652369
+        },
+        "bass": {
+          "n": 0
+        },
+        "metric": {
+          "n": 99,
+          "sites": 4,
+          "players": 6,
+          "takes": 28,
+          "observed": 0.48235867,
+          "full": 0.78777929,
+          "recent4": 0.8947508,
+          "older_muted": 0.74556197,
+          "no_activity": 0.72174565,
+          "cue_muted": 0.7909036
+        },
+        "near": {
+          "n": 0
+        },
+        "exact": {
+          "n": 0
+        }
+      },
+      "exchange": {
+        "all": {
+          "n": 544,
+          "sites": 22,
+          "players": 6,
+          "takes": 30,
+          "player_sites": 118,
+          "full": 0.51579506,
+          "donor": 0.51688937,
+          "vs_full": {
+            "gain": 0.00109431,
+            "wins": 2,
+            "ties": 0,
+            "worst": -0.00148842,
+            "best": 0.00781835
+          }
+        },
+        "variable": {
+          "n": 228,
+          "sites": 20,
+          "players": 6,
+          "takes": 28,
+          "player_sites": 48,
+          "full": 0.64381895,
+          "donor": 0.65508868,
+          "vs_full": {
+            "gain": 0.01126973,
+            "wins": 2,
+            "ties": 0,
+            "worst": -0.00271104,
+            "best": 0.06775903
+          }
+        }
+      }
+    },
+    "lag16": {
+      "all": {
+        "n": 48,
+        "sites": 2,
+        "players": 5,
+        "takes": 24,
+        "observed": 0.605,
+        "cap16": 0.6423677,
+        "cap8": 0.71959928,
+        "full": {
+          "loss": 0.63545617,
+          "brier": 0.21962441,
+          "ece": 0.16834178,
+          "pred": 0.44489138
+        },
+        "no_activity": {
+          "loss": 0.61200326,
+          "brier": 0.21076514,
+          "ece": 0.09655287,
+          "pred": 0.50844713,
+          "vs_full": {
+            "gain": -0.02345292,
+            "wins": 2,
+            "ties": 0,
+            "worst": -0.14034822,
+            "best": 0.07316866
+          }
+        },
+        "older_muted": {
+          "loss": 0.62484684,
+          "brier": 0.21650155,
+          "ece": 0.12374184,
+          "pred": 0.4824575,
+          "vs_full": {
+            "gain": -0.01060933,
+            "wins": 2,
+            "ties": 0,
+            "worst": -0.09890578,
+            "best": 0.0720232
+          }
+        },
+        "prevalence": {
+          "loss": 1.15393016,
+          "brier": 0.43052647,
+          "ece": 0.43766594,
+          "pred": 0.16733406,
+          "vs_full": {
+            "gain": 0.51847399,
+            "wins": 4,
+            "ties": 0,
+            "worst": -0.00156332,
+            "best": 1.43205754
+          }
+        },
+        "recent4": {
+          "loss": 0.79034527,
+          "brier": 0.28724476,
+          "ece": 0.28748566,
+          "pred": 0.31751434,
+          "vs_full": {
+            "gain": 0.1548891,
+            "wins": 4,
+            "ties": 0,
+            "worst": -0.02189055,
+            "best": 0.39816623
+          }
+        },
+        "recent_fit": {
+          "loss": 0.96502258,
+          "brier": 0.36122016,
+          "ece": 0.37952813,
+          "pred": 0.22547187,
+          "vs_full": {
+            "gain": 0.3295664,
+            "wins": 4,
+            "ties": 0,
+            "worst": -0.01524914,
+            "best": 0.82842412
+          }
+        },
+        "reverse": {
+          "loss": 0.63914514,
+          "brier": 0.22117423,
+          "ece": 0.16808862,
+          "pred": 0.43888273,
+          "vs_full": {
+            "gain": 0.00368897,
+            "wins": 4,
+            "ties": 0,
+            "worst": -0.00064132,
+            "best": 0.00735806
+          }
+        },
+        "summary": {
+          "loss": 0.82102728,
+          "brier": 0.30253332,
+          "ece": 0.31496245,
+          "pred": 0.29003755,
+          "vs_full": {
+            "gain": 0.18557111,
+            "wins": 4,
+            "ties": 0,
+            "worst": -0.02251087,
+            "best": 0.48857357
+          }
+        },
+        "written25": 1.22135472,
+        "cue_muted": {
+          "loss": 0.63000782,
+          "brier": 0.21780142,
+          "ece": 0.15796533,
+          "pred": 0.44703467,
+          "vs_full": {
+            "gain": -0.00544835,
+            "wins": 1,
+            "ties": 0,
+            "worst": -0.01763996,
+            "best": 0.00520309
+          }
+        },
+        "cap16_muted": 0.63728673
+      },
+      "views": {
+        "supported": {
+          "n": 48,
+          "sites": 2,
+          "players": 5,
+          "takes": 24,
+          "observed": 0.605,
+          "full": 0.63545617,
+          "recent4": 0.79034527,
+          "older_muted": 0.62484684,
+          "no_activity": 0.61200326,
+          "cue_muted": 0.63000782
+        },
+        "manual": {
+          "n": 10,
+          "sites": 2,
+          "players": 5,
+          "takes": 5,
+          "observed": 0.5,
+          "full": 0.65425979,
+          "recent4": 0.78797469,
+          "older_muted": 0.70412868,
+          "no_activity": 0.69490513,
+          "cue_muted": 0.64691245
+        },
+        "bass": {
+          "n": 0
+        },
+        "metric": {
+          "n": 0
+        },
+        "near": {
+          "n": 0
+        },
+        "exact": {
+          "n": 0
+        }
+      },
+      "exchange": {
+        "all": {
+          "n": 48,
+          "sites": 2,
+          "players": 5,
+          "takes": 24,
+          "player_sites": 10,
+          "full": 0.63545617,
+          "donor": 0.63223515,
+          "vs_full": {
+            "gain": -0.00322103,
+            "wins": 1,
+            "ties": 1,
+            "worst": -0.01595196,
+            "best": 0.00043924
+          }
+        },
+        "variable": {
+          "n": 35,
+          "sites": 2,
+          "players": 4,
+          "takes": 20,
+          "player_sites": 7,
+          "full": 0.49785188,
+          "donor": 0.4939354,
+          "vs_full": {
+            "gain": -0.00391647,
+            "wins": 1,
+            "ties": 0,
+            "worst": -0.01595196,
+            "best": 0.00087848
+          }
+        }
+      }
+    },
+    "over16": {
+      "n": 24,
+      "sites": 1,
+      "players": 5,
+      "takes": 24
+    },
+    "shared": {
+      "n": 48,
+      "sites": 2,
+      "players": 5,
+      "takes": 24,
+      "observed": 0.605,
+      "full": 0.63545617,
+      "recent4": 0.79034527,
+      "older_muted": 0.62484684,
+      "no_activity": 0.61200326,
+      "mute8": 0.64409725,
+      "mute16": 0.63000782,
+      "cap8": 0.71959928,
+      "cap16": 0.6423677,
+      "cap16_mute8": 0.65139452,
+      "cap16_mute16": 0.63728673
+    },
+    "r025": {
+      "matched": {
+        "n": 375,
+        "sites": 15,
+        "players": 6,
+        "takes": 30
+      },
+      "connected_lags": {
+        "10": 44
+      },
+      "connected": {
+        "n": 44,
+        "sites": 2,
+        "players": 5,
+        "takes": 24,
+        "observed": 0.26857143,
+        "full": 0.58373411,
+        "recent4": 0.59783668,
+        "older_muted": 0.55138224,
+        "no_activity": 0.51681848,
+        "cue_muted": 0.58252709
+      }
+    }
+  },
+  "5": {
+    "all": {
+      "n": 1917,
+      "sites": 67,
+      "players": 7,
+      "takes": 35,
+      "observed": 0.28639979,
+      "cap16": 0.46559153,
+      "cap8": 0.46861085,
+      "full": {
+        "loss": 0.46559153,
+        "brier": 0.15138142,
+        "ece": 0.08165165,
+        "pred": 0.20474814
+      },
+      "no_activity": {
+        "loss": 0.45873179,
+        "brier": 0.1476533,
+        "ece": 0.07671505,
+        "pred": 0.24433422,
+        "vs_full": {
+          "gain": -0.00685975,
+          "wins": 3,
+          "ties": 0,
+          "worst": -0.03715614,
+          "best": 0.0420287
+        }
+      },
+      "older_muted": {
+        "loss": 0.45995557,
+        "brier": 0.14850218,
+        "ece": 0.06266144,
+        "pred": 0.22373835,
+        "vs_full": {
+          "gain": -0.00563597,
+          "wins": 3,
+          "ties": 0,
+          "worst": -0.03242299,
+          "best": 0.0198557
+        }
+      },
+      "prevalence": {
+        "loss": 0.64269142,
+        "brier": 0.2185516,
+        "ece": 0.11906573,
+        "pred": 0.16733406,
+        "vs_full": {
+          "gain": 0.17709988,
+          "wins": 6,
+          "ties": 0,
+          "worst": -0.00156,
+          "best": 0.67758964
+        }
+      },
+      "recent4": {
+        "loss": 0.47466575,
+        "brier": 0.1551203,
+        "ece": 0.09027356,
+        "pred": 0.19612623,
+        "vs_full": {
+          "gain": 0.00907422,
+          "wins": 5,
+          "ties": 0,
+          "worst": -0.00187517,
+          "best": 0.03589503
+        }
+      },
+      "recent_fit": {
+        "loss": 0.52832383,
+        "brier": 0.17638225,
+        "ece": 0.11736917,
+        "pred": 0.16903063,
+        "vs_full": {
+          "gain": 0.0627323,
+          "wins": 6,
+          "ties": 0,
+          "worst": -0.00050435,
+          "best": 0.2862265
+        }
+      },
+      "reverse": {
+        "loss": 0.46547738,
+        "brier": 0.15131759,
+        "ece": 0.08172282,
+        "pred": 0.20467698,
+        "vs_full": {
+          "gain": -0.00011415,
+          "wins": 2,
+          "ties": 0,
+          "worst": -0.0007518,
+          "best": 9.114e-05
+        }
+      },
+      "summary": {
+        "loss": 0.48923137,
+        "brier": 0.16220534,
+        "ece": 0.1024243,
+        "pred": 0.18397549,
+        "vs_full": {
+          "gain": 0.02363984,
+          "wins": 5,
+          "ties": 0,
+          "worst": -0.00989512,
+          "best": 0.11102274
+        }
+      },
+      "written25": 0.63337124
+    },
+    "lag8": {
+      "all": {
+        "n": 688,
+        "sites": 26,
+        "players": 6,
+        "takes": 30,
+        "observed": 0.34187621,
+        "cap16": 0.49980894,
+        "cap8": 0.50904572,
+        "full": {
+          "loss": 0.49980894,
+          "brier": 0.16391403,
+          "ece": 0.10025977,
+          "pred": 0.24161644
+        },
+        "no_activity": {
+          "loss": 0.48631611,
+          "brier": 0.15703208,
+          "ece": 0.06456954,
+          "pred": 0.30980654,
+          "vs_full": {
+            "gain": -0.01349283,
+            "wins": 2,
+            "ties": 0,
+            "worst": -0.06180432,
+            "best": 0.06290105
+          }
+        },
+        "older_muted": {
+          "loss": 0.48293272,
+          "brier": 0.15622485,
+          "ece": 0.06612275,
+          "pred": 0.2862609,
+          "vs_full": {
+            "gain": -0.01687622,
+            "wins": 2,
+            "ties": 0,
+            "worst": -0.06884264,
+            "best": 0.03050348
+          }
+        },
+        "prevalence": {
+          "loss": 0.73171111,
+          "brier": 0.25546183,
+          "ece": 0.17454215,
+          "pred": 0.16733406,
+          "vs_full": {
+            "gain": 0.23190217,
+            "wins": 6,
+            "ties": 0,
+            "worst": 0.00702768,
+            "best": 0.87116095
+          }
+        },
+        "recent4": {
+          "loss": 0.51973674,
+          "brier": 0.1718522,
+          "ece": 0.11826095,
+          "pred": 0.22361526,
+          "vs_full": {
+            "gain": 0.01992779,
+            "wins": 4,
+            "ties": 0,
+            "worst": -0.00366937,
+            "best": 0.0643144
+          }
+        },
+        "recent_fit": {
+          "loss": 0.58438922,
+          "brier": 0.19909991,
+          "ece": 0.15730559,
+          "pred": 0.18457062,
+          "vs_full": {
+            "gain": 0.08458028,
+            "wins": 5,
+            "ties": 0,
+            "worst": -0.00636972,
+            "best": 0.3629741
+          }
+        },
+        "reverse": {
+          "loss": 0.49953119,
+          "brier": 0.16375419,
+          "ece": 0.10037701,
+          "pred": 0.2414992,
+          "vs_full": {
+            "gain": -0.00027775,
+            "wins": 2,
+            "ties": 0,
+            "worst": -0.00150878,
+            "best": 0.00020876
+          }
+        },
+        "summary": {
+          "loss": 0.54236999,
+          "brier": 0.18295513,
+          "ece": 0.13734773,
+          "pred": 0.20452848,
+          "vs_full": {
+            "gain": 0.04256105,
+            "wins": 4,
+            "ties": 0,
+            "worst": -0.00907805,
+            "best": 0.16225825
+          }
+        },
+        "written25": 0.74676112,
+        "cue_muted": {
+          "loss": 0.49410664,
+          "brier": 0.1615621,
+          "ece": 0.09150956,
+          "pred": 0.25036665,
+          "vs_full": {
+            "gain": -0.0057023,
+            "wins": 1,
+            "ties": 0,
+            "worst": -0.01968105,
+            "best": 0.00390858
+          }
+        },
+        "cap16_muted": 0.49410664
+      },
+      "views": {
+        "supported": {
+          "n": 688,
+          "sites": 26,
+          "players": 6,
+          "takes": 30,
+          "observed": 0.34187621,
+          "full": 0.49980894,
+          "recent4": 0.51973674,
+          "older_muted": 0.48293272,
+          "no_activity": 0.48631611,
+          "cue_muted": 0.49410664
+        },
+        "manual": {
+          "n": 150,
+          "sites": 26,
+          "players": 6,
+          "takes": 6,
+          "observed": 0.41417224,
+          "full": 0.52285904,
+          "recent4": 0.56771886,
+          "older_muted": 0.52190958,
+          "no_activity": 0.52511593,
+          "cue_muted": 0.51969257
+        },
+        "bass": {
+          "n": 159,
+          "sites": 6,
+          "players": 6,
+          "takes": 30,
+          "observed": 0.31731201,
+          "full": 0.51781448,
+          "recent4": 0.54474118,
+          "older_muted": 0.50495973,
+          "no_activity": 0.50471873,
+          "cue_muted": 0.5137808
+        },
+        "metric": {
+          "n": 0
+        },
+        "near": {
+          "n": 0
+        },
+        "exact": {
+          "n": 0
+        }
+      },
+      "exchange": {
+        "all": {
+          "n": 685,
+          "sites": 26,
+          "players": 6,
+          "takes": 30,
+          "player_sites": 153,
+          "full": 0.50126034,
+          "donor": 0.50017948,
+          "vs_full": {
+            "gain": -0.00108086,
+            "wins": 3,
+            "ties": 0,
+            "worst": -0.00590672,
+            "best": 0.00091213
+          }
+        },
+        "variable": {
+          "n": 210,
+          "sites": 25,
+          "players": 6,
+          "takes": 29,
+          "player_sites": 47,
+          "full": 0.62130876,
+          "donor": 0.61661115,
+          "vs_full": {
+            "gain": -0.00469761,
+            "wins": 3,
+            "ties": 0,
+            "worst": -0.01787539,
+            "best": 0.00253368
+          }
+        }
+      }
+    },
+    "lag16": {
+      "all": {
+        "n": 0
+      },
+      "views": {
+        "supported": {
+          "n": 0
+        },
+        "manual": {
+          "n": 0
+        },
+        "bass": {
+          "n": 0
+        },
+        "metric": {
+          "n": 0
+        },
+        "near": {
+          "n": 0
+        },
+        "exact": {
+          "n": 0
+        }
+      }
+    },
+    "over16": {
+      "n": 0,
+      "sites": 0,
+      "players": 0,
+      "takes": 0
+    },
+    "shared": {
+      "n": 0
+    },
+    "r025": {
+      "matched": {
+        "n": 824,
+        "sites": 30,
+        "players": 7,
+        "takes": 35
+      },
+      "connected_lags": {},
+      "connected": {
+        "n": 0
+      }
+    }
+  }
+}

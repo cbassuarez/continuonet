@@ -1,0 +1,3173 @@
+{
+ "controls": {
+  "reference": "9df1ad0bd5eb39aa7f65e0560099f430dc180169ed0a47baf84b19981e18adaa",
+  "candidate": "ebb9ae74b46e5a7c57576c09f32ac42a4a7f203dd83837cb14680accb1a0e0a5",
+  "outcomes": {
+   "calls": 96,
+   "same": 96,
+   "cleanBefore": 76,
+   "changedClean": 0
+  },
+  "before": {
+   "listened": 48,
+   "wrong": 0,
+   "third": 48,
+   "octave": 32,
+   "step": 24,
+   "bass": 48,
+   "joint": 48
+  },
+  "after": {
+   "listened": 48,
+   "wrong": 0,
+   "third": 48,
+   "octave": 32,
+   "step": 24,
+   "bass": 48,
+   "joint": 48
+  },
+  "parts": {
+   "octave": {
+    "listened": 12,
+    "wrong": 0,
+    "third": 12,
+    "octave": 12,
+    "step": 12,
+    "bass": 12,
+    "joint": 12
+   },
+   "altered": {
+    "listened": 12,
+    "wrong": 0,
+    "third": 12,
+    "octave": 8,
+    "step": 0,
+    "bass": 12,
+    "joint": 12
+   },
+   "letter": {
+    "listened": 12,
+    "wrong": 0,
+    "third": 12,
+    "octave": 8,
+    "step": 0,
+    "bass": 12,
+    "joint": 12
+   },
+   "suspension": {
+    "listened": 12,
+    "wrong": 0,
+    "third": 12,
+    "octave": 4,
+    "step": 12,
+    "bass": 12,
+    "joint": 12
+   }
+  },
+  "reasons": {},
+  "examples": []
+ },
+ "312": {
+  "reference": "85d0482ca6ce7f8ad6efa0ef7923de8eeff9aa4ba1a900d20979638aad5201eb",
+  "candidate": "d8abe82c634ab36098dabd076e135c23edd0a28c50ca91215feb860274725075",
+  "outcomes": {
+   "calls": 10,
+   "same": 2,
+   "changed": 2,
+   "inversion": 1,
+   "earlierChanges": 1,
+   "tempoChanges": 0,
+   "leftChanges": 0,
+   "freed": 4,
+   "originalRefusals": 6,
+   "recovered": 6,
+   "unison": 1
+  },
+  "before": {
+   "listened": 16,
+   "wrong": 0,
+   "third": 15,
+   "octave": 8,
+   "step": 16,
+   "bass": 16,
+   "joint": 16
+  },
+  "after": {
+   "listened": 40,
+   "wrong": 0,
+   "third": 38,
+   "octave": 4,
+   "step": 40,
+   "bass": 40,
+   "joint": 40
+  },
+  "parts": {
+   "other": {
+    "listened": 20,
+    "wrong": 0,
+    "third": 20,
+    "octave": 4,
+    "step": 20,
+    "bass": 20,
+    "joint": 20
+   },
+   "accented": {
+    "listened": 20,
+    "wrong": 0,
+    "third": 18,
+    "octave": 0,
+    "step": 20,
+    "bass": 20,
+    "joint": 20
+   }
+  },
+  "reasons": {
+   "prefix": 3,
+   "'ValueError: no free inversion": 1
+  },
+  "examples": [
+   {
+    "seed": 808301,
+    "name": "312",
+    "degree": "written",
+    "recovered": true
+   },
+   {
+    "seed": 808303,
+    "name": "312",
+    "degree": "written",
+    "remaining": [
+     {
+      "slot": 5,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        76,
+        78
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 11,
+      "doubling": [],
+      "step": [
+       [
+        64,
+        66
+       ]
+      ],
+      "third": false
+     },
+     {
+      "slot": 18,
+      "doubling": [
+       79
+      ],
+      "step": [
+       [
+        76,
+        78
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 808304,
+    "name": "312",
+    "degree": "written",
+    "recovered": true
+   },
+   {
+    "seed": 808305,
+    "name": "312",
+    "degree": "written",
+    "recovered": true
+   },
+   {
+    "seed": 808306,
+    "name": "312",
+    "degree": "written",
+    "recovered": true
+   },
+   {
+    "seed": 808307,
+    "name": "312",
+    "degree": "written",
+    "recovered": true
+   },
+   {
+    "seed": 808308,
+    "name": "312",
+    "degree": "written",
+    "recovered": true
+   },
+   {
+    "seed": 808309,
+    "name": "312",
+    "degree": "written",
+    "remaining": [
+     {
+      "slot": 5,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        64,
+        66
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 18,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        76,
+        78
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "prefix"
+    ]
+   }
+  ]
+ },
+ "stop": {
+  "reference": "6ad30dd7c06afdd9d4ea80a41a0fdbd64115338bb812387d3fe4c82083086bb0",
+  "candidate": "7b6ad162f350fe5164a4a85a92f2325000d392884c71645fd292eef53ce17bef",
+  "outcomes": {
+   "calls": 192,
+   "same": 61,
+   "cleanBefore": 45,
+   "changedClean": 0,
+   "changed": 131,
+   "unison": 31,
+   "earlierChanges": 92,
+   "tempoChanges": 0,
+   "leftChanges": 0,
+   "freed": 131,
+   "inversion": 100
+  },
+  "before": {
+   "listened": 192,
+   "wrong": 0,
+   "third": 192,
+   "octave": 147,
+   "step": 192,
+   "bass": 192,
+   "joint": 192
+  },
+  "after": {
+   "listened": 192,
+   "wrong": 0,
+   "third": 192,
+   "octave": 16,
+   "step": 192,
+   "bass": 192,
+   "joint": 192
+  },
+  "parts": {
+   "2": {
+    "listened": 192,
+    "wrong": 0,
+    "third": 192,
+    "octave": 16,
+    "step": 192,
+    "bass": 192,
+    "joint": 192
+   }
+  },
+  "reasons": {
+   "prefix": 16,
+   "fixed fingers": 12,
+   "missing attempt": 16,
+   "'ValueError: no free inversion": 4
+  },
+  "examples": [
+   {
+    "seed": 807011,
+    "name": "stop",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       68
+      ],
+      "step": [
+       [
+        65,
+        67
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "fixed fingers",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807036,
+    "name": "stop",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       73
+      ],
+      "step": [
+       [
+        70,
+        72
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: no free inversion",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807036,
+    "name": "stop",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       61
+      ],
+      "step": [
+       [
+        70,
+        72
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: no free inversion",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807041,
+    "name": "stop",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       73
+      ],
+      "step": [
+       [
+        82,
+        84
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "fixed fingers",
+     "fixed fingers",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807041,
+    "name": "stop",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       73
+      ],
+      "step": [
+       [
+        82,
+        84
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "fixed fingers",
+     "fixed fingers",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807067,
+    "name": "stop",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       70
+      ],
+      "step": [
+       [
+        67,
+        69
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "fixed fingers",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807072,
+    "name": "stop",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       58
+      ],
+      "step": [
+       [
+        67,
+        69
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807072,
+    "name": "stop",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       58
+      ],
+      "step": [
+       [
+        67,
+        69
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807111,
+    "name": "stop",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       77
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "fixed fingers",
+     "fixed fingers",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807111,
+    "name": "stop",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       77
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "fixed fingers",
+     "fixed fingers",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807160,
+    "name": "stop",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       63
+      ],
+      "step": [
+       [
+        60,
+        62
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807160,
+    "name": "stop",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       63
+      ],
+      "step": [
+       [
+        60,
+        62
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807163,
+    "name": "stop",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       63
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "fixed fingers",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807163,
+    "name": "stop",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       63
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "fixed fingers",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807171,
+    "name": "stop",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       63,
+       75
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807171,
+    "name": "stop",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       63,
+       63,
+       63
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   }
+  ]
+ },
+ "internal": {
+  "reference": "a91cfd25e56b0fe9152f4c57fe1e63a1202e5f7983b356ce801aa9495b1c0f81",
+  "candidate": "bef8505fd11ad60036170d676906340d958f806a2ffa5ae4ac3b2e93fa29f2b3",
+  "outcomes": {
+   "calls": 96,
+   "same": 40,
+   "changed": 56,
+   "unison": 37,
+   "earlierChanges": 43,
+   "tempoChanges": 0,
+   "leftChanges": 0,
+   "freed": 56,
+   "inversion": 19,
+   "cleanBefore": 22,
+   "changedClean": 0
+  },
+  "before": {
+   "listened": 96,
+   "wrong": 0,
+   "third": 95,
+   "octave": 74,
+   "step": 96,
+   "bass": 96,
+   "joint": 96
+  },
+  "after": {
+   "listened": 96,
+   "wrong": 0,
+   "third": 95,
+   "octave": 18,
+   "step": 96,
+   "bass": 96,
+   "joint": 96
+  },
+  "parts": {
+   "2": {
+    "listened": 96,
+    "wrong": 0,
+    "third": 95,
+    "octave": 18,
+    "step": 96,
+    "bass": 96,
+    "joint": 96
+   }
+  },
+  "reasons": {
+   "bass hand": 5,
+   "'ValueError: tuple.index(x): x not in tuple": 1,
+   "missing attempt": 18,
+   "prefix": 20,
+   "'ValueError: no free inversion": 4,
+   "late third": 2,
+   "fixed fingers": 4
+  },
+  "examples": [
+   {
+    "seed": 807049,
+    "name": "internal",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       73
+      ],
+      "step": [
+       [
+        70,
+        72
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "bass hand",
+     "'ValueError: tuple.index(x): x not in tuple",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807050,
+    "name": "internal",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       73,
+       61
+      ],
+      "step": [
+       [
+        70,
+        72
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807050,
+    "name": "internal",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       73,
+       61
+      ],
+      "step": [
+       [
+        70,
+        72
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807052,
+    "name": "internal",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       73
+      ],
+      "step": [
+       [
+        82,
+        84
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807054,
+    "name": "internal",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       73,
+       73,
+       73
+      ],
+      "step": [
+       [
+        82,
+        84
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807054,
+    "name": "internal",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       73,
+       73,
+       73
+      ],
+      "step": [
+       [
+        82,
+        84
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807055,
+    "name": "internal",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       73,
+       61
+      ],
+      "step": [
+       [
+        70,
+        72
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807055,
+    "name": "internal",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       73,
+       61
+      ],
+      "step": [
+       [
+        70,
+        72
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807080,
+    "name": "internal",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       70
+      ],
+      "step": [
+       [
+        79,
+        81
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807113,
+    "name": "internal",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       65
+      ],
+      "step": [
+       [
+        62,
+        64
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: no free inversion",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807113,
+    "name": "internal",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       65
+      ],
+      "step": [
+       [
+        62,
+        64
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: no free inversion",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807117,
+    "name": "internal",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       77,
+       65
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "late third",
+     "late third",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807144,
+    "name": "internal",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        64,
+        66
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "fixed fingers",
+     "fixed fingers",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807144,
+    "name": "internal",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        64,
+        66
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "bass hand",
+     "fixed fingers",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807146,
+    "name": "internal",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        64,
+        66
+       ]
+      ],
+      "third": false
+     }
+    ],
+    "declines": [
+     "prefix",
+     "bass hand",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807177,
+    "name": "internal",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       75
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "fixed fingers",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807177,
+    "name": "internal",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       75
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807179,
+    "name": "internal",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       75
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "bass hand",
+     "bass hand",
+     "missing attempt"
+    ]
+   }
+  ]
+ },
+ "repeat": {
+  "reference": "0c9dbb07ea12aa65a6f5fe0a71048c12732ce5a6907ffd9df919b666dd59ba3d",
+  "candidate": "e5769e695ea9cc3a4c0719ee653a15ce28cff7fd4ceb6579db4792942040fb75",
+  "outcomes": {
+   "calls": 96,
+   "same": 53,
+   "changed": 43,
+   "inversion": 19,
+   "earlierChanges": 26,
+   "tempoChanges": 0,
+   "leftChanges": 0,
+   "freed": 70,
+   "unison": 24
+  },
+  "before": {
+   "listened": 192,
+   "wrong": 0,
+   "third": 187,
+   "octave": 167,
+   "step": 176,
+   "bass": 192,
+   "joint": 188
+  },
+  "after": {
+   "listened": 192,
+   "wrong": 0,
+   "third": 187,
+   "octave": 97,
+   "step": 180,
+   "bass": 192,
+   "joint": 189
+  },
+  "parts": {
+   "2": {
+    "listened": 96,
+    "wrong": 0,
+    "third": 95,
+    "octave": 49,
+    "step": 91,
+    "bass": 96,
+    "joint": 93
+   },
+   "6": {
+    "listened": 96,
+    "wrong": 0,
+    "third": 92,
+    "octave": 48,
+    "step": 89,
+    "bass": 96,
+    "joint": 96
+   }
+  },
+  "reasons": {
+   "prefix": 53,
+   "missing attempt": 9,
+   "bass hand": 15,
+   "'ValueError: no free inversion": 26,
+   "departing pitch": 2,
+   "fixed fingers": 5,
+   "'ValueError: tuple.index(x): x not in tuple": 5,
+   "other grip": 2
+  },
+  "examples": [
+   {
+    "seed": 807025,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       80
+      ],
+      "step": [
+       [
+        77,
+        79
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807025,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       80
+      ],
+      "step": [
+       [
+        77,
+        79
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807026,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       56,
+       68,
+       68
+      ],
+      "step": [
+       [
+        65,
+        67
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       68,
+       68
+      ],
+      "step": [
+       [
+        65,
+        67
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "bass hand",
+     "bass hand"
+    ]
+   },
+   {
+    "seed": 807026,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       56,
+       68,
+       68
+      ],
+      "step": [
+       [
+        65,
+        67
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       68
+      ],
+      "step": [
+       [
+        65,
+        67
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807027,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       56
+      ],
+      "step": [
+       [
+        65,
+        67
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       68,
+       56
+      ],
+      "step": [
+       [
+        65,
+        67
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: no free inversion"
+    ]
+   },
+   {
+    "seed": 807027,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       56
+      ],
+      "step": [
+       [
+        65,
+        67
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       68
+      ],
+      "step": [
+       [
+        65,
+        67
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: no free inversion"
+    ]
+   },
+   {
+    "seed": 807028,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       56
+      ],
+      "step": [
+       [
+        65,
+        67
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "departing pitch",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807029,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       80
+      ],
+      "step": [
+       [
+        77,
+        79
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       80,
+       80
+      ],
+      "step": [
+       [
+        77,
+        79
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807030,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       56
+      ],
+      "step": [
+       [
+        65,
+        67
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       68,
+       56
+      ],
+      "step": [
+       [
+        65,
+        67
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "bass hand"
+    ]
+   },
+   {
+    "seed": 807030,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 6,
+      "doubling": [
+       68,
+       56
+      ],
+      "step": [
+       [
+        65,
+        67
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807031,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       68
+      ],
+      "step": [
+       [
+        77,
+        79
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       80
+      ],
+      "step": [
+       [
+        77,
+        79
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807057,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       73
+      ],
+      "step": [
+       [
+        82,
+        84
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       73
+      ],
+      "step": [
+       [
+        82,
+        84
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: no free inversion"
+    ]
+   },
+   {
+    "seed": 807057,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       73
+      ],
+      "step": [
+       [
+        82,
+        84
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       73
+      ],
+      "step": [
+       [
+        82,
+        84
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "fixed fingers",
+     "'ValueError: no free inversion"
+    ]
+   },
+   {
+    "seed": 807058,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       61
+      ],
+      "step": [],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       73
+      ],
+      "step": [
+       [
+        70,
+        72
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "bass hand",
+     "bass hand"
+    ]
+   },
+   {
+    "seed": 807059,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       61,
+       61
+      ],
+      "step": [
+       [
+        70,
+        72
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       73
+      ],
+      "step": [
+       [
+        70,
+        72
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "bass hand"
+    ]
+   },
+   {
+    "seed": 807060,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       61,
+       61
+      ],
+      "step": [
+       [
+        70,
+        72
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       73
+      ],
+      "step": [
+       [
+        70,
+        72
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807060,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       73,
+       61
+      ],
+      "step": [
+       [
+        70,
+        72
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       73
+      ],
+      "step": [
+       [
+        70,
+        72
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807062,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       61,
+       61
+      ],
+      "step": [
+       [
+        70,
+        72
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       73
+      ],
+      "step": [
+       [
+        70,
+        72
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807089,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 6,
+      "doubling": [],
+      "step": [
+       [
+        67,
+        69
+       ]
+      ],
+      "third": false
+     }
+    ],
+    "declines": [
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807090,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       58,
+       70,
+       70
+      ],
+      "step": [
+       [
+        67,
+        69
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       70
+      ],
+      "step": [
+       [
+        67,
+        69
+       ]
+      ],
+      "third": false
+     }
+    ],
+    "declines": [
+     "prefix",
+     "'ValueError: tuple.index(x): x not in tuple"
+    ]
+   },
+   {
+    "seed": 807090,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       58,
+       70,
+       70
+      ],
+      "step": [
+       [
+        67,
+        69
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       70
+      ],
+      "step": [
+       [
+        67,
+        69
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807091,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       58
+      ],
+      "step": [],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       70
+      ],
+      "step": [
+       [
+        67,
+        69
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "'ValueError: tuple.index(x): x not in tuple"
+    ]
+   },
+   {
+    "seed": 807091,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       58
+      ],
+      "step": [],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       58
+      ],
+      "step": [
+       [
+        67,
+        69
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "bass hand"
+    ]
+   },
+   {
+    "seed": 807093,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       58,
+       58,
+       58
+      ],
+      "step": [
+       [
+        67,
+        69
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       70,
+       70
+      ],
+      "step": [
+       [
+        67,
+        69
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "fixed fingers",
+     "fixed fingers"
+    ]
+   },
+   {
+    "seed": 807094,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       58
+      ],
+      "step": [
+       [
+        67,
+        69
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       70,
+       58
+      ],
+      "step": [
+       [
+        67,
+        69
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "bass hand",
+     "bass hand"
+    ]
+   },
+   {
+    "seed": 807094,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       58
+      ],
+      "step": [
+       [
+        67,
+        69
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       70,
+       58
+      ],
+      "step": [
+       [
+        67,
+        69
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807095,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 6,
+      "doubling": [
+       70,
+       70
+      ],
+      "step": [
+       [
+        79,
+        81
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807122,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       65
+      ],
+      "step": [],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       77
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807122,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       65
+      ],
+      "step": [],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       77
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807123,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       65
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       77
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "fixed fingers"
+    ]
+   },
+   {
+    "seed": 807123,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       65
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       77
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807124,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       65
+      ],
+      "step": [
+       [
+        62,
+        64
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       65
+      ],
+      "step": [],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: tuple.index(x): x not in tuple"
+    ]
+   },
+   {
+    "seed": 807125,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       77,
+       65
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       77
+      ],
+      "step": [],
+      "third": true
+     }
+    ],
+    "declines": [
+     "bass hand",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807125,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       77,
+       65
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       77
+      ],
+      "step": [],
+      "third": true
+     }
+    ],
+    "declines": [
+     "fixed fingers",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807126,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       65
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       77,
+       65
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: no free inversion"
+    ]
+   },
+   {
+    "seed": 807126,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       65
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       77
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: no free inversion"
+    ]
+   },
+   {
+    "seed": 807127,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       65,
+       77,
+       65
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       77
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807127,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       65,
+       77
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       77
+      ],
+      "step": [
+       [
+        74,
+        76
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807154,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        76,
+        78
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       79
+      ],
+      "step": [
+       [
+        76,
+        78
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: no free inversion"
+    ]
+   },
+   {
+    "seed": 807154,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        76,
+        78
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: no free inversion",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807155,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        64,
+        66
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       67
+      ],
+      "step": [],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: tuple.index(x): x not in tuple"
+    ]
+   },
+   {
+    "seed": 807155,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        64,
+        66
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        64,
+        66
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "bass hand",
+     "bass hand"
+    ]
+   },
+   {
+    "seed": 807157,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        76,
+        78
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       79
+      ],
+      "step": [
+       [
+        76,
+        78
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "'ValueError: tuple.index(x): x not in tuple"
+    ]
+   },
+   {
+    "seed": 807157,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 6,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        64,
+        66
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807159,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        64,
+        66
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        64,
+        66
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: no free inversion"
+    ]
+   },
+   {
+    "seed": 807159,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        64,
+        66
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       67
+      ],
+      "step": [
+       [
+        64,
+        66
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: no free inversion"
+    ]
+   },
+   {
+    "seed": 807184,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       63,
+       75
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "departing pitch",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807185,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       75
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       75
+      ],
+      "step": [],
+      "third": true
+     }
+    ],
+    "declines": [
+     "bass hand",
+     "bass hand"
+    ]
+   },
+   {
+    "seed": 807186,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       63,
+       63,
+       63
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       75,
+       75
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "bass hand"
+    ]
+   },
+   {
+    "seed": 807186,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       63,
+       63,
+       63
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       75,
+       75
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "prefix",
+     "prefix"
+    ]
+   },
+   {
+    "seed": 807187,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       75
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       75,
+       63
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: no free inversion"
+    ]
+   },
+   {
+    "seed": 807187,
+    "name": "repeat",
+    "degree": "v",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       75
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       75
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "'ValueError: no free inversion"
+    ]
+   },
+   {
+    "seed": 807188,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 6,
+      "doubling": [
+       63
+      ],
+      "step": [],
+      "third": true
+     }
+    ],
+    "declines": [
+     "'ValueError: no free inversion",
+     "prefix",
+     "missing attempt"
+    ]
+   },
+   {
+    "seed": 807189,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [
+       75
+      ],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": true
+     },
+     {
+      "slot": 6,
+      "doubling": [
+       75
+      ],
+      "step": [],
+      "third": false
+     }
+    ],
+    "declines": [
+     "other grip",
+     "other grip"
+    ]
+   },
+   {
+    "seed": 807191,
+    "name": "repeat",
+    "degree": "V",
+    "remaining": [
+     {
+      "slot": 2,
+      "doubling": [],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": false
+     },
+     {
+      "slot": 6,
+      "doubling": [],
+      "step": [
+       [
+        72,
+        74
+       ]
+      ],
+      "third": false
+     }
+    ],
+    "declines": [
+     "prefix"
+    ]
+   }
+  ]
+ }
+}

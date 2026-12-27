@@ -1,0 +1,287 @@
+{
+ "archive": "03d361d45d47daa63d533d953294c09a55bb45fe5ce20baef46850a7a48433eb",
+ "parent": "294b18a1a646025fd7e073ade3a3d4b6ec7d93b9ab074e089fef8684b23c5077",
+ "ordinary": 54,
+ "rejected": [
+  "r024-quick-organ/return",
+  "bass813/return"
+ ],
+ "errors": [],
+ "total": 56,
+ "all": {
+  "alt": {
+   "declined": 52,
+   "explicit": 2,
+   "unavailable": 2
+  },
+  "crush": {
+   "declined": 1,
+   "explicit": 3
+  },
+  "held_up": {
+   "declined": 3,
+   "explicit": 4,
+   "unavailable": 1
+  },
+  "off": {
+   "off": 54,
+   "unavailable": 2
+  },
+  "pince": {
+   "declined": 48,
+   "explicit": 6,
+   "unavailable": 2
+  }
+ },
+ "fresh": {
+  "alt": {
+   "declined": 24
+  },
+  "off": {
+   "off": 24
+  },
+  "pince": {
+   "declined": 21,
+   "explicit": 3
+  }
+ },
+ "cut": {
+  "alt": {
+   "declined": 10
+  },
+  "crush": {
+   "declined": 1
+  },
+  "held_up": {
+   "declined": 2
+  },
+  "off": {
+   "off": 10
+  },
+  "pince": {
+   "declined": 10
+  }
+ },
+ "after": {
+  "alt": {
+   "declined": 4
+  },
+  "crush": {
+   "explicit": 1
+  },
+  "held_up": {
+   "declined": 1,
+   "explicit": 1
+  },
+  "off": {
+   "off": 4
+  },
+  "pince": {
+   "declined": 3,
+   "explicit": 1
+  }
+ },
+ "return": {
+  "alt": {
+   "declined": 8,
+   "unavailable": 2
+  },
+  "crush": {
+   "explicit": 1
+  },
+  "held_up": {
+   "explicit": 1,
+   "unavailable": 1
+  },
+  "off": {
+   "off": 8,
+   "unavailable": 2
+  },
+  "pince": {
+   "declined": 7,
+   "explicit": 1,
+   "unavailable": 2
+  }
+ },
+ "explicit": [
+  {
+   "job": "r030-2-arc/empty",
+   "mode": "crush",
+   "event": 1,
+   "history": [
+    1
+   ],
+   "posture": false
+  },
+  {
+   "job": "r030-2-arc/after",
+   "mode": "crush",
+   "event": 1,
+   "history": [
+    1
+   ],
+   "posture": true
+  },
+  {
+   "job": "r030-2-arc/return",
+   "mode": "crush",
+   "event": 1,
+   "history": [
+    2
+   ],
+   "posture": false
+  },
+  {
+   "job": "r030-67-rise/empty",
+   "mode": "held_up",
+   "event": 1,
+   "history": [
+    1
+   ],
+   "posture": false
+  },
+  {
+   "job": "r030-67-rise/return",
+   "mode": "held_up",
+   "event": 1,
+   "history": [
+    2
+   ],
+   "posture": false
+  },
+  {
+   "job": "r024-quick-organ/empty",
+   "mode": "held_up",
+   "event": 3,
+   "history": [
+    3
+   ],
+   "posture": false
+  },
+  {
+   "job": "r024-quick-organ/after",
+   "mode": "held_up",
+   "event": 3,
+   "history": [
+    3
+   ],
+   "posture": true
+  },
+  {
+   "job": "bass813/empty",
+   "mode": "pince",
+   "event": 2,
+   "history": [],
+   "posture": false
+  },
+  {
+   "job": "bass813/after",
+   "mode": "pince",
+   "event": 2,
+   "history": [],
+   "posture": false
+  },
+  {
+   "job": "roll8/empty",
+   "mode": "alt",
+   "event": 5,
+   "history": [
+    5
+   ],
+   "posture": false
+  },
+  {
+   "job": "roll22/empty",
+   "mode": "alt",
+   "event": 3,
+   "history": [
+    3
+   ],
+   "posture": false
+  },
+  {
+   "job": "fresh0/empty",
+   "mode": "pince",
+   "event": 11,
+   "history": [],
+   "posture": false
+  },
+  {
+   "job": "fresh0/return",
+   "mode": "pince",
+   "event": 5,
+   "history": [],
+   "posture": false
+  },
+  {
+   "job": "fresh20/empty",
+   "mode": "pince",
+   "event": 4,
+   "history": [],
+   "posture": false
+  },
+  {
+   "job": "fresh22/empty",
+   "mode": "pince",
+   "event": 4,
+   "history": [],
+   "posture": false
+  }
+ ],
+ "automatic": {
+  "bass813/empty": {
+   "ending": "spread"
+  },
+  "roll8/empty": {
+   "roll": "circle",
+   "ending": "spread"
+  },
+  "roll22/empty": {
+   "roll": "wave",
+   "ending": "flourish"
+  },
+  "rise46/empty": {
+   "rise": true,
+   "ending": "spread"
+  },
+  "rise66/empty": {
+   "rise": true
+  },
+  "fresh0/empty": {
+   "ending": "spread"
+  },
+  "fresh0/return": {
+   "ending": "spread"
+  },
+  "fresh2/empty": {
+   "ending": "spread"
+  },
+  "fresh4/empty": {
+   "ending": "spread"
+  },
+  "fresh6/empty": {
+   "ending": "spread"
+  },
+  "fresh8/empty": {
+   "ending": "spread"
+  },
+  "fresh10/empty": {
+   "ending": "spread"
+  }
+ },
+ "follow": {
+  "r030-2-arc/after": [
+   "a57eb37f4eb3c1812ea9aefce85da8320f487e0219ffbd85c3f5cf3db6f96e91",
+   "a57eb37f4eb3c1812ea9aefce85da8320f487e0219ffbd85c3f5cf3db6f96e91"
+  ],
+  "r024-quick-organ/after": [
+   "220f21e167d2482386e4f67cb30d19302602b31c9befabcbb4a4dbd0154825ae",
+   "220f21e167d2482386e4f67cb30d19302602b31c9befabcbb4a4dbd0154825ae"
+  ],
+  "bass813/after": [
+   "40a7351f99ef48d297e28315481e313e6e292eff36d904fe018800b8e4f539b7",
+   "40a7351f99ef48d297e28315481e313e6e292eff36d904fe018800b8e4f539b7"
+  ]
+ },
+ "detail_sha256": "aead1122aba4e6f3dbbf8ce8f20ef63cf764813feb8313506a827fce20e6d984"
+}

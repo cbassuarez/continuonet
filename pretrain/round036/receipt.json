@@ -1,0 +1,251 @@
+{
+ "checkpoint": {
+  "site": "53e7827f480f9160ea9df88c0819a414d0725220",
+  "ui": "fb01970f71ff323a0fa2a21dc4e5e79996bdd954f2e4d039e15263d7abc03d8e",
+  "bridge": "28be51686cae6023cebb21f7822f6516610686de816a8305076689cc49c74b25",
+  "release": "1db03ce80c5d94d5602e846010b8ab3be66b2eb5ebf87982d95d3fef430c4db1",
+  "source": "player-cda27cae649a",
+  "checkout": "b91624af0f989cd78ee338aed4b63bd7dbe67fb5",
+  "entry": "reader.chains",
+  "engine": "Pyodide v314.0.8",
+  "members": 326,
+  "model": "1381c4849d4257bfe8f5f8aafb67e65f43bcc8429a8dae0976a691e6e0ebc8c6",
+  "checkpoint": "cda27cae649ac189f9c8e60b292e66689ec0b6e799395072eee7c58099a21157",
+  "wholeScoreLimit": 32,
+  "transportBridge": "ec75a9ad81cfc508ba8f3feaacbdc5714da73fd0973fe0a7115cf9f584a80611",
+  "session": "13436d5d55c79f5dacef9c735ecc79b4254f78fcba8f195e56d020fbac05f7e6"
+ },
+ "bytes": 2832986,
+ "controls": {
+  "Descending tetrachord": {
+   "sections": 3,
+   "bass": 13,
+   "notes": 63,
+   "peak_rms": 0.11559958622176822
+  },
+  "Chromatic lament": {
+   "sections": 1,
+   "bass": 6,
+   "notes": 54,
+   "peak_rms": 0.10593392592740208
+  },
+  "custom": {
+   "sections": 1,
+   "bass": 4,
+   "notes": 12,
+   "peak_rms": 0.1157189685325297
+  }
+ },
+ "probes": {
+  "major": {
+   "midi": "44b0a187365ee84b3ed9a8840728e6eff0932f067cd0ab6bcdce2591371408bd",
+   "events": 25,
+   "drawn": 21,
+   "B": -48,
+   "Bb": -75,
+   "lagMs": [
+    53,
+    46,
+    59,
+    90
+   ]
+  },
+  "minor": {
+   "midi": "8b47516a684ff6aaa891e1942ce4c1d609928f17e4bfc7c5a180b3f4ee8b9fdf",
+   "events": 25,
+   "drawn": 21,
+   "B": -54,
+   "Bb": -41,
+   "lagMs": [
+    59,
+    52,
+    68,
+    64
+   ]
+  },
+  "organ": {
+   "midi": "c2ff331ba2aaf9e2e33f7cbf01468c11dc2e1a5519544a62e0dbb103647468d1",
+   "events": 26,
+   "drawn": 22,
+   "B": -39,
+   "Bb": -79,
+   "lagMs": [
+    65,
+    58,
+    71,
+    89
+   ]
+  }
+ },
+ "figures": {
+  "held": 12,
+  "signed": 12,
+  "moving": 12
+ },
+ "worker": 67,
+ "arrivals": {
+  "new": {
+   "played": 96,
+   "flight25": 2,
+   "fixed26": 9,
+   "assignments": 261,
+   "delays": 2
+  },
+  "controls": {
+   "played": 13,
+   "flight25": 4
+  },
+  "stress": {
+   "played": 192,
+   "flight25": 22,
+   "fixed26": 8,
+   "assignments": 236,
+   "delays": 2
+  },
+  "short": {
+   "played": 96,
+   "flight25": 7
+  }
+ },
+ "returns": {
+  "unchanged": 2,
+  "tamper": 14,
+  "changed": 8,
+  "withheld": 4,
+  "invalid": 8
+ },
+ "saved": 151,
+ "contacts": 10722,
+ "rounding_ms": 2.5,
+ "contrasts": 62,
+ "accepted_seeds": {
+  "direct": {
+   "all_distinct_ledgers": 172,
+   "all_distinct_midi": 161,
+   "repertoire": 10,
+   "repertoire_contacts": 561,
+   "repertoire_ledgers": 10,
+   "repertoire_midi": 10,
+   "requests": 175,
+   "requests_contacts": 13811,
+   "requests_distinct_ledgers": 164,
+   "requests_distinct_midi": 153,
+   "requests_ledgers": 175,
+   "requests_midi": 175
+  },
+  "bridge": {
+   "held": 12,
+   "instructions": 9,
+   "moving": 12,
+   "requests": 175,
+   "signed": 12
+  }
+ },
+ "retry": {
+  "difference": "7/Descending tetrachord/later",
+  "identical_to_parent": true
+ },
+ "panels": {
+  "exposed": {
+   "requests": 96,
+   "joins": 240,
+   "default": 179,
+   "correct": 219,
+   "complete": 82,
+   "unchanged": 79,
+   "new": 17
+  },
+  "fresh": {
+   "requests": 96,
+   "joins": 240,
+   "default": 202,
+   "correct": 238,
+   "complete": 94,
+   "unchanged": 68,
+   "new": 28
+  }
+ },
+ "preparations": [
+  {
+   "example": "prepare-harpsichord-major-earlier",
+   "pre": 1.1920928955078125e-07,
+   "peak": 0.4897267371416092
+  },
+  {
+   "example": "prepare-harpsichord-minor-earlier",
+   "pre": 1.1920928955078125e-07,
+   "peak": 0.5462058782577515
+  },
+  {
+   "example": "prepare-organ-major-earlier",
+   "pre": 8.940696716308594e-08,
+   "peak": 0.29644786566495895
+  },
+  {
+   "example": "prepare-organ-minor-earlier",
+   "pre": 1.1920928955078125e-07,
+   "peak": 0.29644786566495895
+  }
+ ],
+ "controls288": {
+  "accepted": 288,
+  "signs": 28,
+  "extensions": 5,
+  "supports": 1,
+  "cadences": 720,
+  "contacts": 21776,
+  "sevenths": 96,
+  "previous_holds": 86,
+  "holds": 94,
+  "identical": 284,
+  "ranked_complete": 94,
+  "changed": 4,
+  "verified_new_joins": 8
+ },
+ "stream": {
+  "accepted": 8,
+  "contacts": 375,
+  "declined": 1
+ },
+ "ordinary": {
+  "attempts": 208,
+  "stock_metadata": 196,
+  "pairs": 208,
+  "notes": 24017,
+  "mr09_signs": 130,
+  "mr09_joins": 61,
+  "earlier": 0,
+  "recovered_metadata": 12
+ },
+ "dance": {
+  "rows": 672,
+  "fixed": 360,
+  "checks": 40,
+  "repeats": 8,
+  "groups": 192,
+  "ordinary": 360
+ },
+ "hashes": {
+  "PLAN.md": "704faaa88f1f227daa4056fb63a7fb1ea9a0d14acceeeaf1338f8f32d4f61086",
+  "prepare36.py": "285de80a5df512b900333cb93c2ad9815a201965020eccc11af338b55d2da65e",
+  "build.py": "2105b7321173b3e2f7a97ef2aafb9255780aaf29ac5d30f7519ba45a9caf7eaf",
+  "replay.py": "9af1dbe084540ecfee10ca2cda2666d279c4d949143262a9f9be300fec2f81f7",
+  "boundaries.py": "ef1f295dfc3db4e65fe4450f81b3bbaf7fd746a3b96153f8e4feae8170e9c19f",
+  "auditions.py": "e3c9f46f960dc731e7db8468db2accef04d027230b7428bad88f12f0ce38d129",
+  "receipt.py": "8ded6ad3803cfba136bd5dddd6103d765eaf0fecdb5f30d5f29991c89dd29c93",
+  "routes.mjs": "757fa1c3eaae03563faf062b20ea7b4c7925a86234d49bb2e11551a0557984e4",
+  "controls/results.json": "e0a4458180e98a21e2faf21d4c5e1f846f7acf3b1e116a48b19d75f474d1ca26",
+  "continuity/results.json": "8a849e5aee3da8159e66fd91e356d0ca8ebee218722bed1393c321523b5b76af",
+  "ordinary/ordinary.json": "c8c69b1faf3b8f342783b009c50c8cc51b45bc7b7fd94a20c0600bccb52701b5",
+  "ordinary/dance.json": "4548a94e818960770e56101334e7431c7e8525b1b0b1db0de739c5ef496a1c59",
+  "activity/results.json": "c8b1559cf517ab2a488a4ebbf245bdeb1a66aa2ee3deb0c6b1e622e5143bd4e1",
+  "../round035/transfer/summary.json": "f0b518d46e50b458d3fb48f69becc00204edefb79ce820f883da5efc571a8a6d",
+  "replay.json": "2b0cbd3ef6642461ac25b923842250d3bcd819e9244e392c695fa9f5d8083ce8",
+  "boundaries.json": "f7f17d0cdd0670d34eef37481cf646894d181522aacaea408ac78946778fed10",
+  "takes.json": "0d6c08cd60abad857fe05fd15a8d6a274907e522dc9e8f2b6ce36b27baeb7160",
+  "sound.json": "af470670e17f79064ede9b1f31638eed4f3997125413d6460cda992523a8e48a",
+  "routes.json": "ad024391875f801930c2558872c4b114b2945b5f4ea1e5fa1706baaefb534d80",
+  "worker.json": "91273397d934815525701efd8b2a8677547ab46dd7b922c372ff92bb20db2acc",
+  "accepted.json": "f997367f8abc7dec54ce3cfe77787312ca77dbe6e53aa142288955fa6e49ed07"
+ }
+}

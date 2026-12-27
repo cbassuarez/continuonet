@@ -1,0 +1,155 @@
+{
+  "attempts": 96,
+  "checkpoint": "b8c1c3252a6f9bdb358cc9d0fa7d71028164336faf63970d33d15c05bb41d885",
+  "comparisons": {
+    "harpsichord-beat1": {
+      "bass_changed": 0,
+      "clock_changed": 0,
+      "group_changed": 0,
+      "group_lost_carry": 0,
+      "group_new_carry": 0,
+      "group_paired_sites": 38,
+      "hash_changed": 0,
+      "literal_changed": 0,
+      "literal_lost_carry": 0,
+      "literal_new_carry": 0,
+      "literal_paired_sites": 14,
+      "minuet_vs_unspecified_changed": 0,
+      "pairs": 8
+    },
+    "harpsichord-beat2": {
+      "bass_changed": 0,
+      "clock_changed": 0,
+      "group_changed": 0,
+      "group_lost_carry": 0,
+      "group_new_carry": 0,
+      "group_paired_sites": 31,
+      "hash_changed": 0,
+      "literal_changed": 0,
+      "literal_lost_carry": 0,
+      "literal_new_carry": 0,
+      "literal_paired_sites": 16,
+      "minuet_vs_unspecified_changed": 0,
+      "pairs": 8
+    },
+    "organ-beat1": {
+      "bass_changed": 0,
+      "clock_changed": 0,
+      "group_changed": 0,
+      "group_lost_carry": 0,
+      "group_new_carry": 0,
+      "group_paired_sites": 36,
+      "hash_changed": 0,
+      "literal_changed": 0,
+      "literal_lost_carry": 0,
+      "literal_new_carry": 0,
+      "literal_paired_sites": 17,
+      "minuet_vs_unspecified_changed": 0,
+      "pairs": 8
+    },
+    "organ-beat2": {
+      "bass_changed": 0,
+      "clock_changed": 0,
+      "group_changed": 0,
+      "group_lost_carry": 0,
+      "group_new_carry": 0,
+      "group_paired_sites": 28,
+      "hash_changed": 0,
+      "literal_changed": 0,
+      "literal_lost_carry": 0,
+      "literal_new_carry": 0,
+      "literal_paired_sites": 14,
+      "minuet_vs_unspecified_changed": 0,
+      "pairs": 8
+    }
+  },
+  "decisions": {
+    "harpsichord-beat1": {
+      "minuet": {
+        "group_carry": 7,
+        "group_eligible": 38,
+        "literal_carry": 1,
+        "literal_eligible": 14
+      },
+      "sarabande": {
+        "group_carry": 7,
+        "group_eligible": 38,
+        "literal_carry": 1,
+        "literal_eligible": 14
+      },
+      "unspecified": {
+        "group_carry": 7,
+        "group_eligible": 38,
+        "literal_carry": 1,
+        "literal_eligible": 14
+      }
+    },
+    "harpsichord-beat2": {
+      "minuet": {
+        "group_carry": 11,
+        "group_eligible": 31,
+        "literal_carry": 0,
+        "literal_eligible": 16
+      },
+      "sarabande": {
+        "group_carry": 11,
+        "group_eligible": 31,
+        "literal_carry": 0,
+        "literal_eligible": 16
+      },
+      "unspecified": {
+        "group_carry": 11,
+        "group_eligible": 31,
+        "literal_carry": 0,
+        "literal_eligible": 16
+      }
+    },
+    "organ-beat1": {
+      "minuet": {
+        "group_carry": 10,
+        "group_eligible": 36,
+        "literal_carry": 4,
+        "literal_eligible": 17
+      },
+      "sarabande": {
+        "group_carry": 10,
+        "group_eligible": 36,
+        "literal_carry": 4,
+        "literal_eligible": 17
+      },
+      "unspecified": {
+        "group_carry": 10,
+        "group_eligible": 36,
+        "literal_carry": 4,
+        "literal_eligible": 17
+      }
+    },
+    "organ-beat2": {
+      "minuet": {
+        "group_carry": 15,
+        "group_eligible": 28,
+        "literal_carry": 1,
+        "literal_eligible": 14
+      },
+      "sarabande": {
+        "group_carry": 15,
+        "group_eligible": 28,
+        "literal_carry": 1,
+        "literal_eligible": 14
+      },
+      "unspecified": {
+        "group_carry": 15,
+        "group_eligible": 28,
+        "literal_carry": 1,
+        "literal_eligible": 14
+      }
+    }
+  },
+  "failures": [],
+  "normalization": {
+    "minuet": "unspecified",
+    "sarabande": "sarabande",
+    "unspecified": "unspecified"
+  },
+  "ordered": "7beae93de09119dec41104c75b82d678a6009fbd31cd451baacf8d2c25be1d01"
+}

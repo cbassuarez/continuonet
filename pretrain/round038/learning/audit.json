@@ -1,0 +1,105 @@
+{
+ "comparisons": {
+  "calibration": {
+   "down": 9,
+   "fifth": 40,
+   "free_changed": 9,
+   "free_voice_change": 9,
+   "natural_candidates": 3,
+   "natural_success": 3,
+   "original_changed": 9,
+   "original_voice_change": 9,
+   "reachable_requests": 46,
+   "requests": 47,
+   "runtime_checks": 227,
+   "selected": 62,
+   "sites": 65,
+   "third": 22,
+   "up": 53
+  },
+  "test": {
+   "down": 39,
+   "fifth": 77,
+   "free_changed": 29,
+   "free_voice_change": 29,
+   "natural_candidates": 16,
+   "natural_success": 7,
+   "original_changed": 29,
+   "original_voice_change": 29,
+   "reachable_requests": 86,
+   "requests": 103,
+   "runtime_checks": 499,
+   "selected": 132,
+   "sites": 175,
+   "third": 55,
+   "up": 93
+  },
+  "train": {
+   "down": 47,
+   "fifth": 88,
+   "float_changed": 1,
+   "float_voice_change": 1,
+   "free_changed": 21,
+   "free_voice_change": 21,
+   "natural_candidates": 24,
+   "natural_success": 23,
+   "original_changed": 21,
+   "original_voice_change": 21,
+   "reachable_requests": 114,
+   "requests": 125,
+   "runtime_checks": 571,
+   "selected": 154,
+   "sites": 178,
+   "third": 66,
+   "up": 107
+  }
+ },
+ "held_differences": [
+  {
+   "cfg": {
+    "bpm": 99,
+    "finish": "B2*2",
+    "instrument": "harpsichord",
+    "key": "Bm",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 28004,
+    "text": "B2 A2 | E3:6*2 | G2:763*2 | F#2:85#3*2",
+    "timing": "micro"
+   },
+   "routes": [
+    {
+     "available": 0,
+     "label": 0,
+     "prediction": 0.0007392919731617133,
+     "route": [
+      5,
+      -1
+     ]
+    },
+    {
+     "available": 1,
+     "label": 0,
+     "prediction": 0.9528339985746664,
+     "route": [
+      5,
+      1
+     ]
+    },
+    {
+     "available": 1,
+     "label": 1,
+     "prediction": 0.9970843962379643,
+     "route": [
+      3,
+      1
+     ]
+    }
+   ],
+   "slot": 9
+  }
+ ],
+ "script": "29ec75fa114039b6574ecbbf5b71fae9fa0e09ca352794a8aebae861a17e87e5",
+ "source": "f4bdbdf7912e128f4b10adaa5a1d908c418ab43d541d402fd9c99bbceb57f389"
+}

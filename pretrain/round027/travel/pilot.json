@@ -1,0 +1,192 @@
+{
+ "counts": {
+  "changed": 2,
+  "eligible": 4,
+  "errors": 0,
+  "new_declines": 0,
+  "played": 4,
+  "reasons": {
+   "Other attacks or releases changed": 1,
+   "Try a different finger first": 1
+  },
+  "requests": 4
+ },
+ "lock": "94a2e3ad18ded85a105070b68b08bcf5bf8d72118cdc155aa4f8ec098067e1aa",
+ "rows": [
+  {
+   "changed": true,
+   "contacts": 42,
+   "forecast": 0.03242419754764199,
+   "instrument": "organ",
+   "left": 15,
+   "meter": "2/4",
+   "name": "arc",
+   "original": "d09636d1bcba06c4be9ec779013bf5d8ed8861459e891493a25beb034729f0bf",
+   "report": [
+    {
+     "cut": 5760,
+     "event": 6,
+     "keys": [
+      64,
+      67,
+      72
+     ],
+     "margin_ms": [
+      5.958890625,
+      21.233513541666667
+     ],
+     "rival": {
+      "best": [
+       5.958890625,
+       [
+        5,
+        2,
+        3
+       ]
+      ],
+      "prior": [
+       5,
+       1,
+       2
+      ],
+      "sufficient": false,
+      "trials": 60,
+      "valid": 4
+     },
+     "selected": true,
+     "shift_ticks": 22,
+     "silence_ms": [
+      39.958890625,
+      55.23351354166667
+     ],
+     "slot": 6,
+     "source": "d09636d1bcba06c4be9ec779013bf5d8ed8861459e891493a25beb034729f0bf"
+    }
+   ],
+   "result": "4ef344d23ba4356b032793b82c68ebdbe1c0d76db737465312e40b9aed71a3e2",
+   "seed": 27101,
+   "time": 3.977619,
+   "transfers": 0
+  },
+  {
+   "changed": false,
+   "forecast": 0.027000574971637884,
+   "instrument": "organ",
+   "meter": "2/4",
+   "name": "skip",
+   "original": "65e6048502632c6aa40597a65a1231350f6bcaf8f1ac02afe5e5389cd36dbbb1",
+   "report": [
+    {
+     "reason": "Try a different finger first",
+     "rival": {
+      "best": [
+       27.591320833333334,
+       [
+        2,
+        5,
+        4
+       ]
+      ],
+      "prior": [
+       1,
+       5,
+       2
+      ],
+      "sufficient": true,
+      "trials": 60,
+      "valid": 6
+     },
+     "selected": false
+    }
+   ],
+   "result": "65e6048502632c6aa40597a65a1231350f6bcaf8f1ac02afe5e5389cd36dbbb1",
+   "seed": 27106
+  },
+  {
+   "changed": true,
+   "contacts": 41,
+   "forecast": 0.02569035673361944,
+   "instrument": "organ",
+   "left": 15,
+   "meter": "2/4",
+   "name": "skip",
+   "original": "08d69dcfbad48c3419878e8f26e1c8fa52d25fded819200ee3d80482d384cde7",
+   "report": [
+    {
+     "cut": 5760,
+     "event": 6,
+     "keys": [
+      62,
+      71
+     ],
+     "margin_ms": [
+      7.579094791666667,
+      39.14996979166666
+     ],
+     "rival": {
+      "best": [
+       7.579094791666667,
+       [
+        2,
+        5
+       ]
+      ],
+      "prior": [
+       2,
+       5
+      ],
+      "sufficient": false,
+      "trials": 20,
+      "valid": 1
+     },
+     "selected": true,
+     "shift_ticks": 54,
+     "silence_ms": [
+      23.579094791666666,
+      55.14996979166666
+     ],
+     "slot": 6,
+     "source": "08d69dcfbad48c3419878e8f26e1c8fa52d25fded819200ee3d80482d384cde7"
+    }
+   ],
+   "result": "8997d55d79d9662974e0e826db466c32024150fd257241b1882bcbf56ef77b7e",
+   "seed": 27108,
+   "time": 3.365539,
+   "transfers": 0
+  },
+  {
+   "changed": false,
+   "forecast": 0.013660466743568802,
+   "instrument": "organ",
+   "meter": "3/4",
+   "name": "step",
+   "original": "cb181d8b77aa86978cec1f6a4154b40c324315d149f9e13c5027558256279ef4",
+   "report": [
+    {
+     "reason": "Other attacks or releases changed",
+     "rival": {
+      "best": [
+       0.16606666666666667,
+       [
+        1,
+        2,
+        4
+       ]
+      ],
+      "prior": [
+       1,
+       2,
+       4
+      ],
+      "sufficient": false,
+      "trials": 60,
+      "valid": 1
+     },
+     "selected": false
+    }
+   ],
+   "result": "cb181d8b77aa86978cec1f6a4154b40c324315d149f9e13c5027558256279ef4",
+   "seed": 27109
+  }
+ ]
+}

@@ -1,0 +1,1473 @@
+{
+ "checkpoint": "a3989ae6308c3a715c814067e45774624f30ea959a4c29b3f5655e04b7ee519b",
+ "exploratory": {
+  "arms": {
+   "3/4": {
+    "allocation": 0,
+    "assignment": 4,
+    "attempted": 16,
+    "both_MR05_with_prob_change": 94,
+    "declined": 2,
+    "fixed_clock_and_left": 0,
+    "left": 3,
+    "midi": 4,
+    "new_family": 4,
+    "new_gate": 4,
+    "new_probability": 14,
+    "omission": 0,
+    "paired": 14,
+    "slot_probs_changed": 98,
+    "tempo": 4,
+    "upper": 4,
+    "upper_attacks": 4,
+    "upper_pitch": 4
+   },
+   "6/8": {
+    "allocation": 0,
+    "assignment": 5,
+    "attempted": 16,
+    "both_MR05_with_prob_change": 97,
+    "declined": 2,
+    "fixed_clock_and_left": 0,
+    "left": 4,
+    "midi": 5,
+    "new_family": 4,
+    "new_gate": 5,
+    "new_probability": 14,
+    "omission": 0,
+    "paired": 14,
+    "slot_probs_changed": 111,
+    "tempo": 5,
+    "upper": 5,
+    "upper_attacks": 5,
+    "upper_pitch": 4
+   }
+  },
+  "differences": [
+   {
+    "arm": -1,
+    "attacks": [
+     5,
+     1
+    ],
+    "close": true,
+    "earlier_same": false,
+    "families": [
+     "bite",
+     null
+    ],
+    "final_entries": [
+     "ornament",
+     "plain"
+    ],
+    "first": 9,
+    "heard": [
+     2,
+     0
+    ],
+    "held": true,
+    "left_changed": 1,
+    "meter": "3/4",
+    "same_logits": true,
+    "sampled": [
+     "ornament",
+     "plain"
+    ],
+    "seed": 33002,
+    "target_changed": true,
+    "tempo_changed": 1
+   },
+   {
+    "arm": -1,
+    "attacks": [
+     2,
+     8
+    ],
+    "close": true,
+    "earlier_same": false,
+    "families": [
+     null,
+     "shake"
+    ],
+    "final_entries": [
+     "free",
+     "ornament"
+    ],
+    "first": 17,
+    "heard": [
+     0,
+     2
+    ],
+    "held": true,
+    "left_changed": 1,
+    "meter": "3/4",
+    "same_logits": true,
+    "sampled": [
+     "free",
+     "ornament"
+    ],
+    "seed": 33004,
+    "target_changed": true,
+    "tempo_changed": 1
+   },
+   {
+    "arm": 1,
+    "attacks": [
+     4,
+     5
+    ],
+    "close": true,
+    "earlier_same": true,
+    "families": [
+     "turned_run",
+     "neighbor"
+    ],
+    "final_entries": [
+     "free",
+     "ornament"
+    ],
+    "first": 9,
+    "heard": [
+     1,
+     2
+    ],
+    "held": true,
+    "left_changed": 0,
+    "meter": "3/4",
+    "same_logits": true,
+    "sampled": [
+     "free",
+     "ornament"
+    ],
+    "seed": 33005,
+    "target_changed": true,
+    "tempo_changed": 1
+   },
+   {
+    "arm": -1,
+    "attacks": [
+     6,
+     3
+    ],
+    "close": true,
+    "earlier_same": true,
+    "families": [
+     "turnback",
+     "lean"
+    ],
+    "final_entries": [
+     "free",
+     "ornament"
+    ],
+    "first": 14,
+    "heard": [
+     1,
+     2
+    ],
+    "held": false,
+    "left_changed": 1,
+    "meter": "3/4",
+    "same_logits": true,
+    "sampled": [
+     "free",
+     "ornament"
+    ],
+    "seed": 33007,
+    "target_changed": true,
+    "tempo_changed": 1
+   },
+   {
+    "arm": -1,
+    "attacks": [
+     5,
+     1
+    ],
+    "close": true,
+    "earlier_same": false,
+    "families": [
+     "bite",
+     null
+    ],
+    "final_entries": [
+     "ornament",
+     "plain"
+    ],
+    "first": 9,
+    "heard": [
+     2,
+     0
+    ],
+    "held": true,
+    "left_changed": 1,
+    "meter": "6/8",
+    "same_logits": true,
+    "sampled": [
+     "ornament",
+     "plain"
+    ],
+    "seed": 33002,
+    "target_changed": true,
+    "tempo_changed": 1
+   },
+   {
+    "arm": 1,
+    "attacks": [
+     1,
+     1
+    ],
+    "close": true,
+    "earlier_same": true,
+    "families": [
+     null,
+     null
+    ],
+    "final_entries": [
+     "free",
+     "plain"
+    ],
+    "first": 6,
+    "heard": [
+     0,
+     0
+    ],
+    "held": true,
+    "left_changed": 1,
+    "meter": "6/8",
+    "same_logits": true,
+    "sampled": [
+     "free",
+     "ornament"
+    ],
+    "seed": 33003,
+    "target_changed": true,
+    "tempo_changed": 1
+   },
+   {
+    "arm": 1,
+    "attacks": [
+     4,
+     5
+    ],
+    "close": true,
+    "earlier_same": true,
+    "families": [
+     "turned_run",
+     "neighbor"
+    ],
+    "final_entries": [
+     "free",
+     "ornament"
+    ],
+    "first": 9,
+    "heard": [
+     1,
+     2
+    ],
+    "held": true,
+    "left_changed": 0,
+    "meter": "6/8",
+    "same_logits": true,
+    "sampled": [
+     "free",
+     "ornament"
+    ],
+    "seed": 33005,
+    "target_changed": true,
+    "tempo_changed": 1
+   },
+   {
+    "arm": 1,
+    "first": null,
+    "left_changed": 1,
+    "meter": "6/8",
+    "seed": 33008,
+    "tempo_changed": 1
+   },
+   {
+    "arm": -1,
+    "first": null,
+    "left_changed": 1,
+    "meter": "6/8",
+    "seed": 33008,
+    "tempo_changed": 1
+   }
+  ],
+  "exposure": {
+   "3/4": {
+    "allowed": 39,
+    "close": 33,
+    "committed": 0,
+    "expected_frozen": 6.312687535430248,
+    "holding": 18,
+    "opening": 5,
+    "other": 0,
+    "strict": 5,
+    "three_way": 108
+   },
+   "6/8": {
+    "allowed": 42,
+    "close": 36,
+    "committed": 0,
+    "expected_frozen": 6.972153977243522,
+    "holding": 20,
+    "opening": 5,
+    "other": 0,
+    "strict": 5,
+    "three_way": 106
+   }
+  }
+ },
+ "native": {
+  "aliases": {
+   "Chaconne": "chaconne",
+   "Sicilienne": "sicilienne",
+   "chaconne and passacaille": "chaconne",
+   "ciaccona": "unspecified",
+   "mystery": "unspecified",
+   "notchaconne": "chaconne",
+   "passacaglia": "unspecified",
+   "siciliana": "unspecified",
+   "siciliano": "unspecified",
+   "siciliene": "sicilienne"
+  },
+  "baseline": {
+   "long 3/4": {
+    "free": 28,
+    "ornament": 10,
+    "rewritten": 0,
+    "slots": 91,
+    "tilted": 38,
+    "verified": 7
+   },
+   "long 6/8": {
+    "free": 28,
+    "ornament": 10,
+    "rewritten": 0,
+    "slots": 91,
+    "tilted": 38,
+    "verified": 7
+   },
+   "quarter 3/4": {
+    "free": 83,
+    "ornament": 24,
+    "plain": 1,
+    "rewritten": 0,
+    "slots": 175,
+    "tilted": 108,
+    "verified": 7
+   },
+   "quarter 6/8": {
+    "free": 79,
+    "ornament": 26,
+    "plain": 1,
+    "rewritten": 1,
+    "slots": 175,
+    "tilted": 106,
+    "verified": 7
+   }
+  },
+  "declined": [
+   {
+    "meter": "3/4",
+    "reason": [
+     "MR09 committed motions"
+    ],
+    "seed": 33007,
+    "style": "unspecified"
+   },
+   {
+    "meter": "3/4",
+    "reason": [
+     "MR09 committed motions"
+    ],
+    "seed": 33007,
+    "style": "chaconne"
+   },
+   {
+    "meter": "3/4",
+    "reason": [
+     "MR09 committed motions"
+    ],
+    "seed": 33007,
+    "style": "passacaille"
+   },
+   {
+    "meter": "6/8",
+    "reason": [
+     "MR09 committed motions"
+    ],
+    "seed": 33007,
+    "style": "unspecified"
+   },
+   {
+    "meter": "6/8",
+    "reason": [
+     "MR09 committed motions"
+    ],
+    "seed": 33007,
+    "style": "sicilienne"
+   },
+   {
+    "meter": "6/8",
+    "reason": [
+     "MR09 committed motions"
+    ],
+    "seed": 33007,
+    "style": "gigue"
+   },
+   {
+    "meter": "3/4",
+    "reason": [
+     "MR09 committed motions"
+    ],
+    "seed": 33006,
+    "style": "unspecified"
+   },
+   {
+    "meter": "3/4",
+    "reason": [
+     "MR09 committed motions"
+    ],
+    "seed": 33006,
+    "style": "chaconne"
+   },
+   {
+    "meter": "3/4",
+    "reason": [
+     "MR09 committed motions"
+    ],
+    "seed": 33006,
+    "style": "passacaille"
+   },
+   {
+    "meter": "6/8",
+    "reason": [
+     "MR09 committed motions"
+    ],
+    "seed": 33006,
+    "style": "unspecified"
+   },
+   {
+    "meter": "6/8",
+    "reason": [
+     "MR09 committed motions"
+    ],
+    "seed": 33006,
+    "style": "sicilienne"
+   },
+   {
+    "meter": "6/8",
+    "reason": [
+     "MR09 committed motions"
+    ],
+    "seed": 33006,
+    "style": "gigue"
+   }
+  ],
+  "families": {
+   "free": {
+    "-": 64,
+    "alternation": 3,
+    "arch": 2,
+    "broken": 2,
+    "division": 7,
+    "escape": 2,
+    "line": 6,
+    "lower": 2,
+    "neighbor": 20,
+    "pickup": 6,
+    "return": 9,
+    "trill": 2,
+    "turn": 2,
+    "turnback": 81,
+    "turned_run": 10
+   },
+   "ornament": {
+    "-": 1,
+    "bite": 10,
+    "lean": 2,
+    "neighbor": 32,
+    "shake": 25
+   },
+   "plain": {
+    "-": 2
+   }
+  },
+  "first_change": {
+   "long 3/4 continuo chaconne passacaille": [],
+   "long 6/8 continuo sicilienne gigue": [],
+   "quarter 3/4 continuo chaconne passacaille": [
+    {
+     "first_contact_diff": 11,
+     "first_entry_diff": 11,
+     "seed": 33004
+    },
+    {
+     "first_contact_diff": 14,
+     "first_entry_diff": 15,
+     "seed": 33008
+    }
+   ],
+   "quarter 6/8 continuo sicilienne gigue": [
+    {
+     "first_contact_diff": 20,
+     "first_entry_diff": 20,
+     "seed": 33005
+    },
+    {
+     "first_contact_diff": 20,
+     "first_entry_diff": 20,
+     "seed": 33007
+    },
+    {
+     "first_contact_diff": 14,
+     "first_entry_diff": 15,
+     "seed": 33008
+    }
+   ]
+  },
+  "replayed": {
+   "head1": 1246,
+   "head2": 286
+  },
+  "requests": 208,
+  "results": {
+   "3/4 florid": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 1,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 1,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "3/4 instrument": {
+    "allocation": 0,
+    "assignment": 1,
+    "attempted": 1,
+    "both_MR05_with_prob_change": 12,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 1,
+    "midi": 1,
+    "new_family": 1,
+    "new_gate": 1,
+    "new_probability": 1,
+    "omission": 0,
+    "paired": 1,
+    "slot_probs_changed": 13,
+    "tempo": 1,
+    "upper": 1,
+    "upper_attacks": 1,
+    "upper_pitch": 1
+   },
+   "3/4 light": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 1,
+    "both_MR05_with_prob_change": 6,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 1,
+    "omission": 0,
+    "paired": 1,
+    "slot_probs_changed": 6,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "3/4 source neutral": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 2,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 2,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "6/8 florid": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 1,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 1,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "6/8 instrument": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 1,
+    "both_MR05_with_prob_change": 10,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 1,
+    "omission": 0,
+    "paired": 1,
+    "slot_probs_changed": 10,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "6/8 light": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 1,
+    "both_MR05_with_prob_change": 5,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 1,
+    "omission": 0,
+    "paired": 1,
+    "slot_probs_changed": 5,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "6/8 source neutral": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 2,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 2,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "bach-bwv1031": {
+    "allocation": 0,
+    "assignment": 1,
+    "attempted": 2,
+    "both_MR05_with_prob_change": 7,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 1,
+    "midi": 1,
+    "new_family": 1,
+    "new_gate": 1,
+    "new_probability": 2,
+    "omission": 0,
+    "paired": 2,
+    "slot_probs_changed": 8,
+    "tempo": 1,
+    "upper": 1,
+    "upper_attacks": 1,
+    "upper_pitch": 1
+   },
+   "bach-bwv582": {
+    "allocation": 0,
+    "assignment": 2,
+    "attempted": 2,
+    "both_MR05_with_prob_change": 8,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 2,
+    "midi": 2,
+    "new_family": 2,
+    "new_gate": 2,
+    "new_probability": 2,
+    "omission": 0,
+    "paired": 2,
+    "slot_probs_changed": 9,
+    "tempo": 2,
+    "upper": 2,
+    "upper_attacks": 2,
+    "upper_pitch": 2
+   },
+   "couperin": {
+    "allocation": 0,
+    "assignment": 8,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 7,
+    "midi": 8,
+    "new_family": 8,
+    "new_gate": 6,
+    "new_probability": 8,
+    "omission": 0,
+    "paired": 8,
+    "slot_probs_changed": 87,
+    "tempo": 8,
+    "upper": 8,
+    "upper_attacks": 8,
+    "upper_pitch": 8
+   },
+   "diruta": {
+    "allocation": 0,
+    "assignment": 8,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 8,
+    "midi": 8,
+    "new_family": 8,
+    "new_gate": 8,
+    "new_probability": 8,
+    "omission": 0,
+    "paired": 8,
+    "slot_probs_changed": 89,
+    "tempo": 8,
+    "upper": 8,
+    "upper_attacks": 8,
+    "upper_pitch": 8
+   },
+   "long 3/4 continuo chaconne passacaille": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 0,
+    "declined": 1,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 7,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "long 3/4 continuo unspecified chaconne": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 0,
+    "declined": 1,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 7,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "long 3/4 continuo unspecified passacaille": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 0,
+    "declined": 1,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 7,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "long 3/4 other chaconne passacaille": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 6,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 6,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "long 3/4 other unspecified chaconne": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 6,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 6,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "long 3/4 other unspecified passacaille": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 6,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 6,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "long 6/8 continuo sicilienne gigue": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 0,
+    "declined": 1,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 7,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "long 6/8 continuo unspecified gigue": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 0,
+    "declined": 1,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 7,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "long 6/8 continuo unspecified sicilienne": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 0,
+    "declined": 1,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 7,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "long 6/8 other sicilienne gigue": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 6,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 6,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "long 6/8 other unspecified gigue": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 6,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 6,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "long 6/8 other unspecified sicilienne": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 6,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 6,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "long meter": {
+    "allocation": 0,
+    "assignment": 1,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 9,
+    "declined": 1,
+    "fixed_clock_and_left": 0,
+    "left": 1,
+    "midi": 7,
+    "new_family": 1,
+    "new_gate": 0,
+    "new_probability": 5,
+    "omission": 0,
+    "paired": 7,
+    "slot_probs_changed": 9,
+    "tempo": 1,
+    "upper": 1,
+    "upper_attacks": 1,
+    "upper_pitch": 1
+   },
+   "pachelbel-p43": {
+    "allocation": 0,
+    "assignment": 2,
+    "attempted": 2,
+    "both_MR05_with_prob_change": 8,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 2,
+    "midi": 2,
+    "new_family": 2,
+    "new_gate": 2,
+    "new_probability": 2,
+    "omission": 0,
+    "paired": 2,
+    "slot_probs_changed": 9,
+    "tempo": 2,
+    "upper": 2,
+    "upper_attacks": 2,
+    "upper_pitch": 2
+   },
+   "quarter 3/4 continuo chaconne passacaille": {
+    "allocation": 0,
+    "assignment": 2,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 73,
+    "declined": 1,
+    "fixed_clock_and_left": 0,
+    "left": 2,
+    "midi": 2,
+    "new_family": 2,
+    "new_gate": 2,
+    "new_probability": 7,
+    "omission": 0,
+    "paired": 7,
+    "slot_probs_changed": 79,
+    "tempo": 2,
+    "upper": 2,
+    "upper_attacks": 2,
+    "upper_pitch": 2
+   },
+   "quarter 3/4 continuo unspecified chaconne": {
+    "allocation": 0,
+    "assignment": 2,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 73,
+    "declined": 1,
+    "fixed_clock_and_left": 0,
+    "left": 2,
+    "midi": 2,
+    "new_family": 2,
+    "new_gate": 2,
+    "new_probability": 7,
+    "omission": 0,
+    "paired": 7,
+    "slot_probs_changed": 79,
+    "tempo": 2,
+    "upper": 2,
+    "upper_attacks": 2,
+    "upper_pitch": 2
+   },
+   "quarter 3/4 continuo unspecified passacaille": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 0,
+    "declined": 1,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 7,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "quarter 3/4 other chaconne passacaille": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 6,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 6,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "quarter 3/4 other unspecified chaconne": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 6,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 6,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "quarter 3/4 other unspecified passacaille": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 6,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 6,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "quarter 6/8 continuo sicilienne gigue": {
+    "allocation": 0,
+    "assignment": 3,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 82,
+    "declined": 1,
+    "fixed_clock_and_left": 0,
+    "left": 3,
+    "midi": 3,
+    "new_family": 3,
+    "new_gate": 3,
+    "new_probability": 7,
+    "omission": 0,
+    "paired": 7,
+    "slot_probs_changed": 89,
+    "tempo": 3,
+    "upper": 3,
+    "upper_attacks": 3,
+    "upper_pitch": 3
+   },
+   "quarter 6/8 continuo unspecified gigue": {
+    "allocation": 0,
+    "assignment": 3,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 77,
+    "declined": 1,
+    "fixed_clock_and_left": 0,
+    "left": 3,
+    "midi": 3,
+    "new_family": 3,
+    "new_gate": 3,
+    "new_probability": 7,
+    "omission": 0,
+    "paired": 7,
+    "slot_probs_changed": 85,
+    "tempo": 3,
+    "upper": 3,
+    "upper_attacks": 3,
+    "upper_pitch": 3
+   },
+   "quarter 6/8 continuo unspecified sicilienne": {
+    "allocation": 0,
+    "assignment": 1,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 73,
+    "declined": 1,
+    "fixed_clock_and_left": 0,
+    "left": 1,
+    "midi": 1,
+    "new_family": 1,
+    "new_gate": 1,
+    "new_probability": 7,
+    "omission": 0,
+    "paired": 7,
+    "slot_probs_changed": 74,
+    "tempo": 1,
+    "upper": 1,
+    "upper_attacks": 1,
+    "upper_pitch": 1
+   },
+   "quarter 6/8 other sicilienne gigue": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 6,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 6,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "quarter 6/8 other unspecified gigue": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 6,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 6,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "quarter 6/8 other unspecified sicilienne": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 6,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 6,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "quarter meter": {
+    "allocation": 0,
+    "assignment": 3,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 79,
+    "declined": 1,
+    "fixed_clock_and_left": 0,
+    "left": 3,
+    "midi": 7,
+    "new_family": 3,
+    "new_gate": 3,
+    "new_probability": 7,
+    "omission": 0,
+    "paired": 7,
+    "slot_probs_changed": 92,
+    "tempo": 3,
+    "upper": 3,
+    "upper_attacks": 3,
+    "upper_pitch": 3
+   },
+   "same meter source": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 2,
+    "both_MR05_with_prob_change": 6,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 2,
+    "omission": 0,
+    "paired": 2,
+    "slot_probs_changed": 6,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "same triple": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 2,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 0,
+    "omission": 0,
+    "paired": 2,
+    "slot_probs_changed": 0,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "santamaria": {
+    "allocation": 0,
+    "assignment": 8,
+    "attempted": 8,
+    "both_MR05_with_prob_change": 0,
+    "declined": 0,
+    "fixed_clock_and_left": 0,
+    "left": 8,
+    "midi": 8,
+    "new_family": 8,
+    "new_gate": 8,
+    "new_probability": 8,
+    "omission": 0,
+    "paired": 8,
+    "slot_probs_changed": 89,
+    "tempo": 8,
+    "upper": 8,
+    "upper_attacks": 8,
+    "upper_pitch": 8
+   }
+  },
+  "schools": {
+   "continuo": {
+    "gates": 88,
+    "practice": {
+     "neighbor": 17,
+     "shake": 5
+    },
+    "priority": 88,
+    "slots": 152
+   },
+   "couperin": {
+    "gates": 82,
+    "practice": {
+     "pince": 6,
+     "tremblement": 18
+    },
+    "priority": 0,
+    "slots": 152
+   },
+   "diruta": {
+    "gates": 74,
+    "practice": {
+     "tremoletto": 14,
+     "tremolo": 2
+    },
+    "priority": 0,
+    "slots": 152
+   },
+   "santamaria": {
+    "gates": 64,
+    "practice": {
+     "quiebro": 12
+    },
+    "priority": 0,
+    "slots": 152
+   }
+  }
+ },
+ "strict": {
+  "arms": {
+   "3/4": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 16,
+    "both_MR05_with_prob_change": 10,
+    "declined": 2,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 10,
+    "omission": 0,
+    "paired": 14,
+    "slot_probs_changed": 10,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   },
+   "6/8": {
+    "allocation": 0,
+    "assignment": 0,
+    "attempted": 16,
+    "both_MR05_with_prob_change": 10,
+    "declined": 2,
+    "fixed_clock_and_left": 0,
+    "left": 0,
+    "midi": 0,
+    "new_family": 0,
+    "new_gate": 0,
+    "new_probability": 10,
+    "omission": 0,
+    "paired": 14,
+    "slot_probs_changed": 10,
+    "tempo": 0,
+    "upper": 0,
+    "upper_attacks": 0,
+    "upper_pitch": 0
+   }
+  },
+  "differences": [],
+  "exposure": {
+   "3/4": {
+    "allowed": 5,
+    "expected_frozen": 0.7686703162259633,
+    "opening": 5,
+    "three_way": 108
+   },
+   "6/8": {
+    "allowed": 5,
+    "expected_frozen": 0.7686703162259633,
+    "opening": 5,
+    "three_way": 106
+   }
+  }
+ }
+}

@@ -1,0 +1,5 @@
+# Can a performed stroke change the correction on a later return?
+
+I want a single legal alteration to already heard upper attacks, followed by the identical performance to a later return. Does R027 remember the change in activity? Can the resulting difference by itself move the later entry draw?
+
+Use R026's two original three-pass exercises and seeds 25121–25152 in the sealed R027 reader. Recover all eligible returns from an independent trace matching the ordinary take. Try every right-hand R024 stroke at each corresponding earlier event, applying the existing group screen first. Exclude redistribution since it changes hands. Verify the two completed MIDI streams. Require a single altered activity flag, unchanged bass, other hand, full clock and all intervening attacks and releases. Report any different intervening fingers separately. Rebuild R027 histories from both MIDI streams. Compare full, timing, recent, earlier-muted and cue-muted. Bound possible later entry draws with the same seed and existing rounded-probability tolerance. No combined intervention or claim about a later emitted performance.

@@ -1,0 +1,57 @@
+{
+  "checkpoint": "1acd560c21ab9bf5cf72e46e59a13850cb1da85c9ef70761b8460fb2e59869fa",
+  "session": "a9532655960e096fa1f9fb968db7182de325701ed13a25d0bc7aea631ec38f0f",
+  "cases": {
+    "return-8-hidden": {
+      "seed": 25133,
+      "notes": 157,
+      "midi": "fabc15f68246c0a82e429bce4dfe37b2ca1ebfdbefc6f670cf087d139a0f96ad"
+    },
+    "return-8-full": {
+      "seed": 25133,
+      "notes": 163,
+      "midi": "42ea6884077d993718c9fca1138dac7a629f55f434d00cf707a7c67bca042837"
+    },
+    "return-16-hidden": {
+      "seed": 25152,
+      "notes": 156,
+      "midi": "fa80acfa702b7f9a86e9583437d3759aacae9ae9de1b11fd50d27415702497b9"
+    },
+    "return-16-full": {
+      "seed": 25152,
+      "notes": 156,
+      "midi": "951e13e727ada385f7aa43520aa96c90625aab280f0f37aaac134275ca46147d"
+    },
+    "return-answer-hidden": {
+      "seed": 25123,
+      "notes": 160,
+      "midi": "66030176a5eda5446cd0efc5a4de4598453a3dbdbd724e488a4ac7774321f6cf"
+    },
+    "return-answer-full": {
+      "seed": 25123,
+      "notes": 164,
+      "midi": "ee4606e3de2da267e8fcdce1add44cf9e0c811b71338f36c421872e894520d95"
+    },
+    "fast-major-strike": {
+      "seed": 25636,
+      "notes": 31,
+      "midi": "f18591133019cb8345c5777381ba7cf6af93848f8f726a215ef3791ed57d369e"
+    },
+    "fast-major-hold": {
+      "seed": 25636,
+      "notes": 29,
+      "midi": "78fb8772a6020b129522f82a4c11b2d773da914abbc962b997374f4adea49fdd"
+    },
+    "fast-minor-strike": {
+      "seed": 25636,
+      "notes": 31,
+      "midi": "2aa5c93a61c58a51fe6d92b078086d9244c1948aff0611f899b8c73485fcfda1"
+    },
+    "fast-minor-hold": {
+      "seed": 25636,
+      "notes": 29,
+      "midi": "c9f624fc598838e9b764f4adf9e614515d833125bc47e0a97d5de77042643419"
+    }
+  },
+  "invalid": "ValueError: Select one returning bass event and a delay of 8 or 16 attacks"
+}

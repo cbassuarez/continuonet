@@ -1,0 +1,389 @@
+{
+ "checkpoint": "1a7ca55fea43e4c991a9a9455643edceb291b6ba5802f8066b9032fef69ee93c",
+ "cases": {
+  "source-r051-six": {
+   "id": 50102,
+   "seed": 50102,
+   "instrument": "harpsichord",
+   "sha256": "0f90ddbfc9474e7aec29f44629b78a22744610a9eecffba2fb001e1a7acc74e7",
+   "events": 13,
+   "seconds": 12.038903999999999,
+   "contacts": 77,
+   "archive": "6e58f7de94afdd94bcc0667cb2db8cc105f6247d213f4e36888195f9ed57cd71"
+  },
+  "return-r051-six": {
+   "id": 50102,
+   "seed": 50102,
+   "instrument": "harpsichord",
+   "sha256": "365653e39bf7d1255b0fe995e659d5ed9dbc76c36539ead7243da6ffd900bef1",
+   "events": 13,
+   "seconds": 12.038903999999999,
+   "contacts": 78,
+   "archive": "1a7ca55fea43e4c991a9a9455643edceb291b6ba5802f8066b9032fef69ee93c",
+   "memory": {
+    "status": "accepted",
+    "reference": "0f90ddbfc9474e7aec29f44629b78a22744610a9eecffba2fb001e1a7acc74e7",
+    "offers": [
+     {
+      "event": 9,
+      "slot": 9,
+      "lag": 6,
+      "depth": 9,
+      "delta": 0.6217175035116242,
+      "baseline": 1,
+      "choice": 2,
+      "cue": 1,
+      "kind": "ground51"
+     }
+    ],
+    "attempts": [
+     {
+      "event": 9
+     }
+    ],
+    "event": 9,
+    "lag": 6,
+    "before": [
+     72,
+     79,
+     84
+    ],
+    "after": [
+     72,
+     81,
+     79,
+     84
+    ],
+    "activity": [
+     0,
+     0
+    ]
+   },
+   "controls": {
+    "recent": [
+     72,
+     79,
+     84
+    ],
+    "timing": [
+     72,
+     79,
+     84
+    ],
+    "prior-muted": [
+     72,
+     79,
+     84
+    ],
+    "cue-muted": [
+     72,
+     81,
+     79,
+     84
+    ]
+   }
+  },
+  "source-r051-line11": {
+   "id": 517622,
+   "seed": 517622,
+   "instrument": "harpsichord",
+   "sha256": "4802e3a39fcc94cb0b711ebdef34b645b3285002c06c925657963c05d3c92e7d",
+   "events": 23,
+   "seconds": 22.24967,
+   "contacts": 150,
+   "archive": "6e58f7de94afdd94bcc0667cb2db8cc105f6247d213f4e36888195f9ed57cd71"
+  },
+  "return-r051-line11": {
+   "id": 517622,
+   "seed": 517622,
+   "instrument": "harpsichord",
+   "sha256": "be1a0322b888b5424061be1ca5df07f8559853a9d18d798b294d4d2fa3f38be9",
+   "events": 23,
+   "seconds": 22.24967,
+   "contacts": 151,
+   "archive": "1a7ca55fea43e4c991a9a9455643edceb291b6ba5802f8066b9032fef69ee93c",
+   "memory": {
+    "status": "accepted",
+    "reference": "4802e3a39fcc94cb0b711ebdef34b645b3285002c06c925657963c05d3c92e7d",
+    "offers": [
+     {
+      "event": 13,
+      "slot": 13,
+      "lag": 11,
+      "depth": 13,
+      "delta": 1.250598463898695,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 1,
+      "kind": "ground51"
+     },
+     {
+      "event": 14,
+      "slot": 14,
+      "lag": 11,
+      "depth": 14,
+      "delta": 1.3096227538011287,
+      "baseline": 2,
+      "choice": 2,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 16,
+      "slot": 16,
+      "lag": 11,
+      "depth": 16,
+      "delta": 1.4088553716542922,
+      "baseline": 0,
+      "choice": 2,
+      "cue": 1,
+      "kind": "ground51"
+     }
+    ],
+    "attempts": [
+     {
+      "event": 16
+     }
+    ],
+    "event": 16,
+    "lag": 11,
+    "before": [
+     69,
+     76,
+     64
+    ],
+    "after": [
+     69,
+     74,
+     64,
+     76
+    ],
+    "activity": [
+     0,
+     1
+    ]
+   },
+   "controls": {
+    "recent": [
+     69,
+     76,
+     64
+    ],
+    "timing": [
+     69,
+     76,
+     64
+    ],
+    "prior-muted": [
+     69,
+     76,
+     64
+    ],
+    "cue-muted": [
+     69,
+     74,
+     64,
+     76
+    ]
+   }
+  },
+  "source-r051-line12": {
+   "id": 517741,
+   "seed": 517741,
+   "instrument": "organ",
+   "sha256": "315a410d3dda5c69b330311a85a59d1de4a7ab2927f1f50cc89977aced3ff420",
+   "events": 25,
+   "seconds": 21.944981,
+   "contacts": 129,
+   "archive": "6e58f7de94afdd94bcc0667cb2db8cc105f6247d213f4e36888195f9ed57cd71"
+  },
+  "return-r051-line12": {
+   "id": 517741,
+   "seed": 517741,
+   "instrument": "organ",
+   "sha256": "251b2ce76d1f659f9096e8966edb1e0f44bc65d48e68c9223099232ea1f60586",
+   "events": 25,
+   "seconds": 21.944981,
+   "contacts": 128,
+   "archive": "1a7ca55fea43e4c991a9a9455643edceb291b6ba5802f8066b9032fef69ee93c",
+   "memory": {
+    "status": "accepted",
+    "reference": "315a410d3dda5c69b330311a85a59d1de4a7ab2927f1f50cc89977aced3ff420",
+    "offers": [
+     {
+      "event": 16,
+      "slot": 16,
+      "lag": 12,
+      "depth": 16,
+      "delta": 1.1360091365688534,
+      "baseline": 0,
+      "choice": 2,
+      "cue": 1,
+      "kind": "ground51"
+     },
+     {
+      "event": 18,
+      "slot": 18,
+      "lag": 12,
+      "depth": 16,
+      "delta": 0.99529491042416,
+      "baseline": 1,
+      "choice": 1,
+      "cue": 1,
+      "kind": "ground51"
+     },
+     {
+      "event": 19,
+      "slot": 19,
+      "lag": 12,
+      "depth": 16,
+      "delta": 1.0461957795029382,
+      "baseline": 0,
+      "choice": 2,
+      "cue": 0,
+      "kind": "ground51"
+     },
+     {
+      "event": 20,
+      "slot": 20,
+      "lag": 12,
+      "depth": 16,
+      "delta": 1.0224710705365712,
+      "baseline": 0,
+      "choice": 0,
+      "cue": 1,
+      "kind": "ground51"
+     }
+    ],
+    "attempts": [
+     {
+      "event": 16,
+      "reason": "withdrawn draw"
+     },
+     {
+      "event": 19
+     }
+    ],
+    "event": 19,
+    "lag": 12,
+    "before": [
+     62,
+     60,
+     62
+    ],
+    "after": [
+     64,
+     62
+    ],
+    "activity": [
+     1,
+     0
+    ]
+   },
+   "controls": {
+    "recent": [
+     62,
+     60,
+     62
+    ],
+    "timing": [
+     62,
+     60,
+     62
+    ],
+    "prior-muted": [
+     62,
+     60,
+     62
+    ],
+    "cue-muted": [
+     64,
+     62
+    ]
+   }
+  }
+ },
+ "memoryPairs": [
+  {
+   "event": 9,
+   "ids": [
+    "source-r051-six",
+    "return-r051-six"
+   ],
+   "name": "six"
+  },
+  {
+   "event": 16,
+   "ids": [
+    "source-r051-line11",
+    "return-r051-line11"
+   ],
+   "name": "line11"
+  },
+  {
+   "event": 19,
+   "ids": [
+    "source-r051-line12",
+    "return-r051-line12"
+   ],
+   "name": "line12"
+  }
+ ],
+ "changes": {
+  "return-r051-six": {
+   "event": 9,
+   "start": 6.8092039999999985,
+   "end": 7.619074999999999,
+   "before": [
+    72,
+    79,
+    84
+   ],
+   "after": [
+    72,
+    81,
+    79,
+    84
+   ]
+  },
+  "return-r051-line11": {
+   "event": 16,
+   "start": 13.567433,
+   "end": 14.389465999999999,
+   "before": [
+    69,
+    76,
+    64
+   ],
+   "after": [
+    69,
+    74,
+    64,
+    76
+   ]
+  },
+  "return-r051-line12": {
+   "event": 19,
+   "start": 15.094862999999998,
+   "end": 15.918759999999999,
+   "before": [
+    62,
+    60,
+    62
+   ],
+   "after": [
+    64,
+    62
+   ]
+  }
+ },
+ "workerCount": 6,
+ "fragments": {
+  "source-r051-six": "k=C&m=3%2F4&n=2&s=50102&b=C3*1+A2*1+D3*1+%7C+E3%3A6*1+F3*1+G2*1&i=harpsichord&q=80&t=micro&r=mixed&c=key&f=C3*3&e=1&p=AQINAJwBkAGUAZUBmAGOAa4BlAGVAaIBlQGnAegSMACRAUgArgFMChNPDEVKCxNMFhhNGxhPHCktLoABTACAAUcVGkgeEkUVFVEDjQFHFwxIExkyG0pKABVNCEJIERJHGBVFGUU0SpQBQwCVAUgCqAJPBBRNGxNPGlQ1WpYBTQGRAUUIiAErjwGNAUcAHU8BpQFKAm1IIQxHD1swW6wBSACPAkwIEFQViQEtkQGRAVEAQ0wCEk0VFE8YDk0REVQJSUwLEkoUD0wSGTIalAFNAH5RA4MBSgZsNIwBoQFICNgBTw6MAVQJgwE1gwFrUQtcTRtDRyQWRR8oKyylAUcApwFPAx9KB2tRGSFTJhNRFhFPGd4EMC-yBEgArwRMDyFKJA1MEO8D",
+  "return-r051-six": "k=C&m=3%2F4&n=2&s=50102&b=C3*1+A2*1+D3*1+%7C+E3%3A6*1+F3*1+G2*1&i=harpsichord&q=80&t=micro&r=mixed&c=key&f=C3*3&e=1&p=AQINAJwBkAGUAZUBmAGOAa4BlAGVAaIBlQGnAegSMACRAUgArgFMChNPDEVKCxNMFhhNGxhPHCktLoABTACAAUcVGkgeEkUVFVEDjQFHFwxIExkyG0pKABVNCEJIERJHGBVFGUU0SpQBQwCVAUgCqAJPBBRNGxNPGlQ1WpYBTQGRAUUIiAErjwGNAUcAHU8BpQFKAm1IIQxHD1swW6wBSACPAkwIEFQViQEtkQGRAVEAQ0wCEk0VFE8YDk0REVQJSUwLEkoUD0wSGTIalAFNAH5RA4MBSgZsNIwBoQFICNgBUQ4STwh_VAGDATWDAWtRBmFNIENHJBZFHygrLKUBRwCnAU8DH0oHa1EZIVMmE1EWEU8Z3gQwL7IESACvBEwPIUokDUwQ7wM",
+  "source-r051-line11": "k=Am&m=4%2F4&n=2&s=517622&b=A2*1+C3%3A6*1+F3*1+E3%3A%23*1+%7C+D3*2+C3%3A6*1+B2*1+%7C+F2*1+G2*1+B2%3A6*1+E3%3A%23*1&i=harpsichord&q=78&t=micro&r=mixed&c=key&f=A2*4&e=1&p=AQIXAJ0BmQGSAZUBnQKWAZcBoQGWAYcBjgGiAZgBnwGeAa8CpQGaAakBmwGPAb0B4iItAGdIAPEBTAAkRRKbA00XIEwmJlEnJDAnmAFMABxNISVMLCRKExVRFBFIBA5HEAw1EZEBSACSAU0AHk8jIFEmIU0kJTQllAFEAHdQA3xMAIYBMpIBmAJKAJYBTUDNAVFBrwJMIBJKFBNMFAxKERBIFhFHExYwGpUBRQCPAUwCEk0XDk8WC00RCkwTDEoTFEgWFi8algFHAHlKACRBAiRMIyBDBSBNIiJFAg5DEhBKESZBAmgpJKABSAAkRQKSAUcnJEgnJk0oJSsphwFHACA-Db8BShchQwfZAUggIEckRi8nhgFIIh5AICJKAiFHI0NBBxY0GY0BQAC4AUQAjgFIJB5HIx9MIyEtJHZFAJwCSAaEAUEqIkAsFz4jHzAjlwE8AHtAAxhBGxBAExRBFw1AETo1P5ABPABvRThHQTgWNC-RAUoCD0QGdkABlQFICw9HEXQyea0CSgBIQQPyAUUd0QFNMUJKR09NUkBDDhNBFCEwI54BRQd9TAGRAUAHgwEvlgFgSgAgQQOWAkwhJUcAbE0pHkojKikqjwFIACtFBJkBRyklSCgkTScrKy2aAUcAI0MKUD4DjAJIHCJKJSBBEx5HEG1DE5UBLxdjSkhDNEeZAUQAvQFACDhHBXlBNA9AF9MGLWXyBUUA7gU5CeoFSATqBQ",
+  "return-r051-line11": "k=Am&m=4%2F4&n=2&s=517622&b=A2*1+C3%3A6*1+F3*1+E3%3A%23*1+%7C+D3*2+C3%3A6*1+B2*1+%7C+F2*1+G2*1+B2%3A6*1+E3%3A%23*1&i=harpsichord&q=78&t=micro&r=mixed&c=key&f=A2*4&e=1&p=AQIXAJ0BmQGSAZUBnQKWAZcBoQGWAYcBjgGiAZgBnwGeAa8CpQGaAakBmwGPAb0B4iItAGdIAPEBTAAkRRKbA00XIEwmJlEnJDAnmAFMABxNISVMLCRKExVRFBFIBA5HEAw1EZEBSACSAU0AHk8jIFEmIU0kJTQllAFEAHdQA3xMAIYBMpIBmAJKAJYBTUDNAVFBrwJMIBJKFBNMFAxKERBIFhFHExYwGpUBRQCPAUwCEk0XDk8WC00RCkwTDEoTFEgWFi8algFHAHlKACRBAiRMIyBDBSBNIiJFAg5DEhBKESZBAmgpJKABSAAkRQKSAUcnJEgnJk0oJSsphwFHACA-Db8BShchQwfZAUggIEckRi8nhgFIIh5AICJKAiFHI0NBBxY0GY0BQAC4AUQAjgFIJB5HIx9MIyEtJHZFAJwCSAaEAUEqIkAsFz4jHzAjlwE8AHtAAxhBGxBAExRBFw1AETo1P5ABPABvRThHQTgWNC-RAUoCD0QGdkABlQFICw9HEXQyea0CSgBIQQPyAUUd0QFNMUJKR09NUkBDDhNBFCEwI54BRQ91SgAbQAR_TBd2L3tgSgAfQQmQAkcFggFMFiVNKSJKIyopKo8BSAArRQSZAUcpJUgoJE0nKystmgFHACNDClA-A4wCSBwiSiUgQRMeRxBtQxOVAS8XY0pIQzRHmQFEAL0BQAg4RwV5QTQPQBfTBi1l8gVFAO4FOQnqBUgE6gU",
+  "source-r051-line12": "k=F&m=3%2F4&n=2&s=517741&b=F2*1+G2*1+A2%3A6*1+%7C+Bb2*1+C3*1+G2*1+%7C+A2%3A6*1+Bb2*1+D3%3A6*1+%7C+C3*1+Bb2*1+C3*1&i=organ&q=78&t=micro&r=mixed&c=key&f=F2*3&e=1&p=AQIZAKEBlQGfAakBngGZAakBngGaAaYBnwGgAbMBkgGXAZ0BlwGcAaQBpQGiAZwBjgGtAaUiKQCgAUgCkQFRAo8BTQNST14PTREOTBIXKxmTAUoAjgFPAI4BRkpELUueAUUAmAFIAJgBTQAeTCEMTQ9qLm-kAUoIXUEFjwFGAY4BTVsQTBUSShQVMBedAUMArAFIAEpKTRFMExFAAidKEhJIFBMrFpcBRgATPgIQPBUWOhcRPBQXPhkXQBoiLSSoAUEA2gNNB5gBSAB0SnUXSBgULhWdAUYAsQJKA-MBMpsBkQFNTSYwTZwBQwKYAUgElAFMChhKGQ5MFhlNGhhPGRxMHRMuF5UBTQCXAUZSTUoFSDBIlwFMAKABQwGWAUgB0QIpngGoAU0AqwFFBK8BK68BkQFGBYcBSgeAAS2GAZYBSABIPC5URh0QQRHRAUUBEkMUD0USES4UkwFGAHI-B39KbyMwJ5YBQwPbATwGhwFAAIcBK44BkgE-Azg6Bn48MxZFEiE-Cz1GHCQtJ6MBOQCdATwofEEoVC5UngE-A0Q8RSA-ITUyPKEBQQGaATUAmgE6AJoBMKEBkwE8CFs3HWpDKSQ6FiBAESc8EBQuF4YBPgODAUEFgAEwhgGsAUwAZ0MDmAFIA9oFSmMeTB8lKSW2BE0AswQ1BbAERQCyBA",
+  "return-r051-line12": "k=F&m=3%2F4&n=2&s=517741&b=F2*1+G2*1+A2%3A6*1+%7C+Bb2*1+C3*1+G2*1+%7C+A2%3A6*1+Bb2*1+D3%3A6*1+%7C+C3*1+Bb2*1+C3*1&i=organ&q=78&t=micro&r=mixed&c=key&f=F2*3&e=1&p=AQIZAKEBlQGfAakBngGZAakBngGaAaYBnwGgAbMBkgGXAZ0BlwGcAaQBpQGiAZwBjgGtAaUiKQCgAUgCkQFRAo8BTQNST14PTREOTBIXKxmTAUoAjgFPAI4BRkpELUueAUUAmAFIAJgBTQAeTCEMTQ9qLm-kAUoIXUEFjwFGAY4BTVsQTBUSShQVMBedAUMArAFIAEpKTRFMExFAAidKEhJIFBMrFpcBRgATPgIQPBUWOhcRPBQXPhkXQBoiLSSoAUEA2gNNB5gBSAB0SnUXSBgULhWdAUYAsQJKA-MBMpsBkQFNTSYwTZwBQwKYAUgElAFMChhKGQ5MFhlNGhhPGRxMHRMuF5UBTQCXAUZSTUoFSDBIlwFMAKABQwGWAUgB0QIpngGoAU0AqwFFBK8BK68BkQFGBYcBSgeAAS2GAZYBSABIPC5URh0QQRHRAUUBEkMUD0USES4UkwFGAHI-B39KbyMwJ5YBQwPbATwGhwFAAIcBK44BkgE-Azg6Bn48MxZFEiE-Cz1GHCQtJ6MBOQCdATwofEEoVC5UngFAAx8-G4IBMocBoQFBAZoBNQCaAToBmQEwoAGTATwIXDcdakMpJDoXH0AQJzwQFC4XhgE-A4MBQQWAATCGAawBTABnQwOYAUgD2gVKYx5MHyUpJbYETQCzBDUFsARFALIE"
+ }
+}

@@ -1,0 +1,7 @@
+# Supplemental Siciliano transfer check
+
+Five anonymous entries bear the standardized label Siciliano in the local catalog, Public Domain Mark and a transcription source date of 1767 or 1775. They appeared in the R025 metadata exclusion list and never entered its fitted counts. This is a separate transfer check. Never use the five entries as five independent works. Treat printed IDs 3-9 and 2v-5 with variants as at most two source families. They may share a compilation and attribution is unknown.
+
+Before reading notes, select ID 4593716 for 3-9 (earlier source date) and 4671244 for 2v-5 (unsuffixed, lowest ID). Keep other versions as sensitivity only. Require exact catalog and metadata agreement on license, no dispute or conflict. Check the R025 retained shapes and eight-bar relative fingerprints for duplicates. Count fresh upper-staff onsets with the unchanged R025 extractor. Never expand written repeats.
+
+Measure only in literal 6/8 or 12/8. The old comparison requires a known prior bar and both Sicilienne and Gigue support at this meter and prior history. Compare the frozen R025 estimates for exact dotted versus equal three-onset subdivision and an interior pulse attack. Report eligible and unavailable pulses and alternate editions. No new fitting, pooling, language inference or claim of stylistic transfer even if both source families improve. The two-family ceiling and ambiguous identity remain.

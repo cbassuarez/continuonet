@@ -1,0 +1,371 @@
+{
+ "original_source": "6a49ea21e5464f5c35724229416985dc3d4eb944b0b336c00c3b12eda70913a9",
+ "proposal_functions": "d81aeb00be56f3e558fc5fe6c02c2f88b29b84f6d81b6957d58ae8a3041d03cf",
+ "trace": "e3ad9c8c9c6328efbf9396d4ee05fe9cad18d3e75a42db62a03c56d06bd4c75e",
+ "method": "f99a9cef6d9a26be218d833870d7051d97b2414ac8025ade6fe56e8bace0ffbb",
+ "table": "14d9dc66ef1b700a45752ebb10367ed6a5164fa3da3b73ac9a1d30b676506a4b",
+ "refs": 384,
+ "selected": 272,
+ "screen": {
+  "open contour": 51,
+  "separate steps": 51,
+  "held role": 75,
+  "committed line": 130,
+  "early chord": 1,
+  "will not fit": 8,
+  "terminal or divided": 105,
+  "omitted": 2,
+  "chord tone": 4,
+  "too far from beat": 2
+ },
+ "all": {
+  "proposals": 67,
+  "positions": 66,
+  "requests": 59,
+  "designs": 21,
+  "arms": {
+   "adjacent": {
+    "proposals": 23,
+    "positions": 23,
+    "requests": 23,
+    "designs": 14,
+    "paths": 23,
+    "minimum": 1,
+    "maximum": 1,
+    "single": 23
+   },
+   "principal": {
+    "proposals": 44,
+    "positions": 44,
+    "requests": 40,
+    "designs": 19,
+    "paths": 97,
+    "minimum": 1,
+    "maximum": 12,
+    "single": 26
+   },
+   "endpoints": {
+    "proposals": 44,
+    "positions": 44,
+    "requests": 40,
+    "designs": 19,
+    "paths": 173,
+    "minimum": 1,
+    "maximum": 72,
+    "single": 24
+   },
+   "free_adjacent": {
+    "proposals": 30,
+    "positions": 29,
+    "requests": 26,
+    "designs": 14,
+    "paths": 39,
+    "minimum": 1,
+    "maximum": 2,
+    "single": 21
+   },
+   "free": {
+    "proposals": 48,
+    "positions": 47,
+    "requests": 42,
+    "designs": 19,
+    "paths": 516,
+    "minimum": 1,
+    "maximum": 72,
+    "single": 21
+   }
+  },
+  "reuse_required": 13,
+  "earlier": 14,
+  "later": 27,
+  "reason": {
+   "passed": 48,
+   "pair constraints": 13,
+   "full witness": 3,
+   "simultaneous constraints": 3
+  },
+  "hosts_with_transfer": 1,
+  "attempted": 1303,
+  "keyboard": 67
+ },
+ "exact": {
+  "proposals": 26,
+  "positions": 26,
+  "requests": 23,
+  "designs": 13,
+  "arms": {
+   "adjacent": {
+    "proposals": 9,
+    "positions": 9,
+    "requests": 9,
+    "designs": 7,
+    "paths": 9,
+    "minimum": 1,
+    "maximum": 1,
+    "single": 9
+   },
+   "principal": {
+    "proposals": 17,
+    "positions": 17,
+    "requests": 15,
+    "designs": 10,
+    "paths": 28,
+    "minimum": 1,
+    "maximum": 3,
+    "single": 9
+   },
+   "endpoints": {
+    "proposals": 17,
+    "positions": 17,
+    "requests": 15,
+    "designs": 10,
+    "paths": 28,
+    "minimum": 1,
+    "maximum": 3,
+    "single": 9
+   },
+   "free_adjacent": {
+    "proposals": 10,
+    "positions": 10,
+    "requests": 10,
+    "designs": 7,
+    "paths": 14,
+    "minimum": 1,
+    "maximum": 2,
+    "single": 6
+   },
+   "free": {
+    "proposals": 18,
+    "positions": 18,
+    "requests": 16,
+    "designs": 10,
+    "paths": 100,
+    "minimum": 1,
+    "maximum": 27,
+    "single": 9
+   }
+  },
+  "reuse_required": 8,
+  "earlier": 0,
+  "later": 0,
+  "reason": {
+   "passed": 18,
+   "pair constraints": 6,
+   "full witness": 1,
+   "simultaneous constraints": 1
+  },
+  "hosts_with_transfer": 1,
+  "attempted": 139,
+  "keyboard": 26
+ },
+ "shifted": {
+  "proposals": 41,
+  "positions": 41,
+  "requests": 39,
+  "designs": 20,
+  "arms": {
+   "adjacent": {
+    "proposals": 14,
+    "positions": 14,
+    "requests": 14,
+    "designs": 11,
+    "paths": 14,
+    "minimum": 1,
+    "maximum": 1,
+    "single": 14
+   },
+   "principal": {
+    "proposals": 27,
+    "positions": 27,
+    "requests": 26,
+    "designs": 16,
+    "paths": 69,
+    "minimum": 1,
+    "maximum": 12,
+    "single": 17
+   },
+   "endpoints": {
+    "proposals": 27,
+    "positions": 27,
+    "requests": 26,
+    "designs": 16,
+    "paths": 145,
+    "minimum": 1,
+    "maximum": 72,
+    "single": 15
+   },
+   "free_adjacent": {
+    "proposals": 20,
+    "positions": 20,
+    "requests": 18,
+    "designs": 12,
+    "paths": 25,
+    "minimum": 1,
+    "maximum": 2,
+    "single": 15
+   },
+   "free": {
+    "proposals": 30,
+    "positions": 30,
+    "requests": 28,
+    "designs": 17,
+    "paths": 416,
+    "minimum": 1,
+    "maximum": 72,
+    "single": 12
+   }
+  },
+  "reuse_required": 5,
+  "earlier": 14,
+  "later": 27,
+  "reason": {
+   "pair constraints": 7,
+   "passed": 30,
+   "simultaneous constraints": 2,
+   "full witness": 2
+  },
+  "hosts_with_transfer": 0,
+  "attempted": 1164,
+  "keyboard": 41
+ },
+ "roles": {
+  "3": {
+   "proposals": 14,
+   "positions": 14,
+   "requests": 14,
+   "designs": 11,
+   "arms": {
+    "adjacent": {
+     "proposals": 3,
+     "positions": 3,
+     "requests": 3,
+     "designs": 2,
+     "paths": 3,
+     "minimum": 1,
+     "maximum": 1,
+     "single": 3
+    },
+    "principal": {
+     "proposals": 8,
+     "positions": 8,
+     "requests": 8,
+     "designs": 5,
+     "paths": 18,
+     "minimum": 1,
+     "maximum": 8,
+     "single": 6
+    },
+    "endpoints": {
+     "proposals": 8,
+     "positions": 8,
+     "requests": 8,
+     "designs": 5,
+     "paths": 93,
+     "minimum": 1,
+     "maximum": 72,
+     "single": 5
+    },
+    "free_adjacent": {
+     "proposals": 6,
+     "positions": 6,
+     "requests": 6,
+     "designs": 5,
+     "paths": 7,
+     "minimum": 1,
+     "maximum": 2,
+     "single": 5
+    },
+    "free": {
+     "proposals": 11,
+     "positions": 11,
+     "requests": 11,
+     "designs": 8,
+     "paths": 136,
+     "minimum": 1,
+     "maximum": 72,
+     "single": 4
+    }
+   },
+   "reuse_required": 3,
+   "earlier": 3,
+   "later": 10,
+   "reason": {
+    "passed": 11,
+    "pair constraints": 3
+   },
+   "hosts_with_transfer": 0,
+   "attempted": 797,
+   "keyboard": 14
+  },
+  "5": {
+   "proposals": 53,
+   "positions": 53,
+   "requests": 46,
+   "designs": 18,
+   "arms": {
+    "adjacent": {
+     "proposals": 20,
+     "positions": 20,
+     "requests": 20,
+     "designs": 13,
+     "paths": 20,
+     "minimum": 1,
+     "maximum": 1,
+     "single": 20
+    },
+    "principal": {
+     "proposals": 36,
+     "positions": 36,
+     "requests": 32,
+     "designs": 17,
+     "paths": 79,
+     "minimum": 1,
+     "maximum": 12,
+     "single": 20
+    },
+    "endpoints": {
+     "proposals": 36,
+     "positions": 36,
+     "requests": 32,
+     "designs": 17,
+     "paths": 80,
+     "minimum": 1,
+     "maximum": 12,
+     "single": 19
+    },
+    "free_adjacent": {
+     "proposals": 24,
+     "positions": 24,
+     "requests": 21,
+     "designs": 13,
+     "paths": 32,
+     "minimum": 1,
+     "maximum": 2,
+     "single": 16
+    },
+    "free": {
+     "proposals": 37,
+     "positions": 37,
+     "requests": 32,
+     "designs": 17,
+     "paths": 380,
+     "minimum": 1,
+     "maximum": 72,
+     "single": 17
+    }
+   },
+   "reuse_required": 10,
+   "earlier": 11,
+   "later": 17,
+   "reason": {
+    "passed": 37,
+    "pair constraints": 10,
+    "full witness": 3,
+    "simultaneous constraints": 3
+   },
+   "hosts_with_transfer": 1,
+   "attempted": 506,
+   "keyboard": 53
+  }
+ }
+}

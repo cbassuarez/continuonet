@@ -1,0 +1,1219 @@
+{
+ "controls": [
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "C3*4",
+    "florid": 1,
+    "instrument": "organ",
+    "key": "C",
+    "meter": "4/4",
+    "passes": 3,
+    "school": "continuo",
+    "seed": 27001,
+    "text": "C3 B2:6 A2 G2 | F2 E2:6 D2 G2",
+    "timing": "micro"
+   },
+   "name": "descent"
+  },
+  {
+   "cfg": {
+    "bpm": 80,
+    "finish": "C3*2",
+    "florid": 1,
+    "instrument": "organ",
+    "key": "C",
+    "meter": "2/4",
+    "passes": 3,
+    "school": "couperin",
+    "seed": 27007,
+    "text": "C3 D3 | E3 F3 | G3 A3 | F3 G3",
+    "timing": "micro"
+   },
+   "name": "rise"
+  },
+  {
+   "cfg": {
+    "bpm": 80,
+    "finish": "D3*3",
+    "florid": 1,
+    "instrument": "harpsichord",
+    "key": "Dm",
+    "meter": "3/4",
+    "passes": 3,
+    "school": "couperin",
+    "seed": 27011,
+    "text": "D3*2 F3 | A3*2 Bb3 | G3*2 E3:6 | C#3:6*2 A2:#",
+    "timing": "micro"
+   },
+   "name": "leap"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "E3*3",
+    "florid": 1,
+    "instrument": "organ",
+    "key": "Em",
+    "meter": "6/8",
+    "passes": 3,
+    "school": "continuo",
+    "seed": 27017,
+    "text": "E3*1.5 G3*1.5 | A3*1.5 B3*1.5 | C3*1.5 B2:#*1.5",
+    "timing": "micro"
+   },
+   "name": "compound"
+  },
+  {
+   "cfg": {
+    "bpm": 80,
+    "key": "Bm",
+    "meter": "3/4",
+    "seed": 71102,
+    "text": "E3:53*2 F#3:#3*2 G3:6*2 | F#3:#3*3",
+    "timing": "micro"
+   },
+   "name": "short312"
+  },
+  {
+   "cfg": {
+    "bpm": 80,
+    "key": "Cm",
+    "meter": "4/4",
+    "seed": 71102,
+    "text": "C3*2 F2:6*2 | Ab2:763*2 G2:85n3*2",
+    "timing": "micro"
+   },
+   "name": "held"
+  },
+  {
+   "cfg": {
+    "bpm": 80,
+    "finish": "C3*4",
+    "key": "C",
+    "meter": "4/4",
+    "passes": 2,
+    "seed": 71102,
+    "text": "C3*2 F2:6*2 | G2:4-3*2 D3*2",
+    "timing": "micro"
+   },
+   "name": "suspension"
+  },
+  {
+   "cfg": {
+    "bpm": 80,
+    "key": "C",
+    "meter": "2/4",
+    "seed": 71102,
+    "text": "F2 A2 | B2:6 D3 | G2*2 | C3*2",
+    "timing": "micro"
+   },
+   "name": "end"
+  }
+ ],
+ "files": {
+  "CONFIRM.md": "628c1a037c153023d29f862f8ca0f4f1799996187e758a41f2261700797b0953",
+  "MECHANICAL.md": "cfe74ae1bfcdad7ba738c760b42e3eb59820354bf599dbddd5f857681c8bffe5",
+  "PLAN.md": "0adf618d32d37e047d8b36c5986db5e61355c9e3a34c2fb2e34f4b9f7c81f365",
+  "breath27.py": "74b3583b5094f91ec50adc6b9919eaa033a2575873f985051939013813d8d302",
+  "confirm27.py": "6aa681e63317b92f056852f7fdab9f7ce855769f16b88728f2fce0985b80697f",
+  "cost.py": "a1883f7acc4f50aac8eb00ab953b3bb57a652acd26fcf1278fc5b06c135c095b",
+  "observe.py": "904c6ce97ef4fa9e53f1b602f42d141a3615f63d3e8c45675dad9f9ed2a2128b",
+  "reassign.py": "2cbf89833e70e54172661d8aee9de5a7464a953bbd59c23a9f0da6a817093ab2",
+  "wait27.py": "3418e5f1242e5da99495ccb1080f53a7043b32f480d258ee887f975441fb5509",
+  "weights.json": "3524bca44914e8cabcd97211b1d27747a0f8fcffbc374d469d775c348af53963"
+ },
+ "fresh": [
+  {
+   "cfg": {
+    "bpm": 88,
+    "finish": "G2*2 C3*2",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "C",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27301,
+    "text": "C3 A2 | F2 G2 | E2:6 D2",
+    "timing": "micro"
+   },
+   "name": "turn_down"
+  },
+  {
+   "cfg": {
+    "bpm": 105,
+    "finish": "G2*2 C3*2",
+    "florid": 0.25,
+    "instrument": "organ",
+    "key": "C",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27302,
+    "text": "C3 A2 | F2 G2 | E2:6 D2",
+    "timing": "micro"
+   },
+   "name": "turn_down"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "G2*2 C3*2",
+    "florid": 0.5,
+    "instrument": "harpsichord",
+    "key": "C",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "couperin",
+    "seed": 27303,
+    "text": "C3 A2 | F2 G2 | E2:6 D2",
+    "timing": "micro"
+   },
+   "name": "turn_down"
+  },
+  {
+   "cfg": {
+    "bpm": 100,
+    "finish": "G2*2 C3*2",
+    "florid": 0,
+    "instrument": "harpsichord",
+    "key": "C",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27304,
+    "text": "C3 A2 | F2 G2 | E2:6 D2",
+    "timing": "micro"
+   },
+   "name": "turn_down"
+  },
+  {
+   "cfg": {
+    "bpm": 88,
+    "finish": "D3*2 G2*2",
+    "florid": 0,
+    "instrument": "harpsichord",
+    "key": "G",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27305,
+    "text": "G3 D3 | B2 C3 | D3 A2",
+    "timing": "micro"
+   },
+   "name": "delayed"
+  },
+  {
+   "cfg": {
+    "bpm": 105,
+    "finish": "D3*2 G2*2",
+    "florid": 0.25,
+    "instrument": "harpsichord",
+    "key": "G",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27306,
+    "text": "G3 D3 | B2 C3 | D3 A2",
+    "timing": "micro"
+   },
+   "name": "delayed"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "D3*2 G2*2",
+    "florid": 0.5,
+    "instrument": "organ",
+    "key": "G",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "couperin",
+    "seed": 27307,
+    "text": "G3 D3 | B2 C3 | D3 A2",
+    "timing": "micro"
+   },
+   "name": "delayed"
+  },
+  {
+   "cfg": {
+    "bpm": 100,
+    "finish": "D3*2 G2*2",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "G",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27308,
+    "text": "G3 D3 | B2 C3 | D3 A2",
+    "timing": "micro"
+   },
+   "name": "delayed"
+  },
+  {
+   "cfg": {
+    "bpm": 88,
+    "finish": "C3*2 F3*2",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "F",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27309,
+    "text": "F2 G2 | Bb2 C3 | D3 G2:6",
+    "timing": "micro"
+   },
+   "name": "low_sixth"
+  },
+  {
+   "cfg": {
+    "bpm": 105,
+    "finish": "C3*2 F3*2",
+    "florid": 0.25,
+    "instrument": "organ",
+    "key": "F",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27310,
+    "text": "F2 G2 | Bb2 C3 | D3 G2:6",
+    "timing": "micro"
+   },
+   "name": "low_sixth"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "C3*2 F3*2",
+    "florid": 0.5,
+    "instrument": "harpsichord",
+    "key": "F",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "couperin",
+    "seed": 27311,
+    "text": "F2 G2 | Bb2 C3 | D3 G2:6",
+    "timing": "micro"
+   },
+   "name": "low_sixth"
+  },
+  {
+   "cfg": {
+    "bpm": 100,
+    "finish": "C3*2 F3*2",
+    "florid": 0,
+    "instrument": "harpsichord",
+    "key": "F",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27312,
+    "text": "F2 G2 | Bb2 C3 | D3 G2:6",
+    "timing": "micro"
+   },
+   "name": "low_sixth"
+  },
+  {
+   "cfg": {
+    "bpm": 88,
+    "finish": "A2:#*2 D3*2",
+    "florid": 0,
+    "instrument": "harpsichord",
+    "key": "Dm",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27313,
+    "text": "D3 Bb2 | G2 A2 | C3 E3",
+    "timing": "micro"
+   },
+   "name": "late_bass"
+  },
+  {
+   "cfg": {
+    "bpm": 105,
+    "finish": "A2:#*2 D3*2",
+    "florid": 0.25,
+    "instrument": "harpsichord",
+    "key": "Dm",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27314,
+    "text": "D3 Bb2 | G2 A2 | C3 E3",
+    "timing": "micro"
+   },
+   "name": "late_bass"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "A2:#*2 D3*2",
+    "florid": 0.5,
+    "instrument": "organ",
+    "key": "Dm",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "couperin",
+    "seed": 27315,
+    "text": "D3 Bb2 | G2 A2 | C3 E3",
+    "timing": "micro"
+   },
+   "name": "late_bass"
+  },
+  {
+   "cfg": {
+    "bpm": 100,
+    "finish": "A2:#*2 D3*2",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "Dm",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27316,
+    "text": "D3 Bb2 | G2 A2 | C3 E3",
+    "timing": "micro"
+   },
+   "name": "late_bass"
+  },
+  {
+   "cfg": {
+    "bpm": 88,
+    "finish": "G2*3 C3*3",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "C",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27317,
+    "text": "C3*2 E3 | A3 D3*2 | F3*2 D3",
+    "timing": "micro"
+   },
+   "name": "rising"
+  },
+  {
+   "cfg": {
+    "bpm": 105,
+    "finish": "G2*3 C3*3",
+    "florid": 0.25,
+    "instrument": "organ",
+    "key": "C",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27318,
+    "text": "C3*2 E3 | A3 D3*2 | F3*2 D3",
+    "timing": "micro"
+   },
+   "name": "rising"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "G2*3 C3*3",
+    "florid": 0.5,
+    "instrument": "harpsichord",
+    "key": "C",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "couperin",
+    "seed": 27319,
+    "text": "C3*2 E3 | A3 D3*2 | F3*2 D3",
+    "timing": "micro"
+   },
+   "name": "rising"
+  },
+  {
+   "cfg": {
+    "bpm": 100,
+    "finish": "G2*3 C3*3",
+    "florid": 0,
+    "instrument": "harpsichord",
+    "key": "C",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27320,
+    "text": "C3*2 E3 | A3 D3*2 | F3*2 D3",
+    "timing": "micro"
+   },
+   "name": "rising"
+  },
+  {
+   "cfg": {
+    "bpm": 88,
+    "finish": "A2*3 D3*3",
+    "florid": 0,
+    "instrument": "harpsichord",
+    "key": "D",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27321,
+    "text": "D3 A2*2 | G2 F#2:6*2 | A2:64*2 E3",
+    "timing": "micro"
+   },
+   "name": "second_inversion"
+  },
+  {
+   "cfg": {
+    "bpm": 105,
+    "finish": "A2*3 D3*3",
+    "florid": 0.25,
+    "instrument": "harpsichord",
+    "key": "D",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27322,
+    "text": "D3 A2*2 | G2 F#2:6*2 | A2:64*2 E3",
+    "timing": "micro"
+   },
+   "name": "second_inversion"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "A2*3 D3*3",
+    "florid": 0.5,
+    "instrument": "organ",
+    "key": "D",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "couperin",
+    "seed": 27323,
+    "text": "D3 A2*2 | G2 F#2:6*2 | A2:64*2 E3",
+    "timing": "micro"
+   },
+   "name": "second_inversion"
+  },
+  {
+   "cfg": {
+    "bpm": 100,
+    "finish": "A2*3 D3*3",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "D",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27324,
+    "text": "D3 A2*2 | G2 F#2:6*2 | A2:64*2 E3",
+    "timing": "micro"
+   },
+   "name": "second_inversion"
+  },
+  {
+   "cfg": {
+    "bpm": 88,
+    "finish": "C3*3 F3*3",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "F",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27325,
+    "text": "F3*2 E3:6 | C3 Bb2*2 | D3*2 G2",
+    "timing": "micro"
+   },
+   "name": "dropped"
+  },
+  {
+   "cfg": {
+    "bpm": 105,
+    "finish": "C3*3 F3*3",
+    "florid": 0.25,
+    "instrument": "organ",
+    "key": "F",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27326,
+    "text": "F3*2 E3:6 | C3 Bb2*2 | D3*2 G2",
+    "timing": "micro"
+   },
+   "name": "dropped"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "C3*3 F3*3",
+    "florid": 0.5,
+    "instrument": "harpsichord",
+    "key": "F",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "couperin",
+    "seed": 27327,
+    "text": "F3*2 E3:6 | C3 Bb2*2 | D3*2 G2",
+    "timing": "micro"
+   },
+   "name": "dropped"
+  },
+  {
+   "cfg": {
+    "bpm": 100,
+    "finish": "C3*3 F3*3",
+    "florid": 0,
+    "instrument": "harpsichord",
+    "key": "F",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27328,
+    "text": "F3*2 E3:6 | C3 Bb2*2 | D3*2 G2",
+    "timing": "micro"
+   },
+   "name": "dropped"
+  },
+  {
+   "cfg": {
+    "bpm": 88,
+    "finish": "F#2:#*3 B2*3",
+    "florid": 0,
+    "instrument": "harpsichord",
+    "key": "Bm",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27329,
+    "text": "B2 A2*2 | D3 E3*2 | D3 C#3:6*2",
+    "timing": "micro"
+   },
+   "name": "brief"
+  },
+  {
+   "cfg": {
+    "bpm": 105,
+    "finish": "F#2:#*3 B2*3",
+    "florid": 0.25,
+    "instrument": "harpsichord",
+    "key": "Bm",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27330,
+    "text": "B2 A2*2 | D3 E3*2 | D3 C#3:6*2",
+    "timing": "micro"
+   },
+   "name": "brief"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "F#2:#*3 B2*3",
+    "florid": 0.5,
+    "instrument": "organ",
+    "key": "Bm",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "couperin",
+    "seed": 27331,
+    "text": "B2 A2*2 | D3 E3*2 | D3 C#3:6*2",
+    "timing": "micro"
+   },
+   "name": "brief"
+  },
+  {
+   "cfg": {
+    "bpm": 100,
+    "finish": "F#2:#*3 B2*3",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "Bm",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27332,
+    "text": "B2 A2*2 | D3 E3*2 | D3 C#3:6*2",
+    "timing": "micro"
+   },
+   "name": "brief"
+  },
+  {
+   "cfg": {
+    "bpm": 88,
+    "finish": "E2:#*3 A2*3",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "Am",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27333,
+    "text": "A2*1.5 D3*1.5 | F3*1.5 E3*1.5 | D3*1.5 B2*1.5",
+    "timing": "micro"
+   },
+   "name": "up"
+  },
+  {
+   "cfg": {
+    "bpm": 105,
+    "finish": "E2:#*3 A2*3",
+    "florid": 0.25,
+    "instrument": "organ",
+    "key": "Am",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27334,
+    "text": "A2*1.5 D3*1.5 | F3*1.5 E3*1.5 | D3*1.5 B2*1.5",
+    "timing": "micro"
+   },
+   "name": "up"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "E2:#*3 A2*3",
+    "florid": 0.5,
+    "instrument": "harpsichord",
+    "key": "Am",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "couperin",
+    "seed": 27335,
+    "text": "A2*1.5 D3*1.5 | F3*1.5 E3*1.5 | D3*1.5 B2*1.5",
+    "timing": "micro"
+   },
+   "name": "up"
+  },
+  {
+   "cfg": {
+    "bpm": 100,
+    "finish": "E2:#*3 A2*3",
+    "florid": 0,
+    "instrument": "harpsichord",
+    "key": "Am",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27336,
+    "text": "A2*1.5 D3*1.5 | F3*1.5 E3*1.5 | D3*1.5 B2*1.5",
+    "timing": "micro"
+   },
+   "name": "up"
+  },
+  {
+   "cfg": {
+    "bpm": 88,
+    "finish": "A2*3 D3*3",
+    "florid": 0,
+    "instrument": "harpsichord",
+    "key": "D",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27337,
+    "text": "D3*1.5 G2*1.5 | E2*1.5 A2*1.5 | G2*1.5 E3*1.5",
+    "timing": "micro"
+   },
+   "name": "circle"
+  },
+  {
+   "cfg": {
+    "bpm": 105,
+    "finish": "A2*3 D3*3",
+    "florid": 0.25,
+    "instrument": "harpsichord",
+    "key": "D",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27338,
+    "text": "D3*1.5 G2*1.5 | E2*1.5 A2*1.5 | G2*1.5 E3*1.5",
+    "timing": "micro"
+   },
+   "name": "circle"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "A2*3 D3*3",
+    "florid": 0.5,
+    "instrument": "organ",
+    "key": "D",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "couperin",
+    "seed": 27339,
+    "text": "D3*1.5 G2*1.5 | E2*1.5 A2*1.5 | G2*1.5 E3*1.5",
+    "timing": "micro"
+   },
+   "name": "circle"
+  },
+  {
+   "cfg": {
+    "bpm": 100,
+    "finish": "A2*3 D3*3",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "D",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27340,
+    "text": "D3*1.5 G2*1.5 | E2*1.5 A2*1.5 | G2*1.5 E3*1.5",
+    "timing": "micro"
+   },
+   "name": "circle"
+  },
+  {
+   "cfg": {
+    "bpm": 88,
+    "finish": "G2*3 C3*3",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "C",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27341,
+    "text": "C3*1.5 G3*1.5 | A3*1.5 F3*1.5 | G2*1.5 D2*1.5",
+    "timing": "micro"
+   },
+   "name": "over"
+  },
+  {
+   "cfg": {
+    "bpm": 105,
+    "finish": "G2*3 C3*3",
+    "florid": 0.25,
+    "instrument": "organ",
+    "key": "C",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27342,
+    "text": "C3*1.5 G3*1.5 | A3*1.5 F3*1.5 | G2*1.5 D2*1.5",
+    "timing": "micro"
+   },
+   "name": "over"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "G2*3 C3*3",
+    "florid": 0.5,
+    "instrument": "harpsichord",
+    "key": "C",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "couperin",
+    "seed": 27343,
+    "text": "C3*1.5 G3*1.5 | A3*1.5 F3*1.5 | G2*1.5 D2*1.5",
+    "timing": "micro"
+   },
+   "name": "over"
+  },
+  {
+   "cfg": {
+    "bpm": 100,
+    "finish": "G2*3 C3*3",
+    "florid": 0,
+    "instrument": "harpsichord",
+    "key": "C",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27344,
+    "text": "C3*1.5 G3*1.5 | A3*1.5 F3*1.5 | G2*1.5 D2*1.5",
+    "timing": "micro"
+   },
+   "name": "over"
+  },
+  {
+   "cfg": {
+    "bpm": 88,
+    "finish": "B2:#*3 E3*3",
+    "florid": 0,
+    "instrument": "harpsichord",
+    "key": "Em",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27345,
+    "text": "E2*1.5 G2*1.5 | B2*1.5 D3*1.5 | G3*1.5 F#3:6*1.5",
+    "timing": "micro"
+   },
+   "name": "minor"
+  },
+  {
+   "cfg": {
+    "bpm": 105,
+    "finish": "B2:#*3 E3*3",
+    "florid": 0.25,
+    "instrument": "harpsichord",
+    "key": "Em",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27346,
+    "text": "E2*1.5 G2*1.5 | B2*1.5 D3*1.5 | G3*1.5 F#3:6*1.5",
+    "timing": "micro"
+   },
+   "name": "minor"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "B2:#*3 E3*3",
+    "florid": 0.5,
+    "instrument": "organ",
+    "key": "Em",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "couperin",
+    "seed": 27347,
+    "text": "E2*1.5 G2*1.5 | B2*1.5 D3*1.5 | G3*1.5 F#3:6*1.5",
+    "timing": "micro"
+   },
+   "name": "minor"
+  },
+  {
+   "cfg": {
+    "bpm": 100,
+    "finish": "B2:#*3 E3*3",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "Em",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27348,
+    "text": "E2*1.5 G2*1.5 | B2*1.5 D3*1.5 | G3*1.5 F#3:6*1.5",
+    "timing": "micro"
+   },
+   "name": "minor"
+  },
+  {
+   "cfg": {
+    "bpm": 88,
+    "finish": "G2*4 C3*4",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "C",
+    "meter": "4/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27349,
+    "text": "C3*2 E3 F3 | C3*2 B2:6 D3",
+    "timing": "micro"
+   },
+   "name": "landing"
+  },
+  {
+   "cfg": {
+    "bpm": 105,
+    "finish": "G2*4 C3*4",
+    "florid": 0.25,
+    "instrument": "organ",
+    "key": "C",
+    "meter": "4/4",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27350,
+    "text": "C3*2 E3 F3 | C3*2 B2:6 D3",
+    "timing": "micro"
+   },
+   "name": "landing"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "G2*4 C3*4",
+    "florid": 0.5,
+    "instrument": "harpsichord",
+    "key": "C",
+    "meter": "4/4",
+    "passes": 2,
+    "school": "couperin",
+    "seed": 27351,
+    "text": "C3*2 E3 F3 | C3*2 B2:6 D3",
+    "timing": "micro"
+   },
+   "name": "landing"
+  },
+  {
+   "cfg": {
+    "bpm": 100,
+    "finish": "G2*4 C3*4",
+    "florid": 0,
+    "instrument": "harpsichord",
+    "key": "C",
+    "meter": "4/4",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27352,
+    "text": "C3*2 E3 F3 | C3*2 B2:6 D3",
+    "timing": "micro"
+   },
+   "name": "landing"
+  },
+  {
+   "cfg": {
+    "bpm": 88,
+    "finish": "D3*4 G3*4",
+    "florid": 0,
+    "instrument": "harpsichord",
+    "key": "G",
+    "meter": "4/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27353,
+    "text": "G3*2 E3 C3 | A2*2 D3 A3",
+    "timing": "micro"
+   },
+   "name": "upper"
+  },
+  {
+   "cfg": {
+    "bpm": 105,
+    "finish": "D3*4 G3*4",
+    "florid": 0.25,
+    "instrument": "harpsichord",
+    "key": "G",
+    "meter": "4/4",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27354,
+    "text": "G3*2 E3 C3 | A2*2 D3 A3",
+    "timing": "micro"
+   },
+   "name": "upper"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "D3*4 G3*4",
+    "florid": 0.5,
+    "instrument": "organ",
+    "key": "G",
+    "meter": "4/4",
+    "passes": 2,
+    "school": "couperin",
+    "seed": 27355,
+    "text": "G3*2 E3 C3 | A2*2 D3 A3",
+    "timing": "micro"
+   },
+   "name": "upper"
+  },
+  {
+   "cfg": {
+    "bpm": 100,
+    "finish": "D3*4 G3*4",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "G",
+    "meter": "4/4",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27356,
+    "text": "G3*2 E3 C3 | A2*2 D3 A3",
+    "timing": "micro"
+   },
+   "name": "upper"
+  },
+  {
+   "cfg": {
+    "bpm": 88,
+    "finish": "C3*4 F3*4",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "F",
+    "meter": "4/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27357,
+    "text": "F2 A2*2 Bb2 | C3*2 D3 G2",
+    "timing": "micro"
+   },
+   "name": "lower"
+  },
+  {
+   "cfg": {
+    "bpm": 105,
+    "finish": "C3*4 F3*4",
+    "florid": 0.25,
+    "instrument": "organ",
+    "key": "F",
+    "meter": "4/4",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27358,
+    "text": "F2 A2*2 Bb2 | C3*2 D3 G2",
+    "timing": "micro"
+   },
+   "name": "lower"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "C3*4 F3*4",
+    "florid": 0.5,
+    "instrument": "harpsichord",
+    "key": "F",
+    "meter": "4/4",
+    "passes": 2,
+    "school": "couperin",
+    "seed": 27359,
+    "text": "F2 A2*2 Bb2 | C3*2 D3 G2",
+    "timing": "micro"
+   },
+   "name": "lower"
+  },
+  {
+   "cfg": {
+    "bpm": 100,
+    "finish": "C3*4 F3*4",
+    "florid": 0,
+    "instrument": "harpsichord",
+    "key": "F",
+    "meter": "4/4",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27360,
+    "text": "F2 A2*2 Bb2 | C3*2 D3 G2",
+    "timing": "micro"
+   },
+   "name": "lower"
+  },
+  {
+   "cfg": {
+    "bpm": 88,
+    "finish": "A2:#*4 D3*4",
+    "florid": 0,
+    "instrument": "harpsichord",
+    "key": "Dm",
+    "meter": "4/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27361,
+    "text": "D3 G2*2 Bb2 | A2*2 F2 E2:6",
+    "timing": "micro"
+   },
+   "name": "pickup"
+  },
+  {
+   "cfg": {
+    "bpm": 105,
+    "finish": "A2:#*4 D3*4",
+    "florid": 0.25,
+    "instrument": "harpsichord",
+    "key": "Dm",
+    "meter": "4/4",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27362,
+    "text": "D3 G2*2 Bb2 | A2*2 F2 E2:6",
+    "timing": "micro"
+   },
+   "name": "pickup"
+  },
+  {
+   "cfg": {
+    "bpm": 78,
+    "finish": "A2:#*4 D3*4",
+    "florid": 0.5,
+    "instrument": "organ",
+    "key": "Dm",
+    "meter": "4/4",
+    "passes": 2,
+    "school": "couperin",
+    "seed": 27363,
+    "text": "D3 G2*2 Bb2 | A2*2 F2 E2:6",
+    "timing": "micro"
+   },
+   "name": "pickup"
+  },
+  {
+   "cfg": {
+    "bpm": 100,
+    "finish": "A2:#*4 D3*4",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "Dm",
+    "meter": "4/4",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27364,
+    "text": "D3 G2*2 Bb2 | A2*2 F2 E2:6",
+    "timing": "micro"
+   },
+   "name": "pickup"
+  }
+ ],
+ "pilot": [
+  {
+   "cfg": {
+    "bpm": 90,
+    "finish": "G2*2 C3*2",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "C",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27101,
+    "text": "C3 E3 | F3 D3 | B2:6 D3",
+    "timing": "micro"
+   },
+   "name": "arc"
+  },
+  {
+   "cfg": {
+    "bpm": 104,
+    "finish": "D3*2 G2*2",
+    "florid": 0.25,
+    "instrument": "organ",
+    "key": "G",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27106,
+    "text": "G3 B3 | A3 F#3:6 | D3 A2",
+    "timing": "micro"
+   },
+   "name": "skip"
+  },
+  {
+   "cfg": {
+    "bpm": 110,
+    "finish": "D3*2 G2*2",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "G",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27108,
+    "text": "G3 B3 | A3 F#3:6 | D3 A2",
+    "timing": "micro"
+   },
+   "name": "skip"
+  },
+  {
+   "cfg": {
+    "bpm": 90,
+    "finish": "E2:#*3 A2*3",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "Am",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27109,
+    "text": "A2 B2 C3 | E3 D3 F3 | D3 C3 B2:6",
+    "timing": "micro"
+   },
+   "name": "step"
+  }
+ ],
+ "player": "536b00dd570f59d865cc0a4dbb4ad68eade9ab7415224259b187fb2f68dd119c"
+}

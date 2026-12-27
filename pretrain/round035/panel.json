@@ -1,0 +1,6054 @@
+{
+ "summary": {
+  "base": {
+   "all": 65,
+   "joins": 179
+  },
+  "release": {
+   "all": 65,
+   "joins": 179
+  },
+  "earlier": {
+   "all": 82,
+   "joins": 219,
+   "changed": 17,
+   "changed_prefix": 12,
+   "new_omissions": 3,
+   "changed_fingers": 17
+  }
+ },
+ "results": [
+  {
+   "index": 0,
+   "design": "Dm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "075789c1f800425e65277095d2d87d1068c74002f9b9cb6966e6d30af8e375c9",
+    "correct": 2
+   }
+  },
+  {
+   "index": 1,
+   "design": "Dm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "49b8854e3509ab996b2a37da1b2ffecd779dfadd2e18c1a2ef6ac3bea303b619",
+    "correct": 2
+   }
+  },
+  {
+   "index": 2,
+   "design": "Dm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "9d55fcdb54cd323234ed4503872613b494fdaca5b588c8d3c8f79f68bbd5042d",
+    "correct": 2
+   }
+  },
+  {
+   "index": 3,
+   "design": "Dm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "902f15d27f001f4b544b0799eb2dfcdf1309fb5655797f119ee952c90eea3900",
+    "correct": 2
+   }
+  },
+  {
+   "index": 4,
+   "design": "Dm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "b8349340aff6064018e4f727d482409051ebedd23c4b1e4856488b7e41351c18",
+    "correct": 2
+   }
+  },
+  {
+   "index": 5,
+   "design": "Dm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "6f2202fc9063fa09bdbc91206f865258344fa455a6124867bbae7ddfc25c5309",
+    "correct": 2
+   }
+  },
+  {
+   "index": 6,
+   "design": "Dm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "a260c2a5cd9f12dc86efca6e6970e8c1f5a6c0a280e019bc2d9c7ead122e573b",
+    "correct": 2
+   }
+  },
+  {
+   "index": 7,
+   "design": "Dm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "c52e33b2b8b94ab1485051abc2191aadc3393a4b96ae31a49e18eab9a0f5a285",
+    "correct": 2
+   }
+  },
+  {
+   "index": 8,
+   "design": "Dm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "ad9730ab66a08c9d92fe9c9b36408e6d55188454ab74bf273280776cbbf24b75",
+    "correct": 1
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "ad9730ab66a08c9d92fe9c9b36408e6d55188454ab74bf273280776cbbf24b75",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 8640,
+      "distance": 0,
+      "whole": false,
+      "start": 8640
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": []
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "ad9730ab66a08c9d92fe9c9b36408e6d55188454ab74bf273280776cbbf24b75",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 7680,
+      "distance": 1,
+      "whole": false,
+      "start": 8640
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": []
+     }
+    ]
+   }
+  },
+  {
+   "index": 9,
+   "design": "Dm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "0283866d8b0fc2050ee8b9d2ebd983b8e7b56240113b6fdd8ae5f112adf4687e",
+    "correct": 2
+   }
+  },
+  {
+   "index": 10,
+   "design": "Dm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "edc61bb5bded0ee1ec3d1e20504a64e053bf2d9139798827ed820fafd2379a23",
+    "correct": 2
+   }
+  },
+  {
+   "index": 11,
+   "design": "Dm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "b59f4c8e9908bb50a32591e1d3b7e5789533d160a0135a2f4251f43fc9ea72ef",
+    "correct": 2
+   }
+  },
+  {
+   "index": 12,
+   "design": "Dm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "ced36ff672e06a0e256986408ed0d8a09d2da2dd02fe0480f8dcbc854e764b69",
+    "correct": 2
+   }
+  },
+  {
+   "index": 13,
+   "design": "Dm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "b6120caf8fa249f436df38db7571ef192cb60abdba4e4e04dd79679cd3e98eb5",
+    "correct": 2
+   }
+  },
+  {
+   "index": 14,
+   "design": "Dm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "cb4353a9aecb36b86dddff8692a1c75eff4a53ae6fe854c58c52011a64247ae6",
+    "correct": 2
+   }
+  },
+  {
+   "index": 15,
+   "design": "Dm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "e00b268941bee8f372d4c796d516a3a22d0ab4077390233598ebfd3841ffdf19",
+    "correct": 2
+   }
+  },
+  {
+   "index": 16,
+   "design": "Dm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "cf63243784b01e1998c7af2c88bc96f615d2ff0428a466d453a44ae8cd414cfc",
+    "correct": 2
+   }
+  },
+  {
+   "index": 17,
+   "design": "Dm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "6938bf2e740a2483616a53fd46d97bc1319188868dbe9ad8df87f4f3fac27777",
+    "correct": 2
+   }
+  },
+  {
+   "index": 18,
+   "design": "Dm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "294a25f12af3f6d0ca320734722e1e6c0af0aa927b41f636214a702c7fc8ba10",
+    "correct": 2
+   }
+  },
+  {
+   "index": 19,
+   "design": "Dm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "070f6027c1dfad2880bd3e64dd57d7723c0063f30d37b90814719c256949ab63",
+    "correct": 2
+   }
+  },
+  {
+   "index": 20,
+   "design": "Dm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "de81df0deaf1fcb277e655a22e00e8b2e599ed0f47d1d7a0b48575c56ee68207",
+    "correct": 2
+   }
+  },
+  {
+   "index": 21,
+   "design": "Dm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "f20456c2434f203d43d3479e0e97c7af468cfd70c2cc6fc89fc12e872b23a7c8",
+    "correct": 2
+   }
+  },
+  {
+   "index": 22,
+   "design": "Dm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "bbcdc7ab5d9cb9500df203cdb627e889e5c33236e8cf47198296074001c92adc",
+    "correct": 2
+   }
+  },
+  {
+   "index": 23,
+   "design": "Dm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     }
+    ],
+    "midi": "d4e4d93501afce31647c04ef90184ee7d325d59a431f65fa80d7837ee95852b2",
+    "correct": 2
+   }
+  },
+  {
+   "index": 24,
+   "design": "Fm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "4256fea4dcff9c2dd1e10b1779648a970458fad35ff9d6fde01409eaf6a7e782",
+    "correct": 1
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "4256fea4dcff9c2dd1e10b1779648a970458fad35ff9d6fde01409eaf6a7e782",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier finger",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       2
+      ]
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       2,
+       6,
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "eeed14ebcc78ef0cf61d5ead1938a022cf1319e8f52d09c1083106938d08eeb3",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 1440,
+      "distance": 1,
+      "whole": false,
+      "start": 2880,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [],
+    "added": [],
+    "removed": [],
+    "same_earlier_fingers": false,
+    "omissions": [],
+    "earlier_changed": [
+     [
+      2712,
+      2,
+      63
+     ]
+    ],
+    "total_added": 27,
+    "total_removed": 28
+   }
+  },
+  {
+   "index": 25,
+   "design": "Fm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "third"
+      ]
+     }
+    ],
+    "midi": "68c94eab1f39129fb9b6154bf788b2edba48cfb27fa3c7b8be0edd0eb10fc716",
+    "correct": 0
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "third"
+      ]
+     }
+    ],
+    "midi": "68c94eab1f39129fb9b6154bf788b2edba48cfb27fa3c7b8be0edd0eb10fc716",
+    "correct": 0,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier finger",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       2
+      ]
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       2,
+       6,
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "956dcaa55c2682c7a7425670fb26ed9ccfb2eaf386be27e2fdc87adcc971081d",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 1440,
+      "distance": 1,
+      "whole": false,
+      "start": 2880,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [],
+    "added": [],
+    "removed": [],
+    "same_earlier_fingers": false,
+    "omissions": [],
+    "earlier_changed": [
+     [
+      2712,
+      2,
+      63
+     ]
+    ],
+    "total_added": 38,
+    "total_removed": 40
+   }
+  },
+  {
+   "index": 26,
+   "design": "Fm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "ranks",
+       "tie",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "tie"
+      ]
+     }
+    ],
+    "midi": "bc0bf4abdde469f1200e636b81a5d42da9032c9224ce70861c01290897ce7800",
+    "correct": 0
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "ranks",
+       "tie",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "tie"
+      ]
+     }
+    ],
+    "midi": "bc0bf4abdde469f1200e636b81a5d42da9032c9224ce70861c01290897ce7800",
+    "correct": 0,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2,
+       6,
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "741e7e81f8612236c58baf997339cd66e4a8c6f39b55c4c7aa89ee1a6f69acff",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 1440,
+      "distance": 1,
+      "whole": false,
+      "start": 2880,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [],
+    "added": [
+     [
+      2391,
+      7486,
+      72,
+      2
+     ]
+    ],
+    "removed": [
+     [
+      2391,
+      3824,
+      72,
+      2
+     ]
+    ],
+    "same_earlier_fingers": false,
+    "omissions": [],
+    "earlier_changed": [
+     [
+      2391,
+      2,
+      72
+     ]
+    ],
+    "total_added": 34,
+    "total_removed": 40
+   }
+  },
+  {
+   "index": 27,
+   "design": "Fm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "ranks",
+       "tie",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "c7d2cd7645893d8fe935424022701e7ff48be9683be6c45c308db51ab49f31ae",
+    "correct": 1
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "ranks",
+       "tie",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "c7d2cd7645893d8fe935424022701e7ff48be9683be6c45c308db51ab49f31ae",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2,
+       6,
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "dee9f68374bf7bc447c836479b47d76303ad4cefe23a1002f290a5163df90ec0",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 1440,
+      "distance": 1,
+      "whole": false,
+      "start": 2880,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [],
+    "added": [
+     [
+      2391,
+      7486,
+      72,
+      2
+     ]
+    ],
+    "removed": [
+     [
+      2391,
+      3824,
+      72,
+      2
+     ]
+    ],
+    "same_earlier_fingers": false,
+    "omissions": [],
+    "earlier_changed": [
+     [
+      2391,
+      2,
+      72
+     ]
+    ],
+    "total_added": 19,
+    "total_removed": 28
+   }
+  },
+  {
+   "index": 28,
+   "design": "Fm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "tie"
+      ]
+     }
+    ],
+    "midi": "a3f27313cb27f7a99cfd0853760ee9d290eadbee1c79168c5e901b1b57ace147",
+    "correct": 0
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "tie"
+      ]
+     }
+    ],
+    "midi": "a3f27313cb27f7a99cfd0853760ee9d290eadbee1c79168c5e901b1b57ace147",
+    "correct": 0,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     }
+    ],
+    "proposals": [
+     [
+      1,
+      1520,
+      77,
+      1820,
+      2203
+     ]
+    ],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2,
+       6,
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "b601d51eedeb649ae51fec9c9c00d735b901bf123d03630bad039ab3eea6b22a",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 1440,
+      "distance": 1,
+      "whole": false,
+      "start": 2880,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [],
+    "added": [
+     [
+      1501,
+      2722,
+      84,
+      2
+     ]
+    ],
+    "removed": [
+     [
+      1501,
+      2726,
+      84,
+      2
+     ]
+    ],
+    "same_earlier_fingers": false,
+    "omissions": [],
+    "earlier_changed": [
+     [
+      1501,
+      2,
+      84
+     ],
+     [
+      2226,
+      2,
+      79
+     ],
+     [
+      2385,
+      2,
+      77
+     ],
+     [
+      2558,
+      2,
+      75
+     ],
+     [
+      2722,
+      2,
+      73
+     ]
+    ],
+    "total_added": 30,
+    "total_removed": 40
+   }
+  },
+  {
+   "index": 29,
+   "design": "Fm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "tie",
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "8527db8272a6ad12ce62d5c61dda6f7368cf2ecf3a0540cf6a57216357a25d6a",
+    "correct": 1
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "tie",
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "8527db8272a6ad12ce62d5c61dda6f7368cf2ecf3a0540cf6a57216357a25d6a",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     }
+    ],
+    "proposals": [
+     [
+      1,
+      1520,
+      77,
+      1820,
+      2203
+     ]
+    ],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2,
+       6,
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "6a6e4de8e6a16e73844094d86fca925365f4188bd935c59ac13eab780fbd736d",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 1440,
+      "distance": 1,
+      "whole": false,
+      "start": 2880,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [],
+    "added": [
+     [
+      1501,
+      2722,
+      84,
+      2
+     ]
+    ],
+    "removed": [
+     [
+      1501,
+      2726,
+      84,
+      2
+     ]
+    ],
+    "same_earlier_fingers": false,
+    "omissions": [],
+    "earlier_changed": [
+     [
+      1501,
+      2,
+      84
+     ],
+     [
+      2226,
+      2,
+      79
+     ],
+     [
+      2385,
+      2,
+      77
+     ],
+     [
+      2558,
+      2,
+      75
+     ],
+     [
+      2722,
+      2,
+      73
+     ]
+    ],
+    "total_added": 34,
+    "total_removed": 48
+   }
+  },
+  {
+   "index": 30,
+   "design": "Fm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "cc700907f106b90f510b9bc28f4b90c554c5f01212a47258383bcc96b4f9d2c5",
+    "correct": 3
+   }
+  },
+  {
+   "index": 31,
+   "design": "Fm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "619b5a92ddc28b53f5d55bad4a86eb1e791bf91e39a5e82848c186bfb321d2b5",
+    "correct": 3
+   }
+  },
+  {
+   "index": 32,
+   "design": "Fm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "ranks",
+       "tie"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "ranks",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "74770c2c103877c99fb25795d793778e0338e4b035b918d925c3a399594715df",
+    "correct": 1
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "ranks",
+       "tie"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "ranks",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "74770c2c103877c99fb25795d793778e0338e4b035b918d925c3a399594715df",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 8640,
+      "distance": 0,
+      "whole": false,
+      "start": 8640
+     },
+     {
+      "cut": 8640,
+      "distance": 0,
+      "whole": false,
+      "start": 8640
+     },
+     {
+      "cut": 8640,
+      "distance": 0,
+      "whole": false,
+      "start": 8640
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       6
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       6,
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "ranks",
+       "tie"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "ranks",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "74770c2c103877c99fb25795d793778e0338e4b035b918d925c3a399594715df",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 7200,
+      "distance": 1,
+      "whole": false,
+      "start": 8640
+     },
+     {
+      "cut": 7200,
+      "distance": 1,
+      "whole": false,
+      "start": 8640
+     },
+     {
+      "cut": 7200,
+      "distance": 1,
+      "whole": false,
+      "start": 8640
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       6
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       6,
+       10
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "index": 33,
+   "design": "Fm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "tie",
+       "third"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "third"
+      ]
+     }
+    ],
+    "midi": "57467534508cddf7a88e77be02458116e689c483a52ac05452cda229f7f49218",
+    "correct": 0
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "tie",
+       "third"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "third"
+      ]
+     }
+    ],
+    "midi": "57467534508cddf7a88e77be02458116e689c483a52ac05452cda229f7f49218",
+    "correct": 0,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2,
+       6,
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "a2050e1350c2bf9a83d832c9f35236000ffc19f21856a95380fd42f5140e2c80",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 1440,
+      "distance": 1,
+      "whole": false,
+      "start": 2880,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [],
+    "added": [
+     [
+      1440,
+      20117,
+      72,
+      2
+     ]
+    ],
+    "removed": [
+     [
+      1440,
+      4032,
+      72,
+      2
+     ]
+    ],
+    "same_earlier_fingers": false,
+    "omissions": [],
+    "earlier_changed": [
+     [
+      1440,
+      2,
+      72
+     ]
+    ],
+    "total_added": 32,
+    "total_removed": 56
+   }
+  },
+  {
+   "index": 34,
+   "design": "Fm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "tie"
+      ]
+     }
+    ],
+    "midi": "1bbb709c8d106c85c5885e48c3fcbb504923e8a27616af3edaf1240bfe2e7c36",
+    "correct": 2
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "tie"
+      ]
+     }
+    ],
+    "midi": "1bbb709c8d106c85c5885e48c3fcbb504923e8a27616af3edaf1240bfe2e7c36",
+    "correct": 2,
+    "attempts": [
+     {
+      "cut": 14400,
+      "distance": 0,
+      "whole": false,
+      "start": 14400
+     },
+     {
+      "cut": 14400,
+      "distance": 0,
+      "whole": false,
+      "start": 14400
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "tie"
+      ]
+     }
+    ],
+    "midi": "1bbb709c8d106c85c5885e48c3fcbb504923e8a27616af3edaf1240bfe2e7c36",
+    "correct": 2,
+    "attempts": [
+     {
+      "cut": 12960,
+      "distance": 1,
+      "whole": false,
+      "start": 14400
+     },
+     {
+      "cut": 12960,
+      "distance": 1,
+      "whole": false,
+      "start": 14400
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       10
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "index": 35,
+   "design": "Fm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "ca595f443c61a11d421b36e7358fd29500a6c9784d12f655f5cbcefefc64941b",
+    "correct": 3
+   }
+  },
+  {
+   "index": 36,
+   "design": "Fm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "c2c0571a7937b01603c7fd7fbd3d1ded6625cc26cc04888da4be4eac8852e08e",
+    "correct": 1
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "c2c0571a7937b01603c7fd7fbd3d1ded6625cc26cc04888da4be4eac8852e08e",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier finger",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       2
+      ]
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       2,
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "4d1a6ceb2c36d4113cb8b60bf9c6ccddb01acd2f982972f249b1742f164d340f",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 1440,
+      "distance": 1,
+      "whole": false,
+      "start": 2880,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [],
+    "added": [],
+    "removed": [],
+    "same_earlier_fingers": false,
+    "omissions": [],
+    "earlier_changed": [
+     [
+      2717,
+      2,
+      63
+     ]
+    ],
+    "total_added": 23,
+    "total_removed": 17
+   }
+  },
+  {
+   "index": 37,
+   "design": "Fm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "third"
+      ]
+     }
+    ],
+    "midi": "09febb0e3ba75f06ffc657495057c05b1c0bbe4a93bbff1f6c58ca741e57e2d5",
+    "correct": 0
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "third"
+      ]
+     }
+    ],
+    "midi": "09febb0e3ba75f06ffc657495057c05b1c0bbe4a93bbff1f6c58ca741e57e2d5",
+    "correct": 0,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier finger",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       2
+      ]
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       2,
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "d8ea3d96d14e9ec9cac56fae936344c6575dedf075b59d8fe3f5b47390f3bf1d",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 1440,
+      "distance": 1,
+      "whole": false,
+      "start": 2880,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [],
+    "added": [],
+    "removed": [],
+    "same_earlier_fingers": false,
+    "omissions": [],
+    "earlier_changed": [
+     [
+      2717,
+      2,
+      63
+     ]
+    ],
+    "total_added": 23,
+    "total_removed": 24
+   }
+  },
+  {
+   "index": 38,
+   "design": "Fm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "ranks",
+       "tie",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "tie"
+      ]
+     }
+    ],
+    "midi": "352ead7063e1a531e5d92ee86ab6fc1b147a4d00e3b52793fd5a118dfe1a4ed8",
+    "correct": 0
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "ranks",
+       "tie",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "tie"
+      ]
+     }
+    ],
+    "midi": "352ead7063e1a531e5d92ee86ab6fc1b147a4d00e3b52793fd5a118dfe1a4ed8",
+    "correct": 0,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2,
+       6,
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "3dfe56b3fffe570138e1b24977fd1e95cc2f5a0df2748d7bfcc80b014c0edc38",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 1440,
+      "distance": 1,
+      "whole": false,
+      "start": 2880,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [],
+    "added": [
+     [
+      2070,
+      7486,
+      72,
+      2
+     ]
+    ],
+    "removed": [
+     [
+      2070,
+      3811,
+      72,
+      2
+     ]
+    ],
+    "same_earlier_fingers": false,
+    "omissions": [],
+    "earlier_changed": [
+     [
+      2070,
+      2,
+      72
+     ]
+    ],
+    "total_added": 25,
+    "total_removed": 25
+   }
+  },
+  {
+   "index": 39,
+   "design": "Fm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "ranks",
+       "tie",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "tie",
+       "third"
+      ]
+     }
+    ],
+    "midi": "d77037cd3e748e75751c90561164a3a364d100d4febac37cba0bf0b76e948753",
+    "correct": 0
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "ranks",
+       "tie",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "tie",
+       "third"
+      ]
+     }
+    ],
+    "midi": "d77037cd3e748e75751c90561164a3a364d100d4febac37cba0bf0b76e948753",
+    "correct": 0,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2,
+       6,
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "4645565b282212d5bd2bf5304570bced16e8a7785f781dac114e7462b132e514",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 1440,
+      "distance": 1,
+      "whole": false,
+      "start": 2880,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [],
+    "added": [
+     [
+      2070,
+      7486,
+      72,
+      2
+     ]
+    ],
+    "removed": [
+     [
+      2070,
+      3811,
+      72,
+      2
+     ]
+    ],
+    "same_earlier_fingers": false,
+    "omissions": [],
+    "earlier_changed": [
+     [
+      2070,
+      2,
+      72
+     ]
+    ],
+    "total_added": 24,
+    "total_removed": 26
+   }
+  },
+  {
+   "index": 40,
+   "design": "Fm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "tie"
+      ]
+     }
+    ],
+    "midi": "72ec095b7d562b16f096e1816941e9fe9a7895da3c35f780cc5036b3a98c55a7",
+    "correct": 1
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "tie"
+      ]
+     }
+    ],
+    "midi": "72ec095b7d562b16f096e1816941e9fe9a7895da3c35f780cc5036b3a98c55a7",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2,
+       6,
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "32aa5550f6b58140122d17dd8a144a44f4863d00d9ab05aceb6782051d6cab79",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 1440,
+      "distance": 1,
+      "whole": false,
+      "start": 2880,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [],
+    "added": [
+     [
+      1501,
+      2664,
+      84,
+      2
+     ],
+     [
+      2495,
+      2623,
+      75,
+      2
+     ]
+    ],
+    "removed": [
+     [
+      1501,
+      2756,
+      84,
+      2
+     ],
+     [
+      2495,
+      2635,
+      75,
+      2
+     ]
+    ],
+    "same_earlier_fingers": false,
+    "omissions": [],
+    "earlier_changed": [
+     [
+      1501,
+      2,
+      84
+     ],
+     [
+      2495,
+      2,
+      75
+     ],
+     [
+      2664,
+      2,
+      73
+     ]
+    ],
+    "total_added": 30,
+    "total_removed": 33
+   }
+  },
+  {
+   "index": 41,
+   "design": "Fm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "tie"
+      ]
+     }
+    ],
+    "midi": "bc26841f8bbc58d468f4c4d0d4934e2d3a2d456082d2854f6163a32538c0242f",
+    "correct": 0
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "tie"
+      ]
+     }
+    ],
+    "midi": "bc26841f8bbc58d468f4c4d0d4934e2d3a2d456082d2854f6163a32538c0242f",
+    "correct": 0,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2,
+       6,
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "b1e0757c9088e639a61e2782e6f42282b5078b56604f631967173e6d7eede048",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 1440,
+      "distance": 1,
+      "whole": false,
+      "start": 2880,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [],
+    "added": [
+     [
+      1501,
+      2664,
+      84,
+      2
+     ],
+     [
+      2495,
+      2623,
+      75,
+      2
+     ]
+    ],
+    "removed": [
+     [
+      1501,
+      2756,
+      84,
+      2
+     ],
+     [
+      2495,
+      2635,
+      75,
+      2
+     ]
+    ],
+    "same_earlier_fingers": false,
+    "omissions": [],
+    "earlier_changed": [
+     [
+      1501,
+      2,
+      84
+     ],
+     [
+      2495,
+      2,
+      75
+     ],
+     [
+      2664,
+      2,
+      73
+     ]
+    ],
+    "total_added": 30,
+    "total_removed": 36
+   }
+  },
+  {
+   "index": 42,
+   "design": "Fm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "a5be8e60cc906d984da201720b5cc4798c2327af955752240cddbffab19ff789",
+    "correct": 3
+   }
+  },
+  {
+   "index": 43,
+   "design": "Fm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "third"
+      ]
+     }
+    ],
+    "midi": "80feb058437a9f7b69c6e0a12b0c64f6dba079e2c73607914ccc73b496546434",
+    "correct": 2
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "third"
+      ]
+     }
+    ],
+    "midi": "80feb058437a9f7b69c6e0a12b0c64f6dba079e2c73607914ccc73b496546434",
+    "correct": 2,
+    "attempts": [
+     {
+      "cut": 14400,
+      "distance": 0,
+      "whole": false,
+      "start": 14400
+     },
+     {
+      "cut": 14400,
+      "distance": 0,
+      "whole": false,
+      "start": 14400
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "96707a66dbb55e393c2aa75477a9d075a551d44ec84027ea6584f80618abb5eb",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 12960,
+      "distance": 1,
+      "whole": false,
+      "start": 14400
+     },
+     {
+      "cut": 12960,
+      "distance": 1,
+      "whole": false,
+      "start": 14400,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     }
+    ],
+    "added": [
+     [
+      13166,
+      13301,
+      67,
+      2
+     ],
+     [
+      13337,
+      13500,
+      68,
+      2
+     ],
+     [
+      13536,
+      13721,
+      67,
+      2
+     ],
+     [
+      13777,
+      13900,
+      65,
+      2
+     ],
+     [
+      13962,
+      14130,
+      67,
+      2
+     ],
+     [
+      14170,
+      14388,
+      68,
+      2
+     ]
+    ],
+    "removed": [],
+    "same_earlier_fingers": false,
+    "omissions": [
+     10
+    ],
+    "earlier_changed": [],
+    "total_added": 13,
+    "total_removed": 15
+   }
+  },
+  {
+   "index": 44,
+   "design": "Fm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "90e9960933905cb54ff249aa3fd760792e3217ea6c2b63a4218a8af9478a23f0",
+    "correct": 3
+   }
+  },
+  {
+   "index": 45,
+   "design": "Fm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "third"
+      ]
+     }
+    ],
+    "midi": "3e1762d7acb420b679aacadc50c1d02e3170f33da87684bcabff8eb5a7f500dc",
+    "correct": 1
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": [
+       "third"
+      ]
+     }
+    ],
+    "midi": "3e1762d7acb420b679aacadc50c1d02e3170f33da87684bcabff8eb5a7f500dc",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     },
+     {
+      "cut": 2880,
+      "distance": 0,
+      "whole": false,
+      "start": 2880
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       2,
+       6,
+       10
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "6d62dbd0aa558c6749b2ab2c866de5a2c7708b5ebf3bf309b134e257d8ec6c2f",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 1440,
+      "distance": 1,
+      "whole": false,
+      "start": 2880,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [],
+    "added": [
+     [
+      1440,
+      20117,
+      72,
+      2
+     ]
+    ],
+    "removed": [
+     [
+      1440,
+      11353,
+      72,
+      2
+     ]
+    ],
+    "same_earlier_fingers": false,
+    "omissions": [],
+    "earlier_changed": [
+     [
+      1440,
+      2,
+      72
+     ]
+    ],
+    "total_added": 24,
+    "total_removed": 40
+   }
+  },
+  {
+   "index": 46,
+   "design": "Fm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "8f858a7a4505181d6f874985c306c31ba154330bab908b922c33501cb6f7cdd3",
+    "correct": 3
+   }
+  },
+  {
+   "index": 47,
+   "design": "Fm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 2,
+      "errors": []
+     },
+     {
+      "slot": 6,
+      "errors": []
+     },
+     {
+      "slot": 10,
+      "errors": []
+     }
+    ],
+    "midi": "603e641529b3b92e9d9547f39957705fdb9c2180ecd58b2ac816d361e21f051c",
+    "correct": 3
+   }
+  },
+  {
+   "index": 48,
+   "design": "Bm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "44a1bb2db8dc4ed013a73198d0f418e47ea533feda47ffc954e03f5222269801",
+    "correct": 2
+   }
+  },
+  {
+   "index": 49,
+   "design": "Bm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "db2ba6e7e920168ba4fb37511e434d914d6691d169daa9ae590386ebc79f8ed5",
+    "correct": 2
+   }
+  },
+  {
+   "index": 50,
+   "design": "Bm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "873d1d199dc09953b57d1558c1be11c687a5febbc50cb74d84b17c9687843801",
+    "correct": 2
+   }
+  },
+  {
+   "index": 51,
+   "design": "Bm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "f98a252b2a61b0b2c99ac9a26f741aafff235660c3b7ef3f3f6b271092bc91a8",
+    "correct": 2
+   }
+  },
+  {
+   "index": 52,
+   "design": "Bm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "766a7fd3f1f04e5eef35b3abfa9c24f0699fcc96f57ef36c42abd52c32ed1da4",
+    "correct": 0
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "766a7fd3f1f04e5eef35b3abfa9c24f0699fcc96f57ef36c42abd52c32ed1da4",
+    "correct": 0,
+    "attempts": [
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": []
+     },
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": [
+       3
+      ]
+     },
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": [
+       3,
+       8
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "766a7fd3f1f04e5eef35b3abfa9c24f0699fcc96f57ef36c42abd52c32ed1da4",
+    "correct": 0,
+    "attempts": [
+     {
+      "cut": 1920,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 1920,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 1920,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": []
+     },
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": [
+       3
+      ]
+     },
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": [
+       3,
+       8
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "index": 53,
+   "design": "Bm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "5ec3afe59100ed7858e0bd58ca560446f299a39fac5eaca1d5faf412698c916e",
+    "correct": 2
+   }
+  },
+  {
+   "index": 54,
+   "design": "Bm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "7bcaf095b5a05826d10e30bd4fe601925e20f1176bdeab44524172b6f30766b8",
+    "correct": 2
+   }
+  },
+  {
+   "index": 55,
+   "design": "Bm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "3151e0e6baf2f5944b8d5eb7ca7bb509158bfaa4b2906cb87eb57b7288479795",
+    "correct": 2
+   }
+  },
+  {
+   "index": 56,
+   "design": "Bm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "3a17f5599e264a0fe88a51f09d911ad50cbe9d8b83acd0e85afb84f33e119718",
+    "correct": 2
+   }
+  },
+  {
+   "index": 57,
+   "design": "Bm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "04cb55580e05759b23520ae00f4ea17a3d3a9698e147e9ead5a1d23299f73438",
+    "correct": 2
+   }
+  },
+  {
+   "index": 58,
+   "design": "Bm",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "2e4e3b6505dc4676713eecdbfb701364ee04728d8ac088ccf09728d40c65e89d",
+    "correct": 2
+   }
+  },
+  {
+   "index": 59,
+   "design": "Bm",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "5b2f5f7fccd4860592ee8b06b5fff1b959fec8fe3bf149a9b6081ad6e039e12d",
+    "correct": 2
+   }
+  },
+  {
+   "index": 60,
+   "design": "Bm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "8cc52c66acea96d39c9edb719471f3904d340a8ab5209d193fe46af3d3048782",
+    "correct": 2
+   }
+  },
+  {
+   "index": 61,
+   "design": "Bm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "eb68ba370be2664ed6a3ea5293a74eb2da073020fb386b61f1de4c833608e91e",
+    "correct": 2
+   }
+  },
+  {
+   "index": 62,
+   "design": "Bm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "efc5445d18d3ef6e0cef9a19624a47ad0d6a607054238e6460f6ed6411c31708",
+    "correct": 2
+   }
+  },
+  {
+   "index": 63,
+   "design": "Bm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "a9bed697232cfc0cd4ccef8448c893e0ab2217866d11d50f996d8b55343012f6",
+    "correct": 1
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "a9bed697232cfc0cd4ccef8448c893e0ab2217866d11d50f996d8b55343012f6",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 11520,
+      "distance": 0,
+      "whole": false,
+      "start": 11520
+     },
+     {
+      "cut": 11520,
+      "distance": 0,
+      "whole": false,
+      "start": 11520
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       8
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "a9bed697232cfc0cd4ccef8448c893e0ab2217866d11d50f996d8b55343012f6",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 9600,
+      "distance": 1,
+      "whole": false,
+      "start": 11520
+     },
+     {
+      "cut": 9600,
+      "distance": 1,
+      "whole": false,
+      "start": 11520
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       8
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "index": 64,
+   "design": "Bm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "70274de4cca31abeec36881fb8f9ab39d38c3fe978666f3f178aebe642788327",
+    "correct": 2
+   }
+  },
+  {
+   "index": 65,
+   "design": "Bm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "1f559f04de6005b4715c6def75f76da853cceba8208a554c6aa66b1b02cfe765",
+    "correct": 2
+   }
+  },
+  {
+   "index": 66,
+   "design": "Bm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "tie"
+      ]
+     }
+    ],
+    "midi": "4acc216780d17880b85038f98dfd31a20165ad0331b3b7634c85f23cb0786c9d",
+    "correct": 0
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "tie"
+      ]
+     }
+    ],
+    "midi": "4acc216780d17880b85038f98dfd31a20165ad0331b3b7634c85f23cb0786c9d",
+    "correct": 0,
+    "attempts": [
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       3
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       3,
+       8
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "tie"
+      ]
+     }
+    ],
+    "midi": "4acc216780d17880b85038f98dfd31a20165ad0331b3b7634c85f23cb0786c9d",
+    "correct": 0,
+    "attempts": [
+     {
+      "cut": 1920,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 1920,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 1920,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       3
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       3,
+       8
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "index": 67,
+   "design": "Bm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "980147715acd63c975e0b49db5a9f0ca919dca69bb909a66ee063941590963bb",
+    "correct": 2
+   }
+  },
+  {
+   "index": 68,
+   "design": "Bm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "tie",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "846aa69c260f563582c2ac6ac16013525a2415033a53c4d7da5d3799f9ce3c97",
+    "correct": 1
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "tie",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "846aa69c260f563582c2ac6ac16013525a2415033a53c4d7da5d3799f9ce3c97",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 11520,
+      "distance": 0,
+      "whole": false,
+      "start": 11520
+     },
+     {
+      "cut": 11520,
+      "distance": 0,
+      "whole": false,
+      "start": 11520
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": []
+     },
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": [
+       8
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "tie",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "846aa69c260f563582c2ac6ac16013525a2415033a53c4d7da5d3799f9ce3c97",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 9600,
+      "distance": 1,
+      "whole": false,
+      "start": 11520
+     },
+     {
+      "cut": 9600,
+      "distance": 1,
+      "whole": false,
+      "start": 11520
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": []
+     },
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": [
+       8
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "index": 69,
+   "design": "Bm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "tie",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "de07fe160aa99edd29288483add8086b9aec5abb629de0e491692ec9dbb33f47",
+    "correct": 1
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "tie",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "de07fe160aa99edd29288483add8086b9aec5abb629de0e491692ec9dbb33f47",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 11520,
+      "distance": 0,
+      "whole": false,
+      "start": 11520
+     },
+     {
+      "cut": 11520,
+      "distance": 0,
+      "whole": false,
+      "start": 11520
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": []
+     },
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": [
+       8
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "tie",
+       "coverage"
+      ]
+     }
+    ],
+    "midi": "de07fe160aa99edd29288483add8086b9aec5abb629de0e491692ec9dbb33f47",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 9600,
+      "distance": 1,
+      "whole": false,
+      "start": 11520
+     },
+     {
+      "cut": 9600,
+      "distance": 1,
+      "whole": false,
+      "start": 11520
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": []
+     },
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": [
+       8
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "index": 70,
+   "design": "Bm",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "3089b54e1f36dfd47a1292641a40b519c6d160e811cf1aff025992f637bd9762",
+    "correct": 2
+   }
+  },
+  {
+   "index": 71,
+   "design": "Bm",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     }
+    ],
+    "midi": "8788e6c889d9c6a54f493916e315e8f2ee9b9b29ef68eabb97bdf7787464ecec",
+    "correct": 2
+   }
+  },
+  {
+   "index": 72,
+   "design": "Am",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "5e12db84b7e03e5a95712665a96b24cc01985338e1d464fe9f2a8a43dd5aeb26",
+    "correct": 3
+   }
+  },
+  {
+   "index": 73,
+   "design": "Am",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "a2a685135c53a04cc409cb5006546a9eb736f427d58ef551c475821f6430b5a3",
+    "correct": 3
+   }
+  },
+  {
+   "index": 74,
+   "design": "Am",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "4447ae24b94f51b920f6bd1839c291db5495c368b1451191b7e934c2770d4c46",
+    "correct": 1
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "4447ae24b94f51b920f6bd1839c291db5495c368b1451191b7e934c2770d4c46",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": []
+     },
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": [
+       3
+      ]
+     },
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": [
+       3,
+       8,
+       13
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "4447ae24b94f51b920f6bd1839c291db5495c368b1451191b7e934c2770d4c46",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 2880,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 2880,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": []
+     },
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": [
+       3
+      ]
+     },
+     {
+      "reason": "Incomplete arrival",
+      "suppressed": [
+       3,
+       8,
+       13
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "index": 75,
+   "design": "Am",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "c31c22daa36ac3f813957061738c259decfa5d0460e6639578e79e831d03edb4",
+    "correct": 3
+   }
+  },
+  {
+   "index": 76,
+   "design": "Am",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "5b4ac2185822330116a4b5409cddf7a42ac91849d89c6be776e14f7bfe14977a",
+    "correct": 3
+   }
+  },
+  {
+   "index": 77,
+   "design": "Am",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "a4b9cf2349198a4fbf7d6625fce0b133a0b676fbf7d17a91dc5563059cf0310e",
+    "correct": 3
+   }
+  },
+  {
+   "index": 78,
+   "design": "Am",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "17486e92a18e6c669c056058be38a04846b64142fa2c9c4772ef929163cc0447",
+    "correct": 3
+   }
+  },
+  {
+   "index": 79,
+   "design": "Am",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "8fb283f02f1349b321a10f96588a2a4e2048d3fbbe5740a13120bb0452e249f3",
+    "correct": 3
+   }
+  },
+  {
+   "index": 80,
+   "design": "Am",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "c7bc70c7cfc03e33a613e487474891bfe030f8b622f4a4ca88ccf64b37c5e219",
+    "correct": 3
+   }
+  },
+  {
+   "index": 81,
+   "design": "Am",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "5a0c6249d78823dae3e38a465ca36e2f68aff9afe97b67f85031a16af2208d03",
+    "correct": 3
+   }
+  },
+  {
+   "index": 82,
+   "design": "Am",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "b16bc363066d4cf507e41bce8677d9bacb0d27e4e1dc115db6e2480e2a136d77",
+    "correct": 1
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "b16bc363066d4cf507e41bce8677d9bacb0d27e4e1dc115db6e2480e2a136d77",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       3
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       3,
+       8,
+       13
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "b16bc363066d4cf507e41bce8677d9bacb0d27e4e1dc115db6e2480e2a136d77",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 2880,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 2880,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       3
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       3,
+       8,
+       13
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "index": 83,
+   "design": "Am",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "ebdd6d18e23e7da9020e6688954cb98d3b2fea964c9e6dbd53ca11ff3cffde55",
+    "correct": 3
+   }
+  },
+  {
+   "index": 84,
+   "design": "Am",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "27c2fde96464e9360331fd66f0fabf967f30ac0d9c49cc87b1dbdf5a26fd7f62",
+    "correct": 3
+   }
+  },
+  {
+   "index": 85,
+   "design": "Am",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "9e5b1233690cd2ccb5fcf15c8defe19f01bf8879f86d6ba9780aeda5ad9ddf80",
+    "correct": 3
+   }
+  },
+  {
+   "index": 86,
+   "design": "Am",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "6ee54d3865cb0ea42765682be45cfdba90f06f98abd01b088cdf431c2b446239",
+    "correct": 1
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "6ee54d3865cb0ea42765682be45cfdba90f06f98abd01b088cdf431c2b446239",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       3
+      ]
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       3,
+       8,
+       13
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "6ee54d3865cb0ea42765682be45cfdba90f06f98abd01b088cdf431c2b446239",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 2880,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 2880,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier finger",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       3
+      ]
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       3,
+       8,
+       13
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "index": 87,
+   "design": "Am",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "ad7357612964273c6e715a92f86f0febce8a194e9aec2524fc9633faf6cf7c0f",
+    "correct": 3
+   }
+  },
+  {
+   "index": 88,
+   "design": "Am",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "2d45d2902b79bc4a045d44c5cb87d610b69c72c85cbbb58de373c739f354ea51",
+    "correct": 1
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "third",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "2d45d2902b79bc4a045d44c5cb87d610b69c72c85cbbb58de373c739f354ea51",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "ValueError: explicit figure below 20 percent coverage",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       13
+      ]
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       3,
+       8,
+       13
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "3003a5b56101839146705095c656d5d37c510e4d19ace865554f10cb3e42173a",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 1,
+      "whole": false,
+      "start": 3840,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [
+     {
+      "reason": "ValueError: explicit figure below 20 percent coverage",
+      "suppressed": []
+     }
+    ],
+    "added": [
+     [
+      2880,
+      3649,
+      77,
+      2
+     ],
+     [
+      2880,
+      3649,
+      81,
+      2
+     ],
+     [
+      3335,
+      3649,
+      74,
+      2
+     ]
+    ],
+    "removed": [
+     [
+      2880,
+      3797,
+      77,
+      2
+     ],
+     [
+      2880,
+      5760,
+      81,
+      2
+     ],
+     [
+      3335,
+      4960,
+      74,
+      2
+     ]
+    ],
+    "same_earlier_fingers": false,
+    "omissions": [
+     13
+    ],
+    "earlier_changed": [
+     [
+      2880,
+      2,
+      77
+     ],
+     [
+      2880,
+      2,
+      81
+     ],
+     [
+      3335,
+      2,
+      74
+     ]
+    ],
+    "total_added": 56,
+    "total_removed": 56
+   }
+  },
+  {
+   "index": 89,
+   "design": "Am",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "c6e3af8ef8054a1780a0fb848526dcf2074b2d2f3ae0a13b805b78f17222b0cc",
+    "correct": 3
+   }
+  },
+  {
+   "index": 90,
+   "design": "Am",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "72131465a0de779dad8aa42211e81865e6b138aaff33c047cf4a25af36d0488d",
+    "correct": 3
+   }
+  },
+  {
+   "index": 91,
+   "design": "Am",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "670d8699b1bc101f47042cf83a7dcabdd4c30219bdc139cff2d54f8369c8a04a",
+    "correct": 3
+   }
+  },
+  {
+   "index": 92,
+   "design": "Am",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "feba402672f0a1afbb4173d811098abfe58cb6ccb9b5c37ba591ce1a1b7706a3",
+    "correct": 2
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "feba402672f0a1afbb4173d811098abfe58cb6ccb9b5c37ba591ce1a1b7706a3",
+    "correct": 2,
+    "attempts": [
+     {
+      "cut": 11520,
+      "distance": 0,
+      "whole": false,
+      "start": 11520
+     },
+     {
+      "cut": 11520,
+      "distance": 0,
+      "whole": false,
+      "start": 11520
+     },
+     {
+      "cut": 11520,
+      "distance": 0,
+      "whole": false,
+      "start": 11520
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       8
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       8,
+       13
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "feba402672f0a1afbb4173d811098abfe58cb6ccb9b5c37ba591ce1a1b7706a3",
+    "correct": 2,
+    "attempts": [
+     {
+      "cut": 10560,
+      "distance": 1,
+      "whole": false,
+      "start": 11520
+     },
+     {
+      "cut": 10560,
+      "distance": 1,
+      "whole": false,
+      "start": 11520
+     },
+     {
+      "cut": 10560,
+      "distance": 1,
+      "whole": false,
+      "start": 11520
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       8
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       8,
+       13
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "index": 93,
+   "design": "Am",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "tie"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "886809df4931e61b2d0400e90835e1b28923e35004ae22097992f9c01fd93b76",
+    "correct": 2
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "tie"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "886809df4931e61b2d0400e90835e1b28923e35004ae22097992f9c01fd93b76",
+    "correct": 2,
+    "attempts": [
+     {
+      "cut": 11520,
+      "distance": 0,
+      "whole": false,
+      "start": 11520
+     },
+     {
+      "cut": 11520,
+      "distance": 0,
+      "whole": false,
+      "start": 11520
+     },
+     {
+      "cut": 11520,
+      "distance": 0,
+      "whole": false,
+      "start": 11520
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       8
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       8,
+       13
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "tie"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "886809df4931e61b2d0400e90835e1b28923e35004ae22097992f9c01fd93b76",
+    "correct": 2,
+    "attempts": [
+     {
+      "cut": 10560,
+      "distance": 1,
+      "whole": false,
+      "start": 11520
+     },
+     {
+      "cut": 10560,
+      "distance": 1,
+      "whole": false,
+      "start": 11520
+     },
+     {
+      "cut": 10560,
+      "distance": 1,
+      "whole": false,
+      "start": 11520
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       8
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       8,
+       13
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "index": 94,
+   "design": "Am",
+   "degree": "V",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "78a1c28f7acc14446be24d26034f807341fcca92aeb56827522fb6e56d121ac7",
+    "correct": 1
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "78a1c28f7acc14446be24d26034f807341fcca92aeb56827522fb6e56d121ac7",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 3840,
+      "distance": 0,
+      "whole": false,
+      "start": 3840
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       3
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       3,
+       8,
+       13
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": [
+       "tie"
+      ]
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "third"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "78a1c28f7acc14446be24d26034f807341fcca92aeb56827522fb6e56d121ac7",
+    "correct": 1,
+    "attempts": [
+     {
+      "cut": 2880,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 2880,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     },
+     {
+      "cut": 2880,
+      "distance": 1,
+      "whole": false,
+      "start": 3840
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       3
+      ]
+     },
+     {
+      "reason": "Earlier action or left hand",
+      "suppressed": [
+       3,
+       8,
+       13
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "index": 95,
+   "design": "Am",
+   "degree": "v",
+   "instrument": "organ",
+   "base": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "tie",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "16abd64bebc49d38200ff7d58197ad797203327355033357a061dde97a0dea45",
+    "correct": 2
+   },
+   "release": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": [
+       "ranks",
+       "tie",
+       "coverage"
+      ]
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "16abd64bebc49d38200ff7d58197ad797203327355033357a061dde97a0dea45",
+    "correct": 2,
+    "attempts": [
+     {
+      "cut": 11520,
+      "distance": 0,
+      "whole": false,
+      "start": 11520
+     },
+     {
+      "cut": 11520,
+      "distance": 0,
+      "whole": false,
+      "start": 11520
+     }
+    ],
+    "proposals": [],
+    "selected": false,
+    "refusals": [
+     {
+      "reason": "ValueError: explicit figure below 20 percent coverage",
+      "suppressed": []
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       8
+      ]
+     },
+     {
+      "reason": "Earlier finger",
+      "suppressed": [
+       8,
+       13
+      ]
+     }
+    ]
+   },
+   "earlier": {
+    "joins": [
+     {
+      "slot": 3,
+      "errors": []
+     },
+     {
+      "slot": 8,
+      "errors": []
+     },
+     {
+      "slot": 13,
+      "errors": []
+     }
+    ],
+    "midi": "f8298f1e9961a1f87afd246a79bb39f7279b07d7bda45f651d66ac0dac5ae125",
+    "correct": 3,
+    "attempts": [
+     {
+      "cut": 10560,
+      "distance": 1,
+      "whole": false,
+      "start": 11520,
+      "accepted": true
+     }
+    ],
+    "proposals": [],
+    "selected": true,
+    "refusals": [
+     {
+      "reason": "ValueError: explicit figure below 20 percent coverage",
+      "suppressed": []
+     }
+    ],
+    "added": [],
+    "removed": [],
+    "same_earlier_fingers": false,
+    "omissions": [
+     8
+    ],
+    "earlier_changed": [
+     [
+      10650,
+      2,
+      77
+     ]
+    ],
+    "total_added": 28,
+    "total_removed": 28
+   }
+  }
+ ],
+ "pins": {
+  "frozen.json": "30d2116f8686127803b78bfc7177e98c546b568567d79b1a411830e3af516d8a",
+  "player-8b73aed4d16c.zip": "4ee217df1fd48d93955a36c4fb3e89c5826b62b9984e1fa3788879ea41cfe259",
+  "RELEASE.md": "a9605f06354ce161f3483ce3388b986502cba5d7833edfe07a0bf7ff6e4f429a",
+  "panel.py": "ec3966416cc28972bffc2639b74c9c9c04d1768fecb92350944c74525bfdc246",
+  "pin.py": "7a74cee5c1cc153df6bd6086497802e737cacf774519597813aac8d3ca61c9a5",
+  "horizon.py": "042e7a40fc6da8a57a03e2fb71804786e3a7e4663c72f5dfe2b15374d70efe7e"
+ }
+}

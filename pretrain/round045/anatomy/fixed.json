@@ -1,0 +1,143 @@
+{
+ "unseen": {
+  "count": 22,
+  "first": {
+   "open, leap or pair": 16,
+   "held pitch": 2,
+   "prior": 2,
+   "fingers": 2
+  },
+  "fits": [],
+  "fingers": [
+   {
+    "id": [
+     "unseen",
+     6,
+     26,
+     0
+    ],
+    "role": "5",
+    "shape": "neighbor",
+    "old_ok": true,
+    "additional": 2,
+    "original_outer_ticks": false,
+    "diagnostic_free_hand": {
+     "passed": false
+    },
+    "held_finger": 2,
+    "diagnostic_reassign_held": [],
+    "source_fingers": null,
+    "host_finger": 1,
+    "adjacent": [],
+    "same_ends": [],
+    "host": 62,
+    "path": [
+     62,
+     63,
+     62
+    ],
+    "before_ms": 1022.148,
+    "return_ms": 326.95,
+    "first": "fingers"
+   },
+   {
+    "id": [
+     "unseen",
+     7,
+     26,
+     0
+    ],
+    "role": "5",
+    "shape": "closed_run",
+    "old_ok": true,
+    "additional": 6,
+    "original_outer_ticks": false,
+    "diagnostic_free_hand": {
+     "passed": true,
+     "held": 3,
+     "path": [
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "other_changes": 2,
+     "earlier": 1,
+     "earliest": 42240
+    },
+    "held_finger": 2,
+    "diagnostic_reassign_held": [],
+    "source_fingers": null,
+    "host_finger": 1,
+    "adjacent": [],
+    "same_ends": [],
+    "host": 62,
+    "path": [
+     62,
+     63,
+     65,
+     63,
+     62,
+     60,
+     62
+    ],
+    "before_ms": 406.882,
+    "return_ms": 197.017,
+    "first": "fingers"
+   }
+  ]
+ },
+ "transfer": {
+  "count": 20,
+  "first": {
+   "open, leap or pair": 5,
+   "fits": 1,
+   "busy": 1,
+   "held pitch": 6,
+   "prior": 3,
+   "omitted": 1,
+   "grip": 2,
+   "outgoing tie or transfer": 1
+  },
+  "fits": [
+   {
+    "id": [
+     "transfer",
+     17,
+     21,
+     1
+    ],
+    "role": "3",
+    "shape": "neighbor",
+    "old_ok": false,
+    "additional": 2,
+    "original_outer_ticks": false,
+    "held_finger": 1,
+    "diagnostic_reassign_held": [],
+    "source_fingers": null,
+    "host_finger": 2,
+    "adjacent": [
+     [
+      3,
+      2,
+      3
+     ]
+    ],
+    "same_ends": [],
+    "host": 67,
+    "path": [
+     67,
+     65,
+     67
+    ],
+    "before_ms": 426.77,
+    "return_ms": 510.867,
+    "first": "fits"
+   }
+  ],
+  "fingers": []
+ }
+}

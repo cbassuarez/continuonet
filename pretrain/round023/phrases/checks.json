@@ -1,0 +1,911 @@
+{
+  "archives": {
+    "bach_en_fr_suites": {
+      "processed_scores": 89
+    },
+    "cpe_bach_keyboard": {
+      "Skip": 4,
+      "processed_scores": 62
+    },
+    "wf_bach_sonatas": {
+      "processed_scores": 9
+    }
+  },
+  "fits": {
+    "clock": [
+      -3.8393038204877517,
+      0.24208552089889748,
+      -0.18695311944237203,
+      1.4439286841528078,
+      1.275649205566156,
+      0.023872814702145573,
+      0.39713954462569356
+    ],
+    "context": [
+      -3.506241930979079,
+      0.39372347130536683,
+      -0.46616175508002955,
+      1.0487836671424124,
+      0.9433705233327079,
+      0.10343724317488136,
+      0.19606586532218978,
+      1.261127131785302,
+      1.3984237595534668,
+      -0.9395996557395441,
+      0.2602616764231753,
+      -0.4178588211224057,
+      -0.7274167116825049,
+      -0.35275139282442536,
+      0.22643870741921895,
+      0.9900086704827069,
+      0.02145093087871047,
+      -1.1790210950965134,
+      -0.5561815454298997,
+      -0.3753616858786819,
+      -0.5630164826181798,
+      0.2775537708576958,
+      0.6331024284194936
+    ],
+    "prior": [
+      -2.3497318714197477
+    ],
+    "short": [
+      -4.096344014878849,
+      0.33560755999652425,
+      -0.2976122259453984,
+      1.2941211871976848,
+      1.0842694903121732,
+      0.08520009060665788,
+      0.35305150822176956,
+      1.2870362434765508,
+      1.516794501865694,
+      -1.0943875917152954,
+      0.23476085636050797,
+      -0.42661127399934,
+      -0.5139947806096231,
+      -0.13230171565946347,
+      0.18416017235704987
+    ],
+    "shuffled": [
+      -2.139053681417818,
+      0.05956894077514208,
+      -0.0012023810610770143,
+      -0.3747118195845363,
+      -0.32252779997731096,
+      0.38868713206480354,
+      -0.1653705970598848,
+      -0.05205968130178679,
+      0.10857798749092491,
+      0.2371576497247252,
+      0.182628963878133,
+      0.17932054754344134,
+      -0.08189901119538182,
+      -0.5313871359366433,
+      -0.3553877332265066,
+      0.5515802621175072,
+      -0.3877209277259028,
+      0.050013983850381666,
+      -0.026415821619656856,
+      0.2019802867349361,
+      0.024562798895206434,
+      -0.05100597239531775,
+      0.10093058597649143
+    ]
+  },
+  "gate": {
+    "additional_context": true,
+    "clock_and_shuffle": true,
+    "enabled": false,
+    "groups": {
+      "bach_en_fr_suites": 12,
+      "cpe_bach_keyboard": 32,
+      "dev": 6,
+      "op03": 12,
+      "test": 5,
+      "train_work_cv": 26,
+      "wf_bach_sonatas": 3
+    },
+    "precision": false,
+    "support": true
+  },
+  "outside": {
+    "abstain": 27,
+    "decisions": {
+      "below-half": 5,
+      "direct-tonic": 3,
+      "evaded-or-neighbor": 6,
+      "proposed": 26,
+      "short": 13
+    },
+    "hc": 26,
+    "hits": 17,
+    "minor": 1,
+    "n": 53,
+    "offered_works": 16,
+    "offers": 26,
+    "precision": 0.65385,
+    "work_counts": {
+      "bach_en_fr_suites/BWV806": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "bach_en_fr_suites/BWV807": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "bach_en_fr_suites/BWV808": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "bach_en_fr_suites/BWV810": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "bach_en_fr_suites/BWV811": [
+        3,
+        1,
+        0,
+        0
+      ],
+      "bach_en_fr_suites/BWV812": [
+        3,
+        0,
+        2,
+        0
+      ],
+      "bach_en_fr_suites/BWV814": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "corelli/op01n02": [
+        4,
+        3,
+        1,
+        1
+      ],
+      "corelli/op01n10": [
+        5,
+        2,
+        3,
+        2
+      ],
+      "corelli/op03n04": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "corelli/op03n05": [
+        5,
+        4,
+        3,
+        3
+      ],
+      "corelli/op03n06": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "corelli/op03n07": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "corelli/op03n09": [
+        4,
+        3,
+        4,
+        3
+      ],
+      "corelli/op03n10": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "corelli/op03n11": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "couperin/art_de_toucher": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "cpe_bach_keyboard/wq50n03": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "cpe_bach_keyboard/wq50n04": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "cpe_bach_keyboard/wq55n02": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "cpe_bach_keyboard/wq57n01": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "cpe_bach_keyboard/wq57n04": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "scarlatti/K004": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "scarlatti/K025": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "wf_bach_sonatas/F001": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "wf_bach_sonatas/F003": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "works": 26
+  },
+  "scores": {
+    "bach_en_fr_suites": {
+      "context_short_delta": {
+        "bach_en_fr_suites/BWV806": 0.0049068,
+        "bach_en_fr_suites/BWV807": 0.0072444,
+        "bach_en_fr_suites/BWV808": -0.0406448,
+        "bach_en_fr_suites/BWV809": 0.0070259,
+        "bach_en_fr_suites/BWV810": -0.0086912,
+        "bach_en_fr_suites/BWV811": -0.0353444,
+        "bach_en_fr_suites/BWV812": 0.0395119,
+        "bach_en_fr_suites/BWV813": -0.033241,
+        "bach_en_fr_suites/BWV814": 0.0094634,
+        "bach_en_fr_suites/BWV815": 0.015311,
+        "bach_en_fr_suites/BWV816": 0.0234935,
+        "bach_en_fr_suites/BWV817": 0.0192819
+      },
+      "context_wins": {
+        "clock": 4,
+        "prior": 9,
+        "s01": 6,
+        "short": 4,
+        "shuffled": 10
+      },
+      "focus": {
+        "abstain": 10,
+        "decisions": {
+          "below-half": 1,
+          "direct-tonic": 1,
+          "evaded-or-neighbor": 3,
+          "proposed": 2,
+          "short": 5
+        },
+        "hc": 1,
+        "hits": 0,
+        "minor": 1,
+        "n": 12,
+        "offered_works": 1,
+        "offers": 2,
+        "precision": 0.0,
+        "work_counts": {
+          "bach_en_fr_suites/BWV806": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "bach_en_fr_suites/BWV807": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "bach_en_fr_suites/BWV808": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "bach_en_fr_suites/BWV810": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "bach_en_fr_suites/BWV811": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "bach_en_fr_suites/BWV812": [
+            3,
+            0,
+            2,
+            0
+          ],
+          "bach_en_fr_suites/BWV814": [
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        "works": 7
+      },
+      "hc": 54,
+      "minor": 168,
+      "minor_hc": 0,
+      "n": 774,
+      "semitone": 45,
+      "semitone_hc": 10,
+      "work_nats": {
+        "clock": 0.226739,
+        "context": 0.2431018,
+        "prior": 0.2583324,
+        "s01": 0.2491228,
+        "short": 0.2424087,
+        "shuffled": 0.2689222
+      },
+      "works": 12
+    },
+    "cpe_bach_keyboard": {
+      "context_short_delta": {
+        "cpe_bach_keyboard/wq112n02": -0.0059724,
+        "cpe_bach_keyboard/wq112n08": 0.0932088,
+        "cpe_bach_keyboard/wq112n15": -0.0341339,
+        "cpe_bach_keyboard/wq113n03": 0.0014475,
+        "cpe_bach_keyboard/wq114n07": 0.0084667,
+        "cpe_bach_keyboard/wq117n11": 0.075743,
+        "cpe_bach_keyboard/wq117n13": 0.0426628,
+        "cpe_bach_keyboard/wq117n14": 0.015445,
+        "cpe_bach_keyboard/wq119n07": -0.0666135,
+        "cpe_bach_keyboard/wq50n01": -0.0653777,
+        "cpe_bach_keyboard/wq50n02": -0.0193326,
+        "cpe_bach_keyboard/wq50n03": 0.0600871,
+        "cpe_bach_keyboard/wq50n04": 0.025878,
+        "cpe_bach_keyboard/wq50n05": -0.014601,
+        "cpe_bach_keyboard/wq55n01": 0.0095305,
+        "cpe_bach_keyboard/wq55n02": -0.0154093,
+        "cpe_bach_keyboard/wq55n03": 0.064991,
+        "cpe_bach_keyboard/wq55n04": 0.0732822,
+        "cpe_bach_keyboard/wq55n05": 0.0822058,
+        "cpe_bach_keyboard/wq55n06": 0.0578885,
+        "cpe_bach_keyboard/wq56n01": 0.0415409,
+        "cpe_bach_keyboard/wq56n02": -0.0721129,
+        "cpe_bach_keyboard/wq56n03": -0.3196681,
+        "cpe_bach_keyboard/wq56n04": 0.0380452,
+        "cpe_bach_keyboard/wq56n05": -0.0055281,
+        "cpe_bach_keyboard/wq56n06": 0.0054064,
+        "cpe_bach_keyboard/wq57n01": 0.0106479,
+        "cpe_bach_keyboard/wq57n02": 0.0077724,
+        "cpe_bach_keyboard/wq57n03": -0.0060088,
+        "cpe_bach_keyboard/wq57n04": 0.0998387,
+        "cpe_bach_keyboard/wq57n05": 0.016167,
+        "cpe_bach_keyboard/wq57n06": 0.0007871
+      },
+      "context_wins": {
+        "clock": 10,
+        "prior": 11,
+        "s01": 13,
+        "short": 11,
+        "shuffled": 13
+      },
+      "focus": {
+        "abstain": 0,
+        "decisions": {
+          "proposed": 5
+        },
+        "hc": 1,
+        "hits": 1,
+        "minor": 0,
+        "n": 5,
+        "offered_works": 5,
+        "offers": 5,
+        "precision": 0.2,
+        "work_counts": {
+          "cpe_bach_keyboard/wq50n03": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "cpe_bach_keyboard/wq50n04": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "cpe_bach_keyboard/wq55n02": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "cpe_bach_keyboard/wq57n01": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "cpe_bach_keyboard/wq57n04": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "works": 5
+      },
+      "hc": 72,
+      "minor": 88,
+      "minor_hc": 0,
+      "n": 762,
+      "semitone": 27,
+      "semitone_hc": 4,
+      "work_nats": {
+        "clock": 0.2945842,
+        "context": 0.337114,
+        "prior": 0.2625591,
+        "s01": 0.3286101,
+        "short": 0.3306676,
+        "shuffled": 0.2714068
+      },
+      "works": 32
+    },
+    "dev": {
+      "context_short_delta": {
+        "corelli/op01n02": -0.0212126,
+        "corelli/op01n10": 0.0046072,
+        "couperin/art_de_toucher": -0.0669602,
+        "scarlatti/K004": 0.0462381,
+        "scarlatti/K014": 0.0355742,
+        "scarlatti/K025": -0.0556342
+      },
+      "context_wins": {
+        "clock": 5,
+        "prior": 5,
+        "s01": 4,
+        "short": 3,
+        "shuffled": 5
+      },
+      "focus": {
+        "abstain": 9,
+        "decisions": {
+          "below-half": 1,
+          "direct-tonic": 2,
+          "evaded-or-neighbor": 2,
+          "proposed": 5,
+          "short": 4
+        },
+        "hc": 7,
+        "hits": 4,
+        "minor": 0,
+        "n": 14,
+        "offered_works": 3,
+        "offers": 5,
+        "precision": 0.8,
+        "work_counts": {
+          "corelli/op01n02": [
+            4,
+            3,
+            1,
+            1
+          ],
+          "corelli/op01n10": [
+            5,
+            2,
+            3,
+            2
+          ],
+          "couperin/art_de_toucher": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "scarlatti/K004": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "scarlatti/K025": [
+            2,
+            1,
+            1,
+            1
+          ]
+        },
+        "works": 5
+      },
+      "hc": 17,
+      "minor": 63,
+      "minor_hc": 0,
+      "n": 187,
+      "semitone": 21,
+      "semitone_hc": 7,
+      "work_nats": {
+        "clock": 0.3071336,
+        "context": 0.2602261,
+        "prior": 0.3373761,
+        "s01": 0.2743364,
+        "short": 0.2697907,
+        "shuffled": 0.3338706
+      },
+      "works": 6
+    },
+    "op03": {
+      "context_short_delta": {
+        "corelli/op03n01": 0.0305386,
+        "corelli/op03n02": 0.0192655,
+        "corelli/op03n03": -0.0233411,
+        "corelli/op03n04": -0.0310867,
+        "corelli/op03n05": -0.0267108,
+        "corelli/op03n06": -0.0779603,
+        "corelli/op03n07": 0.0026191,
+        "corelli/op03n08": -0.042893,
+        "corelli/op03n09": -0.0067278,
+        "corelli/op03n10": 0.0132007,
+        "corelli/op03n11": -0.0325235,
+        "corelli/op03n12": 0.0075915
+      },
+      "context_wins": {
+        "clock": 10,
+        "prior": 11,
+        "s01": 8,
+        "short": 7,
+        "shuffled": 11
+      },
+      "focus": {
+        "abstain": 6,
+        "decisions": {
+          "below-half": 3,
+          "evaded-or-neighbor": 1,
+          "proposed": 14,
+          "short": 2
+        },
+        "hc": 17,
+        "hits": 12,
+        "minor": 0,
+        "n": 20,
+        "offered_works": 7,
+        "offers": 14,
+        "precision": 0.85714,
+        "work_counts": {
+          "corelli/op03n04": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "corelli/op03n05": [
+            5,
+            4,
+            3,
+            3
+          ],
+          "corelli/op03n06": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "corelli/op03n07": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "corelli/op03n09": [
+            4,
+            3,
+            4,
+            3
+          ],
+          "corelli/op03n10": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "corelli/op03n11": [
+            3,
+            3,
+            1,
+            1
+          ]
+        },
+        "works": 7
+      },
+      "hc": 36,
+      "minor": 80,
+      "minor_hc": 0,
+      "n": 544,
+      "semitone": 21,
+      "semitone_hc": 18,
+      "work_nats": {
+        "clock": 0.2229631,
+        "context": 0.1414153,
+        "prior": 0.2581894,
+        "s01": 0.1654666,
+        "short": 0.1554176,
+        "shuffled": 0.2606977
+      },
+      "works": 12
+    },
+    "test": {
+      "context_short_delta": {
+        "corelli/op01n01": -0.0198907,
+        "corelli/op01n07": 0.0037625,
+        "scarlatti/K006": 0.0048837,
+        "scarlatti/K011": -0.2081721,
+        "scarlatti/K013": -0.0243328
+      },
+      "context_wins": {
+        "clock": 4,
+        "prior": 4,
+        "s01": 3,
+        "short": 3,
+        "shuffled": 4
+      },
+      "focus": {
+        "abstain": 0,
+        "decisions": {},
+        "hc": 0,
+        "hits": 0,
+        "minor": 0,
+        "n": 0,
+        "offered_works": 0,
+        "offers": 0,
+        "precision": null,
+        "work_counts": {},
+        "works": 0
+      },
+      "hc": 3,
+      "minor": 4,
+      "minor_hc": 0,
+      "n": 132,
+      "semitone": 0,
+      "semitone_hc": 0,
+      "work_nats": {
+        "clock": 0.212514,
+        "context": 0.1722508,
+        "prior": 0.2266762,
+        "s01": 0.2460228,
+        "short": 0.2210007,
+        "shuffled": 0.2395279
+      },
+      "works": 5
+    },
+    "train_work_cv": {
+      "context_short_delta": {
+        "corelli/op01n03": -0.0330219,
+        "corelli/op01n04": -0.009896,
+        "corelli/op01n05": -0.036813,
+        "corelli/op01n06": -0.0251074,
+        "corelli/op01n08": -0.0260093,
+        "corelli/op01n09": 0.0061961,
+        "corelli/op01n11": -0.0066028,
+        "corelli/op01n12": 0.0242869,
+        "peri/Euridice": -0.0425833,
+        "scarlatti/K001": -0.1097164,
+        "scarlatti/K002": -0.0222909,
+        "scarlatti/K003": -0.0416651,
+        "scarlatti/K005": -0.0251714,
+        "scarlatti/K007": 0.0012111,
+        "scarlatti/K008": -0.0571253,
+        "scarlatti/K009": -0.0776612,
+        "scarlatti/K010": 0.0755437,
+        "scarlatti/K012": 0.0131219,
+        "scarlatti/K017": 0.0041371,
+        "scarlatti/K018": 0.0097304,
+        "scarlatti/K019": -0.0490311,
+        "scarlatti/K020": -0.0186162,
+        "scarlatti/K021": 0.0058592,
+        "scarlatti/K022": 0.0061757,
+        "scarlatti/K023": -0.0417452,
+        "scarlatti/K027": -0.0482563
+      },
+      "context_wins": {
+        "clock": 20,
+        "prior": 23,
+        "short": 17,
+        "shuffled": 24
+      },
+      "focus": {
+        "abstain": 15,
+        "decisions": {
+          "below-half": 10,
+          "direct-tonic": 1,
+          "proposed": 10,
+          "short": 4
+        },
+        "hc": 19,
+        "hits": 8,
+        "minor": 0,
+        "n": 25,
+        "offered_works": 6,
+        "offers": 10,
+        "precision": 0.8,
+        "work_counts": {
+          "corelli/op01n04": [
+            4,
+            3,
+            2,
+            2
+          ],
+          "corelli/op01n06": [
+            8,
+            7,
+            2,
+            2
+          ],
+          "corelli/op01n08": [
+            5,
+            4,
+            3,
+            3
+          ],
+          "corelli/op01n11": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "corelli/op01n12": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "peri/Euridice": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "scarlatti/K008": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "scarlatti/K010": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "scarlatti/K019": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "scarlatti/K027": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "works": 10
+      },
+      "hc": 87,
+      "minor": 158,
+      "minor_hc": 0,
+      "n": 999,
+      "semitone": 40,
+      "semitone_hc": 21,
+      "work_nats": {
+        "clock": 0.2716345,
+        "context": 0.2216867,
+        "prior": 0.2879331,
+        "short": 0.2418809,
+        "shuffled": 0.3067619
+      },
+      "works": 26
+    },
+    "wf_bach_sonatas": {
+      "context_short_delta": {
+        "wf_bach_sonatas/F001": -0.0087369,
+        "wf_bach_sonatas/F002": -0.0419589,
+        "wf_bach_sonatas/F003": -0.0390985
+      },
+      "context_wins": {
+        "clock": 1,
+        "prior": 0,
+        "s01": 2,
+        "short": 3,
+        "shuffled": 0
+      },
+      "focus": {
+        "abstain": 2,
+        "decisions": {
+          "short": 2
+        },
+        "hc": 0,
+        "hits": 0,
+        "minor": 0,
+        "n": 2,
+        "offered_works": 0,
+        "offers": 0,
+        "precision": null,
+        "work_counts": {
+          "wf_bach_sonatas/F001": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "wf_bach_sonatas/F003": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "works": 2
+      },
+      "hc": 9,
+      "minor": 7,
+      "minor_hc": 0,
+      "n": 122,
+      "semitone": 3,
+      "semitone_hc": 0,
+      "work_nats": {
+        "clock": 0.312754,
+        "context": 0.3212463,
+        "prior": 0.2613164,
+        "s01": 0.3299203,
+        "short": 0.3511778,
+        "shuffled": 0.2495352
+      },
+      "works": 3
+    }
+  },
+  "sources": {
+    "bach_en_fr_suites": "a8dba7a2a58634925530a26d1a47fb2e37a4b9215c896c430949106fb3aad429",
+    "cpe_bach_keyboard": "2bea037745d682a194c6de4e6cad312bfc42cd140320a3fca15b31fdb1fc2fec",
+    "tonal-dev.jsonl": "154ccb0b2723f0bfacb9d5d49fa6f279cde32105c81f0de7fb0856c219db47fb",
+    "tonal.jsonl": "1ad3894e498c21a79acc72d617741180e39615cc96a43e3d2040e2bee4946475",
+    "wf_bach_sonatas": "c0408e36d7b825b4dd8ebede3a3862d80e6ef5fbcc983434f546ed6da3a3b644"
+  }
+}

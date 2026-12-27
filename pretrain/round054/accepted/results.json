@@ -1,0 +1,186 @@
+{
+ "bridge": {
+  "after": "62625ce4baed65d415468bbed7f0286b7839fdb083eb451708989244d30d0b4d",
+  "before": "42fdfe8d89eddaa798428c20f63c650cd79b16dcbda1f42afde9c259832a5644",
+  "changed_indices": [
+   8,
+   14,
+   20
+  ],
+  "groups": {
+   "held": 12,
+   "instructions": 9,
+   "moving": 12,
+   "requests": 175,
+   "signed": 12
+  },
+  "invalid": {
+   "error": "ValueError: unknown figure",
+   "note": 1
+  },
+  "issues": 0,
+  "n": 220
+ },
+ "changes": [
+  {
+   "causes": [
+    "ending:spread"
+   ],
+   "changed": true,
+   "changed_clock": false,
+   "changed_left": false,
+   "changed_slots": false,
+   "contacts": 63,
+   "delta": 0,
+   "fields": [
+    "contacts",
+    "events",
+    "joins",
+    "midi"
+   ],
+   "i": 8,
+   "intent": "played",
+   "label": "diruta/harpsichord/1",
+   "ledger": "ad6c944a16a801be9b2a477e1ef21e0f16730b169643401919a0262b0c08602f",
+   "ledger_changed": true,
+   "mode": "cadence",
+   "panel": "matrix",
+   "prior": "6776127664d15f2524ea4bf8745332a8c6f8888f30e901abcad76be492e36514",
+   "projection": "2b056dd2e79f5a69990fc8161398d4002c3c3d4bfc9353c676ff4f32970bbfcf",
+   "response_after": "2b056dd2e79f5a69990fc8161398d4002c3c3d4bfc9353c676ff4f32970bbfcf",
+   "response_before": "0ede36e8c9d5a36b2f20043815b550f9366f007ba678fd9f2b6a8798803c3407",
+   "seed": 230571,
+   "sha256": "6be7a1e67d38494f973a4a6aa9e666ce948158cefc3e1e98c92dcb8e4476049e"
+  },
+  {
+   "causes": [
+    "ending:spread"
+   ],
+   "changed": true,
+   "changed_clock": false,
+   "changed_left": false,
+   "changed_slots": false,
+   "contacts": 63,
+   "delta": 0,
+   "fields": [
+    "contacts",
+    "events",
+    "joins",
+    "midi"
+   ],
+   "i": 14,
+   "intent": "played",
+   "label": "santamaria/harpsichord/1",
+   "ledger": "04e097443be401ca0369577d521bc19edeb2c8f43160a6453428e921c7f509ff",
+   "ledger_changed": true,
+   "mode": "cadence",
+   "panel": "matrix",
+   "prior": "6776127664d15f2524ea4bf8745332a8c6f8888f30e901abcad76be492e36514",
+   "projection": "2b056dd2e79f5a69990fc8161398d4002c3c3d4bfc9353c676ff4f32970bbfcf",
+   "response_after": "2b056dd2e79f5a69990fc8161398d4002c3c3d4bfc9353c676ff4f32970bbfcf",
+   "response_before": "0ede36e8c9d5a36b2f20043815b550f9366f007ba678fd9f2b6a8798803c3407",
+   "seed": 230571,
+   "sha256": "6be7a1e67d38494f973a4a6aa9e666ce948158cefc3e1e98c92dcb8e4476049e"
+  },
+  {
+   "causes": [
+    "ending:spread"
+   ],
+   "changed": true,
+   "changed_clock": false,
+   "changed_left": false,
+   "changed_slots": false,
+   "contacts": 59,
+   "delta": 0,
+   "fields": [
+    "contacts",
+    "events",
+    "joins",
+    "midi"
+   ],
+   "i": 20,
+   "intent": "played",
+   "label": "couperin/harpsichord/1",
+   "ledger": "139b72017d9261f90b5d5ce31be5bf948f6d6e736233fcf890d175126922de68",
+   "ledger_changed": true,
+   "mode": "cadence",
+   "panel": "matrix",
+   "prior": "22d2ffe63cc7cc3c9fe6490972ce9fbb43b7ccdc85fdeb8a69bc0783d47dd65c",
+   "projection": "400d68bdc02f8385858587a38bbf9455a4e5dc3325c3bb8b5571aa7313235f23",
+   "response_after": "400d68bdc02f8385858587a38bbf9455a4e5dc3325c3bb8b5571aa7313235f23",
+   "response_before": "ef1364c180e649ef66f99aac4b7e2e7f5c18b7b9b089f0bfa1ccdb160fe87b45",
+   "seed": 230571,
+   "sha256": "5c93158b19c69f642b1631a678f1dd6a534d0a5a4fed4524b6f849cef38fb85f"
+  },
+  {
+   "causes": [
+    "ending:spread"
+   ],
+   "changed": true,
+   "changed_clock": false,
+   "changed_left": false,
+   "changed_slots": false,
+   "contacts": 29,
+   "delta": 0,
+   "fields": [
+    "contacts",
+    "events",
+    "joins",
+    "midi",
+    "summary"
+   ],
+   "i": 182,
+   "intent": "played",
+   "label": "stretched",
+   "ledger": "f136aa9adea6888bb495aef2bde90b2de58177f276e373954c1abf0555d0ff51",
+   "ledger_changed": true,
+   "mode": "cadence",
+   "panel": "repertoire",
+   "prior": "db03a16e24e894e96f31bea0240c9a7cb8ad622adf0012802355bbf07cf9fba2",
+   "seed": 240413,
+   "sha256": "b50ed3b23972d0fab7bea69614d9e04a5145ce55ac98d07fc8d110d44dd6fc8d"
+  }
+ ],
+ "direct": {
+  "after": "60d15af32f8de32c868ff9fa21e11ac7421a646766f29ec9c242a3da6e88c683",
+  "before": "138d112e3935d74eb45c46ea33d847794910ab7e220a652c9cef8e8eae08fc08",
+  "causes": {
+   "ending:spread": 4
+  },
+  "changed_clock": 0,
+  "changed_ledger": 4,
+  "changed_left": 0,
+  "changed_midi": 4,
+  "contacts": 14372,
+  "emitted": 185,
+  "issues": 0,
+  "n": 185,
+  "status": {
+   "declined": 2,
+   "none": 179,
+   "played": 4
+  }
+ },
+ "failures": [],
+ "passed": true,
+ "pins": {
+  "bridge": "28be51686cae6023cebb21f7822f6516610686de816a8305076689cc49c74b25",
+  "ledger": "8aea4bd8c1f80b7aae9da28cb861707335c7fd1528decbb14214876ae65d53a6",
+  "palette": "c523030f5032b1c7f31a1a356ac1799820312a28881b9a80b9b7a9bf3c889bb0",
+  "prior": "399120231719759fc3598109f43bd3e6951bf319412b1a39fc3de5f9dc611a52",
+  "record": "43db72ffb6c1ecbb8d4eef8e2ba21af21b5c35cad21130051a0e09685b5c7b21",
+  "repertoire": "347c3120743cf492a5cd0c2d2906774f7978241cf899cb51c029e52423cf2743",
+  "requests": "6c791cb88aed786be1b7b6ab3f919229d0b2271f8328169450a79981b934bb1c"
+ },
+ "player": {
+  "archive": "30d56747d529dde914e8a90ba550fec72773cc39eaee5a1e542b2aeefaffe119",
+  "members": 361,
+  "model": "0be3c97ec64aada256676ab47d5c78438c7560f608830c8eda64218d74eaf48e"
+ },
+ "prior_proof": "6fab022bfff6959bbb8c9e94755371183f20bd0eaa6bf508c54f7e2fe889e50b",
+ "reference": {
+  "archive": "1f70325aa2844bea4b4118f4c3418005efbec15ba4f4ca049e28ad3e9b60d525",
+  "members": 349,
+  "model": "6dcb41c88097aab9dd162075bf7bd958661ee7ccadd4ab3804088933180908d3"
+ }
+}

@@ -1,0 +1,7 @@
+# Let the finger go, protect what was played
+
+In the first 192 stops of R086, 40 retained an unwanted upper doubling compared with eight in R085. The new return is often legal. The comparison with the original requires the release of an earlier held key to remain exactly the same far into the new chord. That is appropriate for a promised duration. It is too strong when the very same finger needs to let go in the new harmony before reattacking its key.
+
+For a fresh rehearsal, recognize this exception only with a real principal and its witnessed returning attack. Keep the original note unchanged through the boundary, the complete earlier hand and any substitutions. Require the written third or sixth to stay audible for the initial support interval before the turn. Retain the earlier lower hand, the designated whole step and the coverage and exact timing checks. Do not allow a tie, a written dissonance or preparation, a bound note or a previously sent duration to be rewritten. Keep the rest of the existing verification independent.
+
+Seed 35239 exposed a second problem. A C sharp turn followed by a prolonged E failed the hand assignment. The solver tried withdrawing the earlier five-note division, losing both. Before shortening or moving any earlier note, withdraw the proposed return in the failed slot and rerun the ordinary calculation with that constraint. Check the emitted notes of this example and the whole inherited set. Separate proposals withdrawn before playing, completed motions and indirect changes.

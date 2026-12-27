@@ -1,0 +1,130 @@
+{
+ "checkpoint": "15f7a68cc400f57c90dae23431a95d0d095ff29a166ffb89c219b7335cd7909b",
+ "sr": 44100,
+ "windows": [
+  {
+   "name": "brush",
+   "start": 1.8220279999999995,
+   "end": 4.222028,
+   "second": 3.05,
+   "from": 2.5020279999999997,
+   "to": 3.0808320364583333,
+   "all": {
+    "first": 0.00963718820861678,
+    "rms": 0.05119732554839015,
+    "relative": 0.606322711534109
+   },
+   "target": {
+    "first": 0.682607709750567,
+    "rms": 0.09693338456908122,
+    "relative": 1.0183976919468434
+   }
+  },
+  {
+   "name": "held",
+   "start": 4.3730899999999995,
+   "end": 7.344186,
+   "second": 3.621,
+   "from": 5.053089999999999,
+   "to": 5.859144904166666,
+   "all": {
+    "first": 0.007188208616780045,
+    "rms": 0.06331929303764029,
+    "relative": 0.8501213702644618
+   },
+   "target": {
+    "first": 0.6905215419501134,
+    "rms": 0.10470715692984113,
+    "relative": 1.1275322934782144
+   }
+  },
+  {
+   "name": "short",
+   "start": 0,
+   "end": 2.4,
+   "second": 3.05,
+   "from": 0,
+   "to": 0.7296119687499999,
+   "all": {
+    "first": 0.020702947845804988,
+    "rms": 0.055411448191634724,
+    "relative": 0.6749437787804964
+   },
+   "target": {
+    "first": 0.020702947845804988,
+    "rms": 0.09586709423825095,
+    "relative": 1.0091958031072703
+   }
+  },
+  {
+   "name": "bass",
+   "start": 9.431675,
+   "end": 14.252792,
+   "second": 5.471,
+   "from": 10.944303040625,
+   "to": 12.329564738541666,
+   "all": {
+    "first": 0.011927437641723356,
+    "rms": 0.009845012034964748,
+    "relative": 0.12625836745979013
+   },
+   "target": {
+    "first": 1.5186167800453514,
+    "rms": 0.018231814979894814,
+    "relative": 0.23576594743745918
+   }
+  },
+  {
+   "name": "thirds",
+   "start": 2.6803299999999997,
+   "end": 6.153855999999999,
+   "second": 4.1240000000000006,
+   "from": 4.763856,
+   "to": 5.5638559999999995,
+   "all": {
+    "first": 0.035238095238095235,
+    "rms": 0.050885355641269336,
+    "relative": 0.7746648214383071
+   },
+   "target": {
+    "first": 2.0895238095238096,
+    "rms": 0.09904411211994378,
+    "relative": 1.054009687589903
+   }
+  }
+ ],
+ "files": {
+  "continuonet-brush": {
+   "duration": 5.45,
+   "sha256": "c9e860a2f0acdf56419f773b3d61e64db4d032d2dacd27ac62de89affccf90d6"
+  },
+  "continuonet-held": {
+   "duration": 6.592,
+   "sha256": "4e55c5e4900783bb80055aed24b40f843de8ad4c7f6697e5afc6cd65544db167"
+  },
+  "continuonet-short": {
+   "duration": 5.45,
+   "sha256": "59e0fb98c5fbc9bacf9093c5c99fcfda2b463a4818d80af57a957e5320596975"
+  },
+  "continuonet-bass": {
+   "duration": 10.292,
+   "sha256": "4b28a794b133c3ffce35d9c21bf81e9a6011f2a081d2e888e851aee37333178c"
+  },
+  "continuonet-thirds": {
+   "duration": 7.597,
+   "sha256": "3734f7a18279c631de7e3b34dbfdd06be3f747e22abbba5b4fd3bb673fcc16f7"
+  },
+  "continuonet-held-full": {
+   "duration": 19.674,
+   "sha256": "a5d170eb862cc88bccf105dc24e5473d12774e8eea19e3230a2d83e7a3484c5a"
+  },
+  "continuonet-short-full": {
+   "duration": 5.942,
+   "sha256": "86f75970268673adca62428b12e6f8fda275cb2cf85985b137ea48a9492d2099"
+  },
+  "continuonet-wave-full": {
+   "duration": 16.141,
+   "sha256": "bebb43470b72318efe596d4888280623050a62e7cc5d74be87a23732a784d047"
+  }
+ }
+}

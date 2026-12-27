@@ -1,0 +1,742 @@
+{
+ "files": {
+  "save.py": "a1858a3fbd8d30e527b308becf19d837a239a9dbdb9f5b337d1e211ea75ae794",
+  "inspect40.py": "036f3fc0237fb12bc11b2661a2a13747d3675da6251214cdb0c6acaaee905ab7",
+  "capture.py": "68c418f4d00bb8000a29abd80e207bf2a7260c14ff38ea6bd0234681ac48b159",
+  "trace39.py": "a1c1d285ed0f944df516f3f995147c2ae2e9b792d321645b36541a03a83327d5"
+ },
+ "slots": "6efde54fb99ecf996c64cca2a2e8d82611ce368eb72b4b327a407afaea1ee898",
+ "pair_ids": "a6a25589aa4e3a72acbeec033d0d5023116f5cd0c2722e59d0cc71d82343a4c5",
+ "pairs": 384,
+ "compressed_bytes": 28285154,
+ "written": 1008,
+ "recovery_readings": 2,
+ "reserved_after_recovery": 0,
+ "reserving_readings": 272,
+ "reserved": 603,
+ "nonterminal": 498,
+ "support": {
+  "plain": 488,
+  "base": 488,
+  "tied": 498,
+  "two": 488,
+  "exact": 488,
+  "early": 488,
+  "strict": 488
+ },
+ "plain": {
+  "positions": 488,
+  "readings": 270,
+  "right": 2559,
+  "nonbasic": 1692,
+  "extra": 333,
+  "three_keys": 421,
+  "three_times": 391,
+  "motion": 332,
+  "separated": 332,
+  "nonoverlap": 332,
+  "multiple": 90,
+  "three": 272,
+  "reverse": 261,
+  "returning": 253,
+  "step": 222,
+  "exact_moving": 76,
+  "heard13": 280,
+  "flags": {
+   "overlap": 1
+  },
+  "rank_count": 432,
+  "interval_shapes": 105,
+  "direction_shapes": 57,
+  "readings_by_measure": {
+   "extra": 220,
+   "three_keys": 256,
+   "motion": 220,
+   "three": 199,
+   "step": 172,
+   "exact_moving": 65
+  },
+  "combinations": {
+   "111": 332,
+   "010": 88,
+   "000": 67,
+   "110": 1
+  }
+ },
+ "strict": {
+  "positions": 488,
+  "readings": 270,
+  "right": 2559,
+  "nonbasic": 1692,
+  "extra": 333,
+  "three_keys": 421,
+  "three_times": 391,
+  "motion": 332,
+  "separated": 332,
+  "nonoverlap": 332,
+  "multiple": 90,
+  "three": 272,
+  "reverse": 261,
+  "returning": 253,
+  "step": 222,
+  "exact_moving": 76,
+  "heard13": 280,
+  "flags": {
+   "overlap": 1
+  },
+  "rank_count": 432,
+  "interval_shapes": 105,
+  "direction_shapes": 57,
+  "readings_by_measure": {
+   "extra": 220,
+   "three_keys": 256,
+   "motion": 220,
+   "three": 199,
+   "step": 172,
+   "exact_moving": 65
+  },
+  "combinations": {
+   "111": 332,
+   "010": 88,
+   "000": 67,
+   "110": 1
+  }
+ },
+ "guard": {
+  "positions": 365,
+  "readings": 240,
+  "right": 1920,
+  "nonbasic": 1274,
+  "extra": 253,
+  "three_keys": 319,
+  "three_times": 301,
+  "motion": 252,
+  "separated": 252,
+  "nonoverlap": 252,
+  "multiple": 71,
+  "three": 205,
+  "reverse": 196,
+  "returning": 191,
+  "step": 167,
+  "exact_moving": 58,
+  "heard13": 212,
+  "flags": {},
+  "rank_count": 330,
+  "interval_shapes": 90,
+  "direction_shapes": 49,
+  "readings_by_measure": {
+   "extra": 188,
+   "three_keys": 222,
+   "motion": 187,
+   "three": 161,
+   "step": 137,
+   "exact_moving": 52
+  },
+  "combinations": {
+   "111": 252,
+   "010": 66,
+   "000": 46,
+   "110": 1
+  }
+ },
+ "strict_guard": {
+  "passed": 365,
+  "committed line": 120,
+  "early chord": 1,
+  "omitted": 2
+ },
+ "previous_guard": {
+  "passed": 365,
+  "committed line": 130,
+  "early chord": 1,
+  "omitted": 2
+ },
+ "omitted": 2,
+ "by": {
+  "panel": {
+   "round028": {
+    "positions": 148,
+    "readings": 74,
+    "right": 825,
+    "nonbasic": 607,
+    "extra": 113,
+    "three_keys": 131,
+    "three_times": 126,
+    "motion": 112,
+    "separated": 112,
+    "nonoverlap": 112,
+    "multiple": 43,
+    "three": 95,
+    "reverse": 91,
+    "returning": 89,
+    "step": 78,
+    "exact_moving": 35,
+    "heard13": 101,
+    "flags": {},
+    "rank_count": 159,
+    "interval_shapes": 54,
+    "direction_shapes": 32,
+    "readings_by_measure": {
+     "extra": 67,
+     "three_keys": 69,
+     "motion": 67,
+     "three": 64,
+     "step": 57,
+     "exact_moving": 27
+    },
+    "combinations": {
+     "111": 112,
+     "010": 18,
+     "000": 17,
+     "110": 1
+    }
+   },
+   "round035": {
+    "positions": 106,
+    "readings": 68,
+    "right": 508,
+    "nonbasic": 284,
+    "extra": 61,
+    "three_keys": 95,
+    "three_times": 80,
+    "motion": 61,
+    "separated": 61,
+    "nonoverlap": 61,
+    "multiple": 9,
+    "three": 53,
+    "reverse": 50,
+    "returning": 49,
+    "step": 38,
+    "exact_moving": 15,
+    "heard13": 46,
+    "flags": {
+     "overlap": 1
+    },
+    "rank_count": 71,
+    "interval_shapes": 33,
+    "direction_shapes": 24,
+    "readings_by_measure": {
+     "extra": 46,
+     "three_keys": 65,
+     "motion": 46,
+     "three": 41,
+     "step": 31,
+     "exact_moving": 13
+    },
+    "combinations": {
+     "010": 34,
+     "111": 61,
+     "000": 11
+    }
+   },
+   "round038": {
+    "positions": 118,
+    "readings": 68,
+    "right": 583,
+    "nonbasic": 353,
+    "extra": 75,
+    "three_keys": 100,
+    "three_times": 94,
+    "motion": 75,
+    "separated": 75,
+    "nonoverlap": 75,
+    "multiple": 18,
+    "three": 48,
+    "reverse": 48,
+    "returning": 45,
+    "step": 38,
+    "exact_moving": 6,
+    "heard13": 57,
+    "flags": {},
+    "rank_count": 97,
+    "interval_shapes": 38,
+    "direction_shapes": 26,
+    "readings_by_measure": {
+     "extra": 52,
+     "three_keys": 63,
+     "motion": 52,
+     "three": 40,
+     "step": 31,
+     "exact_moving": 6
+    },
+    "combinations": {
+     "010": 25,
+     "111": 75,
+     "000": 18
+    }
+   },
+   "round039": {
+    "positions": 116,
+    "readings": 60,
+    "right": 643,
+    "nonbasic": 448,
+    "extra": 84,
+    "three_keys": 95,
+    "three_times": 91,
+    "motion": 84,
+    "separated": 84,
+    "nonoverlap": 84,
+    "multiple": 20,
+    "three": 76,
+    "reverse": 72,
+    "returning": 70,
+    "step": 68,
+    "exact_moving": 20,
+    "heard13": 76,
+    "flags": {},
+    "rank_count": 105,
+    "interval_shapes": 41,
+    "direction_shapes": 30,
+    "readings_by_measure": {
+     "extra": 55,
+     "three_keys": 59,
+     "motion": 55,
+     "three": 54,
+     "step": 53,
+     "exact_moving": 19
+    },
+    "combinations": {
+     "111": 84,
+     "010": 11,
+     "000": 21
+    }
+   }
+  },
+  "mode": {
+   "continued": {
+    "positions": 31,
+    "readings": 17,
+    "right": 163,
+    "nonbasic": 100,
+    "extra": 17,
+    "three_keys": 23,
+    "three_times": 23,
+    "motion": 17,
+    "separated": 17,
+    "nonoverlap": 17,
+    "multiple": 3,
+    "three": 16,
+    "reverse": 15,
+    "returning": 14,
+    "step": 13,
+    "exact_moving": 4,
+    "heard13": 16,
+    "flags": {},
+    "rank_count": 20,
+    "interval_shapes": 15,
+    "direction_shapes": 15,
+    "readings_by_measure": {
+     "extra": 14,
+     "three_keys": 17,
+     "motion": 14,
+     "three": 14,
+     "step": 11,
+     "exact_moving": 4
+    },
+    "combinations": {
+     "111": 17,
+     "000": 8,
+     "010": 6
+    }
+   },
+   "earlier": {
+    "positions": 135,
+    "readings": 77,
+    "right": 718,
+    "nonbasic": 491,
+    "extra": 103,
+    "three_keys": 126,
+    "three_times": 118,
+    "motion": 102,
+    "separated": 102,
+    "nonoverlap": 102,
+    "multiple": 22,
+    "three": 82,
+    "reverse": 78,
+    "returning": 75,
+    "step": 66,
+    "exact_moving": 28,
+    "heard13": 90,
+    "flags": {},
+    "rank_count": 125,
+    "interval_shapes": 48,
+    "direction_shapes": 36,
+    "readings_by_measure": {
+     "extra": 68,
+     "three_keys": 76,
+     "motion": 68,
+     "three": 63,
+     "step": 54,
+     "exact_moving": 24
+    },
+    "combinations": {
+     "111": 102,
+     "000": 9,
+     "010": 23,
+     "110": 1
+    }
+   },
+   "original": {
+    "positions": 322,
+    "readings": 176,
+    "right": 1678,
+    "nonbasic": 1101,
+    "extra": 213,
+    "three_keys": 272,
+    "three_times": 250,
+    "motion": 213,
+    "separated": 213,
+    "nonoverlap": 213,
+    "multiple": 65,
+    "three": 174,
+    "reverse": 168,
+    "returning": 164,
+    "step": 143,
+    "exact_moving": 44,
+    "heard13": 174,
+    "flags": {
+     "overlap": 1
+    },
+    "rank_count": 287,
+    "interval_shapes": 85,
+    "direction_shapes": 42,
+    "readings_by_measure": {
+     "extra": 138,
+     "three_keys": 163,
+     "motion": 138,
+     "three": 122,
+     "step": 107,
+     "exact_moving": 37
+    },
+    "combinations": {
+     "111": 213,
+     "010": 59,
+     "000": 50
+    }
+   }
+  },
+  "degree": {
+   "V": {
+    "positions": 239,
+    "readings": 130,
+    "right": 1142,
+    "nonbasic": 687,
+    "extra": 148,
+    "three_keys": 201,
+    "three_times": 176,
+    "motion": 147,
+    "separated": 147,
+    "nonoverlap": 147,
+    "multiple": 35,
+    "three": 115,
+    "reverse": 110,
+    "returning": 110,
+    "step": 94,
+    "exact_moving": 23,
+    "heard13": 130,
+    "flags": {
+     "overlap": 1
+    },
+    "rank_count": 187,
+    "interval_shapes": 53,
+    "direction_shapes": 35,
+    "readings_by_measure": {
+     "extra": 99,
+     "three_keys": 123,
+     "motion": 99,
+     "three": 88,
+     "step": 76,
+     "exact_moving": 21
+    },
+    "combinations": {
+     "111": 147,
+     "010": 53,
+     "000": 38,
+     "110": 1
+    }
+   },
+   "v": {
+    "positions": 249,
+    "readings": 140,
+    "right": 1417,
+    "nonbasic": 1005,
+    "extra": 185,
+    "three_keys": 220,
+    "three_times": 215,
+    "motion": 185,
+    "separated": 185,
+    "nonoverlap": 185,
+    "multiple": 55,
+    "three": 157,
+    "reverse": 151,
+    "returning": 143,
+    "step": 128,
+    "exact_moving": 53,
+    "heard13": 150,
+    "flags": {},
+    "rank_count": 245,
+    "interval_shapes": 78,
+    "direction_shapes": 50,
+    "readings_by_measure": {
+     "extra": 121,
+     "three_keys": 133,
+     "motion": 121,
+     "three": 111,
+     "step": 96,
+     "exact_moving": 44
+    },
+    "combinations": {
+     "111": 185,
+     "010": 35,
+     "000": 29
+    }
+   }
+  },
+  "instrument": {
+   "harpsichord": {
+    "positions": 261,
+    "readings": 146,
+    "right": 1415,
+    "nonbasic": 956,
+    "extra": 186,
+    "three_keys": 234,
+    "three_times": 222,
+    "motion": 186,
+    "separated": 186,
+    "nonoverlap": 186,
+    "multiple": 54,
+    "three": 156,
+    "reverse": 148,
+    "returning": 145,
+    "step": 129,
+    "exact_moving": 47,
+    "heard13": 160,
+    "flags": {},
+    "rank_count": 246,
+    "interval_shapes": 91,
+    "direction_shapes": 51,
+    "readings_by_measure": {
+     "extra": 121,
+     "three_keys": 141,
+     "motion": 121,
+     "three": 112,
+     "step": 98,
+     "exact_moving": 38
+    },
+    "combinations": {
+     "111": 186,
+     "010": 48,
+     "000": 27
+    }
+   },
+   "organ": {
+    "positions": 227,
+    "readings": 124,
+    "right": 1144,
+    "nonbasic": 736,
+    "extra": 147,
+    "three_keys": 187,
+    "three_times": 169,
+    "motion": 146,
+    "separated": 146,
+    "nonoverlap": 146,
+    "multiple": 36,
+    "three": 116,
+    "reverse": 113,
+    "returning": 108,
+    "step": 93,
+    "exact_moving": 29,
+    "heard13": 120,
+    "flags": {
+     "overlap": 1
+    },
+    "rank_count": 186,
+    "interval_shapes": 77,
+    "direction_shapes": 45,
+    "readings_by_measure": {
+     "extra": 99,
+     "three_keys": 115,
+     "motion": 99,
+     "three": 87,
+     "step": 74,
+     "exact_moving": 27
+    },
+    "combinations": {
+     "111": 146,
+     "000": 40,
+     "010": 40,
+     "110": 1
+    }
+   }
+  },
+  "stage": {
+   "before-finish": {
+    "positions": 165,
+    "readings": 165,
+    "right": 750,
+    "nonbasic": 424,
+    "extra": 81,
+    "three_keys": 124,
+    "three_times": 113,
+    "motion": 81,
+    "separated": 81,
+    "nonoverlap": 81,
+    "multiple": 12,
+    "three": 73,
+    "reverse": 71,
+    "returning": 70,
+    "step": 64,
+    "exact_moving": 18,
+    "heard13": 74,
+    "flags": {},
+    "rank_count": 93,
+    "interval_shapes": 38,
+    "direction_shapes": 30,
+    "readings_by_measure": {
+     "extra": 81,
+     "three_keys": 124,
+     "motion": 81,
+     "three": 73,
+     "step": 64,
+     "exact_moving": 18
+    },
+    "combinations": {
+     "111": 81,
+     "010": 43,
+     "000": 41
+    }
+   },
+   "return": {
+    "positions": 323,
+    "readings": 229,
+    "right": 1809,
+    "nonbasic": 1268,
+    "extra": 252,
+    "three_keys": 297,
+    "three_times": 278,
+    "motion": 251,
+    "separated": 251,
+    "nonoverlap": 251,
+    "multiple": 78,
+    "three": 199,
+    "reverse": 190,
+    "returning": 183,
+    "step": 158,
+    "exact_moving": 58,
+    "heard13": 206,
+    "flags": {
+     "overlap": 1
+    },
+    "rank_count": 339,
+    "interval_shapes": 82,
+    "direction_shapes": 44,
+    "readings_by_measure": {
+     "extra": 195,
+     "three_keys": 224,
+     "motion": 195,
+     "three": 169,
+     "step": 142,
+     "exact_moving": 53
+    },
+    "combinations": {
+     "111": 251,
+     "110": 1,
+     "000": 26,
+     "010": 45
+    }
+   }
+  },
+  "faulty": {
+   "False": {
+    "positions": 80,
+    "readings": 73,
+    "right": 341,
+    "nonbasic": 212,
+    "extra": 41,
+    "three_keys": 41,
+    "three_times": 41,
+    "motion": 41,
+    "separated": 41,
+    "nonoverlap": 41,
+    "multiple": 7,
+    "three": 36,
+    "reverse": 35,
+    "returning": 35,
+    "step": 29,
+    "exact_moving": 13,
+    "heard13": 34,
+    "flags": {},
+    "rank_count": 48,
+    "interval_shapes": 25,
+    "direction_shapes": 17,
+    "readings_by_measure": {
+     "extra": 41,
+     "three_keys": 41,
+     "motion": 41,
+     "three": 36,
+     "step": 29,
+     "exact_moving": 13
+    },
+    "combinations": {
+     "111": 41,
+     "000": 39
+    }
+   },
+   "True": {
+    "positions": 408,
+    "readings": 270,
+    "right": 2218,
+    "nonbasic": 1480,
+    "extra": 292,
+    "three_keys": 380,
+    "three_times": 350,
+    "motion": 291,
+    "separated": 291,
+    "nonoverlap": 291,
+    "multiple": 83,
+    "three": 236,
+    "reverse": 226,
+    "returning": 218,
+    "step": 193,
+    "exact_moving": 63,
+    "heard13": 246,
+    "flags": {
+     "overlap": 1
+    },
+    "rank_count": 384,
+    "interval_shapes": 97,
+    "direction_shapes": 54,
+    "readings_by_measure": {
+     "extra": 210,
+     "three_keys": 255,
+     "motion": 210,
+     "three": 184,
+     "step": 157,
+     "exact_moving": 55
+    },
+    "combinations": {
+     "111": 291,
+     "010": 88,
+     "000": 28,
+     "110": 1
+    }
+   }
+  }
+ },
+ "labels": {
+  "voice-T": 141,
+  "strand": 648,
+  "resolution": 370,
+  "spread": 213,
+  "diminution-T": 171,
+  "place": 284,
+  "diminution-A": 292,
+  "voice-A": 105,
+  "voice-S": 101,
+  "practice": 92,
+  "diminution-S": 119,
+  "division": 6,
+  "close07": 17
+ },
+ "sites": "d89c184b8b7082ad55e07d3fbcb9148f77959121101e36b53b2a26e5eb7bc735"
+}

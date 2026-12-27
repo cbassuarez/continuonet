@@ -1,0 +1,3013 @@
+{
+ "pins": {
+  "player": "1d47a3183c3dd310148ffc29ceb876b5ed5300ea719d4fd5da3243883a806395",
+  "site": "28be51686cae6023cebb21f7822f6516610686de816a8305076689cc49c74b25",
+  "adapter": "b10fd30111f371dbb1c1bbff4c55f7291c057a39738ccba468b71157c22b9ad9",
+  "bridge": "ec75a9ad81cfc508ba8f3feaacbdc5714da73fd0973fe0a7115cf9f584a80611"
+ },
+ "inputs": "c302b0908b24770550bc2924c6b3ccffb3b1f96928132d1bc7466b938b414065",
+ "summary": {
+  "chains": 35,
+  "complete": 27,
+  "jobs": 78,
+  "contacts": 2413,
+  "transfers": 16,
+  "edited": 31,
+  "resolved": 36,
+  "unresolved": 0,
+  "lost": 0,
+  "max_drift_s": 7.105427357601002e-15,
+  "projected_issues": 0,
+  "internal": 5,
+  "sevenths": 52,
+  "faults": 5,
+  "groups": {
+   "collision": {
+    "complete": 0,
+    "total": 3
+   },
+   "finish": {
+    "complete": 10,
+    "total": 12
+   },
+   "projected": {
+    "complete": 10,
+    "total": 12
+   },
+   "regular": {
+    "complete": 7,
+    "total": 8
+   }
+  }
+ },
+ "rows": [
+  {
+   "group": "regular",
+   "label": "0",
+   "jobs": [
+    {
+     "seed": 291000,
+     "keep": 6,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "a255236d5466c324e1875b0bfaa72ee9bfca189c0b4a61e1a8165785c1ba66e4",
+     "schedule": "378a89df48a082a453905f9362d5fbb3b012a1fd87cb82cb8deff491f2e56a15",
+     "ledger": "7647aaac40c9fdf90562564dba12bef391a2a58482af67fe8473586158c4d6b3",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [],
+     "contacts": 33,
+     "transfers": 0,
+     "drift": 8.881784197001252e-16
+    },
+    {
+     "seed": 292000,
+     "keep": 6,
+     "mode": "ordinary",
+     "wait": 16,
+     "source": "70aefaec1983907835cf29e62f780d16b2ebca8b0a5ecee0306be5fbbf6bc8d1",
+     "schedule": "ec8c7596089429ff9f08e21e6a6080093374225a462d217abf5dd1cdd1acde7e",
+     "ledger": "dbdd79b883e5567332373f08b032c57b0c71e5fc5dabd30d8cce0319e71ead09",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       2,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 38,
+     "transfers": 1,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 293000,
+     "keep": null,
+     "mode": "near",
+     "wait": 0,
+     "source": "8b55f3dac5137ef9cedcb2fec4da1520188fc3af9ba5547bdc5f2cef3fcae691",
+     "schedule": "631506400c465617efb28258baf02c8044472b8ce49398c3066bbd367cf789bd",
+     "ledger": "b72f696431eed75082051766a3f373f7bd8c56fa643f94ce7a8555b88734417e",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 39,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "regular",
+   "label": "4",
+   "jobs": [
+    {
+     "seed": 291010,
+     "keep": 6,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "b1d44a752885428c878d06f38f7d63204bdbbdae5ebff0160826670cc2b34deb",
+     "schedule": "33fba4a30720147d7c420790c7a90723a42de2c19592838cfe19e1cd67570d67",
+     "ledger": "593d77706ed62ab04e55d1cec5cd2d6355a9a99b2a032f3d42b680f107ab9af1",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 22,
+     "transfers": 0,
+     "drift": 8.881784197001252e-16
+    },
+    {
+     "seed": 292010,
+     "keep": 6,
+     "mode": "near",
+     "wait": 0,
+     "source": "8691d9f7f03c313b44d55d5148a59a85669024ec3ddd19283bc5acca12a1e7d1",
+     "schedule": "4925f653ba98bd8c590fadd0ba82e83b0254589dccb72872770b376fa808d7dc",
+     "ledger": "03ee6b961bab3c4445798b36279aae40dc185d5a36d68648e90b04fbcbf4e5d2",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [
+      true
+     ],
+     "contacts": 23,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 293010,
+     "keep": null,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "2ca21cd059440709e397b61017e3f3687aa54db1906dcfc48f89d873e473bd70",
+     "schedule": "dee7ee04531d46fd7dc7b69eac00360db2c166bb1704e781a1f29d0f6cb9d81a",
+     "ledger": "8cc0d7109611a2789810a44b6a620b37641fcdf079685f83f110eb53d2e5b97a",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 32,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "regular",
+   "label": "8",
+   "jobs": [
+    {
+     "seed": 291100,
+     "keep": 5,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "bfdba1f39c63d30d2f23811fabfbe6029a6c567a4f8c26ee8abdd1b475a522fc",
+     "schedule": "a069e46e70b477d48ab303dfc09341580db0c86f96da6a400cf1a7726b8ec7f5",
+     "ledger": "3f1e987ba000934e3a5f60f80a61725710314483ff80a51f569ed2f2550dd2a4",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [],
+     "contacts": 28,
+     "transfers": 0,
+     "drift": 8.881784197001252e-16
+    },
+    {
+     "seed": 292100,
+     "keep": 5,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "38cd8dce82dc41b1d369498bb42b7521265fe56bdab58aaa6dd9f44d8e512790",
+     "schedule": "64fe2dd36fa521d964a0ad1a6f65ab75cf624e94388a073f219484707a897aef",
+     "ledger": "8fbb394e50fe3fada3204b76182f04448695c265ea9fa47ca3352f7db824fd68",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       79
+      ]
+     ],
+     "resolved": [],
+     "contacts": 19,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    }
+   ],
+   "refused": 2,
+   "reason": "NoReading: ('No verified reading', [{'mode': 'free', 'stage': 'coverage', 'passed': False, 'sha256': '006838ba23f2f5e196a6aa16f4fd4da0d45e7dd8ff8b19ca2ef7c669aa17b39a', 'contacts': 29, 'literal_hits': 3, 'melodic': 0, 'chord_touches': 1, 'checks': {'slots': 6, 'explicit': 3, 'missing': 0, 'hard': 0, 'weak': 1,",
+   "complete": false
+  },
+  {
+   "group": "regular",
+   "label": "28",
+   "jobs": [
+    {
+     "seed": 291310,
+     "keep": 5,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "9cd93677d7423e7fbd2c16a711bb96647967004b63a2ed608600f566bedec1f1",
+     "schedule": "d0c894a87631a55895f33b44e1efcd1ff7e2e6a05c04952067bdadfb3d939cb4",
+     "ledger": "699ea4c30b70afc14cc5fb9b14c4a2ec94e9dfdf6a26d676a7ea3e7fb6ebae58",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [],
+     "contacts": 22,
+     "transfers": 0,
+     "drift": 8.881784197001252e-16
+    },
+    {
+     "seed": 292310,
+     "keep": 5,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "357b68f289cbc3f901661e86c89edbd2058efef1762b4fc856142b0ba524a602",
+     "schedule": "5b6e91c9d4b9a69cefa71c689d644296483405de6ac126556582c2b1841736d6",
+     "ledger": "ca0c4e025f9706d6907b255961d697452849a586d8c7a049ce15ec01eadcf5ec",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [],
+     "contacts": 21,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 293310,
+     "keep": null,
+     "mode": "near",
+     "wait": 48,
+     "source": "7091e6869c573e4998f4e368afca26b99d3eefc6eabd718e7c3ef46e8fb107a0",
+     "schedule": "10aba56bdc3e3c9389adb4477c57fe929340e8a26515e880e5eb48e4daef4dfd",
+     "ledger": "f5f60febdb19d8386d139c9e1ec5add36498354d092ae02c746f8dda692ad7de",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [],
+     "contacts": 24,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "regular",
+   "label": "32",
+   "jobs": [
+    {
+     "seed": 291400,
+     "keep": 4,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "58314d7a4d26abf5ed3fefee2e662818a1142dc031e65f58b549ae801ffb8997",
+     "schedule": "17ac7ed5ed58ce9a78c3f89892fd9f75cb908fffcafbdb71318cb151cec01d41",
+     "ledger": "6a18d128d2c5c9949fa7a05f3d9a3e397eabb71c339cb163f355f3f79f89f1a0",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         55,
+         3840,
+         7680
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       2,
+       60
+      ]
+     ],
+     "resolved": [],
+     "contacts": 23,
+     "transfers": 0,
+     "drift": 8.881784197001252e-16
+    },
+    {
+     "seed": 292400,
+     "keep": 4,
+     "mode": "near",
+     "wait": 37,
+     "source": "7793bff811a03a6f854faa10f0dc3687924853afb3baeea500a941e2ebc30a60",
+     "schedule": "6e3640d08a82b1ea9ca023dc9dbfc884c55d44a8587837ebbe717f28998fe544",
+     "ledger": "865bdb94f534fcb8cdc354a1ce858c88c9b27e1b511ff6f8924d3af10488382d",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         55,
+         3840,
+         7450
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 27,
+     "transfers": 1,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 293400,
+     "keep": null,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "ca17a94966f23bad015c9a4b378c0f8b42679cfe5d6035ae3c9d91e9ba71c5de",
+     "schedule": "637e42e11f7ca9ad24401eb6ee9d927fca481531b6f6fead4dce035652eac40e",
+     "ledger": "07a78ac4f35cbca84e261a00965519dcf798e1fae35c74be706c07a64c7e0e2c",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         3840,
+         6673
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [],
+     "contacts": 37,
+     "transfers": 1,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "regular",
+   "label": "36",
+   "jobs": [
+    {
+     "seed": 291410,
+     "keep": 4,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "92a517b16f4f9d932f3b4635e859a497440e085416aeb349d2f1af14ef5c7595",
+     "schedule": "c723328ee447dc896c1340c44b2d76bbc586462ab655016ef07441392e7bf018",
+     "ledger": "ae6c3885f3cc7462e3977dbfbac633916f4dcec56101bc73b16bdc151909b93e",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         79,
+         3840,
+         6813
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       0,
+       72
+      ],
+      [
+       2,
+       79
+      ]
+     ],
+     "resolved": [],
+     "contacts": 25,
+     "transfers": 0,
+     "drift": 8.881784197001252e-16
+    },
+    {
+     "seed": 292410,
+     "keep": 4,
+     "mode": "near",
+     "wait": 0,
+     "source": "36174e2193bbb45c51e99065c2e2eb3da12e7a7f86feab0fe7dd0cfa9ac1b62f",
+     "schedule": "65eb453f3628511dac665b34dd861f06a2cbcb6a60c85f59488cd0226dadb146",
+     "ledger": "f08b313faacb203ee5d8b84b4bd4a4d81146d86db962d721561bdb193d945d72",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         79,
+         3840,
+         7594
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true,
+      true
+     ],
+     "contacts": 20,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 293410,
+     "keep": null,
+     "mode": "ordinary",
+     "wait": 31,
+     "source": "93a02297e64b73f4c94511951edf5afabcfc3a0f560b385256ae306e758990b4",
+     "schedule": "6260a07e7701d3ec2a8754d88d198e19446cfa7e80f23aec81ecc2dc2c31a555",
+     "ledger": "cc76accb3859fe088e609500e6214223c4128798580e2f0a8cf92380fadc8af0",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         55,
+         3840,
+         7623
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [],
+     "contacts": 21,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "regular",
+   "label": "40",
+   "jobs": [
+    {
+     "seed": 291500,
+     "keep": 4,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "555448b32bfc7a6028a5511b2cca8544a63552afdce61c04f558a02af2dabff9",
+     "schedule": "150b28d327c5a5dde53de7712ae950e5d74b2a778a1dd3bf2b6e6e9ead84828e",
+     "ledger": "965071e276c01e64246803e6cb32c6a2fdfb061414f78b752f66dc3b0c6320fb",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         3840,
+         7496
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [],
+     "contacts": 25,
+     "transfers": 0,
+     "drift": 8.881784197001252e-16
+    },
+    {
+     "seed": 292500,
+     "keep": 4,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "de882d605fecd5adebe049e1163b9bfb64317fd0765e4eb5ebea8df9768ae29a",
+     "schedule": "ad738bdcc734f9b4342352303a9649d66a7a0cb7add0a2b2884a78d85de88dc6",
+     "ledger": "0a91c7f68c0ef8f8b69500d43ecfa0f1d107d810e2b4d8a13b65eed459507909",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         3840,
+         7680
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [],
+     "contacts": 19,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 293500,
+     "keep": null,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "597d2ca0c1a5489a955021391addf6449655d89443d1d3a76b7603bace54487c",
+     "schedule": "de917dce3fbf5950341dd3dda60238cabdc5e61303f03910a245dc67019033e9",
+     "ledger": "bad6385ac81aa8b8ba21ded41096e12f157b1b01db93ebeee20dfd59fb77656a",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         3902,
+         11462
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [],
+     "contacts": 27,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "regular",
+   "label": "44",
+   "jobs": [
+    {
+     "seed": 291510,
+     "keep": 4,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "221813d919a06eb301c2a04dfeafea5dc2241ce643148560561d740dc61925bf",
+     "schedule": "64d3972a4898f33bb070307d4ff1bf004f24790da3921e8a810923654f44b22e",
+     "ledger": "664f8d83186b4a98fb193c152d87c1b1798b03a2e8029407e6e73a8b5f705f31",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         3934,
+         7680
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       0,
+       63
+      ]
+     ],
+     "resolved": [],
+     "contacts": 20,
+     "transfers": 0,
+     "drift": 8.881784197001252e-16
+    },
+    {
+     "seed": 292510,
+     "keep": 4,
+     "mode": "near",
+     "wait": 37,
+     "source": "5572e56ad21e681d7fc1eb0308580e4d0b618cd1dfa31f113e697399c7ebe2f9",
+     "schedule": "b27bfae4fbea1a09790ba2899d8bd88d92d513d2cff95cb833190e3b53a6e604",
+     "ledger": "fbd2d6b8e0fd6b390120f14d1dc686dd57fc95079de561f63f42ae122e505be0",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         3883,
+         7680
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 22,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 293510,
+     "keep": null,
+     "mode": "ordinary",
+     "wait": 24,
+     "source": "e49007f98ea1018200670e654c55fa578be59f1ac3a8fc46a99c701d2cc039e0",
+     "schedule": "a45b2341c9a1f4174f90634a38d6848aaca473126adf707e5869d8f6a20c1e8e",
+     "ledger": "ed067d3ca8991f0a6038f172e53d8fc15d1b6b2c05ff496db84e5a6ed1e15db2",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         3870,
+         11462
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [],
+     "contacts": 24,
+     "transfers": 1,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "projected",
+   "label": "harpsichord-control",
+   "jobs": [
+    {
+     "seed": 295110,
+     "keep": 6,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "c957bdec1b2aa48eaf5d23b0a88871f3bf17e2debfcead127b267b409a1372bb",
+     "schedule": "2eee0c91f427d9ae60eb5f3985da2626b9cf255b46251db18cc9b2c6008ea1fd",
+     "ledger": "556e67296f1ed7c2b8cd3c8e5f4da50b98898a04ac3554857083182e697fe062",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 15,
+     "transfers": 0,
+     "drift": 4.440892098500626e-16
+    },
+    {
+     "seed": 295111,
+     "keep": 6,
+     "mode": "near",
+     "wait": 37,
+     "source": "8719d63b27ac430ebf4f437dfc0e4dc5df94ac50c712719d986abb00f9487e6c",
+     "schedule": "b07f09e271fbd5351a9c2938a614d5f6d7a3ef4f2cf5c1af86218e967d1116fa",
+     "ledger": "708f5921d3dd4b4b99a664387b6a3a7cf2068c4fb5b4823742274d1ff886eaca",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       0,
+       72
+      ]
+     ],
+     "resolved": [
+      true
+     ],
+     "contacts": 15,
+     "transfers": 0,
+     "drift": 8.881784197001252e-16
+    },
+    {
+     "seed": 295112,
+     "keep": null,
+     "mode": "near",
+     "wait": 54,
+     "source": "6020aa53db43ff9f2085086d39e65e2e76117d7bea887a552330ec9d5f5a9fcb",
+     "schedule": "75a047e72770b5b22c0e0f9ffbdf5228b732114ce19dab66e7ad102876481b87",
+     "ledger": "ff89360de19bf7d1ddbe77b2c0e635725f23160da3d483bf55cd5603fe22f2d3",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 37,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "projected",
+   "label": "harpsichord-rest",
+   "jobs": [
+    {
+     "seed": 295110,
+     "keep": 6,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "c957bdec1b2aa48eaf5d23b0a88871f3bf17e2debfcead127b267b409a1372bb",
+     "schedule": "68cf3b42d6d95dc3c382b3d75a842e87cf18cc4c734fc29acfc44c6ce9f00a03",
+     "ledger": "a3142dfec9880879dedcfaaf3b68b0f034363c416a0db933c12bef577beac4c4",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 16,
+     "transfers": 0,
+     "drift": 4.440892098500626e-16
+    },
+    {
+     "seed": 295111,
+     "keep": 6,
+     "mode": "near",
+     "wait": 37,
+     "source": "8719d63b27ac430ebf4f437dfc0e4dc5df94ac50c712719d986abb00f9487e6c",
+     "schedule": "c63d9cc6271e90103cc8ad79680762c19f3a7d4647871be75e53860c9aa6fb7a",
+     "ledger": "bad5da1a9898aeade313e181271d67ae0c4ddb0af3e6d043c6338d6c6a11699f",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       0,
+       72
+      ]
+     ],
+     "resolved": [
+      true
+     ],
+     "contacts": 15,
+     "transfers": 0,
+     "drift": 8.881784197001252e-16
+    },
+    {
+     "seed": 295112,
+     "keep": null,
+     "mode": "near",
+     "wait": 54,
+     "source": "6020aa53db43ff9f2085086d39e65e2e76117d7bea887a552330ec9d5f5a9fcb",
+     "schedule": "b3b31c2970e0f461f3e75a7abad6a7cd60251722cb55329cc45b6dbb77918a98",
+     "ledger": "0de068ecfb1236932a96768d758a817330f1031dbc2021eb8b703d34133d8fd6",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 34,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "projected",
+   "label": "harpsichord-solo",
+   "jobs": [
+    {
+     "seed": 295110,
+     "keep": 6,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "c957bdec1b2aa48eaf5d23b0a88871f3bf17e2debfcead127b267b409a1372bb",
+     "schedule": "3db7a5ee73e61921001e25ea26bae37a1d0b0057573ebbfd5b0fa04bf3adbf0e",
+     "ledger": "66f254dbfe672b14f70278926cc92c606f210f4a7e04a133a258095f0d612107",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 15,
+     "transfers": 0,
+     "drift": 4.440892098500626e-16
+    },
+    {
+     "seed": 295111,
+     "keep": 6,
+     "mode": "near",
+     "wait": 37,
+     "source": "8719d63b27ac430ebf4f437dfc0e4dc5df94ac50c712719d986abb00f9487e6c",
+     "schedule": "a09c6e2f166ce98dc63d05cadec0dd9015b307d1b08610063e6255d2c406dad7",
+     "ledger": "23f3fe581713ce1b33477f30a91100f13bd7fcdc619495fc91ffb7bf4cd43860",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       0,
+       72
+      ]
+     ],
+     "resolved": [
+      true
+     ],
+     "contacts": 15,
+     "transfers": 0,
+     "drift": 8.881784197001252e-16
+    },
+    {
+     "seed": 295112,
+     "keep": null,
+     "mode": "near",
+     "wait": 54,
+     "source": "6020aa53db43ff9f2085086d39e65e2e76117d7bea887a552330ec9d5f5a9fcb",
+     "schedule": "f3cf5d22398b0ed63ef60c8bf66c44d5e178a979c7f985e26148bcd96be02c54",
+     "ledger": "ce00bddcd82c08398dc6b10fd940847cf49a05e7f3a6a3b73984884e23aa3d05",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 34,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "projected",
+   "label": "harpsichord-tacet",
+   "jobs": [
+    {
+     "seed": 295110,
+     "keep": 6,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "c957bdec1b2aa48eaf5d23b0a88871f3bf17e2debfcead127b267b409a1372bb",
+     "schedule": "3db7a5ee73e61921001e25ea26bae37a1d0b0057573ebbfd5b0fa04bf3adbf0e",
+     "ledger": "66f254dbfe672b14f70278926cc92c606f210f4a7e04a133a258095f0d612107",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 15,
+     "transfers": 0,
+     "drift": 4.440892098500626e-16
+    },
+    {
+     "seed": 295111,
+     "keep": 6,
+     "mode": "near",
+     "wait": 37,
+     "source": "8719d63b27ac430ebf4f437dfc0e4dc5df94ac50c712719d986abb00f9487e6c",
+     "schedule": "a09c6e2f166ce98dc63d05cadec0dd9015b307d1b08610063e6255d2c406dad7",
+     "ledger": "23f3fe581713ce1b33477f30a91100f13bd7fcdc619495fc91ffb7bf4cd43860",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       0,
+       72
+      ]
+     ],
+     "resolved": [
+      true
+     ],
+     "contacts": 15,
+     "transfers": 0,
+     "drift": 8.881784197001252e-16
+    },
+    {
+     "seed": 295112,
+     "keep": null,
+     "mode": "near",
+     "wait": 54,
+     "source": "6020aa53db43ff9f2085086d39e65e2e76117d7bea887a552330ec9d5f5a9fcb",
+     "schedule": "f3cf5d22398b0ed63ef60c8bf66c44d5e178a979c7f985e26148bcd96be02c54",
+     "ledger": "ce00bddcd82c08398dc6b10fd940847cf49a05e7f3a6a3b73984884e23aa3d05",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 34,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "projected",
+   "label": "harpsichord-unison",
+   "jobs": [],
+   "refused": 0,
+   "reason": "NoReading: ('No verified reading', [{'stage': 'continued hand', 'attempts': [{'mode': 'ordinary', 'reason': 'No continuous hand within 80 ms'}]}])",
+   "complete": false
+  },
+  {
+   "group": "projected",
+   "label": "harpsichord-fraction",
+   "jobs": [
+    {
+     "seed": 295110,
+     "keep": 6,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "3aca1c5b3b0d866db1057127a8c5e80b0d354509d217476baa93f8a7ba53bccf",
+     "schedule": "464eda732df94ec760459ae4f621275e040392345e1225fcb0a6ad1d91b5dffb",
+     "ledger": "8141cc17ecd7617de7179a362c9bceff898b2f6fff6a51fd88f6f180ea5eaa54",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 15,
+     "transfers": 0,
+     "drift": 4.440892098500626e-16
+    },
+    {
+     "seed": 295111,
+     "keep": 6,
+     "mode": "near",
+     "wait": 37,
+     "source": "f879497fb9ef9a35756b886da56f6dd3479a4426f6fc138e75ec2af1d624d568",
+     "schedule": "d4aa32e2c7fa2753f94a26ddb266225283f0c06ab5361d83fa349a51ef8429c6",
+     "ledger": "1679defd6106eda62629607ae4ba5db58a512d610e02d531657a3b9cdc05be37",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       0,
+       72
+      ]
+     ],
+     "resolved": [
+      true
+     ],
+     "contacts": 16,
+     "transfers": 1,
+     "drift": 8.881784197001252e-16
+    },
+    {
+     "seed": 295112,
+     "keep": null,
+     "mode": "near",
+     "wait": 54,
+     "source": "9d4c6ac04ad3302b2ea1a3de828555252b2789f39a0e1853369d85b98e08a9a8",
+     "schedule": "ad7ebfd5368cf9ef6fe6b396e1c2c0734782ae97d674d40b18c117acdb5a2148",
+     "ledger": "2325808ca0749db779e9e1e92e3fcfc6458e9bd6a9148b564d937c127e9a31dd",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 34,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "projected",
+   "label": "organ-control",
+   "jobs": [
+    {
+     "seed": 295110,
+     "keep": 6,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "0a06a54daa630e444ca07539f0a4a7690f45aed4a4742389e6215ddd695c504b",
+     "schedule": "a1d60ed545d893633bf58ca03a9bd5e0d7eff7740b99d9c3caa1689bf64be3de",
+     "ledger": "b6d3c4c51353ca09c20c9f5b924e5f6dcce7b8b209ff5f6e5bfb54530da21cb9",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 15,
+     "transfers": 0,
+     "drift": 4.440892098500626e-16
+    },
+    {
+     "seed": 295111,
+     "keep": 6,
+     "mode": "near",
+     "wait": 37,
+     "source": "abf9a9b767e3d9384ad05a997ffe0291fe9070407c4cb4d50e147c4886ac689c",
+     "schedule": "77c9367866966e6da4e82240fcc1ba0c3a2f00f3689a3329d8cbec7fbb9858fb",
+     "ledger": "cd3f37f83832310ba216f2786c9f4311aac4ff126a75a8e80b4c3425948fb81e",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       0,
+       72
+      ]
+     ],
+     "resolved": [
+      true
+     ],
+     "contacts": 15,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 295112,
+     "keep": null,
+     "mode": "near",
+     "wait": 54,
+     "source": "74e6f055d5745a8a93d7bbf9cb42a1d88d98a8ec3cd8fa4231885b28b64107b2",
+     "schedule": "6bf6baf76714a1877959e8df45cfc4c60033470210d8d679e00d77123b3d354d",
+     "ledger": "8c5b1233a914e2bac82143fe04477cd947bd68d097904a78dfd52a1cd05b7514",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 35,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "projected",
+   "label": "organ-rest",
+   "jobs": [
+    {
+     "seed": 295110,
+     "keep": 6,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "0a06a54daa630e444ca07539f0a4a7690f45aed4a4742389e6215ddd695c504b",
+     "schedule": "114fded8465c4afa4b528747420031ad356dcbd4a829187dd45663ff225fdc58",
+     "ledger": "4c3073fb5f5407697eafd7974ae492360863cb94823004db9422424707a4907d",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 16,
+     "transfers": 0,
+     "drift": 4.440892098500626e-16
+    },
+    {
+     "seed": 295111,
+     "keep": 6,
+     "mode": "near",
+     "wait": 37,
+     "source": "abf9a9b767e3d9384ad05a997ffe0291fe9070407c4cb4d50e147c4886ac689c",
+     "schedule": "75e186101146777c878520c845f4a9b5987e60c774df5a82b1c218141274f3f2",
+     "ledger": "d5ac72de82db9a1059bb38929f7568cf248fb94096324a4a625a9f70723d7cb6",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       0,
+       72
+      ]
+     ],
+     "resolved": [
+      true
+     ],
+     "contacts": 15,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 295112,
+     "keep": null,
+     "mode": "near",
+     "wait": 54,
+     "source": "74e6f055d5745a8a93d7bbf9cb42a1d88d98a8ec3cd8fa4231885b28b64107b2",
+     "schedule": "439f6056cbbb85cb65d5882ac054c9b21f0aa29b7c189c4638b00a63650fb8df",
+     "ledger": "f58568768eab25c5d76c30f2f311ca92e53af594ee1d196074d3b8402e660cf8",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 32,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "projected",
+   "label": "organ-solo",
+   "jobs": [
+    {
+     "seed": 295110,
+     "keep": 6,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "0a06a54daa630e444ca07539f0a4a7690f45aed4a4742389e6215ddd695c504b",
+     "schedule": "e7629842fdefe8b5d3ce52f54cee20378c6d6bb391538ff0212ffab27237c495",
+     "ledger": "8f012340af5b20b79f84d8e5b9477ecc99aafea36bf93b2d18cb17251c804e5e",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 15,
+     "transfers": 0,
+     "drift": 4.440892098500626e-16
+    },
+    {
+     "seed": 295111,
+     "keep": 6,
+     "mode": "near",
+     "wait": 37,
+     "source": "abf9a9b767e3d9384ad05a997ffe0291fe9070407c4cb4d50e147c4886ac689c",
+     "schedule": "816d0afa5a45239e3fb71ec814917f50a8557510fbae92e8aba8010d4da88523",
+     "ledger": "375e05655e01ea89bfb05d4ea6d739c04b4472a9e264e106ff8f0a205eac439d",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       0,
+       72
+      ]
+     ],
+     "resolved": [
+      true
+     ],
+     "contacts": 15,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 295112,
+     "keep": null,
+     "mode": "near",
+     "wait": 54,
+     "source": "74e6f055d5745a8a93d7bbf9cb42a1d88d98a8ec3cd8fa4231885b28b64107b2",
+     "schedule": "f6aceb359d0314c0a3fbccc19ac1d75557995b05ebd7abcd100587c8ebbae446",
+     "ledger": "8dd0366e39e69701a26113e7f7b6e382d055f3994d3bd7684b5654e31eeb8a34",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 32,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "projected",
+   "label": "organ-tacet",
+   "jobs": [
+    {
+     "seed": 295110,
+     "keep": 6,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "0a06a54daa630e444ca07539f0a4a7690f45aed4a4742389e6215ddd695c504b",
+     "schedule": "e7629842fdefe8b5d3ce52f54cee20378c6d6bb391538ff0212ffab27237c495",
+     "ledger": "8f012340af5b20b79f84d8e5b9477ecc99aafea36bf93b2d18cb17251c804e5e",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 15,
+     "transfers": 0,
+     "drift": 4.440892098500626e-16
+    },
+    {
+     "seed": 295111,
+     "keep": 6,
+     "mode": "near",
+     "wait": 37,
+     "source": "abf9a9b767e3d9384ad05a997ffe0291fe9070407c4cb4d50e147c4886ac689c",
+     "schedule": "816d0afa5a45239e3fb71ec814917f50a8557510fbae92e8aba8010d4da88523",
+     "ledger": "375e05655e01ea89bfb05d4ea6d739c04b4472a9e264e106ff8f0a205eac439d",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       0,
+       72
+      ]
+     ],
+     "resolved": [
+      true
+     ],
+     "contacts": 15,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 295112,
+     "keep": null,
+     "mode": "near",
+     "wait": 54,
+     "source": "74e6f055d5745a8a93d7bbf9cb42a1d88d98a8ec3cd8fa4231885b28b64107b2",
+     "schedule": "f6aceb359d0314c0a3fbccc19ac1d75557995b05ebd7abcd100587c8ebbae446",
+     "ledger": "8dd0366e39e69701a26113e7f7b6e382d055f3994d3bd7684b5654e31eeb8a34",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 32,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "projected",
+   "label": "organ-unison",
+   "jobs": [],
+   "refused": 0,
+   "reason": "NoReading: ('No verified reading', [{'stage': 'continued hand', 'attempts': [{'mode': 'ordinary', 'reason': 'No continuous hand within 80 ms'}]}])",
+   "complete": false
+  },
+  {
+   "group": "projected",
+   "label": "organ-fraction",
+   "jobs": [
+    {
+     "seed": 295110,
+     "keep": 6,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "33330f1de623d9a2af5cf7cef442cae79720e4db4af2c5ff06286aeb87fe979e",
+     "schedule": "78245c694e8881562cb7415cb7e0dc995a46edc1f94f2cea9d3d370d7663af8d",
+     "ledger": "16af94b4bea1f9db6569cabbab86ce3b1f39a9b0f4e57ca9cd88ecb2fd7607da",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 15,
+     "transfers": 0,
+     "drift": 4.440892098500626e-16
+    },
+    {
+     "seed": 295111,
+     "keep": 6,
+     "mode": "near",
+     "wait": 37,
+     "source": "333a8dbb974b6567110a9d552a0f88cc82370139757d4a9f2569b89ed48ccbc4",
+     "schedule": "a53dfe2aded3ffe7c61c1650b62e6f12f597319f7a1a3247e23fd77d8c1f05e1",
+     "ledger": "869ab508f91670931a9b0827bcb3e04e265b7642216ff65d6173536c0500ab69",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       0,
+       72
+      ]
+     ],
+     "resolved": [
+      true
+     ],
+     "contacts": 14,
+     "transfers": 0,
+     "drift": 8.881784197001252e-16
+    },
+    {
+     "seed": 295112,
+     "keep": null,
+     "mode": "near",
+     "wait": 54,
+     "source": "258a7f53c86f7ee75633200fe9aa138745300ee3ceb1d48c9ade862b12156781",
+     "schedule": "77a7d466f0cc5606bca997d70abb4790e6059a770ebfea04e81b64bb495e2205",
+     "ledger": "f78b08bdbbf9e5c9b3b664cc94c08fd59078d81ecb31f176d40fd04bdd8f1187",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      1
+     ],
+     "moves": [],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 34,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "finish",
+   "label": "3-control",
+   "jobs": [
+    {
+     "seed": 284704,
+     "keep": 8,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "1734764483d9cdcccf6b8f1a1e8050570c9f843420491a3affa8136a5ef3e7aa",
+     "schedule": "3e18506de4d57a1866d130c74c5f5751eac433723372fc128a3c9a0743732a47",
+     "ledger": "7bf156ef26271bcaee5ce5bcce65c627960c9c9fed5894c74dfc2f3445f3096d",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         3873,
+         8163
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      },
+      {
+       "event": 7,
+       "join": 13440,
+       "held": [
+        [
+         67,
+         11520,
+         15360
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       2,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 49,
+     "transfers": 2,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 285704,
+     "keep": null,
+     "mode": "near",
+     "wait": 37,
+     "source": "76202f419c1ec926d0df73dd9dc5e574565ebef6a6460c28c9b12eed30f8a8f1",
+     "schedule": "f96caf2077c649df9a788679a4efb588ed7de4fde0a5f078a0cc12cdd4bdec2f",
+     "ledger": "c50599c68e3796f3c0f2668098532a7d96e779e834742a626139f56111a9f999",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         4074,
+         7516
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 27,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "finish",
+   "label": "3-solo",
+   "jobs": [
+    {
+     "seed": 284704,
+     "keep": 8,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "1734764483d9cdcccf6b8f1a1e8050570c9f843420491a3affa8136a5ef3e7aa",
+     "schedule": "3e18506de4d57a1866d130c74c5f5751eac433723372fc128a3c9a0743732a47",
+     "ledger": "7bf156ef26271bcaee5ce5bcce65c627960c9c9fed5894c74dfc2f3445f3096d",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         3873,
+         8163
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      },
+      {
+       "event": 7,
+       "join": 13440,
+       "held": [
+        [
+         67,
+         11520,
+         15360
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       2,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 49,
+     "transfers": 2,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 285704,
+     "keep": null,
+     "mode": "near",
+     "wait": 37,
+     "source": "76202f419c1ec926d0df73dd9dc5e574565ebef6a6460c28c9b12eed30f8a8f1",
+     "schedule": "a8e5b765a7bc148fd92c4f37c1444799ed97f11b389977fa75f7d75e9e413097",
+     "ledger": "d1bf1a4f8586b763638387e653ec18ae17300703334b4625a82c5c1682ee3baf",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      4
+     ],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         4074,
+         7516
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [
+      {
+       "tick": 7680,
+       "rank": 2,
+       "source": true,
+       "target": false,
+       "directed_edit": true
+      }
+     ],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 24,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "finish",
+   "label": "3-tacet",
+   "jobs": [
+    {
+     "seed": 284704,
+     "keep": 8,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "1734764483d9cdcccf6b8f1a1e8050570c9f843420491a3affa8136a5ef3e7aa",
+     "schedule": "3e18506de4d57a1866d130c74c5f5751eac433723372fc128a3c9a0743732a47",
+     "ledger": "7bf156ef26271bcaee5ce5bcce65c627960c9c9fed5894c74dfc2f3445f3096d",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         3873,
+         8163
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      },
+      {
+       "event": 7,
+       "join": 13440,
+       "held": [
+        [
+         67,
+         11520,
+         15360
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       2,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 49,
+     "transfers": 2,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 285704,
+     "keep": null,
+     "mode": "near",
+     "wait": 37,
+     "source": "76202f419c1ec926d0df73dd9dc5e574565ebef6a6460c28c9b12eed30f8a8f1",
+     "schedule": "a8e5b765a7bc148fd92c4f37c1444799ed97f11b389977fa75f7d75e9e413097",
+     "ledger": "d1bf1a4f8586b763638387e653ec18ae17300703334b4625a82c5c1682ee3baf",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      4
+     ],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         4074,
+         7516
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [
+      {
+       "tick": 7680,
+       "rank": 2,
+       "source": true,
+       "target": false,
+       "directed_edit": true
+      }
+     ],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 24,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "finish",
+   "label": "3-unison",
+   "jobs": [
+    {
+     "seed": 284704,
+     "keep": 8,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "1734764483d9cdcccf6b8f1a1e8050570c9f843420491a3affa8136a5ef3e7aa",
+     "schedule": "3e18506de4d57a1866d130c74c5f5751eac433723372fc128a3c9a0743732a47",
+     "ledger": "7bf156ef26271bcaee5ce5bcce65c627960c9c9fed5894c74dfc2f3445f3096d",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         3873,
+         8163
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      },
+      {
+       "event": 7,
+       "join": 13440,
+       "held": [
+        [
+         67,
+         11520,
+         15360
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       2,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 49,
+     "transfers": 2,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 285704,
+     "keep": null,
+     "mode": "near",
+     "wait": 37,
+     "source": "76202f419c1ec926d0df73dd9dc5e574565ebef6a6460c28c9b12eed30f8a8f1",
+     "schedule": "894d97455f22dd84c30fe697d37d5bd2b684e6f7f39fcfaa356ee8a395f5c3b9",
+     "ledger": "7c2dacd5c707a954c8ff997088bd682041bd471427becddaa7c91c0cf0e6d5c1",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      4
+     ],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         4074,
+         7516
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [
+      {
+       "tick": 7680,
+       "rank": 2,
+       "source": true,
+       "target": false,
+       "directed_edit": true
+      }
+     ],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 25,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "finish",
+   "label": "7-control",
+   "jobs": [
+    {
+     "seed": 284708,
+     "keep": 8,
+     "mode": "reserve",
+     "wait": 0,
+     "source": "7e4d54133d97f5e5c247f56f89152e63cdac0b1e412adbbf2b9f76ca11e26512",
+     "schedule": "3e74a591aee3784ea41ae83165fcead232fd61fb0e4895579d2bac36b3ef19f4",
+     "ledger": "897458dbd677aabd9a801b32b877d8b3ff3a3c5237368126d75f592b300fdd61",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         55,
+         3840,
+         9370
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      },
+      {
+       "event": 7,
+       "join": 13440,
+       "held": [
+        [
+         55,
+         11520,
+         15360
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [],
+     "contacts": 55,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 285708,
+     "keep": null,
+     "mode": "near",
+     "wait": 0,
+     "source": "f651caf57cff1fb9d1ec949862792e8e84b019aa709390929f7d8610a41ccd5e",
+     "schedule": "f1df47261428a792f16ecdfc49849dc3045e8b3721c64b1cc5d72b90dfb1e55d",
+     "ledger": "33ee2c25325f4344f5a266fdf07e671749db93af325d1999628e3f83698c01bb",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         3840,
+         7450
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [],
+     "contacts": 32,
+     "transfers": 0,
+     "drift": 7.105427357601002e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "finish",
+   "label": "7-solo",
+   "jobs": [
+    {
+     "seed": 284708,
+     "keep": 8,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "9479f19051fd87b56696aca9a97c050669ab5723257c6871ab7fb6866b84cfa2",
+     "schedule": "f7257ab74656085d14338f92e999bf2f66cd746deb62b09fce6d65ad7ca248d1",
+     "ledger": "8f1d6cc4d03f5656b232c9c63ea15bd35411913c1b74791d9dd66cdc63fe3f92",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         55,
+         3840,
+         7275
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      },
+      {
+       "event": 7,
+       "join": 13440,
+       "held": [],
+       "faults": [
+        "held seventh",
+        "third line",
+        "sixth line"
+       ],
+       "source_faults": [
+        "held seventh",
+        "third line",
+        "sixth line"
+       ],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       0,
+       60
+      ]
+     ],
+     "resolved": [],
+     "contacts": 70,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 285708,
+     "keep": null,
+     "mode": "near",
+     "wait": 33,
+     "source": "869ee1c85067df8d0061b5357929dd1b0c700f206c3799d61df9ed5eebc6f6f7",
+     "schedule": "2301cf346de94585b7a868b11c97f12031f3e0ff6d8d587b63c2dabfc8e1dee7",
+     "ledger": "48324d25e7ed200f0634ce5178f1aa418597c63dece9be09305b3e9a4c7bcee5",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      4
+     ],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         5530,
+         7558
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 40,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "finish",
+   "label": "7-tacet",
+   "jobs": [
+    {
+     "seed": 284708,
+     "keep": 8,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "9479f19051fd87b56696aca9a97c050669ab5723257c6871ab7fb6866b84cfa2",
+     "schedule": "f7257ab74656085d14338f92e999bf2f66cd746deb62b09fce6d65ad7ca248d1",
+     "ledger": "8f1d6cc4d03f5656b232c9c63ea15bd35411913c1b74791d9dd66cdc63fe3f92",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         55,
+         3840,
+         7275
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      },
+      {
+       "event": 7,
+       "join": 13440,
+       "held": [],
+       "faults": [
+        "held seventh",
+        "third line",
+        "sixth line"
+       ],
+       "source_faults": [
+        "held seventh",
+        "third line",
+        "sixth line"
+       ],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       0,
+       60
+      ]
+     ],
+     "resolved": [],
+     "contacts": 70,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 285708,
+     "keep": null,
+     "mode": "near",
+     "wait": 33,
+     "source": "869ee1c85067df8d0061b5357929dd1b0c700f206c3799d61df9ed5eebc6f6f7",
+     "schedule": "2301cf346de94585b7a868b11c97f12031f3e0ff6d8d587b63c2dabfc8e1dee7",
+     "ledger": "48324d25e7ed200f0634ce5178f1aa418597c63dece9be09305b3e9a4c7bcee5",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      4
+     ],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         5530,
+         7558
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 40,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "finish",
+   "label": "7-unison",
+   "jobs": [
+    {
+     "seed": 284708,
+     "keep": 8,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "9479f19051fd87b56696aca9a97c050669ab5723257c6871ab7fb6866b84cfa2",
+     "schedule": "f7257ab74656085d14338f92e999bf2f66cd746deb62b09fce6d65ad7ca248d1",
+     "ledger": "8f1d6cc4d03f5656b232c9c63ea15bd35411913c1b74791d9dd66cdc63fe3f92",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         55,
+         3840,
+         7275
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      },
+      {
+       "event": 7,
+       "join": 13440,
+       "held": [],
+       "faults": [
+        "held seventh",
+        "third line",
+        "sixth line"
+       ],
+       "source_faults": [
+        "held seventh",
+        "third line",
+        "sixth line"
+       ],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       0,
+       60
+      ]
+     ],
+     "resolved": [],
+     "contacts": 70,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    }
+   ],
+   "refused": 1,
+   "reason": "NoReading: ('No verified reading', [{'stage': 'continued hand', 'attempts': [{'mode': 'ordinary', 'reason': 'Missed promised resolution'}, {'mode': 'near', 'reason': 'No continuous hand within 80 ms'}, {'mode': 'thin', 'reason': 'No continuous hand within 80 ms'}]}])",
+   "complete": false
+  },
+  {
+   "group": "finish",
+   "label": "10-control",
+   "jobs": [
+    {
+     "seed": 284711,
+     "keep": 8,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "2317e95c097f6b0a7facb0e01a481a36ef541485e78c130711a5dca9ac224562",
+     "schedule": "c8d7772ae14092bcfc36cd4edc9868b118a1b8cb5f5aaecd3a6d7bc857fed078",
+     "ledger": "2405663fc97692e5b638d2729395116c756506c63dc349e9b9ae64833fe7a709",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         79,
+         5040,
+         6218
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      },
+      {
+       "event": 7,
+       "join": 13440,
+       "held": [
+        [
+         79,
+         13209,
+         14352
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 59,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 285711,
+     "keep": null,
+     "mode": "reserve",
+     "wait": 0,
+     "source": "1ef6ec58b640e9a3c2ea89d58232ef3bd1f7b4450bd5864963190c5bdb0b13e4",
+     "schedule": "e51fbc66142edc7180c08ccec9c322f9035552cb899b97faadd007d6f4d0077c",
+     "ledger": "9bf258c180024bb722301936c23be003582f88bf9cb002ec0a41e20a18072a3d",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         3840,
+         11388
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 24,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "finish",
+   "label": "10-solo",
+   "jobs": [
+    {
+     "seed": 284711,
+     "keep": 8,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "2317e95c097f6b0a7facb0e01a481a36ef541485e78c130711a5dca9ac224562",
+     "schedule": "c8d7772ae14092bcfc36cd4edc9868b118a1b8cb5f5aaecd3a6d7bc857fed078",
+     "ledger": "61978af8cf3b3ae1b5ca070ef23f46fa7e6992c26f1be0379c847412374bd608",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         79,
+         5040,
+         6218
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      },
+      {
+       "event": 7,
+       "join": 13440,
+       "held": [
+        [
+         79,
+         13209,
+         14352
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 59,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 285711,
+     "keep": null,
+     "mode": "near",
+     "wait": 0,
+     "source": "0f87a0ed44ec82194a756356c798f38f41f2c3bf6f3f894a2210cf4aa27d3bb7",
+     "schedule": "5ae8f151ef39f7aeb02ea24196f87cef4ac7c5268c3d982c54d6889b96902c35",
+     "ledger": "67e5ba9d0c65c6b31caa6161c322bf4576cbdadd43317ddc0df0c69d60167d25",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      4
+     ],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [],
+       "faults": [
+        "held seventh"
+       ],
+       "source_faults": [
+        "held seventh"
+       ],
+       "directed_edit": false
+      }
+     ],
+     "internal": [
+      {
+       "tick": 7680,
+       "rank": 2,
+       "source": true,
+       "target": false,
+       "directed_edit": true
+      }
+     ],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 33,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "finish",
+   "label": "10-tacet",
+   "jobs": [
+    {
+     "seed": 284711,
+     "keep": 8,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "2317e95c097f6b0a7facb0e01a481a36ef541485e78c130711a5dca9ac224562",
+     "schedule": "c8d7772ae14092bcfc36cd4edc9868b118a1b8cb5f5aaecd3a6d7bc857fed078",
+     "ledger": "61978af8cf3b3ae1b5ca070ef23f46fa7e6992c26f1be0379c847412374bd608",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         79,
+         5040,
+         6218
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      },
+      {
+       "event": 7,
+       "join": 13440,
+       "held": [
+        [
+         79,
+         13209,
+         14352
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 59,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    },
+    {
+     "seed": 285711,
+     "keep": null,
+     "mode": "near",
+     "wait": 0,
+     "source": "0f87a0ed44ec82194a756356c798f38f41f2c3bf6f3f894a2210cf4aa27d3bb7",
+     "schedule": "5ae8f151ef39f7aeb02ea24196f87cef4ac7c5268c3d982c54d6889b96902c35",
+     "ledger": "67e5ba9d0c65c6b31caa6161c322bf4576cbdadd43317ddc0df0c69d60167d25",
+     "source_edited": true,
+     "issues": [],
+     "slots": [
+      4
+     ],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [],
+       "faults": [
+        "held seventh"
+       ],
+       "source_faults": [
+        "held seventh"
+       ],
+       "directed_edit": false
+      }
+     ],
+     "internal": [
+      {
+       "tick": 7680,
+       "rank": 2,
+       "source": true,
+       "target": false,
+       "directed_edit": true
+      }
+     ],
+     "missed": [],
+     "pledges": [],
+     "resolved": [
+      true
+     ],
+     "contacts": 33,
+     "transfers": 0,
+     "drift": 3.552713678800501e-15
+    }
+   ],
+   "complete": true
+  },
+  {
+   "group": "finish",
+   "label": "10-unison",
+   "jobs": [
+    {
+     "seed": 284711,
+     "keep": 8,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "2317e95c097f6b0a7facb0e01a481a36ef541485e78c130711a5dca9ac224562",
+     "schedule": "c8d7772ae14092bcfc36cd4edc9868b118a1b8cb5f5aaecd3a6d7bc857fed078",
+     "ledger": "61978af8cf3b3ae1b5ca070ef23f46fa7e6992c26f1be0379c847412374bd608",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         79,
+         5040,
+         6218
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      },
+      {
+       "event": 7,
+       "join": 13440,
+       "held": [
+        [
+         79,
+         13209,
+         14352
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 59,
+     "transfers": 0,
+     "drift": 1.7763568394002505e-15
+    }
+   ],
+   "refused": 1,
+   "reason": "NoReading: ('No verified reading', [{'stage': 'continued hand', 'attempts': [{'mode': 'ordinary', 'reason': 'Incompatible entrance guide'}, {'mode': 'near', 'reason': 'No continuous hand within 80 ms'}, {'mode': 'thin', 'reason': 'No continuous hand within 80 ms'}]}])",
+   "complete": false
+  },
+  {
+   "group": "collision",
+   "label": "solo",
+   "jobs": [
+    {
+     "seed": 284701,
+     "keep": 8,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "5a365fa9b70ecde1b8c7b91d666eceddb3c30ea63738e6029939667a4e9fc57d",
+     "schedule": "042fe83e9d73f52246e4866477fb90b0e2799453fd40abeece16625832532ee7",
+     "ledger": "78ea27477d38115bb65c2e08d87279e12f1903e1117d4686d3bd7fac5c799228",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         5368,
+         9600
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      },
+      {
+       "event": 7,
+       "join": 13440,
+       "held": [
+        [
+         67,
+         11520,
+         15360
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 61,
+     "transfers": 1,
+     "drift": 1.7763568394002505e-15
+    }
+   ],
+   "refused": 1,
+   "reason": "NoReading: ('No verified reading', [{'stage': 'continued hand', 'attempts': [{'mode': 'ordinary', 'reason': 'Incompatible entrance guide'}, {'mode': 'near', 'reason': 'Missed promised resolution'}, {'mode': 'thin', 'reason': 'Missed promised resolution'}]}])",
+   "complete": false
+  },
+  {
+   "group": "collision",
+   "label": "unison",
+   "jobs": [
+    {
+     "seed": 284701,
+     "keep": 8,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "5a365fa9b70ecde1b8c7b91d666eceddb3c30ea63738e6029939667a4e9fc57d",
+     "schedule": "042fe83e9d73f52246e4866477fb90b0e2799453fd40abeece16625832532ee7",
+     "ledger": "78ea27477d38115bb65c2e08d87279e12f1903e1117d4686d3bd7fac5c799228",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         5368,
+         9600
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      },
+      {
+       "event": 7,
+       "join": 13440,
+       "held": [
+        [
+         67,
+         11520,
+         15360
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 61,
+     "transfers": 1,
+     "drift": 1.7763568394002505e-15
+    }
+   ],
+   "refused": 1,
+   "reason": "NoReading: ('No verified reading', [{'stage': 'continued hand', 'attempts': [{'mode': 'ordinary', 'reason': 'Incompatible entrance guide'}, {'mode': 'near', 'reason': 'Missed promised resolution'}, {'mode': 'thin', 'reason': 'Missed promised resolution'}]}])",
+   "complete": false
+  },
+  {
+   "group": "collision",
+   "label": "rest",
+   "jobs": [
+    {
+     "seed": 284701,
+     "keep": 8,
+     "mode": "ordinary",
+     "wait": 0,
+     "source": "5a365fa9b70ecde1b8c7b91d666eceddb3c30ea63738e6029939667a4e9fc57d",
+     "schedule": "042fe83e9d73f52246e4866477fb90b0e2799453fd40abeece16625832532ee7",
+     "ledger": "78ea27477d38115bb65c2e08d87279e12f1903e1117d4686d3bd7fac5c799228",
+     "source_edited": false,
+     "issues": [],
+     "slots": [],
+     "moves": [
+      {
+       "event": 3,
+       "join": 5760,
+       "held": [
+        [
+         67,
+         5368,
+         9600
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      },
+      {
+       "event": 7,
+       "join": 13440,
+       "held": [
+        [
+         67,
+         11520,
+         15360
+        ]
+       ],
+       "faults": [],
+       "source_faults": [],
+       "directed_edit": false
+      }
+     ],
+     "internal": [],
+     "missed": [],
+     "pledges": [
+      [
+       1,
+       72
+      ]
+     ],
+     "resolved": [],
+     "contacts": 61,
+     "transfers": 1,
+     "drift": 1.7763568394002505e-15
+    }
+   ],
+   "refused": 1,
+   "reason": "NoReading: ('No verified reading', [{'stage': 'continued hand', 'attempts': [{'mode': 'ordinary', 'reason': 'Incompatible entrance guide'}, {'mode': 'near', 'reason': 'Missed promised resolution'}, {'mode': 'thin', 'reason': 'Missed promised resolution'}]}])",
+   "complete": false
+  }
+ ]
+}

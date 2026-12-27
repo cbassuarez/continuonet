@@ -1,0 +1,5 @@
+# When the doubled note carried the ornament
+
+R083 found the F trill at its original pitches. It still lost the moving part at 30 of 211 approaches. Thirteen losses were at a stop, all tagged as a voiced figure, ten of those on the highest or lowest part in the chord. Some figures used the departing pitch itself. Keep the previous exact choice first. If the instrument has another legal proposal with the same family, same number, order and directions of scale steps, and same type of arrival, try that at the closest eligible position. Preserve the literal target and role of a bound line. Transfer no fingering from a displaced voice. Use identical timing models and the ordinary keybed and counterpoint checks. Test whether this retains the activity and protects the bass.
+
+Check the simple rules against near misses including a changed turn, loss of an anchored key, incompatible pickup or silent hand. Retain the R083 arrival audit and compare all 490 development jobs. Any request with a previously clean result is a strict negative control. Hold out a longer ground and new rates, tonalities, clauses and styles for testing once the development choices settle.

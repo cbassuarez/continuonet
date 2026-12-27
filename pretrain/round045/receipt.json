@@ -1,0 +1,354 @@
+{
+ "checkpoint": {
+  "site": "53e7827f480f9160ea9df88c0819a414d0725220",
+  "ui": "fb01970f71ff323a0fa2a21dc4e5e79996bdd954f2e4d039e15263d7abc03d8e",
+  "bridge": "28be51686cae6023cebb21f7822f6516610686de816a8305076689cc49c74b25",
+  "release": "1db03ce80c5d94d5602e846010b8ab3be66b2eb5ebf87982d95d3fef430c4db1",
+  "source": "player-6dd3c984d187",
+  "checkout": "b91624af0f989cd78ee338aed4b63bd7dbe67fb5",
+  "entry": "reader.chains",
+  "engine": "Pyodide v314.0.8",
+  "members": 338,
+  "model": "84285b9549e36048c94be14ba5810b7a326161519a8fa328bda4c99ffff861e4",
+  "checkpoint": "6dd3c984d1877fb1eee32325c8b2d908d2101c50bebfd47056003235e60ccb27",
+  "wholeScoreLimit": 32,
+  "transportBridge": "ec75a9ad81cfc508ba8f3feaacbdc5714da73fd0973fe0a7115cf9f584a80611",
+  "session": "4a6870660f63eb213152c2d031859f89dea2c89494d5ff55fe6c65262dba3165"
+ },
+ "prior": "c54b40fc27ad6211be11c3c23b002db4ff2e3cf69b1465fb53830df6bd52f3ec",
+ "parent_receipt": "f5940c07f4480a182b06433570ae851df6513d8090a7618e232b28466a8816a0",
+ "links": 236,
+ "reader": "reader.chains",
+ "hashes": {
+  "LOCK.md": "034f89acfcc8b17f981b4526963f2e828d7e2b306ddf27ff28ce80552c3f8cd7",
+  "PLAN.md": "dee4dac4d0fe67915a738350152d1463df307fcf495bc3f9156e63c24b78b7e6",
+  "README.md": "3f1f684068a00cdfeb03253f7fbbf07c1954f2a59bdcd6b35ecd7ecebe990bdd",
+  "REPLAY.md": "9482b09e69e2fcc023d4f9491c3d113bce66d828ca1ebc0f18a7519be4679d9e",
+  "accepted.json": "f7cfaff55c9b5a2a18c8cbb1d502d4059b283d9ace37f16263d35dff347e66ca",
+  "accepted.py": "a2b43ff2192aab011a66a8b706a67c9f4651c9e96d1a2cb126034cab3b630056",
+  "anatomy/FIXED_PLAN.md": "0f5e8c7c521e07208e2f10b7d8a22456e152601c43326cbdec0f5d2df9e6ccbb",
+  "anatomy/PLAN.md": "03c7dae4407806681762bbd94e5ffc01f6458505443c720d7e67f90a58dfcb70",
+  "anatomy/README.md": "48fe3c70a3a623887e0667afda867205548e99f5cf26d2da28e92a66c0694fc5",
+  "anatomy/anatomy.py": "d97e1c29918835bcabd31bfa92571b2aef03609932dd175aa16797a4ac270598",
+  "anatomy/capture.py": "647b60bacd85ea2ea87afc92022230c5ba0a3735e902e96725b3cfc12f99a796",
+  "anatomy/fixed.json": "d63d45e795b0c6633335565158fe441ed4cdea166481bf99932d6be92ca35cd5",
+  "anatomy/fixed.py": "3bd6bb4f11399e33d83f39de11ae22d381d8609325dd5737cbecb48ce9fde9e8",
+  "anatomy/results.json": "366c12a508fea6ecb8fec29416b312619adc316d696ea56d5ce976fdecc2f6d0",
+  "auditions.py": "97d6c0e398746c489f0684b558592ae3ae81f21e137246d00f7d027a7bc60a5c",
+  "build.py": "f4fe9d7185423e69b60cf97e65e6f930de86e750c51fb096f55ccc35a54fdb41",
+  "cancellation.json": "16c70017aa4ccddca36ef1a2046d59a0dc8adee7ab74c512f4aa5ae4cc68df3f",
+  "checks.json": "891ac47e2e2f0bbe945283462d9b8ff736c3766289a5046132507202487f3a9f",
+  "control.json": "2daa46373df3e30c506536faedca5de67db98b14edbcd943d13b972b3201a6fe",
+  "control.py": "189eeb397137de8dd911da1903e8f7eb71514d515868820039ec170c3b61025c",
+  "diagnose.py": "10dd541fe8afa30a19dd90c25ec1681ca24a9c952a47214bee03c23704d7cefb",
+  "excerpts.json": "9affae65334ca53b6835b6cb1899bf7deee369d351e957635db930c72be739ef",
+  "excerpts.mjs": "5eac85655d7855810265c5f282e9861c7a50f9b04c8797e232dcf6242cc5cada",
+  "fingers45.py": "47abe08c3c32f3622cb19e30f55304d27adb282e34806633c91ed79650ce33a2",
+  "guard/6dd3c984d187.json": "e32370ab18753cc5d3096a2c97760ffe0d410189fa0f8e7a6d7c74181ee1a8ac",
+  "guard/PLAN.md": "08b2b58f440665b50cee25dd15d0d51b0052995619ac05ba4abd78ae6d5ca1b3",
+  "guard/README.md": "28265c8719ceb7f9bda552e3a2a0ab78fb925fdca7277ed01fdf7c1ba6afb5cc",
+  "guard/audit.py": "5dbf3709c5aa917357309a917f0eefa8e5678e58617466b6393694195ef36eae",
+  "guard/check.py": "049aedaceb16b0d5e6c600feac92ff92b5b0dbf172008f0c2f33966cb6ca8bb5",
+  "guard/fixtures.json": "e62aa535744de3beaab76ad61a3375976aa231d55ef003cfd19190f908db1111",
+  "hand45.json": "09044e86d8b71a27858868efc7f94f52412df243951e59d562b28e1f51dc6a6f",
+  "inventory.py": "384d14ad0f074e18459e6a893a7049262fd65908bbab5303d6ab5483c050e445",
+  "learn/README.md": "a53e8c2c0c9c8e2c2c5cd2b7c5cac98760a959d47053d6005c0bd32809a7f8e7",
+  "learn/data.py": "d294fd598457f9fc7bba330d4c96f176efb18cb940893a4b8e47a691c69823f8",
+  "learn/fit.py": "6e4cc985cc92348dd8a8b938662b56ba3cf27d42b8fa30cdf79c4de399360a73",
+  "learn/metrics.json": "db044e90668603570ee14fcd564b9b78382cba2c9939987dced4ac150ec7c3cc",
+  "learn/split.json": "e16635721c5eec8cf7ec3c1a34f72cef99a205257131fcdde8a9963d11f6da87",
+  "links.mjs": "08125387f340efaf80de2eed7e7b0ad66706bdf8b1bc0e11534506a2de041388",
+  "obligations/BOUND.md": "8dce2fc960279bbce91c4c653691a79d33c0784566508f902479697fff1cdea2",
+  "obligations/EARLY.md": "2937cd35d75a29305037fff602c09d1a4d9f00d43d0e52f23c53ab2ae8aaa300",
+  "obligations/PLAN.md": "e70d84eac8c0777bee5b6e23fa46494f47298160319ed1cc6fdaf4cff71c6db4",
+  "obligations/README.md": "076b2495fa1c74a7fdb4329066b5b36deed32cb4600b1bf09a5da882990bbc17",
+  "obligations/TRIAL.md": "b1c9cbd040612eabcc85ab70b41eac18af8e29b0db9d520f92b92193d8ee175f",
+  "obligations/VERIFY.md": "00961276623648b7b6dedee946ee0b4d681a0416628a42c469b6232f030df77e",
+  "obligations/bound.json": "2791ca147a4446601b36d669e1aa34caf7e0796434e6ad6c56ab771a9ddccd55",
+  "obligations/bound.py": "9107b7725e2579c571dff226e8ae94c71e9454eeca4a019eb949df597f77275c",
+  "obligations/early.json": "d2d91f3efa336c626c6c768b1d668279086036078c74b2f4bcfe795fb426ae01",
+  "obligations/early.py": "4ddf6b805324ef2a6c298a3bdd39ca70754f7d75e81ea95f13aa350c8b578bc3",
+  "obligations/follow.json": "6a7b41fcbdf3bd3be5ae8e0c782b6b60cd8f52a69243d17ba452297d5d7005b7",
+  "obligations/follow.py": "cd363ae9f88b801e0fcc2c1685c6ef3da3344ed4ae78bc9a5bab04ae7de00c96",
+  "obligations/inspect45.py": "2e5257ba203ab3a799cdd1d62021a5402e220e41f721311f238d6b31fea81274",
+  "obligations/inspection.json": "d8a1ed08947282e430eae1450bdada160ba0cccb18632fca40366a697f8b6b78",
+  "obligations/pivot45.py": "959e7c11f5814f7e4df1dcf6315c3e71d6075a628ddbbffb8918c7c670bf6750",
+  "obligations/trial.json": "741742d1817d7d3f7bab74e40860e01e2470bc70d4ce343af821f1e7715117bc",
+  "obligations/trial.py": "35bc7983751c8666f000881bd36e549a6d34ffafbad55e4bf6ec498904b3d9c0",
+  "obligations/twice.json": "ce651a25e2c9d76383a5ab6d4c92216aa1281f8f49dcbbdd3a864d740e395ea6",
+  "obligations/twice.py": "730dd252d7bad23c907981c9adc22f41bbe385595467c70bdcec907b7ef5586c",
+  "precision/PLAN.md": "62ffbc525d3eebec30f56376e1cfde043f2507cc6843bb719da52dfda7f928f5",
+  "precision/README.md": "5cd6402cb9516bc8f8a914d352dd5dc07788835779654622b4e534544355f44c",
+  "precision/replay.json": "ecef77c540c784691ac6b26769c258726f6e17db7bc12a819a0947e14a160cc2",
+  "precision/replay.py": "c1d1312ca825a6684b57936a955bbe74ba69fb1677b6c52f6322e4d037410517",
+  "precision/results.json": "8807d550b5beb50881254bf15362691ce6973fb7744660cdd3e1f55c2faa3041",
+  "precision/results.py": "64fcbd16edb51789ed2003f9207d1346e0317743d7ded54046be748f8c43eb7f",
+  "precision/train.py": "ac598fec5dbace11b07d00ea6fd40cb9a2c4c30151b05381f2a8b01e4d62e431",
+  "receipt.py": "db3072c1d016248ba71beae7218e3d2a5c6b861e491436e0b3c63aca0c96b222",
+  "route.json": "92c95fc95a972840fb11c025e720a4e27b77c7bb7c52ff0387569664fc1ffb00",
+  "routes.json": "ee1438a9389f73e4a7bd7c19803981a33634ac8ffda8050bffa53b5acefc90df",
+  "routes.mjs": "53f29d6ab593d4ee47b5c78b4713d5e88a880e4e861ef4f34df8d05f92553e34",
+  "scale/PLAN.md": "acb5d34925f722c5d6df166781c5d95423cf58c89313f12d5ceb9d4847819ee0",
+  "scale/README.md": "1cdb4cacc31d70ff2b8ae8ef0b5ab4ad8784936d64c9714292ac619625cc918b",
+  "scale/scores.json": "c139453a2e227f9daed0786d30aa0228406058039dba33845af00ce5bc9bba81",
+  "scale/selection.json": "8fddd5eb1a1f5c03ac29ac21267b4f64b26dfc855d97f2646ec747996ebfad41",
+  "scale/study.py": "20a45fe39bc73d112961342bf3b1abd4b64230f6a97ae05ca8cb846b04bbae71",
+  "scale/summarize.py": "8202ff70ee5e255a6eaa1c33a3825a1e49e7f207eb488fcd87b21e2cd2709cc3",
+  "scale/summary.json": "3f961bb4651d14a17338ed0444e0db75534bfbf50c6df52d03de57bcc7b7b2f3",
+  "screen.json": "df1850b124d7e813daf9eac7e1c406a93f4733a66587e334991a6ba8dca21cf8",
+  "screen.py": "cd805508f03d84fe78593f3b81ddc98ca1d8a435d293fecaebeea906fddfe1ae",
+  "takes.json": "160ab60bb50361b1c0ef8679dd92deb81104fd0c7385e30813adde499c7173b8",
+  "transfer/PLAN.md": "b95e7f7ce1d18f263f908b550fdd7f31e903a7147b212659e6789ac665c0a321",
+  "transfer/README.md": "d6108e14b561f81c30ce12d6799f24e6fe1d2bc0bfc0cb1019c6e2cfdb6f26d0",
+  "transfer/attest45.py": "35f70ae335d519870d2918f82abe9bf944eef89d0fbc0cf57525644d65527fcb",
+  "transfer/baseline.sha256": "92cd913fb50b340b253121b9c04cd57261df0d69f5ebe45fb3d83a47bef3da22",
+  "transfer/design.py": "9608a3b6c571f9dd583431297f0db5bc807a6136b1d5173bfdead5ad95dc1709",
+  "transfer/donor-evidence.json": "7de70df7180bcefd4c0298a20b4d378caac0b581a1faedce7a8e1be0fd1d12ae",
+  "transfer/donor45.py": "f407539f677628a452ec3935b129732bd9785799cb05c8625aaaa347d55b9607",
+  "transfer/frozen.json": "9208133c96a516cec487238291ab75fbc1d2b6c1138e23f9093d4167eb578ede",
+  "transfer/measure.py": "f58f8a3507cb27b36cba7304ebe9d06ffe4fdb76fb423b7bfac15e81fe78eff6",
+  "transfer/pairs.py": "e73abf26f34a53d10a3725e27be90ad8e3f7e4b8121d0099b91dff4746a1ff99",
+  "transfer/panel.json": "237ef914a242e03dd0e10af63d65736d3aa4b5096baaa2a4aced9facde591902",
+  "transfer/player-6dd3c984d187-results.json": "e6a905bc38b88fe8d2ac61fbbcc782949e2479a2277d28e13264d4d95905d702",
+  "transfer/read45.py": "c1e1c2d49006a2d2f157cbf320f995692214a61f051b5ecf520d31df47b131bd",
+  "transfer-control.json": "f1f47fb38ab18522f942ee30170d3bf38069966070e55fdb92c5110abb63055f",
+  "turn45.py": "5fa7c446160429373f41756a1e9b9880791592ff04705d91f179485c090a3e62",
+  "worker.json": "ed171cd7b08fd36613282e0e0a635f9c7de301a289db4b10af21fa19e49cc6f3"
+ },
+ "audio": {
+  "duration": 47.11,
+  "sha256": "8a998c7734c37a9ac848128b01e35a4c57f15414e04031bd59b688941d44f580"
+ },
+ "control": {
+  "n": 96,
+  "tested": 76,
+  "trained": 8,
+  "trained_first": 7,
+  "trained_change_finger": 1,
+  "trained_same_midi": 8,
+  "trained_same_hand": 8,
+  "ordered": 8,
+  "ordered_first": 7,
+  "ordered_change_finger": 1,
+  "ordered_same_midi": 8,
+  "ordered_same_hand": 6,
+  "adjacent": 7,
+  "adjacent_first": 7,
+  "adjacent_change_finger": 0,
+  "adjacent_same_midi": 7,
+  "adjacent_same_hand": 6
+ },
+ "fit": {
+  "n": 421,
+  "hits": 348,
+  "loss": 0.5296893119812012,
+  "top": 0.8266033254156769,
+  "calibration": 0.03797597438097
+ },
+ "weights": {
+  "bytes": 9343,
+  "sha256": "09044e86d8b71a27858868efc7f94f52412df243951e59d562b28e1f51dc6a6f"
+ },
+ "paired": {
+  "requests": 96,
+  "played": 96,
+  "clean": 96,
+  "recognized_all": 96,
+  "native": 93,
+  "whole": 93,
+  "right": 8377,
+  "due": 240,
+  "joins": 240,
+  "complete": 233,
+  "native_joins": 233,
+  "held": 238,
+  "ms80": 211,
+  "issues": {
+   "ranks": 5,
+   "third": 2,
+   "coverage": 5,
+   "tie": 2
+  },
+  "declined": [],
+  "incomplete": [
+   8,
+   22,
+   64
+  ],
+  "issues_by_index": [
+   {
+    "index": 8,
+    "slot": 5,
+    "issues": [
+     "ranks",
+     "third",
+     "coverage"
+    ],
+    "native": "Incomplete retained seventh"
+   },
+   {
+    "index": 8,
+    "slot": 12,
+    "issues": [
+     "third"
+    ],
+    "native": "Incomplete retained seventh"
+   },
+   {
+    "index": 22,
+    "slot": 6,
+    "issues": [
+     "tie"
+    ],
+    "native": "Incomplete retained seventh"
+   },
+   {
+    "index": 22,
+    "slot": 14,
+    "issues": [
+     "ranks",
+     "coverage"
+    ],
+    "native": "Incomplete retained seventh"
+   },
+   {
+    "index": 22,
+    "slot": 22,
+    "issues": [
+     "ranks",
+     "tie",
+     "coverage"
+    ],
+    "native": "Incomplete retained seventh"
+   },
+   {
+    "index": 64,
+    "slot": 6,
+    "issues": [
+     "ranks",
+     "coverage"
+    ],
+    "native": "Incomplete retained seventh"
+   },
+   {
+    "index": 64,
+    "slot": 14,
+    "issues": [
+     "ranks",
+     "coverage"
+    ],
+    "native": "Incomplete retained seventh"
+   }
+  ],
+  "failures": {},
+  "motions": {
+   "terminal": 27,
+   "turnaround": 68
+  },
+  "outgoing": 95,
+  "terminal_probe": {},
+  "by_role": {
+   "repeat": {
+    "joins": 144,
+    "correct": 138,
+    "supported": 123
+   },
+   "before_tonic": {
+    "joins": 48,
+    "correct": 47,
+    "supported": 41
+   },
+   "terminal": {
+    "joins": 48,
+    "correct": 48,
+    "supported": 47
+   }
+  },
+  "whole_at_80ms": 74,
+  "transfers": 105,
+  "slots": 1768,
+  "counts": {
+   "right": 8377,
+   "nonbasic": 5879,
+   "outside": 2298,
+   "offgrip": 3187,
+   "middle": 3656,
+   "moves": 4163,
+   "turns": 1172,
+   "moving_slots": 1082,
+   "turn_slots": 740,
+   "marked_slots": 1168
+  },
+  "kinds": {
+   "division": 170,
+   "diminution-S": 453,
+   "strand": 1964,
+   "spread": 830,
+   "voice-A": 202,
+   "diminution-T": 918,
+   "resolution": 696,
+   "place": 972,
+   "practice": 298,
+   "diminution-A": 1593,
+   "grace04": 22,
+   "voice-T": 136,
+   "voice-S": 104,
+   "close07": 19
+  },
+  "flags": {
+   "untagged": 0,
+   "invalid": 0,
+   "wrong_slot": 0
+  },
+  "categories": {
+   "body": {
+    "right": 6692,
+    "nonbasic": 5117,
+    "outside": 1984,
+    "offgrip": 2761,
+    "middle": 3189,
+    "moves": 3605,
+    "turns": 981,
+    "moving_slots": 918,
+    "turn_slots": 619,
+    "marked_slots": 997
+   },
+   "approach": {
+    "right": 951,
+    "nonbasic": 580,
+    "outside": 225,
+    "offgrip": 324,
+    "middle": 356,
+    "moves": 421,
+    "turns": 137,
+    "moving_slots": 124,
+    "turn_slots": 88,
+    "marked_slots": 129
+   },
+   "arrival": {
+    "right": 635,
+    "nonbasic": 182,
+    "outside": 89,
+    "offgrip": 102,
+    "middle": 111,
+    "moves": 137,
+    "turns": 54,
+    "moving_slots": 40,
+    "turn_slots": 33,
+    "marked_slots": 42
+   },
+   "finish": {
+    "right": 99,
+    "nonbasic": 0,
+    "outside": 0,
+    "offgrip": 0,
+    "middle": 0,
+    "moves": 0,
+    "turns": 0,
+    "moving_slots": 0,
+    "turn_slots": 0,
+    "marked_slots": 0
+   }
+  }
+ }
+}

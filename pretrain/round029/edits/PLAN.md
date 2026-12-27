@@ -1,0 +1,7 @@
+# Projected schedules at a continued hand
+
+Use only the sealed player 1d47a3183c3d, the Python adapter in dev/sequence.py and the site's bridge source. Replay original R029 practice cases on both keyboards and the user's 763 endings. Check regular three-job continuations and projections of a whole rest, tasto solo, tacet, unison and fractional hands. Use one attempt at the specified seed. Keep every refusal. No new browser or audio run.
+
+Compare the scheduled pitches and clocks against the actual retained rows, including the 10 ms cutoff, release truncation, added global wait, incoming onset and each transfer. Verify full accumulated key and assignment feasibility. Check actual promised pitches and guide ranks against the next attack. Count requested edits intersecting a protected passage separately. In particular, directly changing a promised arrival can make a reading infeasible. A refused reading must never advance history.
+
+For the original 284708 and 284711 minor probes use a matching unedited control and only move a rest or hand direction away from the written 763 arrival. Include a finish-only edit, ignored lookahead, or both. Reconstruct the held G, two ranked lines, arrival third and bass in the emitted stream. Distinguish a loss visible in the source reading from disagreement between a verified witness and audible note schedule. These targeted tests do not estimate failure frequency.

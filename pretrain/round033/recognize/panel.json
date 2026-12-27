@@ -1,0 +1,18 @@
+{
+  "grounds": [
+    {"key":"C", "text":"C3*3 | F2*3 | D3*3 | G2*3", "finish":"C3*3"},
+    {"key":"Dm", "text":"D3*3 | Bb2*3 | G2*3 | A2:#*3", "finish":"D3*3"},
+    {"key":"G", "text":"G2*3 | B2:6*3 | C3*3 | D3*3", "finish":"G2*3"},
+    {"key":"Am", "text":"A2*3 | C3*3 | F2*3 | D3 E3:#*2", "finish":"A2*3"},
+    {"key":"F", "text":"F2*2 A2:6 | Bb2*3 | D3 G2*2 | C3*3", "finish":"F2*3"},
+    {"key":"Em", "text":"E3*3 | C3*1.5 D3*1.5 | B2:6*1.5 A2*1.5 | B2:#*3", "finish":"E3*3"},
+    {"key":"Bb", "text":"Bb2 D3:6*2 | Eb3*2 C3 | G2*2 A2:6 | Bb2 F2*2", "finish":"Bb2*3"},
+    {"key":"Gm", "text":"G2 Bb2 D3 | Eb3 C3 A2:6 | Bb2 G2 C3 | D3:#*3", "finish":"G2*3"}
+  ],
+  "common":{"bpm":80, "school":"continuo", "florid":1, "timing":"micro", "passes":2},
+  "seeds":[33071,33083,33107],
+  "instruments":["harpsichord","organ"],
+  "styles":{"3/4":["chaconne","passacaille","sicilienne"], "6/8":["chaconne","passacaille","sicilienne","gigue"]},
+  "aliases":{"3/4":{"CHACONNE":"chaconne","ciaccona":"chaconne","PASSACAILLE":"passacaille","passacaglia":"passacaille"},
+             "6/8":{"SICILIENNE":"sicilienne","siciliana":"sicilienne","siciliene":"sicilienne","GIGUE":"gigue"}}
+}

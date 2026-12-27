@@ -1,0 +1,772 @@
+{
+ "checkpoint": "a04787bee893f1e8f5c9ee711efbc087d53efc94acb70610a0765cc54973a8b9",
+ "cases": {
+  "source-r068-major": {
+   "seed": 670261,
+   "instrument": "harpsichord",
+   "sha256": "e39ac4b3b2dc7cfd2d2684624dfb8c10087eadf4f90c788fbdf7c69aa64df3a0",
+   "events": 8,
+   "seconds": 18.506852,
+   "contacts": 104,
+   "archive": "a04787bee893f1e8f5c9ee711efbc087d53efc94acb70610a0765cc54973a8b9",
+   "joins": [
+    {
+     "slot": 5,
+     "bass": 44,
+     "to": 43,
+     "quality": "V",
+     "before": [
+      60,
+      65,
+      67
+     ],
+     "after": [
+      59,
+      62,
+      67
+     ],
+     "coverage": [
+      126.058825,
+      2199.116558333333
+     ]
+    }
+   ],
+   "performance": {
+    "wanted_roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": null
+    },
+    "wanted_end": "combined",
+    "reference": "eac3d73bffd64d3c8277c07400048d4c4002304db3dd1807c5fc8d82961b7225",
+    "explicit": false,
+    "status": "played",
+    "attempts": [
+     "no closing gesture",
+     "no closing gesture",
+     "no closing gesture"
+    ],
+    "roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": null,
+     "seam": null,
+     "attacks": 78,
+     "groups": 77,
+     "joined": 1,
+     "span": 6693.64516875,
+     "gaps": [
+      62.815178125,
+      149.37802395833333
+     ]
+    }
+   },
+   "end": null,
+   "at": 15.414152,
+   "voicing": [
+    60,
+    63,
+    67
+   ],
+   "final": [
+    [
+     67,
+     11.794286,
+     18.460676270833332,
+     2,
+     5
+    ],
+    [
+     60,
+     15.414152,
+     18.460676270833332,
+     2,
+     1
+    ],
+    [
+     48,
+     15.414152,
+     18.475710229166665,
+     0,
+     1
+    ],
+    [
+     36,
+     15.463549291666666,
+     18.4714148125,
+     1,
+     5
+    ],
+    [
+     63,
+     15.479657104166666,
+     18.478931791666668,
+     2,
+     2
+    ]
+   ],
+   "lower": "bad8acf5d4055f7c31815d7ef6dc0c59229b34176dd7c314a6a995efa3ba5083",
+   "prior": "0642394703b7c9b35a1bd5c2f19c313ce26d5c6ea5bb33a3868e8061a410b520"
+  },
+  "source-r068-minor": {
+   "seed": 670261,
+   "instrument": "harpsichord",
+   "sha256": "8a63a68db1e1a63dfafaae342fb9f6d26fceae118d74752643332e6e3a88c61b",
+   "events": 8,
+   "seconds": 18.21884,
+   "contacts": 104,
+   "archive": "a04787bee893f1e8f5c9ee711efbc087d53efc94acb70610a0765cc54973a8b9",
+   "joins": [
+    {
+     "slot": 5,
+     "bass": 44,
+     "to": 43,
+     "quality": "v",
+     "before": [
+      60,
+      65,
+      67
+     ],
+     "after": [
+      58,
+      62,
+      67
+     ],
+     "coverage": [
+      126.058825,
+      1259.4915083333333
+     ]
+    }
+   ],
+   "performance": {
+    "wanted_roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": null
+    },
+    "wanted_end": "combined",
+    "reference": "08dcca75a487011f5d2f9f28b7c1ee3705427b66509f03cb1ac72faa891842b4",
+    "explicit": false,
+    "status": "played",
+    "attempts": [
+     "no closing gesture",
+     "no closing gesture",
+     "no closing gesture"
+    ],
+    "roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": null,
+     "seam": null,
+     "attacks": 78,
+     "groups": 77,
+     "joined": 1,
+     "span": 6693.64516875,
+     "gaps": [
+      62.815178125,
+      149.37802395833333
+     ]
+    }
+   },
+   "end": null,
+   "at": 14.907128,
+   "voicing": [
+    60,
+    63,
+    67
+   ],
+   "final": [
+    [
+     67,
+     11.794286,
+     18.1693943,
+     2,
+     5
+    ],
+    [
+     60,
+     14.907128,
+     18.1762937,
+     2,
+     1
+    ],
+    [
+     48,
+     14.907128,
+     18.1854929,
+     0,
+     1
+    ],
+    [
+     36,
+     14.9600234,
+     18.184343,
+     1,
+     5
+    ],
+    [
+     63,
+     14.987621,
+     18.1912424,
+     2,
+     2
+    ]
+   ],
+   "lower": "0501ca434a320cef8f7a9418bea3417cb2598e8bab64eeb50d412ced76acae7d",
+   "prior": "ed6e106c018e1c482973b425397eba498570b327aeac3c4596c6496c94195420"
+  },
+  "source-r068-through": {
+   "seed": 670012,
+   "instrument": "harpsichord",
+   "sha256": "29cd405bbc9fe08c0be2a9098ccce4c35d0d00fcf5bfed4e39186c9903533e27",
+   "events": 8,
+   "seconds": 18.345794,
+   "contacts": 49,
+   "archive": "a04787bee893f1e8f5c9ee711efbc087d53efc94acb70610a0765cc54973a8b9",
+   "joins": [
+    {
+     "slot": 5,
+     "bass": 44,
+     "to": 43,
+     "quality": "V",
+     "before": [
+      65,
+      67,
+      72
+     ],
+     "after": [
+      62,
+      67,
+      71
+     ],
+     "coverage": [
+      1702.6769270833333,
+      2641.1574
+     ]
+    }
+   ],
+   "performance": {
+    "wanted_roll": null,
+    "wanted_end": "combined",
+    "reference": "04bf3c04abd7027e2cb18319e325695df6715729378434fe3c5e1c4954bf15bf",
+    "explicit": false,
+    "status": "played",
+    "attempts": [
+     "no closing gesture"
+    ],
+    "ending": {
+     "mode": "neighbor",
+     "added": 2,
+     "slot": 7,
+     "settle_ms": 434.83723125,
+     "ring_ms": 2752.8455208333335
+    }
+   },
+   "end": {
+    "mode": "neighbor",
+    "principal": 72,
+    "aux": 74,
+    "times": [
+     17583,
+     17667
+    ],
+    "pitches": [
+     74,
+     72
+    ],
+    "first": 17346,
+    "ring": 2450,
+    "original": [
+     [
+      17280,
+      20117,
+      72
+     ],
+     [
+      17346,
+      20123,
+      63
+     ]
+    ]
+   },
+   "at": 15.109796000000001,
+   "voicing": [
+    63,
+    67,
+    72
+   ],
+   "final": [
+    [
+     67,
+     9.966495927083335,
+     18.297478752083336,
+     2,
+     3
+    ],
+    [
+     72,
+     15.109796000000001,
+     15.434519410416668,
+     2,
+     4
+    ],
+    [
+     48,
+     15.109796000000001,
+     18.313209297916668,
+     0,
+     1
+    ],
+    [
+     63,
+     15.1839542875,
+     18.304220414583334,
+     2,
+     1
+    ],
+    [
+     74,
+     15.450249956250001,
+     15.530026295833334,
+     2,
+     5
+    ],
+    [
+     72,
+     15.544633231250002,
+     18.297478752083336,
+     2,
+     4
+    ]
+   ],
+   "lower": "8655f4996660bf1f8e4c3526eaf50400f9832431330de124ab2e3500829c3a58",
+   "prior": "e55f78b0f74278c771f09964479f2a425db15b9ed62c70266984ba4c00c5d1b5"
+  },
+  "source-r068-flourish": {
+   "seed": 633065,
+   "instrument": "harpsichord",
+   "sha256": "bd6eea7dfcd4929beca376c65837a5592e218497b4b8feac1c4160b6ca2cd9d4",
+   "events": 7,
+   "seconds": 12.713208999999999,
+   "contacts": 40,
+   "archive": "a04787bee893f1e8f5c9ee711efbc087d53efc94acb70610a0765cc54973a8b9",
+   "joins": [],
+   "performance": {
+    "wanted_roll": null,
+    "wanted_end": "flourish",
+    "reference": "bd6eea7dfcd4929beca376c65837a5592e218497b4b8feac1c4160b6ca2cd9d4",
+    "explicit": false,
+    "status": "declined",
+    "attempts": [
+     "no closing gesture",
+     "no closing gesture"
+    ]
+   },
+   "end": null,
+   "at": 10.161145,
+   "voicing": [
+    67,
+    71,
+    74
+   ],
+   "final": [
+    [
+     74,
+     9.637713422916665,
+     12.675105266666666,
+     2,
+     5
+    ],
+    [
+     67,
+     10.161145,
+     12.675105266666666,
+     2,
+     2
+    ],
+    [
+     43,
+     10.161145,
+     12.687511133333333,
+     0,
+     2
+    ],
+    [
+     71,
+     10.218743666666667,
+     12.684852733333333,
+     2,
+     4
+    ]
+   ],
+   "lower": "59e4e5cea4e592b9641f0e7e56b5becc3e73ace42a3602198e218726c52b664c",
+   "prior": "ead6555a0ff2f28ba80438158a495379b1fe99d5c7102f688229d303302623fe"
+  },
+  "source-r068-organ": {
+   "seed": 633061,
+   "instrument": "organ",
+   "sha256": "513fcae410dcee6d21847340267fade427ee4818e12325fd38e4c51bbae219fd",
+   "events": 7,
+   "seconds": 12.577463,
+   "contacts": 32,
+   "archive": "a04787bee893f1e8f5c9ee711efbc087d53efc94acb70610a0765cc54973a8b9",
+   "joins": [],
+   "performance": {
+    "wanted_roll": null,
+    "wanted_end": "neighbor",
+    "reference": "513fcae410dcee6d21847340267fade427ee4818e12325fd38e4c51bbae219fd",
+    "explicit": false,
+    "status": "declined",
+    "attempts": [
+     "no closing gesture"
+    ]
+   },
+   "end": null,
+   "at": 9.917876,
+   "voicing": [
+    67,
+    71,
+    74
+   ],
+   "final": [
+    [
+     74,
+     7.811649688541666,
+     12.537753888541666,
+     2,
+     5
+    ],
+    [
+     67,
+     9.917876,
+     12.537753888541666,
+     2,
+     1
+    ],
+    [
+     43,
+     9.917876,
+     12.550682436458333,
+     0,
+     2
+    ],
+    [
+     71,
+     9.942809628125,
+     12.56084058125,
+     2,
+     3
+    ]
+   ],
+   "lower": "f28c2e4f022673662c923ddd22be42b62b48f91bb5565096feaa69c4ba71ed22",
+   "prior": "6fd2c80102c6afa744ecd8304e02b1d6b0c070647e8db25913ec49e7e509f315"
+  },
+  "source-r068-grace": {
+   "seed": 622030,
+   "instrument": "harpsichord",
+   "sha256": "7cce9790c5ce1c050ac2baa606943c9039c75a5db68a7b051590122bbd6272e2",
+   "events": 8,
+   "seconds": 18.874111999999997,
+   "contacts": 36,
+   "archive": "a04787bee893f1e8f5c9ee711efbc087d53efc94acb70610a0765cc54973a8b9",
+   "joins": [
+    {
+     "slot": 5,
+     "bass": 44,
+     "to": 43,
+     "quality": "V",
+     "before": [
+      72,
+      77,
+      79
+     ],
+     "after": [
+      71,
+      74,
+      79
+     ],
+     "coverage": [
+      1963.8072,
+      2698.3755177083335
+     ]
+    }
+   ],
+   "performance": {
+    "wanted_roll": null,
+    "wanted_end": "flourish",
+    "reference": "7cce9790c5ce1c050ac2baa606943c9039c75a5db68a7b051590122bbd6272e2",
+    "explicit": false,
+    "status": "declined",
+    "attempts": [
+     "no closing gesture",
+     "no closing gesture"
+    ]
+   },
+   "end": null,
+   "at": 15.269089999999998,
+   "voicing": [
+    72,
+    75,
+    79
+   ],
+   "final": [
+    [
+     79,
+     10.005757999999998,
+     18.820287018749998,
+     2,
+     5
+    ],
+    [
+     72,
+     15.269089999999998,
+     18.820287018749998,
+     2,
+     2
+    ],
+    [
+     48,
+     15.269089999999998,
+     18.83781143125,
+     0,
+     1
+    ],
+    [
+     36,
+     15.316656262499999,
+     18.839063175,
+     1,
+     5
+    ],
+    [
+     75,
+     15.346698112499999,
+     18.846573637499997,
+     2,
+     3
+    ]
+   ],
+   "lower": "829aa11e7dbf93a91ce475ff8da84d43064ecf7a9e4cf0fdbde02c3deb2dd489",
+   "prior": "6a9f64e53d98c32ba10badeb3d5551d40b4ac51f258a48909abfa792823918ea"
+  },
+  "source-r068-control": {
+   "seed": 622003,
+   "instrument": "harpsichord",
+   "sha256": "f15a69bda80a7d5816fdc61e320a484c20416d0bd81b3a9a3d97618c12d1faf4",
+   "events": 8,
+   "seconds": 18.667883999999997,
+   "contacts": 119,
+   "archive": "a04787bee893f1e8f5c9ee711efbc087d53efc94acb70610a0765cc54973a8b9",
+   "joins": [
+    {
+     "slot": 5,
+     "bass": 44,
+     "to": 43,
+     "quality": "V",
+     "before": [
+      60,
+      65,
+      67
+     ],
+     "after": [
+      59,
+      62,
+      67
+     ],
+     "coverage": [
+      80.51666666666667,
+      1994.0601375
+     ]
+    }
+   ],
+   "performance": {
+    "wanted_roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": null
+    },
+    "wanted_end": "spread",
+    "reference": "68f350a29b0870ff2b4a2e3cd67e37417d53369aa459aeb9b7e4f012f09eb95f",
+    "explicit": false,
+    "status": "played",
+    "attempts": [
+     "lost cadence",
+     "lost cadence",
+     "lost cadence",
+     "lost cadence",
+     "lost cadence"
+    ],
+    "roll": {
+     "event": 0,
+     "count": 3,
+     "mode": "wave",
+     "clock": "free",
+     "bridge": null,
+     "seam": null,
+     "attacks": 86,
+     "groups": 86,
+     "joined": 0,
+     "span": 7388.880102083333,
+     "gaps": [
+      64.327775,
+      145.05434166666666
+     ]
+    },
+    "ending": {
+     "mode": "spread",
+     "added": 0,
+     "slot": 7,
+     "settle_ms": 375.9358510416667,
+     "ring_ms": 2967.4184104166666
+    }
+   },
+   "end": {
+    "mode": "spread",
+    "cell": 2,
+    "times": [
+     17280,
+     17599
+    ],
+    "pitches": [
+     60,
+     63
+    ],
+    "locked": [
+     60
+    ],
+    "carried": [
+     67
+    ],
+    "original": [
+     [
+      17280,
+      20117,
+      60
+     ],
+     [
+      17344,
+      20136,
+      63
+     ]
+    ],
+    "ring": 2518
+   },
+   "at": 15.273854999999998,
+   "voicing": [
+    60,
+    63,
+    67
+   ],
+   "final": [
+    [
+     67,
+     12.007758499999998,
+     18.61720926145833,
+     2,
+     4
+    ],
+    [
+     60,
+     15.273854999999998,
+     18.61720926145833,
+     2,
+     2
+    ],
+    [
+     48,
+     15.273854999999998,
+     18.633708013541664,
+     0,
+     1
+    ],
+    [
+     36,
+     15.31863732708333,
+     18.632529531249997,
+     1,
+     5
+    ],
+    [
+     63,
+     15.649790851041665,
+     18.639600424999998,
+     2,
+     3
+    ]
+   ],
+   "lower": "5c15b33b147d876034276659bd3d0234f77e874d0a115b7c1cd09fe2a29259f5",
+   "prior": "48c0506532e54b28165b10e78e9c02384febb963327cb381d8daf15ed3594f26"
+  }
+ },
+ "matched": [],
+ "memoryPairs": [
+  {
+   "name": "major",
+   "event": 7,
+   "ids": [
+    "source-r068-major"
+   ],
+   "at": 15.414152
+  },
+  {
+   "name": "minor",
+   "event": 7,
+   "ids": [
+    "source-r068-minor"
+   ],
+   "at": 14.907128
+  },
+  {
+   "name": "through",
+   "event": 7,
+   "ids": [
+    "source-r068-through"
+   ],
+   "at": 15.109796000000001
+  },
+  {
+   "name": "flourish",
+   "event": 6,
+   "ids": [
+    "source-r068-flourish"
+   ],
+   "at": 10.161145
+  },
+  {
+   "name": "organ",
+   "event": 6,
+   "ids": [
+    "source-r068-organ"
+   ],
+   "at": 9.917876
+  },
+  {
+   "name": "grace",
+   "event": 7,
+   "ids": [
+    "source-r068-grace"
+   ],
+   "at": 15.269089999999998
+  },
+  {
+   "name": "control",
+   "event": 7,
+   "ids": [
+    "source-r068-control"
+   ],
+   "at": 15.273854999999998
+  }
+ ],
+ "promptParity": {},
+ "workerCount": 7
+}

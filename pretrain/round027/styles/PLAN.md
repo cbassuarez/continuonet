@@ -1,0 +1,23 @@
+# Does a second beat leave the next one open?
+
+The R025 [dance census](../../round025/dances/README.md) has three 3/4 passacailles and three siciliennes across the two compound meters. Reusing those movements cannot provide a new title test. A metadata survey of local public-domain sources found a separate paired contrast in the same written meter. This does not address the earlier three titles directly.
+
+## Selection before onset measurements
+
+Use only [the 11 named suite pairs](survey.py) selected from PDMX. Match sarabande and minuet within each work, composer, role, edition family and written 3/4. Nine pairs are credited to Bach. Corrette's two traverso duets are a frozen external check. Use the upper written staff of Bach's two-staff editions and first traverso of Corrette. Read neither recorded tempo nor metronome labels. The earlier titles, catalog identifiers, parts, signatures, movement boundaries, source overlap and number of measures have been inspected. No onset comparison has been run.
+
+Require CC0 in catalog and metadata, no conflict or dispute, and the pinned R025 archives. Exclude the Rameau pair already used in bar training. A paired minuet file containing additional dances still yields just one suite observation. For BWV 815 and 817 crop the full volumes between literal movement titles, and read both arms from that volume. Every movement must be outside the checked fitted movement IDs. Disclose R010 metadata or MIDI inventories, earlier held evaluations and fitted siblings. Do not call two movements from one suite independent works. Test variation across suites and keep the two instrument roles separate.
+
+## Measurement
+
+Collapse co-attacks. Remove graces and tie continuations from fresh onsets. Skip each short, ambiguous, tied-inconsistently or non-3/4 bar. No unfolding. Use the first sixteen complete bars per movement. Collapse literal and transposed duplicates by complete upper-staff rhythm, interval and duration fingerprint, retaining the first. Do not advance past bar sixteen to replace a duplicate. Include a sensitivity check using all eligible distinct bars. Mark cross-movement matching runs of four bars. Remove such runs in a separate sensitivity.
+
+An opportunity is a fresh upper attack on beat 1 or beat 2. A **clear carry** means one of those new keys is written beyond the next beat and no further upper attack occurs up to and including that beat. This strict duration test can miss a tie continued on paper. For each movement, subtract the beat-1 rate from the beat-2 rate. Subtract the minuet difference from the sarabande difference in the same suite. Expect a larger shift toward beat 2 in the sarabande. Each rate requires four eligible anchors. Retain exclusions. A descriptive relaxation allows attacks above a held key. A negative result under the primary definition stays negative.
+
+## Stronger comparisons
+
+* Average the paired differences equally. Test the expected direction with all within-suite title swaps, including the actual labels and ties. Report the fraction with a contrast at least as large. Treat the result as a paired diagnostic. The labels were never randomized. Require six usable Bach suites, positive mean, fraction at most .05 and positive direction in both external suites.
+* Predict a clear carry at the moment of the fresh attack. Leave the whole Bach suite out, fitting on other complete Bach pairs. Test Corrette on the unaltered Bach fit. Each movement contributes unit mass. Compare a baseline with beat, prior complete-bar upper attack count (absent, 0–3, 4–6, 7+) and multiple keys at the anchor against adding title, then adding title by beat. The last comparison controls for an overall movement-level disposition to hold. Use fixed ridge .01 on nonintercepts and a .0001 stabilizer on the intercept in mean natural-log loss. Do not tune. Compare equally weighted movement log loss and Brier score. Require improvements over both rivals on both panels before treating the result as a transferable offer. Always report support, including failures.
+* Previous-bar history breaks at movement, skipped bars, repeats and endings. Use only earlier written history. Remove duplicates for scoring, retain complete earlier bars for causal features. No title-specific offer on a missing anchor, an incomplete bar or an unavailable group.
+
+The score says nothing directly about preferred timing, speed, stress, musical taste or historical keyboard attacks. A model may be useful for choosing a place to test a carry. No inference changes or new automatic rules. No new score files or musical excerpts distributed.

@@ -1,0 +1,3 @@
+# Follow-up on a less restricted lead-in
+
+The frozen panel leaves no possible turn before the five Phrygian designs. All the directly adjacent anchors are outside the duration range or preceded by a semitone. Before looking at the following probes, choose two original C minor lead-ins, C3*2 F3 Eb3 or C3*2 D3 F3. Continue with Ab2:6*2 or Ab2:763*2 and either G2:85n3*2 or G2:853*2. Keep 4/4 at 70, continuo practice on harpsichord, the three original seeds and the same checks. Count the two potentially interior events separately and require an intact marked arrival and the original cadence motion. These deliberately constructed alternatives are a reachability test only.

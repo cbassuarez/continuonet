@@ -1,0 +1,1670 @@
+{
+ "overall": {
+  "prior": {
+   "base": {
+    "slots": 121,
+    "attacks": 616,
+    "marked": 475,
+    "active": 105,
+    "outside": 186
+   },
+   "earlier": {
+    "slots": 121,
+    "attacks": 680,
+    "marked": 533,
+    "active": 108,
+    "outside": 218
+   },
+   "direction": {
+    "more": 16,
+    "less": 6,
+    "equal": 23
+   }
+  },
+  "approach": {
+   "base": {
+    "slots": 121,
+    "attacks": 649,
+    "marked": 525,
+    "active": 103,
+    "outside": 179
+   },
+   "earlier": {
+    "slots": 121,
+    "attacks": 533,
+    "marked": 377,
+    "active": 80,
+    "outside": 143
+   },
+   "direction": {
+    "more": 6,
+    "less": 29,
+    "equal": 10
+   }
+  },
+  "arrival": {
+   "base": {
+    "slots": 121,
+    "attacks": 563,
+    "marked": 373,
+    "active": 85,
+    "outside": 123,
+    "absent": 0,
+    "median_ms": 0.0,
+    "above_200ms": 22,
+    "carried_or_on_time": 62
+   },
+   "earlier": {
+    "slots": 121,
+    "attacks": 288,
+    "marked": 58,
+    "active": 14,
+    "outside": 23,
+    "absent": 0,
+    "median_ms": 4.493,
+    "above_200ms": 0,
+    "carried_or_on_time": 56
+   },
+   "direction": {
+    "more": 0,
+    "less": 41,
+    "equal": 4
+   }
+  },
+  "other": {
+   "base": {
+    "slots": 303,
+    "attacks": 1573,
+    "marked": 1136,
+    "active": 224,
+    "outside": 400
+   },
+   "earlier": {
+    "slots": 303,
+    "attacks": 1606,
+    "marked": 1190,
+    "active": 230,
+    "outside": 432
+   },
+   "direction": {
+    "more": 16,
+    "less": 9,
+    "equal": 20
+   }
+  }
+ },
+ "by": {
+  "panel": {
+   "exposed": {
+    "prior": {
+     "base": {
+      "slots": 51,
+      "attacks": 222,
+      "marked": 194,
+      "active": 45,
+      "outside": 80
+     },
+     "earlier": {
+      "slots": 51,
+      "attacks": 298,
+      "marked": 261,
+      "active": 47,
+      "outside": 121
+     },
+     "direction": {
+      "more": 14,
+      "less": 0,
+      "equal": 3
+     }
+    },
+    "approach": {
+     "base": {
+      "slots": 51,
+      "attacks": 304,
+      "marked": 252,
+      "active": 47,
+      "outside": 86
+     },
+     "earlier": {
+      "slots": 51,
+      "attacks": 272,
+      "marked": 207,
+      "active": 43,
+      "outside": 73
+     },
+     "direction": {
+      "more": 2,
+      "less": 12,
+      "equal": 3
+     }
+    },
+    "arrival": {
+     "base": {
+      "slots": 51,
+      "attacks": 255,
+      "marked": 195,
+      "active": 43,
+      "outside": 57,
+      "absent": 0,
+      "median_ms": 31.499,
+      "above_200ms": 16,
+      "carried_or_on_time": 24
+     },
+     "earlier": {
+      "slots": 51,
+      "attacks": 111,
+      "marked": 13,
+      "active": 3,
+      "outside": 4,
+      "absent": 0,
+      "median_ms": 0.0,
+      "above_200ms": 0,
+      "carried_or_on_time": 26
+     },
+     "direction": {
+      "more": 0,
+      "less": 17,
+      "equal": 0
+     }
+    },
+    "other": {
+     "base": {
+      "slots": 72,
+      "attacks": 336,
+      "marked": 224,
+      "active": 48,
+      "outside": 71
+     },
+     "earlier": {
+      "slots": 72,
+      "attacks": 346,
+      "marked": 245,
+      "active": 49,
+      "outside": 84
+     },
+     "direction": {
+      "more": 5,
+      "less": 1,
+      "equal": 11
+     }
+    }
+   },
+   "fresh": {
+    "prior": {
+     "base": {
+      "slots": 70,
+      "attacks": 394,
+      "marked": 281,
+      "active": 60,
+      "outside": 106
+     },
+     "earlier": {
+      "slots": 70,
+      "attacks": 382,
+      "marked": 272,
+      "active": 61,
+      "outside": 97
+     },
+     "direction": {
+      "more": 2,
+      "less": 6,
+      "equal": 20
+     }
+    },
+    "approach": {
+     "base": {
+      "slots": 70,
+      "attacks": 345,
+      "marked": 273,
+      "active": 56,
+      "outside": 93
+     },
+     "earlier": {
+      "slots": 70,
+      "attacks": 261,
+      "marked": 170,
+      "active": 37,
+      "outside": 70
+     },
+     "direction": {
+      "more": 4,
+      "less": 17,
+      "equal": 7
+     }
+    },
+    "arrival": {
+     "base": {
+      "slots": 70,
+      "attacks": 308,
+      "marked": 178,
+      "active": 42,
+      "outside": 66,
+      "absent": 0,
+      "median_ms": 0.0,
+      "above_200ms": 6,
+      "carried_or_on_time": 38
+     },
+     "earlier": {
+      "slots": 70,
+      "attacks": 177,
+      "marked": 45,
+      "active": 11,
+      "outside": 19,
+      "absent": 0,
+      "median_ms": 6.1585,
+      "above_200ms": 0,
+      "carried_or_on_time": 30
+     },
+     "direction": {
+      "more": 0,
+      "less": 24,
+      "equal": 4
+     }
+    },
+    "other": {
+     "base": {
+      "slots": 231,
+      "attacks": 1237,
+      "marked": 912,
+      "active": 176,
+      "outside": 329
+     },
+     "earlier": {
+      "slots": 231,
+      "attacks": 1260,
+      "marked": 945,
+      "active": 181,
+      "outside": 348
+     },
+     "direction": {
+      "more": 11,
+      "less": 8,
+      "equal": 9
+     }
+    }
+   }
+  },
+  "line": {
+   "Am": {
+    "prior": {
+     "base": {
+      "slots": 6,
+      "attacks": 18,
+      "marked": 7,
+      "active": 2,
+      "outside": 2
+     },
+     "earlier": {
+      "slots": 6,
+      "attacks": 28,
+      "marked": 15,
+      "active": 3,
+      "outside": 7
+     },
+     "direction": {
+      "more": 2,
+      "less": 0,
+      "equal": 0
+     }
+    },
+    "approach": {
+     "base": {
+      "slots": 6,
+      "attacks": 39,
+      "marked": 34,
+      "active": 6,
+      "outside": 15
+     },
+     "earlier": {
+      "slots": 6,
+      "attacks": 28,
+      "marked": 19,
+      "active": 4,
+      "outside": 7
+     },
+     "direction": {
+      "more": 0,
+      "less": 2,
+      "equal": 0
+     }
+    },
+    "arrival": {
+     "base": {
+      "slots": 6,
+      "attacks": 32,
+      "marked": 24,
+      "active": 4,
+      "outside": 10,
+      "absent": 0,
+      "median_ms": 28.752499999999998,
+      "above_200ms": 1,
+      "carried_or_on_time": 2
+     },
+     "earlier": {
+      "slots": 6,
+      "attacks": 18,
+      "marked": 8,
+      "active": 1,
+      "outside": 4,
+      "absent": 0,
+      "median_ms": 6.3805,
+      "above_200ms": 0,
+      "carried_or_on_time": 3
+     },
+     "direction": {
+      "more": 0,
+      "less": 2,
+      "equal": 0
+     }
+    },
+    "other": {
+     "base": {
+      "slots": 12,
+      "attacks": 49,
+      "marked": 31,
+      "active": 7,
+      "outside": 12
+     },
+     "earlier": {
+      "slots": 12,
+      "attacks": 64,
+      "marked": 47,
+      "active": 9,
+      "outside": 22
+     },
+     "direction": {
+      "more": 2,
+      "less": 0,
+      "equal": 0
+     }
+    }
+   },
+   "Am-2/4": {
+    "prior": {
+     "base": {
+      "slots": 6,
+      "attacks": 19,
+      "marked": 13,
+      "active": 4,
+      "outside": 3
+     },
+     "earlier": {
+      "slots": 6,
+      "attacks": 16,
+      "marked": 10,
+      "active": 4,
+      "outside": 0
+     },
+     "direction": {
+      "more": 0,
+      "less": 1,
+      "equal": 1
+     }
+    },
+    "approach": {
+     "base": {
+      "slots": 6,
+      "attacks": 34,
+      "marked": 29,
+      "active": 6,
+      "outside": 10
+     },
+     "earlier": {
+      "slots": 6,
+      "attacks": 40,
+      "marked": 36,
+      "active": 6,
+      "outside": 16
+     },
+     "direction": {
+      "more": 2,
+      "less": 0,
+      "equal": 0
+     }
+    },
+    "arrival": {
+     "base": {
+      "slots": 6,
+      "attacks": 27,
+      "marked": 17,
+      "active": 4,
+      "outside": 7,
+      "absent": 0,
+      "median_ms": 10.4045,
+      "above_200ms": 0,
+      "carried_or_on_time": 3
+     },
+     "earlier": {
+      "slots": 6,
+      "attacks": 14,
+      "marked": 4,
+      "active": 2,
+      "outside": 0,
+      "absent": 0,
+      "median_ms": 8.7245,
+      "above_200ms": 0,
+      "carried_or_on_time": 3
+     },
+     "direction": {
+      "more": 0,
+      "less": 2,
+      "equal": 0
+     }
+    },
+    "other": {
+     "base": {
+      "slots": 24,
+      "attacks": 122,
+      "marked": 95,
+      "active": 20,
+      "outside": 31
+     },
+     "earlier": {
+      "slots": 24,
+      "attacks": 118,
+      "marked": 90,
+      "active": 19,
+      "outside": 31
+     },
+     "direction": {
+      "more": 1,
+      "less": 1,
+      "equal": 0
+     }
+    }
+   },
+   "Am-6/8": {
+    "prior": {
+     "base": {
+      "slots": 14,
+      "attacks": 88,
+      "marked": 62,
+      "active": 14,
+      "outside": 27
+     },
+     "earlier": {
+      "slots": 14,
+      "attacks": 82,
+      "marked": 55,
+      "active": 13,
+      "outside": 23
+     },
+     "direction": {
+      "more": 0,
+      "less": 2,
+      "equal": 5
+     }
+    },
+    "approach": {
+     "base": {
+      "slots": 14,
+      "attacks": 63,
+      "marked": 50,
+      "active": 13,
+      "outside": 18
+     },
+     "earlier": {
+      "slots": 14,
+      "attacks": 33,
+      "marked": 15,
+      "active": 5,
+      "outside": 6
+     },
+     "direction": {
+      "more": 1,
+      "less": 5,
+      "equal": 1
+     }
+    },
+    "arrival": {
+     "base": {
+      "slots": 14,
+      "attacks": 67,
+      "marked": 43,
+      "active": 11,
+      "outside": 15,
+      "absent": 0,
+      "median_ms": 47.427499999999995,
+      "above_200ms": 4,
+      "carried_or_on_time": 4
+     },
+     "earlier": {
+      "slots": 14,
+      "attacks": 28,
+      "marked": 0,
+      "active": 0,
+      "outside": 0,
+      "absent": 0,
+      "median_ms": 5.105,
+      "above_200ms": 0,
+      "carried_or_on_time": 7
+     },
+     "direction": {
+      "more": 0,
+      "less": 7,
+      "equal": 0
+     }
+    },
+    "other": {
+     "base": {
+      "slots": 35,
+      "attacks": 215,
+      "marked": 157,
+      "active": 24,
+      "outside": 62
+     },
+     "earlier": {
+      "slots": 35,
+      "attacks": 216,
+      "marked": 162,
+      "active": 24,
+      "outside": 63
+     },
+     "direction": {
+      "more": 1,
+      "less": 3,
+      "equal": 3
+     }
+    }
+   },
+   "Bm-2/4": {
+    "prior": {
+     "base": {
+      "slots": 6,
+      "attacks": 35,
+      "marked": 27,
+      "active": 6,
+      "outside": 7
+     },
+     "earlier": {
+      "slots": 6,
+      "attacks": 35,
+      "marked": 27,
+      "active": 6,
+      "outside": 7
+     },
+     "direction": {
+      "more": 0,
+      "less": 0,
+      "equal": 3
+     }
+    },
+    "approach": {
+     "base": {
+      "slots": 6,
+      "attacks": 12,
+      "marked": 5,
+      "active": 3,
+      "outside": 0
+     },
+     "earlier": {
+      "slots": 6,
+      "attacks": 10,
+      "marked": 2,
+      "active": 1,
+      "outside": 0
+     },
+     "direction": {
+      "more": 0,
+      "less": 2,
+      "equal": 1
+     }
+    },
+    "arrival": {
+     "base": {
+      "slots": 6,
+      "attacks": 30,
+      "marked": 20,
+      "active": 5,
+      "outside": 8,
+      "absent": 0,
+      "median_ms": 4.236,
+      "above_200ms": 1,
+      "carried_or_on_time": 3
+     },
+     "earlier": {
+      "slots": 6,
+      "attacks": 19,
+      "marked": 8,
+      "active": 2,
+      "outside": 4,
+      "absent": 0,
+      "median_ms": 8.199,
+      "above_200ms": 0,
+      "carried_or_on_time": 3
+     },
+     "direction": {
+      "more": 0,
+      "less": 3,
+      "equal": 0
+     }
+    },
+    "other": {
+     "base": {
+      "slots": 27,
+      "attacks": 108,
+      "marked": 64,
+      "active": 18,
+      "outside": 25
+     },
+     "earlier": {
+      "slots": 27,
+      "attacks": 111,
+      "marked": 66,
+      "active": 18,
+      "outside": 26
+     },
+     "direction": {
+      "more": 1,
+      "less": 0,
+      "equal": 2
+     }
+    }
+   },
+   "Bm-6/8": {
+    "prior": {
+     "base": {
+      "slots": 9,
+      "attacks": 54,
+      "marked": 35,
+      "active": 8,
+      "outside": 17
+     },
+     "earlier": {
+      "slots": 9,
+      "attacks": 54,
+      "marked": 35,
+      "active": 8,
+      "outside": 17
+     },
+     "direction": {
+      "more": 0,
+      "less": 0,
+      "equal": 3
+     }
+    },
+    "approach": {
+     "base": {
+      "slots": 9,
+      "attacks": 28,
+      "marked": 21,
+      "active": 5,
+      "outside": 3
+     },
+     "earlier": {
+      "slots": 9,
+      "attacks": 28,
+      "marked": 21,
+      "active": 5,
+      "outside": 3
+     },
+     "direction": {
+      "more": 0,
+      "less": 0,
+      "equal": 3
+     }
+    },
+    "arrival": {
+     "base": {
+      "slots": 9,
+      "attacks": 37,
+      "marked": 23,
+      "active": 5,
+      "outside": 6,
+      "absent": 0,
+      "median_ms": 0.0,
+      "above_200ms": 0,
+      "carried_or_on_time": 5
+     },
+     "earlier": {
+      "slots": 9,
+      "attacks": 28,
+      "marked": 13,
+      "active": 3,
+      "outside": 4,
+      "absent": 0,
+      "median_ms": 8.867,
+      "above_200ms": 0,
+      "carried_or_on_time": 3
+     },
+     "direction": {
+      "more": 0,
+      "less": 2,
+      "equal": 1
+     }
+    },
+    "other": {
+     "base": {
+      "slots": 18,
+      "attacks": 151,
+      "marked": 126,
+      "active": 16,
+      "outside": 47
+     },
+     "earlier": {
+      "slots": 18,
+      "attacks": 160,
+      "marked": 136,
+      "active": 18,
+      "outside": 53
+     },
+     "direction": {
+      "more": 1,
+      "less": 1,
+      "equal": 1
+     }
+    }
+   },
+   "Dm-4/4": {
+    "prior": {
+     "base": {
+      "slots": 9,
+      "attacks": 65,
+      "marked": 50,
+      "active": 9,
+      "outside": 18
+     },
+     "earlier": {
+      "slots": 9,
+      "attacks": 56,
+      "marked": 43,
+      "active": 9,
+      "outside": 13
+     },
+     "direction": {
+      "more": 0,
+      "less": 3,
+      "equal": 0
+     }
+    },
+    "approach": {
+     "base": {
+      "slots": 9,
+      "attacks": 36,
+      "marked": 26,
+      "active": 6,
+      "outside": 12
+     },
+     "earlier": {
+      "slots": 9,
+      "attacks": 30,
+      "marked": 20,
+      "active": 5,
+      "outside": 9
+     },
+     "direction": {
+      "more": 0,
+      "less": 2,
+      "equal": 1
+     }
+    },
+    "arrival": {
+     "base": {
+      "slots": 9,
+      "attacks": 39,
+      "marked": 25,
+      "active": 6,
+      "outside": 4,
+      "absent": 0,
+      "median_ms": 11.23,
+      "above_200ms": 1,
+      "carried_or_on_time": 2
+     },
+     "earlier": {
+      "slots": 9,
+      "attacks": 22,
+      "marked": 5,
+      "active": 1,
+      "outside": 2,
+      "absent": 0,
+      "median_ms": 7.037,
+      "above_200ms": 0,
+      "carried_or_on_time": 4
+     },
+     "direction": {
+      "more": 0,
+      "less": 3,
+      "equal": 0
+     }
+    },
+    "other": {
+     "base": {
+      "slots": 27,
+      "attacks": 147,
+      "marked": 112,
+      "active": 24,
+      "outside": 29
+     },
+     "earlier": {
+      "slots": 27,
+      "attacks": 159,
+      "marked": 123,
+      "active": 26,
+      "outside": 34
+     },
+     "direction": {
+      "more": 3,
+      "less": 0,
+      "equal": 0
+     }
+    }
+   },
+   "Fm": {
+    "prior": {
+     "base": {
+      "slots": 45,
+      "attacks": 204,
+      "marked": 187,
+      "active": 43,
+      "outside": 78
+     },
+     "earlier": {
+      "slots": 45,
+      "attacks": 270,
+      "marked": 246,
+      "active": 44,
+      "outside": 114
+     },
+     "direction": {
+      "more": 12,
+      "less": 0,
+      "equal": 3
+     }
+    },
+    "approach": {
+     "base": {
+      "slots": 45,
+      "attacks": 265,
+      "marked": 218,
+      "active": 41,
+      "outside": 71
+     },
+     "earlier": {
+      "slots": 45,
+      "attacks": 244,
+      "marked": 188,
+      "active": 39,
+      "outside": 66
+     },
+     "direction": {
+      "more": 2,
+      "less": 10,
+      "equal": 3
+     }
+    },
+    "arrival": {
+     "base": {
+      "slots": 45,
+      "attacks": 223,
+      "marked": 171,
+      "active": 39,
+      "outside": 47,
+      "absent": 0,
+      "median_ms": 31.499,
+      "above_200ms": 15,
+      "carried_or_on_time": 22
+     },
+     "earlier": {
+      "slots": 45,
+      "attacks": 93,
+      "marked": 5,
+      "active": 2,
+      "outside": 0,
+      "absent": 0,
+      "median_ms": 0.0,
+      "above_200ms": 0,
+      "carried_or_on_time": 23
+     },
+     "direction": {
+      "more": 0,
+      "less": 15,
+      "equal": 0
+     }
+    },
+    "other": {
+     "base": {
+      "slots": 60,
+      "attacks": 287,
+      "marked": 193,
+      "active": 41,
+      "outside": 59
+     },
+     "earlier": {
+      "slots": 60,
+      "attacks": 282,
+      "marked": 198,
+      "active": 40,
+      "outside": 62
+     },
+     "direction": {
+      "more": 3,
+      "less": 1,
+      "equal": 11
+     }
+    }
+   },
+   "Fm-3/4": {
+    "prior": {
+     "base": {
+      "slots": 18,
+      "attacks": 76,
+      "marked": 44,
+      "active": 11,
+      "outside": 17
+     },
+     "earlier": {
+      "slots": 18,
+      "attacks": 82,
+      "marked": 52,
+      "active": 13,
+      "outside": 20
+     },
+     "direction": {
+      "more": 2,
+      "less": 0,
+      "equal": 4
+     }
+    },
+    "approach": {
+     "base": {
+      "slots": 18,
+      "attacks": 117,
+      "marked": 94,
+      "active": 15,
+      "outside": 35
+     },
+     "earlier": {
+      "slots": 18,
+      "attacks": 84,
+      "marked": 51,
+      "active": 11,
+      "outside": 25
+     },
+     "direction": {
+      "more": 0,
+      "less": 5,
+      "equal": 1
+     }
+    },
+    "arrival": {
+     "base": {
+      "slots": 18,
+      "attacks": 61,
+      "marked": 22,
+      "active": 6,
+      "outside": 12,
+      "absent": 0,
+      "median_ms": 0.0,
+      "above_200ms": 0,
+      "carried_or_on_time": 15
+     },
+     "earlier": {
+      "slots": 18,
+      "attacks": 40,
+      "marked": 5,
+      "active": 1,
+      "outside": 2,
+      "absent": 0,
+      "median_ms": 4.1905,
+      "above_200ms": 0,
+      "carried_or_on_time": 7
+     },
+     "direction": {
+      "more": 0,
+      "less": 5,
+      "equal": 1
+     }
+    },
+    "other": {
+     "base": {
+      "slots": 72,
+      "attacks": 306,
+      "marked": 210,
+      "active": 52,
+      "outside": 84
+     },
+     "earlier": {
+      "slots": 72,
+      "attacks": 318,
+      "marked": 228,
+      "active": 54,
+      "outside": 93
+     },
+     "direction": {
+      "more": 4,
+      "less": 2,
+      "equal": 0
+     }
+    }
+   },
+   "Fm-4/4": {
+    "prior": {
+     "base": {
+      "slots": 8,
+      "attacks": 57,
+      "marked": 50,
+      "active": 8,
+      "outside": 17
+     },
+     "earlier": {
+      "slots": 8,
+      "attacks": 57,
+      "marked": 50,
+      "active": 8,
+      "outside": 17
+     },
+     "direction": {
+      "more": 0,
+      "less": 0,
+      "equal": 4
+     }
+    },
+    "approach": {
+     "base": {
+      "slots": 8,
+      "attacks": 55,
+      "marked": 48,
+      "active": 8,
+      "outside": 15
+     },
+     "earlier": {
+      "slots": 8,
+      "attacks": 36,
+      "marked": 25,
+      "active": 4,
+      "outside": 11
+     },
+     "direction": {
+      "more": 1,
+      "less": 3,
+      "equal": 0
+     }
+    },
+    "arrival": {
+     "base": {
+      "slots": 8,
+      "attacks": 47,
+      "marked": 28,
+      "active": 5,
+      "outside": 14,
+      "absent": 0,
+      "median_ms": 0.0,
+      "above_200ms": 0,
+      "carried_or_on_time": 6
+     },
+     "earlier": {
+      "slots": 8,
+      "attacks": 26,
+      "marked": 10,
+      "active": 2,
+      "outside": 7,
+      "absent": 0,
+      "median_ms": 13.606,
+      "above_200ms": 0,
+      "carried_or_on_time": 3
+     },
+     "direction": {
+      "more": 0,
+      "less": 2,
+      "equal": 2
+     }
+    },
+    "other": {
+     "base": {
+      "slots": 28,
+      "attacks": 188,
+      "marked": 148,
+      "active": 22,
+      "outside": 51
+     },
+     "earlier": {
+      "slots": 28,
+      "attacks": 178,
+      "marked": 140,
+      "active": 22,
+      "outside": 48
+     },
+     "direction": {
+      "more": 0,
+      "less": 1,
+      "equal": 3
+     }
+    }
+   }
+  },
+  "instrument": {
+   "harpsichord": {
+    "prior": {
+     "base": {
+      "slots": 75,
+      "attacks": 386,
+      "marked": 289,
+      "active": 66,
+      "outside": 110
+     },
+     "earlier": {
+      "slots": 75,
+      "attacks": 405,
+      "marked": 307,
+      "active": 67,
+      "outside": 118
+     },
+     "direction": {
+      "more": 7,
+      "less": 5,
+      "equal": 16
+     }
+    },
+    "approach": {
+     "base": {
+      "slots": 75,
+      "attacks": 376,
+      "marked": 300,
+      "active": 62,
+      "outside": 96
+     },
+     "earlier": {
+      "slots": 75,
+      "attacks": 312,
+      "marked": 221,
+      "active": 50,
+      "outside": 85
+     },
+     "direction": {
+      "more": 3,
+      "less": 18,
+      "equal": 7
+     }
+    },
+    "arrival": {
+     "base": {
+      "slots": 75,
+      "attacks": 339,
+      "marked": 216,
+      "active": 51,
+      "outside": 74,
+      "absent": 0,
+      "median_ms": 0.0,
+      "above_200ms": 10,
+      "carried_or_on_time": 38
+     },
+     "earlier": {
+      "slots": 75,
+      "attacks": 178,
+      "marked": 35,
+      "active": 9,
+      "outside": 14,
+      "absent": 0,
+      "median_ms": 2.776,
+      "above_200ms": 0,
+      "carried_or_on_time": 37
+     },
+     "direction": {
+      "more": 0,
+      "less": 25,
+      "equal": 3
+     }
+    },
+    "other": {
+     "base": {
+      "slots": 207,
+      "attacks": 1079,
+      "marked": 790,
+      "active": 156,
+      "outside": 284
+     },
+     "earlier": {
+      "slots": 207,
+      "attacks": 1099,
+      "marked": 823,
+      "active": 160,
+      "outside": 301
+     },
+     "direction": {
+      "more": 12,
+      "less": 7,
+      "equal": 9
+     }
+    }
+   },
+   "organ": {
+    "prior": {
+     "base": {
+      "slots": 46,
+      "attacks": 230,
+      "marked": 186,
+      "active": 39,
+      "outside": 76
+     },
+     "earlier": {
+      "slots": 46,
+      "attacks": 275,
+      "marked": 226,
+      "active": 41,
+      "outside": 100
+     },
+     "direction": {
+      "more": 9,
+      "less": 1,
+      "equal": 7
+     }
+    },
+    "approach": {
+     "base": {
+      "slots": 46,
+      "attacks": 273,
+      "marked": 225,
+      "active": 41,
+      "outside": 83
+     },
+     "earlier": {
+      "slots": 46,
+      "attacks": 221,
+      "marked": 156,
+      "active": 30,
+      "outside": 58
+     },
+     "direction": {
+      "more": 3,
+      "less": 11,
+      "equal": 3
+     }
+    },
+    "arrival": {
+     "base": {
+      "slots": 46,
+      "attacks": 224,
+      "marked": 157,
+      "active": 34,
+      "outside": 49,
+      "absent": 0,
+      "median_ms": 0.0,
+      "above_200ms": 12,
+      "carried_or_on_time": 24
+     },
+     "earlier": {
+      "slots": 46,
+      "attacks": 110,
+      "marked": 23,
+      "active": 5,
+      "outside": 9,
+      "absent": 0,
+      "median_ms": 5.531000000000001,
+      "above_200ms": 0,
+      "carried_or_on_time": 19
+     },
+     "direction": {
+      "more": 0,
+      "less": 16,
+      "equal": 1
+     }
+    },
+    "other": {
+     "base": {
+      "slots": 96,
+      "attacks": 494,
+      "marked": 346,
+      "active": 68,
+      "outside": 116
+     },
+     "earlier": {
+      "slots": 96,
+      "attacks": 507,
+      "marked": 367,
+      "active": 70,
+      "outside": 131
+     },
+     "direction": {
+      "more": 4,
+      "less": 2,
+      "equal": 11
+     }
+    }
+   }
+  },
+  "degree": {
+   "V": {
+    "prior": {
+     "base": {
+      "slots": 53,
+      "attacks": 258,
+      "marked": 197,
+      "active": 47,
+      "outside": 76
+     },
+     "earlier": {
+      "slots": 53,
+      "attacks": 293,
+      "marked": 226,
+      "active": 48,
+      "outside": 95
+     },
+     "direction": {
+      "more": 8,
+      "less": 3,
+      "equal": 9
+     }
+    },
+    "approach": {
+     "base": {
+      "slots": 53,
+      "attacks": 267,
+      "marked": 211,
+      "active": 44,
+      "outside": 70
+     },
+     "earlier": {
+      "slots": 53,
+      "attacks": 231,
+      "marked": 165,
+      "active": 34,
+      "outside": 62
+     },
+     "direction": {
+      "more": 3,
+      "less": 13,
+      "equal": 4
+     }
+    },
+    "arrival": {
+     "base": {
+      "slots": 53,
+      "attacks": 224,
+      "marked": 134,
+      "active": 36,
+      "outside": 43,
+      "absent": 0,
+      "median_ms": 0.0,
+      "above_200ms": 10,
+      "carried_or_on_time": 36
+     },
+     "earlier": {
+      "slots": 53,
+      "attacks": 120,
+      "marked": 18,
+      "active": 5,
+      "outside": 6,
+      "absent": 0,
+      "median_ms": 0.0,
+      "above_200ms": 0,
+      "carried_or_on_time": 36
+     },
+     "direction": {
+      "more": 0,
+      "less": 18,
+      "equal": 2
+     }
+    },
+    "other": {
+     "base": {
+      "slots": 134,
+      "attacks": 727,
+      "marked": 537,
+      "active": 98,
+      "outside": 191
+     },
+     "earlier": {
+      "slots": 134,
+      "attacks": 737,
+      "marked": 547,
+      "active": 101,
+      "outside": 200
+     },
+     "direction": {
+      "more": 6,
+      "less": 5,
+      "equal": 9
+     }
+    }
+   },
+   "v": {
+    "prior": {
+     "base": {
+      "slots": 68,
+      "attacks": 358,
+      "marked": 278,
+      "active": 58,
+      "outside": 110
+     },
+     "earlier": {
+      "slots": 68,
+      "attacks": 387,
+      "marked": 307,
+      "active": 60,
+      "outside": 123
+     },
+     "direction": {
+      "more": 8,
+      "less": 3,
+      "equal": 14
+     }
+    },
+    "approach": {
+     "base": {
+      "slots": 68,
+      "attacks": 382,
+      "marked": 314,
+      "active": 59,
+      "outside": 109
+     },
+     "earlier": {
+      "slots": 68,
+      "attacks": 302,
+      "marked": 212,
+      "active": 46,
+      "outside": 81
+     },
+     "direction": {
+      "more": 3,
+      "less": 16,
+      "equal": 6
+     }
+    },
+    "arrival": {
+     "base": {
+      "slots": 68,
+      "attacks": 339,
+      "marked": 239,
+      "active": 49,
+      "outside": 80,
+      "absent": 0,
+      "median_ms": 21.499000000000002,
+      "above_200ms": 12,
+      "carried_or_on_time": 26
+     },
+     "earlier": {
+      "slots": 68,
+      "attacks": 168,
+      "marked": 40,
+      "active": 9,
+      "outside": 17,
+      "absent": 0,
+      "median_ms": 11.414000000000001,
+      "above_200ms": 0,
+      "carried_or_on_time": 20
+     },
+     "direction": {
+      "more": 0,
+      "less": 23,
+      "equal": 2
+     }
+    },
+    "other": {
+     "base": {
+      "slots": 169,
+      "attacks": 846,
+      "marked": 599,
+      "active": 126,
+      "outside": 209
+     },
+     "earlier": {
+      "slots": 169,
+      "attacks": 869,
+      "marked": 643,
+      "active": 129,
+      "outside": 232
+     },
+     "direction": {
+      "more": 10,
+      "less": 4,
+      "equal": 11
+     }
+    }
+   }
+  }
+ },
+ "affected": {
+  "prior": {
+   "base": {
+    "slots": 76,
+    "attacks": 408,
+    "marked": 339,
+    "active": 71,
+    "outside": 134
+   },
+   "earlier": {
+    "slots": 76,
+    "attacks": 467,
+    "marked": 391,
+    "active": 72,
+    "outside": 167
+   },
+   "direction": {
+    "more": 13,
+    "less": 1,
+    "equal": 31
+   }
+  },
+  "approach": {
+   "base": {
+    "slots": 76,
+    "attacks": 423,
+    "marked": 351,
+    "active": 68,
+    "outside": 119
+   },
+   "earlier": {
+    "slots": 76,
+    "attacks": 341,
+    "marked": 245,
+    "active": 50,
+    "outside": 90
+   },
+   "direction": {
+    "more": 6,
+    "less": 26,
+    "equal": 13
+   }
+  },
+  "arrival": {
+   "base": {
+    "slots": 76,
+    "attacks": 394,
+    "marked": 273,
+    "active": 62,
+    "outside": 87,
+    "absent": 0,
+    "median_ms": 15.9605,
+    "above_200ms": 22,
+    "carried_or_on_time": 35
+   },
+   "earlier": {
+    "slots": 76,
+    "attacks": 152,
+    "marked": 0,
+    "active": 0,
+    "outside": 0,
+    "absent": 0,
+    "median_ms": 7.920999999999999,
+    "above_200ms": 0,
+    "carried_or_on_time": 33
+   },
+   "direction": {
+    "more": 0,
+    "less": 39,
+    "equal": 6
+   }
+  }
+ },
+ "already": {
+  "prior": {
+   "base": {
+    "slots": 45,
+    "attacks": 208,
+    "marked": 136,
+    "active": 34,
+    "outside": 52
+   },
+   "earlier": {
+    "slots": 45,
+    "attacks": 213,
+    "marked": 142,
+    "active": 36,
+    "outside": 51
+   },
+   "direction": {
+    "more": 5,
+    "less": 5,
+    "equal": 21
+   }
+  },
+  "approach": {
+   "base": {
+    "slots": 45,
+    "attacks": 226,
+    "marked": 174,
+    "active": 35,
+    "outside": 60
+   },
+   "earlier": {
+    "slots": 45,
+    "attacks": 192,
+    "marked": 132,
+    "active": 30,
+    "outside": 53
+   },
+   "direction": {
+    "more": 2,
+    "less": 11,
+    "equal": 18
+   }
+  },
+  "arrival": {
+   "base": {
+    "slots": 45,
+    "attacks": 169,
+    "marked": 100,
+    "active": 23,
+    "outside": 36,
+    "absent": 0,
+    "median_ms": 0.0,
+    "above_200ms": 0,
+    "carried_or_on_time": 27
+   },
+   "earlier": {
+    "slots": 45,
+    "attacks": 136,
+    "marked": 58,
+    "active": 14,
+    "outside": 23,
+    "absent": 0,
+    "median_ms": 0.0,
+    "above_200ms": 0,
+    "carried_or_on_time": 23
+   },
+   "direction": {
+    "more": 0,
+    "less": 9,
+    "equal": 22
+   }
+  }
+ },
+ "cases": 45,
+ "measure": "e573a4315af6c3953344a0655686becfbf4b7ae0f89fa28881ec33992e0bd5d2",
+ "plan": "acdd13c6a22001edc568c78a9fa4a1ebb731bc9c5dd5bd31d1bfb7aa15bbebd8",
+ "records": "dc641f5ceeb8d3e15d0319ae0f99d62de5861766baa64cb7a39f70e477160ddb",
+ "archives": [
+  "4ee217df1fd48d93955a36c4fb3e89c5826b62b9984e1fa3788879ea41cfe259",
+  "1381c4849d4257bfe8f5f8aafb67e65f43bcc8429a8dae0976a691e6e0ebc8c6"
+ ]
+}

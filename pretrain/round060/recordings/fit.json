@@ -1,0 +1,4236 @@
+{
+ "groups": {
+  "train": [
+   "i15_71668",
+   "i15_71639"
+  ],
+  "same": [
+   "w15_a3_11"
+  ],
+  "others": [
+   "w15_a2_01",
+   "w15_a3_05",
+   "w15_a3_15",
+   "w15_a2_16"
+  ],
+  "contrast": [
+   "i15_71697"
+  ],
+  "external": [
+   "i15_375273",
+   "i15_553611",
+   "i15_553612",
+   "i15_68080",
+   "i15_68081",
+   "i15_68082",
+   "i15_68083",
+   "i15_862991",
+   "i15_862992",
+   "i15_862993",
+   "i15_fc01",
+   "i15_fc02",
+   "i15_fc03",
+   "i15_fc04",
+   "i15_fc05",
+   "i15_fc06",
+   "i15_fc07",
+   "i15_fc08",
+   "i15_fc09",
+   "i15_fc10",
+   "i15_fc11",
+   "i15_fc12",
+   "i15_fc13",
+   "i15_fc14",
+   "i15_fc15",
+   "i15_fc16",
+   "i15_fc17",
+   "i15_fc18",
+   "i15_fc19",
+   "i15_fc20",
+   "i15_fc21",
+   "i15_fc22",
+   "i15_fc23",
+   "i15_fc24",
+   "i15_fc25",
+   "i15_fr01",
+   "i15_fr02",
+   "i15_fr03",
+   "i15_fr04",
+   "i15_fr05",
+   "i15_fr06",
+   "i15_fr07",
+   "i15_fr08",
+   "i15_fr09",
+   "i15_fr10",
+   "i15_fr11",
+   "i15_fr12",
+   "i15_fr13",
+   "i15_fr14",
+   "i15_fr15",
+   "i15_fr16",
+   "i15_fr17",
+   "i15_fr18",
+   "i15_fr19",
+   "i15_fr20",
+   "i15_fr21",
+   "i15_fr22",
+   "i15_fr23",
+   "i15_fr24",
+   "i15_fr25",
+   "w15_a130_01",
+   "w15_a130_02",
+   "w15_a130_03",
+   "w15_a130_04",
+   "w15_a130_05",
+   "w15_a130_06",
+   "w15_a130_07",
+   "w15_a131_01",
+   "w15_a131_02",
+   "w15_a131_03",
+   "w15_a131_04",
+   "w15_a131_05",
+   "w15_a131_06",
+   "w15_a131_07",
+   "w15_a131_08",
+   "w15_a131_09",
+   "w15_a131_10",
+   "w15_a131_11",
+   "w15_a131_12",
+   "w15_a131_13",
+   "w15_a131_14",
+   "w15_a5_01",
+   "w15_a5_02",
+   "w15_a5_03",
+   "w15_a5_04",
+   "w15_a5_05",
+   "w15_a5_06",
+   "w15_a5_07",
+   "w15_a5_08",
+   "w15_a5_09",
+   "w15_a5_10",
+   "w15_a5_11",
+   "w15_a5_12",
+   "w15_a5_13",
+   "w15_a5_14",
+   "w15_a5_15",
+   "w15_a5_16",
+   "w15_a5_17",
+   "w15_a5_18",
+   "w15_a5_19",
+   "w15_a5_20",
+   "w15_a5_21",
+   "w15_a5_22",
+   "w15_a5_23",
+   "w15_a5_24",
+   "w15_a5_25",
+   "w15_a5_26",
+   "w15_a5_27",
+   "w15_a5_28",
+   "w15_a5_29",
+   "w15_a5_30",
+   "w15_a5_31",
+   "w15_a5_32",
+   "w15_a5_33",
+   "w15_a5_34",
+   "w15_a5_35",
+   "w15_a5_36",
+   "w15_a5_37",
+   "w15_a5_38",
+   "w15_a5_39",
+   "w15_a5_40",
+   "w15_a5_41",
+   "w15_a5_42",
+   "w15_a5_43",
+   "w15_a5_44",
+   "w15_a5_45",
+   "w15_a5_46",
+   "w15_m54",
+   "w15_m55",
+   "w15_m56",
+   "w15_m83",
+   "w15_m84",
+   "w15_m94",
+   "w15_m95",
+   "w15_m96",
+   "w15_m97",
+   "w15_m98"
+  ]
+ },
+ "summary": {
+  "train": {
+   "recordings": 2,
+   "represented": 2,
+   "passages": 16,
+   "candidates": 21,
+   "pairedMovements": 5,
+   "clocks": [
+    146,
+    129,
+    103,
+    36,
+    32
+   ],
+   "strikes": 113,
+   "matched": 106,
+   "same": 86,
+   "ambiguous": 28,
+   "extra": 11,
+   "kept": 78,
+   "historyPairs": 55,
+   "turnGaps": 4,
+   "medianMs": [
+    80.0,
+    85.625,
+    158.9062
+   ],
+   "iqrMs": [
+    12.1875,
+    17.1875,
+    51.7969
+   ],
+   "harmonicErrorMs": 8.125
+  },
+  "same": {
+   "recordings": 1,
+   "represented": 0,
+   "passages": 0,
+   "candidates": 2,
+   "pairedMovements": 0,
+   "clocks": [
+    15,
+    12,
+    4,
+    7,
+    7
+   ],
+   "strikes": 0,
+   "matched": 0,
+   "same": 0,
+   "ambiguous": 0,
+   "extra": 0,
+   "kept": 0,
+   "historyPairs": 0,
+   "turnGaps": 0,
+   "medianMs": [],
+   "iqrMs": [],
+   "harmonicErrorMs": null
+  },
+  "others": {
+   "recordings": 4,
+   "represented": 0,
+   "passages": 0,
+   "candidates": 0,
+   "pairedMovements": 0,
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strikes": 0,
+   "matched": 0,
+   "same": 0,
+   "ambiguous": 0,
+   "extra": 0,
+   "kept": 0,
+   "historyPairs": 0,
+   "turnGaps": 0,
+   "medianMs": [],
+   "iqrMs": [],
+   "harmonicErrorMs": null
+  },
+  "contrast": {
+   "recordings": 1,
+   "represented": 1,
+   "passages": 1,
+   "candidates": 1,
+   "pairedMovements": 0,
+   "clocks": [
+    6,
+    5,
+    3,
+    3,
+    4
+   ],
+   "strikes": 6,
+   "matched": 5,
+   "same": 3,
+   "ambiguous": 2,
+   "extra": 1,
+   "kept": 3,
+   "historyPairs": 1,
+   "turnGaps": 0,
+   "medianMs": [
+    167.5,
+    167.5,
+    167.5
+   ],
+   "iqrMs": [
+    40.0,
+    40.0,
+    40.0
+   ],
+   "harmonicErrorMs": 10.0
+  },
+  "external": {
+   "recordings": 137,
+   "represented": 15,
+   "passages": 24,
+   "candidates": 80,
+   "pairedMovements": 5,
+   "clocks": [
+    547,
+    399,
+    218,
+    203,
+    162
+   ],
+   "strikes": 163,
+   "matched": 149,
+   "same": 112,
+   "ambiguous": 55,
+   "extra": 14,
+   "kept": 101,
+   "historyPairs": 65,
+   "turnGaps": 5,
+   "medianMs": [
+    82.3958,
+    108.125,
+    140.4167
+   ],
+   "iqrMs": [
+    8.5938,
+    22.6563,
+    71.25
+   ],
+   "harmonicErrorMs": 5.625
+  }
+ },
+ "strict": {
+  "train": {
+   "recordings": 2,
+   "represented": 2,
+   "passages": 9,
+   "candidates": 21,
+   "pairedMovements": 4,
+   "clocks": [
+    146,
+    129,
+    103,
+    36,
+    32
+   ],
+   "strikes": 65,
+   "matched": 64,
+   "same": 54,
+   "ambiguous": 14,
+   "extra": 7,
+   "kept": 48,
+   "historyPairs": 34,
+   "turnGaps": 3,
+   "medianMs": [
+    91.875,
+    157.9167,
+    183.4722
+   ],
+   "iqrMs": [
+    19.375,
+    41.875,
+    116.875
+   ],
+   "harmonicErrorMs": 5.0
+  },
+  "same": {
+   "recordings": 1,
+   "represented": 0,
+   "passages": 0,
+   "candidates": 2,
+   "pairedMovements": 0,
+   "clocks": [
+    15,
+    12,
+    4,
+    7,
+    7
+   ],
+   "strikes": 0,
+   "matched": 0,
+   "same": 0,
+   "ambiguous": 0,
+   "extra": 0,
+   "kept": 0,
+   "historyPairs": 0,
+   "turnGaps": 0,
+   "medianMs": [],
+   "iqrMs": [],
+   "harmonicErrorMs": null
+  },
+  "others": {
+   "recordings": 4,
+   "represented": 0,
+   "passages": 0,
+   "candidates": 0,
+   "pairedMovements": 0,
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "strikes": 0,
+   "matched": 0,
+   "same": 0,
+   "ambiguous": 0,
+   "extra": 0,
+   "kept": 0,
+   "historyPairs": 0,
+   "turnGaps": 0,
+   "medianMs": [],
+   "iqrMs": [],
+   "harmonicErrorMs": null
+  },
+  "contrast": {
+   "recordings": 1,
+   "represented": 0,
+   "passages": 0,
+   "candidates": 1,
+   "pairedMovements": 0,
+   "clocks": [
+    6,
+    5,
+    3,
+    3,
+    4
+   ],
+   "strikes": 0,
+   "matched": 0,
+   "same": 0,
+   "ambiguous": 0,
+   "extra": 0,
+   "kept": 0,
+   "historyPairs": 0,
+   "turnGaps": 0,
+   "medianMs": [],
+   "iqrMs": [],
+   "harmonicErrorMs": null
+  },
+  "external": {
+   "recordings": 137,
+   "represented": 7,
+   "passages": 8,
+   "candidates": 80,
+   "pairedMovements": 1,
+   "clocks": [
+    547,
+    399,
+    218,
+    203,
+    162
+   ],
+   "strikes": 54,
+   "matched": 54,
+   "same": 40,
+   "ambiguous": 14,
+   "extra": 7,
+   "kept": 39,
+   "historyPairs": 28,
+   "turnGaps": 1,
+   "medianMs": [
+    115.8333,
+    125.0,
+    162.5
+   ],
+   "iqrMs": [
+    16.25,
+    70.2083,
+    105.9375
+   ],
+   "harmonicErrorMs": 5.625
+  }
+ },
+ "models": {
+  "pooled": {
+   "float": [
+    -0.013228140756550197
+   ],
+   "byte": [
+    -127
+   ],
+   "scale": 0.00010415858863425352,
+   "tests": {
+    "full": {
+     "train": 0.21230729,
+     "same": null,
+     "others": null,
+     "contrast": 0.2900722,
+     "external": 0.23439124
+    },
+    "int8": {
+     "train": 0.21230729,
+     "same": null,
+     "others": null,
+     "contrast": 0.2900722,
+     "external": 0.23439124
+    },
+    "strict": {
+     "train": 0.28477531,
+     "same": null,
+     "others": null,
+     "contrast": null,
+     "external": 0.32015134
+    },
+    "otherClock": {
+     "train": 0.2138057,
+     "same": null,
+     "others": null,
+     "contrast": 0.3383948,
+     "external": 0.25640733
+    }
+   },
+   "perTrack": {
+    "i15_71668": 0.16675691,
+    "i15_71639": 0.25785767,
+    "i15_71697": 0.2900722,
+    "i15_68080": 0.36387327,
+    "i15_68081": 0.15391507,
+    "i15_862991": 0.20403,
+    "i15_862993": 0.31375706,
+    "i15_fc03": 0.05967078,
+    "i15_fr07": 0.11138229,
+    "i15_fr08": 0.1774326,
+    "i15_fr13": 0.39258407,
+    "i15_fr14": 0.01770723,
+    "i15_fr16": 0.48934928,
+    "i15_fr17": 0.30171373,
+    "w15_a5_24": 0.23988121,
+    "w15_a5_27": 0.04595169,
+    "w15_m54": 0.33283405,
+    "w15_m84": 0.31178627
+   }
+  },
+  "pace": {
+   "float": [
+    -0.06997756968160601,
+    0.5927592892117476
+   ],
+   "byte": [
+    -15,
+    127
+   ],
+   "scale": 0.004667395978045256,
+   "tests": {
+    "full": {
+     "train": 0.15362141,
+     "same": null,
+     "others": null,
+     "contrast": 0.21798614,
+     "external": 0.19763376
+    },
+    "int8": {
+     "train": 0.15362141,
+     "same": null,
+     "others": null,
+     "contrast": 0.21801625,
+     "external": 0.19763806
+    },
+    "strict": {
+     "train": 0.22642048,
+     "same": null,
+     "others": null,
+     "contrast": null,
+     "external": 0.2715634
+    },
+    "otherClock": {
+     "train": 0.15983986,
+     "same": null,
+     "others": null,
+     "contrast": 0.27301075,
+     "external": 0.22475838
+    }
+   },
+   "perTrack": {
+    "i15_71668": 0.12355344,
+    "i15_71639": 0.18368939,
+    "i15_71697": 0.21798614,
+    "i15_68080": 0.24110848,
+    "i15_68081": 0.15268727,
+    "i15_862991": 0.15168085,
+    "i15_862993": 0.2069087,
+    "i15_fc03": 0.03177099,
+    "i15_fr07": 0.18173205,
+    "i15_fr08": 0.12532084,
+    "i15_fr13": 0.27450382,
+    "i15_fr14": 0.01790887,
+    "i15_fr16": 0.29719802,
+    "i15_fr17": 0.3823926,
+    "w15_a5_24": 0.15010659,
+    "w15_a5_27": 0.05077093,
+    "w15_m54": 0.31696283,
+    "w15_m84": 0.38345361
+   }
+  },
+  "reachTurn": {
+   "float": [
+    -0.05262272241028106,
+    0.7307478912172205,
+    -0.09840616698902267,
+    -0.3830506252862193
+   ],
+   "byte": [
+    -9,
+    127,
+    -17,
+    -67
+   ],
+   "scale": 0.0057539204032852,
+   "tests": {
+    "full": {
+     "train": 0.11619096,
+     "same": null,
+     "others": null,
+     "contrast": 0.19215134,
+     "external": 0.20135633
+    },
+    "int8": {
+     "train": 0.11615628,
+     "same": null,
+     "others": null,
+     "contrast": 0.19134046,
+     "external": 0.20134728
+    },
+    "strict": {
+     "train": 0.14317236,
+     "same": null,
+     "others": null,
+     "contrast": null,
+     "external": 0.26964892
+    },
+    "otherClock": {
+     "train": 0.12613127,
+     "same": null,
+     "others": null,
+     "contrast": 0.25783181,
+     "external": 0.23268272
+    }
+   },
+   "perTrack": {
+    "i15_71668": 0.12008976,
+    "i15_71639": 0.11229216,
+    "i15_71697": 0.19215134,
+    "i15_68080": 0.24406498,
+    "i15_68081": 0.14758985,
+    "i15_862991": 0.18363724,
+    "i15_862993": 0.17404604,
+    "i15_fc03": 0.04511203,
+    "i15_fr07": 0.18948688,
+    "i15_fr08": 0.14170349,
+    "i15_fr13": 0.19439998,
+    "i15_fr14": 0.10937121,
+    "i15_fr16": 0.24822398,
+    "i15_fr17": 0.3316485,
+    "w15_a5_24": 0.19789891,
+    "w15_a5_27": 0.0288039,
+    "w15_m54": 0.34027457,
+    "w15_m84": 0.44408335
+   }
+  },
+  "direction": {
+   "float": [
+    -0.06734237460295216,
+    0.7317755113593554,
+    -0.10308249176332683,
+    -0.3887498255299978,
+    0.053843331997744756
+   ],
+   "byte": [
+    -12,
+    127,
+    -18,
+    -67,
+    9
+   ],
+   "scale": 0.005762011900467365,
+   "tests": {
+    "full": {
+     "train": 0.11538196,
+     "same": null,
+     "others": null,
+     "contrast": 0.16018534,
+     "external": 0.20374017
+    },
+    "int8": {
+     "train": 0.11543137,
+     "same": null,
+     "others": null,
+     "contrast": 0.16328069,
+     "external": 0.20378376
+    },
+    "strict": {
+     "train": 0.14456907,
+     "same": null,
+     "others": null,
+     "contrast": null,
+     "external": 0.26933639
+    },
+    "otherClock": {
+     "train": 0.12680579,
+     "same": null,
+     "others": null,
+     "contrast": 0.22087764,
+     "external": 0.23570438
+    }
+   },
+   "perTrack": {
+    "i15_71668": 0.11755994,
+    "i15_71639": 0.11320397,
+    "i15_71697": 0.16018534,
+    "i15_68080": 0.25385132,
+    "i15_68081": 0.13902134,
+    "i15_862991": 0.1796999,
+    "i15_862993": 0.18555976,
+    "i15_fc03": 0.04375983,
+    "i15_fr07": 0.19184855,
+    "i15_fr08": 0.13973688,
+    "i15_fr13": 0.1804519,
+    "i15_fr14": 0.11657831,
+    "i15_fr16": 0.24944422,
+    "i15_fr17": 0.34585255,
+    "w15_a5_24": 0.22061717,
+    "w15_a5_27": 0.0332077,
+    "w15_m54": 0.33470148,
+    "w15_m84": 0.44177157
+   }
+  }
+ },
+ "selected": "pooled",
+ "brisk": {
+  "centerMs": 80.0,
+  "iqrMs": 17.1875,
+  "pooledByte": [
+   -127
+  ],
+  "pooledScale": 0.00010415858863425352
+ },
+ "sources": {
+  "i15_71668": {
+   "work": "BWV 903, Chromatic Fantasia",
+   "player": "Stefano Ligoratti",
+   "license": "CC BY-NC 3.0",
+   "seconds": 399.751875,
+   "sha256": "e5332e1b62a0456be33db5e7065ec4f2878a5e57999c1f07f78ffc2dc9de76f6",
+   "url": "https://imslp.org/wiki/Chromatic_Fantasia_and_Fugue%2C_BWV_903_%28Bach%2C_Johann_Sebastian%29",
+   "clocks": [
+    129,
+    113,
+    91,
+    32,
+    24
+   ],
+   "candidates": 19,
+   "accepted": [
+    {
+     "seconds": [
+      17.714,
+      18.454
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 8,
+     "same": 7,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 1,
+     "kept": 6,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      85.625,
+      103.75,
+      118.125
+     ],
+     "spans": [
+      23,
+      14
+     ],
+     "harmonicDisagreementMs": 3.75
+    },
+    {
+     "seconds": [
+      30.809,
+      31.174
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      45.0,
+      80.0,
+      87.5
+     ],
+     "spans": [
+      22
+     ],
+     "harmonicDisagreementMs": 5.0
+    },
+    {
+     "seconds": [
+      43.949,
+      44.584
+     ],
+     "sweeps": 1,
+     "strikes": 8,
+     "matched": 7,
+     "same": 6,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      82.5,
+      90.0,
+      97.5
+     ],
+     "spans": [
+      19
+     ],
+     "harmonicDisagreementMs": 10.0
+    },
+    {
+     "seconds": [
+      54.264,
+      54.934
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 7,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 0,
+     "quartilesMs": [
+      100.0,
+      108.75,
+      119.375
+     ],
+     "spans": [
+      18
+     ],
+     "harmonicDisagreementMs": 5.0
+    },
+    {
+     "seconds": [
+      85.984,
+      87.059
+     ],
+     "sweeps": 2,
+     "strikes": 7,
+     "matched": 7,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 2,
+     "kept": 4,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      146.875,
+      150.0,
+      151.875
+     ],
+     "spans": [
+      17,
+      12
+     ],
+     "harmonicDisagreementMs": 3.75
+    },
+    {
+     "seconds": [
+      123.639,
+      124.599
+     ],
+     "sweeps": 2,
+     "strikes": 10,
+     "matched": 8,
+     "same": 7,
+     "strict": false,
+     "ambiguous": 0,
+     "extra": 1,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 1,
+     "quartilesMs": [
+      96.25,
+      103.75,
+      115.0
+     ],
+     "spans": [
+      22,
+      12
+     ],
+     "harmonicDisagreementMs": 8.75
+    },
+    {
+     "seconds": [
+      128.744,
+      129.174
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      71.875,
+      81.25,
+      86.25
+     ],
+     "spans": [
+      23
+     ],
+     "harmonicDisagreementMs": 10.0
+    },
+    {
+     "seconds": [
+      129.499,
+      129.919
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 4,
+     "strict": true,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      77.5,
+      80.0,
+      87.5
+     ],
+     "spans": [
+      16
+     ],
+     "harmonicDisagreementMs": 7.5
+    },
+    {
+     "seconds": [
+      157.209,
+      157.644
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 0,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      72.5,
+      80.0,
+      97.5
+     ],
+     "spans": [
+      15
+     ],
+     "harmonicDisagreementMs": 5.0
+    },
+    {
+     "seconds": [
+      167.009,
+      167.759
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 5,
+     "strict": false,
+     "ambiguous": 1,
+     "extra": 1,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      125.0,
+      130.0,
+      132.5
+     ],
+     "spans": [
+      22
+     ],
+     "harmonicDisagreementMs": 5.0
+    },
+    {
+     "seconds": [
+      310.579,
+      311.219
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 8,
+     "same": 7,
+     "strict": true,
+     "ambiguous": 3,
+     "extra": 1,
+     "kept": 6,
+     "historyPairs": 4,
+     "turnGaps": 1,
+     "quartilesMs": [
+      61.875,
+      76.25,
+      81.25
+     ],
+     "spans": [
+      10,
+      12
+     ],
+     "harmonicDisagreementMs": 11.25
+    },
+    {
+     "seconds": [
+      315.154,
+      316.279
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 0,
+     "extra": 1,
+     "kept": 4,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      215.625,
+      217.5,
+      218.75
+     ],
+     "spans": [
+      15
+     ],
+     "harmonicDisagreementMs": 2.5
+    },
+    {
+     "seconds": [
+      333.609,
+      334.164
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 4,
+     "strict": true,
+     "ambiguous": 2,
+     "extra": 1,
+     "kept": 4,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      65.625,
+      77.5,
+      87.5
+     ],
+     "spans": [
+      16
+     ],
+     "harmonicDisagreementMs": 12.5
+    },
+    {
+     "seconds": [
+      340.599,
+      340.909
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 1,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      49.375,
+      56.25,
+      65.0
+     ],
+     "spans": [
+      24
+     ],
+     "harmonicDisagreementMs": 20.0
+    }
+   ]
+  },
+  "i15_71639": {
+   "work": "HWV 430, Suite V, Prélude",
+   "player": "Stefano Ligoratti",
+   "license": "CC BY-NC 3.0",
+   "seconds": 126.4588125,
+   "sha256": "1102d5e1807c815c84f9b301ff68d9f58e9636cd40dd70dda04b10ffb6ae6076",
+   "url": "https://imslp.org/wiki/Suite_in_E_major%2C_HWV_430_%28Handel%2C_George_Frideric%29",
+   "clocks": [
+    17,
+    16,
+    12,
+    4,
+    8
+   ],
+   "candidates": 2,
+   "accepted": [
+    {
+     "seconds": [
+      19.069,
+      20.564
+     ],
+     "sweeps": 2,
+     "strikes": 11,
+     "matched": 10,
+     "same": 9,
+     "strict": true,
+     "ambiguous": 3,
+     "extra": 1,
+     "kept": 8,
+     "historyPairs": 7,
+     "turnGaps": 2,
+     "quartilesMs": [
+      101.875,
+      173.75,
+      218.75
+     ],
+     "spans": [
+      17,
+      18
+     ],
+     "harmonicDisagreementMs": 11.25
+    },
+    {
+     "seconds": [
+      103.939,
+      104.379
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 2,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      68.75,
+      80.0,
+      81.25
+     ],
+     "spans": [
+      16
+     ],
+     "harmonicDisagreementMs": 12.5
+    }
+   ]
+  },
+  "w15_a3_11": {
+   "work": "Suite in E major - 1. Prelude, HWV 430",
+   "player": "Simone Stella",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 125.1799,
+   "sha256": "20412fbfbe5a259bc456ede821d9dfdc7b78dfa4b6c1cd8055ff7c9a54f7c8ae",
+   "url": "https://archive.org/details/AOC34B",
+   "clocks": [
+    15,
+    12,
+    4,
+    7,
+    7
+   ],
+   "candidates": 2,
+   "accepted": []
+  },
+  "w15_a2_01": {
+   "work": "Suite in A major - 1. Prelude, HWV 426",
+   "player": "Simone Stella",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 149.5031,
+   "sha256": "1768caa5dd0e6fe07f8f09070b9129333780f41b2c8533b725d48863cf2b8942",
+   "url": "https://archive.org/details/AOC33B",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a3_05": {
+   "work": "Suite in d minor - 1. Prelude, HWV 428",
+   "player": "Simone Stella",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 82.3129,
+   "sha256": "c2a8e7d4ff2b60aa067db598169973ec6bf70d282367713d9c1f82fae1c29337",
+   "url": "https://archive.org/details/AOC34B",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a3_15": {
+   "work": "Suite in f sharp minor - 1. Prelude, HWV 431",
+   "player": "Simone Stella",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 131.4754,
+   "sha256": "defeef6ec5eb8441f94e03d77623299ac7b19afb5159a0146366286b1be1931b",
+   "url": "https://archive.org/details/AOC34B",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a2_16": {
+   "work": "Suite in f minor - 1. Prelude, HWV 433",
+   "player": "Simone Stella",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 120.3733,
+   "sha256": "466f97f0f8a1cb83e8939bc86dc84a60c256becfee3e72fe4075e8b3e47d68fe",
+   "url": "https://archive.org/details/AOC33B",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_71697": {
+   "work": "BWV 903, Fugue",
+   "player": "Stefano Ligoratti",
+   "license": "CC BY-NC 3.0",
+   "seconds": 361.9788125,
+   "sha256": "17d3fa08473f63397406ed4ed6a48b0c498f8067d6f96c3f9142180f144e4c54",
+   "url": "https://imslp.org/wiki/Chromatic_Fantasia_and_Fugue%2C_BWV_903_%28Bach%2C_Johann_Sebastian%29",
+   "clocks": [
+    6,
+    5,
+    3,
+    3,
+    4
+   ],
+   "candidates": 1,
+   "accepted": [
+    {
+     "seconds": [
+      221.934,
+      222.584
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 1,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      146.25,
+      167.5,
+      186.25
+     ],
+     "spans": [
+      26
+     ],
+     "harmonicDisagreementMs": 10.0
+    }
+   ]
+  },
+  "i15_375273": {
+   "work": "BWV 885, Prelude and Fugue in G minor",
+   "player": "Shuwen Zhang",
+   "license": "CC BY-NC 4.0",
+   "seconds": 348.21225,
+   "sha256": "146b0940fe568763a153b42433d94cbec3d134488f608af324ce8610ae88590e",
+   "url": "https://imslp.org/wiki/Prelude_and_Fugue_in_G_minor%2C_BWV_885_%28Bach%2C_Johann_Sebastian%29",
+   "clocks": [
+    9,
+    5,
+    3,
+    3,
+    4
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "i15_553611": {
+   "work": "RCT 2, Musette",
+   "player": "Richard Siegel",
+   "license": "CC BY-SA 4.0",
+   "seconds": 152.6944375,
+   "sha256": "666d401c08e4291e01e04e7c4ce44af92a35f2cee9f281687aaec88a752212d2",
+   "url": "https://imslp.org/wiki/Suite_in_E_minor_%28Rameau%2C_Jean-Philippe%29",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_553612": {
+   "work": "RCT 2, Tambourin",
+   "player": "Richard Siegel",
+   "license": "CC BY-SA 4.0",
+   "seconds": 64.6526875,
+   "sha256": "69af40b6771c03725a169e36c02010759c831a4140592f11d1fe6ef322a10be6",
+   "url": "https://imslp.org/wiki/Suite_in_E_minor_%28Rameau%2C_Jean-Philippe%29",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_68080": {
+   "work": "Pièces de clavecin, Prélude",
+   "player": "Steve Wiberg",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 155.298,
+   "sha256": "182cf95bf35dc5c75775262d97cac4dc6abb44dc6a78836378b22410126d709f",
+   "url": "https://imslp.org/wiki/Pieces_de_Clavessin_%28Anglebert%2C_Jean-Henri_d%27%29",
+   "clocks": [
+    20,
+    19,
+    14,
+    6,
+    6
+   ],
+   "candidates": 3,
+   "accepted": [
+    {
+     "seconds": [
+      22.339,
+      23.109
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 6,
+     "same": 5,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 1,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      131.25,
+      142.5,
+      143.75
+     ],
+     "spans": [
+      24
+     ],
+     "harmonicDisagreementMs": 17.5
+    },
+    {
+     "seconds": [
+      32.354,
+      33.159
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 7,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 0,
+     "quartilesMs": [
+      91.25,
+      110.0,
+      164.375
+     ],
+     "spans": [
+      16
+     ],
+     "harmonicDisagreementMs": 13.75
+    },
+    {
+     "seconds": [
+      144.804,
+      145.869
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 4,
+     "strict": true,
+     "ambiguous": 2,
+     "extra": 1,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      231.25,
+      241.25,
+      247.5
+     ],
+     "spans": [
+      26
+     ],
+     "harmonicDisagreementMs": 6.25
+    }
+   ]
+  },
+  "i15_68081": {
+   "work": "Pièces de clavecin, Chaconne en rondeau",
+   "player": "Steve Wiberg",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 228.4146875,
+   "sha256": "dac52a8815388757101e012c0795569a463c822bd56ee5769d8541323d13ee13",
+   "url": "https://imslp.org/wiki/Pieces_de_Clavessin_%28Anglebert%2C_Jean-Henri_d%27%29",
+   "clocks": [
+    33,
+    26,
+    18,
+    13,
+    11
+   ],
+   "candidates": 5,
+   "accepted": [
+    {
+     "seconds": [
+      17.269,
+      17.624
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      76.25,
+      82.5,
+      85.0
+     ],
+     "spans": [
+      20
+     ],
+     "harmonicDisagreementMs": 5.0
+    },
+    {
+     "seconds": [
+      154.234,
+      155.079
+     ],
+     "sweeps": 2,
+     "strikes": 7,
+     "matched": 7,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 1,
+     "quartilesMs": [
+      77.5,
+      130.0,
+      190.0
+     ],
+     "spans": [
+      20,
+      8
+     ],
+     "harmonicDisagreementMs": 3.75
+    },
+    {
+     "seconds": [
+      158.944,
+      159.424
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 5,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 1,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      66.25,
+      72.5,
+      91.25
+     ],
+     "spans": [
+      20
+     ],
+     "harmonicDisagreementMs": 5.0
+    }
+   ]
+  },
+  "i15_68082": {
+   "work": "Pièces de clavecin, Gigue",
+   "player": "Steve Wiberg",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 88.0588125,
+   "sha256": "0c8f4ebfd649ff00311c26ea9eebfa49f181102ac9da1f9c87074f56a7eb1690",
+   "url": "https://imslp.org/wiki/Pieces_de_Clavessin_%28Anglebert%2C_Jean-Henri_d%27%29",
+   "clocks": [
+    7,
+    6,
+    2,
+    4,
+    1
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "i15_68083": {
+   "work": "La d’Héricourt",
+   "player": "Steve Wiberg",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 175.41225,
+   "sha256": "3a73bda0604da2baa1110d4b9d16b6b0e3fc5de46e391c4f633fea9d4a30cc68",
+   "url": "https://imslp.org/wiki/Pi%C3%A8ces_de_clavecin_%28Balbastre%2C_Claude-B%C3%A9nigne%29",
+   "clocks": [
+    15,
+    12,
+    1,
+    7,
+    5
+   ],
+   "candidates": 2,
+   "accepted": []
+  },
+  "i15_862991": {
+   "work": "BWV 971, Italian Concerto I",
+   "player": "Robert Hill",
+   "license": "CC BY-SA 4.0",
+   "seconds": 246.555625,
+   "sha256": "244ab0e7b8d92a0f56f8052753453493793a1a6f66904ac7abffcb3ca2e7e439",
+   "url": "https://imslp.org/wiki/Italian_Concerto%2C_BWV_971_%28Bach%2C_Johann_Sebastian%29",
+   "clocks": [
+    37,
+    32,
+    28,
+    10,
+    5
+   ],
+   "candidates": 5,
+   "accepted": [
+    {
+     "seconds": [
+      18.624,
+      19.614
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 7,
+     "same": 7,
+     "strict": false,
+     "ambiguous": 1,
+     "extra": 1,
+     "kept": 4,
+     "historyPairs": 1,
+     "turnGaps": 1,
+     "quartilesMs": [
+      136.25,
+      142.5,
+      155.0
+     ],
+     "spans": [
+      9,
+      9
+     ],
+     "harmonicDisagreementMs": 2.5
+    },
+    {
+     "seconds": [
+      20.919,
+      21.839
+     ],
+     "sweeps": 2,
+     "strikes": 9,
+     "matched": 8,
+     "same": 7,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 6,
+     "historyPairs": 4,
+     "turnGaps": 1,
+     "quartilesMs": [
+      115.0,
+      122.5,
+      131.875
+     ],
+     "spans": [
+      19,
+      9
+     ],
+     "harmonicDisagreementMs": 7.5
+    },
+    {
+     "seconds": [
+      156.189,
+      157.319
+     ],
+     "sweeps": 1,
+     "strikes": 8,
+     "matched": 8,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 1,
+     "kept": 6,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      134.375,
+      160.0,
+      198.75
+     ],
+     "spans": [
+      21
+     ],
+     "harmonicDisagreementMs": 2.5
+    },
+    {
+     "seconds": [
+      180.719,
+      181.304
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 0,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      135.0,
+      140.0,
+      142.5
+     ],
+     "spans": [
+      15
+     ],
+     "harmonicDisagreementMs": 15.0
+    }
+   ]
+  },
+  "i15_862992": {
+   "work": "BWV 971, Italian Concerto II",
+   "player": "Robert Hill",
+   "license": "CC BY-SA 4.0",
+   "seconds": 277.754625,
+   "sha256": "e21b7b3c5ffa9cb3ac9279aaa1c1096ac4cb7889f445f0152c2e7d8c4b9903d8",
+   "url": "https://imslp.org/wiki/Italian_Concerto%2C_BWV_971_%28Bach%2C_Johann_Sebastian%29",
+   "clocks": [
+    6,
+    4,
+    4,
+    2,
+    1
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "i15_862993": {
+   "work": "BWV 971, Italian Concerto III",
+   "player": "Robert Hill",
+   "license": "CC BY-SA 4.0",
+   "seconds": 230.029,
+   "sha256": "dedaadfddb38dd302793265e193523fe3325525382b6e52d9385786d304a0fad",
+   "url": "https://imslp.org/wiki/Italian_Concerto%2C_BWV_971_%28Bach%2C_Johann_Sebastian%29",
+   "clocks": [
+    7,
+    7,
+    5,
+    2,
+    2
+   ],
+   "candidates": 1,
+   "accepted": [
+    {
+     "seconds": [
+      132.329,
+      133.289
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 7,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 1,
+     "extra": 1,
+     "kept": 5,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      167.5,
+      170.0,
+      175.0
+     ],
+     "spans": [
+      22
+     ],
+     "harmonicDisagreementMs": 12.5
+    }
+   ]
+  },
+  "i15_fc01": {
+   "work": "Concerts Royaux: Premier Concert: 01 - Prélude",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 134.719125,
+   "sha256": "7fdff41621f534bff5d7345fb830ecabccf2b9f98e9df8350f7e18b3ef681ad4",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc02": {
+   "work": "Concerts Royaux: Premier Concert: 02 - Allemande",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 122.1075625,
+   "sha256": "b290592abb1426e6f205cf22f00c782e1451f917ac7852581edd151467969c9d",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc03": {
+   "work": "Concerts Royaux: Premier Concert: 03 - Sarabande",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 139.532875,
+   "sha256": "1b2604b79e2c11371bc09fa492b4a38d6eda7b5ed1c67d94313b94f869fd5418",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    6,
+    5,
+    5,
+    1,
+    0
+   ],
+   "candidates": 1,
+   "accepted": [
+    {
+     "seconds": [
+      52.674,
+      53.214
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 5,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      78.125,
+      82.5,
+      86.25
+     ],
+     "spans": [
+      19
+     ],
+     "harmonicDisagreementMs": 5.0
+    }
+   ]
+  },
+  "i15_fc04": {
+   "work": "Concerts Royaux: Premier Concert: 04 - Gavotte",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 51.73775,
+   "sha256": "b7fc86a8a30b5a125c325de496f5d22d7468557165036ad7182b5863f3e86cb6",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc05": {
+   "work": "Concerts Royaux: Premier Concert: 05 - Gigue",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 66.7110625,
+   "sha256": "b94bbb5b965d62c49f6ee441075b47e2f0b7153269299b27b74f9ea4b6298223",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc06": {
+   "work": "Concerts Royaux: Premier Concert: 06 - Menuet en Trio",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 147.0578125,
+   "sha256": "e6dc5def4dea2476ee11d35ddda8fa2159506e71fc1a0074ba34286dfe4a451f",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    6,
+    3,
+    3,
+    3,
+    1
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "i15_fc07": {
+   "work": "Concerts Royaux: Second Concert: 01 - Prélude",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 76.9806875,
+   "sha256": "e430921a4d8601e0da1b3433b1932239808fb1c85ac030b659ed3f3c5cffb1ed",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc08": {
+   "work": "Concerts Royaux: Second Concert: 02 - Allemande Fuguée",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 127.514375,
+   "sha256": "d769994b539fa6bfb32a1db105e7b4710593a2f64d4e9f076280fb273a300622",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc09": {
+   "work": "Concerts Royaux: Second Concert: 03 - Air Tendre",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 166.2705625,
+   "sha256": "e5dcc410f7c9255a139d68ecf0dbf077d8f5d9488467126324d29491ada6c755",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc10": {
+   "work": "Concerts Royaux: Second Concert: 04 - Air Contrefugué",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 157.779875,
+   "sha256": "9da7d18962ce0fe6cdfb23d0beeb97dfd452a7732bc0de28662516f953f35c28",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    12,
+    8,
+    4,
+    6,
+    2
+   ],
+   "candidates": 2,
+   "accepted": []
+  },
+  "i15_fc11": {
+   "work": "Concerts Royaux: Second Concert: 05 - Échos",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 212.4579375,
+   "sha256": "0588fa0381ee356bacc15846e718f56d3070e993983eda6e1cedba2689fcb82b",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc12": {
+   "work": "Concerts Royaux: Troisième Concert: 01 - Prélude",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 92.24175,
+   "sha256": "97ab19c688faa67f5521b235601d0c102ed4de068fb7520fcc432233b88edded",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc13": {
+   "work": "Concerts Royaux: Troisième Concert: 02 - Allemande",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 126.4161875,
+   "sha256": "b81ee92461639db93067dd65d11a44bf0d8de8866e22d5c838cf52a643c1fbb5",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc14": {
+   "work": "Concerts Royaux: Troisième Concert: 03 - Courante",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 142.9085,
+   "sha256": "6bcb723a4c2635b8aca56416ba26149ddcd490364ce864e655c14ec52fdb9ea7",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc15": {
+   "work": "Concerts Royaux: Troisième Concert: 04 - Sarabande grave",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 152.16375,
+   "sha256": "70d3e367d795a86e22e03c07ed1cbe38196fb64b9b74b262d336fbfe4f5dbe33",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc16": {
+   "work": "Concerts Royaux: Troisième Concert: 05 - Gavotte",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 100.1905,
+   "sha256": "162fa6fd622d782ccbd6816485375583354471f48c3e2c4aca84b496eabfcc3d",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc17": {
+   "work": "Concerts Royaux: Troisième Concert: 06 - Muzette",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 199.4285625,
+   "sha256": "06e578f8deb3ee917886384a3aa671ba1fa7c90d057b1a968de17c3cbc57b8c1",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc18": {
+   "work": "Concerts Royaux: Troisième Concert: 07 - Chaconne Légère",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 195.924125,
+   "sha256": "7889b4b3363bf99e8ca4eb7cce363b18c0725eec67d458f76a327a48bfd42629",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc19": {
+   "work": "Concerts Royaux: Quatrième Concert: 01 - Prélude",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 86.7735625,
+   "sha256": "b4fdea5b4007f074f431c0adbab53fd92254c4ddcc75ae4d94f464c4da464436",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc20": {
+   "work": "Concerts Royaux: Quatrième Concert: 02 - Allemande",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 94.33525,
+   "sha256": "8264e4da98913a5cf515e85d13d14736d8aeb9912fd101208433270d819db018",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc21": {
+   "work": "Concerts Royaux: Quatrième Concert: 03 - Courante Françoise",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 112.316,
+   "sha256": "1181845ac6dba9fd3ace448548e6d7deda1dd0d46f107cb64720bb27035c9ed3",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc22": {
+   "work": "Concerts Royaux: Quatrième Concert: 04 - Courante à L'italiéne",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 173.3355,
+   "sha256": "1fd344e25052d34d1b3cb07f15f76fab388820f477ebbedf0befdc3b8cb3fa38",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    8,
+    7,
+    3,
+    2,
+    2
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "i15_fc23": {
+   "work": "Concerts Royaux: Quatrième Concert: 05 - Sarabande",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 139.65525,
+   "sha256": "e4b8e93896279c60656bb41b2a3546e942e8267ffe4349c56b370bf3e79545d1",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc24": {
+   "work": "Concerts Royaux: Quatrième Concert: 06 - Rigaudon",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 109.7034375,
+   "sha256": "bf75bf8b8b02b9e76111e867fa780dce3acd8e947172012626c65a4d6c95cdcc",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fc25": {
+   "work": "Concerts Royaux: Quatrième Concert: 07 - Forlane",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 244.39025,
+   "sha256": "f7f7cba0d5e17a2bdca9891d3eba25a0901cc2b9468a65b9374fdfe33101d896",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2020_04",
+   "clocks": [
+    19,
+    11,
+    1,
+    9,
+    8
+   ],
+   "candidates": 3,
+   "accepted": []
+  },
+  "i15_fr01": {
+   "work": "Toccate e Partite, 1637: 01 - F 2.01 Toccata prima",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 309.2154375,
+   "sha256": "224991b5e62444df7e750f1d5e61f22f28e8fa3e3e9a8ba6fc61d73c97a39d17",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fr02": {
+   "work": "Toccate e Partite, 1637: 02 - F 2.02 Toccata seconda",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 286.8731875,
+   "sha256": "183a0ca16f26142077327f1aa5e1e2ee7ba152d3cb78c2d5e81732b7c26eaea9",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    7,
+    5,
+    3,
+    6,
+    3
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "i15_fr03": {
+   "work": "Toccate e Partite, 1637: 03 - F 2.03 Toccata terza",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 229.8581875,
+   "sha256": "a2d8bf48b91f417bf5fbb2d7d303bd28d60d669f24f639f9df27011cc93a36d5",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    6,
+    3,
+    0,
+    2,
+    2
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "i15_fr04": {
+   "work": "Toccate e Partite, 1637: 04 - F 2.04 Toccata quarta",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 301.2368125,
+   "sha256": "9f82460cc55adb0db2a4d727facc4f46915db747c79fe0a325bf136a02d592cd",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    8,
+    4,
+    4,
+    1,
+    1
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "i15_fr05": {
+   "work": "Toccate e Partite, 1637: 05 - F 2.05 Toccata quinta",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 317.847875,
+   "sha256": "2ef31f74d8170ec57baf21d7d44542e19c8eab50bd6aa3207c5e887f018ad0bd",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    6,
+    4,
+    2,
+    2,
+    1
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "i15_fr06": {
+   "work": "Toccate e Partite, 1637: 06 - F 2.06 Toccata sesta",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 415.59375,
+   "sha256": "82d63babf383048203cb03db47a79cf25fa9c3b0a2936f81956406437cb32ab4",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    6,
+    3,
+    1,
+    4,
+    4
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "i15_fr07": {
+   "work": "Toccate e Partite, 1637: 07 - F 2.07 Toccata settima",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 356.4946875,
+   "sha256": "57f714548088bec2b78faae70d63ce61e96790750d693966c8f6206f2f690e80",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    12,
+    10,
+    6,
+    3,
+    5
+   ],
+   "candidates": 2,
+   "accepted": [
+    {
+     "seconds": [
+      162.229,
+      162.759
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 1,
+     "kept": 4,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      78.75,
+      106.25,
+      130.0
+     ],
+     "spans": [
+      17
+     ],
+     "harmonicDisagreementMs": 11.25
+    }
+   ]
+  },
+  "i15_fr08": {
+   "work": "Toccate e Partite, 1637: 08 - F 2.08 Toccata ottava",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 283.083125,
+   "sha256": "e4d3e77586d77e76a70fb5c7ff692784edbf17106489fab02af1b05bbea10475",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    14,
+    12,
+    8,
+    2,
+    4
+   ],
+   "candidates": 2,
+   "accepted": [
+    {
+     "seconds": [
+      175.514,
+      176.359
+     ],
+     "sweeps": 1,
+     "strikes": 8,
+     "matched": 7,
+     "same": 5,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      105.0,
+      112.5,
+      140.0
+     ],
+     "spans": [
+      21
+     ],
+     "harmonicDisagreementMs": 10.0
+    },
+    {
+     "seconds": [
+      254.739,
+      255.019
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 2,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      56.875,
+      58.75,
+      62.5
+     ],
+     "spans": [
+      22
+     ],
+     "harmonicDisagreementMs": 3.75
+    }
+   ]
+  },
+  "i15_fr09": {
+   "work": "Toccate e Partite, 1637: 09 - F 2.09 Toccata nona",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 346.6056875,
+   "sha256": "04de1e4d0a2b11734e1c7b5f6ece804dcb657f5bfd5ddc354fe2ed083f07ffd0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    6,
+    1,
+    1,
+    3,
+    3
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "i15_fr10": {
+   "work": "Toccate e Partite, 1637: 10 - F 2.10 Toccata decima",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 321.3703125,
+   "sha256": "36f71d2a99c6ec40153c8ee89244fce865c73cd0fd84fe8419c57bcb65aac91b",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fr11": {
+   "work": "Toccate e Partite, 1637: 11 - F 2.11 Toccata undecima",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 347.3644375,
+   "sha256": "29e8d31d4994d42d512f12ccbd4300bea758ff7c56b80a33aa47962e92412cde",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    7,
+    5,
+    3,
+    2,
+    3
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "i15_fr12": {
+   "work": "Toccate e Partite, 1637: 12 - F 2.12 Toccata duodecima",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 297.8553125,
+   "sha256": "8763ae37599c322f029962213e77595b74e0a37f90f1131a33e2d2190ccccac6",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    7,
+    6,
+    2,
+    2,
+    1
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "i15_fr13": {
+   "work": "Toccate e Partite, 1637: 13 - F 2.13 Partite sopra l'aria della Romanesca",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 796.0856875,
+   "sha256": "8b694a3bb5c0e80253746fdc97a043c38be2dda2dc7598c1b9e2930e3fc1d82d",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    20,
+    16,
+    10,
+    4,
+    3
+   ],
+   "candidates": 3,
+   "accepted": [
+    {
+     "seconds": [
+      665.454,
+      666.174
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 3,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      120.0,
+      177.5,
+      197.5
+     ],
+     "spans": [
+      17
+     ],
+     "harmonicDisagreementMs": 2.5
+    }
+   ]
+  },
+  "i15_fr14": {
+   "work": "Toccate e Partite, 1637: 14 - F 2.14 Partite sopra la Monica",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 549.1055,
+   "sha256": "a27913b294489c407c017c639d51b1c9187fddb1e2ffb842063abdb3e9711b1c",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    15,
+    12,
+    8,
+    4,
+    3
+   ],
+   "candidates": 2,
+   "accepted": [
+    {
+     "seconds": [
+      490.554,
+      491.479
+     ],
+     "sweeps": 2,
+     "strikes": 8,
+     "matched": 7,
+     "same": 5,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 1,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 1,
+     "quartilesMs": [
+      85.0,
+      86.25,
+      93.125
+     ],
+     "spans": [
+      16,
+      17
+     ],
+     "harmonicDisagreementMs": 5.0
+    }
+   ]
+  },
+  "i15_fr15": {
+   "work": "Toccate e Partite, 1637: 15 - F 2.15 Partite sopra Ruggiero",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 564.3336875,
+   "sha256": "d5b737d29f9fcff88dfc2775d6f98e7c45eab59d5247dfdb26151b374be58a03",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    8,
+    4,
+    3,
+    5,
+    1
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "i15_fr16": {
+   "work": "Toccate e Partite, 1637: 16 - F 2.16 Partite sopra Folia",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 511.586125,
+   "sha256": "1d678a0948433439743134439cc1392a0cdddbe309ca2ce52e6ad33eca9b830f",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    47,
+    32,
+    22,
+    19,
+    15
+   ],
+   "candidates": 7,
+   "accepted": [
+    {
+     "seconds": [
+      69.574,
+      69.914
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 5,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      41.25,
+      45.0,
+      58.75
+     ],
+     "spans": [
+      21
+     ],
+     "harmonicDisagreementMs": 5.0
+    },
+    {
+     "seconds": [
+      164.444,
+      165.409
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 6,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 2,
+     "kept": 3,
+     "historyPairs": 1,
+     "turnGaps": 0,
+     "quartilesMs": [
+      150.0,
+      202.5,
+      220.0
+     ],
+     "spans": [
+      28
+     ],
+     "harmonicDisagreementMs": 12.5
+    }
+   ]
+  },
+  "i15_fr17": {
+   "work": "Toccate e Partite, 1637: 17 - F 2.17 Corrente prima/F 2.18 seconda/F 2.19 terza/F 2.20 quarta",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 204.461375,
+   "sha256": "10799eccc1a389a0b7545ae2e160681be4712628ba02ac04255b26c0a9919c1d",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    7,
+    7,
+    4,
+    1,
+    1
+   ],
+   "candidates": 1,
+   "accepted": [
+    {
+     "seconds": [
+      42.939,
+      43.524
+     ],
+     "sweeps": 2,
+     "strikes": 7,
+     "matched": 7,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 4,
+     "extra": 0,
+     "kept": 6,
+     "historyPairs": 5,
+     "turnGaps": 1,
+     "quartilesMs": [
+      56.875,
+      81.25,
+      111.25
+     ],
+     "spans": [
+      13,
+      11
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "i15_fr18": {
+   "work": "Toccate e Partite, 1637: 18 - F 2.21 Balletto/F 2.22 Corrente del Balletto/F 2.23 Passacagli",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 130.76375,
+   "sha256": "709141047feaa119d064e569fc260388aa934e5e13ac08028ffc9f489d478992",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fr19": {
+   "work": "Toccate e Partite, 1637: 19 - F 2.24 Balletto secondo/F 2.25 Corrente del Balletto",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 104.662125,
+   "sha256": "09ceb94727bad1f239360d4a94ed83742d9d7f1d621f3b3959e798f2157f652a",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fr20": {
+   "work": "Toccate e Partite, 1637: 20 - F 2.26 Balletto/F 2.27 Corrente del Balletto/F 2.28 Passacagli",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 198.7098125,
+   "sha256": "0af8363d5dd96838280bb2bfdaaee83b747fb28e35dffcfe2acaeb25f29994e0",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fr21": {
+   "work": "Toccate e Partite, 1637: 21 - F 2.29 Cento partite sopra passacagli",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 661.9396875,
+   "sha256": "c979614de4739ab8bb08e9d0d2d4ac202379b334e8f290b4f153c9540bc2593b",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    6,
+    3,
+    2,
+    2,
+    0
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "i15_fr22": {
+   "work": "Toccate e Partite, 1637: 22 - F 2.30 Capriccio del Soggetto scritto sopra l'aria di Roggiero",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 238.374875,
+   "sha256": "ccfb1ec5b38bfd6129ba761287254f23eb1c1b6c8d2c998137a53ff4fe204764",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "i15_fr23": {
+   "work": "Toccate e Partite, 1637: 23 - F 2.31 Capriccio sopra la Battaglia",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 274.088375,
+   "sha256": "39aae8e152e2adbdd5084ad547e5f1f527ff0f74a0893d95b596c9d5a166cda2",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    15,
+    5,
+    2,
+    5,
+    3
+   ],
+   "candidates": 2,
+   "accepted": []
+  },
+  "i15_fr24": {
+   "work": "Toccate e Partite, 1637: 24 - F 2.32 Balletto - Ciaccone",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 88.5491875,
+   "sha256": "baba94df34b9857d55d2e12cd159532909f9c9af5d3b5a87ed6de9045d09face",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    9,
+    6,
+    4,
+    4,
+    3
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "i15_fr25": {
+   "work": "Toccate e Partite, 1637: 25 - F 2.33 Corrente - Ciaccone",
+   "player": "Fernando De Luca",
+   "license": "CC BY 3.0",
+   "seconds": 86.4059375,
+   "sha256": "1979b14549415ac0fddbf6caacbf03c24d19d49f2992e5f72c7dd288222aeab5",
+   "url": "https://www.saladelcembalo.org/hpd/a1.php?p=a2024_24",
+   "clocks": [
+    8,
+    5,
+    1,
+    3,
+    2
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "w15_a130_01": {
+   "work": "Suite in A minor · 1 Allemande",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 360.3265,
+   "sha256": "e7e4cf16366f21fdc4944fd6bd52236cb0150cbd8220de3f6fb04404f3010f12",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_",
+   "clocks": [
+    6,
+    5,
+    0,
+    4,
+    1
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "w15_a130_02": {
+   "work": "Suite in A minor · 2 Courante",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 230.4492,
+   "sha256": "564425b8718ba85f7eb1fed41c2c3ec959d4d9a19172575660541b043b202c08",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a130_03": {
+   "work": "Suite in A minor · 3 Sarabande",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 157.9278,
+   "sha256": "c6df2970ec68f6405036e61ee1b01be4362ae718c90e8b45ddb0454fe6fe9c8a",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_",
+   "clocks": [
+    7,
+    6,
+    0,
+    4,
+    4
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "w15_a130_04": {
+   "work": "Suite in A minor · 4 Les trois Mains",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 287.9638,
+   "sha256": "ab30a75706fd96021de9fbe3de31120927f5de71fffb70baebf3ffd629c5be55",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_",
+   "clocks": [
+    13,
+    11,
+    4,
+    7,
+    8
+   ],
+   "candidates": 2,
+   "accepted": []
+  },
+  "w15_a130_05": {
+   "work": "Suite in A minor · 5 Fanfarinette",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 143.9332,
+   "sha256": "6dce39534d2476c818e1df050ba160ce6dca8f0e59f84f9b4f24a35dfc698290",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_",
+   "clocks": [
+    7,
+    5,
+    4,
+    1,
+    2
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "w15_a130_06": {
+   "work": "Suite in A minor · 6 La Triomphante",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 77.9585,
+   "sha256": "f8694e1e37abd688200217ff049f66e4dda84cac911e243b3fa6e672938f5e76",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a130_07": {
+   "work": "Suite in A minor · 7 Gavotte",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 397.9585,
+   "sha256": "f8bc351d0b8199417cae19ed14737acb7fa5eddc738281dbf1414d494a15ce02",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a131_01": {
+   "work": "Well-Tempered Clavier II · 01 Prelude III in C-sharp Major",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 105.4358,
+   "sha256": "bbb2f7d819898b04da088d243c0737fdf0bbecd97ec6d8475602134aeb5ab649",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_WTC_II",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a131_02": {
+   "work": "Well-Tempered Clavier II · 02 Fugue III in C-sharp Major",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 128.3905,
+   "sha256": "9cf4b3c1dbcd0e12ae59201c6aef9394d9ca53b7dc2c54d5cf943092ea182672",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_WTC_II",
+   "clocks": [
+    6,
+    2,
+    0,
+    2,
+    2
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "w15_a131_03": {
+   "work": "Well-Tempered Clavier II · 03 Prelude V in D Major",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 305.8838,
+   "sha256": "ce2801bcd8413187a0eecab58e67487142a377e28f0006b2410b612651a75136",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_WTC_II",
+   "clocks": [
+    16,
+    11,
+    5,
+    7,
+    4
+   ],
+   "candidates": 2,
+   "accepted": []
+  },
+  "w15_a131_04": {
+   "work": "Well-Tempered Clavier II · 04 Fugue V in D Major",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 159.9638,
+   "sha256": "e844673f0f2370fde494afa583fa257a431429931abdaf820fa5cdc0125e332c",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_WTC_II",
+   "clocks": [
+    6,
+    5,
+    0,
+    3,
+    2
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "w15_a131_05": {
+   "work": "Well-Tempered Clavier II · 05 Prelude XIV in F-sharp Minor",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 165.9372,
+   "sha256": "c487f46e7803a0423d178ed45be5272441b6d5271bdb33565ebdc10f7f58da48",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_WTC_II",
+   "clocks": [
+    14,
+    10,
+    1,
+    8,
+    10
+   ],
+   "candidates": 2,
+   "accepted": []
+  },
+  "w15_a131_06": {
+   "work": "Well-Tempered Clavier II · 06 Fugue XIV in F-sharp Minor",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 267.9225,
+   "sha256": "9c5530e838f5044ee093cd8db2756ee4693646940f4272633b06862388833c54",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_WTC_II",
+   "clocks": [
+    7,
+    4,
+    3,
+    3,
+    3
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "w15_a131_07": {
+   "work": "Well-Tempered Clavier II · 07 Prelude XVIII in G-sharp Minor",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 307.9318,
+   "sha256": "f29240e591785bba4271b049e0dcfb61ab59d88ba9849540869ebaabfb262494",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_WTC_II",
+   "clocks": [
+    6,
+    4,
+    0,
+    3,
+    3
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "w15_a131_08": {
+   "work": "Well-Tempered Clavier II · 08 Fugue XVIII in G-sharp Minor",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 245.8945,
+   "sha256": "4f6d7439008a7b4135643a94c97e728e1865f85326a18599a4a7f525a3905299",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_WTC_II",
+   "clocks": [
+    8,
+    7,
+    0,
+    4,
+    5
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "w15_a131_09": {
+   "work": "Well-Tempered Clavier II · 09 Prelude XVII in A-flat Major",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 205.9585,
+   "sha256": "5f8f9d0c6a5887ae743c599eab11144323372988848231e0e36b6a349906d1ba",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_WTC_II",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a131_10": {
+   "work": "Well-Tempered Clavier II · 10 Fugue XVII in A-flat Major",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 169.9478,
+   "sha256": "2876bfd46fa7cba870aec458d337dc9366544ffd27ff94874426fe8a89478982",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_WTC_II",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a131_11": {
+   "work": "Well-Tempered Clavier II · 11 Prelude XXIII in B Major",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 107.9105,
+   "sha256": "d61195603addf58dec6f590c33129fd60323e724a952021880a0e62495e99a84",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_WTC_II",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a131_12": {
+   "work": "Well-Tempered Clavier II · 12 Fugue XXIII in B Major",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 177.8958,
+   "sha256": "562a14e07f2364b7d04c69a58e139789dbf7c9ad7d99451221df4130ad30486b",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_WTC_II",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a131_13": {
+   "work": "Well-Tempered Clavier II · 13 Prelude XXIV in B Minor",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 139.9105,
+   "sha256": "0167afe1c6af904de222041f2e9a19be70b63945a33ff922faefe1870f27f9d6",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_WTC_II",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a131_14": {
+   "work": "Well-Tempered Clavier II · 14 Fugue XXIV in B Minor",
+   "player": "John Gibbons",
+   "license": "CC0 1.0",
+   "seconds": 129.9265,
+   "sha256": "3c67d7a3b803f7d7cc3f370b9801d3bf2a2a46f2c3f042129261a59287f39b26",
+   "url": "https://archive.org/details/J_Gibbons_11_12_2009_WTC_II",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_01": {
+   "work": "Goldberg Variations · 01 aria",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 129.2667,
+   "sha256": "13a44b72bdf2b9a29d0d0dd61e6f75b64e8b252140d7963edf5110c9204b6bc4",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_02": {
+   "work": "Goldberg Variations · 02 variatio 1. a 1 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 62.7334,
+   "sha256": "a323fa66df3c12ff3583ec4945882aea2cbeb94dace09fb3bfa6419868ca46d5",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    6,
+    2,
+    0,
+    1,
+    2
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "w15_a5_03": {
+   "work": "Goldberg Variations · 03 variatio 2. a 1 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 96.2534,
+   "sha256": "53c8be7b5321bbead83a9e7d084822e60d31804bbc96d42bae0f23e3f4477387",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_04": {
+   "work": "Goldberg Variations · 04 variatio 3. canone all&#039;unisono. a 1 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 66.6534,
+   "sha256": "79cc020ff7203b28ddcc3eb4cb7c518f1ef2e098f3e02b566c33d9f693e1bb1b",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_05": {
+   "work": "Goldberg Variations · 05 variatio 4. a 1 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 65.3067,
+   "sha256": "e6630d095563768f01816c2d2a848a601a4b5e721ac2879d44d6292643c60870",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_06": {
+   "work": "Goldberg Variations · 06 variatio 5. a 1 o vero 2 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 58.9067,
+   "sha256": "e03efb3c636a2805fcbafb90b8c139691bc5e38d77e5abae9a5e66d33c666a08",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    7,
+    6,
+    1,
+    2,
+    1
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "w15_a5_07": {
+   "work": "Goldberg Variations · 07 variatio 6. canone alla seconda. a 1 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 79.6534,
+   "sha256": "78bc500ca9fde1cf4fe79a58178fc74645e24c983ee8ca9f3a849a34da943035",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_08": {
+   "work": "Goldberg Variations · 08 variatio 7. a 1 o vero 2 clav. al tempo di giga",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 63.68,
+   "sha256": "f06ffbd873e66dbd381f25312a445d10b097eea823dfbc5cb09b074308f92072",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_09": {
+   "work": "Goldberg Variations · 09 variatio 8. a 2 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 69.6,
+   "sha256": "e07d6017b3195adee53d8cb6c7705108da1962f27a23e927c32c7266bca63aad",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_10": {
+   "work": "Goldberg Variations · 10 variatio 9. canone alla terza. a 1 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 60.6534,
+   "sha256": "1efa61dabdeb2040c93995a663a9fe57437b1a114629d210b83a0f29844bdfa2",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_11": {
+   "work": "Goldberg Variations · 11 variatio 10. fughetta. a 1 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 49.32,
+   "sha256": "e5ad9ee2126cfdc8865359df463243f6778d8b508bf0e937e40cac693c194aa1",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_12": {
+   "work": "Goldberg Variations · 12 variatio 11. a 2 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 69.6134,
+   "sha256": "e6bb8a8b0447dc9c9c4bceedb5707a5f1dbca928454a295faa6222f953238eef",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_13": {
+   "work": "Goldberg Variations · 13 variatio 12. a 1 clav. canone alla quarta in moto contra",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 88.36,
+   "sha256": "42cbd9111806c1f6b0d2b7ab571515e3d57bff5f14c7cf0f8b90b7c5ec441179",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_14": {
+   "work": "Goldberg Variations · 14 variatio 13. a 2 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 164.6534,
+   "sha256": "3a7f816fc1bfae969e5e256290be6285ec4866c6c8f9ca9d64af9e231aff5d90",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_15": {
+   "work": "Goldberg Variations · 15 variatio 14. a 2 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 67.8667,
+   "sha256": "10a7c27fb478d538b308f8b43cbe8769b8888dac917065dbc576eeded3d74107",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_16": {
+   "work": "Goldberg Variations · 16 variatio 15. canone alla quinta. a 1 clav.  andante",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 132.4667,
+   "sha256": "5ce760cb694ca992d2cd7618649a5df2b089047c75ba6035548c179aaeb94f3d",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_17": {
+   "work": "Goldberg Variations · 17 variatio 16. ouverture. a 1 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 186.32,
+   "sha256": "a502444d05acd90a8b6b945fc12fa0f3f3587c111702e04fce22d67cf5cab74e",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    6,
+    3,
+    1,
+    1,
+    2
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "w15_a5_18": {
+   "work": "Goldberg Variations · 18 variatio 17. a 2 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 64.9334,
+   "sha256": "b5c53eafbea33dee06a5d7f060439af807a21cc59608489fb065e198b451cc1a",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_19": {
+   "work": "Goldberg Variations · 19 variatio 18. canone alla sesta. a 1 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 51.1734,
+   "sha256": "90f9a4915a1ddc16ee57d915568e9c846441da89e61db6b897c932bb5033177a",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_20": {
+   "work": "Goldberg Variations · 20 variatio 19. a 1 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 49.3067,
+   "sha256": "f8f2868550ea01dca872ee1df2ad7e15fc2cc802f1d85bb226a7dc809d4fd538",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_21": {
+   "work": "Goldberg Variations · 21 variatio 20. a 2 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 70.5867,
+   "sha256": "2b69c9258d0a43fb3409e7964e44a0aaec2e8a7ee6c061b526ca673ba24a9ad8",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_22": {
+   "work": "Goldberg Variations · 22 variatio 21. canone alla settima",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 80.56,
+   "sha256": "715f62a6a2a702406d5e9d3c9627ccf4bdaa185b7e7b570b97784a243d34cd33",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_23": {
+   "work": "Goldberg Variations · 23 variatio 22. a 1 clav. alla breve",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 49.1467,
+   "sha256": "63ec51b72ecf3672d3b1ee7799698f920c4e29882c57425681703e014bc9605f",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_24": {
+   "work": "Goldberg Variations · 24 variatio 23. a 2 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 70.9867,
+   "sha256": "cdc11618fc95b84254c9e3150cb90c39976617d4d242c036af2a81bfa7b2c402",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    7,
+    6,
+    4,
+    3,
+    0
+   ],
+   "candidates": 1,
+   "accepted": [
+    {
+     "seconds": [
+      21.104,
+      21.569
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 6,
+     "same": 4,
+     "strict": false,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 4,
+     "historyPairs": 3,
+     "turnGaps": 0,
+     "quartilesMs": [
+      59.375,
+      70.0,
+      80.625
+     ],
+     "spans": [
+      20
+     ],
+     "harmonicDisagreementMs": 17.5
+    }
+   ]
+  },
+  "w15_a5_25": {
+   "work": "Goldberg Variations · 25 variatio 24. canone all&#039;ottava. a 1 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 89.7734,
+   "sha256": "37de16e8de3a7ce7ea806d99423bdbcdd6ef87555025dad3c5aadbf454b7def5",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_26": {
+   "work": "Goldberg Variations · 26 variatio 25. a 2 clav. adagio",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 384.8267,
+   "sha256": "f9d42754c053bac149cb154947794cc698afa3015a652708a5e908cf1aac7671",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_27": {
+   "work": "Goldberg Variations · 27 variatio 26. a 2 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 75.0267,
+   "sha256": "4ef2adae61af8f5b9505d0470e0cc60c242b1135dd212b1f76d59751ceb80a84",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    6,
+    6,
+    6,
+    0,
+    1
+   ],
+   "candidates": 1,
+   "accepted": [
+    {
+     "seconds": [
+      53.554,
+      54.144
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 6,
+     "strict": true,
+     "ambiguous": 0,
+     "extra": 2,
+     "kept": 3,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      111.25,
+      120.0,
+      127.5
+     ],
+     "spans": [
+      13
+     ],
+     "harmonicDisagreementMs": 5.0
+    }
+   ]
+  },
+  "w15_a5_28": {
+   "work": "Goldberg Variations · 28 variatio 27. canone alla nona. a 2 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 68.1334,
+   "sha256": "c6c7f024ec4cab48d968e29ed1ea74412fda9a1b7a68c9ac2019d997e46e4049",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_29": {
+   "work": "Goldberg Variations · 29 variatio 28. a 2 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 80.3067,
+   "sha256": "7ac7b5c1807b8f0ffeacafa34be29688caee70d74bd192da11f036b3f73f0dd7",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_30": {
+   "work": "Goldberg Variations · 30 variatio 29. a 1 o vero 2 clav.",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 78.4934,
+   "sha256": "b7c2cf2c32b346acc1478d81a59fc7ae28a11aa7300c39563fa4740d017fa512",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_31": {
+   "work": "Goldberg Variations · 31 variatio 30. a 1 clav. quodlibet",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 69.4267,
+   "sha256": "538b9d64f08492a994237b265fad356e96a0af76fadf4bded8dec6f5715d13ed",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_32": {
+   "work": "Goldberg Variations · 32 aria da capo",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 143.64,
+   "sha256": "44537429b44cf6e1b1ee38997165d5672d90ac37aa860a86fa73bf9ec9b2b81a",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_33": {
+   "work": "Aria variata · 33 aria",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 133.3334,
+   "sha256": "ffc8414a03a5c85005235f742ce634fc439b4d0fa0a64e117cb5cc372e3d7be1",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_34": {
+   "work": "Aria variata · 34 variatio 1",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 91.64,
+   "sha256": "b8b69b1a245a51cdf717e08e946f00b8ca19035b11cd6a521b683a8069ff3d5b",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_35": {
+   "work": "Aria variata · 35 variatio 2",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 84.4134,
+   "sha256": "5aa4584eceb592d38d2b9baeb450b94fb94f1032b7296446a5c39520656a8d19",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_36": {
+   "work": "Aria variata · 36 variatio 3",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 68.1467,
+   "sha256": "095677c72d42f5dcb02aa1aecbc08a0d3ca1ad42c1141650b4b8c95b4c032c04",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_37": {
+   "work": "Aria variata · 37 variatio 4",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 117.7734,
+   "sha256": "e5414a1d3420dd61edbcf3b36f6a045b2a83631ba795e5f78dc1f6959551acfe",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_38": {
+   "work": "Aria variata · 38 variatio 5",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 62.1734,
+   "sha256": "ab80dca54bc1616bbe1c6bed08658222877d3f9dea2ef46a9c20a0780b2c6a80",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_39": {
+   "work": "Aria variata · 39 variatio 6",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 129.28,
+   "sha256": "fad4e8c1b1aec9b20624237599acaf9f6f753a15acb21f15c8f4602fbdafb8d4",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_40": {
+   "work": "Aria variata · 40 variatio 7",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 56.32,
+   "sha256": "7d9cd52db8039b2181b4d080de879beeba26b9087e30ae1bd90b50879459243b",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_41": {
+   "work": "Aria variata · 41 variatio 8",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 63.0934,
+   "sha256": "cc5bfc76f937baa49203762f7adfcfeaf4a91bcb7f2c83a29f9880e8c806e89e",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_42": {
+   "work": "Aria variata · 42 variatio 9",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 70.1867,
+   "sha256": "9c085e4502713dc9072417d8cbe1e6b25b305dbefab906a73581b8e228ebe34a",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_43": {
+   "work": "Aria variata · 43 variatio 10 (aria)",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 148.6134,
+   "sha256": "d0cd108d5988f5cd17611af341dda9a67679a4dd4984a9e20b126093bb398291",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_44": {
+   "work": "Additional track · 44 aria",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 95.4934,
+   "sha256": "ddf2748f8d987837603ad5c10e0298f29b5a942557c36511189d69a6655699f3",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_45": {
+   "work": "Additional track · 45 variatio 1",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 90.5334,
+   "sha256": "6aeb0f4adf17d4ede4796ac579052f20975a43b682b1561fb45aa07a4ad77910",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_a5_46": {
+   "work": "Additional track · 46 variatio 2",
+   "player": "Elisabetta Guglielmin",
+   "license": "CC BY-NC-SA 3.0",
+   "seconds": 107.7002,
+   "sha256": "4df94c7570924b3742137b7d924d91c08834f4db575393533385cc8f5b8cdc2d",
+   "url": "https://archive.org/details/pandacd-9739-classical-music-js-bach-goldberg-variations-aria-variata",
+   "clocks": [
+    7,
+    5,
+    3,
+    2,
+    2
+   ],
+   "candidates": 1,
+   "accepted": []
+  },
+  "w15_m54": {
+   "work": "Allegretto - D minor",
+   "player": "Martha Goldstein",
+   "license": "CC BY-SA 2.0",
+   "seconds": 263.2934,
+   "sha256": "495c8b9375b133757ae3bff39710fc5c987ec9cac000395d9f0828e6145db83b",
+   "url": "https://commons.wikimedia.org/wiki/File:Domenico_Scarlatti_-_Allegretto_-_D_minor.ogg",
+   "clocks": [
+    7,
+    7,
+    5,
+    2,
+    2
+   ],
+   "candidates": 1,
+   "accepted": [
+    {
+     "seconds": [
+      176.059,
+      176.909
+     ],
+     "sweeps": 1,
+     "strikes": 7,
+     "matched": 7,
+     "same": 5,
+     "strict": true,
+     "ambiguous": 2,
+     "extra": 2,
+     "kept": 4,
+     "historyPairs": 2,
+     "turnGaps": 0,
+     "quartilesMs": [
+      71.875,
+      118.75,
+      158.125
+     ],
+     "spans": [
+      17
+     ],
+     "harmonicDisagreementMs": 3.75
+    }
+   ]
+  },
+  "w15_m55": {
+   "work": "Presto - E Major",
+   "player": "Martha Goldstein",
+   "license": "CC BY-SA 2.0",
+   "seconds": 175.8101,
+   "sha256": "908676559c985641aefd78b81fd959f12dbc9b2a48c3631292f9147e72fd6402",
+   "url": "https://commons.wikimedia.org/wiki/File:Domenico_Scarlatti_-_Presto_-_E_Major.ogg",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_m56": {
+   "work": "Largo - b minor",
+   "player": "Martha Goldstein",
+   "license": "CC BY-SA 2.0",
+   "seconds": 241.44,
+   "sha256": "14b7fafd41105ed50aa0fe1eb0feacbb6efb742a81b3702e818e4bb2150b257c",
+   "url": "https://commons.wikimedia.org/wiki/File:Domenico_Zipoli_-_Largo_-_b_minor.ogg",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_m83": {
+   "work": "Allegretto - C Major",
+   "player": "Martha Goldstein",
+   "license": "CC BY-SA 2.0",
+   "seconds": 179.2348,
+   "sha256": "dfa9b0a4a7c6ac4f6de07b5c63a9954224726212ca3c7a93e9917dc072ed6796",
+   "url": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Pescetti_-_Allegretto_-_C_Major.ogg",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_m84": {
+   "work": "Presto - c minor",
+   "player": "Martha Goldstein",
+   "license": "CC BY-SA 2.0",
+   "seconds": 145.3918,
+   "sha256": "662bd193814a7f81ede914cbb55d60eaa730059388e0a2f738b0f265bcca4245",
+   "url": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Pescetti_-_Presto_-_c_minor.ogg",
+   "clocks": [
+    6,
+    6,
+    4,
+    4,
+    2
+   ],
+   "candidates": 1,
+   "accepted": [
+    {
+     "seconds": [
+      38.624,
+      39.149
+     ],
+     "sweeps": 1,
+     "strikes": 6,
+     "matched": 6,
+     "same": 4,
+     "strict": true,
+     "ambiguous": 3,
+     "extra": 0,
+     "kept": 5,
+     "historyPairs": 4,
+     "turnGaps": 0,
+     "quartilesMs": [
+      52.5,
+      95.0,
+      167.5
+     ],
+     "spans": [
+      26
+     ],
+     "harmonicDisagreementMs": 7.5
+    }
+   ]
+  },
+  "w15_m94": {
+   "work": "Gavotte and Variations (1)",
+   "player": "Martha Goldstein",
+   "license": "CC BY-SA 2.0",
+   "seconds": 106.9511,
+   "sha256": "0629a5a727253a9f62b83aeb606bd6b29db71092f63701e4f81cce9d2908a875",
+   "url": "https://commons.wikimedia.org/wiki/File:Jean-Philippe_Rameau_-_Gavotte_and_Variations_%281%29.ogg",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_m95": {
+   "work": "Gavotte and Variations (2)",
+   "player": "Martha Goldstein",
+   "license": "CC BY-SA 2.0",
+   "seconds": 102.2607,
+   "sha256": "97787ceb7a0c3369f73b0e9935fc66a1768ece2fdd2129cc546606d541bc5b87",
+   "url": "https://commons.wikimedia.org/wiki/File:Jean-Philippe_Rameau_-_Gavotte_and_Variations_%282%29.ogg",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_m96": {
+   "work": "Gavotte and Variations (3)",
+   "player": "Martha Goldstein",
+   "license": "CC BY-SA 2.0",
+   "seconds": 105.7089,
+   "sha256": "543e45e915ebf40ffd3fa9e752f1d2a3f3059bdc4112d7973cb51698c6a7e1d3",
+   "url": "https://commons.wikimedia.org/wiki/File:Jean-Philippe_Rameau_-_Gavotte_and_Variations_%283%29.ogg",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_m97": {
+   "work": "Gavotte and Variations (4)",
+   "player": "Martha Goldstein",
+   "license": "CC BY-SA 2.0",
+   "seconds": 59.3734,
+   "sha256": "eb4dfd7ab34e6ca05f27bafb854a9b13fda4358f3628ca70124633c5a123fb5e",
+   "url": "https://commons.wikimedia.org/wiki/File:Jean-Philippe_Rameau_-_Gavotte_and_Variations_%284%29.ogg",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  },
+  "w15_m98": {
+   "work": "Gavotte and Variations (5)",
+   "player": "Martha Goldstein",
+   "license": "CC BY-SA 2.0",
+   "seconds": 55.1823,
+   "sha256": "38de7d71f063c529d7cefa51b62b02678990202f1d82fc01f07a8f9199d8b34f",
+   "url": "https://commons.wikimedia.org/wiki/File:Jean-Philippe_Rameau_-_Gavotte_and_Variations_%285%29.ogg",
+   "clocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": 0,
+   "accepted": []
+  }
+ }
+}

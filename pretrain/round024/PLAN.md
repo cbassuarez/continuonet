@@ -1,0 +1,21 @@
+# A hand, a remembered sound, and the next arrival
+
+I want one account of the score and the physical performance, usable for learning without seeing the future. On the A-flat descent, who prepares G and who keeps it down, which finger releases C, and where does F take the ornament? If the bass returns much later, do the hands remember anything beyond the last few chords? Remove just one earlier observation with everything else fixed and show the consequence in the notes.
+
+## Roles and contracts
+
+Work on the sealed R023 archive `50e43788b5e3`, ZIP SHA-256 `716a9f3652bb97977a10d01b4540038c418a8b127e1dbacf40d9d0ac4cb247ac`. The [voicing study](voices/PLAN.md) attributes roles and possible identities to actual keys. The [physical study](physical/PLAN.md) evaluates finger occupancy, change and remaining clearance. The [recall study](recall/PLAN.md) changes only an admissible non-obligatory lift and compares the same decision with an older observation hidden. Integration owns the performance record, portable archive and cross-checks.
+
+* Reconstruct contacts from MIDI and reconcile times, pitch, hand, fingers, key resets, track and substitution. Separate observable contacts from estimates and ambiguous roles. The final witness may depend on the future. Keep it out of causal inputs.
+* Make one table for score slots, another for bass events including meter, primary tonus, local destinations and repeat or marked clause boundaries, and one for physical contacts. The terminal still belongs to the home key. A separate finish or structural boundary need not be a cadence. Do not infer a clause solely from a semitone.
+* Provide a strict prefix view for training. Only earlier attacks and releases up to the current time count. Current contact duration, future tempo and repairs, retrospective roles and rejected gestures cannot leak into it. Provide explicit nulls for missing evidence. Verify the same view with all future notes removed, all sounding endings extended and all later clocks changed. Test 1, 2, 4, 8 and 16 bass events of history, plus recurrence at the prior statement. Keep repeated events separate from independent sources.
+* Verify both C-minor arrivals at 71102, R022 register alternatives, two meters with the same bar length, split resolution, a repeat with a finish, the preserved 3.12, an awkward left-hand leap and a long ground. Keep advertised controls, fresh holdouts, edited requests, no-op and rejected seeds separate. Reject altered performances and event labels. Direct, repeated and archived builds and the unchanged bridge must agree outside an intentional intervention.
+* Preserve the ordinary player at every instrument, practice and amount. No effect on default music from a diagnostic. Measure package overhead. A portable candidate needs reproducible verification and unchanged reference notes. No publication, separate UI model or vote.
+
+## Fixed fingers after the first hand panel
+
+Twenty-seven of 49 apparent changes on the physical panel revised an earlier finger. The first packaged trial also found that the C major seed 3 breath cut a held E5. Preserve both failures. At an explicit join, retain each previously assigned finger and any actual substitution. Search only future right-hand assignments under the original flight, crossover and hand constraints. Verify the complete reconstructed witness against the original verifier. Never change MIDI, tempo, a prior contact, the left hand or a protected obligation to rescue a move. Perform this search only if past fingers were the sole obstacle. Test the six physically eligible offers from the original panel as engineering controls. Keep every failure.
+
+## Audible memory
+
+Replay natural 8 and 16 attack interventions under the ordinary verified model, with the same draw and no extra attempt. Check all prefix attacks, releases and fingers including transfers, earlier clock, written obligations, destination and left hand. Save original MIDI plus the site's portable 5 ms take format for a permanent audition using existing playback. Check the format rounding separately. The 8 and 16 comparisons are diagnostics selected for a changed decision, with no inference about preference or frequency.

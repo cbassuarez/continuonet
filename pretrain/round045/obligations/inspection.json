@@ -1,0 +1,623 @@
+{
+ "seal": "c54b40fc27ad6211be11c3c23b002db4ff2e3cf69b1465fb53830df6bd52f3ec",
+ "script": "2e5257ba203ab3a799cdd1d62021a5402e220e41f721311f238d6b31fea81274",
+ "cases": [
+  {
+   "index": 10,
+   "source": {
+    "midi": "188d41cc16c5d9f7060455e3edf9c996780848a079221982543ecf7a236e7a2a",
+    "hands": "9c85a5f1bbec2474ea98a04b1a10480226cb22ae59088e00e4c4564ce5f24cbc",
+    "bass": "e10dddb1ac0f310f2f7e7fc656c9adb032ebebc0f5c916cb8bd65cf1422aa31a",
+    "clock": "85af620cafaddca5cba835d437ad4bbacffc2df1d07e6d511624e8d90aa026a0",
+    "count": 136,
+    "marks": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74,
+      11520
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      0,
+      61,
+      62,
+      23040
+     ]
+    ],
+    "omit": []
+   },
+   "events": {
+    "judge Incomplete retained seventh": 1,
+    "6 arrival third,held seventh,third line,sixth line": 1,
+    "14 held seventh": 1,
+    "reserve 6 counterpoint": 2
+   },
+   "contexts": {
+    "6": {
+     "reason": "counterpoint",
+     "focus": [
+      [
+       67,
+       69,
+       74
+      ],
+      [
+       64,
+       69,
+       73
+      ],
+      [
+       65,
+       69,
+       74
+      ]
+     ],
+     "prior": [
+      62,
+      65,
+      69
+     ],
+     "next": [
+      [
+       64,
+       67,
+       72
+      ]
+     ],
+     "bad": []
+    }
+   },
+   "missing": [
+    [
+     7,
+     8,
+     "cantizans",
+     2,
+     73,
+     74
+    ]
+   ],
+   "refusal": [
+    {
+     "mode": "ordinary",
+     "reason": "Incomplete retained seventh",
+     "pinned": false
+    },
+    {
+     "mode": "reserve",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'coverage', 'passed': False, 'sha256': '29245b82c9c205e1bf791bb34b5d2b3a3328583ff43e2623f4ff5aad6460a563', 'contacts': 140, 'lite",
+     "pinned": true
+    },
+    {
+     "mode": "withdraw",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'coverage', 'passed': False, 'sha256': '5473fb61ccfd656e65b22d30fee3986c1aed1d5bb3087f3eac9c5dda14def1a8', 'contacts': 134, 'lite",
+     "pinned": true
+    },
+    {
+     "mode": "reserve",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])",
+     "pinned": false
+    },
+    {
+     "mode": "withdraw",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])",
+     "pinned": false
+    }
+   ],
+   "rejected": "92f81346daadf89fcddb9e731e3b29a14dbb9e01650c716e70e463f3e226adad"
+  },
+  {
+   "index": 41,
+   "source": {
+    "midi": "23a5dcfdbc633d8142e59c7cfc5b2e7808a5e7dea60df38780bd5a99c2124e68",
+    "hands": "dbe4888a9c8876ae87e686aa9a7f74f68a7abb40b90873f2d2271d8ec5439d77",
+    "bass": "8b14693ac01181989700f599d4bb361339361b84b69c5c19b941339d62512d3d",
+    "clock": "85860c680237cdf3fb89a16f22f60d9a2f1803a4298b950c8f3093ef4b67a3d7",
+    "count": 124,
+    "marks": [
+     [
+      13,
+      14,
+      "tenorizans",
+      0,
+      64,
+      62,
+      17280
+     ]
+    ],
+    "omit": [
+     11
+    ]
+   },
+   "events": {
+    "judge Incomplete retained seventh": 1,
+    "12 held seventh,third line,sixth line": 1,
+    "19 third line,sixth line": 1,
+    "reserve 12 counterpoint": 4
+   },
+   "contexts": {
+    "12": {
+     "reason": "counterpoint",
+     "focus": [
+      [
+       67,
+       69,
+       74
+      ],
+      [
+       64,
+       69,
+       72
+      ],
+      [
+       62,
+       65,
+       74
+      ]
+     ],
+     "prior": [
+      62,
+      65,
+      69
+     ],
+     "next": [
+      [
+       60,
+       65,
+       69
+      ]
+     ],
+     "bad": []
+    }
+   },
+   "missing": [
+    [
+     13,
+     14,
+     "tenorizans",
+     0,
+     64,
+     62
+    ]
+   ],
+   "refusal": [
+    {
+     "mode": "ordinary",
+     "reason": "Incomplete retained seventh",
+     "pinned": false
+    },
+    {
+     "mode": "reserve",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])",
+     "pinned": true
+    },
+    {
+     "mode": "withdraw",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])",
+     "pinned": true
+    },
+    {
+     "mode": "reserve",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])",
+     "pinned": false
+    },
+    {
+     "mode": "withdraw",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])",
+     "pinned": false
+    }
+   ],
+   "rejected": "34f6bd91cc2971a348bd79596df858a09aa1e3ac299125cae537086fb8ab8719"
+  },
+  {
+   "index": 77,
+   "source": {
+    "midi": "7c2dd6957e99388c47fd94c46ea663265186afaea1aacbd7c76d12a19450f0ea",
+    "hands": "70dac06fac86fc25f60c83d16342eb775e5b95830e0361301c9d2f6ebe04f074",
+    "bass": "4ff76fa737bcc14e181126cd60616215cc1da5a4c15aaca1d933280414877714",
+    "clock": "fa82e0b92f46f76331a96551a761a252b7bd0e4f10975406d7d5aedd804283e5",
+    "count": 107,
+    "marks": [
+     [
+      15,
+      16,
+      "tenorizans",
+      2,
+      76,
+      74,
+      23040
+     ]
+    ],
+    "omit": []
+   },
+   "events": {
+    "judge Incomplete retained seventh": 7,
+    "6 held seventh": 1,
+    "14 arrival third": 4,
+    "6 arrival third": 2
+   },
+   "contexts": {},
+   "missing": [],
+   "refusal": [
+    {
+     "mode": "ordinary",
+     "reason": "Incomplete retained seventh",
+     "pinned": false
+    },
+    {
+     "mode": "reserve",
+     "reason": "Incomplete retained seventh",
+     "pinned": true
+    },
+    {
+     "mode": "clarify",
+     "reason": "Incomplete retained seventh",
+     "pinned": true
+    },
+    {
+     "mode": "withdraw",
+     "reason": "Incomplete retained seventh",
+     "pinned": true
+    },
+    {
+     "mode": "reserve",
+     "reason": "Incomplete retained seventh",
+     "pinned": false
+    },
+    {
+     "mode": "clarify",
+     "reason": "Incomplete retained seventh",
+     "pinned": false
+    },
+    {
+     "mode": "withdraw",
+     "reason": "Incomplete retained seventh",
+     "pinned": false
+    }
+   ],
+   "rejected": "f7b5c7594b1042492baed2e9d6c3f78fbfcd61e39eae0c1e911ec9de39eb5c49"
+  },
+  {
+   "index": 44,
+   "source": {
+    "midi": "5792051d5c3af5f1883430c0dc5647a7e158212ed22970c5b55398f5b0ded5fb",
+    "hands": "861cfc2bf3d6b56a2cfab76ac2e02da6424c9126f03f29a094ac9e83e23a533e",
+    "bass": "0831485b0704be5ee7bb4d7dc36d94932e40403741246836070c3863109a836d",
+    "clock": "cb484dc77354b9f268fdd17be809b5ca95b60cb9e0f3e7d0fe00fcd6cf0a8032",
+    "count": 130,
+    "marks": [
+     [
+      6,
+      7,
+      "cantizans",
+      2,
+      73,
+      74,
+      8640
+     ],
+     [
+      13,
+      14,
+      "cantizans",
+      0,
+      61,
+      62,
+      17280
+     ],
+     [
+      20,
+      21,
+      "cantizans",
+      2,
+      73,
+      74,
+      25920
+     ]
+    ],
+    "omit": []
+   },
+   "events": {
+    "judge Incomplete retained seventh": 1,
+    "5 arrival third": 1,
+    "12 held seventh,third line,sixth line": 1,
+    "19 third line,sixth line": 1,
+    "reserve 19 counterpoint": 4
+   },
+   "contexts": {
+    "19": {
+     "reason": "counterpoint",
+     "focus": [
+      [
+       67,
+       69,
+       74
+      ],
+      [
+       64,
+       69,
+       73
+      ],
+      [
+       65,
+       69,
+       74
+      ]
+     ],
+     "prior": [
+      62,
+      65,
+      69
+     ],
+     "next": [],
+     "bad": []
+    }
+   },
+   "missing": [
+    [
+     13,
+     14,
+     "cantizans",
+     0,
+     61,
+     62
+    ],
+    [
+     20,
+     21,
+     "cantizans",
+     2,
+     73,
+     74
+    ]
+   ],
+   "refusal": [
+    {
+     "mode": "ordinary",
+     "reason": "Incomplete retained seventh",
+     "pinned": false
+    },
+    {
+     "mode": "reserve",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])",
+     "pinned": true
+    },
+    {
+     "mode": "withdraw",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])",
+     "pinned": true
+    },
+    {
+     "mode": "reserve",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])",
+     "pinned": false
+    },
+    {
+     "mode": "withdraw",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])",
+     "pinned": false
+    }
+   ],
+   "rejected": "20720b1f8f9746a498c66410646f28625213375ba851e3f08773816287210e5b"
+  },
+  {
+   "index": 47,
+   "source": {
+    "midi": "0084fafe5c308b3bd87abaf0c38038f464e5b6b9964a60ff3a3aa0e7d4e685e6",
+    "hands": "7a4aa9bee16d8693c7c218a8d175a0df07c0d02b9a9281bc065f75a919185e1f",
+    "bass": "e3823b3fa98337843492e1470e92e4505b2fb0fa92b3d64f3558325efdd7d931",
+    "clock": "446304214e26e4ccaa2d76b95b1355c12af54765544a010f314e4d413afadda6",
+    "count": 122,
+    "marks": [
+     [
+      6,
+      7,
+      "tenorizans",
+      2,
+      76,
+      74,
+      8640
+     ],
+     [
+      20,
+      21,
+      "tenorizans",
+      0,
+      64,
+      62,
+      25920
+     ]
+    ],
+    "omit": []
+   },
+   "events": {
+    "judge Incomplete retained seventh": 1,
+    "12 arrival third": 1,
+    "19 held seventh,third line,sixth line": 1,
+    "reserve 19 counterpoint": 4
+   },
+   "contexts": {
+    "19": {
+     "reason": "counterpoint",
+     "focus": [
+      [
+       67,
+       69,
+       74
+      ],
+      [
+       64,
+       69,
+       72
+      ],
+      [
+       62,
+       65,
+       74
+      ]
+     ],
+     "prior": [
+      62,
+      65,
+      69
+     ],
+     "next": [],
+     "bad": []
+    }
+   },
+   "missing": [
+    [
+     20,
+     21,
+     "tenorizans",
+     0,
+     64,
+     62
+    ]
+   ],
+   "refusal": [
+    {
+     "mode": "ordinary",
+     "reason": "Incomplete retained seventh",
+     "pinned": false
+    },
+    {
+     "mode": "reserve",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])",
+     "pinned": true
+    },
+    {
+     "mode": "withdraw",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])",
+     "pinned": true
+    },
+    {
+     "mode": "reserve",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])",
+     "pinned": false
+    },
+    {
+     "mode": "withdraw",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])",
+     "pinned": false
+    }
+   ],
+   "rejected": "936085ae3e7195e56f46ca2d2f0fe7bc51b06ab290c560e9aee994eb787b9716"
+  },
+  {
+   "index": 14,
+   "source": {
+    "midi": "6f6ad7dde1dc03e1bd0554b56ac68392a853d3a1665054614d21825dd31f2d8f",
+    "hands": "bfe13045509cfd6fbca7b14bf97314bd781e5d33310c68b1bb6d3db84714bf6f",
+    "bass": "a7429c72a831524a89223deeacf09853b136f2ae8da8448d2cc504e5d16cfba9",
+    "clock": "724241994eb3328a72b539ae4eb5b3ea38924dc7279fe2f1eb65bf909d068835",
+    "count": 136,
+    "marks": [
+     [
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74,
+      11520
+     ],
+     [
+      15,
+      16,
+      "cantizans",
+      0,
+      61,
+      62,
+      23040
+     ]
+    ],
+    "omit": []
+   },
+   "events": {
+    "judge Incomplete retained seventh": 1,
+    "6 arrival third,held seventh,third line,sixth line": 1,
+    "14 held seventh": 1,
+    "reserve 6 counterpoint": 2
+   },
+   "contexts": {
+    "6": {
+     "reason": "counterpoint",
+     "focus": [
+      [
+       67,
+       69,
+       74
+      ],
+      [
+       64,
+       69,
+       73
+      ],
+      [
+       65,
+       69,
+       74
+      ]
+     ],
+     "prior": [
+      62,
+      65,
+      69
+     ],
+     "next": [
+      [
+       64,
+       67,
+       72
+      ]
+     ],
+     "bad": []
+    }
+   },
+   "missing": [
+    [
+     7,
+     8,
+     "cantizans",
+     2,
+     73,
+     74
+    ]
+   ],
+   "refusal": [
+    {
+     "mode": "ordinary",
+     "reason": "Incomplete retained seventh",
+     "pinned": false
+    },
+    {
+     "mode": "reserve",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'coverage', 'passed': False, 'sha256': 'd9c779f95179f3cf8999a42bc0d3b677c006b811b3f251f99fd64e03824c0d2e', 'contacts': 132, 'lite",
+     "pinned": true
+    },
+    {
+     "mode": "withdraw",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'coverage', 'passed': False, 'sha256': 'e960a8ee500a6fe48769fac1b1b4f81c501006d9f36faff636acff110ad26e20', 'contacts': 126, 'lite",
+     "pinned": true
+    },
+    {
+     "mode": "reserve",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])",
+     "pinned": false
+    },
+    {
+     "mode": "withdraw",
+     "reason": "('No verified reading', [{'mode': 'free', 'stage': 'performance', 'passed': False, 'reason': 'ValueError: counterpoint'}])",
+     "pinned": false
+    }
+   ],
+   "rejected": "c882b7376909628d250a89224881731681143f88b6a1d4ca6b53e0691a30e99d"
+  }
+ ]
+}

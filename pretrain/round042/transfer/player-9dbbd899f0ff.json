@@ -1,0 +1,523 @@
+{
+ "player": "player-9dbbd899f0ff",
+ "pins": {
+  "baseline": "1fc27b0ac24aefd4c47e2ebbf18d05a411ef975d7bcb42dfce0f71685a683333",
+  "archive": "4017f725191dc6b4c4c6f5b03cb23b09becde88aebfc262e3c32e0edeecf95d6",
+  "candidate": "08483b231cfde8279f45696e24035cd40cfa04127f770c2b3a01db05ef06ada8",
+  "capture": "ce1c7406e624dd29ea7110f2ff94de31fc418529de21fa040d025b94a1873a1c",
+  "evaluate": "4a8d90f9377b87e0de7e877aa88d7ef399712c7286e5b67d63a48b6f91421a3f",
+  "evidence": "62641a901593e77f9c43e3fa5508f68f56c0368320371cec3f0f481e830aae76",
+  "details": "d329a2998e08f3f9b1f6af9ab9504e2afe250c01ac2318a6c78e00fad88eebaa",
+  "frozen": "56710f75a4a4ba1f01d41a3bedccd5ed76a107000fdcd39d388a0362461ffc07"
+ },
+ "baseline": {
+  "total": {
+   "requested": 192,
+   "delivered": 192,
+   "contacts": 11041,
+   "resolved": 117,
+   "refusals": 141,
+   "retained": 64,
+   "complete": 96,
+   "final_motions": 81,
+   "recurring_positions": 1152
+  },
+  "by_width": {
+   "8": {
+    "requested": 96,
+    "delivered": 96,
+    "contacts": 3821,
+    "resolved": 62,
+    "refusals": 70,
+    "retained": 32,
+    "complete": 48,
+    "final_motions": 39,
+    "recurring_positions": 384,
+    "equal_recent": 5,
+    "same_prefix": 1
+   },
+   "16": {
+    "requested": 96,
+    "delivered": 96,
+    "contacts": 7220,
+    "resolved": 55,
+    "refusals": 71,
+    "retained": 32,
+    "complete": 48,
+    "final_motions": 42,
+    "recurring_positions": 768,
+    "equal_recent": 26,
+    "same_prefix": 9
+   }
+  }
+ },
+ "candidate": {
+  "total": {
+   "requested": 192,
+   "delivered": 192,
+   "contacts": 11041,
+   "resolved": 117,
+   "refusals": 141,
+   "retained": 64,
+   "complete": 96,
+   "final_motions": 81,
+   "recurring_positions": 1152
+  },
+  "by_width": {
+   "8": {
+    "requested": 96,
+    "delivered": 96,
+    "contacts": 3821,
+    "resolved": 62,
+    "refusals": 70,
+    "retained": 32,
+    "complete": 48,
+    "final_motions": 39,
+    "recurring_positions": 384,
+    "equal_recent": 5,
+    "same_prefix": 1
+   },
+   "16": {
+    "requested": 96,
+    "delivered": 96,
+    "contacts": 7220,
+    "resolved": 55,
+    "refusals": 71,
+    "retained": 32,
+    "complete": 48,
+    "final_motions": 42,
+    "recurring_positions": 768,
+    "equal_recent": 26,
+    "same_prefix": 9
+   }
+  }
+ },
+ "overall": {
+  "returns": 96,
+  "status": {
+   "unchanged": 82,
+   "no draw": 13,
+   "declined": 1
+  },
+  "with_offer": 75,
+  "offers": 160,
+  "parent_entries": {
+   "free": 115,
+   "plain": 31,
+   "ornament": 14
+  },
+  "scored_parent_draws": 160,
+  "changes_against_parent": {
+   "full": 1,
+   "recent": 0,
+   "timing": 5,
+   "prior-muted": 3,
+   "cue-muted": 1
+  },
+  "switches": [
+   {
+    "index": 17,
+    "baseline": 1,
+    "choice": 0,
+    "cue": 0,
+    "delta": 0.3099933866278321,
+    "depth": 10,
+    "event": 2,
+    "lag": 8,
+    "slot": 2,
+    "matched_draw": {
+     "full": 0,
+     "recent": 1,
+     "timing": 0,
+     "prior-muted": 0,
+     "cue-muted": 0
+    },
+    "attempted": true
+   }
+  ],
+  "matches": {
+   "equal_recent": 31,
+   "both_offered": 7,
+   "same_prefix": 10,
+   "same_prefix_both_offered": 0
+  },
+  "different_draws": 1,
+  "attempts": 1,
+  "blocked": {
+   "same upper pitches": 1
+  },
+  "changed": 0,
+  "changed_designs": 0,
+  "same": 96,
+  "net_attacks": 0,
+  "changed_central": 0,
+  "refusals_changed": 0,
+  "modes_changed": 0
+ },
+ "by_width": {
+  "8": {
+   "returns": 48,
+   "status": {
+    "unchanged": 41,
+    "no draw": 6,
+    "declined": 1
+   },
+   "with_offer": 34,
+   "offers": 60,
+   "parent_entries": {
+    "free": 43,
+    "plain": 11,
+    "ornament": 6
+   },
+   "scored_parent_draws": 60,
+   "changes_against_parent": {
+    "full": 1,
+    "recent": 0,
+    "timing": 1,
+    "prior-muted": 1,
+    "cue-muted": 1
+   },
+   "switches": [
+    {
+     "index": 17,
+     "baseline": 1,
+     "choice": 0,
+     "cue": 0,
+     "delta": 0.3099933866278321,
+     "depth": 10,
+     "event": 2,
+     "lag": 8,
+     "slot": 2,
+     "matched_draw": {
+      "full": 0,
+      "recent": 1,
+      "timing": 0,
+      "prior-muted": 0,
+      "cue-muted": 0
+     },
+     "attempted": true
+    }
+   ],
+   "matches": {
+    "equal_recent": 5,
+    "both_offered": 2,
+    "same_prefix": 1,
+    "same_prefix_both_offered": 0
+   },
+   "different_draws": 1,
+   "attempts": 1,
+   "blocked": {
+    "same upper pitches": 1
+   },
+   "changed": 0,
+   "changed_designs": 0,
+   "same": 48,
+   "net_attacks": 0,
+   "changed_central": 0,
+   "refusals_changed": 0,
+   "modes_changed": 0
+  },
+  "16": {
+   "returns": 48,
+   "status": {
+    "no draw": 7,
+    "unchanged": 41
+   },
+   "with_offer": 41,
+   "offers": 100,
+   "parent_entries": {
+    "free": 72,
+    "plain": 20,
+    "ornament": 8
+   },
+   "scored_parent_draws": 100,
+   "changes_against_parent": {
+    "full": 0,
+    "recent": 0,
+    "timing": 4,
+    "prior-muted": 2,
+    "cue-muted": 0
+   },
+   "switches": [],
+   "matches": {
+    "equal_recent": 26,
+    "both_offered": 5,
+    "same_prefix": 9,
+    "same_prefix_both_offered": 0
+   },
+   "different_draws": 0,
+   "attempts": 0,
+   "blocked": {},
+   "changed": 0,
+   "changed_designs": 0,
+   "same": 48,
+   "net_attacks": 0,
+   "changed_central": 0,
+   "refusals_changed": 0,
+   "modes_changed": 0
+  }
+ },
+ "strict_controls": [
+  {
+   "indices": [
+    12,
+    13
+   ],
+   "width": 8,
+   "event": 5,
+   "source": [
+    0.5,
+    -0.5
+   ],
+   "prefix": true,
+   "changed": false,
+   "near_protected": [
+    true,
+    true
+   ],
+   "offered": [
+    false,
+    false
+   ],
+   "accepted": [
+    false,
+    false
+   ]
+  },
+  {
+   "indices": [
+    56,
+    57
+   ],
+   "width": 16,
+   "event": 5,
+   "source": [
+    0.5,
+    -0.5
+   ],
+   "prefix": true,
+   "changed": false,
+   "near_protected": [
+    true,
+    true
+   ],
+   "offered": [
+    false,
+    false
+   ],
+   "accepted": [
+    false,
+    false
+   ]
+  },
+  {
+   "indices": [
+    56,
+    57
+   ],
+   "width": 16,
+   "event": 8,
+   "source": [
+    0.5,
+    -0.5
+   ],
+   "prefix": true,
+   "changed": false,
+   "near_protected": [
+    true,
+    true
+   ],
+   "offered": [
+    false,
+    false
+   ],
+   "accepted": [
+    false,
+    false
+   ]
+  },
+  {
+   "indices": [
+    56,
+    57
+   ],
+   "width": 16,
+   "event": 11,
+   "source": [
+    0.5,
+    -0.5
+   ],
+   "prefix": true,
+   "changed": false,
+   "near_protected": [
+    false,
+    false
+   ],
+   "offered": [
+    false,
+    false
+   ],
+   "accepted": [
+    false,
+    false
+   ]
+  },
+  {
+   "indices": [
+    56,
+    57
+   ],
+   "width": 16,
+   "event": 12,
+   "source": [
+    0.5,
+    -0.5
+   ],
+   "prefix": true,
+   "changed": false,
+   "near_protected": [
+    false,
+    false
+   ],
+   "offered": [
+    false,
+    false
+   ],
+   "accepted": [
+    false,
+    false
+   ]
+  },
+  {
+   "indices": [
+    56,
+    57
+   ],
+   "width": 16,
+   "event": 13,
+   "source": [
+    0.5,
+    -0.5
+   ],
+   "prefix": true,
+   "changed": false,
+   "near_protected": [
+    false,
+    false
+   ],
+   "offered": [
+    false,
+    false
+   ],
+   "accepted": [
+    false,
+    false
+   ]
+  },
+  {
+   "indices": [
+    94,
+    95
+   ],
+   "width": 16,
+   "event": 4,
+   "source": [
+    -0.5,
+    0.5
+   ],
+   "prefix": true,
+   "changed": false,
+   "near_protected": [
+    true,
+    true
+   ],
+   "offered": [
+    false,
+    false
+   ],
+   "accepted": [
+    false,
+    false
+   ]
+  },
+  {
+   "indices": [
+    94,
+    95
+   ],
+   "width": 16,
+   "event": 7,
+   "source": [
+    -0.5,
+    0.5
+   ],
+   "prefix": true,
+   "changed": false,
+   "near_protected": [
+    false,
+    false
+   ],
+   "offered": [
+    false,
+    false
+   ],
+   "accepted": [
+    false,
+    false
+   ]
+  },
+  {
+   "indices": [
+    94,
+    95
+   ],
+   "width": 16,
+   "event": 11,
+   "source": [
+    -0.5,
+    0.5
+   ],
+   "prefix": true,
+   "changed": false,
+   "near_protected": [
+    true,
+    true
+   ],
+   "offered": [
+    false,
+    false
+   ],
+   "accepted": [
+    false,
+    false
+   ]
+  },
+  {
+   "indices": [
+    94,
+    95
+   ],
+   "width": 16,
+   "event": 12,
+   "source": [
+    0.5,
+    -0.5
+   ],
+   "prefix": true,
+   "changed": false,
+   "near_protected": [
+    true,
+    true
+   ],
+   "offered": [
+    false,
+    false
+   ],
+   "accepted": [
+    false,
+    false
+   ]
+  }
+ ],
+ "changed": []
+}

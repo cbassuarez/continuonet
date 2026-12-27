@@ -1,0 +1,192 @@
+{
+  "checkpoint": "0be3c97ec64aada256676ab47d5c78438c7560f608830c8eda64218d74eaf48e",
+  "sr": 44100,
+  "windows": [
+    {
+      "kind": "endings",
+      "name": "plain",
+      "offset": 0,
+      "bar": 0.82,
+      "duration": 5.63,
+      "peak": 0.45826131105422974
+    },
+    {
+      "kind": "endings",
+      "name": "spread",
+      "offset": 6.01,
+      "bar": 6.83,
+      "duration": 5.63,
+      "peak": 0.44310903549194336,
+      "reference": "plain",
+      "pre": 0.00003051850947599719,
+      "before": 0.00003051850947599719,
+      "after": 0.4142582476271859,
+      "differenceRms": 0.030193560783302948
+    },
+    {
+      "kind": "endings",
+      "name": "neighbor",
+      "offset": 12.02,
+      "bar": 12.84,
+      "duration": 5.63,
+      "peak": 0.45826125144958496,
+      "reference": "plain",
+      "pre": 0.00003051850947599719,
+      "before": 0,
+      "after": 0.2862331003753777,
+      "differenceRms": 0.01878272778732007
+    },
+    {
+      "kind": "endings",
+      "name": "flourish",
+      "offset": 18.03,
+      "bar": 18.85,
+      "duration": 5.63,
+      "peak": 0.4582613408565521,
+      "reference": "plain",
+      "pre": 0.00003051850947599719,
+      "before": 0,
+      "after": 0.35233619190038756,
+      "differenceRms": 0.032233022562828735
+    },
+    {
+      "kind": "endings",
+      "name": "combined",
+      "offset": 24.04,
+      "bar": 24.86,
+      "duration": 5.63,
+      "peak": 0.45826131105422974,
+      "reference": "plain",
+      "pre": 0.00003051850947599719,
+      "before": 0.00003051850947599719,
+      "after": 0.5098422193060091,
+      "differenceRms": 0.06133834510597807
+    },
+    {
+      "kind": "elisions",
+      "name": "plain",
+      "offset": 0,
+      "bar": 1.55,
+      "duration": 2.76,
+      "peak": 0.4298301637172699
+    },
+    {
+      "kind": "elisions",
+      "name": "link-repeat",
+      "offset": 3.14,
+      "bar": 4.69,
+      "duration": 2.76,
+      "peak": 0.4356071650981903,
+      "reference": "plain",
+      "pre": 0.00003051850947599719,
+      "before": 0.2728049562059389,
+      "after": 0.37205114902188174,
+      "differenceRms": 0.05803281326672125
+    },
+    {
+      "kind": "elisions",
+      "name": "link-neighbor",
+      "offset": 6.28,
+      "bar": 7.83,
+      "duration": 2.76,
+      "peak": 0.4944135844707489,
+      "reference": "plain",
+      "pre": 0.00003051850947599719,
+      "before": 0.28611102633747365,
+      "after": 0.34049501022370066,
+      "differenceRms": 0.042040626423285876
+    },
+    {
+      "kind": "elisions",
+      "name": "wave",
+      "offset": 9.42,
+      "bar": 10.97,
+      "duration": 2.76,
+      "peak": 0.43202266097068787
+    },
+    {
+      "kind": "elisions",
+      "name": "running-repeat",
+      "offset": 12.56,
+      "bar": 14.11,
+      "duration": 2.76,
+      "peak": 0.43202266097068787,
+      "reference": "wave",
+      "pre": 0.00003051850947599719,
+      "before": 0.4169438764610736,
+      "after": 0.6340220343638416,
+      "differenceRms": 0.08779934774601948
+    },
+    {
+      "kind": "elisions",
+      "name": "running-neighbor",
+      "offset": 15.7,
+      "bar": 17.25,
+      "duration": 2.76,
+      "peak": 0.43202266097068787,
+      "reference": "wave",
+      "pre": 0.00003051850947599719,
+      "before": 0.4924466689046907,
+      "after": 0.6443678090762047,
+      "differenceRms": 0.08079190674891927
+    },
+    {
+      "kind": "rolling",
+      "name": "running-neighbor",
+      "offset": 0,
+      "bar": 3.435,
+      "duration": 13.505,
+      "peak": 0.46970781683921814
+    },
+    {
+      "kind": "rolling",
+      "name": "arc",
+      "offset": 13.885,
+      "bar": 17.32,
+      "duration": 7.02,
+      "peak": 0.4591673016548157
+    },
+    {
+      "kind": "rolling",
+      "name": "circle",
+      "offset": 21.285,
+      "bar": 24.72,
+      "duration": 7.02,
+      "peak": 0.4412682056427002
+    },
+    {
+      "kind": "rolling",
+      "name": "fan",
+      "offset": 28.685,
+      "bar": 32.12,
+      "duration": 7.02,
+      "peak": 0.4473632872104645
+    },
+    {
+      "kind": "through",
+      "name": "auto-54349",
+      "offset": 0,
+      "bar": 3.6,
+      "duration": 21.43,
+      "peak": 0.45016106963157654
+    }
+  ],
+  "files": {
+    "continuonet-endings": {
+      "duration": 29.67,
+      "sha256": "e78b99538db0b55ee3a5bc3ff200566d834bb5b4216e25c0e879a7683bcf9dc4"
+    },
+    "continuonet-elisions": {
+      "duration": 18.46,
+      "sha256": "22bfb6006695ffae707c2dcc7ed83d7bfc4bdcb624283261e6b10ffba1caaf03"
+    },
+    "continuonet-rolling": {
+      "duration": 35.705,
+      "sha256": "b1351dfc3a3b2ff722bc9b8082cc5817f6507ba51fa5bb2ab2a2f4201b7d950b"
+    },
+    "continuonet-through": {
+      "duration": 21.43,
+      "sha256": "ad6488df4772158a0c598d1176ab0c148d28b9a98fbab0f9b3ea15751ba2a77c"
+    }
+  }
+}

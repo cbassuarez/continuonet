@@ -1,0 +1,345 @@
+{
+ "session": "a2921c41373fd46ed67cb5eaff8bf5a325884e8ac16288942b35860c054f71f2",
+ "checkpoint": "5a14bf8330393ae26e6cb1d43501c0c910377fc5823bcf46ef66ee826940afa2",
+ "pairs": [
+  {
+   "name": "eight",
+   "lag": 8,
+   "cue": 1,
+   "event": 9,
+   "ids": [
+    "source-r071-eight-still",
+    "source-r071-eight-moving"
+   ],
+   "instrument": "harpsichord",
+   "identicalIntervening": 30,
+   "pitches": [
+    [
+     62,
+     70,
+     65
+    ],
+    [
+     62,
+     70,
+     65,
+     63,
+     62
+    ]
+   ],
+   "cueSound": {
+    "start": 0,
+    "stop": 2.52,
+    "target": 1.61,
+    "gate": 71001,
+    "peak": 0.4962931275367737,
+    "prefix": 8.940696716308594e-8,
+    "difference": 0.6512130051851273,
+    "control": 6.258487701416016e-7,
+    "rms": 0.12683518158099236
+   },
+   "cues": [
+    1.61,
+    5.16
+   ],
+   "sound": {
+    "start": 10.115,
+    "stop": 12.57,
+    "target": 11.71,
+    "gate": 70340,
+    "peak": 0.505605936050415,
+    "prefix": 8.940696716308594e-8,
+    "difference": 0.3242487274110317,
+    "control": 0.0000012516975402832031,
+    "rms": 0.057957683247825006
+   },
+   "changes": [
+    9.115,
+    12.6
+   ]
+  },
+  {
+   "name": "sixteen",
+   "lag": 16,
+   "cue": 4,
+   "event": 20,
+   "ids": [
+    "source-r071-sixteen-still",
+    "source-r071-sixteen-moving"
+   ],
+   "instrument": "harpsichord",
+   "identicalIntervening": 84,
+   "pitches": [
+    [
+     65,
+     68,
+     72
+    ],
+    [
+     65,
+     68,
+     72,
+     63,
+     65
+    ]
+   ],
+   "cueSound": {
+    "start": 4.215,
+    "stop": 6.745,
+    "target": 5.17,
+    "gate": 42116,
+    "peak": 0.4568825662136078,
+    "prefix": 0,
+    "difference": 0.5314491242170334,
+    "control": 1.1920928955078125e-7,
+    "rms": 0.09735539541001326
+   },
+   "cues": [
+    15.765,
+    19.325
+   ],
+   "sound": {
+    "start": 23.945,
+    "stop": 26.26,
+    "target": 24.73,
+    "gate": 34619,
+    "peak": 0.46408817172050476,
+    "prefix": 2.2351741790771484e-8,
+    "difference": 0.4100300818681717,
+    "control": 3.129243850708008e-7,
+    "rms": 0.052261592884571204
+   },
+   "changes": [
+    23.135,
+    26.48
+   ]
+  },
+  {
+   "name": "quiet",
+   "lag": 16,
+   "cue": 4,
+   "event": 20,
+   "ids": [
+    "source-r071-quiet-still",
+    "source-r071-quiet-moving"
+   ],
+   "instrument": "harpsichord",
+   "identicalIntervening": 75,
+   "pitches": [
+    [
+     68,
+     77,
+     72
+    ],
+    [
+     68,
+     77,
+     72,
+     79,
+     77
+    ]
+   ],
+   "cueSound": {
+    "start": 4.215,
+    "stop": 6.745,
+    "target": 5.17,
+    "gate": 42116,
+    "peak": 0.4568825662136078,
+    "prefix": 0,
+    "difference": 0.5314491242170334,
+    "control": 2.682209014892578e-7,
+    "rms": 0.09735539601795995
+   },
+   "cues": [
+    30.315,
+    33.875
+   ],
+   "sound": {
+    "start": 24.595,
+    "stop": 26.905,
+    "target": 25.51,
+    "gate": 40352,
+    "peak": 0.46455320715904236,
+    "prefix": 0,
+    "difference": 0.26742375642061234,
+    "control": 1.1920928955078125e-7,
+    "rms": 0.04255445649328508
+   },
+   "changes": [
+    37.815,
+    41.155
+   ]
+  }
+ ],
+ "jobs": {
+  "source-r071-eight-still": {
+   "codecError": 0.002485617708332555,
+   "entries": [
+    {
+     "seed": 7318004,
+     "keep": 8,
+     "pause": 0,
+     "source": "48bbd15fa887c355512b7fd825259890534fb3e8c7950e38052ae6b5821456e5",
+     "hand": "e5dcc706f90302539ed5e5e25228e2cca6945c37ce4cd54918eca66428c5abed"
+    },
+    {
+     "seed": 7390021,
+     "keep": null,
+     "pause": 0,
+     "source": "9bb681a36e196ed6fae5785d46d92f034a790f9c024a06e519396637e94ed511",
+     "hand": "45ff551fab6dd5af92635a08636ef9d9472be369ad3331a4cca84ea78fbecd68"
+    }
+   ],
+   "drift": 0
+  },
+  "source-r071-eight-moving": {
+   "codecError": 0.002485617708332555,
+   "entries": [
+    {
+     "seed": 7318004,
+     "keep": 8,
+     "pause": 0,
+     "source": "30d73587051351656444fbd005a321d7a4d22f8b8857b23c5f280eb5ea04d225",
+     "hand": "6aea63ce1d6ef4d3a037a8f2c7f93e31078c9e28f1d6e9f2706fe1894a651d65"
+    },
+    {
+     "seed": 7390021,
+     "keep": null,
+     "pause": 0,
+     "source": "a1df93b906cdcf3994b5be3b4bc7d78016f1609b3e8ea5a4a9bfc7a6b40f1114",
+     "hand": "e4ef4500f5aea5d459edd42527b75378c92ebb29927388868a5dc3e382d93ac9"
+    }
+   ],
+   "drift": 0
+  },
+  "source-r071-sixteen-still": {
+   "codecError": 0.0024960625000023384,
+   "entries": [
+    {
+     "seed": 7326003,
+     "keep": 16,
+     "pause": 0,
+     "source": "cad0303b118af318b8503f901879872ac07fe2de38b49b1c178f302d36842986",
+     "hand": "510e7cd94630af500a5607481585463a6cf2dd231a02b2d3d6cfa9baa89f9d53"
+    },
+    {
+     "seed": 7360037,
+     "keep": null,
+     "pause": 48,
+     "source": "78da882a5fcf23e771456cea5c1f6a05ed83c06b75031a649306ff6d0e65f396",
+     "hand": "b3c3a3089a2a619d453a1ac64a086f9441b46972605764aa63a58c0431f4eef6"
+    }
+   ],
+   "drift": 0
+  },
+  "source-r071-sixteen-moving": {
+   "codecError": 0.0024960625000023384,
+   "entries": [
+    {
+     "seed": 7326003,
+     "keep": 16,
+     "pause": 0,
+     "source": "15cce7eb2f654cc5b7c0e22baa8e41b829372e0235e0ec36febdd418aa4299b1",
+     "hand": "01753e633c1eb6b9c4d05a3065e79ee51f35d100aedb2dde62b9675a47a9782d"
+    },
+    {
+     "seed": 7360037,
+     "keep": null,
+     "pause": 48,
+     "source": "3d3fc2e0f9727c5c65d27c8ca785350bd741a9b81e1c16f52ed153456a32ede5",
+     "hand": "529c591d0a7353f8ffc78fb9654fdbccf1bc40daceffad64c5db054faf888af2"
+    }
+   ],
+   "drift": 0
+  },
+  "source-r071-quiet-still": {
+   "codecError": 0.0024960625000023384,
+   "entries": [
+    {
+     "seed": 7326003,
+     "keep": 16,
+     "pause": 0,
+     "source": "cad0303b118af318b8503f901879872ac07fe2de38b49b1c178f302d36842986",
+     "hand": "510e7cd94630af500a5607481585463a6cf2dd231a02b2d3d6cfa9baa89f9d53"
+    },
+    {
+     "seed": 7360000,
+     "keep": null,
+     "pause": 37,
+     "source": "7f6ac6e4b16cf33cea4a1be067f909c996bd98329780209dbb198e97d170a432",
+     "hand": "3429bde453f5afbfbf8e74d7cf250d6c28c218b26849d34193a041d3f9d014b6"
+    }
+   ],
+   "drift": 0
+  },
+  "source-r071-quiet-moving": {
+   "codecError": 0.0024960625000023384,
+   "entries": [
+    {
+     "seed": 7326003,
+     "keep": 16,
+     "pause": 0,
+     "source": "15cce7eb2f654cc5b7c0e22baa8e41b829372e0235e0ec36febdd418aa4299b1",
+     "hand": "01753e633c1eb6b9c4d05a3065e79ee51f35d100aedb2dde62b9675a47a9782d"
+    },
+    {
+     "seed": 7360000,
+     "keep": null,
+     "pause": 37,
+     "source": "f56a1f1510e955a89de198fbff4df75c5e77d4fcb21c7b2b0d029135ca4f8126",
+     "hand": "aed4987ccd8ae4b4eb131ca49801c80fbb08e6bfe69549ca2f61fadc0dd55174"
+    }
+   ],
+   "drift": 0
+  }
+ },
+ "files": {
+  "continuonet-r071-eight": {
+   "duration": 6.59,
+   "sha256": "8855727e556b123e499be5eff932b410e00226598db75d109e82a6176b60ba49"
+  },
+  "continuonet-r071-eight-context": {
+   "duration": 14.11,
+   "sha256": "6e5a5686100f5f5caa9a7c53eec3523c9e38dd92377a403fc645dfa91ca802a9"
+  },
+  "continuonet-r071-sixteen": {
+   "duration": 6.31,
+   "sha256": "5f95d6512ef30ab867cfa4a1dc040ce54cf8600b20c9eef3c5a6acacb4f9ae4b"
+  },
+  "continuonet-r071-sixteen-context": {
+   "duration": 13.85,
+   "sha256": "e1957a28ba4163b5947d2cefa147a48c587e366f69ec74639dc6d01d7e19d828"
+  },
+  "continuonet-r071-quiet": {
+   "duration": 6.3,
+   "sha256": "35a2482fe03aeb932f29470d859e84737b549d4de6ffbbf1aeb6a216492aa53b"
+  },
+  "continuonet-r071-quiet-context": {
+   "duration": 13.84,
+   "sha256": "5e52a8c3d6030452023124539b36d6e284ae545cc65e4c60ed54821581f1c9da"
+  },
+  "continuonet-r071-shift": {
+   "duration": 6.661,
+   "sha256": "8d5b4ef4edbb66d21a9c944a5141f6054932b0845fe4fc71869847dd6144356d"
+  },
+  "continuonet-r071-returns": {
+   "duration": 43.2,
+   "sha256": "5df0644ddc69d0fa08ce5a0ddb557ed54880fc4ff5cdc04f11ac9d9a6ba4c3cb"
+  }
+ },
+ "errors": [],
+ "shift": {
+  "midi": "8c2df6051ac3968f1fb6e567ebf6b65026753c0fbeb8520bb92df5bca06d7b00",
+  "change": {
+   "start": 11.787525,
+   "stop": 14.278132,
+   "target": 12.676202,
+   "gate": 39191,
+   "peak": 0.4778265953063965,
+   "prefix": 1.4901161193847656e-7,
+   "difference": 0.25669803470373154,
+   "control": 2.384185791015625e-7,
+   "rms": 0.030593918408479612
+  }
+ }
+}

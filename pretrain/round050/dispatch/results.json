@@ -1,0 +1,214 @@
+{
+ "archive": "e6a92a90f964bddeca40fd9a7005a5454688708e02c7f2b83783f4bd3ef4d691",
+ "capture": "a8f18f23c7aa07bf9f5b9382b124e45f3b87888f821bfed70f7048c0a3d696fb",
+ "baseline": "8f97d315deb127478d16546ff4b7418582844edade09ac323059a32806498cba",
+ "adapter": "54cb0264e1db8e630dd48f85395902655d331528e67f341eed63976380f8d576",
+ "bridge": "ec75a9ad81cfc508ba8f3feaacbdc5714da73fd0973fe0a7115cf9f584a80611",
+ "run": "013b6df49d33610753acf371fb461ca9b16f0672928fba6bf0acfefa3b11b678",
+ "measure": "f2bc657c0762ec1de59b2fa96e89b5bd6f6e8416f1f20247279d01d6dfb864d6",
+ "by_label": {
+  "chaconne": {
+   "weights": 6,
+   "jobs": 16,
+   "candidates": 150,
+   "sites": 70,
+   "nonzero": 150
+  },
+  "passacaille": {
+   "weights": 0,
+   "jobs": 16,
+   "candidates": 150,
+   "sites": 70,
+   "nonzero": 0
+  },
+  "sicilienne": {
+   "weights": 8,
+   "jobs": 16,
+   "candidates": 150,
+   "sites": 70,
+   "nonzero": 150
+  },
+  "gigue": {
+   "weights": 6,
+   "jobs": 16,
+   "candidates": 150,
+   "sites": 70,
+   "nonzero": 150
+  }
+ },
+ "counts": {
+  "inputs": 64,
+  "accepted": 64,
+  "retries": 0,
+  "empty_retries": 0,
+  "empty_accepted": 64,
+  "same_schedule_old": 62,
+  "same_schedule_empty": 64,
+  "literal": 64,
+  "held": 64,
+  "opportunities": 64,
+  "support80": 56,
+  "pairs": 32,
+  "pair_same_schedule": 32
+ },
+ "vs_direct": {},
+ "vs_unlabelled": {
+  "midi": 2,
+  "notes": 2,
+  "rows": 2,
+  "tempo": 2,
+  "sites": 2,
+  "second": 2,
+  "left": 2
+ },
+ "vs_empty": {},
+ "pair_changes": {},
+ "changes": [
+  {
+   "index": 36,
+   "style": "sicilienne",
+   "seed": 501067,
+   "line": 4,
+   "meter": "6/8",
+   "previous": [
+    [
+     9,
+     74,
+     20210,
+     22200,
+     "R",
+     "place"
+    ],
+    [
+     10,
+     36,
+     23083,
+     25888,
+     "L",
+     "cadence-octave"
+    ]
+   ],
+   "current": [
+    [
+     9,
+     74,
+     20209,
+     22200,
+     "R",
+     "place"
+    ],
+    [
+     10,
+     36,
+     23082,
+     25888,
+     "L",
+     "cadence-octave"
+    ]
+   ],
+   "tempo_before": [
+    [
+     17280,
+     787223
+    ],
+    [
+     20160,
+     886273
+    ],
+    [
+     23040,
+     1036299
+    ]
+   ],
+   "tempo_after": [
+    [
+     17280,
+     783538
+    ],
+    [
+     20160,
+     890768
+    ],
+    [
+     23040,
+     1036167
+    ]
+   ],
+   "max_onset_delta_ms": 11.748769,
+   "length_delta_ms": 2.034
+  },
+  {
+   "index": 37,
+   "style": "gigue",
+   "seed": 501067,
+   "line": 4,
+   "meter": "6/8",
+   "previous": [
+    [
+     9,
+     74,
+     20210,
+     22200,
+     "R",
+     "place"
+    ],
+    [
+     10,
+     36,
+     23083,
+     25888,
+     "L",
+     "cadence-octave"
+    ]
+   ],
+   "current": [
+    [
+     9,
+     74,
+     20209,
+     22200,
+     "R",
+     "place"
+    ],
+    [
+     10,
+     36,
+     23082,
+     25888,
+     "L",
+     "cadence-octave"
+    ]
+   ],
+   "tempo_before": [
+    [
+     17280,
+     787223
+    ],
+    [
+     20160,
+     886273
+    ],
+    [
+     23040,
+     1036299
+    ]
+   ],
+   "tempo_after": [
+    [
+     17280,
+     783538
+    ],
+    [
+     20160,
+     890768
+    ],
+    [
+     23040,
+     1036167
+    ]
+   ],
+   "max_onset_delta_ms": 11.748769,
+   "length_delta_ms": 2.034
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+// Replay the raw, unedited requests via the same worker as the score. No saved-take decoder.
+import {readFile,writeFile} from 'node:fs/promises';
+import {createRequire} from 'node:module';
+import {resolve,basename} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import assert from 'node:assert/strict';
+const root=fileURLToPath(new URL('../../',import.meta.url));
+const site=process.env.CONTINUONET_SITE || resolve(root,'../cbassuarez.github.io');
+const pup=createRequire(resolve(site,'package.json'))('puppeteer-core');
+const url='http://127.0.0.1:'+Number(process.argv[2]??8774)+'/labs/continuonet/';
+const info=await (await fetch(url+'checkpoint.json')).json();
+const dir=process.argv[3]||fileURLToPath(new URL('.',import.meta.url));
+const report=JSON.parse(await readFile(resolve(dir,'takes.json')));
+const path=resolve(root,'local',basename(resolve(dir)),'takes-player-'+info.checkpoint.slice(0,12));
+const source=JSON.parse(await readFile(resolve(path,'source.json')));
+assert.equal(info.checkpoint,source.checkpoint);
+assert.equal(info.checkpoint,report.checkpoint);
+const cases=Object.keys(source.takes).filter(k=>/^(return|fast|flight|release|offbeat|support|history)-/.test(k));
+const version=basename(resolve(dir));
+assert.equal(cases.length,report.workerCount??({round026:26,round025:10})[version]);
+const browser=await pup.launch({headless:true,executablePath:process.env.CHROME_PATH ||
+  '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+  args:['--mute-audio','--disable-background-networking']});
+const results={checkpoint:info.checkpoint,session:info.session,cases:{}};
+try {
+  const page=await browser.newPage();
+  await page.goto(url+'instrument.json');
+  await page.evaluate(async url=>{
+    const worker=new Worker(url+'worker.js',{type:'module'});
+    let next=0;
+    window.submit=config=>new Promise((resolve,reject)=>{
+      const id=++next;
+      worker.onmessage=({data})=>{
+        if(data.failed)reject(new Error(data.failed));
+        if(data.id===id)resolve(data.result);
+      };
+      worker.onerror=e=>reject(new Error(e.message));
+      worker.postMessage({id,kind:'realize',config});
+    });
+  },url);
+  const bad={...source.takes[cases[0]].config,repeat:{lag:1,event:5}};
+  const denied=await page.evaluate(c=>submit(c),bad);
+  assert.match(denied.error,/8 or 16/);
+  results.invalid=denied.error;
+  for(const id of cases){
+    const {config,take}=source.takes[id];
+    const r=await page.evaluate(c=>submit(c),config);
+    assert.ok(!r.error,r.error);
+    assert.equal(r.seed,config.seed,id);
+    assert.equal(r.sha256,report.cases[id].sha256,id);
+    assert.equal(r.notes.length,take.notes.length,id);
+    assert.equal(r.bass.length,take.bass.length,id);
+    const same=(a,b)=>assert.ok(Math.abs(a-b)<1e-8,id+' '+a+' '+b);
+    r.bass.forEach((x,i)=>same(x,take.bass[i]));
+    r.notes.forEach(([m,on,off,o],i)=>{
+      const n=take.notes[i];
+      assert.equal(n[0],m);assert.equal(n[3],o);
+      same(n[1],on);same(n[2],off);
+    });
+    results.cases[id]={seed:r.seed,notes:r.notes.length,midi:r.sha256};
+    console.log(id,r.sha256.slice(0,12));
+  }
+  await writeFile(resolve(dir,'worker.json'),JSON.stringify(results,null,2)+'\n');
+} finally {await browser.close();}

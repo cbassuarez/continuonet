@@ -1,0 +1,5 @@
+# Does earlier planning leave room for ornament?
+
+Exploratory follow-up after both R035 panels and R036 native replay. Examine every newly accepted proposal, including the returns that already met the cadence checks. Score complete MIDI from the R034 and R036 archives at identical clocks. Group positions as immediately before the 763, the 763, its arrival and the remaining music. Count right-hand attacks, attacks other than basic placement, spread or resolution (the reader's omission convention) and attacks outside the written upper grip's pitch classes. Also count distinct covered slots. Report the interval from the bass change to first sounding local third, including any third already sounding at the change, and flag absent thirds separately. Partition back by original ground and by already successful versus previously faulty pairs.
+
+These are original exercises selected for a specific mechanical intervention. The reader's labels describe function. They are imperfect proxies for ornament. This test cannot identify a historical norm or determine a listener's preference.

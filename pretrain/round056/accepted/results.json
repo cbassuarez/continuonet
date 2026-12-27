@@ -1,0 +1,70 @@
+{
+ "adapter": "28be51686cae6023cebb21f7822f6516610686de816a8305076689cc49c74b25",
+ "bridge": {
+  "after": "77a8ed05a0843a6daf2b10c228f9437b8a91ebb66df97e4d21a84ca2c466bb2f",
+  "before": "62625ce4baed65d415468bbed7f0286b7839fdb083eb451708989244d30d0b4d",
+  "changed": [
+   58,
+   104,
+   150
+  ],
+  "changed_midi": [
+   58,
+   104,
+   150
+  ],
+  "groups": {
+   "held": 12,
+   "instructions": 9,
+   "moving": 12,
+   "requests": 175,
+   "signed": 12
+  },
+  "invalid": {
+   "error": "ValueError: unknown figure",
+   "note": 1
+  },
+  "n": 220,
+  "notes": 14652
+ },
+ "candidate": "29c759fd0b3660eaf6cc1d8b492cfb48737729b9087a91b88405f4e977882c87",
+ "direct": {
+  "after": "1a0029dbd6f92151c662a2590eae2cba2bc5c6c11c8387867ada5574eb10a588",
+  "before": "60d15af32f8de32c868ff9fa21e11ac7421a646766f29ec9c242a3da6e88c683",
+  "changed": [
+   58,
+   104,
+   150
+  ],
+  "changed_ledger": [
+   58,
+   104,
+   150
+  ],
+  "contacts": 14385,
+  "n": 185,
+  "status": {
+   "declined": 2,
+   "none": 179,
+   "played": 4
+  }
+ },
+ "driver": "0115c040ef7ec9ccdd43453d73ca5ded1255213f00c67b46fcb747730b902173",
+ "failures": [],
+ "passed": true,
+ "pins": {
+  "bridge.json": "1d8823410c2729b25f859b424f13517daeec8ba9a8dbeb72db469274a291067e",
+  "direct.json": "121f4742c03b00b70374b8d221164e97d5de0af053aba189fb74debf81f00961",
+  "results.json": "fa4fce306565f9fabdcd680f9e4805ed097031bd189b16a3a594f50333651b4f"
+ },
+ "player": {
+  "archive": "294b18a1a646025fd7e073ade3a3d4b6ec7d93b9ab074e089fef8684b23c5077",
+  "members": 366,
+  "model": "67eddc7636804676f2a6c83c71384c22c1eb00050e95ba46e6efd27f1140d32e"
+ },
+ "prior": {
+  "archive": "95d31be01ff55228a41f21bf22d17be493f66c6fa055c0afc652a1912dc9f91e",
+  "members": 363,
+  "model": "f064816d40a24d380b74a83188c2de762cc521a6c40e7576163050bf83bfaadf"
+ }
+}

@@ -1,0 +1,6855 @@
+{
+ "panel": "long",
+ "archive": "cb44a1e53aea8948ed9580efa83a9f0b4a7b7307d4084f8eab04cf6e7676b2b3",
+ "parent": "279f8dfd319077a86c837b65039af0ca7eecd75c0ed16738a8218030f397d945",
+ "summary": {
+  "calls": 240,
+  "changed": 10,
+  "before_roll": 118,
+  "roll": 118,
+  "before_ending": 21,
+  "ending": 21,
+  "before_link": 0,
+  "link": 0,
+  "contacts": 6817,
+  "groups": 6739,
+  "verified": 6739,
+  "upper": 78,
+  "priorUpper": 66,
+  "bridge": 29,
+  "eligible": 91,
+  "want2": 8,
+  "got2": 8,
+  "wanted2played2": 8,
+  "drawChange": 10,
+  "heardChange": 10,
+  "touched": 10,
+  "sameLeads": 10,
+  "sameLeadsAndLeft": 10,
+  "want1": 81,
+  "got1": 81,
+  "wanted1played1": 81,
+  "want3": 2,
+  "got3": 2,
+  "wanted3played3": 2
+ },
+ "changes": {
+  "midi": 10,
+  "hands": 10,
+  "tempo": 0,
+  "bass": 0,
+  "left": 0,
+  "registration": 0,
+  "lost_motion": 0,
+  "lost_prior": 0,
+  "lost_support": 0
+ },
+ "problems": [],
+ "warnings": [],
+ "guide": {
+  "cells": 103,
+  "planned": 2923,
+  "moved": 99,
+  "different": 441,
+  "shortCells": 65,
+  "flatCells": 86,
+  "fromPrevious": 10,
+  "changesAfterCut": 54,
+  "predicted": 856,
+  "long": 700,
+  "directShort": 141,
+  "directFlat": 179,
+  "limit_guide": 39,
+  "limit_voice": 7,
+  "fixed": 4,
+  "limit_grip": 6
+ },
+ "rolls": [
+  {
+   "job": "0-wave",
+   "midi": "6a004b813c8c1bfaff077ce2bd76eaf32edac0abe01d638ec08c5ff1819351a6",
+   "old": "0caf99483ce12a3e58e253c0479a66cf99edbfd85034f765ae79d123c9a9e2ea",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2888,
+     "at": 2610.21035,
+     "lastGap": 105.3012125,
+     "delay": 7.70735,
+     "hold": 97.30529375,
+     "bass": 43,
+     "pitches": [
+      67,
+      70
+     ],
+     "next": 62,
+     "lead": 67,
+     "draw": 0.12158351306836257,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 1,
+     "want": 2
+    }
+   ],
+   "contacts": 63,
+   "groups": 62,
+   "tested": 56,
+   "declined": 1,
+   "verified": 62,
+   "extra": [
+    [
+     1,
+     2888,
+     70
+    ]
+   ],
+   "gaps": [
+    63.25528125,
+    84.78085,
+    128.31785625
+   ],
+   "sub77": 20,
+   "pairMin": 150.00538125,
+   "seams": [
+    105.3012125
+   ]
+  },
+  {
+   "job": "0-circle",
+   "midi": "77ef0e8e5896d2781431c08751bb3c082f993a755817257f361bf31efd813eac",
+   "old": "48d187ecbcc5a2d69066affefb4f4ae7da6801c8928fec4980b2ebee7fb14885",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2893,
+     "at": 2615.0262114583334,
+     "lastGap": 92.94778333333333,
+     "delay": 12.523211458333334,
+     "hold": 120.41549479166666,
+     "bass": 43,
+     "pitches": [
+      67,
+      70
+     ],
+     "next": 62,
+     "lead": 70,
+     "draw": 0.12158351306836257,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 1,
+     "want": 2
+    }
+   ],
+   "contacts": 62,
+   "groups": 61,
+   "tested": 55,
+   "declined": 1,
+   "verified": 61,
+   "extra": [
+    [
+     1,
+     2893,
+     67
+    ]
+   ],
+   "gaps": [
+    65.062575,
+    83.924171875,
+    152.20518541666667
+   ],
+   "sub77": 15,
+   "pairMin": 149.31521354166665,
+   "seams": [
+    92.94778333333333
+   ]
+  },
+  {
+   "job": "0-fan",
+   "midi": "c10733f874b9561b008c825c84fb3120d80a278fac714c14c71bd1cd85556a19",
+   "old": "fe7a36af9699d8d4a6451669cbf49ac0a5c06685f7967544d1cc9624ea460911",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2886,
+     "at": 2608.2835375,
+     "lastGap": 86.205109375,
+     "delay": 5.7805375,
+     "hold": 143.55001458333334,
+     "bass": 43,
+     "pitches": [
+      67,
+      70
+     ],
+     "next": 62,
+     "lead": 70,
+     "draw": 0.12158351306836257,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 1,
+     "want": 2
+    }
+   ],
+   "contacts": 63,
+   "groups": 62,
+   "tested": 56,
+   "declined": 1,
+   "verified": 62,
+   "extra": [
+    [
+     1,
+     2886,
+     67
+    ]
+   ],
+   "gaps": [
+    62.62248958333333,
+    83.1355125,
+    126.20840208333334
+   ],
+   "sub77": 18,
+   "pairMin": 150.00538125,
+   "seams": [
+    86.205109375
+   ]
+  },
+  {
+   "job": "0-arc",
+   "midi": "162e547ac3854f199c134cd453c4d10c4fb5330ea5cdce2c92c43c8c5ee27184",
+   "old": "00bdea76fde16e1c36a04baba6bbd0b394eac4702532c87c93e1bb1a537f017a",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2893,
+     "at": 2615.0263739583334,
+     "lastGap": 129.09382083333333,
+     "delay": 12.523373958333334,
+     "hold": 221.56738541666667,
+     "bass": 43,
+     "pitches": [
+      62,
+      67
+     ],
+     "next": 70,
+     "lead": 67,
+     "draw": 0.12158351306836257,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 1,
+     "want": 2
+    }
+   ],
+   "contacts": 63,
+   "groups": 62,
+   "tested": 56,
+   "declined": 1,
+   "verified": 62,
+   "extra": [
+    [
+     1,
+     2893,
+     62
+    ]
+   ],
+   "gaps": [
+    62.616869791666666,
+    85.73694479166667,
+    151.24382395833334
+   ],
+   "sub77": 17,
+   "pairMin": 150.00538125,
+   "seams": [
+    129.09382083333333
+   ]
+  },
+  {
+   "job": "1-wave",
+   "midi": "0da2b51772f9b017d4c82957249861362b3655ce3d3629103439050d7d99c863",
+   "old": "0be014299b3cfe6b1d15644919e0c992632e10be488583e7cdd7a5c959a40189",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2888,
+     "at": 2610.21035,
+     "lastGap": 105.3012125,
+     "delay": 7.70735,
+     "hold": 97.30529375,
+     "bass": 43,
+     "pitches": [
+      67,
+      70
+     ],
+     "next": 62,
+     "lead": 67,
+     "draw": 0.12158351306836257,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 1,
+     "want": 2
+    }
+   ],
+   "contacts": 63,
+   "groups": 62,
+   "tested": 56,
+   "declined": 1,
+   "verified": 62,
+   "extra": [
+    [
+     1,
+     2888,
+     70
+    ]
+   ],
+   "gaps": [
+    63.25528125,
+    84.78085,
+    128.31785625
+   ],
+   "sub77": 20,
+   "pairMin": 150.00538125,
+   "seams": [
+    105.3012125
+   ]
+  },
+  {
+   "job": "1-circle",
+   "midi": "4d5562d596329c2439eecd1b7af6525575cc3c174229dc394f47f2dd4544c77b",
+   "old": "27881c1a1cb72335537fa507f33b72cb43deb3319af2baa03ba462380de380d9",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2893,
+     "at": 2615.0262114583334,
+     "lastGap": 92.94778333333333,
+     "delay": 12.523211458333334,
+     "hold": 120.41549479166666,
+     "bass": 43,
+     "pitches": [
+      67,
+      70
+     ],
+     "next": 62,
+     "lead": 70,
+     "draw": 0.12158351306836257,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 1,
+     "want": 2
+    }
+   ],
+   "contacts": 62,
+   "groups": 61,
+   "tested": 55,
+   "declined": 1,
+   "verified": 61,
+   "extra": [
+    [
+     1,
+     2893,
+     67
+    ]
+   ],
+   "gaps": [
+    65.062575,
+    83.924171875,
+    152.20518541666667
+   ],
+   "sub77": 15,
+   "pairMin": 149.31521354166665,
+   "seams": [
+    92.94778333333333
+   ]
+  },
+  {
+   "job": "1-fan",
+   "midi": "f59a11e1c2dc489a5aafed01d1ccaa46275d835223cb56a1146c7371d4d13b12",
+   "old": "82db1a7f609ed30f5ee33dd147bfac2cd90565831aee2beca308759c4032b316",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2886,
+     "at": 2608.2835375,
+     "lastGap": 86.205109375,
+     "delay": 5.7805375,
+     "hold": 143.55001458333334,
+     "bass": 43,
+     "pitches": [
+      67,
+      70
+     ],
+     "next": 62,
+     "lead": 70,
+     "draw": 0.12158351306836257,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 1,
+     "want": 2
+    }
+   ],
+   "contacts": 63,
+   "groups": 62,
+   "tested": 56,
+   "declined": 1,
+   "verified": 62,
+   "extra": [
+    [
+     1,
+     2886,
+     67
+    ]
+   ],
+   "gaps": [
+    62.62248958333333,
+    83.1355125,
+    126.20840208333334
+   ],
+   "sub77": 18,
+   "pairMin": 150.00538125,
+   "seams": [
+    86.205109375
+   ]
+  },
+  {
+   "job": "1-arc",
+   "midi": "629f4f4a6db5ecc4189ff7d05ea9d8edd6ab6a70b2bdc01b019b28352c35e309",
+   "old": "951151c3723bf56c9fbd5aaa424a39cb461858a5ac2d04813370b44a20d9aa47",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2893,
+     "at": 2615.0263739583334,
+     "lastGap": 129.09382083333333,
+     "delay": 12.523373958333334,
+     "hold": 221.56738541666667,
+     "bass": 43,
+     "pitches": [
+      62,
+      67
+     ],
+     "next": 70,
+     "lead": 67,
+     "draw": 0.12158351306836257,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 1,
+     "want": 2
+    }
+   ],
+   "contacts": 63,
+   "groups": 62,
+   "tested": 56,
+   "declined": 1,
+   "verified": 62,
+   "extra": [
+    [
+     1,
+     2893,
+     62
+    ]
+   ],
+   "gaps": [
+    62.616869791666666,
+    85.73694479166667,
+    151.24382395833334
+   ],
+   "sub77": 17,
+   "pairMin": 150.00538125,
+   "seams": [
+    129.09382083333333
+   ]
+  },
+  {
+   "job": "2-wave",
+   "midi": "29fbf300dd15b6cd6bd35c1dfa9205fb388dcdfd4513974c9a80d242251bf9f0",
+   "old": "29fbf300dd15b6cd6bd35c1dfa9205fb388dcdfd4513974c9a80d242251bf9f0",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2912,
+     "at": 2549.6342666666665,
+     "lastGap": 83.97014583333333,
+     "delay": 24.345266666666667,
+     "hold": 146.0716,
+     "bass": 43,
+     "pitches": [
+      71
+     ],
+     "next": 67,
+     "lead": 71,
+     "draw": 0.5251305222774291,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 55,
+   "groups": 54,
+   "tested": 48,
+   "declined": 0,
+   "verified": 54,
+   "extra": [
+    [
+     1,
+     5485,
+     67
+    ]
+   ],
+   "gaps": [
+    63.14553541666667,
+    85.20843333333333,
+    132.3773875
+   ],
+   "sub77": 14,
+   "pairMin": 149.87554791666668,
+   "seams": [
+    83.97014583333333
+   ]
+  },
+  {
+   "job": "2-circle",
+   "midi": "3b198a321707bf58cfc69be540cc3c79672f34fc01e31e0a62df0805198f34bb",
+   "old": "3b198a321707bf58cfc69be540cc3c79672f34fc01e31e0a62df0805198f34bb",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2891,
+     "at": 2533.656608333333,
+     "lastGap": 103.94278229166666,
+     "delay": 8.367608333333333,
+     "hold": 165.07009166666666,
+     "bass": 43,
+     "pitches": [
+      67
+     ],
+     "next": 59,
+     "lead": 67,
+     "draw": 0.5251305222774291,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 53,
+   "groups": 53,
+   "tested": 47,
+   "declined": 0,
+   "verified": 53,
+   "extra": [],
+   "gaps": [
+    67.70155833333334,
+    83.10742760416667,
+    136.9245
+   ],
+   "sub77": 17,
+   "pairMin": 149.85625833333336,
+   "seams": [
+    103.94278229166666
+   ]
+  },
+  {
+   "job": "2-fan",
+   "midi": "09839cd4c4156fbb7e429acfb8e7a603d87f55192733f4420d1c8977bb014306",
+   "old": "09839cd4c4156fbb7e429acfb8e7a603d87f55192733f4420d1c8977bb014306",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2890,
+     "at": 2532.89721875,
+     "lastGap": 109.32124791666666,
+     "delay": 7.60821875,
+     "hold": 137.708759375,
+     "bass": 43,
+     "pitches": [
+      59
+     ],
+     "next": 67,
+     "lead": 59,
+     "draw": 0.5251305222774291,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 51,
+   "groups": 51,
+   "tested": 45,
+   "declined": 0,
+   "verified": 51,
+   "extra": [],
+   "gaps": [
+    70.756434375,
+    86.36839114583333,
+    155.200053125
+   ],
+   "sub77": 11,
+   "pairMin": 149.881909375,
+   "seams": [
+    109.32124791666666
+   ]
+  },
+  {
+   "job": "2-arc",
+   "midi": "a4b9064e0647c610cbb126d44002c1f898fca48040bddbf39469c389b324261f",
+   "old": "a4b9064e0647c610cbb126d44002c1f898fca48040bddbf39469c389b324261f",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2894,
+     "at": 2535.940433333333,
+     "lastGap": 120.255990625,
+     "delay": 10.651433333333333,
+     "hold": 98.90616666666666,
+     "bass": 43,
+     "pitches": [
+      67
+     ],
+     "next": 71,
+     "lead": 67,
+     "draw": 0.5251305222774291,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 54,
+   "groups": 54,
+   "tested": 48,
+   "declined": 1,
+   "verified": 54,
+   "extra": [],
+   "gaps": [
+    66.63957083333334,
+    84.1763,
+    142.27271666666667
+   ],
+   "sub77": 15,
+   "pairMin": 149.939034375,
+   "seams": [
+    120.255990625
+   ]
+  },
+  {
+   "job": "2-neighbor",
+   "midi": "d0437799ffe474ec76bc3ada7b8696dc3b0a59e6be503b63bc95ab5fff09a658",
+   "old": "d0437799ffe474ec76bc3ada7b8696dc3b0a59e6be503b63bc95ab5fff09a658",
+   "mode": "wave",
+   "bridge": "neighbor",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 55,
+   "groups": 54,
+   "tested": 46,
+   "declined": 0,
+   "verified": 54,
+   "extra": [
+    [
+     1,
+     5485,
+     67
+    ]
+   ],
+   "gaps": [
+    63.14553541666667,
+    85.20843333333333,
+    132.3773875
+   ],
+   "sub77": 14,
+   "pairMin": 149.87554791666668,
+   "seams": [
+    83.97014583333333
+   ]
+  },
+  {
+   "job": "2-repeat",
+   "midi": "794a621ead88de5318a09cf382c01e68f72efa99e4f9ba53dba305c839bbba7b",
+   "old": "794a621ead88de5318a09cf382c01e68f72efa99e4f9ba53dba305c839bbba7b",
+   "mode": "wave",
+   "bridge": "repeat",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 54,
+   "groups": 53,
+   "tested": 45,
+   "declined": 0,
+   "verified": 53,
+   "extra": [
+    [
+     1,
+     5449,
+     59
+    ]
+   ],
+   "gaps": [
+    63.27081354166667,
+    84.615184375,
+    164.26871354166667
+   ],
+   "sub77": 14,
+   "pairMin": 149.939034375,
+   "seams": [
+    164.26871354166667
+   ]
+  },
+  {
+   "job": "3-wave",
+   "midi": "08a70b7ac131abad63bb509c5f1fe3bd229244b6d65c51bce8f18c8293b49169",
+   "old": "08a70b7ac131abad63bb509c5f1fe3bd229244b6d65c51bce8f18c8293b49169",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2912,
+     "at": 2549.6342666666665,
+     "lastGap": 83.97014583333333,
+     "delay": 24.345266666666667,
+     "hold": 146.0716,
+     "bass": 43,
+     "pitches": [
+      71
+     ],
+     "next": 67,
+     "lead": 71,
+     "draw": 0.5251305222774291,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 55,
+   "groups": 54,
+   "tested": 48,
+   "declined": 0,
+   "verified": 54,
+   "extra": [
+    [
+     1,
+     5485,
+     67
+    ]
+   ],
+   "gaps": [
+    63.14553541666667,
+    85.20843333333333,
+    132.3773875
+   ],
+   "sub77": 14,
+   "pairMin": 149.87554791666668,
+   "seams": [
+    83.97014583333333
+   ]
+  },
+  {
+   "job": "3-circle",
+   "midi": "7a4fb5cfe8e925ef9fa10e261a8ed4a3090e17070401ed3376a5e170226cb0ee",
+   "old": "7a4fb5cfe8e925ef9fa10e261a8ed4a3090e17070401ed3376a5e170226cb0ee",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2891,
+     "at": 2533.656608333333,
+     "lastGap": 103.94278229166666,
+     "delay": 8.367608333333333,
+     "hold": 165.07009166666666,
+     "bass": 43,
+     "pitches": [
+      67
+     ],
+     "next": 59,
+     "lead": 67,
+     "draw": 0.5251305222774291,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 53,
+   "groups": 53,
+   "tested": 47,
+   "declined": 0,
+   "verified": 53,
+   "extra": [],
+   "gaps": [
+    67.70155833333334,
+    83.10742760416667,
+    136.9245
+   ],
+   "sub77": 17,
+   "pairMin": 149.85625833333336,
+   "seams": [
+    103.94278229166666
+   ]
+  },
+  {
+   "job": "3-fan",
+   "midi": "bf9ec24e8bf84496d43ab1d101b093b43c75a0979bcdaf20413c9b8c157cb760",
+   "old": "bf9ec24e8bf84496d43ab1d101b093b43c75a0979bcdaf20413c9b8c157cb760",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2890,
+     "at": 2532.89721875,
+     "lastGap": 109.32124791666666,
+     "delay": 7.60821875,
+     "hold": 137.708759375,
+     "bass": 43,
+     "pitches": [
+      59
+     ],
+     "next": 67,
+     "lead": 59,
+     "draw": 0.5251305222774291,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 51,
+   "groups": 51,
+   "tested": 45,
+   "declined": 0,
+   "verified": 51,
+   "extra": [],
+   "gaps": [
+    70.756434375,
+    86.36839114583333,
+    155.200053125
+   ],
+   "sub77": 11,
+   "pairMin": 149.881909375,
+   "seams": [
+    109.32124791666666
+   ]
+  },
+  {
+   "job": "3-arc",
+   "midi": "64ddd0456ba20e8fd75a818c80d9ccdeaf7ee2ac57a99f59e6f9e9a16525d840",
+   "old": "64ddd0456ba20e8fd75a818c80d9ccdeaf7ee2ac57a99f59e6f9e9a16525d840",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2894,
+     "at": 2535.940433333333,
+     "lastGap": 120.255990625,
+     "delay": 10.651433333333333,
+     "hold": 98.90616666666666,
+     "bass": 43,
+     "pitches": [
+      67
+     ],
+     "next": 71,
+     "lead": 67,
+     "draw": 0.5251305222774291,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 54,
+   "groups": 54,
+   "tested": 48,
+   "declined": 1,
+   "verified": 54,
+   "extra": [],
+   "gaps": [
+    66.63957083333334,
+    84.1763,
+    142.27271666666667
+   ],
+   "sub77": 15,
+   "pairMin": 149.939034375,
+   "seams": [
+    120.255990625
+   ]
+  },
+  {
+   "job": "3-neighbor",
+   "midi": "059a17f23dbd4c43bb8f104ea620d465cbea53dcdb00b9cd2e62a4987b448552",
+   "old": "059a17f23dbd4c43bb8f104ea620d465cbea53dcdb00b9cd2e62a4987b448552",
+   "mode": "wave",
+   "bridge": "neighbor",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 55,
+   "groups": 54,
+   "tested": 46,
+   "declined": 0,
+   "verified": 54,
+   "extra": [
+    [
+     1,
+     5485,
+     67
+    ]
+   ],
+   "gaps": [
+    63.14553541666667,
+    85.20843333333333,
+    132.3773875
+   ],
+   "sub77": 14,
+   "pairMin": 149.87554791666668,
+   "seams": [
+    83.97014583333333
+   ]
+  },
+  {
+   "job": "3-repeat",
+   "midi": "a0f97ab7ccf38d1a2039398dbc58063d3e220e5cefeaced1bf43a226f71a2413",
+   "old": "a0f97ab7ccf38d1a2039398dbc58063d3e220e5cefeaced1bf43a226f71a2413",
+   "mode": "wave",
+   "bridge": "repeat",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 54,
+   "groups": 53,
+   "tested": 45,
+   "declined": 0,
+   "verified": 53,
+   "extra": [
+    [
+     1,
+     5449,
+     59
+    ]
+   ],
+   "gaps": [
+    63.27081354166667,
+    84.615184375,
+    164.26871354166667
+   ],
+   "sub77": 14,
+   "pairMin": 149.939034375,
+   "seams": [
+    164.26871354166667
+   ]
+  },
+  {
+   "job": "4-wave",
+   "midi": "3788c32d93204b545bc8b3ddb375ac0ea85cb17e5ac5929fda88b675d80522e6",
+   "old": "3788c32d93204b545bc8b3ddb375ac0ea85cb17e5ac5929fda88b675d80522e6",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2913,
+     "at": 2421.315103125,
+     "lastGap": 84.01684479166667,
+     "delay": 28.347103125,
+     "hold": 90.195328125,
+     "bass": 46,
+     "pitches": [
+      62
+     ],
+     "next": 65,
+     "lead": 62,
+     "draw": 0.6051864957551165,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 55,
+   "groups": 55,
+   "tested": 49,
+   "declined": 0,
+   "verified": 55,
+   "extra": [],
+   "gaps": [
+    62.707228125,
+    82.89380156249999,
+    147.89871666666667
+   ],
+   "sub77": 18,
+   "pairMin": 150.16008541666667,
+   "seams": [
+    84.01684479166667
+   ]
+  },
+  {
+   "job": "4-circle",
+   "midi": "8a868fa11656a1a48f03bc2344265d17de38a49775ea917a53cc3a9fe797e5d0",
+   "old": "8a868fa11656a1a48f03bc2344265d17de38a49775ea917a53cc3a9fe797e5d0",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2891,
+     "at": 2402.417103125,
+     "lastGap": 81.736678125,
+     "delay": 9.449103125,
+     "hold": 173.51989375,
+     "bass": 46,
+     "pitches": [
+      58
+     ],
+     "next": 62,
+     "lead": 58,
+     "draw": 0.6051864957551165,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 55,
+   "groups": 55,
+   "tested": 49,
+   "declined": 0,
+   "verified": 55,
+   "extra": [],
+   "gaps": [
+    62.707684375,
+    84.75095,
+    130.44999166666668
+   ],
+   "sub77": 18,
+   "pairMin": 149.46763125,
+   "seams": [
+    81.736678125
+   ]
+  },
+  {
+   "job": "4-fan",
+   "midi": "46930d4e2a1bbbcf6401ec4fdfcecc609a67d66764f8014356a7f33047ef603f",
+   "old": "46930d4e2a1bbbcf6401ec4fdfcecc609a67d66764f8014356a7f33047ef603f",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2895,
+     "at": 2405.857015625,
+     "lastGap": 130.87563229166668,
+     "delay": 12.889015625,
+     "hold": 152.090384375,
+     "bass": 46,
+     "pitches": [
+      65
+     ],
+     "next": 58,
+     "lead": 65,
+     "draw": 0.6051864957551165,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 56,
+   "groups": 56,
+   "tested": 50,
+   "declined": 0,
+   "verified": 56,
+   "extra": [],
+   "gaps": [
+    66.47133333333333,
+    81.42738333333334,
+    143.74425833333333
+   ],
+   "sub77": 13,
+   "pairMin": 152.053175,
+   "seams": [
+    130.87563229166668
+   ]
+  },
+  {
+   "job": "4-arc",
+   "midi": "b19d2253c34e9ca1a81ddc9a8ebabbccd48515e928b798715416e80d045965b0",
+   "old": "b19d2253c34e9ca1a81ddc9a8ebabbccd48515e928b798715416e80d045965b0",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2898,
+     "at": 2408.43271875,
+     "lastGap": 83.59783541666667,
+     "delay": 15.46471875,
+     "hold": 204.47794791666666,
+     "bass": 46,
+     "pitches": [
+      70
+     ],
+     "next": 65,
+     "lead": 70,
+     "draw": 0.6051864957551165,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 56,
+   "groups": 56,
+   "tested": 50,
+   "declined": 0,
+   "verified": 56,
+   "extra": [],
+   "gaps": [
+    62.71802604166667,
+    85.055953125,
+    122.97196666666666
+   ],
+   "sub77": 13,
+   "pairMin": 150.35143229166667,
+   "seams": [
+    83.59783541666667
+   ]
+  },
+  {
+   "job": "5-wave",
+   "midi": "c9f1510ab85be3c1f2aa91372e8207bfdf497e8b32a14a27bbe136e9612e197a",
+   "old": "c9f1510ab85be3c1f2aa91372e8207bfdf497e8b32a14a27bbe136e9612e197a",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2913,
+     "at": 2421.315103125,
+     "lastGap": 84.01684479166667,
+     "delay": 28.347103125,
+     "hold": 90.195328125,
+     "bass": 46,
+     "pitches": [
+      62
+     ],
+     "next": 65,
+     "lead": 62,
+     "draw": 0.6051864957551165,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 55,
+   "groups": 55,
+   "tested": 49,
+   "declined": 0,
+   "verified": 55,
+   "extra": [],
+   "gaps": [
+    62.707228125,
+    82.89380156249999,
+    147.89871666666667
+   ],
+   "sub77": 18,
+   "pairMin": 150.16008541666667,
+   "seams": [
+    84.01684479166667
+   ]
+  },
+  {
+   "job": "5-circle",
+   "midi": "56c302dec631cc8aedda68733825f82e46e86895c4502b946c97f44827d7b3aa",
+   "old": "56c302dec631cc8aedda68733825f82e46e86895c4502b946c97f44827d7b3aa",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2891,
+     "at": 2402.417103125,
+     "lastGap": 81.736678125,
+     "delay": 9.449103125,
+     "hold": 173.51989375,
+     "bass": 46,
+     "pitches": [
+      58
+     ],
+     "next": 62,
+     "lead": 58,
+     "draw": 0.6051864957551165,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 55,
+   "groups": 55,
+   "tested": 49,
+   "declined": 0,
+   "verified": 55,
+   "extra": [],
+   "gaps": [
+    62.707684375,
+    84.75095,
+    130.44999166666668
+   ],
+   "sub77": 18,
+   "pairMin": 149.46763125,
+   "seams": [
+    81.736678125
+   ]
+  },
+  {
+   "job": "5-fan",
+   "midi": "b0df38989fe55bf14aee64899b7faeb2902e99203944e66744820826abc0d737",
+   "old": "b0df38989fe55bf14aee64899b7faeb2902e99203944e66744820826abc0d737",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2895,
+     "at": 2405.857015625,
+     "lastGap": 130.87563229166668,
+     "delay": 12.889015625,
+     "hold": 152.090384375,
+     "bass": 46,
+     "pitches": [
+      65
+     ],
+     "next": 58,
+     "lead": 65,
+     "draw": 0.6051864957551165,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 56,
+   "groups": 56,
+   "tested": 50,
+   "declined": 0,
+   "verified": 56,
+   "extra": [],
+   "gaps": [
+    66.47133333333333,
+    81.42738333333334,
+    143.74425833333333
+   ],
+   "sub77": 13,
+   "pairMin": 152.053175,
+   "seams": [
+    130.87563229166668
+   ]
+  },
+  {
+   "job": "5-arc",
+   "midi": "2a466c91a7bd3531862899646f7cb3a972d90072663eaca8901fe79af27104bb",
+   "old": "2a466c91a7bd3531862899646f7cb3a972d90072663eaca8901fe79af27104bb",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2898,
+     "at": 2408.43271875,
+     "lastGap": 83.59783541666667,
+     "delay": 15.46471875,
+     "hold": 204.47794791666666,
+     "bass": 46,
+     "pitches": [
+      70
+     ],
+     "next": 65,
+     "lead": 70,
+     "draw": 0.6051864957551165,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 56,
+   "groups": 56,
+   "tested": 50,
+   "declined": 0,
+   "verified": 56,
+   "extra": [],
+   "gaps": [
+    62.71802604166667,
+    85.055953125,
+    122.97196666666666
+   ],
+   "sub77": 13,
+   "pairMin": 150.35143229166667,
+   "seams": [
+    83.59783541666667
+   ]
+  },
+  {
+   "job": "6-wave",
+   "midi": "12970972a8265dbe7a176fecdf370bf9e31ac1d584733b1bfd6919c0848e737a",
+   "old": "12970972a8265dbe7a176fecdf370bf9e31ac1d584733b1bfd6919c0848e737a",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2900,
+     "at": 2007.9290208333334,
+     "lastGap": 82.83756145833334,
+     "delay": 12.872020833333334,
+     "hold": 101.68896458333333,
+     "bass": 45,
+     "pitches": [
+      60
+     ],
+     "next": 64,
+     "lead": 60,
+     "draw": 0.5078085221942135,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 46,
+   "groups": 45,
+   "tested": 39,
+   "declined": 1,
+   "verified": 45,
+   "extra": [
+    [
+     0,
+     979,
+     67
+    ]
+   ],
+   "gaps": [
+    65.00370520833333,
+    80.725096875,
+    119.06619270833333
+   ],
+   "sub77": 12,
+   "pairMin": 150.32200312499998,
+   "seams": [
+    82.83756145833334
+   ]
+  },
+  {
+   "job": "6-circle",
+   "midi": "754527959ebe686e3ba1781200660b386c9b2b9a49683b83b16aa868b1d06f98",
+   "old": "754527959ebe686e3ba1781200660b386c9b2b9a49683b83b16aa868b1d06f98",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2904,
+     "at": 2010.508175,
+     "lastGap": 83.33853125,
+     "delay": 15.451175,
+     "hold": 137.129178125,
+     "bass": 45,
+     "pitches": [
+      60
+     ],
+     "next": 52,
+     "lead": 60,
+     "draw": 0.5078085221942135,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 47,
+   "groups": 44,
+   "tested": 38,
+   "declined": 1,
+   "verified": 44,
+   "extra": [
+    [
+     0,
+     1006,
+     67
+    ],
+    [
+     0,
+     1225,
+     67
+    ],
+    [
+     0,
+     1700,
+     67
+    ]
+   ],
+   "gaps": [
+    65.11644375,
+    85.205559375,
+    127.461975
+   ],
+   "sub77": 13,
+   "pairMin": 150.32200312499998,
+   "seams": [
+    83.33853125
+   ]
+  },
+  {
+   "job": "6-fan",
+   "midi": "c7966375596881679a1864243babbd178b666ce61dde5e88f7e683d1f0276dc5",
+   "old": "c7966375596881679a1864243babbd178b666ce61dde5e88f7e683d1f0276dc5",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2926,
+     "at": 2025.9051270833334,
+     "lastGap": 87.65183333333333,
+     "delay": 30.848127083333335,
+     "hold": 172.34714479166666,
+     "bass": 45,
+     "pitches": [
+      60
+     ],
+     "next": 52,
+     "lead": 60,
+     "draw": 0.5078085221942135,
+     "join": 0.010058342065468701,
+     "moved": 1,
+     "prior": 0.0007346155102009434,
+     "sizes": "12121211",
+     "three": 0.004880391381366762,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 51,
+   "groups": 44,
+   "tested": 38,
+   "declined": 0,
+   "verified": 44,
+   "extra": [
+    [
+     0,
+     905,
+     59
+    ],
+    [
+     0,
+     1176,
+     67
+    ],
+    [
+     0,
+     1457,
+     67
+    ],
+    [
+     0,
+     1749,
+     59
+    ],
+    [
+     0,
+     1993,
+     67
+    ],
+    [
+     0,
+     2233,
+     67
+    ],
+    [
+     0,
+     2581,
+     59
+    ]
+   ],
+   "gaps": [
+    67.06114583333333,
+    82.485209375,
+    148.936546875
+   ],
+   "sub77": 9,
+   "pairMin": 150.21696666666668,
+   "seams": [
+    87.65183333333333
+   ]
+  },
+  {
+   "job": "6-arc",
+   "midi": "aca157eb5a4a69cd33004124df362823300ce3a461af177c6ccfb274326ee486",
+   "old": "aca157eb5a4a69cd33004124df362823300ce3a461af177c6ccfb274326ee486",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2899,
+     "at": 2007.286825,
+     "lastGap": 129.99360625,
+     "delay": 12.229825,
+     "hold": 122.29825,
+     "bass": 45,
+     "pitches": [
+      60
+     ],
+     "next": 64,
+     "lead": 60,
+     "draw": 0.5078085221942135,
+     "join": 0.010058342065468701,
+     "moved": 1,
+     "prior": 0.0007346155102009434,
+     "sizes": "12121211",
+     "three": 0.004880391381366762,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 50,
+   "groups": 43,
+   "tested": 37,
+   "declined": 0,
+   "verified": 43,
+   "extra": [
+    [
+     0,
+     1073,
+     55
+    ],
+    [
+     0,
+     1290,
+     55
+    ],
+    [
+     0,
+     1521,
+     62
+    ],
+    [
+     0,
+     1754,
+     55
+    ],
+    [
+     0,
+     1976,
+     55
+    ],
+    [
+     0,
+     2198,
+     62
+    ],
+    [
+     0,
+     2422,
+     55
+    ]
+   ],
+   "gaps": [
+    63.723825,
+    82.434646875,
+    129.99360625
+   ],
+   "sub77": 10,
+   "pairMin": 149.976275,
+   "seams": [
+    129.99360625
+   ]
+  },
+  {
+   "job": "7-wave",
+   "midi": "1add2bee1b546e516e26d66abe1d7ac775773abee9ebce1faef22e24116c09a4",
+   "old": "1add2bee1b546e516e26d66abe1d7ac775773abee9ebce1faef22e24116c09a4",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2900,
+     "at": 2007.9290208333334,
+     "lastGap": 82.83756145833334,
+     "delay": 12.872020833333334,
+     "hold": 101.68896458333333,
+     "bass": 45,
+     "pitches": [
+      60
+     ],
+     "next": 64,
+     "lead": 60,
+     "draw": 0.5078085221942135,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 46,
+   "groups": 45,
+   "tested": 39,
+   "declined": 1,
+   "verified": 45,
+   "extra": [
+    [
+     0,
+     979,
+     67
+    ]
+   ],
+   "gaps": [
+    65.00370520833333,
+    80.725096875,
+    119.06619270833333
+   ],
+   "sub77": 12,
+   "pairMin": 150.32200312499998,
+   "seams": [
+    82.83756145833334
+   ]
+  },
+  {
+   "job": "7-circle",
+   "midi": "0f77d33b454c72169ecf5ff962bdbf787b465ff0a1c2eb1d3afaf27a35124157",
+   "old": "0f77d33b454c72169ecf5ff962bdbf787b465ff0a1c2eb1d3afaf27a35124157",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2904,
+     "at": 2010.508175,
+     "lastGap": 83.33853125,
+     "delay": 15.451175,
+     "hold": 137.129178125,
+     "bass": 45,
+     "pitches": [
+      60
+     ],
+     "next": 52,
+     "lead": 60,
+     "draw": 0.5078085221942135,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 47,
+   "groups": 44,
+   "tested": 38,
+   "declined": 1,
+   "verified": 44,
+   "extra": [
+    [
+     0,
+     1006,
+     67
+    ],
+    [
+     0,
+     1225,
+     67
+    ],
+    [
+     0,
+     1700,
+     67
+    ]
+   ],
+   "gaps": [
+    65.11644375,
+    85.205559375,
+    127.461975
+   ],
+   "sub77": 13,
+   "pairMin": 150.32200312499998,
+   "seams": [
+    83.33853125
+   ]
+  },
+  {
+   "job": "7-fan",
+   "midi": "807a766d54f6034bea281b5382595fa5b46c60706684087a414a1bac27ecaa94",
+   "old": "807a766d54f6034bea281b5382595fa5b46c60706684087a414a1bac27ecaa94",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2926,
+     "at": 2025.9051270833334,
+     "lastGap": 87.65183333333333,
+     "delay": 30.848127083333335,
+     "hold": 172.34714479166666,
+     "bass": 45,
+     "pitches": [
+      60
+     ],
+     "next": 52,
+     "lead": 60,
+     "draw": 0.5078085221942135,
+     "join": 0.010058342065468701,
+     "moved": 1,
+     "prior": 0.0007346155102009434,
+     "sizes": "12121211",
+     "three": 0.004880391381366762,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 51,
+   "groups": 44,
+   "tested": 38,
+   "declined": 0,
+   "verified": 44,
+   "extra": [
+    [
+     0,
+     905,
+     59
+    ],
+    [
+     0,
+     1176,
+     67
+    ],
+    [
+     0,
+     1457,
+     67
+    ],
+    [
+     0,
+     1749,
+     59
+    ],
+    [
+     0,
+     1993,
+     67
+    ],
+    [
+     0,
+     2233,
+     67
+    ],
+    [
+     0,
+     2581,
+     59
+    ]
+   ],
+   "gaps": [
+    67.06114583333333,
+    82.485209375,
+    148.936546875
+   ],
+   "sub77": 9,
+   "pairMin": 150.21696666666668,
+   "seams": [
+    87.65183333333333
+   ]
+  },
+  {
+   "job": "7-arc",
+   "midi": "96f7cebafd272b5b49ec7e47add047f4a5daacda418e6a91ed4b89ecd6f643ba",
+   "old": "96f7cebafd272b5b49ec7e47add047f4a5daacda418e6a91ed4b89ecd6f643ba",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2899,
+     "at": 2007.286825,
+     "lastGap": 129.99360625,
+     "delay": 12.229825,
+     "hold": 122.29825,
+     "bass": 45,
+     "pitches": [
+      60
+     ],
+     "next": 64,
+     "lead": 60,
+     "draw": 0.5078085221942135,
+     "join": 0.010058342065468701,
+     "moved": 1,
+     "prior": 0.0007346155102009434,
+     "sizes": "12121211",
+     "three": 0.004880391381366762,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 50,
+   "groups": 43,
+   "tested": 37,
+   "declined": 0,
+   "verified": 43,
+   "extra": [
+    [
+     0,
+     1073,
+     55
+    ],
+    [
+     0,
+     1290,
+     55
+    ],
+    [
+     0,
+     1521,
+     62
+    ],
+    [
+     0,
+     1754,
+     55
+    ],
+    [
+     0,
+     1976,
+     55
+    ],
+    [
+     0,
+     2198,
+     62
+    ],
+    [
+     0,
+     2422,
+     55
+    ]
+   ],
+   "gaps": [
+    63.723825,
+    82.434646875,
+    129.99360625
+   ],
+   "sub77": 10,
+   "pairMin": 149.976275,
+   "seams": [
+    129.99360625
+   ]
+  },
+  {
+   "job": "8-ordinary",
+   "midi": "1fad6b32e90547680172b1146e07bd12d62da08d3e3b9df59abeb5c28dcbfebe",
+   "old": "1fad6b32e90547680172b1146e07bd12d62da08d3e3b9df59abeb5c28dcbfebe",
+   "mode": "circle",
+   "bridge": "repeat",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 2,
+     "t": 7723,
+     "at": 5646.759892708334,
+     "lastGap": 83.19309270833334,
+     "delay": 32.843892708333335,
+     "hold": 205.46528229166665,
+     "bass": 50,
+     "pitches": [
+      74
+     ],
+     "next": 77,
+     "lead": 74,
+     "draw": 0.3886060627049588,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 98,
+   "groups": 98,
+   "tested": 88,
+   "declined": 2,
+   "verified": 98,
+   "extra": [],
+   "gaps": [
+    62.63253958333333,
+    82.38062708333334,
+    163.0437875
+   ],
+   "sub77": 31,
+   "pairMin": 149.4741875,
+   "seams": [
+    163.0437875,
+    83.19309270833334
+   ]
+  },
+  {
+   "job": "8-wave",
+   "midi": "c1290b122d7711cf9a2ebfae0c71c49133222372259752d7bd557f60f939f643",
+   "old": "c1290b122d7711cf9a2ebfae0c71c49133222372259752d7bd557f60f939f643",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3848,
+     "at": 2599.2452916666666,
+     "lastGap": 108.91945,
+     "delay": 6.281291666666666,
+     "hold": 99.71550520833334,
+     "bass": 53,
+     "pitches": [
+      77
+     ],
+     "next": 72,
+     "lead": 77,
+     "draw": 0.555233260666535,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 64,
+   "groups": 64,
+   "tested": 58,
+   "declined": 1,
+   "verified": 64,
+   "extra": [],
+   "gaps": [
+    64.8241,
+    83.73112916666666,
+    152.32132291666667
+   ],
+   "sub77": 20,
+   "pairMin": 149.90573125,
+   "seams": [
+    108.91945
+   ]
+  },
+  {
+   "job": "8-circle",
+   "midi": "bd8b2175a432b13930e0019886856e2e66e7667229a97a3bb907d961be3596dc",
+   "old": "bd8b2175a432b13930e0019886856e2e66e7667229a97a3bb907d961be3596dc",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3876,
+     "at": 2621.22655,
+     "lastGap": 87.68464166666666,
+     "delay": 28.26255,
+     "hold": 183.706575,
+     "bass": 53,
+     "pitches": [
+      77
+     ],
+     "next": 81,
+     "lead": 77,
+     "draw": 0.555233260666535,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 65,
+   "groups": 65,
+   "tested": 59,
+   "declined": 1,
+   "verified": 65,
+   "extra": [],
+   "gaps": [
+    62.80566666666667,
+    83.055878125,
+    125.61133333333333
+   ],
+   "sub77": 21,
+   "pairMin": 149.90573125,
+   "seams": [
+    87.68464166666666
+   ]
+  },
+  {
+   "job": "8-fan",
+   "midi": "9a7bc3d133d8adff15a1c0187fef594b8c470cfc9d175b6e03f53f0f06ec32f0",
+   "old": "9a7bc3d133d8adff15a1c0187fef594b8c470cfc9d175b6e03f53f0f06ec32f0",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3897,
+     "at": 2637.712028125,
+     "lastGap": 88.63934583333334,
+     "delay": 44.748028125,
+     "hold": 224.52519375,
+     "bass": 53,
+     "pitches": [
+      77
+     ],
+     "next": 72,
+     "lead": 77,
+     "draw": 0.555233260666535,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 63,
+   "groups": 63,
+   "tested": 57,
+   "declined": 1,
+   "verified": 63,
+   "extra": [],
+   "gaps": [
+    63.589303125,
+    83.055878125,
+    137.07596145833332
+   ],
+   "sub77": 18,
+   "pairMin": 149.90573125,
+   "seams": [
+    88.63934583333334
+   ]
+  },
+  {
+   "job": "8-arc",
+   "midi": "2ddaac71b2ef2e69a8d6e13d65115c17f2d862882fa6d662022c3fc9cc53045c",
+   "old": "2ddaac71b2ef2e69a8d6e13d65115c17f2d862882fa6d662022c3fc9cc53045c",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3888,
+     "at": 2630.65125,
+     "lastGap": 91.70733333333334,
+     "delay": 37.68725,
+     "hold": 150.749,
+     "bass": 53,
+     "pitches": [
+      77
+     ],
+     "next": 81,
+     "lead": 77,
+     "draw": 0.555233260666535,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 64,
+   "groups": 63,
+   "tested": 57,
+   "declined": 0,
+   "verified": 63,
+   "extra": [
+    [
+     0,
+     1083,
+     76
+    ]
+   ],
+   "gaps": [
+    62.812083333333334,
+    85.66917291666667,
+    140.45221666666666
+   ],
+   "sub77": 14,
+   "pairMin": 149.90573125,
+   "seams": [
+    91.70733333333334
+   ]
+  },
+  {
+   "job": "8-neighbor",
+   "midi": "a5e42675e4587240296c4141a0fd6de8d5911686e74c107f877c29983d7a4f44",
+   "old": "a5e42675e4587240296c4141a0fd6de8d5911686e74c107f877c29983d7a4f44",
+   "mode": "wave",
+   "bridge": "neighbor",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 64,
+   "groups": 64,
+   "tested": 56,
+   "declined": 1,
+   "verified": 64,
+   "extra": [],
+   "gaps": [
+    64.8241,
+    82.38062708333334,
+    152.32132291666667
+   ],
+   "sub77": 20,
+   "pairMin": 149.90573125,
+   "seams": [
+    125.407840625
+   ]
+  },
+  {
+   "job": "8-repeat",
+   "midi": "b614a628f12b652f846c98fa66366f64665a13d10036c3f48abee55d5d0a71db",
+   "old": "b614a628f12b652f846c98fa66366f64665a13d10036c3f48abee55d5d0a71db",
+   "mode": "wave",
+   "bridge": "repeat",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 64,
+   "groups": 64,
+   "tested": 56,
+   "declined": 1,
+   "verified": 64,
+   "extra": [],
+   "gaps": [
+    64.8241,
+    81.81355,
+    156.91830208333334
+   ],
+   "sub77": 20,
+   "pairMin": 149.90573125,
+   "seams": [
+    156.91830208333334
+   ]
+  },
+  {
+   "job": "9-wave",
+   "midi": "17d05237e2879497a3d14b17e4c9e9b1edd866bbbbaea0bc5fbfd4409dc6b524",
+   "old": "17d05237e2879497a3d14b17e4c9e9b1edd866bbbbaea0bc5fbfd4409dc6b524",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3848,
+     "at": 2599.2452916666666,
+     "lastGap": 108.91945,
+     "delay": 6.281291666666666,
+     "hold": 99.71550520833334,
+     "bass": 53,
+     "pitches": [
+      77
+     ],
+     "next": 72,
+     "lead": 77,
+     "draw": 0.555233260666535,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 64,
+   "groups": 64,
+   "tested": 58,
+   "declined": 1,
+   "verified": 64,
+   "extra": [],
+   "gaps": [
+    64.8241,
+    83.73112916666666,
+    152.32132291666667
+   ],
+   "sub77": 20,
+   "pairMin": 149.90573125,
+   "seams": [
+    108.91945
+   ]
+  },
+  {
+   "job": "9-circle",
+   "midi": "e24146f13808405a6fbb612e461146f8e8525c0b65fe26c6a919a617316cd714",
+   "old": "e24146f13808405a6fbb612e461146f8e8525c0b65fe26c6a919a617316cd714",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3876,
+     "at": 2621.22655,
+     "lastGap": 87.68464166666666,
+     "delay": 28.26255,
+     "hold": 183.706575,
+     "bass": 53,
+     "pitches": [
+      77
+     ],
+     "next": 81,
+     "lead": 77,
+     "draw": 0.555233260666535,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 65,
+   "groups": 65,
+   "tested": 59,
+   "declined": 1,
+   "verified": 65,
+   "extra": [],
+   "gaps": [
+    62.80566666666667,
+    83.055878125,
+    125.61133333333333
+   ],
+   "sub77": 21,
+   "pairMin": 149.90573125,
+   "seams": [
+    87.68464166666666
+   ]
+  },
+  {
+   "job": "9-fan",
+   "midi": "4f46b0fc0655b86b6707941d7fdd54de8d19a3f1adae91abd9692e3c54970ee1",
+   "old": "4f46b0fc0655b86b6707941d7fdd54de8d19a3f1adae91abd9692e3c54970ee1",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3897,
+     "at": 2637.712028125,
+     "lastGap": 88.63934583333334,
+     "delay": 44.748028125,
+     "hold": 224.52519375,
+     "bass": 53,
+     "pitches": [
+      77
+     ],
+     "next": 72,
+     "lead": 77,
+     "draw": 0.555233260666535,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 63,
+   "groups": 63,
+   "tested": 57,
+   "declined": 1,
+   "verified": 63,
+   "extra": [],
+   "gaps": [
+    63.589303125,
+    83.055878125,
+    137.07596145833332
+   ],
+   "sub77": 18,
+   "pairMin": 149.90573125,
+   "seams": [
+    88.63934583333334
+   ]
+  },
+  {
+   "job": "9-arc",
+   "midi": "5a92335155ad34e3ac499da107f5a52d1a409d017331998c2d4a634ea3b05c3a",
+   "old": "5a92335155ad34e3ac499da107f5a52d1a409d017331998c2d4a634ea3b05c3a",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3888,
+     "at": 2630.65125,
+     "lastGap": 91.70733333333334,
+     "delay": 37.68725,
+     "hold": 150.749,
+     "bass": 53,
+     "pitches": [
+      77
+     ],
+     "next": 81,
+     "lead": 77,
+     "draw": 0.555233260666535,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 64,
+   "groups": 63,
+   "tested": 57,
+   "declined": 0,
+   "verified": 63,
+   "extra": [
+    [
+     0,
+     1083,
+     76
+    ]
+   ],
+   "gaps": [
+    62.812083333333334,
+    85.66917291666667,
+    140.45221666666666
+   ],
+   "sub77": 14,
+   "pairMin": 149.90573125,
+   "seams": [
+    91.70733333333334
+   ]
+  },
+  {
+   "job": "9-neighbor",
+   "midi": "03dc5fcdf3eb5bfbd88e391f535c09c21c17ab42f95dbe7d3d7f33300c9e6f17",
+   "old": "03dc5fcdf3eb5bfbd88e391f535c09c21c17ab42f95dbe7d3d7f33300c9e6f17",
+   "mode": "wave",
+   "bridge": "neighbor",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 64,
+   "groups": 64,
+   "tested": 56,
+   "declined": 1,
+   "verified": 64,
+   "extra": [],
+   "gaps": [
+    64.8241,
+    82.38062708333334,
+    152.32132291666667
+   ],
+   "sub77": 20,
+   "pairMin": 149.90573125,
+   "seams": [
+    125.407840625
+   ]
+  },
+  {
+   "job": "9-repeat",
+   "midi": "4db6eb59a98e41847780b07fb8b78a1d9bd72d0f4bc5abd914d693f434dad7e5",
+   "old": "4db6eb59a98e41847780b07fb8b78a1d9bd72d0f4bc5abd914d693f434dad7e5",
+   "mode": "wave",
+   "bridge": "repeat",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 64,
+   "groups": 64,
+   "tested": 56,
+   "declined": 1,
+   "verified": 64,
+   "extra": [],
+   "gaps": [
+    64.8241,
+    81.81355,
+    156.91830208333334
+   ],
+   "sub77": 20,
+   "pairMin": 149.90573125,
+   "seams": [
+    156.91830208333334
+   ]
+  },
+  {
+   "job": "10-wave",
+   "midi": "b100fabf41d0041dbbcaab8553edc45f0f13211992ffa607b5268713e3ec3701",
+   "old": "b100fabf41d0041dbbcaab8553edc45f0f13211992ffa607b5268713e3ec3701",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3855,
+     "at": 3066.467921875,
+     "lastGap": 140.53058854166667,
+     "delay": 13.315921875,
+     "hold": 133.15921875,
+     "bass": 46,
+     "pitches": [
+      82
+     ],
+     "next": 77,
+     "lead": 82,
+     "draw": 0.49775716181822005,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 74,
+   "groups": 74,
+   "tested": 68,
+   "declined": 0,
+   "verified": 74,
+   "extra": [],
+   "gaps": [
+    62.812241666666665,
+    82.68953333333333,
+    150.026053125
+   ],
+   "sub77": 19,
+   "pairMin": 150.272325,
+   "seams": [
+    140.53058854166667
+   ]
+  },
+  {
+   "job": "10-circle",
+   "midi": "2db140b5a6b9274b167127d32a35c6592878f08cf02c88c57225238f97e49938",
+   "old": "2db140b5a6b9274b167127d32a35c6592878f08cf02c88c57225238f97e49938",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3855,
+     "at": 3066.469578125,
+     "lastGap": 135.76169479166666,
+     "delay": 13.317578125,
+     "hold": 220.18395833333332,
+     "bass": 46,
+     "pitches": [
+      82
+     ],
+     "next": 74,
+     "lead": 82,
+     "draw": 0.49775716181822005,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 72,
+   "groups": 72,
+   "tested": 66,
+   "declined": 0,
+   "verified": 72,
+   "extra": [],
+   "gaps": [
+    62.812241666666665,
+    87.00817708333334,
+    152.70822916666665
+   ],
+   "sub77": 19,
+   "pairMin": 150.04471354166668,
+   "seams": [
+    135.76169479166666
+   ]
+  },
+  {
+   "job": "10-fan",
+   "midi": "5c99ebfc8087d00d50fd2eb9780cbd11c25642d9dc426eb5ba331c1fd0df1eb7",
+   "old": "5c99ebfc8087d00d50fd2eb9780cbd11c25642d9dc426eb5ba331c1fd0df1eb7",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3852,
+     "at": 3063.8041125,
+     "lastGap": 130.71095416666665,
+     "delay": 10.6521125,
+     "hold": 194.401053125,
+     "bass": 46,
+     "pitches": [
+      82
+     ],
+     "next": 74,
+     "lead": 82,
+     "draw": 0.49775716181822005,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 74,
+   "groups": 74,
+   "tested": 68,
+   "declined": 0,
+   "verified": 74,
+   "extra": [],
+   "gaps": [
+    63.912675,
+    83.484625,
+    130.71095416666665
+   ],
+   "sub77": 22,
+   "pairMin": 149.47723333333334,
+   "seams": [
+    130.71095416666665
+   ]
+  },
+  {
+   "job": "10-arc",
+   "midi": "7a2580c19aaa0b014233815d67f7fd20630bf890b4280d71deb6291b68cdd4be",
+   "old": "7a2580c19aaa0b014233815d67f7fd20630bf890b4280d71deb6291b68cdd4be",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3856,
+     "at": 3067.354283333333,
+     "lastGap": 143.00713333333334,
+     "delay": 14.202283333333334,
+     "hold": 214.80953541666668,
+     "bass": 46,
+     "pitches": [
+      82
+     ],
+     "next": 77,
+     "lead": 82,
+     "draw": 0.49775716181822005,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 73,
+   "groups": 73,
+   "tested": 67,
+   "declined": 0,
+   "verified": 73,
+   "extra": [],
+   "gaps": [
+    64.79791770833333,
+    82.99459322916667,
+    143.00713333333334
+   ],
+   "sub77": 19,
+   "pairMin": 150.01161770833335,
+   "seams": [
+    143.00713333333334
+   ]
+  },
+  {
+   "job": "10-neighbor",
+   "midi": "f11d6ad387c36d89a1299a7975150bc250d9f4a8a86f0eb207867ab4dcfbb288",
+   "old": "f11d6ad387c36d89a1299a7975150bc250d9f4a8a86f0eb207867ab4dcfbb288",
+   "mode": "wave",
+   "bridge": "neighbor",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 74,
+   "groups": 74,
+   "tested": 66,
+   "declined": 0,
+   "verified": 74,
+   "extra": [],
+   "gaps": [
+    62.812241666666665,
+    82.68953333333333,
+    150.29559791666668
+   ],
+   "sub77": 18,
+   "pairMin": 150.272325,
+   "seams": [
+    150.29559791666668
+   ]
+  },
+  {
+   "job": "10-repeat",
+   "midi": "9e2ab5c87d57513cb403510e00a88359114adca72ed35567b6c850a66f902728",
+   "old": "9e2ab5c87d57513cb403510e00a88359114adca72ed35567b6c850a66f902728",
+   "mode": "wave",
+   "bridge": "repeat",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 74,
+   "groups": 74,
+   "tested": 66,
+   "declined": 0,
+   "verified": 74,
+   "extra": [],
+   "gaps": [
+    62.812241666666665,
+    82.71710625,
+    156.56589791666667
+   ],
+   "sub77": 18,
+   "pairMin": 150.272325,
+   "seams": [
+    156.56589791666667
+   ]
+  },
+  {
+   "job": "11-wave",
+   "midi": "6f9399ba751a8105a3fea00f1491b2af86a98fea85cf482c5640aa87ec8acdfa",
+   "old": "6f9399ba751a8105a3fea00f1491b2af86a98fea85cf482c5640aa87ec8acdfa",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3855,
+     "at": 3066.467921875,
+     "lastGap": 140.53058854166667,
+     "delay": 13.315921875,
+     "hold": 133.15921875,
+     "bass": 46,
+     "pitches": [
+      82
+     ],
+     "next": 77,
+     "lead": 82,
+     "draw": 0.49775716181822005,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 74,
+   "groups": 74,
+   "tested": 68,
+   "declined": 0,
+   "verified": 74,
+   "extra": [],
+   "gaps": [
+    62.812241666666665,
+    82.68953333333333,
+    150.026053125
+   ],
+   "sub77": 19,
+   "pairMin": 150.272325,
+   "seams": [
+    140.53058854166667
+   ]
+  },
+  {
+   "job": "11-circle",
+   "midi": "825af3ac150b41c59378d2401e5598bc8a6ad5a18f475ff90af7b239d4fe157f",
+   "old": "825af3ac150b41c59378d2401e5598bc8a6ad5a18f475ff90af7b239d4fe157f",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3855,
+     "at": 3066.469578125,
+     "lastGap": 135.76169479166666,
+     "delay": 13.317578125,
+     "hold": 220.18395833333332,
+     "bass": 46,
+     "pitches": [
+      82
+     ],
+     "next": 74,
+     "lead": 82,
+     "draw": 0.49775716181822005,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 72,
+   "groups": 72,
+   "tested": 66,
+   "declined": 0,
+   "verified": 72,
+   "extra": [],
+   "gaps": [
+    62.812241666666665,
+    87.00817708333334,
+    152.70822916666665
+   ],
+   "sub77": 19,
+   "pairMin": 150.04471354166668,
+   "seams": [
+    135.76169479166666
+   ]
+  },
+  {
+   "job": "11-fan",
+   "midi": "a16b8bdfead215f76d8655233da878cce63382b9b8a1d26581727c4702d89db2",
+   "old": "a16b8bdfead215f76d8655233da878cce63382b9b8a1d26581727c4702d89db2",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3852,
+     "at": 3063.8041125,
+     "lastGap": 130.71095416666665,
+     "delay": 10.6521125,
+     "hold": 194.401053125,
+     "bass": 46,
+     "pitches": [
+      82
+     ],
+     "next": 74,
+     "lead": 82,
+     "draw": 0.49775716181822005,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 74,
+   "groups": 74,
+   "tested": 68,
+   "declined": 0,
+   "verified": 74,
+   "extra": [],
+   "gaps": [
+    63.912675,
+    83.484625,
+    130.71095416666665
+   ],
+   "sub77": 22,
+   "pairMin": 149.47723333333334,
+   "seams": [
+    130.71095416666665
+   ]
+  },
+  {
+   "job": "11-arc",
+   "midi": "51eadaadf3038de0fe59a804028bc99c81cdfe004b1d86dee82a3ec49491bdf5",
+   "old": "51eadaadf3038de0fe59a804028bc99c81cdfe004b1d86dee82a3ec49491bdf5",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3856,
+     "at": 3067.354283333333,
+     "lastGap": 143.00713333333334,
+     "delay": 14.202283333333334,
+     "hold": 214.80953541666668,
+     "bass": 46,
+     "pitches": [
+      82
+     ],
+     "next": 77,
+     "lead": 82,
+     "draw": 0.49775716181822005,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 73,
+   "groups": 73,
+   "tested": 67,
+   "declined": 0,
+   "verified": 73,
+   "extra": [],
+   "gaps": [
+    64.79791770833333,
+    82.99459322916667,
+    143.00713333333334
+   ],
+   "sub77": 19,
+   "pairMin": 150.01161770833335,
+   "seams": [
+    143.00713333333334
+   ]
+  },
+  {
+   "job": "11-neighbor",
+   "midi": "abb85bbe36d6feae26976237971ce566ad0c360b3f98bfa5956d4e2f6c74bc93",
+   "old": "abb85bbe36d6feae26976237971ce566ad0c360b3f98bfa5956d4e2f6c74bc93",
+   "mode": "wave",
+   "bridge": "neighbor",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 74,
+   "groups": 74,
+   "tested": 66,
+   "declined": 0,
+   "verified": 74,
+   "extra": [],
+   "gaps": [
+    62.812241666666665,
+    82.68953333333333,
+    150.29559791666668
+   ],
+   "sub77": 18,
+   "pairMin": 150.272325,
+   "seams": [
+    150.29559791666668
+   ]
+  },
+  {
+   "job": "11-repeat",
+   "midi": "bbcadb04f2b1e55a239825fdc03a369d33d5340e9ba9ee6e6b9526545900786b",
+   "old": "bbcadb04f2b1e55a239825fdc03a369d33d5340e9ba9ee6e6b9526545900786b",
+   "mode": "wave",
+   "bridge": "repeat",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 74,
+   "groups": 74,
+   "tested": 66,
+   "declined": 0,
+   "verified": 74,
+   "extra": [],
+   "gaps": [
+    62.812241666666665,
+    82.71710625,
+    156.56589791666667
+   ],
+   "sub77": 18,
+   "pairMin": 150.272325,
+   "seams": [
+    156.56589791666667
+   ]
+  },
+  {
+   "job": "12-wave",
+   "midi": "7020d6fd5b7d6f905f16965af8cd3e71c92d54a384a4b40134ec29766a695ca5",
+   "old": "7020d6fd5b7d6f905f16965af8cd3e71c92d54a384a4b40134ec29766a695ca5",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3854,
+     "at": 2789.784852083333,
+     "lastGap": 102.98898541666667,
+     "delay": 10.340852083333333,
+     "hold": 192.783028125,
+     "bass": 50,
+     "pitches": [
+      62
+     ],
+     "next": 65,
+     "lead": 62,
+     "draw": 0.3701547864592961,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 65,
+   "groups": 64,
+   "tested": 58,
+   "declined": 2,
+   "verified": 64,
+   "extra": [
+    [
+     1,
+     5699,
+     62
+    ]
+   ],
+   "gaps": [
+    70.17006770833333,
+    86.13381145833333,
+    128.83881041666666
+   ],
+   "sub77": 9,
+   "pairMin": 154.37414895833334,
+   "seams": [
+    102.98898541666667
+   ]
+  },
+  {
+   "job": "12-circle",
+   "midi": "c0753e248fddfb818dabd467edfbb6b32e8a420a377aa0fb8e4abdd466a6dd55",
+   "old": "c0753e248fddfb818dabd467edfbb6b32e8a420a377aa0fb8e4abdd466a6dd55",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3856,
+     "at": 2791.2625166666667,
+     "lastGap": 129.80012395833333,
+     "delay": 11.818516666666667,
+     "hold": 297.67888854166665,
+     "bass": 50,
+     "pitches": [
+      62
+     ],
+     "next": 65,
+     "lead": 62,
+     "draw": 0.3701547864592961,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 62,
+   "groups": 62,
+   "tested": 56,
+   "declined": 2,
+   "verified": 62,
+   "extra": [],
+   "gaps": [
+    62.78586979166667,
+    87.58143854166667,
+    155.11803125
+   ],
+   "sub77": 18,
+   "pairMin": 149.94743020833334,
+   "seams": [
+    129.80012395833333
+   ]
+  },
+  {
+   "job": "12-fan",
+   "midi": "05572cfccd9c6bf26f505dada0a252cab8239165b825e2e280d257fcdfe67636",
+   "old": "05572cfccd9c6bf26f505dada0a252cab8239165b825e2e280d257fcdfe67636",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3851,
+     "at": 2787.56853125,
+     "lastGap": 106.56317291666667,
+     "delay": 8.12453125,
+     "hold": 137.3784375,
+     "bass": 50,
+     "pitches": [
+      62
+     ],
+     "next": 69,
+     "lead": 62,
+     "draw": 0.3701547864592961,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 65,
+   "groups": 64,
+   "tested": 58,
+   "declined": 2,
+   "verified": 64,
+   "extra": [
+    [
+     1,
+     5735,
+     62
+    ]
+   ],
+   "gaps": [
+    62.971778125,
+    83.46109375,
+    127.77671875
+   ],
+   "sub77": 21,
+   "pairMin": 149.829403125,
+   "seams": [
+    106.56317291666667
+   ]
+  },
+  {
+   "job": "12-arc",
+   "midi": "44e46cef80d7fcf5f2917de6a4c84cd0352ed94d2d4b7b18d7195419bbdd9230",
+   "old": "44e46cef80d7fcf5f2917de6a4c84cd0352ed94d2d4b7b18d7195419bbdd9230",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3848,
+     "at": 2785.3528333333334,
+     "lastGap": 86.97595,
+     "delay": 5.908833333333333,
+     "hold": 154.36827083333333,
+     "bass": 50,
+     "pitches": [
+      62
+     ],
+     "next": 65,
+     "lead": 62,
+     "draw": 0.3701547864592961,
+     "join": 0.06172870295971017,
+     "moved": 1,
+     "prior": 0.004737604096904677,
+     "sizes": "11111211",
+     "three": 0.029951281030874372,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 65,
+   "groups": 63,
+   "tested": 57,
+   "declined": 1,
+   "verified": 63,
+   "extra": [
+    [
+     0,
+     3521,
+     64
+    ],
+    [
+     1,
+     5765,
+     62
+    ]
+   ],
+   "gaps": [
+    62.78135416666667,
+    87.06562083333333,
+    148.38177604166665
+   ],
+   "sub77": 20,
+   "pairMin": 149.829403125,
+   "seams": [
+    86.97595
+   ]
+  },
+  {
+   "job": "13-wave",
+   "midi": "5b19f66b4ef7fd0665571d07f48d7095cd15fc6de75ed1221783fee2648416b4",
+   "old": "5b19f66b4ef7fd0665571d07f48d7095cd15fc6de75ed1221783fee2648416b4",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3854,
+     "at": 2789.785158333333,
+     "lastGap": 102.98929166666667,
+     "delay": 10.341158333333333,
+     "hold": 116.70735833333333,
+     "bass": 50,
+     "pitches": [
+      77
+     ],
+     "next": 74,
+     "lead": 77,
+     "draw": 0.3701547864592961,
+     "join": 0.36347244059162004,
+     "moved": 1,
+     "prior": 0.039676581305684425,
+     "sizes": "11112111",
+     "three": 0.17635985681155347,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 65,
+   "groups": 64,
+   "tested": 58,
+   "declined": 1,
+   "verified": 64,
+   "extra": [
+    [
+     0,
+     3310,
+     72
+    ]
+   ],
+   "gaps": [
+    62.971778125,
+    86.13381145833333,
+    149.10558958333334
+   ],
+   "sub77": 16,
+   "pairMin": 149.829403125,
+   "seams": [
+    102.98929166666667
+   ]
+  },
+  {
+   "job": "13-circle",
+   "midi": "0f82357bab49d57ef936fc5d9e71c5fb10e8c1c6ed19569baa15af2665842bc4",
+   "old": "0f82357bab49d57ef936fc5d9e71c5fb10e8c1c6ed19569baa15af2665842bc4",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3856,
+     "at": 2791.2625166666667,
+     "lastGap": 129.80012395833333,
+     "delay": 11.818516666666667,
+     "hold": 297.67888854166665,
+     "bass": 50,
+     "pitches": [
+      62
+     ],
+     "next": 65,
+     "lead": 62,
+     "draw": 0.3701547864592961,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 62,
+   "groups": 62,
+   "tested": 56,
+   "declined": 2,
+   "verified": 62,
+   "extra": [],
+   "gaps": [
+    62.78586979166667,
+    87.58143854166667,
+    155.11803125
+   ],
+   "sub77": 18,
+   "pairMin": 149.94743020833334,
+   "seams": [
+    129.80012395833333
+   ]
+  },
+  {
+   "job": "13-fan",
+   "midi": "d0321dcd6ffcc44aacdb0cab652c38de14e2124299498a3e475aae6ee9048f64",
+   "old": "d0321dcd6ffcc44aacdb0cab652c38de14e2124299498a3e475aae6ee9048f64",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3851,
+     "at": 2787.56853125,
+     "lastGap": 106.56317291666667,
+     "delay": 8.12453125,
+     "hold": 137.3784375,
+     "bass": 50,
+     "pitches": [
+      62
+     ],
+     "next": 69,
+     "lead": 62,
+     "draw": 0.3701547864592961,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 65,
+   "groups": 64,
+   "tested": 58,
+   "declined": 2,
+   "verified": 64,
+   "extra": [
+    [
+     1,
+     5735,
+     62
+    ]
+   ],
+   "gaps": [
+    62.971778125,
+    83.46109375,
+    127.77671875
+   ],
+   "sub77": 21,
+   "pairMin": 149.829403125,
+   "seams": [
+    106.56317291666667
+   ]
+  },
+  {
+   "job": "13-arc",
+   "midi": "4da1e4b5c18f202ff69d98723f97478887c3067e903bf0c838a2ebd493fc1eec",
+   "old": "4da1e4b5c18f202ff69d98723f97478887c3067e903bf0c838a2ebd493fc1eec",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 3848,
+     "at": 2785.3528333333334,
+     "lastGap": 86.97595,
+     "delay": 5.908833333333333,
+     "hold": 154.36827083333333,
+     "bass": 50,
+     "pitches": [
+      62
+     ],
+     "next": 65,
+     "lead": 62,
+     "draw": 0.3701547864592961,
+     "join": 0.06172870295971017,
+     "moved": 1,
+     "prior": 0.004737604096904677,
+     "sizes": "11111211",
+     "three": 0.029951281030874372,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 65,
+   "groups": 63,
+   "tested": 57,
+   "declined": 1,
+   "verified": 63,
+   "extra": [
+    [
+     0,
+     3521,
+     64
+    ],
+    [
+     1,
+     5765,
+     62
+    ]
+   ],
+   "gaps": [
+    62.78135416666667,
+    87.06562083333333,
+    148.38177604166665
+   ],
+   "sub77": 20,
+   "pairMin": 149.829403125,
+   "seams": [
+    86.97595
+   ]
+  },
+  {
+   "job": "16-wave",
+   "midi": "5b9d3d8a2b12b8d02c7d605f60ad9158db57d0e875fd6c0cf0306276345dc37e",
+   "old": "5b9d3d8a2b12b8d02c7d605f60ad9158db57d0e875fd6c0cf0306276345dc37e",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2890,
+     "at": 2247.40625,
+     "lastGap": 107.40908125,
+     "delay": 7.06025,
+     "hold": 102.373625,
+     "bass": 47,
+     "pitches": [
+      78
+     ],
+     "next": 74,
+     "lead": 78,
+     "draw": 0.31004228581346593,
+     "join": 0.06172870295971017,
+     "moved": 1,
+     "prior": 0.004737604096904677,
+     "sizes": "11111211",
+     "three": 0.029951281030874372,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 50,
+   "groups": 48,
+   "tested": 42,
+   "declined": 1,
+   "verified": 48,
+   "extra": [
+    [
+     0,
+     2479,
+     74
+    ],
+    [
+     1,
+     5359,
+     78
+    ]
+   ],
+   "gaps": [
+    66.12132291666667,
+    79.780825,
+    134.850775
+   ],
+   "sub77": 15,
+   "pairMin": 149.6773,
+   "seams": [
+    107.40908125
+   ]
+  },
+  {
+   "job": "16-circle",
+   "midi": "796ceaf745077aaf4fc5c7e9c9ab9733b82212bec9ee7cd42dba36254b3901c3",
+   "old": "796ceaf745077aaf4fc5c7e9c9ab9733b82212bec9ee7cd42dba36254b3901c3",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2899,
+     "at": 2253.7628302083335,
+     "lastGap": 84.205540625,
+     "delay": 13.416830208333334,
+     "hold": 173.71264375,
+     "bass": 47,
+     "pitches": [
+      71
+     ],
+     "next": 74,
+     "lead": 71,
+     "draw": 0.31004228581346593,
+     "join": 0.06172870295971017,
+     "moved": 1,
+     "prior": 0.004737604096904677,
+     "sizes": "11111211",
+     "three": 0.029951281030874372,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 50,
+   "groups": 49,
+   "tested": 43,
+   "declined": 2,
+   "verified": 49,
+   "extra": [
+    [
+     0,
+     2517,
+     78
+    ]
+   ],
+   "gaps": [
+    62.847257291666665,
+    85.7970984375,
+    120.751471875
+   ],
+   "sub77": 16,
+   "pairMin": 149.70357916666666,
+   "seams": [
+    84.205540625
+   ]
+  },
+  {
+   "job": "16-fan",
+   "midi": "23ab23465e468f3e06e143f79c594c28af49f86d1cba10c07af933622bc7e73b",
+   "old": "01d815f67211b1497f9711b0dd99d835a78c453f0262ac867e047704ba194185",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2892,
+     "at": 2249.0379625,
+     "lastGap": 119.15346666666667,
+     "delay": 8.6919625,
+     "hold": 155.00666458333333,
+     "bass": 47,
+     "pitches": [
+      62,
+      66,
+      71
+     ],
+     "next": 74,
+     "lead": 66,
+     "draw": 0.31004228581346593,
+     "join": 0.6966686837767632,
+     "moved": 1,
+     "prior": 0.14249739827146152,
+     "sizes": "11111121",
+     "three": 0.33802945036487053,
+     "tries": 1,
+     "want": 3
+    }
+   ],
+   "contacts": 51,
+   "groups": 48,
+   "tested": 42,
+   "declined": 1,
+   "verified": 48,
+   "extra": [
+    [
+     0,
+     2644,
+     66
+    ],
+    [
+     1,
+     2892,
+     62
+    ],
+    [
+     1,
+     2892,
+     71
+    ]
+   ],
+   "gaps": [
+    63.00973125,
+    87.90246458333333,
+    136.91003333333333
+   ],
+   "sub77": 14,
+   "pairMin": 149.93635312499998,
+   "seams": [
+    119.15346666666667
+   ]
+  },
+  {
+   "job": "16-arc",
+   "midi": "68c265e9a6a220dd6505b15ff1e8e9462b229b717768dbdead40767a7476c4ea",
+   "old": "68c265e9a6a220dd6505b15ff1e8e9462b229b717768dbdead40767a7476c4ea",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2896,
+     "at": 2251.641833333333,
+     "lastGap": 80.52874791666666,
+     "delay": 11.295833333333333,
+     "hold": 228.03463541666667,
+     "bass": 47,
+     "pitches": [
+      71
+     ],
+     "next": 74,
+     "lead": 71,
+     "draw": 0.31004228581346593,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 49,
+   "groups": 48,
+   "tested": 42,
+   "declined": 1,
+   "verified": 48,
+   "extra": [
+    [
+     1,
+     5414,
+     71
+    ]
+   ],
+   "gaps": [
+    62.833072916666666,
+    82.60078125,
+    154.0237875
+   ],
+   "sub77": 12,
+   "pairMin": 149.66979166666667,
+   "seams": [
+    80.52874791666666
+   ]
+  },
+  {
+   "job": "16-neighbor",
+   "midi": "2c973bc67b57656a5e868058e29398c7d1e608c85cfb224ce0d483a89e708538",
+   "old": "2c973bc67b57656a5e868058e29398c7d1e608c85cfb224ce0d483a89e708538",
+   "mode": "wave",
+   "bridge": "neighbor",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 49,
+   "groups": 48,
+   "tested": 40,
+   "declined": 0,
+   "verified": 48,
+   "extra": [
+    [
+     1,
+     5389,
+     66
+    ]
+   ],
+   "gaps": [
+    66.12132291666667,
+    80.48685,
+    136.262825
+   ],
+   "sub77": 15,
+   "pairMin": 149.6773,
+   "seams": [
+    123.64765625
+   ]
+  },
+  {
+   "job": "16-repeat",
+   "midi": "4055a66c157f5cb3ec00629e180eea97adc654c274570b9ace96ff2c545407d7",
+   "old": "4055a66c157f5cb3ec00629e180eea97adc654c274570b9ace96ff2c545407d7",
+   "mode": "wave",
+   "bridge": "repeat",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 49,
+   "groups": 48,
+   "tested": 40,
+   "declined": 0,
+   "verified": 48,
+   "extra": [
+    [
+     1,
+     5393,
+     66
+    ]
+   ],
+   "gaps": [
+    65.786359375,
+    80.64134375,
+    156.93924791666666
+   ],
+   "sub77": 13,
+   "pairMin": 149.96460416666667,
+   "seams": [
+    156.93924791666666
+   ]
+  },
+  {
+   "job": "17-wave",
+   "midi": "affc0d3bddcd1809d439596cd048565e51989e3380bf4bb47a4580029a62bd50",
+   "old": "affc0d3bddcd1809d439596cd048565e51989e3380bf4bb47a4580029a62bd50",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2890,
+     "at": 2247.40625,
+     "lastGap": 107.40908125,
+     "delay": 7.06025,
+     "hold": 102.373625,
+     "bass": 47,
+     "pitches": [
+      78
+     ],
+     "next": 74,
+     "lead": 78,
+     "draw": 0.31004228581346593,
+     "join": 0.06172870295971017,
+     "moved": 1,
+     "prior": 0.004737604096904677,
+     "sizes": "11111211",
+     "three": 0.029951281030874372,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 50,
+   "groups": 48,
+   "tested": 42,
+   "declined": 1,
+   "verified": 48,
+   "extra": [
+    [
+     0,
+     2479,
+     74
+    ],
+    [
+     1,
+     5359,
+     78
+    ]
+   ],
+   "gaps": [
+    66.12132291666667,
+    79.780825,
+    134.850775
+   ],
+   "sub77": 15,
+   "pairMin": 149.6773,
+   "seams": [
+    107.40908125
+   ]
+  },
+  {
+   "job": "17-circle",
+   "midi": "2a15ea835fe5eac4cbe8a1ec76a1c1855d446a53bd2116089ff1cacd9b4c542f",
+   "old": "2a15ea835fe5eac4cbe8a1ec76a1c1855d446a53bd2116089ff1cacd9b4c542f",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2899,
+     "at": 2253.7628302083335,
+     "lastGap": 84.205540625,
+     "delay": 13.416830208333334,
+     "hold": 173.71264375,
+     "bass": 47,
+     "pitches": [
+      71
+     ],
+     "next": 74,
+     "lead": 71,
+     "draw": 0.31004228581346593,
+     "join": 0.06172870295971017,
+     "moved": 1,
+     "prior": 0.004737604096904677,
+     "sizes": "11111211",
+     "three": 0.029951281030874372,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 50,
+   "groups": 49,
+   "tested": 43,
+   "declined": 2,
+   "verified": 49,
+   "extra": [
+    [
+     0,
+     2517,
+     78
+    ]
+   ],
+   "gaps": [
+    62.847257291666665,
+    85.7970984375,
+    120.751471875
+   ],
+   "sub77": 16,
+   "pairMin": 149.70357916666666,
+   "seams": [
+    84.205540625
+   ]
+  },
+  {
+   "job": "17-fan",
+   "midi": "c0328cab7a2c38a88b179f273ce34c34ed25bd4a31780b192dc0a399bcc31eed",
+   "old": "72c175189631b3713f5bbad8d0162aeca54e926892d1a0bc387b489551fa76ab",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": true,
+    "hands": true,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2892,
+     "at": 2249.0379625,
+     "lastGap": 119.15346666666667,
+     "delay": 8.6919625,
+     "hold": 155.00666458333333,
+     "bass": 47,
+     "pitches": [
+      62,
+      66,
+      71
+     ],
+     "next": 74,
+     "lead": 66,
+     "draw": 0.31004228581346593,
+     "join": 0.6966686837767632,
+     "moved": 1,
+     "prior": 0.14249739827146152,
+     "sizes": "11111121",
+     "three": 0.33802945036487053,
+     "tries": 1,
+     "want": 3
+    }
+   ],
+   "contacts": 51,
+   "groups": 48,
+   "tested": 42,
+   "declined": 1,
+   "verified": 48,
+   "extra": [
+    [
+     0,
+     2644,
+     66
+    ],
+    [
+     1,
+     2892,
+     62
+    ],
+    [
+     1,
+     2892,
+     71
+    ]
+   ],
+   "gaps": [
+    63.00973125,
+    87.90246458333333,
+    136.91003333333333
+   ],
+   "sub77": 14,
+   "pairMin": 149.93635312499998,
+   "seams": [
+    119.15346666666667
+   ]
+  },
+  {
+   "job": "17-arc",
+   "midi": "ff2e879362568186babb52fe96f87027076e5a1d085d47833eba60151893ed00",
+   "old": "ff2e879362568186babb52fe96f87027076e5a1d085d47833eba60151893ed00",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2896,
+     "at": 2251.641833333333,
+     "lastGap": 80.52874791666666,
+     "delay": 11.295833333333333,
+     "hold": 228.03463541666667,
+     "bass": 47,
+     "pitches": [
+      71
+     ],
+     "next": 74,
+     "lead": 71,
+     "draw": 0.31004228581346593,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 49,
+   "groups": 48,
+   "tested": 42,
+   "declined": 1,
+   "verified": 48,
+   "extra": [
+    [
+     1,
+     5414,
+     71
+    ]
+   ],
+   "gaps": [
+    62.833072916666666,
+    82.60078125,
+    154.0237875
+   ],
+   "sub77": 12,
+   "pairMin": 149.66979166666667,
+   "seams": [
+    80.52874791666666
+   ]
+  },
+  {
+   "job": "17-neighbor",
+   "midi": "e368d14c64ae92160464b6547202b8f55f4779c5a00c27f65ed207a885454b86",
+   "old": "e368d14c64ae92160464b6547202b8f55f4779c5a00c27f65ed207a885454b86",
+   "mode": "wave",
+   "bridge": "neighbor",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 49,
+   "groups": 48,
+   "tested": 40,
+   "declined": 0,
+   "verified": 48,
+   "extra": [
+    [
+     1,
+     5389,
+     66
+    ]
+   ],
+   "gaps": [
+    66.12132291666667,
+    80.48685,
+    136.262825
+   ],
+   "sub77": 15,
+   "pairMin": 149.6773,
+   "seams": [
+    123.64765625
+   ]
+  },
+  {
+   "job": "17-repeat",
+   "midi": "debe902a58f85415a7c8f727e880e43ce860486dc4adf6d0ed7a60b79099a1e9",
+   "old": "debe902a58f85415a7c8f727e880e43ce860486dc4adf6d0ed7a60b79099a1e9",
+   "mode": "wave",
+   "bridge": "repeat",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 49,
+   "groups": 48,
+   "tested": 40,
+   "declined": 0,
+   "verified": 48,
+   "extra": [
+    [
+     1,
+     5393,
+     66
+    ]
+   ],
+   "gaps": [
+    65.786359375,
+    80.64134375,
+    156.93924791666666
+   ],
+   "sub77": 13,
+   "pairMin": 149.96460416666667,
+   "seams": [
+    156.93924791666666
+   ]
+  },
+  {
+   "job": "18-wave",
+   "midi": "bb1058fbce1cd2239c99e4249e731c05ffbef36454e20bd3c34d4862861c2c8a",
+   "old": "bb1058fbce1cd2239c99e4249e731c05ffbef36454e20bd3c34d4862861c2c8a",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2898,
+     "at": 2068.0283625,
+     "lastGap": 129.59755,
+     "delay": 11.7923625,
+     "hold": 87.13245625,
+     "bass": 53,
+     "pitches": [
+      77
+     ],
+     "next": 72,
+     "lead": 77,
+     "draw": 0.1366508793571043,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 44,
+   "groups": 44,
+   "tested": 38,
+   "declined": 0,
+   "verified": 44,
+   "extra": [],
+   "gaps": [
+    63.54773125,
+    85.82219375,
+    174.2649125
+   ],
+   "sub77": 15,
+   "pairMin": 151.36181666666667,
+   "seams": [
+    129.59755
+   ]
+  },
+  {
+   "job": "18-circle",
+   "midi": "da6cec30ecb2acba03513a555334cd707dd67ab66d786789d031e0407383ff6a",
+   "old": "da6cec30ecb2acba03513a555334cd707dd67ab66d786789d031e0407383ff6a",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2901,
+     "at": 2069.99765,
+     "lastGap": 141.56242916666667,
+     "delay": 13.76165,
+     "hold": 199.87158333333332,
+     "bass": 53,
+     "pitches": [
+      77
+     ],
+     "next": 69,
+     "lead": 77,
+     "draw": 0.1366508793571043,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 43,
+   "groups": 43,
+   "tested": 37,
+   "declined": 0,
+   "verified": 43,
+   "extra": [],
+   "gaps": [
+    65.53166666666667,
+    86.50478958333332,
+    141.56242916666667
+   ],
+   "sub77": 8,
+   "pairMin": 149.933875,
+   "seams": [
+    141.56242916666667
+   ]
+  },
+  {
+   "job": "18-fan",
+   "midi": "b9c78c63fb8921ee2c999c97a6acb2551af10685157f136d9b3c1c7f5c986bd3",
+   "old": "b9c78c63fb8921ee2c999c97a6acb2551af10685157f136d9b3c1c7f5c986bd3",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2892,
+     "at": 2064.099875,
+     "lastGap": 99.9661125,
+     "delay": 7.863875,
+     "hold": 97.64311458333333,
+     "bass": 53,
+     "pitches": [
+      69
+     ],
+     "next": 77,
+     "lead": 69,
+     "draw": 0.1366508793571043,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 44,
+   "groups": 44,
+   "tested": 38,
+   "declined": 0,
+   "verified": 44,
+   "extra": [],
+   "gaps": [
+    63.54340416666667,
+    86.502625,
+    155.64564166666668
+   ],
+   "sub77": 11,
+   "pairMin": 149.933875,
+   "seams": [
+    99.9661125
+   ]
+  },
+  {
+   "job": "18-arc",
+   "midi": "5084b537d3d14465c02bfcbda339c377d5a1e8903e3fe530aed1df2f11092de2",
+   "old": "5084b537d3d14465c02bfcbda339c377d5a1e8903e3fe530aed1df2f11092de2",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2894,
+     "at": 2065.4080416666666,
+     "lastGap": 81.28309583333333,
+     "delay": 9.172041666666667,
+     "hold": 112.68508333333334,
+     "bass": 53,
+     "pitches": [
+      77
+     ],
+     "next": 81,
+     "lead": 77,
+     "draw": 0.1366508793571043,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 44,
+   "groups": 44,
+   "tested": 38,
+   "declined": 0,
+   "verified": 44,
+   "extra": [],
+   "gaps": [
+    63.54340416666667,
+    85.82410416666667,
+    129.06372916666666
+   ],
+   "sub77": 10,
+   "pairMin": 149.933875,
+   "seams": [
+    81.28309583333333
+   ]
+  },
+  {
+   "job": "18-neighbor",
+   "midi": "6d6b70f30727944d4abd98531f341eb0d66bf2733e8e22d890fd7c7526cd8686",
+   "old": "6d6b70f30727944d4abd98531f341eb0d66bf2733e8e22d890fd7c7526cd8686",
+   "mode": "wave",
+   "bridge": "neighbor",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 44,
+   "groups": 44,
+   "tested": 36,
+   "declined": 0,
+   "verified": 44,
+   "extra": [],
+   "gaps": [
+    63.54773125,
+    85.1670625,
+    174.92004375
+   ],
+   "sub77": 15,
+   "pairMin": 151.36181666666667,
+   "seams": [
+    140.73478125
+   ]
+  },
+  {
+   "job": "18-repeat",
+   "midi": "2dc17781548a5f23d3088282bdd520b69677c40096bb0a0fe5b3fce5b1a8d398",
+   "old": "2dc17781548a5f23d3088282bdd520b69677c40096bb0a0fe5b3fce5b1a8d398",
+   "mode": "wave",
+   "bridge": "repeat",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 44,
+   "groups": 44,
+   "tested": 36,
+   "declined": 0,
+   "verified": 44,
+   "extra": [],
+   "gaps": [
+    63.669688541666666,
+    84.96252916666667,
+    174.59935208333334
+   ],
+   "sub77": 15,
+   "pairMin": 151.36181666666667,
+   "seams": [
+    157.1885
+   ]
+  },
+  {
+   "job": "19-wave",
+   "midi": "126d8d0a5d641272cc4329f63a11d3dd7828d34ebec7cd6fdad7f13ae3a0260c",
+   "old": "126d8d0a5d641272cc4329f63a11d3dd7828d34ebec7cd6fdad7f13ae3a0260c",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2898,
+     "at": 2068.0283625,
+     "lastGap": 129.59755,
+     "delay": 11.7923625,
+     "hold": 87.13245625,
+     "bass": 53,
+     "pitches": [
+      77
+     ],
+     "next": 72,
+     "lead": 77,
+     "draw": 0.1366508793571043,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 44,
+   "groups": 44,
+   "tested": 38,
+   "declined": 0,
+   "verified": 44,
+   "extra": [],
+   "gaps": [
+    63.54773125,
+    85.82219375,
+    174.2649125
+   ],
+   "sub77": 15,
+   "pairMin": 151.36181666666667,
+   "seams": [
+    129.59755
+   ]
+  },
+  {
+   "job": "19-circle",
+   "midi": "2a77864bdac15670b819361b22a5c35a2a2c5cea605bfeef3de6792e46ee0ad4",
+   "old": "2a77864bdac15670b819361b22a5c35a2a2c5cea605bfeef3de6792e46ee0ad4",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2901,
+     "at": 2069.99765,
+     "lastGap": 141.56242916666667,
+     "delay": 13.76165,
+     "hold": 199.87158333333332,
+     "bass": 53,
+     "pitches": [
+      77
+     ],
+     "next": 69,
+     "lead": 77,
+     "draw": 0.1366508793571043,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 43,
+   "groups": 43,
+   "tested": 37,
+   "declined": 0,
+   "verified": 43,
+   "extra": [],
+   "gaps": [
+    65.53166666666667,
+    86.50478958333332,
+    141.56242916666667
+   ],
+   "sub77": 8,
+   "pairMin": 149.933875,
+   "seams": [
+    141.56242916666667
+   ]
+  },
+  {
+   "job": "19-fan",
+   "midi": "10961d4cb258088a6fafc499680c9743233dcce10f2c94fa7849228d62f12a92",
+   "old": "10961d4cb258088a6fafc499680c9743233dcce10f2c94fa7849228d62f12a92",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2892,
+     "at": 2064.099875,
+     "lastGap": 99.9661125,
+     "delay": 7.863875,
+     "hold": 97.64311458333333,
+     "bass": 53,
+     "pitches": [
+      69
+     ],
+     "next": 77,
+     "lead": 69,
+     "draw": 0.1366508793571043,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 44,
+   "groups": 44,
+   "tested": 38,
+   "declined": 0,
+   "verified": 44,
+   "extra": [],
+   "gaps": [
+    63.54340416666667,
+    86.502625,
+    155.64564166666668
+   ],
+   "sub77": 11,
+   "pairMin": 149.933875,
+   "seams": [
+    99.9661125
+   ]
+  },
+  {
+   "job": "19-arc",
+   "midi": "b32fc07e63e85b12e36f561ee584a86b99067ad7c96a24b91122878540e92c04",
+   "old": "b32fc07e63e85b12e36f561ee584a86b99067ad7c96a24b91122878540e92c04",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2894,
+     "at": 2065.4080416666666,
+     "lastGap": 81.28309583333333,
+     "delay": 9.172041666666667,
+     "hold": 112.68508333333334,
+     "bass": 53,
+     "pitches": [
+      77
+     ],
+     "next": 81,
+     "lead": 77,
+     "draw": 0.1366508793571043,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 44,
+   "groups": 44,
+   "tested": 38,
+   "declined": 0,
+   "verified": 44,
+   "extra": [],
+   "gaps": [
+    63.54340416666667,
+    85.82410416666667,
+    129.06372916666666
+   ],
+   "sub77": 10,
+   "pairMin": 149.933875,
+   "seams": [
+    81.28309583333333
+   ]
+  },
+  {
+   "job": "19-neighbor",
+   "midi": "427ec2a81c05daa9e0d088da1b7ab65b38aa8e17f35d8e34787cb3dd0045684a",
+   "old": "427ec2a81c05daa9e0d088da1b7ab65b38aa8e17f35d8e34787cb3dd0045684a",
+   "mode": "wave",
+   "bridge": "neighbor",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 44,
+   "groups": 44,
+   "tested": 36,
+   "declined": 0,
+   "verified": 44,
+   "extra": [],
+   "gaps": [
+    63.54773125,
+    85.1670625,
+    174.92004375
+   ],
+   "sub77": 15,
+   "pairMin": 151.36181666666667,
+   "seams": [
+    140.73478125
+   ]
+  },
+  {
+   "job": "19-repeat",
+   "midi": "1f1bb348ac770b0de7afa53669565002634b131174727abb096614b3b3ff8842",
+   "old": "1f1bb348ac770b0de7afa53669565002634b131174727abb096614b3b3ff8842",
+   "mode": "wave",
+   "bridge": "repeat",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 44,
+   "groups": 44,
+   "tested": 36,
+   "declined": 0,
+   "verified": 44,
+   "extra": [],
+   "gaps": [
+    63.669688541666666,
+    84.96252916666667,
+    174.59935208333334
+   ],
+   "sub77": 15,
+   "pairMin": 151.36181666666667,
+   "seams": [
+    157.1885
+   ]
+  },
+  {
+   "job": "20-wave",
+   "midi": "9b20dfaaaf6a525a2a18f3d5656019c46869895e5d87a378f606f3f4a4993c2e",
+   "old": "9b20dfaaaf6a525a2a18f3d5656019c46869895e5d87a378f606f3f4a4993c2e",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2919,
+     "at": 2607.292303125,
+     "lastGap": 81.411078125,
+     "delay": 34.966303125,
+     "hold": 196.349240625,
+     "bass": 46,
+     "pitches": [
+      62
+     ],
+     "next": 58,
+     "lead": 62,
+     "draw": 0.3145729343330169,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 59,
+   "groups": 59,
+   "tested": 53,
+   "declined": 0,
+   "verified": 59,
+   "extra": [],
+   "gaps": [
+    65.20131875,
+    84.1161078125,
+    126.8299625
+   ],
+   "sub77": 14,
+   "pairMin": 149.727503125,
+   "seams": [
+    81.411078125
+   ]
+  },
+  {
+   "job": "20-circle",
+   "midi": "8040fdda25823580f0fc861cf5dea125f0502941b9f26a408472c8c553dca0da",
+   "old": "8040fdda25823580f0fc861cf5dea125f0502941b9f26a408472c8c553dca0da",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2893,
+     "at": 2584.0305229166665,
+     "lastGap": 118.88477291666666,
+     "delay": 11.704522916666667,
+     "hold": 157.56088541666668,
+     "bass": 46,
+     "pitches": [
+      58
+     ],
+     "next": 62,
+     "lead": 58,
+     "draw": 0.3145729343330169,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 59,
+   "groups": 59,
+   "tested": 53,
+   "declined": 0,
+   "verified": 59,
+   "extra": [],
+   "gaps": [
+    63.02435416666667,
+    83.84869895833333,
+    135.76165
+   ],
+   "sub77": 15,
+   "pairMin": 150.05235,
+   "seams": [
+    118.88477291666666
+   ]
+  },
+  {
+   "job": "20-fan",
+   "midi": "9b65fb51a7bacfd3a8a836a1dd7d77b70059172be036382f8d3eb58c4d140e76",
+   "old": "9b65fb51a7bacfd3a8a836a1dd7d77b70059172be036382f8d3eb58c4d140e76",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2895,
+     "at": 2585.830953125,
+     "lastGap": 83.172115625,
+     "delay": 13.504953125,
+     "hold": 143.152503125,
+     "bass": 46,
+     "pitches": [
+      58
+     ],
+     "next": 50,
+     "lead": 58,
+     "draw": 0.3145729343330169,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 60,
+   "groups": 60,
+   "tested": 54,
+   "declined": 0,
+   "verified": 60,
+   "extra": [],
+   "gaps": [
+    65.20131875,
+    81.93004895833333,
+    126.946559375
+   ],
+   "sub77": 22,
+   "pairMin": 150.05235,
+   "seams": [
+    83.172115625
+   ]
+  },
+  {
+   "job": "20-arc",
+   "midi": "91baa7faae729740400ecbd8e7bd14a3ba75b91e22182225786a30f4c7a1071a",
+   "old": "91baa7faae729740400ecbd8e7bd14a3ba75b91e22182225786a30f4c7a1071a",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2887,
+     "at": 2578.601623958333,
+     "lastGap": 87.55398020833333,
+     "delay": 6.275623958333333,
+     "hold": 156.89059895833333,
+     "bass": 46,
+     "pitches": [
+      62
+     ],
+     "next": 58,
+     "lead": 62,
+     "draw": 0.3145729343330169,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 59,
+   "groups": 59,
+   "tested": 53,
+   "declined": 0,
+   "verified": 59,
+   "extra": [],
+   "gaps": [
+    64.549275,
+    82.618109375,
+    120.57778125
+   ],
+   "sub77": 15,
+   "pairMin": 149.71845729166665,
+   "seams": [
+    87.55398020833333
+   ]
+  },
+  {
+   "job": "20-neighbor",
+   "midi": "f70521ce39b90bf0a29db73921d1a229659e3a9b22a7aeab4885fa1633d51cfa",
+   "old": "f70521ce39b90bf0a29db73921d1a229659e3a9b22a7aeab4885fa1633d51cfa",
+   "mode": "wave",
+   "bridge": "neighbor",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 59,
+   "groups": 59,
+   "tested": 51,
+   "declined": 0,
+   "verified": 59,
+   "extra": [],
+   "gaps": [
+    65.20131875,
+    84.1161078125,
+    126.8299625
+   ],
+   "sub77": 14,
+   "pairMin": 149.727503125,
+   "seams": [
+    81.411078125
+   ]
+  },
+  {
+   "job": "20-repeat",
+   "midi": "c414376be5645315faa7f584f41ded42498f3d113cc93a23516e5bd8aaa00727",
+   "old": "c414376be5645315faa7f584f41ded42498f3d113cc93a23516e5bd8aaa00727",
+   "mode": "wave",
+   "bridge": "repeat",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 58,
+   "groups": 58,
+   "tested": 50,
+   "declined": 0,
+   "verified": 58,
+   "extra": [],
+   "gaps": [
+    63.78499479166667,
+    85.34611979166667,
+    161.78340729166666
+   ],
+   "sub77": 15,
+   "pairMin": 150.02949479166665,
+   "seams": [
+    161.78340729166666
+   ]
+  },
+  {
+   "job": "21-wave",
+   "midi": "629e24ffcf6475cd8373f877fc709283a76c70a093624da30b51489d14cab150",
+   "old": "629e24ffcf6475cd8373f877fc709283a76c70a093624da30b51489d14cab150",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2919,
+     "at": 2607.292303125,
+     "lastGap": 81.411078125,
+     "delay": 34.966303125,
+     "hold": 196.349240625,
+     "bass": 46,
+     "pitches": [
+      62
+     ],
+     "next": 58,
+     "lead": 62,
+     "draw": 0.3145729343330169,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 59,
+   "groups": 59,
+   "tested": 53,
+   "declined": 0,
+   "verified": 59,
+   "extra": [],
+   "gaps": [
+    65.20131875,
+    84.1161078125,
+    126.8299625
+   ],
+   "sub77": 14,
+   "pairMin": 149.727503125,
+   "seams": [
+    81.411078125
+   ]
+  },
+  {
+   "job": "21-circle",
+   "midi": "808f88ca46186788e7581ff1e7545722f8be326627c703e2bc95922b38627e54",
+   "old": "808f88ca46186788e7581ff1e7545722f8be326627c703e2bc95922b38627e54",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2893,
+     "at": 2584.0305229166665,
+     "lastGap": 118.88477291666666,
+     "delay": 11.704522916666667,
+     "hold": 157.56088541666668,
+     "bass": 46,
+     "pitches": [
+      58
+     ],
+     "next": 62,
+     "lead": 58,
+     "draw": 0.3145729343330169,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 59,
+   "groups": 59,
+   "tested": 53,
+   "declined": 0,
+   "verified": 59,
+   "extra": [],
+   "gaps": [
+    63.02435416666667,
+    83.84869895833333,
+    135.76165
+   ],
+   "sub77": 15,
+   "pairMin": 150.05235,
+   "seams": [
+    118.88477291666666
+   ]
+  },
+  {
+   "job": "21-fan",
+   "midi": "273b41dfdbce462b2ad240cbc2d5b5e99b45f010442e05321e5055311d552bdc",
+   "old": "273b41dfdbce462b2ad240cbc2d5b5e99b45f010442e05321e5055311d552bdc",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2895,
+     "at": 2585.830953125,
+     "lastGap": 83.172115625,
+     "delay": 13.504953125,
+     "hold": 143.152503125,
+     "bass": 46,
+     "pitches": [
+      58
+     ],
+     "next": 50,
+     "lead": 58,
+     "draw": 0.3145729343330169,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 60,
+   "groups": 60,
+   "tested": 54,
+   "declined": 0,
+   "verified": 60,
+   "extra": [],
+   "gaps": [
+    65.20131875,
+    81.93004895833333,
+    126.946559375
+   ],
+   "sub77": 22,
+   "pairMin": 150.05235,
+   "seams": [
+    83.172115625
+   ]
+  },
+  {
+   "job": "21-arc",
+   "midi": "43c0b054a4916ba5364dd06832ef9cebd056cfc8d174e1df890b7651c9bc6b7d",
+   "old": "43c0b054a4916ba5364dd06832ef9cebd056cfc8d174e1df890b7651c9bc6b7d",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2887,
+     "at": 2578.601623958333,
+     "lastGap": 87.55398020833333,
+     "delay": 6.275623958333333,
+     "hold": 156.89059895833333,
+     "bass": 46,
+     "pitches": [
+      62
+     ],
+     "next": 58,
+     "lead": 62,
+     "draw": 0.3145729343330169,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 59,
+   "groups": 59,
+   "tested": 53,
+   "declined": 0,
+   "verified": 59,
+   "extra": [],
+   "gaps": [
+    64.549275,
+    82.618109375,
+    120.57778125
+   ],
+   "sub77": 15,
+   "pairMin": 149.71845729166665,
+   "seams": [
+    87.55398020833333
+   ]
+  },
+  {
+   "job": "21-neighbor",
+   "midi": "d846db6923c057bfa2421332d88b716813798bec174c8bb122dc48c131de7037",
+   "old": "d846db6923c057bfa2421332d88b716813798bec174c8bb122dc48c131de7037",
+   "mode": "wave",
+   "bridge": "neighbor",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 59,
+   "groups": 59,
+   "tested": 51,
+   "declined": 0,
+   "verified": 59,
+   "extra": [],
+   "gaps": [
+    65.20131875,
+    84.1161078125,
+    126.8299625
+   ],
+   "sub77": 14,
+   "pairMin": 149.727503125,
+   "seams": [
+    81.411078125
+   ]
+  },
+  {
+   "job": "21-repeat",
+   "midi": "49de61f6b00ce62322f3c6c2867c0570f7259b1b6972eef79afb54db252538d3",
+   "old": "49de61f6b00ce62322f3c6c2867c0570f7259b1b6972eef79afb54db252538d3",
+   "mode": "wave",
+   "bridge": "repeat",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 58,
+   "groups": 58,
+   "tested": 50,
+   "declined": 0,
+   "verified": 58,
+   "extra": [],
+   "gaps": [
+    63.78499479166667,
+    85.34611979166667,
+    161.78340729166666
+   ],
+   "sub77": 15,
+   "pairMin": 150.02949479166665,
+   "seams": [
+    161.78340729166666
+   ]
+  },
+  {
+   "job": "22-ordinary",
+   "midi": "f5b38d5637ebbd65e204b762fc10cf9aa5776136da577b1c494a883b3df6859c",
+   "old": "f5b38d5637ebbd65e204b762fc10cf9aa5776136da577b1c494a883b3df6859c",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2893,
+     "at": 2613.4382239583333,
+     "lastGap": 116.00857395833333,
+     "delay": 10.254223958333334,
+     "hold": 104.1198125,
+     "bass": 50,
+     "pitches": [
+      62
+     ],
+     "next": 57,
+     "lead": 62,
+     "draw": 0.1769944814744897,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    },
+    {
+     "event": 2,
+     "t": 5795,
+     "at": 4902.164390625,
+     "lastGap": 84.068015625,
+     "delay": 27.275390625,
+     "hold": 115.3359375,
+     "bass": 43,
+     "pitches": [
+      67
+     ],
+     "next": 62,
+     "lead": 67,
+     "draw": 0.2661806106991348,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 81,
+   "groups": 81,
+   "tested": 73,
+   "declined": 0,
+   "verified": 81,
+   "extra": [],
+   "gaps": [
+    65.0796,
+    84.1160390625,
+    155.859375
+   ],
+   "sub77": 20,
+   "pairMin": 149.625,
+   "seams": [
+    116.00857395833333,
+    84.068015625
+   ]
+  },
+  {
+   "job": "22-wave",
+   "midi": "cb57fc4bea8f85cf4f92788bb9881de9259c0dd7bedb9febe958b97f97d4d745",
+   "old": "cb57fc4bea8f85cf4f92788bb9881de9259c0dd7bedb9febe958b97f97d4d745",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2893,
+     "at": 2613.4382239583333,
+     "lastGap": 116.00857395833333,
+     "delay": 10.254223958333334,
+     "hold": 104.1198125,
+     "bass": 50,
+     "pitches": [
+      62
+     ],
+     "next": 57,
+     "lead": 62,
+     "draw": 0.1769944814744897,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 56,
+   "groups": 56,
+   "tested": 50,
+   "declined": 0,
+   "verified": 56,
+   "extra": [],
+   "gaps": [
+    65.0796,
+    83.15726666666667,
+    123.0506875
+   ],
+   "sub77": 11,
+   "pairMin": 149.86942708333333,
+   "seams": [
+    116.00857395833333
+   ]
+  },
+  {
+   "job": "22-circle",
+   "midi": "899efefcb4b5b32d07c972032b2df15ac2aca9a0896725da76f76410d20f0fa0",
+   "old": "899efefcb4b5b32d07c972032b2df15ac2aca9a0896725da76f76410d20f0fa0",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2898,
+     "at": 2617.384275,
+     "lastGap": 147.071125,
+     "delay": 14.200275,
+     "hold": 179.08124583333333,
+     "bass": 50,
+     "pitches": [
+      65
+     ],
+     "next": 57,
+     "lead": 65,
+     "draw": 0.1769944814744897,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 55,
+   "groups": 55,
+   "tested": 49,
+   "declined": 0,
+   "verified": 55,
+   "extra": [],
+   "gaps": [
+    63.11233333333333,
+    85.86891666666666,
+    147.071125
+   ],
+   "sub77": 17,
+   "pairMin": 149.89179166666668,
+   "seams": [
+    147.071125
+   ]
+  },
+  {
+   "job": "22-fan",
+   "midi": "3e5bed382331520f385b25cb2106d1b76babc7b8b6ed81d3db45546123c91cb3",
+   "old": "3e5bed382331520f385b25cb2106d1b76babc7b8b6ed81d3db45546123c91cb3",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2891,
+     "at": 2611.8602270833335,
+     "lastGap": 105.39174375,
+     "delay": 8.676227083333334,
+     "hold": 190.87699583333332,
+     "bass": 50,
+     "pitches": [
+      57
+     ],
+     "next": 65,
+     "lead": 57,
+     "draw": 0.1769944814744897,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 56,
+   "groups": 56,
+   "tested": 50,
+   "declined": 0,
+   "verified": 56,
+   "extra": [],
+   "gaps": [
+    64.17571666666667,
+    82.02978333333333,
+    141.974625
+   ],
+   "sub77": 17,
+   "pairMin": 149.86210416666665,
+   "seams": [
+    105.39174375
+   ]
+  },
+  {
+   "job": "22-arc",
+   "midi": "20b40a9b0079ab7fc4a4a15974ade1ec21730971de6326ced55f6b39ab110a69",
+   "old": "20b40a9b0079ab7fc4a4a15974ade1ec21730971de6326ced55f6b39ab110a69",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2892,
+     "at": 2612.6498375,
+     "lastGap": 118.83572083333334,
+     "delay": 9.4658375,
+     "hold": 275.29810729166667,
+     "bass": 50,
+     "pitches": [
+      62
+     ],
+     "next": 65,
+     "lead": 62,
+     "draw": 0.1769944814744897,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 54,
+   "groups": 54,
+   "tested": 48,
+   "declined": 0,
+   "verified": 54,
+   "extra": [],
+   "gaps": [
+    65.0796,
+    84.06115,
+    146.4291
+   ],
+   "sub77": 11,
+   "pairMin": 149.87576041666665,
+   "seams": [
+    118.83572083333334
+   ]
+  },
+  {
+   "job": "22-neighbor",
+   "midi": "6ebf9992236c01444b5509c4d77c67659b2627acb75e4d22ff8c3ffd079f0aaf",
+   "old": "6ebf9992236c01444b5509c4d77c67659b2627acb75e4d22ff8c3ffd079f0aaf",
+   "mode": "wave",
+   "bridge": "neighbor",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 56,
+   "groups": 56,
+   "tested": 48,
+   "declined": 0,
+   "verified": 56,
+   "extra": [],
+   "gaps": [
+    65.0796,
+    83.15726666666667,
+    128.62915729166667
+   ],
+   "sub77": 12,
+   "pairMin": 149.86942708333333,
+   "seams": [
+    128.62915729166667
+   ]
+  },
+  {
+   "job": "22-repeat",
+   "midi": "19d42990371dc54618188dc4c8927390ec68c6c59db6c34d4d60fdc3c1809864",
+   "old": "19d42990371dc54618188dc4c8927390ec68c6c59db6c34d4d60fdc3c1809864",
+   "mode": "wave",
+   "bridge": "repeat",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 56,
+   "groups": 56,
+   "tested": 48,
+   "declined": 0,
+   "verified": 56,
+   "extra": [],
+   "gaps": [
+    65.0796,
+    83.15726666666667,
+    157.12385
+   ],
+   "sub77": 16,
+   "pairMin": 150.15699999999998,
+   "seams": [
+    157.12385
+   ]
+  },
+  {
+   "job": "23-wave",
+   "midi": "2eb686cebd94b9292a2ee978932658b8ab3187f3d9940f9f5e551bb70cf9443e",
+   "old": "2eb686cebd94b9292a2ee978932658b8ab3187f3d9940f9f5e551bb70cf9443e",
+   "mode": "wave",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2893,
+     "at": 2613.4382239583333,
+     "lastGap": 116.00857395833333,
+     "delay": 10.254223958333334,
+     "hold": 104.1198125,
+     "bass": 50,
+     "pitches": [
+      62
+     ],
+     "next": 57,
+     "lead": 62,
+     "draw": 0.1769944814744897,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 56,
+   "groups": 56,
+   "tested": 50,
+   "declined": 0,
+   "verified": 56,
+   "extra": [],
+   "gaps": [
+    65.0796,
+    83.15726666666667,
+    123.0506875
+   ],
+   "sub77": 11,
+   "pairMin": 149.86942708333333,
+   "seams": [
+    116.00857395833333
+   ]
+  },
+  {
+   "job": "23-circle",
+   "midi": "548d792d36a76dcb31fb10a51bda88f81e77efd171608f2fc2858ca2e9135762",
+   "old": "548d792d36a76dcb31fb10a51bda88f81e77efd171608f2fc2858ca2e9135762",
+   "mode": "circle",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2898,
+     "at": 2617.384275,
+     "lastGap": 147.071125,
+     "delay": 14.200275,
+     "hold": 179.08124583333333,
+     "bass": 50,
+     "pitches": [
+      65
+     ],
+     "next": 57,
+     "lead": 65,
+     "draw": 0.1769944814744897,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 55,
+   "groups": 55,
+   "tested": 49,
+   "declined": 0,
+   "verified": 55,
+   "extra": [],
+   "gaps": [
+    63.11233333333333,
+    85.86891666666666,
+    147.071125
+   ],
+   "sub77": 17,
+   "pairMin": 149.89179166666668,
+   "seams": [
+    147.071125
+   ]
+  },
+  {
+   "job": "23-fan",
+   "midi": "11a829ce2895c3876e1cb047b3b72e9c41629117feb7fed0c30a9b81f53dcfb1",
+   "old": "11a829ce2895c3876e1cb047b3b72e9c41629117feb7fed0c30a9b81f53dcfb1",
+   "mode": "fan",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2891,
+     "at": 2611.8602270833335,
+     "lastGap": 105.39174375,
+     "delay": 8.676227083333334,
+     "hold": 190.87699583333332,
+     "bass": 50,
+     "pitches": [
+      57
+     ],
+     "next": 65,
+     "lead": 57,
+     "draw": 0.1769944814744897,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 56,
+   "groups": 56,
+   "tested": 50,
+   "declined": 0,
+   "verified": 56,
+   "extra": [],
+   "gaps": [
+    64.17571666666667,
+    82.02978333333333,
+    141.974625
+   ],
+   "sub77": 17,
+   "pairMin": 149.86210416666665,
+   "seams": [
+    105.39174375
+   ]
+  },
+  {
+   "job": "23-arc",
+   "midi": "5b822be1e5c14512d9ccd5615e09dbe02f1ffc35e7256659720c1c1ace4158a0",
+   "old": "5b822be1e5c14512d9ccd5615e09dbe02f1ffc35e7256659720c1c1ace4158a0",
+   "mode": "arc",
+   "bridge": null,
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [
+    {
+     "event": 1,
+     "t": 2892,
+     "at": 2612.6498375,
+     "lastGap": 118.83572083333334,
+     "delay": 9.4658375,
+     "hold": 275.29810729166667,
+     "bass": 50,
+     "pitches": [
+      62
+     ],
+     "next": 65,
+     "lead": 62,
+     "draw": 0.1769944814744897,
+     "join": 0.12836351897493647,
+     "moved": 1,
+     "prior": 0.01054303324172615,
+     "sizes": "11111111",
+     "three": 0.06228304899650445,
+     "tries": 0,
+     "want": 1
+    }
+   ],
+   "contacts": 54,
+   "groups": 54,
+   "tested": 48,
+   "declined": 0,
+   "verified": 54,
+   "extra": [],
+   "gaps": [
+    65.0796,
+    84.06115,
+    146.4291
+   ],
+   "sub77": 11,
+   "pairMin": 149.87576041666665,
+   "seams": [
+    118.83572083333334
+   ]
+  },
+  {
+   "job": "23-neighbor",
+   "midi": "232431f58438861dd64550c6b117713c6c94b0b154feabeef6d3f632d939aaf2",
+   "old": "232431f58438861dd64550c6b117713c6c94b0b154feabeef6d3f632d939aaf2",
+   "mode": "wave",
+   "bridge": "neighbor",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 56,
+   "groups": 56,
+   "tested": 48,
+   "declined": 0,
+   "verified": 56,
+   "extra": [],
+   "gaps": [
+    65.0796,
+    83.15726666666667,
+    128.62915729166667
+   ],
+   "sub77": 12,
+   "pairMin": 149.86942708333333,
+   "seams": [
+    128.62915729166667
+   ]
+  },
+  {
+   "job": "23-repeat",
+   "midi": "a71867b7c16cf36ea1eb2d6431fc050d4b3b89838496f4291993977c4190914b",
+   "old": "a71867b7c16cf36ea1eb2d6431fc050d4b3b89838496f4291993977c4190914b",
+   "mode": "wave",
+   "bridge": "repeat",
+   "sameLeads": true,
+   "delta": {
+    "midi": false,
+    "hands": false,
+    "tempo": false,
+    "bass": false,
+    "left": false,
+    "registration": false,
+    "lost_motion": 0,
+    "lost_prior": 0,
+    "lost_support": 0
+   },
+   "entries": [],
+   "contacts": 56,
+   "groups": 56,
+   "tested": 48,
+   "declined": 0,
+   "verified": 56,
+   "extra": [],
+   "gaps": [
+    65.0796,
+    83.15726666666667,
+    157.12385
+   ],
+   "sub77": 16,
+   "pairMin": 150.15699999999998,
+   "seams": [
+    157.12385
+   ]
+  }
+ ]
+}

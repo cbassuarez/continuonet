@@ -1,0 +1,5 @@
+# Keep the streaming boundary fixed
+
+Use R035's F-minor major arrival on harpsichord and minor arrival on organ, both seed 28001. These complete readings are known to differ between locked and one-slot-earlier preparation. Replay each in a dedicated process for each sealed version, with no browser or file edits to a player.
+
+Test an opening cut after the first four bass events, an incoming request with both prior hand and a four-event cut, and the closed arrival after that hand. Include an identity seconds projection on the harpsichord middle job. Test the empty continuation object as a separate streaming request. Cut after two bass events on harpsichord and try entering a plain C chord that lacks the owed F. Keep all retries and refusals. Repeat the whole streaming sequence around each ordinary call and check the ordinary result once more after the second sequence. Compare exact contacts, releases, fingers and transfers, clocks, first-pass hashes, retained state and diagnostics. Never compare an old preview to a played contact as if it were already committed.

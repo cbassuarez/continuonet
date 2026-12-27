@@ -1,0 +1,2774 @@
+{
+  "code": {
+    "fit.py": "7436611c390a05768ea67dd00e3cb65bfb187899acf649e519718ec7c80e73f8",
+    "policy.py": "1cc7b0dece97204b9383a2da7141f7a533e7da484d23a6a502acb3412825ca5c",
+    "run.py": "bc5672144a01b0204681c9610547e110c04eed50fa36f3346f0bc06a53debcf4"
+  },
+  "decisions": {
+    "grad8": true,
+    "w8_20": true,
+    "w8_200": true,
+    "w8_2000": true,
+    "w8a8_20": true,
+    "w8a8_200": true,
+    "w8a8_2000": true,
+    "width_200": false,
+    "width_2000": false
+  },
+  "dev": {
+    "adapt": {
+      "classes": [
+        4980,
+        901,
+        593
+      ],
+      "descending": 3503,
+      "mi": 0,
+      "observations": 6474,
+      "third": 0,
+      "works": 64
+    },
+    "pre": {
+      "classes": [
+        16056,
+        2750,
+        2335
+      ],
+      "descending": 0,
+      "mi": 0,
+      "observations": 21141,
+      "third": 0,
+      "works": 64
+    }
+  },
+  "gradients": {
+    "entries": 12,
+    "gradient32_max_error": 2.6105787448438278e-08,
+    "max_abs_error": 7.442747140817829e-09
+  },
+  "numpy": "2.4.2",
+  "order": {
+    "2301": [
+      "jrp/Duf.Missa L'homme arm&eacute;",
+      "seils/massaino_lafiamma_mn",
+      "jrp/Jos.Jos1803-Miserere_mei_deus",
+      "jrp/Jos.Jos2712-Fortuna_dun_gran_tempo",
+      "jrp/Mar.Mar2017-Credidi_propter_quod_locutus",
+      "jrp/Mar.Mar2065-Laudate-pueri",
+      "jrp/Jos.Jos2107-O_admirabile_commercium",
+      "seils/eremita_merpur_mn",
+      "jrp/Jos.Jos2918-Nymphes_des_bois__Requiem",
+      "jrp/Jos.Jos1304-Credo_Quarti_toni",
+      "jrp/Rue.Rue2014-Magnificat_Octavi_toni",
+      "jrp/Jos.Jos2703-Cela_sans_plus",
+      "jrp/Jos.Jos1903-Factum_est_autem",
+      "jrp/Jos.Jos1610-Domine_non_secundum_peccata",
+      "jrp/Rue.Missa Nunca fu&eacute; pena mayor",
+      "jrp/Das.Missa Preter rerum seriem",
+      "jrp/Jos.Missa D'ung aultre amer",
+      "jrp/Jos.Jos2820-Je_sey_bien_dire",
+      "jrp/Mar.Mar2047-Exaltabo_te_domine",
+      "jrp/Duf.Missa Ecce ancilla domini",
+      "jrp/Rue.Rue2009-Magnificat_Secundi_toni",
+      "jrp/Jos.Jos2705-Ce_povre_mendiant__Pauper_sum_ego",
+      "jrp/Mar.Mar2010-Benedictus_dominus_deus_meus",
+      "jrp/Rue.Missa De Sancto Job",
+      "jrp/Jos.Jos2205-Tu_solus_qui_facis_mirabilia",
+      "jrp/Rue.Rue2022-Salve_regina_II",
+      "jrp/Jap.Jap3021-Trois_filles_estoient",
+      "jrp/Mar.Mar2074-Memento_domine_David",
+      "schutz/op08n13swv294_Eins_bitte_ich_vom_Herren",
+      "schutz/op08n15swv296_Fürchte_dich_nicht",
+      "jrp/Jap.Jap3022-Vray_dieu_damours__Sancte_Iohanes_baptista__Ora_pro_nobis",
+      "jrp/Agr.Agr3051-Tout_a_par_moy_I",
+      "jrp/Duf.Duf3025-Bon_jour_bon_mois_bon_an_et_bonne_estraine",
+      "jrp/Mar.Mar2057-Judica_me_deus",
+      "jrp/Rue.Rue2001-Ave_regina_celorum",
+      "jrp/Ort.Ort3004-Fors_seulement",
+      "jrp/Jos.Jos2607-Honor_decus_imperium",
+      "jrp/Jos.Missa D'ung aultre amer--Tu solus",
+      "jrp/Jos.Jos2807-Comment_peult_avoir_joye",
+      "jrp/Mar.Mar2018-Cum_invocarem",
+      "jrp/Rue.Rue3023-Tous_nobles_coeurs",
+      "jrp/Mar.Mar2008-Beatus_vir",
+      "jrp/Jos.Jos2814-Entre_je_suis",
+      "jrp/Jos.Jos3010-Se_congie_prens",
+      "jrp/Mar.Mar3015-Jespoir_mieulx",
+      "jrp/Jos.Jos3007-Petite_camusette",
+      "monteverdi/5-05",
+      "jrp/Rue.Missa De sancta cruce",
+      "jrp/Mar.Missa Dio te salvi Gotterello",
+      "schutz/op08n02swv283_Bringt_her_dem_Herren",
+      "jrp/Jap.Jap3002-Amours_fait_moult_tant__Il_est_de_bonne_heure_ne__Tant_que_nostre_argent_dura",
+      "jrp/Mar.Mar2075-Miserere_mei_deus",
+      "jrp/Jos.Missa La sol fa re mi",
+      "jrp/Mar.Mar2019-Da_pacem_domine",
+      "jrp/Duf.Duf3014-Resvellies_vous_et_faites_chiere_lye--ballade",
+      "jrp/Jos.Jos2803-Adieu_mes_amours",
+      "jrp/Duf.Missa Ave regina celorum",
+      "jrp/Jos.Jos2836-Vive_le_roy",
+      "jrp/Rue.Rue2024-Salve_regina_IV",
+      "jrp/Ort.Ort2005-Lamentatio_Jeremie_prophete",
+      "corelli/op01n04",
+      "jrp/Mar.Mar2077-Nisi_quia_dominus",
+      "jrp/Ort.Ort2006-Lucis_creator_optime",
+      "jrp/Jos.Jos2102-Ave_verum_corpus",
+      "jrp/Mar.Mar2080-O_intemerata",
+      "jrp/Jos.Jos2921-Plusieurs_regretz",
+      "jrp/Mar.Mar2064-Laudate_nomen_domini",
+      "jrp/Ort.Ort3005-Je_ne_suis_poinct",
+      "jrp/Jos.Jos2809-De_tous_biens_plaine",
+      "corelli/op01n08",
+      "jrp/Rue.Rue1008c-Missa_De_beata_virgine-Credo",
+      "jrp/Rue.Rue2017-Pater_de_celis_deus",
+      "jrp/Jos.Jos1513-De_profundis_clamavi",
+      "jrp/Bru.Missa Pro defunctis",
+      "jrp/Mar.Mar2033-Domine_clamavi_ad_te",
+      "jrp/Mar.Missa In feuers hitz",
+      "monteverdi/5-11",
+      "monteverdi/5-09",
+      "seils/alberti_dalmio_mn",
+      "jrp/Jos.Jos3013-Vous_larez",
+      "jrp/Jos.Jos2706-De_tous_biens_plaine",
+      "jrp/Jap.Jap3001-Amours_amours_amours",
+      "schutz/op08n18swv299_Die_Gottseligkeit_ist_zu_allen_Dingen_nütz",
+      "schutz/op08n08swv289_Erhöre_mich,_wenn_ich_rufe",
+      "jrp/Jos.Jos2806-Bergerette_savoysienne",
+      "jrp/Agr.Missa In myne zin",
+      "monteverdi/5-01",
+      "jrp/Mar.Mar2049-Exultet_celum_laudibus",
+      "jrp/Mar.Mar2021-Deus_in_adjutorium",
+      "jrp/Jos.Missa Fortuna desperata",
+      "jrp/Rue.Missa Assumpta est Maria",
+      "jrp/Jos.Missa Faisant regretz",
+      "jrp/Jos.Jos2510-Ut_Phebi_radiis__Ut_re_mi_fa_sol_la",
+      "jrp/Jos.Jos1904-Homo_quidam_fecit_cenam",
+      "jrp/Jos.Jos2722-La_plus_des_plus",
+      "jrp/Jap.Jap3007-Fortuna_dun_gran_tempo",
+      "jrp/Rue.Rue3006-De_loeil_de_la_fille_du_roy",
+      "jrp/Rue.Missa Incessament",
+      "jrp/Mar.Mar2055-Jesu_corona_virginum",
+      "jrp/Isa.Isa1041-Credo_IV",
+      "jrp/Mar.Mar3008-Fuga_ad_quatuor",
+      "seils/perue_seitu_mn",
+      "jrp/Jos.Jos2411-Preter_rerum_seriem",
+      "jrp/Jos.Jos1306-Credo_Vilayge_II",
+      "jrp/Pip.Missa Fors seulement",
+      "jrp/Ort.Ort3009-Venus_tu_ma_pris",
+      "jrp/Jos.Jos2829-Qui_belles_amours",
+      "jrp/Jos.Missa Ave maris stella",
+      "jrp/Mar.Mar2082-Quare_fremuerunt_gentes",
+      "jrp/Ort.Missa Dominicalis",
+      "seils/isnardi_apiedun_mn",
+      "jrp/Ort.Missa J'ay pris amours",
+      "jrp/Jap.Jap3018-Si_congie_pris",
+      "jrp/Rue.Missa Sine nomine I",
+      "jrp/Rue.Rue2018-Quis_dabit_pacem",
+      "jrp/Rue.Missa Almana",
+      "jrp/Jos.Jos2804-Baisiez_moy",
+      "jrp/Jos.Jos2206-Victimae_paschali_laudes__Dung_aultre_amer",
+      "jrp/Mar.Mar2013-Confitebor_tibi",
+      "jrp/Rue.Missa Puer natus est nobis",
+      "jrp/Rue.Rue3001-A_vous_non_autre",
+      "jrp/Jos.Jos2715-Ile_fantazies_de_Joskin",
+      "seils/mosto_seccoe_mn",
+      "jrp/Rue.Rue3020-Pour_ung_jamais",
+      "jrp/Duf.Duf3018-Adyeu_quitte_le_demeurant",
+      "jrp/Jos.Jos2919-Parfons_regretz",
+      "jrp/Mar.Mar3011-Il_est_tel",
+      "jrp/Mar.Missa Ferialis",
+      "jrp/Rue.Rue3017-Pour_ce_que_le_suis",
+      "jrp/Duf.Duf3067-Puisque_vous_estez_campieur",
+      "jrp/Jos.Jos2701-A_la_mort__Monstra_te_esse_matrem",
+      "jrp/Jos.Jos2822-Le_villain",
+      "jrp/Isa.Isa3002-Alla_battaglia",
+      "jrp/Duf.Duf3017-Adieu_mamour_adieu_ma_joye",
+      "jrp/Jap.Jap3013-Je_cuide__De_tous_biens_plaine",
+      "corelli/op01n03",
+      "schutz/op08n05swv286_Der_Herr_ist_gross",
+      "jrp/Mar.Mar3014-Je_remerchi_dieu",
+      "jrp/Jos.Missa Pange lingua",
+      "corelli/op01n09",
+      "schutz/op08n01swv282_Eile_mich,_Gott,_zu_erretten",
+      "jrp/Jos.Jos2403-Illibata_dei_virgo",
+      "jrp/Rue.Rue2026-Salve_regina_VI",
+      "jrp/Rue.Rue1033-Credo",
+      "jrp/Mar.Mar2034-Domine_exaudi_orationem_meam",
+      "jrp/Duf.Missa Se la face ay pale",
+      "frescobaldi/La Messa della Domenica",
+      "schutz/op08n20swv301_Nun_komm_der_Heiden_Heiland",
+      "jrp/Jos.Missa De beata virgine",
+      "jrp/Ort.Ort3006-La_mi_la_sol",
+      "jrp/Mar.Mar2016-Conserva_me_domine",
+      "jrp/Isa.Isa1039-Credo_II",
+      "schutz/op08n04swv285_O_süsser,_o_freundlicher",
+      "jrp/Jap.Jap3003-Cela_sans_plus_ne_souffi_pas",
+      "jrp/Rue.Rue2004-Delicta_iuventutis",
+      "jrp/Mar.Mar2067-Levavi_oculos_meos",
+      "jrp/Jos.Jos1406-Ecce_tu_pulchra_es",
+      "jrp/Isa.Isa1040-Credo_III",
+      "schutz/op08n09swv290_Wohl_dem,_der_nicht_wandelt_im_Rat_der_Gottlosen",
+      "jrp/Rue.Rue2003-Da_pacem_Domine",
+      "jrp/Jos.Jos1714-Memor_esto_verbi_tui",
+      "seils/correggio_mentreil_mn",
+      "jrp/Jos.Jos2514-Vultum_tuum_deprecabuntur",
+      "jrp/Mar.Mar2001-Ad_Dominum_cum_tribularer",
+      "jrp/Mar.Mar2079-O_beate_Sebastiane",
+      "schutz/op08n12swv293_Lobet_den_Herren,_der_zu_Zion_wohnet",
+      "jrp/Jap.Jap3009-Il_est_de_bonne_heure_ne__Lhomme_arme",
+      "jrp/Rue.Missa Ista est speciosa",
+      "jrp/Jos.Missa Malheur me bat",
+      "jrp/Jos.Jos2409-O_virgo_prudentissima",
+      "schutz/op08n07swv288_Ihr_Heiligen,_lobsinget_dem_Herren",
+      "jrp/Mar.Mar2042-Ecce_quam_bonum",
+      "jrp/Jos.Jos2708-Entree_suis_en_grant_pensee",
+      "jrp/Mar.Mar2023-Deus_tuorum_militum_I",
+      "jrp/Duf.Duf3007",
+      "corelli/op01n05",
+      "seils/zoilo_invano_mn",
+      "jrp/Mar.Mar3016-La_fleur_de_biaulte",
+      "jrp/Mar.Mar2060-Lauda_Jerusalem",
+      "seils/spontone_tamai_mn",
+      "jrp/Rue.Missa Tous les regretz",
+      "monteverdi/5-08",
+      "jrp/Mar.Missa La Martinella",
+      "jrp/Rue.Missa de septem doloribus",
+      "jrp/Jos.Jos1807-Qui_habitat_in_adjutorio_altissimi",
+      "jrp/Mar.Missa Cucu",
+      "jrp/Mar.Mar3009-Fuge_la_morie",
+      "corelli/op01n06",
+      "jrp/Jos.Ave maris stella [verse 4: Monstra te esse matrem]",
+      "jrp/Jos.Jos2313-Benedicta_es_celorum",
+      "jrp/Ort.Ort3008-Si_jay_perdu_mon_amy",
+      "jrp/Rue.Rue3015-Mijn_hert_altijt_heeft_verlanghen",
+      "jrp/Mar.Mar3001-Biaulx_parle_tousjours",
+      "jrp/Rue.Missa O gloriosa domina",
+      "jrp/Rue.Missa O salutaris hostia",
+      "seils/ingegneri_gianon_mn",
+      "schutz/op08n06swv287_O_lieber_Herre_Gott",
+      "jrp/Ort.Ort2002-Ave_Maria_mater_gratie",
+      "schutz/op08n24swv305_Ich_hab_mein_Sach_Gott_heimgestellt",
+      "corelli/op01n11",
+      "jrp/Rue.Missa De feria",
+      "jrp/Mar.Mar3019-Le_pouverte",
+      "jrp/Mar.Mar3017-La_Martinella",
+      "jrp/Jos.Missa Sine nomine",
+      "jrp/Jos.Jos2828-Plus_nulz_regrets",
+      "jrp/Mar.Mar2038-Domine_quis_habitabit",
+      "jrp/Rue.Rue2010-Magnificat_Quarti_toni",
+      "jrp/Mar.Mar2031-Domine_non_est_exaltatum",
+      "jrp/Jos.Jos2907-Faulte_dargent",
+      "jrp/Rue.Rue1034-Credo_Sex_vocum",
+      "jrp/Rue.Missa De beata virgine",
+      "jrp/Rue.Missa Ave Maria",
+      "seils/mileville_tramille_mn",
+      "jrp/Ort.Ort3002-Dulces_exuvie",
+      "jrp/Ort.Ort3001-Dung_aultre_amer",
+      "jrp/Jos.Missa L'homme arm&eacute; sexti toni",
+      "jrp/Jos.Jos1913-Liber_generationis",
+      "jrp/Jos.Jos2306-Ave_Maria_",
+      "jrp/Mar.Mar2058-Letatus_sum",
+      "jrp/Mar.Mar2054-Iste_confessor",
+      "seils/manara_chiama_mn",
+      "jrp/Rue.Missa Inviolata",
+      "seils/bardi_lauroohi_mn",
+      "monteverdi/9-12",
+      "jrp/Mar.Mar3003-De_la_bonne_chiere",
+      "jrp/Rue.Missa Pascale",
+      "jrp/Rue.Missa Tandernaken",
+      "jrp/Duf.Duf3077-Helas_mon_dueil_a_ce_cop_sui_je_mort",
+      "schutz/op08n03swv284_Ich_danke_dem_Herrn_von_ganzem_Herzen",
+      "jrp/Mar.Missa Cela sans plus",
+      "jrp/Jap.Jap3016-Pour_passer_temps",
+      "jrp/Rue.Rue2006-Lauda_anima_mea_dominum",
+      "jrp/Mar.Mar2009-Benedictus_dominus_deus_Israel",
+      "jrp/Ort.Ort2001-Ave_Maria_gratia_plena",
+      "jrp/Mar.Mar3007-Fortuna_dun_gran_tempo",
+      "jrp/Mar.Mar2022-Deus_in_nomine_tuo",
+      "jrp/Duf.Duf2054-Nuper_rosarum_flores__Terribilis_est_locus_iste",
+      "jrp/Rue.Rue3011-Il_est_bien_heureux",
+      "jrp/Jos.Jos2505-Salve_regina",
+      "jrp/Mar.Mar2045-Eripe_me_domine",
+      "jrp/Mar.Mar2005-Ave_decus_virginale",
+      "jrp/Jos.Missa L'homme arm&eacute; super voces musicales",
+      "jrp/Mar.Mar2004-Aures_ad_nostras",
+      "jrp/Fva.Missa Ave Maria",
+      "seils/fiorino_delanima_mn",
+      "jrp/Jos.Jos2009-Pater_noster",
+      "corelli/op01n12"
+    ],
+    "2302": [
+      "jrp/Ort.Ort2006-Lucis_creator_optime",
+      "jrp/Das.Missa Preter rerum seriem",
+      "corelli/op01n03",
+      "jrp/Mar.Missa Cucu",
+      "schutz/op08n24swv305_Ich_hab_mein_Sach_Gott_heimgestellt",
+      "jrp/Ort.Ort3004-Fors_seulement",
+      "jrp/Rue.Rue2024-Salve_regina_IV",
+      "jrp/Jos.Jos2703-Cela_sans_plus",
+      "seils/correggio_mentreil_mn",
+      "jrp/Mar.Mar2082-Quare_fremuerunt_gentes",
+      "jrp/Jos.Jos1903-Factum_est_autem",
+      "jrp/Jos.Jos2206-Victimae_paschali_laudes__Dung_aultre_amer",
+      "jrp/Mar.Mar3001-Biaulx_parle_tousjours",
+      "jrp/Jos.Missa D'ung aultre amer--Tu solus",
+      "jrp/Isa.Isa1041-Credo_IV",
+      "jrp/Rue.Rue2009-Magnificat_Secundi_toni",
+      "jrp/Rue.Missa O gloriosa domina",
+      "jrp/Jos.Jos2918-Nymphes_des_bois__Requiem",
+      "corelli/op01n11",
+      "seils/bardi_lauroohi_mn",
+      "schutz/op08n09swv290_Wohl_dem,_der_nicht_wandelt_im_Rat_der_Gottlosen",
+      "jrp/Mar.Mar2057-Judica_me_deus",
+      "jrp/Isa.Isa1040-Credo_III",
+      "jrp/Rue.Missa de septem doloribus",
+      "jrp/Rue.Rue1008c-Missa_De_beata_virgine-Credo",
+      "jrp/Mar.Mar2013-Confitebor_tibi",
+      "jrp/Jos.Jos2919-Parfons_regretz",
+      "jrp/Rue.Rue3011-Il_est_bien_heureux",
+      "jrp/Jos.Jos2409-O_virgo_prudentissima",
+      "jrp/Jos.Jos2009-Pater_noster",
+      "jrp/Rue.Rue2022-Salve_regina_II",
+      "jrp/Ort.Ort2005-Lamentatio_Jeremie_prophete",
+      "jrp/Jos.Jos1304-Credo_Quarti_toni",
+      "jrp/Mar.Mar3003-De_la_bonne_chiere",
+      "jrp/Mar.Mar2017-Credidi_propter_quod_locutus",
+      "jrp/Mar.Mar2075-Miserere_mei_deus",
+      "seils/perue_seitu_mn",
+      "jrp/Jos.Missa Ave maris stella",
+      "jrp/Mar.Mar2058-Letatus_sum",
+      "jrp/Rue.Rue2010-Magnificat_Quarti_toni",
+      "jrp/Rue.Rue3006-De_loeil_de_la_fille_du_roy",
+      "schutz/op08n08swv289_Erhöre_mich,_wenn_ich_rufe",
+      "jrp/Jos.Missa Pange lingua",
+      "jrp/Mar.Mar3019-Le_pouverte",
+      "schutz/op08n12swv293_Lobet_den_Herren,_der_zu_Zion_wohnet",
+      "jrp/Mar.Mar3008-Fuga_ad_quatuor",
+      "jrp/Jos.Jos2828-Plus_nulz_regrets",
+      "jrp/Jos.Jos2829-Qui_belles_amours",
+      "jrp/Rue.Missa Nunca fu&eacute; pena mayor",
+      "jrp/Mar.Mar2008-Beatus_vir",
+      "jrp/Duf.Duf2054-Nuper_rosarum_flores__Terribilis_est_locus_iste",
+      "jrp/Mar.Mar3016-La_fleur_de_biaulte",
+      "jrp/Jos.Jos2814-Entre_je_suis",
+      "corelli/op01n04",
+      "jrp/Jos.Missa Fortuna desperata",
+      "jrp/Jos.Jos1714-Memor_esto_verbi_tui",
+      "schutz/op08n03swv284_Ich_danke_dem_Herrn_von_ganzem_Herzen",
+      "jrp/Jos.Jos1807-Qui_habitat_in_adjutorio_altissimi",
+      "jrp/Isa.Isa1039-Credo_II",
+      "jrp/Mar.Mar2022-Deus_in_nomine_tuo",
+      "jrp/Mar.Mar2038-Domine_quis_habitabit",
+      "jrp/Rue.Rue2001-Ave_regina_celorum",
+      "jrp/Jos.Jos2514-Vultum_tuum_deprecabuntur",
+      "jrp/Rue.Rue2026-Salve_regina_VI",
+      "jrp/Jos.Jos2820-Je_sey_bien_dire",
+      "jrp/Jos.Jos2809-De_tous_biens_plaine",
+      "jrp/Rue.Rue2018-Quis_dabit_pacem",
+      "jrp/Mar.Missa La Martinella",
+      "jrp/Jos.Jos1913-Liber_generationis",
+      "jrp/Mar.Mar2049-Exultet_celum_laudibus",
+      "jrp/Rue.Missa Tandernaken",
+      "seils/eremita_merpur_mn",
+      "jrp/Rue.Missa Almana",
+      "jrp/Mar.Mar3015-Jespoir_mieulx",
+      "jrp/Jos.Jos2403-Illibata_dei_virgo",
+      "jrp/Duf.Missa L'homme arm&eacute;",
+      "jrp/Mar.Mar2060-Lauda_Jerusalem",
+      "jrp/Mar.Mar2001-Ad_Dominum_cum_tribularer",
+      "jrp/Rue.Missa Inviolata",
+      "jrp/Jos.Jos2607-Honor_decus_imperium",
+      "jrp/Mar.Mar2021-Deus_in_adjutorium",
+      "jrp/Duf.Duf3018-Adyeu_quitte_le_demeurant",
+      "monteverdi/9-12",
+      "seils/zoilo_invano_mn",
+      "jrp/Mar.Mar3017-La_Martinella",
+      "jrp/Mar.Mar2034-Domine_exaudi_orationem_meam",
+      "schutz/op08n02swv283_Bringt_her_dem_Herren",
+      "jrp/Jap.Jap3022-Vray_dieu_damours__Sancte_Iohanes_baptista__Ora_pro_nobis",
+      "corelli/op01n09",
+      "jrp/Mar.Mar2047-Exaltabo_te_domine",
+      "seils/isnardi_apiedun_mn",
+      "jrp/Mar.Mar2064-Laudate_nomen_domini",
+      "jrp/Ort.Missa Dominicalis",
+      "jrp/Mar.Mar2045-Eripe_me_domine",
+      "jrp/Jos.Missa L'homme arm&eacute; super voces musicales",
+      "jrp/Jos.Jos2705-Ce_povre_mendiant__Pauper_sum_ego",
+      "schutz/op08n18swv299_Die_Gottseligkeit_ist_zu_allen_Dingen_nütz",
+      "jrp/Duf.Duf3025-Bon_jour_bon_mois_bon_an_et_bonne_estraine",
+      "jrp/Jap.Jap3013-Je_cuide__De_tous_biens_plaine",
+      "jrp/Rue.Missa De feria",
+      "jrp/Rue.Rue2014-Magnificat_Octavi_toni",
+      "jrp/Rue.Missa Pascale",
+      "seils/ingegneri_gianon_mn",
+      "jrp/Jap.Jap3003-Cela_sans_plus_ne_souffi_pas",
+      "jrp/Jos.Jos1610-Domine_non_secundum_peccata",
+      "jrp/Jos.Jos2708-Entree_suis_en_grant_pensee",
+      "jrp/Ort.Ort2001-Ave_Maria_gratia_plena",
+      "jrp/Jos.Jos2907-Faulte_dargent",
+      "jrp/Jos.Missa De beata virgine",
+      "jrp/Rue.Rue3023-Tous_nobles_coeurs",
+      "jrp/Ort.Missa J'ay pris amours",
+      "jrp/Jos.Jos2803-Adieu_mes_amours",
+      "seils/mileville_tramille_mn",
+      "jrp/Agr.Agr3051-Tout_a_par_moy_I",
+      "jrp/Mar.Mar3007-Fortuna_dun_gran_tempo",
+      "jrp/Duf.Duf3007",
+      "jrp/Rue.Missa Ave Maria",
+      "jrp/Mar.Mar2016-Conserva_me_domine",
+      "jrp/Jos.Missa L'homme arm&eacute; sexti toni",
+      "jrp/Jap.Jap3018-Si_congie_pris",
+      "jrp/Mar.Missa Dio te salvi Gotterello",
+      "schutz/op08n01swv282_Eile_mich,_Gott,_zu_erretten",
+      "jrp/Duf.Duf3014-Resvellies_vous_et_faites_chiere_lye--ballade",
+      "jrp/Rue.Missa De Sancto Job",
+      "schutz/op08n04swv285_O_süsser,_o_freundlicher",
+      "jrp/Mar.Mar3014-Je_remerchi_dieu",
+      "jrp/Mar.Mar2033-Domine_clamavi_ad_te",
+      "jrp/Mar.Mar2005-Ave_decus_virginale",
+      "jrp/Jos.Missa Malheur me bat",
+      "seils/fiorino_delanima_mn",
+      "jrp/Jos.Jos2510-Ut_Phebi_radiis__Ut_re_mi_fa_sol_la",
+      "jrp/Rue.Missa De beata virgine",
+      "jrp/Jap.Jap3001-Amours_amours_amours",
+      "jrp/Ort.Ort3009-Venus_tu_ma_pris",
+      "schutz/op08n05swv286_Der_Herr_ist_gross",
+      "jrp/Jos.Jos2921-Plusieurs_regretz",
+      "jrp/Ort.Ort3006-La_mi_la_sol",
+      "seils/mosto_seccoe_mn",
+      "jrp/Mar.Mar2018-Cum_invocarem",
+      "jrp/Mar.Mar2074-Memento_domine_David",
+      "monteverdi/5-05",
+      "jrp/Rue.Rue3017-Pour_ce_que_le_suis",
+      "jrp/Rue.Rue2004-Delicta_iuventutis",
+      "jrp/Rue.Rue3020-Pour_ung_jamais",
+      "jrp/Jos.Jos1803-Miserere_mei_deus",
+      "jrp/Fva.Missa Ave Maria",
+      "jrp/Jos.Missa D'ung aultre amer",
+      "jrp/Rue.Rue3015-Mijn_hert_altijt_heeft_verlanghen",
+      "seils/alberti_dalmio_mn",
+      "jrp/Jos.Jos3007-Petite_camusette",
+      "jrp/Mar.Mar2080-O_intemerata",
+      "jrp/Rue.Rue1034-Credo_Sex_vocum",
+      "jrp/Pip.Missa Fors seulement",
+      "monteverdi/5-09",
+      "jrp/Mar.Mar2042-Ecce_quam_bonum",
+      "schutz/op08n15swv296_Fürchte_dich_nicht",
+      "jrp/Isa.Isa3002-Alla_battaglia",
+      "jrp/Jos.Jos2712-Fortuna_dun_gran_tempo",
+      "jrp/Ort.Ort3005-Je_ne_suis_poinct",
+      "jrp/Mar.Mar2010-Benedictus_dominus_deus_meus",
+      "jrp/Ort.Ort3001-Dung_aultre_amer",
+      "jrp/Mar.Mar2019-Da_pacem_domine",
+      "jrp/Mar.Mar2023-Deus_tuorum_militum_I",
+      "jrp/Duf.Missa Se la face ay pale",
+      "jrp/Jos.Jos2722-La_plus_des_plus",
+      "jrp/Rue.Missa Incessament",
+      "seils/massaino_lafiamma_mn",
+      "schutz/op08n20swv301_Nun_komm_der_Heiden_Heiland",
+      "jrp/Jos.Jos2804-Baisiez_moy",
+      "jrp/Rue.Missa De sancta cruce",
+      "jrp/Jos.Jos2313-Benedicta_es_celorum",
+      "jrp/Duf.Duf3067-Puisque_vous_estez_campieur",
+      "jrp/Ort.Ort3002-Dulces_exuvie",
+      "jrp/Jos.Jos2806-Bergerette_savoysienne",
+      "jrp/Rue.Rue2006-Lauda_anima_mea_dominum",
+      "jrp/Mar.Missa Ferialis",
+      "jrp/Jos.Jos2701-A_la_mort__Monstra_te_esse_matrem",
+      "jrp/Jos.Jos2807-Comment_peult_avoir_joye",
+      "jrp/Jos.Jos1513-De_profundis_clamavi",
+      "jrp/Bru.Missa Pro defunctis",
+      "corelli/op01n08",
+      "jrp/Mar.Mar2009-Benedictus_dominus_deus_Israel",
+      "jrp/Mar.Mar2077-Nisi_quia_dominus",
+      "monteverdi/5-08",
+      "jrp/Jos.Missa Faisant regretz",
+      "jrp/Jos.Jos2107-O_admirabile_commercium",
+      "seils/manara_chiama_mn",
+      "jrp/Jos.Missa La sol fa re mi",
+      "jrp/Jap.Jap3021-Trois_filles_estoient",
+      "seils/spontone_tamai_mn",
+      "corelli/op01n12",
+      "jrp/Rue.Rue2003-Da_pacem_Domine",
+      "schutz/op08n07swv288_Ihr_Heiligen,_lobsinget_dem_Herren",
+      "jrp/Jap.Jap3009-Il_est_de_bonne_heure_ne__Lhomme_arme",
+      "jrp/Jos.Jos1406-Ecce_tu_pulchra_es",
+      "jrp/Rue.Missa Puer natus est nobis",
+      "jrp/Ort.Ort3008-Si_jay_perdu_mon_amy",
+      "jrp/Agr.Missa In myne zin",
+      "monteverdi/5-01",
+      "jrp/Jos.Jos2505-Salve_regina",
+      "jrp/Jos.Jos2411-Preter_rerum_seriem",
+      "jrp/Mar.Mar2065-Laudate-pueri",
+      "jrp/Rue.Missa Assumpta est Maria",
+      "jrp/Mar.Missa In feuers hitz",
+      "jrp/Rue.Rue2017-Pater_de_celis_deus",
+      "jrp/Jap.Jap3016-Pour_passer_temps",
+      "jrp/Rue.Missa Sine nomine I",
+      "jrp/Mar.Mar2031-Domine_non_est_exaltatum",
+      "jrp/Jos.Jos2205-Tu_solus_qui_facis_mirabilia",
+      "jrp/Jap.Jap3002-Amours_fait_moult_tant__Il_est_de_bonne_heure_ne__Tant_que_nostre_argent_dura",
+      "jrp/Mar.Mar2054-Iste_confessor",
+      "jrp/Rue.Missa Tous les regretz",
+      "jrp/Mar.Mar2004-Aures_ad_nostras",
+      "jrp/Duf.Duf3077-Helas_mon_dueil_a_ce_cop_sui_je_mort",
+      "monteverdi/5-11",
+      "schutz/op08n06swv287_O_lieber_Herre_Gott",
+      "jrp/Jos.Jos2102-Ave_verum_corpus",
+      "jrp/Rue.Rue3001-A_vous_non_autre",
+      "jrp/Jos.Jos2836-Vive_le_roy",
+      "jrp/Ort.Ort2002-Ave_Maria_mater_gratie",
+      "jrp/Mar.Missa Cela sans plus",
+      "jrp/Jos.Jos2706-De_tous_biens_plaine",
+      "corelli/op01n05",
+      "corelli/op01n06",
+      "jrp/Mar.Mar3009-Fuge_la_morie",
+      "jrp/Duf.Duf3017-Adieu_mamour_adieu_ma_joye",
+      "jrp/Jos.Jos1904-Homo_quidam_fecit_cenam",
+      "jrp/Jos.Missa Sine nomine",
+      "jrp/Duf.Missa Ecce ancilla domini",
+      "jrp/Mar.Mar2055-Jesu_corona_virginum",
+      "jrp/Rue.Missa Ista est speciosa",
+      "schutz/op08n13swv294_Eins_bitte_ich_vom_Herren",
+      "jrp/Jap.Jap3007-Fortuna_dun_gran_tempo",
+      "frescobaldi/La Messa della Domenica",
+      "jrp/Mar.Mar2079-O_beate_Sebastiane",
+      "jrp/Rue.Rue1033-Credo",
+      "jrp/Jos.Ave maris stella [verse 4: Monstra te esse matrem]",
+      "jrp/Duf.Missa Ave regina celorum",
+      "jrp/Jos.Jos2822-Le_villain",
+      "jrp/Jos.Jos3010-Se_congie_prens",
+      "jrp/Jos.Jos2715-Ile_fantazies_de_Joskin",
+      "jrp/Mar.Mar2067-Levavi_oculos_meos",
+      "jrp/Rue.Missa O salutaris hostia",
+      "jrp/Jos.Jos3013-Vous_larez",
+      "jrp/Mar.Mar3011-Il_est_tel",
+      "jrp/Jos.Jos2306-Ave_Maria_",
+      "jrp/Jos.Jos1306-Credo_Vilayge_II"
+    ]
+  },
+  "plan": "58e198c5052ddda5db169535d749e1f068453aa8184aef301c3c45095bc47191",
+  "runs": {
+    "2301-247-20-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.3975371,
+            "dev_descending": 0.423672,
+            "epoch": 1,
+            "steps": 70,
+            "train": 0.3472357,
+            "train_descending": 0.4083511
+          },
+          {
+            "dev": 0.380449,
+            "dev_descending": 0.4062569,
+            "epoch": 3,
+            "steps": 210,
+            "train": 0.3302648,
+            "train_descending": 0.3884559
+          },
+          {
+            "dev": 0.3798659,
+            "dev_descending": 0.4038604,
+            "epoch": 6,
+            "steps": 420,
+            "train": 0.3205682,
+            "train_descending": 0.3758981
+          },
+          {
+            "dev": 0.3751748,
+            "dev_descending": 0.4006168,
+            "epoch": 10,
+            "steps": 700,
+            "train": 0.3129801,
+            "train_descending": 0.3667245
+          }
+        ],
+        "lr": 0.0025,
+        "n": 26805,
+        "windows_per_epoch": 26805
+      },
+      "bytes": {
+        "file_fp32": 4682,
+        "file_w8": 2514,
+        "fp32": 3692,
+        "w8": 1084
+      },
+      "control": "base",
+      "gap": 0.0338923,
+      "hash": "e7b711acb4faf6c76fc88b7f21389b1508ee9596b70109e8aa33eb5c5dab328f",
+      "hidden": 20,
+      "loss": 0.4006168,
+      "params": 923,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.430022,
+            "epoch": 1,
+            "steps": 247,
+            "train": 0.447386
+          },
+          {
+            "dev": 0.3996236,
+            "epoch": 3,
+            "steps": 741,
+            "train": 0.4091336
+          },
+          {
+            "dev": 0.3980635,
+            "epoch": 6,
+            "steps": 1482,
+            "train": 0.3976102
+          },
+          {
+            "dev": 0.379482,
+            "epoch": 12,
+            "steps": 2964,
+            "train": 0.3794546
+          }
+        ],
+        "lr": 0.006,
+        "n": 94470,
+        "windows_per_epoch": 94470
+      },
+      "relative_small": {
+        "best": "corelli/op01n02",
+        "better": 0,
+        "gap": 0.0,
+        "loss": 0.0,
+        "worse": 0,
+        "worst": "corelli/op01n02"
+      },
+      "seed": 2301,
+      "w8": {
+        "delta": 0.0002560760453583222,
+        "disagreements": 5,
+        "groups_better": 28,
+        "groups_worse": 35,
+        "max_abs": 0.02002507448196411,
+        "mean_abs": 0.0015048793284222484,
+        "n": 3503,
+        "p95": 0.005979657173156738,
+        "passed": true,
+        "worst_group": 0.010450049999999989
+      },
+      "w8a8": {
+        "delta": -4.313643924891419e-06,
+        "disagreements": 4,
+        "groups_better": 36,
+        "groups_worse": 27,
+        "max_abs": 0.029814302921295166,
+        "mean_abs": 0.001680252025835216,
+        "n": 3503,
+        "p95": 0.00700202863663435,
+        "passed": true,
+        "worst_group": 0.008809559999999994
+      },
+      "works": 247
+    },
+    "2301-247-20-grad8": {
+      "adapt": {
+        "fraction_nonzero": 0.8912567713976165,
+        "history": [
+          {
+            "dev": 0.395455,
+            "dev_descending": 0.4214268,
+            "epoch": 1,
+            "steps": 70,
+            "train": 0.3465769,
+            "train_descending": 0.4072017
+          },
+          {
+            "dev": 0.3785231,
+            "dev_descending": 0.4041267,
+            "epoch": 3,
+            "steps": 210,
+            "train": 0.3297474,
+            "train_descending": 0.3872134
+          },
+          {
+            "dev": 0.3777784,
+            "dev_descending": 0.4016046,
+            "epoch": 6,
+            "steps": 420,
+            "train": 0.3200634,
+            "train_descending": 0.374777
+          },
+          {
+            "dev": 0.3730159,
+            "dev_descending": 0.3987552,
+            "epoch": 10,
+            "steps": 700,
+            "train": 0.3123911,
+            "train_descending": 0.3655327
+          }
+        ],
+        "lr": 0.0025,
+        "n": 26805,
+        "relative_roundtrip_l2": 0.012472731241254892,
+        "windows_per_epoch": 26805
+      },
+      "bytes": {
+        "file_fp32": 4682,
+        "file_w8": 2514,
+        "fp32": 3692,
+        "w8": 1084
+      },
+      "control": "grad8",
+      "gap": 0.0332225,
+      "hash": "b48afdb420934eff5c53c8b48952129df4f4b2e1a2992b5bb8a51c6a3e18bb22",
+      "hidden": 20,
+      "loss": 0.3987552,
+      "params": 923,
+      "pre": {
+        "fraction_nonzero": 0.8523977875349261,
+        "history": [
+          {
+            "dev": 0.4300389,
+            "epoch": 1,
+            "steps": 247,
+            "train": 0.4474796
+          },
+          {
+            "dev": 0.3996631,
+            "epoch": 3,
+            "steps": 741,
+            "train": 0.409217
+          },
+          {
+            "dev": 0.3985005,
+            "epoch": 6,
+            "steps": 1482,
+            "train": 0.3980148
+          },
+          {
+            "dev": 0.3791899,
+            "epoch": 12,
+            "steps": 2964,
+            "train": 0.3791937
+          }
+        ],
+        "lr": 0.006,
+        "n": 94470,
+        "relative_roundtrip_l2": 0.01313186814989961,
+        "windows_per_epoch": 94470
+      },
+      "seed": 2301,
+      "w8": {
+        "delta": 0.0004353906037699029,
+        "disagreements": 4,
+        "groups_better": 31,
+        "groups_worse": 32,
+        "max_abs": 0.021807849407196045,
+        "mean_abs": 0.0012574661523103714,
+        "n": 3503,
+        "p95": 0.0053718299604952335,
+        "passed": true,
+        "worst_group": 0.022740699999999947
+      },
+      "w8a8": {
+        "delta": 5.800289289165095e-05,
+        "disagreements": 7,
+        "groups_better": 36,
+        "groups_worse": 27,
+        "max_abs": 0.02950999140739441,
+        "mean_abs": 0.002081044251099229,
+        "n": 3503,
+        "p95": 0.009370028972625732,
+        "passed": true,
+        "worst_group": 0.03266175999999987
+      },
+      "works": 247
+    },
+    "2301-247-200-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.4073138,
+            "dev_descending": 0.4423783,
+            "epoch": 1,
+            "steps": 70,
+            "train": 0.3425504,
+            "train_descending": 0.4024761
+          },
+          {
+            "dev": 0.3830282,
+            "dev_descending": 0.4154891,
+            "epoch": 3,
+            "steps": 210,
+            "train": 0.3259014,
+            "train_descending": 0.3818104
+          },
+          {
+            "dev": 0.3792096,
+            "dev_descending": 0.4095603,
+            "epoch": 6,
+            "steps": 420,
+            "train": 0.318686,
+            "train_descending": 0.3721095
+          },
+          {
+            "dev": 0.3735764,
+            "dev_descending": 0.4020805,
+            "epoch": 10,
+            "steps": 700,
+            "train": 0.3105864,
+            "train_descending": 0.3618769
+          }
+        ],
+        "lr": 0.0007905694150420948,
+        "n": 26805,
+        "windows_per_epoch": 26805
+      },
+      "bytes": {
+        "file_fp32": 37802,
+        "file_w8": 12054,
+        "fp32": 36812,
+        "w8": 10624
+      },
+      "control": "base",
+      "gap": 0.0402036,
+      "hash": "059ce01de882877a0572194440d7b111bd68db2ebaa0dcf3b81efee9a7dbb475",
+      "hidden": 200,
+      "loss": 0.4020805,
+      "params": 9203,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.4332435,
+            "epoch": 1,
+            "steps": 247,
+            "train": 0.4508908
+          },
+          {
+            "dev": 0.4111913,
+            "epoch": 3,
+            "steps": 741,
+            "train": 0.4198452
+          },
+          {
+            "dev": 0.4142581,
+            "epoch": 6,
+            "steps": 1482,
+            "train": 0.4087651
+          },
+          {
+            "dev": 0.3792604,
+            "epoch": 12,
+            "steps": 2964,
+            "train": 0.3753936
+          }
+        ],
+        "lr": 0.0018973665961010274,
+        "n": 94470,
+        "windows_per_epoch": 94470
+      },
+      "relative_small": {
+        "best": "jrp/Jos.Jos2801-A_lheure",
+        "better": 37,
+        "gap": 0.006311299999999999,
+        "loss": 0.0014637000000000122,
+        "worse": 26,
+        "worst": "schutz/op08n19swv300_Himmel_und_Erde_vergehen"
+      },
+      "seed": 2301,
+      "w8": {
+        "delta": 0.00030768241392231666,
+        "disagreements": 0,
+        "groups_better": 26,
+        "groups_worse": 37,
+        "max_abs": 0.015070319175720215,
+        "mean_abs": 0.0010131057351827621,
+        "n": 3503,
+        "p95": 0.004771709442138672,
+        "passed": true,
+        "worst_group": 0.011334210000000233
+      },
+      "w8a8": {
+        "delta": -0.00022561502085771679,
+        "disagreements": 1,
+        "groups_better": 30,
+        "groups_worse": 33,
+        "max_abs": 0.020183607935905457,
+        "mean_abs": 0.0017852712189778686,
+        "n": 3503,
+        "p95": 0.0074776411056518555,
+        "passed": true,
+        "worst_group": 0.013826059999999973
+      },
+      "works": 247
+    },
+    "2301-247-2000-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.4063632,
+            "dev_descending": 0.4404981,
+            "epoch": 1,
+            "steps": 70,
+            "train": 0.348019,
+            "train_descending": 0.4048824
+          },
+          {
+            "dev": 0.3844766,
+            "dev_descending": 0.4156962,
+            "epoch": 3,
+            "steps": 210,
+            "train": 0.336242,
+            "train_descending": 0.3907241
+          },
+          {
+            "dev": 0.3863223,
+            "dev_descending": 0.4157924,
+            "epoch": 6,
+            "steps": 420,
+            "train": 0.3321891,
+            "train_descending": 0.3866578
+          },
+          {
+            "dev": 0.386041,
+            "dev_descending": 0.4099733,
+            "epoch": 10,
+            "steps": 700,
+            "train": 0.3278646,
+            "train_descending": 0.377516
+          }
+        ],
+        "lr": 0.00025,
+        "n": 26805,
+        "windows_per_epoch": 26805
+      },
+      "bytes": {
+        "file_fp32": 369002,
+        "file_w8": 107454,
+        "fp32": 368012,
+        "w8": 106024
+      },
+      "control": "base",
+      "gap": 0.0324573,
+      "hash": "9fa7f61f9cb7ca1c5463c11644a2fa6340606a8ea145042fb8ccac11d5e5ef13",
+      "hidden": 2000,
+      "loss": 0.4099733,
+      "params": 92003,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.4297312,
+            "epoch": 1,
+            "steps": 247,
+            "train": 0.4461099
+          },
+          {
+            "dev": 0.4235782,
+            "epoch": 3,
+            "steps": 741,
+            "train": 0.4311853
+          },
+          {
+            "dev": 0.432196,
+            "epoch": 6,
+            "steps": 1482,
+            "train": 0.4264659
+          },
+          {
+            "dev": 0.391188,
+            "epoch": 12,
+            "steps": 2964,
+            "train": 0.3872754
+          }
+        ],
+        "lr": 0.0006000000000000001,
+        "n": 94470,
+        "windows_per_epoch": 94470
+      },
+      "relative_small": {
+        "best": "seils/porta_lopensai_mn",
+        "better": 26,
+        "gap": -0.0014349999999999988,
+        "loss": 0.00935649999999999,
+        "worse": 37,
+        "worst": "jrp/Ort.Ort2007-Ut_queant_laxis"
+      },
+      "seed": 2301,
+      "w8": {
+        "delta": -0.0002956441075393501,
+        "disagreements": 2,
+        "groups_better": 47,
+        "groups_worse": 16,
+        "max_abs": 0.006900012493133545,
+        "mean_abs": 0.0004634108627215028,
+        "n": 3503,
+        "p95": 0.0020217120181769133,
+        "passed": true,
+        "worst_group": 0.002754799999999946
+      },
+      "w8a8": {
+        "delta": -0.001132196695178056,
+        "disagreements": 6,
+        "groups_better": 46,
+        "groups_worse": 17,
+        "max_abs": 0.026737451553344727,
+        "mean_abs": 0.0018038745038211346,
+        "n": 3503,
+        "p95": 0.0077378274872899055,
+        "passed": true,
+        "worst_group": 0.003699980000000047
+      },
+      "works": 247
+    },
+    "2301-25-20-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.4495652,
+            "dev_descending": 0.476509,
+            "epoch": 1,
+            "steps": 8,
+            "train": 0.3497723,
+            "train_descending": 0.3861478
+          },
+          {
+            "dev": 0.4415976,
+            "dev_descending": 0.4721684,
+            "epoch": 3,
+            "steps": 24,
+            "train": 0.3315445,
+            "train_descending": 0.3613628
+          },
+          {
+            "dev": 0.439824,
+            "dev_descending": 0.4686012,
+            "epoch": 6,
+            "steps": 48,
+            "train": 0.3182071,
+            "train_descending": 0.3443263
+          },
+          {
+            "dev": 0.4355287,
+            "dev_descending": 0.463329,
+            "epoch": 10,
+            "steps": 80,
+            "train": 0.3071954,
+            "train_descending": 0.3315706
+          }
+        ],
+        "lr": 0.0025,
+        "n": 3006,
+        "windows_per_epoch": 3006
+      },
+      "control": "base",
+      "gap": 0.1317584,
+      "hash": "b25bff5efc55a8c537e390872da0e25a50976494246264462e887eca3ebad43f",
+      "hidden": 20,
+      "loss": 0.463329,
+      "params": 923,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.6069489,
+            "epoch": 1,
+            "steps": 27,
+            "train": 0.5804193
+          },
+          {
+            "dev": 0.4722417,
+            "epoch": 3,
+            "steps": 81,
+            "train": 0.4190533
+          },
+          {
+            "dev": 0.4568098,
+            "epoch": 6,
+            "steps": 162,
+            "train": 0.3888599
+          },
+          {
+            "dev": 0.449682,
+            "epoch": 12,
+            "steps": 324,
+            "train": 0.3638458
+          }
+        ],
+        "lr": 0.006,
+        "n": 10164,
+        "windows_per_epoch": 10164
+      },
+      "seed": 2301,
+      "works": 25
+    },
+    "2301-25-20-duplicate": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.5049887,
+            "dev_descending": 0.5462989,
+            "epoch": 1,
+            "steps": 70,
+            "train": 0.3190928,
+            "train_descending": 0.3675865
+          },
+          {
+            "dev": 0.4838528,
+            "dev_descending": 0.5211192,
+            "epoch": 3,
+            "steps": 210,
+            "train": 0.2716835,
+            "train_descending": 0.3101415
+          },
+          {
+            "dev": 0.48347,
+            "dev_descending": 0.5224375,
+            "epoch": 6,
+            "steps": 420,
+            "train": 0.2349619,
+            "train_descending": 0.2673277
+          },
+          {
+            "dev": 0.5018337,
+            "dev_descending": 0.5367443,
+            "epoch": 10,
+            "steps": 700,
+            "train": 0.2074039,
+            "train_descending": 0.2361867
+          }
+        ],
+        "lr": 0.0025,
+        "n": 3006,
+        "windows_per_epoch": 26805
+      },
+      "control": "duplicate",
+      "gap": 0.3005576,
+      "hash": "9cbfb6c60a73eaf8103571d7e77f18b4c2b4bbb864921a9217c486c202520e78",
+      "hidden": 20,
+      "loss": 0.5367443,
+      "params": 923,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.4485488,
+            "epoch": 1,
+            "steps": 247,
+            "train": 0.3777079
+          },
+          {
+            "dev": 0.4356949,
+            "epoch": 3,
+            "steps": 741,
+            "train": 0.326066
+          },
+          {
+            "dev": 0.4518537,
+            "epoch": 6,
+            "steps": 1482,
+            "train": 0.2951111
+          },
+          {
+            "dev": 0.4690049,
+            "epoch": 12,
+            "steps": 2964,
+            "train": 0.2705071
+          }
+        ],
+        "lr": 0.006,
+        "n": 10164,
+        "windows_per_epoch": 94470
+      },
+      "seed": 2301,
+      "works": 25
+    },
+    "2301-25-200-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.4463459,
+            "dev_descending": 0.4717326,
+            "epoch": 1,
+            "steps": 8,
+            "train": 0.3562952,
+            "train_descending": 0.3941061
+          },
+          {
+            "dev": 0.438528,
+            "dev_descending": 0.4675751,
+            "epoch": 3,
+            "steps": 24,
+            "train": 0.3395325,
+            "train_descending": 0.3708679
+          },
+          {
+            "dev": 0.4365941,
+            "dev_descending": 0.4622993,
+            "epoch": 6,
+            "steps": 48,
+            "train": 0.3263662,
+            "train_descending": 0.354847
+          },
+          {
+            "dev": 0.4346734,
+            "dev_descending": 0.4591108,
+            "epoch": 10,
+            "steps": 80,
+            "train": 0.3153044,
+            "train_descending": 0.3423775
+          }
+        ],
+        "lr": 0.0007905694150420948,
+        "n": 3006,
+        "windows_per_epoch": 3006
+      },
+      "control": "base",
+      "gap": 0.1167333,
+      "hash": "813ed7470cfb80440caf0d47209c715aca89bc550f2dd072647283944822b41c",
+      "hidden": 200,
+      "loss": 0.4591108,
+      "params": 9203,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.5477673,
+            "epoch": 1,
+            "steps": 27,
+            "train": 0.5165366
+          },
+          {
+            "dev": 0.462056,
+            "epoch": 3,
+            "steps": 81,
+            "train": 0.4130013
+          },
+          {
+            "dev": 0.4518631,
+            "epoch": 6,
+            "steps": 162,
+            "train": 0.3886365
+          },
+          {
+            "dev": 0.4525988,
+            "epoch": 12,
+            "steps": 324,
+            "train": 0.3731743
+          }
+        ],
+        "lr": 0.0018973665961010274,
+        "n": 10164,
+        "windows_per_epoch": 10164
+      },
+      "seed": 2301,
+      "works": 25
+    },
+    "2301-25-2000-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.4458146,
+            "dev_descending": 0.4760219,
+            "epoch": 1,
+            "steps": 8,
+            "train": 0.354288,
+            "train_descending": 0.3938249
+          },
+          {
+            "dev": 0.4406118,
+            "dev_descending": 0.4707806,
+            "epoch": 3,
+            "steps": 24,
+            "train": 0.3381944,
+            "train_descending": 0.3702395
+          },
+          {
+            "dev": 0.4394366,
+            "dev_descending": 0.4670815,
+            "epoch": 6,
+            "steps": 48,
+            "train": 0.3236059,
+            "train_descending": 0.3531254
+          },
+          {
+            "dev": 0.4379781,
+            "dev_descending": 0.4632043,
+            "epoch": 10,
+            "steps": 80,
+            "train": 0.3143205,
+            "train_descending": 0.3421503
+          }
+        ],
+        "lr": 0.00025,
+        "n": 3006,
+        "windows_per_epoch": 3006
+      },
+      "control": "base",
+      "gap": 0.121054,
+      "hash": "2326d1977a327b136a7b53b25a4fea15af9c3d1ad74d431bdeb67b6e1e97f86a",
+      "hidden": 2000,
+      "loss": 0.4632043,
+      "params": 92003,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.4951797,
+            "epoch": 1,
+            "steps": 27,
+            "train": 0.4530588
+          },
+          {
+            "dev": 0.4610887,
+            "epoch": 3,
+            "steps": 81,
+            "train": 0.4026058
+          },
+          {
+            "dev": 0.459165,
+            "epoch": 6,
+            "steps": 162,
+            "train": 0.3901379
+          },
+          {
+            "dev": 0.4497911,
+            "epoch": 12,
+            "steps": 324,
+            "train": 0.375365
+          }
+        ],
+        "lr": 0.0006000000000000001,
+        "n": 10164,
+        "windows_per_epoch": 10164
+      },
+      "seed": 2301,
+      "works": 25
+    },
+    "2301-3-20-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.5240872,
+            "dev_descending": 0.5725751,
+            "epoch": 1,
+            "steps": 1,
+            "train": 0.5055598,
+            "train_descending": 0.4756724
+          },
+          {
+            "dev": 0.517675,
+            "dev_descending": 0.5625623,
+            "epoch": 3,
+            "steps": 3,
+            "train": 0.4913923,
+            "train_descending": 0.4602498
+          },
+          {
+            "dev": 0.5107358,
+            "dev_descending": 0.5513887,
+            "epoch": 6,
+            "steps": 6,
+            "train": 0.4726004,
+            "train_descending": 0.4416864
+          },
+          {
+            "dev": 0.50406,
+            "dev_descending": 0.5407075,
+            "epoch": 10,
+            "steps": 10,
+            "train": 0.4508366,
+            "train_descending": 0.4205659
+          }
+        ],
+        "lr": 0.0025,
+        "n": 370,
+        "windows_per_epoch": 370
+      },
+      "control": "base",
+      "gap": 0.1201416,
+      "hash": "d35dbd27f43fb0e1c647fce9c666599a60e973eb664873fe5bcc9208817edf5b",
+      "hidden": 20,
+      "loss": 0.5407075,
+      "params": 923,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.803672,
+            "epoch": 1,
+            "steps": 4,
+            "train": 0.8529046
+          },
+          {
+            "dev": 0.696258,
+            "epoch": 3,
+            "steps": 12,
+            "train": 0.7703769
+          },
+          {
+            "dev": 0.6444318,
+            "epoch": 6,
+            "steps": 24,
+            "train": 0.6699523
+          },
+          {
+            "dev": 0.5470527,
+            "epoch": 12,
+            "steps": 48,
+            "train": 0.5688165
+          }
+        ],
+        "lr": 0.006,
+        "n": 1458,
+        "windows_per_epoch": 1458
+      },
+      "seed": 2301,
+      "works": 3
+    },
+    "2301-3-20-duplicate": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 1.410075,
+            "dev_descending": 1.3823482,
+            "epoch": 1,
+            "steps": 70,
+            "train": 0.4771616,
+            "train_descending": 0.3117609
+          },
+          {
+            "dev": 1.3649518,
+            "dev_descending": 1.3548771,
+            "epoch": 3,
+            "steps": 210,
+            "train": 0.146706,
+            "train_descending": 0.1234099
+          },
+          {
+            "dev": 1.4070139,
+            "dev_descending": 1.4766524,
+            "epoch": 6,
+            "steps": 420,
+            "train": 0.0532413,
+            "train_descending": 0.0523169
+          },
+          {
+            "dev": 1.4993968,
+            "dev_descending": 1.6231324,
+            "epoch": 10,
+            "steps": 700,
+            "train": 0.0291493,
+            "train_descending": 0.0290257
+          }
+        ],
+        "lr": 0.0025,
+        "n": 370,
+        "windows_per_epoch": 26805
+      },
+      "control": "duplicate",
+      "gap": 1.5941067,
+      "hash": "dc1a5257d4188984fdb7ecc0581c8a7ad690c0c45a5eeda20648f72e6655d962",
+      "hidden": 20,
+      "loss": 1.6231324,
+      "params": 923,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.5098998,
+            "epoch": 1,
+            "steps": 247,
+            "train": 0.4490994
+          },
+          {
+            "dev": 0.6300174,
+            "epoch": 3,
+            "steps": 741,
+            "train": 0.2851568
+          },
+          {
+            "dev": 0.8828297,
+            "epoch": 6,
+            "steps": 1482,
+            "train": 0.184352
+          },
+          {
+            "dev": 1.3105855,
+            "epoch": 12,
+            "steps": 2964,
+            "train": 0.1185666
+          }
+        ],
+        "lr": 0.006,
+        "n": 1458,
+        "windows_per_epoch": 94470
+      },
+      "seed": 2301,
+      "works": 3
+    },
+    "2301-3-200-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.4947909,
+            "dev_descending": 0.5410442,
+            "epoch": 1,
+            "steps": 1,
+            "train": 0.4875038,
+            "train_descending": 0.457187
+          },
+          {
+            "dev": 0.4894328,
+            "dev_descending": 0.5326373,
+            "epoch": 3,
+            "steps": 3,
+            "train": 0.4710822,
+            "train_descending": 0.4424718
+          },
+          {
+            "dev": 0.4833864,
+            "dev_descending": 0.5226919,
+            "epoch": 6,
+            "steps": 6,
+            "train": 0.4499007,
+            "train_descending": 0.4231521
+          },
+          {
+            "dev": 0.4797024,
+            "dev_descending": 0.5146715,
+            "epoch": 10,
+            "steps": 10,
+            "train": 0.4273275,
+            "train_descending": 0.4016542
+          }
+        ],
+        "lr": 0.0007905694150420948,
+        "n": 370,
+        "windows_per_epoch": 370
+      },
+      "control": "base",
+      "gap": 0.1130173,
+      "hash": "7016e53ef92a01f397156410ab24b399fb7fb5e3bcc2ad7fed1e4feebae89a07",
+      "hidden": 200,
+      "loss": 0.5146715,
+      "params": 9203,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.7831236,
+            "epoch": 1,
+            "steps": 4,
+            "train": 0.8216095
+          },
+          {
+            "dev": 0.6608265,
+            "epoch": 3,
+            "steps": 12,
+            "train": 0.7030791
+          },
+          {
+            "dev": 0.5805768,
+            "epoch": 6,
+            "steps": 24,
+            "train": 0.6075807
+          },
+          {
+            "dev": 0.5152817,
+            "epoch": 12,
+            "steps": 48,
+            "train": 0.5412511
+          }
+        ],
+        "lr": 0.0018973665961010274,
+        "n": 1458,
+        "windows_per_epoch": 1458
+      },
+      "seed": 2301,
+      "works": 3
+    },
+    "2301-3-2000-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.4978385,
+            "dev_descending": 0.5377835,
+            "epoch": 1,
+            "steps": 1,
+            "train": 0.4860984,
+            "train_descending": 0.4497422
+          },
+          {
+            "dev": 0.4887877,
+            "dev_descending": 0.5262349,
+            "epoch": 3,
+            "steps": 3,
+            "train": 0.4582152,
+            "train_descending": 0.4276103
+          },
+          {
+            "dev": 0.4838602,
+            "dev_descending": 0.517379,
+            "epoch": 6,
+            "steps": 6,
+            "train": 0.427904,
+            "train_descending": 0.4024975
+          },
+          {
+            "dev": 0.485064,
+            "dev_descending": 0.5136302,
+            "epoch": 10,
+            "steps": 10,
+            "train": 0.4017494,
+            "train_descending": 0.3746162
+          }
+        ],
+        "lr": 0.00025,
+        "n": 370,
+        "windows_per_epoch": 370
+      },
+      "control": "base",
+      "gap": 0.139014,
+      "hash": "bafc8f0a723d774503acc61c7129cdf6052bd4f1cd57ddd53e3c36100d3a3655",
+      "hidden": 2000,
+      "loss": 0.5136302,
+      "params": 92003,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.7139559,
+            "epoch": 1,
+            "steps": 4,
+            "train": 0.8047064
+          },
+          {
+            "dev": 0.5963487,
+            "epoch": 3,
+            "steps": 12,
+            "train": 0.6311655
+          },
+          {
+            "dev": 0.5282746,
+            "epoch": 6,
+            "steps": 24,
+            "train": 0.5622656
+          },
+          {
+            "dev": 0.5095812,
+            "epoch": 12,
+            "steps": 48,
+            "train": 0.5229871
+          }
+        ],
+        "lr": 0.0006000000000000001,
+        "n": 1458,
+        "windows_per_epoch": 1458
+      },
+      "seed": 2301,
+      "works": 3
+    },
+    "2302-247-20-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.3737759,
+            "dev_descending": 0.3996144,
+            "epoch": 1,
+            "steps": 70,
+            "train": 0.3397553,
+            "train_descending": 0.3996403
+          },
+          {
+            "dev": 0.3710468,
+            "dev_descending": 0.3982784,
+            "epoch": 3,
+            "steps": 210,
+            "train": 0.3277677,
+            "train_descending": 0.3837433
+          },
+          {
+            "dev": 0.3624896,
+            "dev_descending": 0.3916876,
+            "epoch": 6,
+            "steps": 420,
+            "train": 0.3175833,
+            "train_descending": 0.3709023
+          },
+          {
+            "dev": 0.3633084,
+            "dev_descending": 0.3918886,
+            "epoch": 10,
+            "steps": 700,
+            "train": 0.3103045,
+            "train_descending": 0.3614051
+          }
+        ],
+        "lr": 0.0025,
+        "n": 26805,
+        "windows_per_epoch": 26805
+      },
+      "bytes": {
+        "file_fp32": 4682,
+        "file_w8": 2514,
+        "fp32": 3692,
+        "w8": 1084
+      },
+      "control": "base",
+      "gap": 0.0304835,
+      "hash": "23e468d4ee43ee07d4a46942e06204e099f419beb8954a7d8fa6fcc1d40d7f13",
+      "hidden": 20,
+      "loss": 0.3918886,
+      "params": 923,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.4271349,
+            "epoch": 1,
+            "steps": 247,
+            "train": 0.4451178
+          },
+          {
+            "dev": 0.3995078,
+            "epoch": 3,
+            "steps": 741,
+            "train": 0.4087306
+          },
+          {
+            "dev": 0.3910345,
+            "epoch": 6,
+            "steps": 1482,
+            "train": 0.3943737
+          },
+          {
+            "dev": 0.3752765,
+            "epoch": 12,
+            "steps": 2964,
+            "train": 0.3781565
+          }
+        ],
+        "lr": 0.006,
+        "n": 94470,
+        "windows_per_epoch": 94470
+      },
+      "relative_small": {
+        "best": "corelli/op01n02",
+        "better": 0,
+        "gap": 0.0,
+        "loss": 0.0,
+        "worse": 0,
+        "worst": "corelli/op01n02"
+      },
+      "seed": 2302,
+      "w8": {
+        "delta": -0.0009090006839623799,
+        "disagreements": 3,
+        "groups_better": 42,
+        "groups_worse": 21,
+        "max_abs": 0.03201746940612793,
+        "mean_abs": 0.0016229193424805999,
+        "n": 3503,
+        "p95": 0.006951814983040094,
+        "passed": true,
+        "worst_group": 0.007731900000000014
+      },
+      "w8a8": {
+        "delta": -0.0012675522910694514,
+        "disagreements": 7,
+        "groups_better": 41,
+        "groups_worse": 22,
+        "max_abs": 0.034764647483825684,
+        "mean_abs": 0.002366376807913184,
+        "n": 3503,
+        "p95": 0.009775936603546143,
+        "passed": true,
+        "worst_group": 0.0045589500000000616
+      },
+      "works": 247
+    },
+    "2302-247-20-grad8": {
+      "adapt": {
+        "fraction_nonzero": 0.884250116081102,
+        "history": [
+          {
+            "dev": 0.3740398,
+            "dev_descending": 0.3997308,
+            "epoch": 1,
+            "steps": 70,
+            "train": 0.3394482,
+            "train_descending": 0.3994897
+          },
+          {
+            "dev": 0.370832,
+            "dev_descending": 0.3976989,
+            "epoch": 3,
+            "steps": 210,
+            "train": 0.3273313,
+            "train_descending": 0.3833864
+          },
+          {
+            "dev": 0.3623057,
+            "dev_descending": 0.3909599,
+            "epoch": 6,
+            "steps": 420,
+            "train": 0.3172206,
+            "train_descending": 0.3704843
+          },
+          {
+            "dev": 0.362999,
+            "dev_descending": 0.3910633,
+            "epoch": 10,
+            "steps": 700,
+            "train": 0.3100563,
+            "train_descending": 0.3611377
+          }
+        ],
+        "lr": 0.0025,
+        "n": 26805,
+        "relative_roundtrip_l2": 0.013054870392618512,
+        "windows_per_epoch": 26805
+      },
+      "bytes": {
+        "file_fp32": 4682,
+        "file_w8": 2514,
+        "fp32": 3692,
+        "w8": 1084
+      },
+      "control": "grad8",
+      "gap": 0.0299256,
+      "hash": "1aa12f4657ada1fcf263a0731a4cf5867bdc5d3486cd99b6411bb1b87a0fb5df",
+      "hidden": 20,
+      "loss": 0.3910633,
+      "params": 923,
+      "pre": {
+        "fraction_nonzero": 0.8482172490982436,
+        "history": [
+          {
+            "dev": 0.4273901,
+            "epoch": 1,
+            "steps": 247,
+            "train": 0.4453611
+          },
+          {
+            "dev": 0.399325,
+            "epoch": 3,
+            "steps": 741,
+            "train": 0.4087422
+          },
+          {
+            "dev": 0.3907325,
+            "epoch": 6,
+            "steps": 1482,
+            "train": 0.3942768
+          },
+          {
+            "dev": 0.37533,
+            "epoch": 12,
+            "steps": 2964,
+            "train": 0.3780339
+          }
+        ],
+        "lr": 0.006,
+        "n": 94470,
+        "relative_roundtrip_l2": 0.01358714129795723,
+        "windows_per_epoch": 94470
+      },
+      "seed": 2302,
+      "w8": {
+        "delta": 0.00015700029050547126,
+        "disagreements": 6,
+        "groups_better": 29,
+        "groups_worse": 34,
+        "max_abs": 0.03899219632148743,
+        "mean_abs": 0.001692168298177421,
+        "n": 3503,
+        "p95": 0.007087343838065863,
+        "passed": true,
+        "worst_group": 0.008475620000000017
+      },
+      "w8a8": {
+        "delta": -0.00022799554995511784,
+        "disagreements": 7,
+        "groups_better": 29,
+        "groups_worse": 34,
+        "max_abs": 0.04284501075744629,
+        "mean_abs": 0.0024431427009403706,
+        "n": 3503,
+        "p95": 0.0104292631149292,
+        "passed": true,
+        "worst_group": 0.008894459999999993
+      },
+      "works": 247
+    },
+    "2302-247-200-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.3872901,
+            "dev_descending": 0.416979,
+            "epoch": 1,
+            "steps": 70,
+            "train": 0.3344359,
+            "train_descending": 0.3949655
+          },
+          {
+            "dev": 0.3824001,
+            "dev_descending": 0.4094521,
+            "epoch": 3,
+            "steps": 210,
+            "train": 0.3260739,
+            "train_descending": 0.3825568
+          },
+          {
+            "dev": 0.370026,
+            "dev_descending": 0.3969288,
+            "epoch": 6,
+            "steps": 420,
+            "train": 0.3147444,
+            "train_descending": 0.3682291
+          },
+          {
+            "dev": 0.3707939,
+            "dev_descending": 0.3961203,
+            "epoch": 10,
+            "steps": 700,
+            "train": 0.3083832,
+            "train_descending": 0.3599954
+          }
+        ],
+        "lr": 0.0007905694150420948,
+        "n": 26805,
+        "windows_per_epoch": 26805
+      },
+      "bytes": {
+        "file_fp32": 37802,
+        "file_w8": 12054,
+        "fp32": 36812,
+        "w8": 10624
+      },
+      "control": "base",
+      "gap": 0.0361249,
+      "hash": "a403f0fd8fef98f7cdb903508e70dd625e866b81448afba0200790160a6a3402",
+      "hidden": 200,
+      "loss": 0.3961203,
+      "params": 9203,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.4298882,
+            "epoch": 1,
+            "steps": 247,
+            "train": 0.4479471
+          },
+          {
+            "dev": 0.4077315,
+            "epoch": 3,
+            "steps": 741,
+            "train": 0.4177216
+          },
+          {
+            "dev": 0.4000298,
+            "epoch": 6,
+            "steps": 1482,
+            "train": 0.3988388
+          },
+          {
+            "dev": 0.3767284,
+            "epoch": 12,
+            "steps": 2964,
+            "train": 0.3723365
+          }
+        ],
+        "lr": 0.0018973665961010274,
+        "n": 94470,
+        "windows_per_epoch": 94470
+      },
+      "relative_small": {
+        "best": "seils/porta_lopensai_mn",
+        "better": 36,
+        "gap": 0.005641400000000001,
+        "loss": 0.004231700000000005,
+        "worse": 27,
+        "worst": "schutz/op08n23swv304_Siehe,_mein_Fürsprecher_im_Himmel"
+      },
+      "seed": 2302,
+      "w8": {
+        "delta": 7.737955294434551e-05,
+        "disagreements": 1,
+        "groups_better": 28,
+        "groups_worse": 35,
+        "max_abs": 0.010825037956237793,
+        "mean_abs": 0.0009444099268876016,
+        "n": 3503,
+        "p95": 0.004188418388366699,
+        "passed": true,
+        "worst_group": 0.0032979000000000203
+      },
+      "w8a8": {
+        "delta": -0.0002812414456507262,
+        "disagreements": 6,
+        "groups_better": 39,
+        "groups_worse": 24,
+        "max_abs": 0.029985249042510986,
+        "mean_abs": 0.0019465143559500575,
+        "n": 3503,
+        "p95": 0.008294564671814442,
+        "passed": true,
+        "worst_group": 0.0064516099999999965
+      },
+      "works": 247
+    },
+    "2302-247-2000-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.3962615,
+            "dev_descending": 0.4243996,
+            "epoch": 1,
+            "steps": 70,
+            "train": 0.3445275,
+            "train_descending": 0.4006379
+          },
+          {
+            "dev": 0.3938101,
+            "dev_descending": 0.4222256,
+            "epoch": 3,
+            "steps": 210,
+            "train": 0.3410349,
+            "train_descending": 0.3952714
+          },
+          {
+            "dev": 0.3809287,
+            "dev_descending": 0.4085737,
+            "epoch": 6,
+            "steps": 420,
+            "train": 0.3294439,
+            "train_descending": 0.381585
+          },
+          {
+            "dev": 0.3821966,
+            "dev_descending": 0.4093322,
+            "epoch": 10,
+            "steps": 700,
+            "train": 0.3249859,
+            "train_descending": 0.3763253
+          }
+        ],
+        "lr": 0.00025,
+        "n": 26805,
+        "windows_per_epoch": 26805
+      },
+      "bytes": {
+        "file_fp32": 369002,
+        "file_w8": 107454,
+        "fp32": 368012,
+        "w8": 106024
+      },
+      "control": "base",
+      "gap": 0.0330069,
+      "hash": "600ce396fa024cfe4a8738b36608f3445318c090b3016a1444c3c234b708263e",
+      "hidden": 2000,
+      "loss": 0.4093322,
+      "params": 92003,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.4328173,
+            "epoch": 1,
+            "steps": 247,
+            "train": 0.4506895
+          },
+          {
+            "dev": 0.4131769,
+            "epoch": 3,
+            "steps": 741,
+            "train": 0.4262933
+          },
+          {
+            "dev": 0.4132169,
+            "epoch": 6,
+            "steps": 1482,
+            "train": 0.4128441
+          },
+          {
+            "dev": 0.3912618,
+            "epoch": 12,
+            "steps": 2964,
+            "train": 0.3926922
+          }
+        ],
+        "lr": 0.0006000000000000001,
+        "n": 94470,
+        "windows_per_epoch": 94470
+      },
+      "relative_small": {
+        "best": "seils/porta_lopensai_mn",
+        "better": 24,
+        "gap": 0.0025233999999999986,
+        "loss": 0.017443600000000004,
+        "worse": 39,
+        "worst": "jrp/Ort.Ort2007-Ut_queant_laxis"
+      },
+      "seed": 2302,
+      "w8": {
+        "delta": 6.558087595071038e-05,
+        "disagreements": 1,
+        "groups_better": 34,
+        "groups_worse": 29,
+        "max_abs": 0.011402487754821777,
+        "mean_abs": 0.00125360197853297,
+        "n": 3503,
+        "p95": 0.005032292101532221,
+        "passed": true,
+        "worst_group": 0.01187353999999996
+      },
+      "w8a8": {
+        "delta": -0.0005628355154556064,
+        "disagreements": 4,
+        "groups_better": 44,
+        "groups_worse": 19,
+        "max_abs": 0.020969510078430176,
+        "mean_abs": 0.0012807195307686925,
+        "n": 3503,
+        "p95": 0.005384898278862238,
+        "passed": true,
+        "worst_group": 0.007472970000000023
+      },
+      "works": 247
+    },
+    "2302-25-20-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.4464016,
+            "dev_descending": 0.5045851,
+            "epoch": 1,
+            "steps": 6,
+            "train": 0.3878024,
+            "train_descending": 0.4371626
+          },
+          {
+            "dev": 0.4324046,
+            "dev_descending": 0.4837541,
+            "epoch": 3,
+            "steps": 18,
+            "train": 0.3662273,
+            "train_descending": 0.4115025
+          },
+          {
+            "dev": 0.4237206,
+            "dev_descending": 0.4717656,
+            "epoch": 6,
+            "steps": 36,
+            "train": 0.3495982,
+            "train_descending": 0.3895994
+          },
+          {
+            "dev": 0.4167735,
+            "dev_descending": 0.4635902,
+            "epoch": 10,
+            "steps": 60,
+            "train": 0.3357819,
+            "train_descending": 0.3737719
+          }
+        ],
+        "lr": 0.0025,
+        "n": 2240,
+        "windows_per_epoch": 2240
+      },
+      "control": "base",
+      "gap": 0.0898183,
+      "hash": "5312365b221d4f811790fd152a3ba7f24a9ef0dc286ebfd4783a7e8c58d02e2e",
+      "hidden": 20,
+      "loss": 0.4635902,
+      "params": 923,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.6540559,
+            "epoch": 1,
+            "steps": 25,
+            "train": 0.6530218
+          },
+          {
+            "dev": 0.4767239,
+            "epoch": 3,
+            "steps": 75,
+            "train": 0.4884217
+          },
+          {
+            "dev": 0.4534396,
+            "epoch": 6,
+            "steps": 150,
+            "train": 0.4478295
+          },
+          {
+            "dev": 0.4419621,
+            "epoch": 12,
+            "steps": 300,
+            "train": 0.4165499
+          }
+        ],
+        "lr": 0.006,
+        "n": 9558,
+        "windows_per_epoch": 9558
+      },
+      "seed": 2302,
+      "works": 25
+    },
+    "2302-25-20-duplicate": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.4572058,
+            "dev_descending": 0.4879491,
+            "epoch": 1,
+            "steps": 70,
+            "train": 0.3338642,
+            "train_descending": 0.3892382
+          },
+          {
+            "dev": 0.4358056,
+            "dev_descending": 0.4567355,
+            "epoch": 3,
+            "steps": 210,
+            "train": 0.2627065,
+            "train_descending": 0.3099342
+          },
+          {
+            "dev": 0.4365083,
+            "dev_descending": 0.4496125,
+            "epoch": 6,
+            "steps": 420,
+            "train": 0.2230512,
+            "train_descending": 0.25907
+          },
+          {
+            "dev": 0.4512998,
+            "dev_descending": 0.4583967,
+            "epoch": 10,
+            "steps": 700,
+            "train": 0.1954095,
+            "train_descending": 0.2272965
+          }
+        ],
+        "lr": 0.0025,
+        "n": 2240,
+        "windows_per_epoch": 26805
+      },
+      "control": "duplicate",
+      "gap": 0.2311002,
+      "hash": "5483cb553359146bf33a7811b4afbd9e6763b08939b500e45ed34cd597e2c61b",
+      "hidden": 20,
+      "loss": 0.4583967,
+      "params": 923,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.4427203,
+            "epoch": 1,
+            "steps": 247,
+            "train": 0.4254051
+          },
+          {
+            "dev": 0.4366086,
+            "epoch": 3,
+            "steps": 741,
+            "train": 0.3767406
+          },
+          {
+            "dev": 0.439144,
+            "epoch": 6,
+            "steps": 1482,
+            "train": 0.3344752
+          },
+          {
+            "dev": 0.4835313,
+            "epoch": 12,
+            "steps": 2964,
+            "train": 0.3202838
+          }
+        ],
+        "lr": 0.006,
+        "n": 9558,
+        "windows_per_epoch": 94470
+      },
+      "seed": 2302,
+      "works": 25
+    },
+    "2302-25-200-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.4588508,
+            "dev_descending": 0.5142678,
+            "epoch": 1,
+            "steps": 6,
+            "train": 0.3905159,
+            "train_descending": 0.4326375
+          },
+          {
+            "dev": 0.4456457,
+            "dev_descending": 0.4957292,
+            "epoch": 3,
+            "steps": 18,
+            "train": 0.3671537,
+            "train_descending": 0.4067091
+          },
+          {
+            "dev": 0.4371623,
+            "dev_descending": 0.4844429,
+            "epoch": 6,
+            "steps": 36,
+            "train": 0.3511338,
+            "train_descending": 0.3872805
+          },
+          {
+            "dev": 0.4278415,
+            "dev_descending": 0.4742936,
+            "epoch": 10,
+            "steps": 60,
+            "train": 0.3373789,
+            "train_descending": 0.3729428
+          }
+        ],
+        "lr": 0.0007905694150420948,
+        "n": 2240,
+        "windows_per_epoch": 2240
+      },
+      "control": "base",
+      "gap": 0.1013508,
+      "hash": "eadbd1d19b28af50c0292d51711ef76bbfa4d962445bf12af48bb663f2b1e559",
+      "hidden": 200,
+      "loss": 0.4742936,
+      "params": 9203,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.5712613,
+            "epoch": 1,
+            "steps": 25,
+            "train": 0.5804636
+          },
+          {
+            "dev": 0.4685019,
+            "epoch": 3,
+            "steps": 75,
+            "train": 0.4697403
+          },
+          {
+            "dev": 0.4576968,
+            "epoch": 6,
+            "steps": 150,
+            "train": 0.4450441
+          },
+          {
+            "dev": 0.4498927,
+            "epoch": 12,
+            "steps": 300,
+            "train": 0.4224326
+          }
+        ],
+        "lr": 0.0018973665961010274,
+        "n": 9558,
+        "windows_per_epoch": 9558
+      },
+      "seed": 2302,
+      "works": 25
+    },
+    "2302-25-2000-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.4527152,
+            "dev_descending": 0.5047262,
+            "epoch": 1,
+            "steps": 6,
+            "train": 0.3858195,
+            "train_descending": 0.4291455
+          },
+          {
+            "dev": 0.4401754,
+            "dev_descending": 0.4898925,
+            "epoch": 3,
+            "steps": 18,
+            "train": 0.3621487,
+            "train_descending": 0.4009519
+          },
+          {
+            "dev": 0.4282862,
+            "dev_descending": 0.4752632,
+            "epoch": 6,
+            "steps": 36,
+            "train": 0.3458773,
+            "train_descending": 0.3812078
+          },
+          {
+            "dev": 0.4197065,
+            "dev_descending": 0.4650629,
+            "epoch": 10,
+            "steps": 60,
+            "train": 0.3351294,
+            "train_descending": 0.3715905
+          }
+        ],
+        "lr": 0.00025,
+        "n": 2240,
+        "windows_per_epoch": 2240
+      },
+      "control": "base",
+      "gap": 0.0934724,
+      "hash": "280117263f09427bd311234b005bd0776675df127fc19e3fc1272ce3ec5117af",
+      "hidden": 2000,
+      "loss": 0.4650629,
+      "params": 92003,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.5074411,
+            "epoch": 1,
+            "steps": 25,
+            "train": 0.5186222
+          },
+          {
+            "dev": 0.4648943,
+            "epoch": 3,
+            "steps": 75,
+            "train": 0.4597672
+          },
+          {
+            "dev": 0.4619195,
+            "epoch": 6,
+            "steps": 150,
+            "train": 0.4483665
+          },
+          {
+            "dev": 0.4563936,
+            "epoch": 12,
+            "steps": 300,
+            "train": 0.4304258
+          }
+        ],
+        "lr": 0.0006000000000000001,
+        "n": 9558,
+        "windows_per_epoch": 9558
+      },
+      "seed": 2302,
+      "works": 25
+    },
+    "2302-3-20-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.5159985,
+            "dev_descending": 0.5905988,
+            "epoch": 1,
+            "steps": 2,
+            "train": 0.4796601,
+            "train_descending": 0.5803981
+          },
+          {
+            "dev": 0.5082634,
+            "dev_descending": 0.5791134,
+            "epoch": 3,
+            "steps": 6,
+            "train": 0.4706594,
+            "train_descending": 0.5743486
+          },
+          {
+            "dev": 0.5099833,
+            "dev_descending": 0.5749469,
+            "epoch": 6,
+            "steps": 12,
+            "train": 0.4656573,
+            "train_descending": 0.5620438
+          },
+          {
+            "dev": 0.5210939,
+            "dev_descending": 0.582086,
+            "epoch": 10,
+            "steps": 20,
+            "train": 0.468862,
+            "train_descending": 0.558884
+          }
+        ],
+        "lr": 0.0025,
+        "n": 386,
+        "windows_per_epoch": 386
+      },
+      "control": "base",
+      "gap": 0.023202,
+      "hash": "4421e44d936903ccc8c1d73767ac9e58f329b5721bb2dae36ec985d4e5d0400e",
+      "hidden": 20,
+      "loss": 0.582086,
+      "params": 923,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.8475,
+            "epoch": 1,
+            "steps": 5,
+            "train": 0.8715869
+          },
+          {
+            "dev": 0.7345346,
+            "epoch": 3,
+            "steps": 15,
+            "train": 0.7412148
+          },
+          {
+            "dev": 0.632404,
+            "epoch": 6,
+            "steps": 30,
+            "train": 0.6162411
+          },
+          {
+            "dev": 0.5296275,
+            "epoch": 12,
+            "steps": 60,
+            "train": 0.4778055
+          }
+        ],
+        "lr": 0.006,
+        "n": 1685,
+        "windows_per_epoch": 1685
+      },
+      "seed": 2302,
+      "works": 3
+    },
+    "2302-3-20-duplicate": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 1.4948932,
+            "dev_descending": 1.6784812,
+            "epoch": 1,
+            "steps": 70,
+            "train": 0.5751687,
+            "train_descending": 0.7917421
+          },
+          {
+            "dev": 1.2879667,
+            "dev_descending": 1.468538,
+            "epoch": 3,
+            "steps": 210,
+            "train": 0.2092665,
+            "train_descending": 0.3361591
+          },
+          {
+            "dev": 1.2547051,
+            "dev_descending": 1.4368102,
+            "epoch": 6,
+            "steps": 420,
+            "train": 0.0770447,
+            "train_descending": 0.1146659
+          },
+          {
+            "dev": 1.2793445,
+            "dev_descending": 1.4516212,
+            "epoch": 10,
+            "steps": 700,
+            "train": 0.0327443,
+            "train_descending": 0.0458111
+          }
+        ],
+        "lr": 0.0025,
+        "n": 386,
+        "windows_per_epoch": 26805
+      },
+      "control": "duplicate",
+      "gap": 1.4058101,
+      "hash": "4d0eae435fc02e3e382ab7b38248aa96aefc5a92342e7adabfbd21851b32fa12",
+      "hidden": 20,
+      "loss": 1.4516212,
+      "params": 923,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.5232366,
+            "epoch": 1,
+            "steps": 247,
+            "train": 0.2862963
+          },
+          {
+            "dev": 0.6839604,
+            "epoch": 3,
+            "steps": 741,
+            "train": 0.1383017
+          },
+          {
+            "dev": 0.9345265,
+            "epoch": 6,
+            "steps": 1482,
+            "train": 0.0746494
+          },
+          {
+            "dev": 1.2980607,
+            "epoch": 12,
+            "steps": 2964,
+            "train": 0.0397785
+          }
+        ],
+        "lr": 0.006,
+        "n": 1685,
+        "windows_per_epoch": 94470
+      },
+      "seed": 2302,
+      "works": 3
+    },
+    "2302-3-200-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.5282507,
+            "dev_descending": 0.5962764,
+            "epoch": 1,
+            "steps": 2,
+            "train": 0.4644725,
+            "train_descending": 0.5670663
+          },
+          {
+            "dev": 0.5176515,
+            "dev_descending": 0.578994,
+            "epoch": 3,
+            "steps": 6,
+            "train": 0.4562691,
+            "train_descending": 0.5607307
+          },
+          {
+            "dev": 0.5228569,
+            "dev_descending": 0.5745205,
+            "epoch": 6,
+            "steps": 12,
+            "train": 0.4516215,
+            "train_descending": 0.5429762
+          },
+          {
+            "dev": 0.5394791,
+            "dev_descending": 0.5881429,
+            "epoch": 10,
+            "steps": 20,
+            "train": 0.4567003,
+            "train_descending": 0.5408122
+          }
+        ],
+        "lr": 0.0007905694150420948,
+        "n": 386,
+        "windows_per_epoch": 386
+      },
+      "control": "base",
+      "gap": 0.0473307,
+      "hash": "b918efb136a7d0c66ff323a98be840923db40b44880e582eb13913f639e5e84b",
+      "hidden": 200,
+      "loss": 0.5881429,
+      "params": 9203,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.7653362,
+            "epoch": 1,
+            "steps": 5,
+            "train": 0.7897746
+          },
+          {
+            "dev": 0.6432634,
+            "epoch": 3,
+            "steps": 15,
+            "train": 0.6444698
+          },
+          {
+            "dev": 0.555976,
+            "epoch": 6,
+            "steps": 30,
+            "train": 0.5309059
+          },
+          {
+            "dev": 0.5119474,
+            "epoch": 12,
+            "steps": 60,
+            "train": 0.4396656
+          }
+        ],
+        "lr": 0.0018973665961010274,
+        "n": 1685,
+        "windows_per_epoch": 1685
+      },
+      "seed": 2302,
+      "works": 3
+    },
+    "2302-3-2000-base": {
+      "adapt": {
+        "history": [
+          {
+            "dev": 0.5079599,
+            "dev_descending": 0.5800391,
+            "epoch": 1,
+            "steps": 2,
+            "train": 0.4457678,
+            "train_descending": 0.55403
+          },
+          {
+            "dev": 0.5015953,
+            "dev_descending": 0.562654,
+            "epoch": 3,
+            "steps": 6,
+            "train": 0.4438911,
+            "train_descending": 0.5561942
+          },
+          {
+            "dev": 0.5179081,
+            "dev_descending": 0.5712552,
+            "epoch": 6,
+            "steps": 12,
+            "train": 0.4476697,
+            "train_descending": 0.5418251
+          },
+          {
+            "dev": 0.5351786,
+            "dev_descending": 0.593677,
+            "epoch": 10,
+            "steps": 20,
+            "train": 0.4505777,
+            "train_descending": 0.5399657
+          }
+        ],
+        "lr": 0.00025,
+        "n": 386,
+        "windows_per_epoch": 386
+      },
+      "control": "base",
+      "gap": 0.0537113,
+      "hash": "51a75736ead30ab3237de652dab173a112f364acd9645b6e85fd568dc2407094",
+      "hidden": 2000,
+      "loss": 0.593677,
+      "params": 92003,
+      "pre": {
+        "history": [
+          {
+            "dev": 0.7275124,
+            "epoch": 1,
+            "steps": 5,
+            "train": 0.7380472
+          },
+          {
+            "dev": 0.583023,
+            "epoch": 3,
+            "steps": 15,
+            "train": 0.5469475
+          },
+          {
+            "dev": 0.524656,
+            "epoch": 6,
+            "steps": 30,
+            "train": 0.4654376
+          },
+          {
+            "dev": 0.5033802,
+            "epoch": 12,
+            "steps": 60,
+            "train": 0.4080718
+          }
+        ],
+        "lr": 0.0006000000000000001,
+        "n": 1685,
+        "windows_per_epoch": 1685
+      },
+      "seed": 2302,
+      "works": 3
+    }
+  },
+  "sources": {
+    "adapt": "7c2627172c3fb96fdae7a48c4a201f03ff7fdb8d4d8658df7018fddaa90339d3",
+    "pre": "703fbd0e60336e43904a11ad331ca2d69900a3ba2a21c8d2f19aad6f625ad6a2"
+  },
+  "split": "189355d860efe4eeebd92df55af72b7cba05b0f45502d8805b15cdb20de1dd52"
+}

@@ -1,0 +1,298 @@
+{
+ "player": "player-649a11f52f6e",
+ "lock": "94a2e3ad18ded85a105070b68b08bcf5bf8d72118cdc155aa4f8ec098067e1aa",
+ "tests": {
+  "pilot": {
+   "verified": 4,
+   "moved": 2
+  },
+  "fresh": {
+   "verified": 64,
+   "moved": 3
+  },
+  "controls": {
+   "verified": 8
+  }
+ },
+ "moves": [
+  {
+   "group": "pilot",
+   "cfg": {
+    "bpm": 90,
+    "finish": "G2*2 C3*2",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "C",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27101,
+    "text": "C3 E3 | F3 D3 | B2:6 D3",
+    "timing": "micro"
+   },
+   "name": "arc",
+   "detail": {
+    "shift_ticks": 22,
+    "margin_ms": [
+     5.958890625,
+     21.233513541666667
+    ],
+    "silence_ms": [
+     39.958890625,
+     55.23351354166667
+    ],
+    "keys": [
+     64,
+     67,
+     72
+    ],
+    "selected": true,
+    "event": 6,
+    "slot": 6,
+    "cut": 5760,
+    "source": "d09636d1bcba06c4be9ec779013bf5d8ed8861459e891493a25beb034729f0bf",
+    "rival": {
+     "trials": 60,
+     "valid": 4,
+     "prior": [
+      5,
+      1,
+      2
+     ],
+     "best": [
+      5.958890625,
+      [
+       5,
+       2,
+       3
+      ]
+     ],
+     "sufficient": false
+    }
+   },
+   "sha256": "4ef344d23ba4356b032793b82c68ebdbe1c0d76db737465312e40b9aed71a3e2"
+  },
+  {
+   "group": "pilot",
+   "cfg": {
+    "bpm": 110,
+    "finish": "D3*2 G2*2",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "G",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "continuo",
+    "seed": 27108,
+    "text": "G3 B3 | A3 F#3:6 | D3 A2",
+    "timing": "micro"
+   },
+   "name": "skip",
+   "detail": {
+    "shift_ticks": 54,
+    "margin_ms": [
+     7.579094791666667,
+     39.14996979166666
+    ],
+    "silence_ms": [
+     23.579094791666666,
+     55.14996979166666
+    ],
+    "keys": [
+     62,
+     71
+    ],
+    "selected": true,
+    "event": 6,
+    "slot": 6,
+    "cut": 5760,
+    "source": "08d69dcfbad48c3419878e8f26e1c8fa52d25fded819200ee3d80482d384cde7",
+    "rival": {
+     "trials": 20,
+     "valid": 1,
+     "prior": [
+      2,
+      5
+     ],
+     "best": [
+      7.579094791666667,
+      [
+       2,
+       5
+      ]
+     ],
+     "sufficient": false
+    }
+   },
+   "sha256": "8997d55d79d9662974e0e826db466c32024150fd257241b1882bcbf56ef77b7e"
+  },
+  {
+   "group": "fresh",
+   "cfg": {
+    "bpm": 100,
+    "finish": "A2:#*2 D3*2",
+    "florid": 0,
+    "instrument": "organ",
+    "key": "Dm",
+    "meter": "2/4",
+    "passes": 2,
+    "school": "santamaria",
+    "seed": 27316,
+    "text": "D3 Bb2 | G2 A2 | C3 E3",
+    "timing": "micro"
+   },
+   "name": "late_bass",
+   "detail": {
+    "shift_ticks": 57,
+    "margin_ms": [
+     9.356159375,
+     44.798403125
+    ],
+    "silence_ms": [
+     20.04905625,
+     55.4913
+    ],
+    "keys": [
+     65,
+     77
+    ],
+    "selected": true,
+    "event": 6,
+    "slot": 6,
+    "cut": 5760,
+    "source": "347b368211e21ba3c5884e2724252c597b9ccccac11cb82383daf8a2390a7ff8",
+    "rival": {
+     "trials": 20,
+     "valid": 1,
+     "prior": [
+      1,
+      4
+     ],
+     "best": [
+      9.356159375,
+      [
+       1,
+       4
+      ]
+     ],
+     "sufficient": false
+    }
+   },
+   "sha256": "3b61525dd1ae2a5dddfbe74c52cc85fb6bed84d7e9abf3feede1ba4b5dfe452a"
+  },
+  {
+   "group": "fresh",
+   "cfg": {
+    "bpm": 105,
+    "finish": "G2*3 C3*3",
+    "florid": 0.25,
+    "instrument": "organ",
+    "key": "C",
+    "meter": "3/4",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27318,
+    "text": "C3*2 E3 | A3 D3*2 | F3*2 D3",
+    "timing": "micro"
+   },
+   "name": "rising",
+   "detail": {
+    "shift_ticks": 30,
+    "margin_ms": [
+     3.0578260416666665,
+     21.071326041666666
+    ],
+    "silence_ms": [
+     37.057826041666665,
+     55.071326041666666
+    ],
+    "keys": [
+     76,
+     79,
+     84
+    ],
+    "selected": true,
+    "event": 6,
+    "slot": 6,
+    "cut": 8640,
+    "source": "d7311eb81ebfb44677589aed456c37a50f6c67b57a5358e0b61581ba9f0885b1",
+    "rival": {
+     "trials": 60,
+     "valid": 1,
+     "prior": [
+      4,
+      2,
+      1
+     ],
+     "best": [
+      3.0578260416666665,
+      [
+       4,
+       2,
+       1
+      ]
+     ],
+     "sufficient": false
+    }
+   },
+   "sha256": "7b43da15d1cdca71eeb0862421ec92a4518ca8e6df5d31327b4d3d0e64c6c27d"
+  },
+  {
+   "group": "fresh",
+   "cfg": {
+    "bpm": 105,
+    "finish": "E2:#*3 A2*3",
+    "florid": 0.25,
+    "instrument": "organ",
+    "key": "Am",
+    "meter": "6/8",
+    "passes": 2,
+    "school": "diruta",
+    "seed": 27334,
+    "text": "A2*1.5 D3*1.5 | F3*1.5 E3*1.5 | D3*1.5 B2*1.5",
+    "timing": "micro"
+   },
+   "name": "up",
+   "detail": {
+    "shift_ticks": 23,
+    "margin_ms": [
+     6.073447916666667,
+     21.674827083333334
+    ],
+    "silence_ms": [
+     40.073447916666666,
+     55.674827083333334
+    ],
+    "keys": [
+     60,
+     69,
+     72
+    ],
+    "selected": true,
+    "event": 6,
+    "slot": 6,
+    "cut": 8640,
+    "source": "7fcc76dee5e71f6f6a7c7b52babaa1cea3d29d8341d84d616831069e5d29a541",
+    "rival": {
+     "trials": 60,
+     "valid": 1,
+     "prior": [
+      1,
+      5,
+      4
+     ],
+     "best": [
+      6.073447916666667,
+      [
+       1,
+       5,
+       4
+      ]
+     ],
+     "sufficient": false
+    }
+   },
+   "sha256": "6ba1a2f5e6b1bfd908726ae38380c0ca40aa3537163bebe4555fcb09ca9caf21"
+  }
+ ]
+}

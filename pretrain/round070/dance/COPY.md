@@ -1,0 +1,5 @@
+# Audit for literal returns
+
+The near-perfect 6/8 held-work result could reflect repeat signs expanded in the source. For the four-bar condition, return to the same edition bytes and compare the two upper bars with the two earlier bars, in memory. Mark identical contacts including durations and ties, contacts identical up to a constant transposition and identical upper onset masks. A rendition of the same musical idea can differ in any of these ways.
+
+Keep the original models fitted on their original training partitions. Score the observations with different upper contacts, and separately those with different two-bar onset patterns and different first-bar patterns. Choosing a subset from the upper answer can bias that subset. Use these as diagnostics of copying only. For a second question that can be evaluated in the player, remove exact repetitions of the *lower* phrase using only known bass notes. Report support limits before interpreting it. Count distinct earlier bars in each panel. With no additional music collected, train no named-genre weights on this test alone.

@@ -1,0 +1,826 @@
+{
+ "pins": {
+  "r039": "209565cc4c3c3e0e1d0e5ca04b4835c61c52f458019d3afabbec56505b1a6da7",
+  "r040": "d0d38529750bad9853a3b27e178c2aee9e8049e278fbfcb8e86a80f993bf3e0f",
+  "r041": "363939e17388e1240a1f0259dd7a4b97d9613a18022becb326f0eeeb5b0f1dd3",
+  "panel": "d1d99753ce5e131353ea96f828b742ea571babd0533f10b7a8990ad28310d90e",
+  "player": "player-724c04d7e33e",
+  "plan": "6cbe4e9073409f9c2d85e04c626582fc9e217a0baca35c4941415a312a1ece93",
+  "capture": "75460c83f93bf8a20403a3bcba125bf6984b2faaf960328c73f992a226d0943f",
+  "prior": {
+   "capture.py": "e2a8d45e1d2e866abdacc09aee7564d452e66f959d90e583422e9850c116f355",
+   "baseline.py": "c84a2a4748653acef8964244cc34f8b935d3a778de42ab2bfa5c3741f1efb746",
+   "check40.py": "75024b6262d7672ea12dfbd8783323599fbfb11a8f8cfd68752b0a185a993701",
+   "candidate.py": "237210fa690c3d234ec3f150e8702d1eb5f9ceadff57690020bec6a14c0b4d54"
+  },
+  "received": "8de7d497523ae3e8f41bdce2590540a00e580bbfa3dffb4868496cbec1e6ae95",
+  "audit": "8d66e46fcd80406ce3cca5f8985b73c454d65c27ee84a0ad4ab04df68118d0a2",
+  "clock_sha256_list": "a080adcba423f40a1f6b8ffe09fc11549728422a203787ea2e96f04db3d8aae3",
+  "checked": "27cfc960022c433ff1b5dcd38508639a58d93b768937ecee9159715e4668c328"
+ },
+ "overall": {
+  "requests": 128,
+  "designs": 16,
+  "played": 5,
+  "extra": 14,
+  "unchanged_r039": 123,
+  "timing_only_same_midi": 128,
+  "timing_only_same_fingers": 128,
+  "timing_only_same_actions": 128,
+  "timing_only_same_offers": 128,
+  "timing_only_same_route": 128,
+  "same_midi_r040": 126,
+  "same_fingers_r040": 126,
+  "complete": 111,
+  "complete_joins": 295,
+  "written_joins": 320,
+  "corrected_rank": 1,
+  "corrected_family": 3,
+  "labels": {
+   "upper": 3,
+   "line": 1,
+   "trill": 1
+  },
+  "shift_delta": [
+   7,
+   18
+  ],
+  "retimed_vs_r039": 14,
+  "max_later_vs_r039_ms": 19.242,
+  "retimed_vs_r040": 0,
+  "max_later_vs_r040_ms": 0,
+  "previous_selection_changed": []
+ },
+ "changed": [
+  {
+   "index": 7,
+   "design": "Cm-4/4",
+   "degree": "v",
+   "instrument": "organ",
+   "seed": 40153,
+   "offered": 1,
+   "attempts": 1,
+   "complete": true,
+   "played": true,
+   "original_fault": true,
+   "reference": "3d4315f68d67dc51dee1bb78b162f33bc438bf53c4b55f19bafec2706cb71c54",
+   "midi": "d9d6d226172175a02b1ed038760f1950a047753d5fb4431cf3c6be2d6fcb4fb8",
+   "assignments": "fbff8d855389adf8c3e5c6680e4ec354a19f46ec32b487c2b36021878243dcdf",
+   "settling_numerator": 144831302,
+   "return_numerator": 509730946,
+   "denominator_per_ms": 960000,
+   "slot": 15,
+   "role": 3,
+   "rank": 2,
+   "source_rank": 2,
+   "pitch": 70,
+   "source_pitch": 70,
+   "octave": 0,
+   "source_kinds": [
+    "practice"
+   ],
+   "steps": [
+    0,
+    1,
+    0
+   ],
+   "ticks": 18,
+   "shift_ms": 17.634,
+   "length": 960,
+   "strokes": 3,
+   "settled_ms": 150.865939583,
+   "final_ms": 530.969735417,
+   "exact_internal": false,
+   "exact_outer": false,
+   "phase": "pre-ending",
+   "held": [
+    21184,
+    26822,
+    67,
+    2
+   ],
+   "host": [
+    22135,
+    22981,
+    70,
+    2
+   ],
+   "support": [
+    22090,
+    23010,
+    62,
+    2
+   ],
+   "start": 22080,
+   "fingers": [
+    4,
+    5,
+    4
+   ],
+   "previous": 4,
+   "retimed": 1,
+   "later_ms": 4.705,
+   "later_fingers": 0,
+   "later_transfers": 0,
+   "added": 2,
+   "heard": {
+    "rank": 2,
+    "keys": [
+     70,
+     72,
+     70
+    ],
+    "steps": [
+     0,
+     1,
+     0
+    ],
+    "shape": "upper",
+    "family": 2,
+    "earlier": {
+     "activity": 2,
+     "family": 2,
+     "voice": 2
+    },
+    "current": {
+     "activity": 2,
+     "family": 2,
+     "voice": 2
+    },
+    "inflection": [
+     "upper_bite"
+    ],
+    "history_event": 15,
+    "written_voice": 2,
+    "written_family": 2,
+    "corrected_rank": false,
+    "corrected_family": false
+   },
+   "notes": [
+    [
+     22135,
+     22289,
+     70
+    ],
+    [
+     22301,
+     22427,
+     72
+    ],
+    [
+     22439,
+     22981,
+     70
+    ]
+   ],
+   "r040": {
+    "same_midi": false,
+    "same_fingers": false,
+    "selection_changed": false,
+    "shift_delta_ticks": 1,
+    "previous_shift": 17,
+    "retimed": 0,
+    "later_max_ms": 0
+   },
+   "timing_only": {
+    "same_midi": true,
+    "same_fingers": true,
+    "selection_changed": false,
+    "shift_delta_ticks": 0,
+    "previous_shift": 18,
+    "retimed": 0,
+    "later_max_ms": 0,
+    "same_actions": true,
+    "same_offers": true,
+    "same_route": true
+   }
+  },
+  {
+   "index": 17,
+   "design": "Am-4/4",
+   "degree": "v",
+   "instrument": "harpsichord",
+   "seed": 40117,
+   "offered": 1,
+   "attempts": 1,
+   "complete": true,
+   "played": true,
+   "original_fault": false,
+   "reference": "430f759ba0c9c077bfa2d2097901be0244ee4b27fb60976b4037861665f524a2",
+   "midi": "45f86c1fba39d0f507f50a9bd929fe40629cb5253a6eecf8724384158f87774d",
+   "assignments": "91a5e852705f620f6f28a64408c57ce895178268f5afd2cae316bb1d79f722b1",
+   "settling_numerator": 1144211887,
+   "return_numerator": 691279680,
+   "denominator_per_ms": 960000,
+   "slot": 23,
+   "role": 3,
+   "rank": 2,
+   "source_rank": 2,
+   "pitch": 79,
+   "source_pitch": 79,
+   "octave": 0,
+   "source_kinds": [
+    "strand"
+   ],
+   "steps": [
+    0,
+    1,
+    0
+   ],
+   "ticks": 0,
+   "shift_ms": 0.0,
+   "length": 2880,
+   "strokes": 3,
+   "settled_ms": 1191.887382292,
+   "final_ms": 720.083,
+   "exact_internal": true,
+   "exact_outer": false,
+   "phase": "pre-ending",
+   "held": [
+    30720,
+    38342,
+    76,
+    2
+   ],
+   "host": [
+    31757,
+    34560,
+    79,
+    2
+   ],
+   "support": [
+    31721,
+    33761,
+    71,
+    2
+   ],
+   "start": 31680,
+   "fingers": [
+    4,
+    5,
+    4
+   ],
+   "previous": 4,
+   "retimed": 2,
+   "later_ms": 19.242,
+   "later_fingers": 0,
+   "later_transfers": 0,
+   "added": 2,
+   "heard": {
+    "rank": 2,
+    "keys": [
+     79,
+     81,
+     79
+    ],
+    "steps": [
+     0,
+     1,
+     0
+    ],
+    "shape": "upper",
+    "family": 2,
+    "earlier": {
+     "activity": 1,
+     "family": 0,
+     "voice": 2
+    },
+    "current": {
+     "activity": 2,
+     "family": 2,
+     "voice": 2
+    },
+    "inflection": [
+     "upper_bite"
+    ],
+    "history_event": 23,
+    "written_voice": 2,
+    "written_family": 2,
+    "corrected_rank": false,
+    "corrected_family": true
+   },
+   "notes": [
+    [
+     31757,
+     33346,
+     79
+    ],
+    [
+     33360,
+     33590,
+     81
+    ],
+    [
+     33600,
+     34560,
+     79
+    ]
+   ],
+   "r040": {
+    "same_midi": true,
+    "same_fingers": true,
+    "selection_changed": false,
+    "shift_delta_ticks": 0,
+    "previous_shift": 0,
+    "retimed": 0,
+    "later_max_ms": 0
+   },
+   "timing_only": {
+    "same_midi": true,
+    "same_fingers": true,
+    "selection_changed": false,
+    "shift_delta_ticks": 0,
+    "previous_shift": 0,
+    "retimed": 0,
+    "later_max_ms": 0,
+    "same_actions": true,
+    "same_offers": true,
+    "same_route": true
+   }
+  },
+  {
+   "index": 18,
+   "design": "Am-4/4",
+   "degree": "V",
+   "instrument": "harpsichord",
+   "seed": 40153,
+   "offered": 1,
+   "attempts": 1,
+   "complete": true,
+   "played": true,
+   "original_fault": true,
+   "reference": "e9c4bf506145447d25f6ac7b70121ec947190ca3f8eb8711b2b255c05c916156",
+   "midi": "4df8115f023e52aad7e1728b76298777f35d8e18202740ed615f185132495d85",
+   "assignments": "517f80d0516c6e29261cd357c9ac17c5f72b7412e08b452a76f3f21d0d884170",
+   "settling_numerator": 1009189786,
+   "return_numerator": 96524373,
+   "denominator_per_ms": 960000,
+   "slot": 23,
+   "role": 5,
+   "rank": 2,
+   "source_rank": 1,
+   "pitch": 71,
+   "source_pitch": 71,
+   "octave": 0,
+   "source_kinds": [
+    "voice-A"
+   ],
+   "steps": [
+    0,
+    1,
+    2,
+    1,
+    0
+   ],
+   "ticks": -607,
+   "shift_ms": -496.192,
+   "length": 2880,
+   "strokes": 5,
+   "settled_ms": 1051.239360417,
+   "final_ms": 100.546221875,
+   "exact_internal": false,
+   "exact_outer": false,
+   "phase": "pre-ending",
+   "held": [
+    29777,
+    34214,
+    64,
+    2
+   ],
+   "host": [
+    31754,
+    33761,
+    71,
+    2
+   ],
+   "support": [
+    31714,
+    33783,
+    68,
+    2
+   ],
+   "start": 31680,
+   "fingers": [
+    3,
+    4,
+    5,
+    4,
+    3
+   ],
+   "previous": 3,
+   "retimed": 2,
+   "later_ms": 7.601,
+   "later_fingers": 0,
+   "later_transfers": 0,
+   "added": 4,
+   "heard": {
+    "rank": 2,
+    "keys": [
+     71,
+     72,
+     74,
+     72,
+     71
+    ],
+    "steps": [
+     0,
+     1,
+     2,
+     1,
+     0
+    ],
+    "shape": "line",
+    "family": 3,
+    "earlier": {
+     "activity": 1,
+     "family": 0,
+     "voice": 2
+    },
+    "current": {
+     "activity": 2,
+     "family": 3,
+     "voice": 2
+    },
+    "inflection": [
+     "return"
+    ],
+    "history_event": 23,
+    "written_voice": 2,
+    "written_family": 3,
+    "corrected_rank": false,
+    "corrected_family": true
+   },
+   "notes": [
+    [
+     31754,
+     33040,
+     71
+    ],
+    [
+     33046,
+     33250,
+     72
+    ],
+    [
+     33259,
+     33399,
+     74
+    ],
+    [
+     33405,
+     33601,
+     72
+    ],
+    [
+     33638,
+     33761,
+     71
+    ]
+   ],
+   "r040": {
+    "same_midi": false,
+    "same_fingers": false,
+    "selection_changed": false,
+    "shift_delta_ticks": -1,
+    "previous_shift": -606,
+    "retimed": 0,
+    "later_max_ms": 0
+   },
+   "timing_only": {
+    "same_midi": true,
+    "same_fingers": true,
+    "selection_changed": false,
+    "shift_delta_ticks": 0,
+    "previous_shift": -607,
+    "retimed": 0,
+    "later_max_ms": 0,
+    "same_actions": true,
+    "same_offers": true,
+    "same_route": true
+   }
+  },
+  {
+   "index": 21,
+   "design": "Am-4/4",
+   "degree": "v",
+   "instrument": "organ",
+   "seed": 40117,
+   "offered": 2,
+   "attempts": 2,
+   "complete": true,
+   "played": true,
+   "original_fault": false,
+   "reference": "1e5ae012f4769a61aebf07587a39b69f5f00602ed019f337401cc149bdf49e3e",
+   "midi": "35ce27573d8ba3e9352026100b61e9c0839b7d6c2bfcfc621006fdd5c6571d5a",
+   "assignments": "23f5af00b9a539f265898ca05a3e13293e045e40d37cb406981f8c5ccdeec477",
+   "settling_numerator": 1160951116,
+   "return_numerator": 691385280,
+   "denominator_per_ms": 960000,
+   "slot": 23,
+   "role": 3,
+   "rank": 2,
+   "source_rank": 2,
+   "pitch": 79,
+   "source_pitch": 79,
+   "octave": 0,
+   "source_kinds": [
+    "strand"
+   ],
+   "steps": [
+    0,
+    1,
+    0
+   ],
+   "ticks": 0,
+   "shift_ms": 0.0,
+   "length": 2880,
+   "strokes": 3,
+   "settled_ms": 1209.324079167,
+   "final_ms": 720.193,
+   "exact_internal": true,
+   "exact_outer": false,
+   "phase": "pre-ending",
+   "held": [
+    30720,
+    38342,
+    76,
+    2
+   ],
+   "host": [
+    31717,
+    34560,
+    79,
+    2
+   ],
+   "support": [
+    31701,
+    34383,
+    71,
+    2
+   ],
+   "start": 31680,
+   "fingers": [
+    4,
+    5,
+    4
+   ],
+   "previous": 4,
+   "retimed": 1,
+   "later_ms": 5.482,
+   "later_fingers": 0,
+   "later_transfers": 0,
+   "added": 2,
+   "heard": {
+    "rank": 2,
+    "keys": [
+     79,
+     81,
+     79
+    ],
+    "steps": [
+     0,
+     1,
+     0
+    ],
+    "shape": "upper",
+    "family": 2,
+    "earlier": {
+     "activity": 1,
+     "family": 0,
+     "voice": 2
+    },
+    "current": {
+     "activity": 2,
+     "family": 2,
+     "voice": 2
+    },
+    "inflection": [
+     "upper_bite"
+    ],
+    "history_event": 23,
+    "written_voice": 2,
+    "written_family": 2,
+    "corrected_rank": false,
+    "corrected_family": true
+   },
+   "notes": [
+    [
+     31717,
+     33329,
+     79
+    ],
+    [
+     33360,
+     33586,
+     81
+    ],
+    [
+     33600,
+     34560,
+     79
+    ]
+   ],
+   "r040": {
+    "same_midi": true,
+    "same_fingers": true,
+    "selection_changed": false,
+    "shift_delta_ticks": 0,
+    "previous_shift": 0,
+    "retimed": 0,
+    "later_max_ms": 0
+   },
+   "timing_only": {
+    "same_midi": true,
+    "same_fingers": true,
+    "selection_changed": false,
+    "shift_delta_ticks": 0,
+    "previous_shift": 0,
+    "retimed": 0,
+    "later_max_ms": 0,
+    "same_actions": true,
+    "same_offers": true,
+    "same_route": true
+   }
+  },
+  {
+   "index": 85,
+   "design": "Am-6/8",
+   "degree": "v",
+   "instrument": "organ",
+   "seed": 40117,
+   "offered": 1,
+   "attempts": 1,
+   "complete": true,
+   "played": true,
+   "original_fault": true,
+   "reference": "889e8cce86ae1885a22621bca16e0e4e82ae110a4a4e5f38169d9723c34f1657",
+   "midi": "f148a5ab25e7d795c07efea74cc676c83b8d6a2e11ebcdb892f5770cded3bf41",
+   "assignments": "e0e5d0480e6713544262e20fc91a325ae004f318ba4be9975309d053b682c43e",
+   "settling_numerator": 588819812,
+   "return_numerator": 1709729288,
+   "denominator_per_ms": 960000,
+   "slot": 7,
+   "role": 3,
+   "rank": 2,
+   "source_rank": 2,
+   "pitch": 67,
+   "source_pitch": 67,
+   "octave": 0,
+   "source_kinds": [
+    "voice-S"
+   ],
+   "steps": [
+    0,
+    -1,
+    0,
+    -1,
+    0
+   ],
+   "ticks": 0,
+   "shift_ms": 0.0,
+   "length": 2880,
+   "strokes": 5,
+   "settled_ms": 613.353970833,
+   "final_ms": 1780.968008333,
+   "exact_internal": true,
+   "exact_outer": false,
+   "phase": "return",
+   "held": [
+    8640,
+    14291,
+    64,
+    2
+   ],
+   "host": [
+    11533,
+    14223,
+    67,
+    2
+   ],
+   "support": [
+    11528,
+    14223,
+    59,
+    2
+   ],
+   "start": 11520,
+   "fingers": [
+    5,
+    4,
+    5,
+    4,
+    5
+   ],
+   "previous": 5,
+   "retimed": 8,
+   "later_ms": 17.675,
+   "later_fingers": 0,
+   "later_transfers": 0,
+   "added": 4,
+   "heard": {
+    "rank": 2,
+    "keys": [
+     67,
+     65,
+     67,
+     65,
+     67
+    ],
+    "steps": [
+     0,
+     -1,
+     0,
+     -1,
+     0
+    ],
+    "shape": "trill",
+    "family": 1,
+    "earlier": {
+     "activity": 2,
+     "family": 1,
+     "voice": 1
+    },
+    "current": {
+     "activity": 2,
+     "family": 1,
+     "voice": 2
+    },
+    "inflection": [
+     "lower_shake"
+    ],
+    "history_event": 7,
+    "written_voice": 2,
+    "written_family": 1,
+    "corrected_rank": true,
+    "corrected_family": false
+   },
+   "notes": [
+    [
+     11533,
+     12135,
+     67
+    ],
+    [
+     12140,
+     12260,
+     65
+    ],
+    [
+     12294,
+     12371,
+     67
+    ],
+    [
+     12376,
+     12452,
+     65
+    ],
+    [
+     12475,
+     14223,
+     67
+    ]
+   ],
+   "r040": {
+    "same_midi": true,
+    "same_fingers": true,
+    "selection_changed": false,
+    "shift_delta_ticks": 0,
+    "previous_shift": 0,
+    "retimed": 0,
+    "later_max_ms": 0
+   },
+   "timing_only": {
+    "same_midi": true,
+    "same_fingers": true,
+    "selection_changed": false,
+    "shift_delta_ticks": 0,
+    "previous_shift": 0,
+    "retimed": 0,
+    "later_max_ms": 0,
+    "same_actions": true,
+    "same_offers": true,
+    "same_route": true
+   }
+  }
+ ],
+ "incomplete": [
+  0,
+  4,
+  5,
+  10,
+  14,
+  19,
+  23,
+  41,
+  44,
+  45,
+  47,
+  64,
+  74,
+  77,
+  102,
+  120,
+  124
+ ]
+}

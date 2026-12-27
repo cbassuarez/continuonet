@@ -1,0 +1,694 @@
+{
+ "approaches": {
+  "major": [
+   {
+    "observed": {
+     "held": false,
+     "labels": [
+      0,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "ornament": false,
+     "spread": true,
+     "tied": false
+    },
+    "probabilities": {
+     "active": 0.255941,
+     "late": 0.780839,
+     "multi": 0.444117,
+     "step": 0.717354,
+     "tight": 0.015266,
+     "turn": 0.611071
+    },
+    "r022": 0.581689,
+    "rank": 0
+   },
+   {
+    "observed": {
+     "held": false,
+     "labels": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "ornament": true,
+     "spread": true,
+     "tied": false
+    },
+    "probabilities": {
+     "active": 0.902312,
+     "late": 0.591017,
+     "multi": 0.444221,
+     "step": 0.639237,
+     "tight": 0.014044,
+     "turn": 0.240786
+    },
+    "r022": 0.883289,
+    "rank": 1
+   },
+   {
+    "observed": {
+     "held": true,
+     "labels": [
+      0,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "ornament": false,
+     "spread": true,
+     "tied": true
+    },
+    "probabilities": {
+     "active": 0.919735,
+     "late": 0.710027,
+     "multi": 0.320172,
+     "step": 0.915221,
+     "tight": 0.02035,
+     "turn": 0.955165
+    },
+    "r022": 0.988526,
+    "rank": 2
+   },
+   {
+    "first_active": 0,
+    "independent": 0.15522,
+    "pair": [
+     0,
+     1
+    ],
+    "trained": 0.031116
+   },
+   {
+    "first_active": 1,
+    "independent": 0.080749,
+    "pair": [
+     1,
+     2
+    ],
+    "trained": 0.41419
+   }
+  ],
+  "minor": [
+   {
+    "observed": {
+     "held": false,
+     "labels": [
+      0,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "ornament": false,
+     "spread": true,
+     "tied": false
+    },
+    "probabilities": {
+     "active": 0.241198,
+     "late": 0.758317,
+     "multi": 0.440156,
+     "step": 0.725066,
+     "tight": 0.014658,
+     "turn": 0.618981
+    },
+    "r022": 0.48839,
+    "rank": 0
+   },
+   {
+    "observed": {
+     "held": false,
+     "labels": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "ornament": true,
+     "spread": true,
+     "tied": false
+    },
+    "probabilities": {
+     "active": 0.902312,
+     "late": 0.591017,
+     "multi": 0.444221,
+     "step": 0.639237,
+     "tight": 0.014044,
+     "turn": 0.240786
+    },
+    "r022": 0.883289,
+    "rank": 1
+   },
+   {
+    "observed": {
+     "held": true,
+     "labels": [
+      0,
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "ornament": false,
+     "spread": true,
+     "tied": true
+    },
+    "probabilities": {
+     "active": 0.919735,
+     "late": 0.710027,
+     "multi": 0.320172,
+     "step": 0.915221,
+     "tight": 0.02035,
+     "turn": 0.955165
+    },
+    "r022": 0.988526,
+    "rank": 2
+   },
+   {
+    "first_active": 0,
+    "independent": 0.112008,
+    "pair": [
+     0,
+     1
+    ],
+    "trained": 0.025964
+   },
+   {
+    "first_active": 1,
+    "independent": 0.080749,
+    "pair": [
+     1,
+     2
+    ],
+    "trained": 0.41419
+   }
+  ]
+ },
+ "cases": {
+  "312": {
+   "counts": {
+    "active": 4,
+    "active_without_tag": 0,
+    "ambiguous": 5,
+    "candidates": 51,
+    "held": 6,
+    "missing": 2,
+    "observed": 44,
+    "ornament": 5,
+    "spread": 33,
+    "tagged_direct": 1,
+    "unsupported-bass": 24
+   },
+   "group": "reserved-preset",
+   "matches_previous_panel": true,
+   "midi": "acae13f33cbc75e8e13a534a1d0af9227f764403e332c3871991c25e6d400ab3"
+  },
+  "51c": {
+   "counts": {
+    "active": 39,
+    "active_without_tag": 0,
+    "ambiguous": 2,
+    "candidates": 120,
+    "different-anchor": 4,
+    "held": 19,
+    "missing": 2,
+    "observed": 112,
+    "ornament": 41,
+    "spread": 56,
+    "tagged_direct": 2,
+    "unsupported-bass": 45
+   },
+   "group": "reserved-preset",
+   "matches_previous_panel": true,
+   "midi": "63bd89d2a87d463f6da8dd5379ef8211ffbbdb1153374b9ce470bfe36bf89230"
+  },
+  "breath": {
+   "counts": {
+    "active": 2,
+    "active_without_tag": 0,
+    "candidates": 12,
+    "different-anchor": 2,
+    "held": 0,
+    "observed": 10,
+    "ornament": 2,
+    "spread": 7,
+    "tagged_direct": 0,
+    "unsupported-bass": 9
+   },
+   "group": "stress",
+   "matches_previous_panel": false,
+   "midi": "11800575f33b1e8f474539f3f8478d175bafb93ca5564fced61de3d3a0f7027e"
+  },
+  "couperin": {
+   "counts": {
+    "active": 0,
+    "active_without_tag": 0,
+    "candidates": 9,
+    "held": 4,
+    "observed": 9,
+    "ornament": 0,
+    "spread": 4,
+    "tagged_direct": 0,
+    "unsupported-bass": 9
+   },
+   "group": "fresh",
+   "matches_previous_panel": true,
+   "midi": "8be64d0a696d33d8cdc5569302bd4d1470d392335fa01d88dd4ad0471b0e189a"
+  },
+  "double": {
+   "counts": {
+    "active": 0,
+    "active_without_tag": 0,
+    "candidates": 9,
+    "held": 2,
+    "observed": 9,
+    "ornament": 0,
+    "spread": 7,
+    "tagged_direct": 0,
+    "unsupported-bass": 3
+   },
+   "group": "supplement",
+   "matches_previous_panel": true,
+   "midi": "adf2b1d529ae89fa6a0214441d3b50118d6a4c2644b0ad4bcc2af00491d56d43"
+  },
+  "down": {
+   "counts": {
+    "active": 1,
+    "active_without_tag": 0,
+    "candidates": 9,
+    "held": 1,
+    "observed": 9,
+    "ornament": 1,
+    "spread": 7,
+    "tagged_direct": 0
+   },
+   "group": "stress",
+   "matches_previous_panel": true,
+   "midi": "d4a9a54adb326fc900ff07a0d56672086f02412fcf6aa5aeb4ada15c1ab4b5ac"
+  },
+  "major": {
+   "counts": {
+    "active": 1,
+    "active_without_tag": 0,
+    "ambiguous": 2,
+    "candidates": 6,
+    "held": 1,
+    "observed": 4,
+    "ornament": 1,
+    "spread": 4,
+    "tagged_direct": 0,
+    "unsupported-bass": 3
+   },
+   "group": "development",
+   "matches_previous_panel": true,
+   "midi": "44b0a187365ee84b3ed9a8840728e6eff0932f067cd0ab6bcdce2591371408bd"
+  },
+  "minor": {
+   "counts": {
+    "active": 1,
+    "active_without_tag": 0,
+    "ambiguous": 2,
+    "candidates": 6,
+    "held": 1,
+    "observed": 4,
+    "ornament": 1,
+    "spread": 4,
+    "tagged_direct": 0,
+    "unsupported-bass": 3
+   },
+   "group": "development",
+   "matches_previous_panel": true,
+   "midi": "8b47516a684ff6aaa891e1942ce4c1d609928f17e4bfc7c5a180b3f4ee8b9fdf"
+  },
+  "organ": {
+   "group": "fresh",
+   "rejected": [
+    "ValueError: explicit figure below 20 percent coverage"
+   ]
+  },
+  "rasgueado": {
+   "counts": {
+    "active": 4,
+    "active_without_tag": 0,
+    "candidates": 9,
+    "held": 0,
+    "observed": 9,
+    "ornament": 5,
+    "spread": 7,
+    "tagged_direct": 1
+   },
+   "group": "stress",
+   "matches_previous_panel": true,
+   "midi": "51ce4ff4eef0933af097f86990421b9dc365e6ecb9e9b492af12c0ed572c92a3"
+  },
+  "repeat": {
+   "counts": {
+    "active": 1,
+    "active_without_tag": 0,
+    "candidates": 15,
+    "different-anchor": 5,
+    "held": 1,
+    "observed": 10,
+    "ornament": 1,
+    "spread": 8,
+    "tagged_direct": 0,
+    "unsupported-bass": 6
+   },
+   "group": "development",
+   "matches_previous_panel": true,
+   "midi": "3743433256cdee3de84bb77d1fcd80ca4ff1db89a97eb6f7daeb1a5d2bcdf14f"
+  },
+  "shift": {
+   "counts": {
+    "active": 2,
+    "active_without_tag": 0,
+    "candidates": 12,
+    "different-anchor": 2,
+    "held": 0,
+    "observed": 10,
+    "ornament": 2,
+    "spread": 7,
+    "tagged_direct": 0,
+    "unsupported-bass": 9
+   },
+   "group": "stress",
+   "matches_previous_panel": false,
+   "midi": "11800575f33b1e8f474539f3f8478d175bafb93ca5564fced61de3d3a0f7027e"
+  },
+  "short312": {
+   "counts": {
+    "active": 0,
+    "active_without_tag": 0,
+    "candidates": 9,
+    "held": 0,
+    "observed": 9,
+    "ornament": 0,
+    "spread": 8,
+    "tagged_direct": 0
+   },
+   "group": "development",
+   "matches_previous_panel": true,
+   "midi": "25db0b98eefa357360e14d0eb4f62c0e92bcf9ee3fd55c5df3c40cc462ccabd1"
+  },
+  "suspensions": {
+   "counts": {
+    "active": 3,
+    "active_without_tag": 0,
+    "ambiguous": 6,
+    "candidates": 18,
+    "held": 3,
+    "observed": 12,
+    "ornament": 5,
+    "spread": 4,
+    "tagged_direct": 2,
+    "unsupported-bass": 12
+   },
+   "group": "development",
+   "matches_previous_panel": true,
+   "midi": "57413dc33feaea4abb731fbf2082e6f5603288c910f87debe06826679bfcfd07"
+  },
+  "thin": {
+   "counts": {
+    "active": 2,
+    "active_without_tag": 0,
+    "candidates": 12,
+    "different-anchor": 2,
+    "held": 0,
+    "observed": 10,
+    "ornament": 2,
+    "spread": 7,
+    "tagged_direct": 0,
+    "unsupported-bass": 9
+   },
+   "group": "stress",
+   "matches_previous_panel": false,
+   "midi": "11800575f33b1e8f474539f3f8478d175bafb93ca5564fced61de3d3a0f7027e"
+  },
+  "up": {
+   "counts": {
+    "active": 1,
+    "active_without_tag": 0,
+    "candidates": 9,
+    "held": 1,
+    "observed": 9,
+    "ornament": 1,
+    "spread": 7,
+    "tagged_direct": 0
+   },
+   "group": "stress",
+   "matches_previous_panel": true,
+   "midi": "769108c792825d860c177b47495af919fd47d38bea9994d8c1f3a6b006d0212a"
+  }
+ },
+ "counts": {
+  "active": 61,
+  "active_without_tag": 0,
+  "ambiguous": 17,
+  "candidates": 306,
+  "different-anchor": 15,
+  "held": 39,
+  "missing": 4,
+  "observed": 270,
+  "ornament": 67,
+  "spread": 170,
+  "tagged_direct": 6,
+  "unsupported-bass": 132
+ },
+ "exact": {
+  "active": {
+   "actual": 32,
+   "disagreements": 43,
+   "mean_p": 0.347294,
+   "n": 100,
+   "nats": 0.863339,
+   "ties": 0
+  },
+  "independent": {
+   "actual": 2,
+   "disagreements": 9,
+   "mean_p": 0.45605,
+   "n": 17,
+   "nats": 0.943262,
+   "ties": 0
+  },
+  "late": {
+   "actual": 13,
+   "disagreements": 20,
+   "mean_p": 0.759455,
+   "n": 32,
+   "nats": 1.190233,
+   "ties": 0
+  },
+  "multi": {
+   "actual": 28,
+   "disagreements": 21,
+   "mean_p": 0.316857,
+   "n": 32,
+   "nats": 1.182907,
+   "ties": 0
+  },
+  "r022": {
+   "actual": 32,
+   "disagreements": 47,
+   "mean_p": 0.339053,
+   "n": 100,
+   "nats": 0.923246,
+   "ties": 0
+  },
+  "step": {
+   "actual": 18,
+   "disagreements": 14,
+   "mean_p": 0.708139,
+   "n": 32,
+   "nats": 0.757799,
+   "ties": 0
+  },
+  "tight": {
+   "actual": 5,
+   "disagreements": 5,
+   "mean_p": 0.066106,
+   "n": 28,
+   "nats": 0.531872,
+   "ties": 0
+  },
+  "turn": {
+   "actual": 32,
+   "disagreements": 11,
+   "mean_p": 0.575121,
+   "n": 32,
+   "nats": 0.631221,
+   "ties": 0
+  },
+  "voice": {
+   "actual": 2,
+   "disagreements": 9,
+   "mean_p": 0.443014,
+   "n": 17,
+   "nats": 0.855817,
+   "ties": 0
+  }
+ },
+ "including_spread": {
+  "active": {
+   "actual": 61,
+   "disagreements": 116,
+   "mean_p": 0.409254,
+   "n": 270,
+   "nats": 0.870752,
+   "ties": 0
+  },
+  "independent": {
+   "actual": 23,
+   "disagreements": 46,
+   "mean_p": 0.456208,
+   "n": 96,
+   "nats": 1.075103,
+   "ties": 0
+  },
+  "late": {
+   "actual": 20,
+   "disagreements": 41,
+   "mean_p": 0.74343,
+   "n": 61,
+   "nats": 1.114546,
+   "ties": 0
+  },
+  "multi": {
+   "actual": 49,
+   "disagreements": 36,
+   "mean_p": 0.336046,
+   "n": 61,
+   "nats": 1.083362,
+   "ties": 0
+  },
+  "r022": {
+   "actual": 61,
+   "disagreements": 127,
+   "mean_p": 0.412199,
+   "n": 270,
+   "nats": 0.985017,
+   "ties": 0
+  },
+  "step": {
+   "actual": 20,
+   "disagreements": 40,
+   "mean_p": 0.712428,
+   "n": 61,
+   "nats": 0.972488,
+   "ties": 0
+  },
+  "tight": {
+   "actual": 8,
+   "disagreements": 8,
+   "mean_p": 0.055377,
+   "n": 49,
+   "nats": 0.525376,
+   "ties": 0
+  },
+  "turn": {
+   "actual": 58,
+   "disagreements": 30,
+   "mean_p": 0.554306,
+   "n": 61,
+   "nats": 0.78815,
+   "ties": 0
+  },
+  "voice": {
+   "actual": 23,
+   "disagreements": 51,
+   "mean_p": 0.506294,
+   "n": 96,
+   "nats": 0.876972,
+   "ties": 0
+  }
+ },
+ "one_per_digest": {
+  "active": {
+   "actual": 57,
+   "disagreements": 106,
+   "mean_p": 0.391215,
+   "n": 250,
+   "nats": 0.869273,
+   "ties": 0
+  },
+  "independent": {
+   "actual": 17,
+   "disagreements": 46,
+   "mean_p": 0.449603,
+   "n": 88,
+   "nats": 1.145318,
+   "ties": 0
+  },
+  "late": {
+   "actual": 18,
+   "disagreements": 37,
+   "mean_p": 0.755562,
+   "n": 57,
+   "nats": 1.132096,
+   "ties": 0
+  },
+  "multi": {
+   "actual": 45,
+   "disagreements": 34,
+   "mean_p": 0.323599,
+   "n": 57,
+   "nats": 1.112438,
+   "ties": 0
+  },
+  "r022": {
+   "actual": 57,
+   "disagreements": 119,
+   "mean_p": 0.398668,
+   "n": 250,
+   "nats": 0.996198,
+   "ties": 0
+  },
+  "step": {
+   "actual": 18,
+   "disagreements": 38,
+   "mean_p": 0.706944,
+   "n": 57,
+   "nats": 0.989975,
+   "ties": 0
+  },
+  "tight": {
+   "actual": 8,
+   "disagreements": 8,
+   "mean_p": 0.052182,
+   "n": 45,
+   "nats": 0.563497,
+   "ties": 0
+  },
+  "turn": {
+   "actual": 54,
+   "disagreements": 28,
+   "mean_p": 0.55206,
+   "n": 57,
+   "nats": 0.801463,
+   "ties": 0
+  },
+  "voice": {
+   "actual": 17,
+   "disagreements": 51,
+   "mean_p": 0.503761,
+   "n": 88,
+   "nats": 0.931867,
+   "ties": 0
+  }
+ },
+ "player": "dc853f33e86977c0591b82008b74d4767253c825f414116b08361fc4c8aafd8b",
+ "unique_midi": 13
+}

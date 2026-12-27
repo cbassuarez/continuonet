@@ -1,0 +1,196 @@
+{
+ "selected": "joint",
+ "rows": "9ba3b0b051e939e5c7225137582ab90f05891cb0c59cb335f86cbfe26619aa8a",
+ "archives": {
+  "clavecin": {
+   "sha256": "d5a3ca1ca62b26f2f4f502908c3b2df0954715b32071d24a822b0debaa8c7806",
+   "root": "couperin_clavecin-3bd00fc56d3473b26f1bea5fe50d1a1f2458c462"
+  },
+  "concerts": {
+   "sha256": "569dc86af28fa08b87fc4b9a8d6fb110b29f22420d565a75b4dde04332ca60b1",
+   "root": "couperin_concerts-49efcdd24c39d48bf009d60f8aa3bbc1a1d9713a"
+  }
+ },
+ "groups": "83e3c0949bae290eb4deb770f70b68f56efdfb7c295270b544cdb909e672d6b6",
+ "extractor": "1b3e488b0a796db058fa9062755749eb17a6fe3f293aa80c5bd4fa4152279449",
+ "details": "ba5e85fb95f13cf559928b6a006223f305fc9669c0379e9c67cdfc8b03305cd3",
+ "splits": {
+  "keyboard": {
+   "groups": [
+    "clavecin"
+   ],
+   "movements": 8,
+   "ranked": 7,
+   "positions": 413,
+   "positive": 59,
+   "signs": {
+    "short_trill": 21,
+    "grace": 38
+   },
+   "wins": 5,
+   "scores": {
+    "lottery": {
+     "loss": 0.6931471805599453,
+     "auc": 0.4999999999999999
+    },
+    "time": {
+     "loss": 0.58590144188247,
+     "auc": 0.6658227537279364
+    },
+    "phase": {
+     "loss": 0.6166029230878269,
+     "auc": 0.686370955472746
+    },
+    "joint": {
+     "loss": 0.550402541328191,
+     "auc": 0.7193882777923938
+    },
+    "context": {
+     "loss": 0.5542845489047958,
+     "auc": 0.7194074230395305
+    },
+    "shuffled": {
+     "loss": 0.6775122232442276,
+     "auc": 0.5778093227187501
+    }
+   }
+  },
+  "train": {
+   "groups": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09",
+    "c10"
+   ],
+   "movements": 65,
+   "ranked": 65,
+   "positions": 7698,
+   "positive": 2302,
+   "signs": {
+    "grace": 299,
+    "mordent": 557,
+    "short_trill": 1408,
+    "turn": 39
+   },
+   "wins": 49,
+   "scores": {
+    "lottery": {
+     "loss": 0.6931471805599448,
+     "auc": 0.49999999999999983
+    },
+    "time": {
+     "loss": 0.6757219872820196,
+     "auc": 0.5821579537420901
+    },
+    "phase": {
+     "loss": 0.6396215631273662,
+     "auc": 0.6413292619076945
+    },
+    "joint": {
+     "loss": 0.6494494675119176,
+     "auc": 0.6123090429475858
+    },
+    "context": {
+     "loss": 0.6571149293072,
+     "auc": 0.6204956642808542
+    },
+    "shuffled": {
+     "loss": 0.7038385999884671,
+     "auc": 0.4695849000486702
+    }
+   }
+  },
+  "dev": {
+   "groups": [
+    "c11",
+    "c12"
+   ],
+   "movements": 11,
+   "ranked": 11,
+   "positions": 1552,
+   "positive": 428,
+   "signs": {
+    "grace": 56,
+    "mordent": 98,
+    "short_trill": 274
+   },
+   "wins": 9,
+   "scores": {
+    "lottery": {
+     "loss": 0.6931471805599453,
+     "auc": 0.49999999999999994
+    },
+    "time": {
+     "loss": 0.6370893599345685,
+     "auc": 0.623792714378238
+    },
+    "phase": {
+     "loss": 0.6293086218575416,
+     "auc": 0.6665683464076522
+    },
+    "joint": {
+     "loss": 0.6087132191509348,
+     "auc": 0.6319605866059843
+    },
+    "context": {
+     "loss": 0.6120178807231311,
+     "auc": 0.6527053050491896
+    },
+    "shuffled": {
+     "loss": 0.6973047371599377,
+     "auc": 0.49275693297945244
+    }
+   }
+  },
+  "test": {
+   "groups": [
+    "c13",
+    "c14",
+    "parnasse"
+   ],
+   "movements": 15,
+   "ranked": 15,
+   "positions": 1817,
+   "positive": 466,
+   "signs": {
+    "grace": 47,
+    "mordent": 75,
+    "short_trill": 336,
+    "turn": 8
+   },
+   "wins": 12,
+   "scores": {
+    "lottery": {
+     "loss": 0.693147180559945,
+     "auc": 0.5000000000000001
+    },
+    "time": {
+     "loss": 0.6656925148701818,
+     "auc": 0.6013021593552185
+    },
+    "phase": {
+     "loss": 0.6342454122691911,
+     "auc": 0.6497555258235916
+    },
+    "joint": {
+     "loss": 0.6378285406466245,
+     "auc": 0.6331005537434051
+    },
+    "context": {
+     "loss": 0.6375567791304724,
+     "auc": 0.6562097676998196
+    },
+    "shuffled": {
+     "loss": 0.7063140246223386,
+     "auc": 0.4497348527632259
+    }
+   }
+  }
+ }
+}

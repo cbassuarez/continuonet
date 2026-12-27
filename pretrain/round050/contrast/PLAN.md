@@ -1,0 +1,5 @@
+# R050 ordinary style screen
+
+Use four original C major bass exercises, each at both 3/4 and 6/8, and the first twenty seeds from 50101. Hold 80 bpm, micro, harpsichord, continuo, full amount, one statement and the same tonic finish. Only the canonical dance names differ in 160 native comparisons. Exercise 1 and 2 share equal quarter lengths exposing different beat positions, exercise 3 crosses beats with equal dotted quarters, exercise 4 moves in half notes through the bar. This deliberately supplies peers of equal duration for the MR05 contrast. These are diagnostic comparisons on eight grids, with repeated seeds. No independent test of style recognition or of historical practice.
+
+Retain failures with their reasons, with no replacement. Screen MIDI, decoded attacks and ends, bass and left hand, tempo, assignments, registration, placement tilt and choices. Verify each reading with the actual player and physical checks. Separately try every direct alias on the first seed and first exercise for that name. Report any change in notes with fixed performed tempo and unchanged left-hand contacts first. No pulse study, forced clock, or overrides.

@@ -1,0 +1,881 @@
+{
+ "capture": "5274c6a4e195947ecb8774303fa909e138cd655c10cc71e85369bb7f499129d4",
+ "local_sha256": "aa58bb44c0c05e0e9b7e5d5767d190c2bb77ba66b7968b7ca6467de5ffdac3a6",
+ "summary_order": [
+  "minimum",
+  "p05",
+  "median",
+  "p95",
+  "maximum"
+ ],
+ "overall": {
+  "n": 240,
+  "strict80": 215,
+  "zero_strict": 15,
+  "any_root80": 235,
+  "zero_ordinary_pitch": 5,
+  "isolated_over_80": 21
+ },
+ "transfers": 30,
+ "held_entire_pair": 141,
+ "motion": {
+  "third": {
+   "gap": [
+    0.0,
+    0.0,
+    80.8067,
+    314.8276,
+    637.9323
+   ],
+   "zero": 19,
+   "above200": 56,
+   "release": [
+    -629.6598,
+    -331.0104,
+    -70.4566,
+    0.0,
+    0.0
+   ],
+   "attack": [
+    0.0,
+    0.0,
+    7.4492,
+    74.1806,
+    201.7984
+   ],
+   "shapes": {
+    "direct": 174,
+    "turn": 66
+   },
+   "via": 0,
+   "via_max_gap": null
+  },
+  "sixth": {
+   "gap": [
+    0.0,
+    11.3692,
+    120.9928,
+    515.893,
+    788.9257
+   ],
+   "zero": 4,
+   "above200": 55,
+   "release": [
+    -771.4946,
+    -613.6859,
+    -88.538,
+    0.0,
+    0.0
+   ],
+   "attack": [
+    0.0,
+    0.0,
+    19.053,
+    68.547,
+    171.2827
+   ],
+   "shapes": {
+    "direct": 172,
+    "turn": 58,
+    "through": 10
+   },
+   "via": 10,
+   "via_max_gap": [
+    17.5488,
+    17.5488,
+    107.7739,
+    150.2855,
+    150.2855
+   ]
+  }
+ },
+ "isolated_ms": {
+  "isolated_upper": [
+   0.0,
+   0.0,
+   23.8205,
+   173.9696,
+   309.3924
+  ],
+  "isolated_all": [
+   0.0,
+   0.0,
+   9.6558,
+   106.4736,
+   237.1224
+  ]
+ },
+ "sensitivity": {
+  "strict": {
+   "20": 222,
+   "40": 222,
+   "60": 218,
+   "80": 215,
+   "100": 208,
+   "120": 207,
+   "150": 201
+  },
+  "pitch": {
+   "20": 235,
+   "40": 235,
+   "60": 235,
+   "80": 235,
+   "100": 231,
+   "120": 229,
+   "150": 221
+  }
+ },
+ "by_side": {
+  "approach": {
+   "lines": {
+    "held": {
+     "fraction": [
+      0.125,
+      0.1736,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "longest": [
+      119.7894,
+      194.1865,
+      1138.3365,
+      1675.386,
+      1736.528
+     ],
+     "below_fifth": 13,
+     "continuous_below_fifth": 13,
+     "full": 166,
+     "interrupted": 0,
+     "maximum_inner_gap": 0
+    },
+    "root": {
+     "fraction": [
+      0.2385,
+      0.2969,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "longest": [
+      119.7894,
+      229.9089,
+      1138.3365,
+      1675.386,
+      1736.528
+     ],
+     "below_fifth": 0,
+     "continuous_below_fifth": 7,
+     "full": 166,
+     "interrupted": 37,
+     "maximum_inner_gap": 1108.1686
+    },
+    "third": {
+     "fraction": [
+      0.224,
+      0.4368,
+      0.8799,
+      1.0,
+      1.0
+     ],
+     "longest": [
+      93.3685,
+      285.3707,
+      893.3041,
+      1519.0793,
+      1736.528
+     ],
+     "below_fifth": 0,
+     "continuous_below_fifth": 3,
+     "full": 15,
+     "interrupted": 54,
+     "maximum_inner_gap": 762.4443
+    },
+    "sixth": {
+     "fraction": [
+      0.2375,
+      0.3264,
+      0.8797,
+      1.0,
+      1.0
+     ],
+     "longest": [
+      121.7525,
+      338.2912,
+      894.692,
+      1533.1271,
+      1666.0371
+     ],
+     "below_fifth": 0,
+     "continuous_below_fifth": 10,
+     "full": 20,
+     "interrupted": 42,
+     "maximum_inner_gap": 606.7026
+    },
+    "bass": {
+     "fraction": [
+      0.1698,
+      0.1698,
+      0.9493,
+      0.9932,
+      0.9932
+     ],
+     "longest": [
+      120.341,
+      248.3892,
+      1137.5729,
+      1674.7969,
+      1766.4601
+     ],
+     "below_fifth": 12,
+     "continuous_below_fifth": 12,
+     "full": 0,
+     "interrupted": 0,
+     "maximum_inner_gap": 0
+    }
+   },
+   "joint": {
+    "any_upper": {
+     "longest": [
+      92.1839,
+      144.8071,
+      714.6343,
+      1401.8642,
+      1638.8483
+     ],
+     "zero": 0,
+     "at_least_80": 240
+    },
+    "bass": {
+     "longest": [
+      0.0,
+      120.341,
+      1066.2237,
+      1558.6344,
+      1724.7703
+     ],
+     "zero": 6,
+     "at_least_80": 231
+    },
+    "moving": {
+     "longest": [
+      0.0,
+      143.3855,
+      731.2474,
+      1374.987,
+      1638.8483
+     ],
+     "zero": 2,
+     "at_least_80": 238
+    },
+    "pitch": {
+     "longest": [
+      0.0,
+      121.754,
+      568.6896,
+      1363.9012,
+      1638.8483
+     ],
+     "zero": 5,
+     "at_least_80": 235
+    },
+    "sixth": {
+     "longest": [
+      0.0,
+      76.8782,
+      832.4418,
+      1485.6555,
+      1638.8483
+     ],
+     "zero": 7,
+     "at_least_80": 228
+    },
+    "strict": {
+     "longest": [
+      0.0,
+      0.0,
+      491.8227,
+      1363.9012,
+      1638.8483
+     ],
+     "zero": 15,
+     "at_least_80": 215
+    },
+    "third": {
+     "longest": [
+      0.0,
+      82.5293,
+      823.2628,
+      1499.5873,
+      1736.528
+     ],
+     "zero": 4,
+     "at_least_80": 229
+    },
+    "upper": {
+     "longest": [
+      0.0,
+      48.9519,
+      600.0209,
+      1401.8642,
+      1638.8483
+     ],
+     "zero": 9,
+     "at_least_80": 223
+    }
+   }
+  },
+  "arrival": {
+   "lines": {
+    "held": {
+     "fraction": [
+      0.149,
+      0.4656,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "longest": [
+      95.4769,
+      366.5144,
+      1167.7815,
+      1821.936,
+      1927.64
+     ],
+     "below_fifth": 2,
+     "continuous_below_fifth": 2,
+     "full": 189,
+     "interrupted": 0,
+     "maximum_inner_gap": 0
+    },
+    "root": {
+     "fraction": [
+      0.2927,
+      0.4656,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "longest": [
+      95.4769,
+      366.5144,
+      1167.7815,
+      1821.936,
+      1927.64
+     ],
+     "below_fifth": 0,
+     "continuous_below_fifth": 2,
+     "full": 189,
+     "interrupted": 8,
+     "maximum_inner_gap": 455.2912
+    },
+    "third": {
+     "fraction": [
+      0.4396,
+      0.6479,
+      0.9333,
+      1.0,
+      1.0
+     ],
+     "longest": [
+      161.2437,
+      513.6295,
+      1086.7543,
+      1745.9869,
+      1927.64
+     ],
+     "below_fifth": 0,
+     "continuous_below_fifth": 0,
+     "full": 80,
+     "interrupted": 13,
+     "maximum_inner_gap": 311.6828
+    },
+    "sixth": {
+     "fraction": [
+      0.2094,
+      0.501,
+      0.9044,
+      1.0,
+      1.0
+     ],
+     "longest": [
+      170.6446,
+      320.0529,
+      1090.5538,
+      1609.066,
+      1884.4689
+     ],
+     "below_fifth": 0,
+     "continuous_below_fifth": 0,
+     "full": 21,
+     "interrupted": 23,
+     "maximum_inner_gap": 525.1226
+    },
+    "bass": {
+     "fraction": [
+      0.1698,
+      0.7969,
+      0.9927,
+      0.9932,
+      0.9932
+     ],
+     "longest": [
+      115.2492,
+      613.1975,
+      1209.5392,
+      1753.6088,
+      1914.5883
+     ],
+     "below_fifth": 4,
+     "continuous_below_fifth": 4,
+     "full": 0,
+     "interrupted": 0,
+     "maximum_inner_gap": 0
+    }
+   },
+   "joint": {
+    "any_upper": {
+     "longest": [
+      95.4769,
+      218.7661,
+      953.5359,
+      1594.3253,
+      1884.4689
+     ],
+     "zero": 0,
+     "at_least_80": 240
+    },
+    "bass": {
+     "longest": [
+      95.4769,
+      336.8033,
+      1107.4225,
+      1753.6088,
+      1914.5883
+     ],
+     "zero": 0,
+     "at_least_80": 240
+    },
+    "moving": {
+     "longest": [
+      105.3504,
+      221.7977,
+      982.8851,
+      1594.3253,
+      1871.4172
+     ],
+     "zero": 0,
+     "at_least_80": 240
+    },
+    "pitch": {
+     "longest": [
+      95.4769,
+      190.3274,
+      946.4039,
+      1594.3253,
+      1871.4172
+     ],
+     "zero": 0,
+     "at_least_80": 240
+    },
+    "sixth": {
+     "longest": [
+      95.4769,
+      204.4369,
+      1067.0275,
+      1609.066,
+      1884.4689
+     ],
+     "zero": 0,
+     "at_least_80": 240
+    },
+    "strict": {
+     "longest": [
+      93.4409,
+      182.8271,
+      946.4039,
+      1594.3253,
+      1871.4172
+     ],
+     "zero": 0,
+     "at_least_80": 240
+    },
+    "third": {
+     "longest": [
+      93.4409,
+      348.6298,
+      1037.5883,
+      1745.9869,
+      1927.64
+     ],
+     "zero": 0,
+     "at_least_80": 240
+    },
+    "upper": {
+     "longest": [
+      93.4409,
+      199.4333,
+      953.5359,
+      1594.3253,
+      1884.4689
+     ],
+     "zero": 0,
+     "at_least_80": 240
+    }
+   }
+  }
+ },
+ "by_group": {
+  "mode": {
+   "clarify": {
+    "n": 2,
+    "strict80": 2,
+    "zero_strict": 0,
+    "any_root80": 2,
+    "zero_ordinary_pitch": 0,
+    "isolated_over_80": 0
+   },
+   "original": {
+    "n": 218,
+    "strict80": 197,
+    "zero_strict": 14,
+    "any_root80": 214,
+    "zero_ordinary_pitch": 4,
+    "isolated_over_80": 18
+   },
+   "reserve": {
+    "n": 20,
+    "strict80": 16,
+    "zero_strict": 1,
+    "any_root80": 19,
+    "zero_ordinary_pitch": 1,
+    "isolated_over_80": 3
+   }
+  },
+  "keyboard": {
+   "harpsichord": {
+    "n": 120,
+    "strict80": 103,
+    "zero_strict": 12,
+    "any_root80": 115,
+    "zero_ordinary_pitch": 5,
+    "isolated_over_80": 20
+   },
+   "organ": {
+    "n": 120,
+    "strict80": 112,
+    "zero_strict": 3,
+    "any_root80": 120,
+    "zero_ordinary_pitch": 0,
+    "isolated_over_80": 1
+   }
+  },
+  "role": {
+   "before-finish": {
+    "n": 96,
+    "strict80": 86,
+    "zero_strict": 7,
+    "any_root80": 94,
+    "zero_ordinary_pitch": 2,
+    "isolated_over_80": 5
+   },
+   "return": {
+    "n": 144,
+    "strict80": 129,
+    "zero_strict": 8,
+    "any_root80": 141,
+    "zero_ordinary_pitch": 3,
+    "isolated_over_80": 16
+   }
+  },
+  "root_shape": {
+   "direct": {
+    "n": 195,
+    "strict80": 193,
+    "zero_strict": 2,
+    "any_root80": 193,
+    "zero_ordinary_pitch": 2,
+    "isolated_over_80": 18
+   },
+   "turn": {
+    "n": 45,
+    "strict80": 22,
+    "zero_strict": 13,
+    "any_root80": 42,
+    "zero_ordinary_pitch": 3,
+    "isolated_over_80": 3
+   }
+  },
+  "degree": {
+   "V": {
+    "n": 120,
+    "strict80": 105,
+    "zero_strict": 8,
+    "any_root80": 117,
+    "zero_ordinary_pitch": 3,
+    "isolated_over_80": 11
+   },
+   "v": {
+    "n": 120,
+    "strict80": 110,
+    "zero_strict": 7,
+    "any_root80": 118,
+    "zero_ordinary_pitch": 2,
+    "isolated_over_80": 10
+   }
+  }
+ },
+ "early80_of_weak": 20,
+ "short": [
+  {
+   "index": 2,
+   "slot": 14,
+   "keyboard": "harpsichord",
+   "root_shape": "turn",
+   "strict": 0.0,
+   "early": 825.603,
+   "arrival": 1238.914,
+   "alone": 22.136
+  },
+  {
+   "index": 6,
+   "slot": 14,
+   "keyboard": "organ",
+   "root_shape": "turn",
+   "strict": 0.0,
+   "early": 873.786,
+   "arrival": 1076.237,
+   "alone": 5.754
+  },
+  {
+   "index": 10,
+   "slot": 7,
+   "keyboard": "harpsichord",
+   "root_shape": "turn",
+   "strict": 0.0,
+   "early": 0.0,
+   "arrival": 1535.832,
+   "alone": 123.951
+  },
+  {
+   "index": 12,
+   "slot": 25,
+   "keyboard": "organ",
+   "root_shape": "turn",
+   "strict": 18.44,
+   "early": 1103.623,
+   "arrival": 1829.265,
+   "alone": 11.986
+  },
+  {
+   "index": 20,
+   "slot": 20,
+   "keyboard": "organ",
+   "root_shape": "turn",
+   "strict": 58.216,
+   "early": 946.341,
+   "arrival": 1418.195,
+   "alone": 8.8
+  },
+  {
+   "index": 24,
+   "slot": 14,
+   "keyboard": "harpsichord",
+   "root_shape": "turn",
+   "strict": 0.0,
+   "early": 173.195,
+   "arrival": 1146.766,
+   "alone": 23.826
+  },
+  {
+   "index": 25,
+   "slot": 14,
+   "keyboard": "harpsichord",
+   "root_shape": "turn",
+   "strict": 0.0,
+   "early": 173.119,
+   "arrival": 1138.405,
+   "alone": 23.815
+  },
+  {
+   "index": 35,
+   "slot": 9,
+   "keyboard": "harpsichord",
+   "root_shape": "turn",
+   "strict": 0.0,
+   "early": 222.677,
+   "arrival": 505.943,
+   "alone": 16.393
+  },
+  {
+   "index": 46,
+   "slot": 7,
+   "keyboard": "organ",
+   "root_shape": "turn",
+   "strict": 0.0,
+   "early": 353.581,
+   "arrival": 950.573,
+   "alone": 8.091
+  },
+  {
+   "index": 48,
+   "slot": 14,
+   "keyboard": "harpsichord",
+   "root_shape": "turn",
+   "strict": 77.139,
+   "early": 179.236,
+   "arrival": 772.551,
+   "alone": 7.563
+  },
+  {
+   "index": 52,
+   "slot": 14,
+   "keyboard": "organ",
+   "root_shape": "turn",
+   "strict": 69.341,
+   "early": 159.786,
+   "arrival": 942.235,
+   "alone": 7.537
+  },
+  {
+   "index": 53,
+   "slot": 14,
+   "keyboard": "organ",
+   "root_shape": "turn",
+   "strict": 62.529,
+   "early": 159.713,
+   "arrival": 924.481,
+   "alone": 7.534
+  },
+  {
+   "index": 72,
+   "slot": 8,
+   "keyboard": "harpsichord",
+   "root_shape": "turn",
+   "strict": 2.952,
+   "early": 168.996,
+   "arrival": 576.259,
+   "alone": 5.166
+  },
+  {
+   "index": 72,
+   "slot": 18,
+   "keyboard": "harpsichord",
+   "root_shape": "direct",
+   "strict": 0.0,
+   "early": 0.0,
+   "arrival": 471.563,
+   "alone": 0.0
+  },
+  {
+   "index": 73,
+   "slot": 8,
+   "keyboard": "harpsichord",
+   "root_shape": "turn",
+   "strict": 0.0,
+   "early": 168.996,
+   "arrival": 485.371,
+   "alone": 5.166
+  },
+  {
+   "index": 73,
+   "slot": 18,
+   "keyboard": "harpsichord",
+   "root_shape": "direct",
+   "strict": 0.0,
+   "early": 0.0,
+   "arrival": 433.957,
+   "alone": 0.0
+  },
+  {
+   "index": 75,
+   "slot": 18,
+   "keyboard": "harpsichord",
+   "root_shape": "turn",
+   "strict": 1.469,
+   "early": 306.277,
+   "arrival": 692.555,
+   "alone": 104.296
+  },
+  {
+   "index": 88,
+   "slot": 8,
+   "keyboard": "harpsichord",
+   "root_shape": "turn",
+   "strict": 41.614,
+   "early": 210.847,
+   "arrival": 630.953,
+   "alone": 24.044
+  },
+  {
+   "index": 88,
+   "slot": 18,
+   "keyboard": "harpsichord",
+   "root_shape": "turn",
+   "strict": 0.0,
+   "early": 0.0,
+   "arrival": 337.752,
+   "alone": 0.0
+  },
+  {
+   "index": 88,
+   "slot": 28,
+   "keyboard": "harpsichord",
+   "root_shape": "turn",
+   "strict": 0.0,
+   "early": 112.794,
+   "arrival": 840.412,
+   "alone": 0.0
+  },
+  {
+   "index": 89,
+   "slot": 8,
+   "keyboard": "harpsichord",
+   "root_shape": "turn",
+   "strict": 41.614,
+   "early": 210.847,
+   "arrival": 386.659,
+   "alone": 24.044
+  },
+  {
+   "index": 89,
+   "slot": 18,
+   "keyboard": "harpsichord",
+   "root_shape": "turn",
+   "strict": 0.0,
+   "early": 0.0,
+   "arrival": 330.784,
+   "alone": 0.0
+  },
+  {
+   "index": 89,
+   "slot": 28,
+   "keyboard": "harpsichord",
+   "root_shape": "turn",
+   "strict": 0.0,
+   "early": 120.514,
+   "arrival": 818.218,
+   "alone": 11.436
+  },
+  {
+   "index": 92,
+   "slot": 8,
+   "keyboard": "organ",
+   "root_shape": "turn",
+   "strict": 48.952,
+   "early": 210.586,
+   "arrival": 784.407,
+   "alone": 17.549
+  },
+  {
+   "index": 93,
+   "slot": 28,
+   "keyboard": "organ",
+   "root_shape": "turn",
+   "strict": 0.0,
+   "early": 92.184,
+   "arrival": 841.954,
+   "alone": 6.205
+  }
+ ]
+}

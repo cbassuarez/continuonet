@@ -1,0 +1,244 @@
+{
+ "method": "9608a3b6c571f9dd583431297f0db5bc807a6136b1d5173bfdead5ad95dc1709",
+ "plan": "b95e7f7ce1d18f263f908b550fdd7f31e903a7147b212659e6789ac665c0a321",
+ "sources": {
+  "round043/transfer/freeze.py": "cbe7ceaf73702959b8ceefde419f3019ecb8f2b332110d29837d270aeea07de0",
+  "round028/frozen.json": "30d2116f8686127803b78bfc7177e98c546b568567d79b1a411830e3af516d8a",
+  "round028/stream/frozen.json": "50a1d5753fc6a758a937ed8f7b81be9e5534d24473ef6b92f23d2aad19daf77e",
+  "round028/withdrawal/frozen.json": "587392469bceacf0d855c8fc0dfe3e4081d718b130da492d90e8bae811d8e5c0",
+  "round035/transfer/panel.json": "9b33154f27121ba284a8898546abf90b8acab0512e07e37d6d650c178c659651",
+  "round038/transfer/panel.json": "022a568308cfe8266fb4b0ac409961d2f38d2479cba5beb4bbfa671d19e644e6",
+  "round039/transfer/panel.json": "cdc43a090b7b6083b75650886e3cf10c2c1a7bc84fe088fe531b54c806fb6a38",
+  "round040/transfer/panel.json": "d1d99753ce5e131353ea96f828b742ea571babd0533f10b7a8990ad28310d90e",
+  "round042/transfer/panel.json": "9abbb7ebe0127f09e17fd337a5597737434190f4c1b24f427b73898e99de0121",
+  "round043/transfer/panel.json": "c08a84695a47af5f30768e73b004c9207fb587855f9910b31294430297a5e69a",
+  "round044/unseen/panel.json": "2a4e38e6c2031f0e713f54978a51fd98f6195bdb3c780b0ac4f27c6eb645e1ad"
+ },
+ "panel": "237ef914a242e03dd0e10af63d65736d3aa4b5096baaa2a4aced9facde591902",
+ "designs": {
+  "Cm-4/4": {
+   "width": 6,
+   "approaches": [
+    4,
+    10
+   ],
+   "terminal": false,
+   "positions": 13,
+   "root": 7,
+   "intervals": [
+    5,
+    5,
+    4,
+    6,
+    11
+   ]
+  },
+  "Gm-4/4": {
+   "width": 7,
+   "approaches": [
+    5,
+    12,
+    19
+   ],
+   "terminal": true,
+   "positions": 21,
+   "root": 2,
+   "intervals": [
+    3,
+    7,
+    7,
+    7,
+    8,
+    11
+   ]
+  },
+  "Bm-4/4": {
+   "width": 8,
+   "approaches": [
+    6,
+    14,
+    22
+   ],
+   "terminal": false,
+   "positions": 25,
+   "root": 6,
+   "intervals": [
+    2,
+    3,
+    3,
+    2,
+    5,
+    5,
+    11
+   ]
+  },
+  "Am-3/4": {
+   "width": 6,
+   "approaches": [
+    4,
+    10
+   ],
+   "terminal": true,
+   "positions": 12,
+   "root": 4,
+   "intervals": [
+    10,
+    7,
+    2,
+    1,
+    11
+   ]
+  },
+  "Em-3/4": {
+   "width": 8,
+   "approaches": [
+    6,
+    14,
+    22
+   ],
+   "terminal": false,
+   "positions": 25,
+   "root": 11,
+   "intervals": [
+    7,
+    10,
+    10,
+    5,
+    2,
+    10,
+    11
+   ]
+  },
+  "Dm-3/4": {
+   "width": 8,
+   "approaches": [
+    6,
+    14
+   ],
+   "terminal": true,
+   "positions": 16,
+   "root": 9,
+   "intervals": [
+    5,
+    3,
+    7,
+    7,
+    4,
+    6,
+    11
+   ]
+  },
+  "Fm-6/8": {
+   "width": 6,
+   "approaches": [
+    4,
+    10,
+    16
+   ],
+   "terminal": true,
+   "positions": 18,
+   "root": 0,
+   "intervals": [
+    7,
+    3,
+    4,
+    6,
+    11
+   ]
+  },
+  "Cm-6/8": {
+   "width": 7,
+   "approaches": [
+    5,
+    12
+   ],
+   "terminal": false,
+   "positions": 15,
+   "root": 7,
+   "intervals": [
+    7,
+    10,
+    9,
+    1,
+    5,
+    11
+   ]
+  },
+  "Dm-6/8": {
+   "width": 8,
+   "approaches": [
+    6,
+    14,
+    22
+   ],
+   "terminal": true,
+   "positions": 24,
+   "root": 9,
+   "intervals": [
+    7,
+    7,
+    8,
+    7,
+    10,
+    5,
+    11
+   ]
+  },
+  "Gm-2/4": {
+   "width": 6,
+   "approaches": [
+    4,
+    10
+   ],
+   "terminal": false,
+   "positions": 13,
+   "root": 2,
+   "intervals": [
+    5,
+    9,
+    8,
+    10,
+    11
+   ]
+  },
+  "Em-2/4": {
+   "width": 7,
+   "approaches": [
+    5,
+    12
+   ],
+   "terminal": true,
+   "positions": 14,
+   "root": 11,
+   "intervals": [
+    3,
+    4,
+    3,
+    7,
+    3,
+    11
+   ]
+  },
+  "Am-2/4": {
+   "width": 8,
+   "approaches": [
+    6,
+    14,
+    22
+   ],
+   "terminal": false,
+   "positions": 25,
+   "root": 4,
+   "intervals": [
+    5,
+    5,
+    4,
+    5,
+    8,
+    5,
+    11
+   ]
+  }
+ },
+ "earlier_shapes": 90
+}

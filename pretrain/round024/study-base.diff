@@ -1,0 +1,99 @@
+--- a/reader.py
++++ b/reader.py
+@@ -8,6 +8,5 @@
+ from r023.placement import allocate
+ from r023.phrases.phrases23 import audit
+-from r022.runtime import TRAVEL
+-from r024.arrival24 import initial
++from r022.runtime import handle, TRAVEL
+ from r024.recall import recall24
+ from r024 import ledger24
+@@ -23,8 +22,6 @@
+ def round024(text, bass=None, *, school=None, florid=1, light=None, rh_options=None,
+              style='unspecified', distribution='lottery', study=None, clauses=(),
+-             remember=None, stroke=None, pince=None, **config):
++             remember=None, **config):
+     """One realization at one seed. The score and options alone determine what plays."""
+-    if stroke is not None and pince is not None:
+-        raise ValueError('Only one explicit stroke or bass turn per reading')
+     opts = dict(rh_options or {})
+     if set(opts) - {'school','omit'}:
+@@ -50,22 +47,11 @@
+     if recall.keys()-{'event','lag','hide','trace'}:
+         raise ValueError('Unknown memory instruction')
+-    plans=[]
+     with _LOCK, recall24.policy(**recall):
+         try:
+-            p,packet = initial(packet,respond)
+-            omit = packet["config"]["rh_options"]["omit"]
+-            if marked and request['mode']=='cadence':
+-                from r024.phrasing24 import plan
+-                ledger24.boundaries(p,marked)
+-                changed=p['round022']['changed']
+-                p,plans=plan(p,marked,packet,respond)
+-                plans[0]['baseline_changed']=changed
++            p = handle(packet,respond)
+         except ValueError as exc:
+             if exc.args[:1] == ('No verified reading',):
+                 raise NoReading(*exc.args) from None
+             raise
+-    withdrawn=p['round022'].get('arrival24',{}).get('suppressed',())
+-    if withdrawn:
+-        omit=sorted(set(omit).union(withdrawn))
+     masked = set(omit)
+     for n in p['actions']:
+@@ -74,7 +60,4 @@
+             raise NoReading('No verified reading', [
+                 dict(stage='omission', slot=n['i'], kind=n['kind'], passed=False)])
+-    if request['mode'] in ('up','down','rasgueado'):
+-        from r024.strokes.normalize24 import normalize
+-        p=normalize(p)
+     trace = p.pop('round022')
+     if request['mode'] in TRAVEL and request['event']<len(p['bass']) and request['event'] not in marked:
+@@ -92,14 +75,5 @@
+                          allocation=allocation, interior=audit(p),clauses=sorted(marked),
+                          remembered=dict(request=recall,events=[r['event'] for r in actual]))
+-    if plans:
+-        result['phrasing']=plans
+-        result['changed']=result['sha256']!=plans[0]['origin'] or plans[0]['baseline_changed']
+     result['evidence']=ledger24.evidence(p)
+-    if stroke is not None:
+-        from r024.strokes import strokes24
+-        return strokes24.apply(p,**stroke)
+-    if pince is not None:
+-        from r024.bank import turn24
+-        return turn24.apply(p,**pince)
+     return p
+ 
+--- a/r024/ledger24.py
++++ b/r024/ledger24.py
+@@ -21,6 +21,5 @@
+     """Bind the musical and physical labels as well as the separate MIDI digest."""
+     keys=('key','instrument','seed','meter','time_signature','expanded','bass','fingering',
+-          'structure','actions','registration','voicelines','cadential','counterpoint',
+-          'events','temperament','mr06','trajectory')
++          'structure','actions','registration','voicelines','cadential','counterpoint')
+     trace={k:v for k,v in p['round024'].items() if k!='evidence'}
+     return fingerprint(dict({k:p.get(k) for k in keys},trace=trace))
+@@ -77,7 +76,4 @@
+                 for r in details.get('approaches',[])}
+     movement={r['i']:r for r in p['round024']['movement']}
+-    from r024.closing import closing24
+-    plan=closing24.score(p)
+-    periods=[]
+     contexts=[]
+     seen={}
+@@ -104,12 +100,7 @@
+                     latest=[history.at(i) for i in range(max(j-4,0),j)],
+                     prefix16=history.fingerprint(j,16))
+-        forecast=closing24.predict(plan,j,periods)
+-        if j+1<len(attacks):
+-            delta=attacks[j+1]-attacks[j]
+-            periods.append((time(attacks[j+1])-time(attacks[j]))/(delta*1e6)
+-                           if abs(delta/ppq-d)<1e-7 else None)
+         contexts.append(dict(event=j,tick=attacks[j],pitch=m,slots=group,clause=clause,
+             boundary=starts.get(j),meter=metric[j],primary=p['key'],cadences=locations[j],
+-            forecast=forecast,destination=approaches.get(j),memory=memory,movement=movement.get(j)))
++            destination=approaches.get(j),memory=memory,movement=movement.get(j)))
+         seen[key]=j
+     contacts=[]

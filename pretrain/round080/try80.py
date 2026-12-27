@@ -1,0 +1,120 @@
+"""Plan the step into the fifth inside the same cadence and finger search."""
+from contextlib import contextmanager
+from types import SimpleNamespace
+from unittest.mock import patch
+from hashlib import sha256
+import cadence9,keyaudit,legacy06,play,voice15
+from r022.cadence import worker,policy
+from r024.fixed24 import constrain
+
+def need(p,message):
+    if not p:raise ValueError(message)
+
+def places(base,approach):
+    targets={}
+    for r in base['cadential'].get('cadences',()):
+        if r['kind']!='phrygian':continue
+        i=r['approach']
+        a,b=base['structure'][i:i+2]
+        if not approach(SimpleNamespace(**a,phrygian=b['b']%12),SimpleNamespace(**b)):continue
+        x,y=round(960*a['t']),round(960*b['t'])
+        hits=[q['pitch'] for q in base['fingering']['assignments']
+              if q['track']==2 and q['tick']<y and q['end']>x and q['pitch']%12==a['b']%12]
+        if hits:targets[i]=dict(slot=i,start=x,join=y,low=a['b'],hits=hits)
+    return targets
+
+def choose(r,i,protect,rank):
+    e=r.env
+    a,b=e.sl[i:i+2]
+    u,v=e.path[i:i+2]
+    layers,edges,_=e.graph
+    right=layers[i+1].index(v)
+    original=cadence9.motions(a,b,u,v)
+    def score(g):
+        mass=edges[i][layers[i].index(g),right]
+        if i:mass*=edges[i-1][layers[i-1].index(e.path[i-1]),layers[i].index(g)]
+        return (int(g!=u),-len(set(g)&set(u)),sum(abs(x-y)for x,y in zip(g,u)),-mass,g)
+    legal=[]
+    for g in sorted(layers[i],key=score):
+        if any(m%12==a.b%12 for m in g):continue
+        steps=cadence9.motions(a,b,g,v)
+        if not steps or not set(original)<=set(steps):continue
+        trial=e.path[:i]+[g]+e.path[i+1:]
+        enter,leave,carry,cp=protect(e.sl,trial)
+        if cp['parallels'] or cp['unprepared'] or any(z[-1] is None for z in cp['required_motion']):continue
+        if enter[i]!=e.enter[i]or carry[i]!=e.carry[i]or(i and leave[i-1]!=e.leave[i-1]):continue
+        legal.append((g,enter,leave,carry))
+    need(len(legal)>rank,'no free inversion')
+    g,enter,leave,carry=legal[rank]
+    e.path[i]=g
+    for j in range(i,i+2):
+        e.enter[j],e.leave[j],e.carry[j]=enter[j],leave[j],carry[j]
+    return dict(earlier=u,now=g,choices=len(legal))
+
+@contextmanager
+def move(targets,base,log,rank):
+    start=voice15.Player.prepare
+    blocked=cadence9.excluded
+    perform=play.perform
+    pinned={(r['tick'],r['pitch']):r['end'] for r in base['fingering']['assignments'] if r['track']==0}
+    def match(*args,**kw):
+        return perform(*args,**dict(kw,bass34=pinned))
+    def shape(r,i,protect):
+        start(r,i,protect)
+        if i in targets:
+            s=r.env.sl[i]
+            need(s.b==targets[i]['low'],'changed target')
+            s.depart80=True
+            log[i]=choose(r,i,protect,rank)
+    def omit(s):
+        return blocked(s)|({s.b%12} if getattr(s,'depart80',False)else set())
+    with patch.object(voice15.Player,'prepare',shape),patch.object(cadence9,'excluded',omit),patch.object(play,'perform',match):
+        yield
+
+def verify(base,candidate,targets,approach,marked):
+    import substitution15
+    before=keyaudit.decode(legacy06.encode(base))
+    after=keyaudit.decode(legacy06.encode(candidate))
+    need(not places(candidate,approach),'departing pitch')
+    cut=min(t['start']for t in targets.values())
+    need(before[1:]==after[1:],'clock')
+    for k in ('seed','key','expanded','bass','registration','meter','instrument'):
+        need(base[k]==candidate[k],k)
+    def prefix(raw):return [r for r in raw[0]if r[0]<cut or r[3]!=2]
+    need([r for r in before[0] if r[3]!=2]==[r for r in after[0] if r[3]!=2],'bass hand')
+    need(prefix(before)==prefix(after),'prefix')
+    for i,(s,t)in enumerate(zip(base['structure'],candidate['structure'],strict=True)):
+        need(s==t or (i in targets and dict(s,voicing=t['voicing'])==t),'other grip')
+    for i,r in targets.items():
+        t=r['join'];root=(r['low']-1)%12
+        need(any(n%12==(root-2)%12 and h==2 and y==t and
+                 any(h2==2 and a==t and m==n+2 for a,u,m,h2 in after[0])
+                 for x,y,n,h in after[0]),'upper step')
+    need(base['counterpoint']['required_motion']==candidate['counterpoint']['required_motion'],'counterpoint')
+    reports=policy.inspect(candidate,marked)
+    need(not any(q['faults'] for q in reports),'cadence')
+    state=constrain(base,candidate,after,cut)
+    need(state and substitution15.verify(*after,state['assignments']),'fixed fingers')
+    candidate['fingering']=state
+    return reports
+
+def retry(base,job,respond,marked,record,approach,depth=1):
+    targets=places(base,approach)
+    if not targets:return base
+    reasons=[]
+    info=record['sixth80']=dict(targets=list(targets.values()),declines=reasons)
+    for j in range(depth):
+        log={};additional=[]
+        try:
+            with worker._install('learned',marked,additional,base), move(targets,base,log,j):
+                other=respond(job)
+            need(log.keys()==targets.keys(),'missing attempt')
+            reports=verify(base,other,targets,approach,marked)
+        except (ValueError,legacy06.Rejected,AssertionError)as exc:
+            reasons.append([str(exc)[:170],list(log.values())])
+            continue
+        stamp=sha256(legacy06.encode(other)).hexdigest()
+        info.update(decision=list(log.values()),offered=additional,selected=stamp)
+        record.update(changed=stamp!=record['reference'],approaches=reports)
+        return other
+    return base

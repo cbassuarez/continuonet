@@ -1,0 +1,7 @@
+    if (player/'r050/style50.py').is_file():
+        # Forward the editor's existing genre through the shared worker configuration.
+        edit(files, 'script.js', 'const { bpm, region, florid, timing, closing } = characterOf(of);',
+             'const { bpm, region, florid, timing, closing, genre } = characterOf(of);')
+        edit(files, 'script.js', 'instrument: of.instrument, bpm, timing, closing, school:',
+             'instrument: of.instrument, bpm, timing, closing, style: genre, school:')
+        info['styleInput']='characterOf.genre'

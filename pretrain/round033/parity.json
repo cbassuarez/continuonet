@@ -1,0 +1,123 @@
+{
+  "bridge": {
+    "counts": {
+      "held": 12,
+      "instructions": 9,
+      "moving": 12,
+      "requests": 175,
+      "signed": 12
+    },
+    "failures": [],
+    "first_failures": [
+      [
+        69,
+        71102,
+        "660095cff3a5f2064a2bd2d5eafd3f5d3d036f8299d75cb579cc716b1b8c3acc"
+      ],
+      [
+        115,
+        71102,
+        "a45e77150dd3e5ac5c4135fac9fae038fb080f4749c9281c388c00176dc6d515"
+      ],
+      [
+        129,
+        71302,
+        "b6e28d4ba085232b2132fd2b684c67bc6a277a367387e1fabd4563b9b1025ca5"
+      ],
+      [
+        161,
+        71102,
+        "f06af54b5c6dbc076b9864a96960d7dcc1b4a35226385b19256299589fd1b6fd"
+      ]
+    ],
+    "invalid": {
+      "error": "ValueError: unknown figure",
+      "note": 1
+    },
+    "ordered_digest": "42fdfe8d89eddaa798428c20f63c650cd79b16dcbda1f42afde9c259832a5644"
+  },
+  "direct": {
+    "declines": [
+      {
+        "index": 69,
+        "name": "39/Durezze e ligature/opening",
+        "seed": 71102,
+        "stages": [
+          "harmony, preparation and cadence"
+        ]
+      },
+      {
+        "index": 115,
+        "name": "85/Durezze e ligature/opening",
+        "seed": 71102,
+        "stages": [
+          "harmony, preparation and cadence"
+        ]
+      },
+      {
+        "index": 129,
+        "name": "7/Descending tetrachord/later",
+        "seed": 71302,
+        "stages": [
+          "MR09 committed motions"
+        ]
+      },
+      {
+        "index": 161,
+        "name": "39/Durezze e ligature/opening",
+        "seed": 71102,
+        "stages": [
+          "harmony, preparation and cadence"
+        ]
+      }
+    ],
+    "failures": [],
+    "ordered_digest": "138d112e3935d74eb45c46ea33d847794910ab7e220a652c9cef8e8eae08fc08",
+    "totals": {
+      "all_distinct_ledgers": 172,
+      "all_distinct_midi": 161,
+      "repertoire": 10,
+      "repertoire_contacts": 561,
+      "repertoire_ledgers": 10,
+      "repertoire_midi": 10,
+      "requests": 175,
+      "requests_contacts": 13811,
+      "requests_distinct_ledgers": 164,
+      "requests_distinct_midi": 153,
+      "requests_ledgers": 175,
+      "requests_midi": 175
+    }
+  },
+  "panels": {
+    "5c20f7b46386-71102": 92,
+    "5c20f7b46386-71102-mixed": 40,
+    "arrival": 2,
+    "mask": 2,
+    "matrix": 24,
+    "meter": 1,
+    "modes": 13,
+    "repeat": 1,
+    "repertoire": 10
+  },
+  "parent": {
+    "archive": "eb15073f70240e9854148bc2e1d12b3d3cf308281dba4bc39ab5de2baed9056b",
+    "members": 297,
+    "model": "5ac06f1b0ab530d76316ace320ec006959fe39e583388021b2935e87de5644e3"
+  },
+  "passed": true,
+  "pins": {
+    "bridge": "28be51686cae6023cebb21f7822f6516610686de816a8305076689cc49c74b25",
+    "ledger": "8aea4bd8c1f80b7aae9da28cb861707335c7fd1528decbb14214876ae65d53a6",
+    "palette": "c523030f5032b1c7f31a1a356ac1799820312a28881b9a80b9b7a9bf3c889bb0",
+    "prior": "399120231719759fc3598109f43bd3e6951bf319412b1a39fc3de5f9dc611a52",
+    "record": "43db72ffb6c1ecbb8d4eef8e2ba21af21b5c35cad21130051a0e09685b5c7b21",
+    "repertoire": "347c3120743cf492a5cd0c2d2906774f7978241cf899cb51c029e52423cf2743",
+    "requests": "6c791cb88aed786be1b7b6ab3f919229d0b2271f8328169450a79981b934bb1c"
+  },
+  "player": {
+    "archive": "f9a231b02e526dd382467725d28baf17348c6da779c44b5ac29b37b1ce8966c4",
+    "members": 324,
+    "model": "646faf48671a360e9961bec927d9326abd53f493768f3e259d7446081faaf82c"
+  },
+  "reference_schedule_digest": "42fdfe8d89eddaa798428c20f63c650cd79b16dcbda1f42afde9c259832a5644"
+}

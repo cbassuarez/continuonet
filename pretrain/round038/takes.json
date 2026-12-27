@@ -1,0 +1,6616 @@
+{
+  "checkpoint": "16c2763d2d439c70541414cd3bc30b8d56c8cb533f382ff9dd4e9e32dbae57ab",
+  "cases": {
+    "memory-8-full": {
+      "sha256": "340c37d51be17f3bf19908e6b019340741a3c902704f036e46d335d4df66b5f9",
+      "events": 25,
+      "contacts": 149,
+      "seconds": 39.461929999999995,
+      "seed": 240805
+    },
+    "memory-8-hidden": {
+      "sha256": "a68fac44c910528991e67f55febb883bf7b6b3fea0e03dba737295b15ac03612",
+      "events": 25,
+      "contacts": 150,
+      "seconds": 39.41565,
+      "seed": 240805
+    },
+    "memory-16-full": {
+      "sha256": "4fd11b2b2baeab8a5fee335251c44ee4a86dd4cfd319321db61ba5a74705aa06",
+      "events": 25,
+      "contacts": 131,
+      "seconds": 38.88556,
+      "seed": 240854
+    },
+    "memory-16-hidden": {
+      "sha256": "9f5c829a1f027ff19cf16b5f78b459a3cd1862763d36d6cf404335748b52bb68",
+      "events": 25,
+      "contacts": 130,
+      "seconds": 38.90139799999999,
+      "seed": 240854
+    },
+    "harpsichord-near": {
+      "sha256": "8cc15a9a4c2e8d89187ad96e0ce9767ef8ae6a36fda3748b50c7db14fe22e64c",
+      "events": 8,
+      "contacts": 29,
+      "seconds": 25.128376,
+      "seed": 24034,
+      "grip": [
+        65,
+        69,
+        74
+      ],
+      "gap": 12.60421875
+    },
+    "harpsichord-shift": {
+      "sha256": "0182f604359e2c6e583010dabb25005baafb98adafbd04e6934808e1c9ad653b",
+      "events": 8,
+      "contacts": 29,
+      "seconds": 25.128376,
+      "seed": 24034,
+      "grip": [
+        53,
+        57,
+        62
+      ],
+      "gap": 80.25028958333333
+    },
+    "harpsichord-thin": {
+      "sha256": "92924629a24afb9977d68c6a3576c26d29e09306659ed187f5486c6ded9c3dd4",
+      "events": 8,
+      "contacts": 28,
+      "seconds": 25.128376,
+      "seed": 24034,
+      "grip": [
+        53,
+        62
+      ],
+      "gap": 80.25028958333333
+    },
+    "harpsichord-breath": {
+      "sha256": "8c683a9010f2b8007896590937d0075153934d2ff6032e5ede750ab2311e647c",
+      "events": 8,
+      "contacts": 29,
+      "seconds": 25.128376,
+      "seed": 24034,
+      "grip": [
+        53,
+        57,
+        62
+      ],
+      "gap": 90.97466666666666
+    },
+    "organ-near": {
+      "sha256": "26c957b930e14424ca7204e562054c0fc09085265c88faf1a8b8d67ea3cc4763",
+      "events": 8,
+      "contacts": 28,
+      "seconds": 25.205151999999995,
+      "seed": 24034,
+      "grip": [
+        65,
+        69,
+        74
+      ],
+      "gap": 12.61978125
+    },
+    "organ-shift": {
+      "sha256": "39e81e71d487a9d7184ed3be3fd93ba20cd3ff42c86b35cb3c408beb60fedb3c",
+      "events": 8,
+      "contacts": 28,
+      "seconds": 25.205151999999995,
+      "seed": 24034,
+      "grip": [
+        53,
+        57,
+        62
+      ],
+      "gap": 80.75938958333333
+    },
+    "organ-thin": {
+      "sha256": "26bfe70fee1f67d673201cd5fafe24ffefa1fef11dee72d02d56692218fc6b93",
+      "events": 8,
+      "contacts": 28,
+      "seconds": 25.205151999999995,
+      "seed": 24034,
+      "grip": [
+        53,
+        62
+      ],
+      "gap": 80.75938958333333
+    },
+    "organ-breath": {
+      "sha256": "84b86ea6f3a75af82ad1319b7e0ea732d5cc34176eb0d6685d2bc8ab09a13942",
+      "events": 8,
+      "contacts": 28,
+      "seconds": 25.205151999999995,
+      "seed": 24034,
+      "grip": [
+        53,
+        57,
+        62
+      ],
+      "gap": 90.73103958333333
+    },
+    "seventh-major": {
+      "sha256": "44b0a187365ee84b3ed9a8840728e6eff0932f067cd0ab6bcdce2591371408bd",
+      "events": 4,
+      "contacts": 25,
+      "seconds": 6.748582,
+      "seed": 71102
+    },
+    "seventh-minor": {
+      "sha256": "8b47516a684ff6aaa891e1942ce4c1d609928f17e4bfc7c5a180b3f4ee8b9fdf",
+      "events": 4,
+      "contacts": 25,
+      "seconds": 6.790104,
+      "seed": 71102
+    },
+    "sixth312": {
+      "sha256": "25db0b98eefa357360e14d0eb4f62c0e92bcf9ee3fd55c5df3c40cc462ccabd1",
+      "events": 4,
+      "contacts": 16,
+      "seconds": 7.754286,
+      "seed": 71102
+    },
+    "suspension": {
+      "sha256": "24455c437daf694b2c42d153b43bcd84001cf1f77fa5ba3ee01961968aad1276",
+      "events": 5,
+      "contacts": 28,
+      "seconds": 10.789309999999999,
+      "seed": 240412
+    },
+    "simple": {
+      "sha256": "eda7ab11c6e3176a2d0ca4d86bfcf746f9e2afe89583c1432477ccfc971887aa",
+      "events": 6,
+      "contacts": 29,
+      "seconds": 10.3868295,
+      "seed": 71102
+    },
+    "compound": {
+      "sha256": "307d2fcd1eff2fe74d010dbc68165d5907c272fdd4617785c801792c1d275383",
+      "events": 6,
+      "contacts": 29,
+      "seconds": 10.3868295,
+      "seed": 71102
+    },
+    "stretched": {
+      "sha256": "db03a16e24e894e96f31bea0240c9a7cb8ad622adf0012802355bbf07cf9fba2",
+      "events": 5,
+      "contacts": 29,
+      "seconds": 10.664658,
+      "seed": 240413
+    },
+    "florid": {
+      "sha256": "950a9b57d8999bb18f25b4c38ab94349eb30e4e3cb3458d4a69c78d589cdb22b",
+      "events": 5,
+      "contacts": 30,
+      "seconds": 13.408896,
+      "seed": 240414
+    },
+    "ground": {
+      "sha256": "3dbdae9d71e4f67811244e50aa0fec56216056fe382d01fbc402d94ae50573b0",
+      "events": 43,
+      "contacts": 279,
+      "seconds": 58.828948499999996,
+      "seed": 131011
+    },
+    "roll-up": {
+      "sha256": "769108c792825d860c177b47495af919fd47d38bea9994d8c1f3a6b006d0212a",
+      "events": 4,
+      "contacts": 21,
+      "seconds": 13.266776,
+      "seed": 71104
+    },
+    "roll-down": {
+      "sha256": "d4a9a54adb326fc900ff07a0d56672086f02412fcf6aa5aeb4ada15c1ab4b5ac",
+      "events": 4,
+      "contacts": 21,
+      "seconds": 13.266776,
+      "seed": 71104
+    },
+    "roll-rasgueado": {
+      "sha256": "51ce4ff4eef0933af097f86990421b9dc365e6ecb9e9b492af12c0ed572c92a3",
+      "events": 4,
+      "contacts": 24,
+      "seconds": 13.266776,
+      "seed": 71104
+    },
+    "bass-plain": {
+      "sha256": "c8217b5f7225b9874bee61c4cb5b72ab51427ab65228de08d6e2b86d7bc886f1",
+      "events": 5,
+      "contacts": 32,
+      "seconds": 7.501574,
+      "seed": 813
+    },
+    "bass-pince": {
+      "sha256": "ef56ba43e592f682dddff7b90425df421e2cf2eb87647e6b5dfe93bbc5a5a611",
+      "events": 5,
+      "contacts": 34,
+      "seconds": 7.501574,
+      "seed": 813,
+      "event": 2,
+      "fingers": [
+        3,
+        4,
+        3
+      ],
+      "return_ms": 171.5961,
+      "sustain_ms": 498.001725,
+      "share": 0.743732590529248
+    },
+    "held-plain": {
+      "sha256": "76c2ab2e27da73d2633776b5f6528c223ad0dac1b2fc713d295c57a8a7ed8301",
+      "events": 9,
+      "contacts": 44,
+      "seconds": 30.006971999999998,
+      "seed": 24934
+    },
+    "held-up": {
+      "sha256": "d9117e23f1dab8182d914ba6c17f1bc6fa4d3aee0dcb8df956ba2044babc1418",
+      "events": 9,
+      "contacts": 44,
+      "seconds": 30.006971999999998,
+      "seed": 24934,
+      "event": 5,
+      "source": "held-plain"
+    },
+    "held-down": {
+      "sha256": "3da3935ea8bf0c9d60004fbda77d18c41a8118bb5e8aedd664cca3d0939b10eb",
+      "events": 9,
+      "contacts": 44,
+      "seconds": 30.006971999999998,
+      "seed": 24934,
+      "event": 5,
+      "source": "held-plain"
+    },
+    "sweep-plain": {
+      "sha256": "1cf648e976eb61aaf91acfa27f9576fd0b0d25f8a54c9334f4a11917f397dc75",
+      "events": 9,
+      "contacts": 45,
+      "seconds": 29.479972,
+      "seed": 24816
+    },
+    "crush": {
+      "sha256": "f71621519591b90ab9eae0ea018f0583681966d87bb1ec8648d4bc676feb2568",
+      "events": 9,
+      "contacts": 46,
+      "seconds": 29.479972,
+      "seed": 24816,
+      "event": 6,
+      "source": "sweep-plain"
+    },
+    "passing": {
+      "sha256": "a3d64892e862492d3ac9ee75b4a187363b10028c22a15dca914319092e26531e",
+      "events": 9,
+      "contacts": 47,
+      "seconds": 29.479972,
+      "seed": 24816,
+      "event": 6,
+      "source": "sweep-plain"
+    },
+    "alternate": {
+      "sha256": "5725168ebe90f1aa57c52c552b51d9fa896899afaf7daf79b2ceaada1445dd4a",
+      "events": 9,
+      "contacts": 51,
+      "seconds": 29.479972,
+      "seed": 24816,
+      "event": 6,
+      "source": "sweep-plain"
+    },
+    "redistribute": {
+      "sha256": "fe14d682d3c37ebbc7f9f33b6f585297ace4c60e646fc896daf45e93a6f4d067",
+      "events": 9,
+      "contacts": 45,
+      "seconds": 29.479972,
+      "seed": 24816,
+      "event": 6,
+      "source": "sweep-plain"
+    },
+    "pulse-1": {
+      "sha256": "6360a69db623b7306167bfd140c6e74d579488efebd0806bd4f6968aa5918b66",
+      "events": 25,
+      "contacts": 103,
+      "seconds": 20.25,
+      "seed": 241401,
+      "editorial": true,
+      "beat": 1
+    },
+    "pulse-2": {
+      "sha256": "eae8e3b89aa251a03aee7d392af0b2ffee4aed5965b17d8ac6276cd3d8c73fb7",
+      "events": 25,
+      "contacts": 98,
+      "seconds": 20.25,
+      "seed": 241401,
+      "editorial": true,
+      "beat": 2
+    },
+    "pulse-3": {
+      "sha256": "4e183e0ebace8fe093a20fb9d9ff273aea1fbaea5a8bdb69ee1440a7af6ba998",
+      "events": 25,
+      "contacts": 107,
+      "seconds": 20.25,
+      "seed": 241401,
+      "editorial": true,
+      "beat": 3
+    },
+    "dance-chaconne": {
+      "sha256": "8e5756605cc7f5af29a9e5055d71de3d7a00f4739d18cad667740b9c630c856b",
+      "events": 25,
+      "contacts": 139,
+      "seconds": 20.710168999999993,
+      "seed": 241405
+    },
+    "dance-passacaille": {
+      "sha256": "34c56d6e617f59fd47fdc6de62dd8b4b6fc1fd58c8cce661e556aee90ce036ea",
+      "events": 25,
+      "contacts": 141,
+      "seconds": 20.747246999999998,
+      "seed": 241405
+    },
+    "dance-sicilienne": {
+      "sha256": "9b8b6e0674bfacf7bc11db6221091a18b9f5d0f6a25b8f3a71d592e3c2e7419f",
+      "events": 25,
+      "contacts": 134,
+      "seconds": 20.79012,
+      "seed": 241405
+    },
+    "reference-major": {
+      "sha256": "3d2c912bdd7dd507c61e8a5006a7c04cbba8a90fa8785151e10f422f2957c424",
+      "events": 4,
+      "contacts": 27,
+      "seconds": 6.748582,
+      "seed": 71102
+    },
+    "reference-minor": {
+      "sha256": "2146608220804185ce1ded0a5c7bc8c8831a17c2141a0913f7bd93b051989976",
+      "events": 4,
+      "contacts": 27,
+      "seconds": 6.790104,
+      "seed": 71102
+    },
+    "clause-major-stay": {
+      "sha256": "e72762bf1f2dc78328dd0085300bb6c956b34e92f1819bc397db1ab274c5645d",
+      "events": 8,
+      "contacts": 91,
+      "seconds": 26.434936,
+      "seed": 24378
+    },
+    "clause-major-move": {
+      "sha256": "77e21bc12994f45ab028b3f0321a3cceb64063befeb2b8d0fbf1b35c76552ba0",
+      "events": 8,
+      "contacts": 78,
+      "seconds": 26.434936,
+      "seed": 24378,
+      "joint": "thin",
+      "probabilities": {
+        "near": 0.9591884928254024,
+        "shift": 0.04081150717459759
+      }
+    },
+    "clause-minor-stay": {
+      "sha256": "279bd55f7fd847984d79f694dd4907062526236272aa60f09442d45af65f9471",
+      "events": 8,
+      "contacts": 91,
+      "seconds": 26.066292,
+      "seed": 24378
+    },
+    "clause-minor-move": {
+      "sha256": "c6a911eefefe639ee941fca2d78986932970d46ccb6d45186de0f7536ee8df44",
+      "events": 8,
+      "contacts": 78,
+      "seconds": 26.066292,
+      "seed": 24378,
+      "joint": "thin",
+      "probabilities": {
+        "near": 0.9591884928254024,
+        "shift": 0.04081150717459759
+      }
+    },
+    "gap-major-stay": {
+      "sha256": "82d11804676e626c6ea064749963ef1836d61d1c1b1e3e782b764eec2ec9c947",
+      "events": 8,
+      "contacts": 26,
+      "seconds": 26.125531999999996,
+      "seed": 24515
+    },
+    "gap-major-move": {
+      "sha256": "146071d963528282b812f6aeddaa17529bbd63b2726aadcb570a81143f1be139",
+      "events": 8,
+      "contacts": 25,
+      "seconds": 26.125531999999996,
+      "seed": 24515,
+      "joint": "thin_breath",
+      "probabilities": {
+        "near": 0.9702488922495114,
+        "shift": 0.02975110775048856
+      }
+    },
+    "gap-minor-stay": {
+      "sha256": "12ff64973ff3146de801f8fa9eb95401a044658671c7567c2adf86986d213037",
+      "events": 8,
+      "contacts": 26,
+      "seconds": 26.367391999999995,
+      "seed": 24515
+    },
+    "gap-minor-move": {
+      "sha256": "5bf9e6915ba36c2387ecf564a962fd9cbb9d07f90aa6572bee88bfaa0aaa0ccf",
+      "events": 8,
+      "contacts": 25,
+      "seconds": 26.367391999999995,
+      "seed": 24515,
+      "joint": "thin_breath",
+      "probabilities": {
+        "near": 0.9702488922495114,
+        "shift": 0.02975110775048856
+      }
+    },
+    "study312": {
+      "sha256": "acae13f33cbc75e8e13a534a1d0af9227f764403e332c3871991c25e6d400ab3",
+      "events": 26,
+      "contacts": 127,
+      "seconds": 44.367402,
+      "seed": 122207
+    },
+    "return-8-hidden": {
+      "sha256": "fabc15f68246c0a82e429bce4dfe37b2ca1ebfdbefc6f670cf087d139a0f96ad",
+      "events": 25,
+      "contacts": 157,
+      "seconds": 25.068193,
+      "seed": 25133,
+      "start": 9.432421,
+      "attacks": [
+        [
+          56,
+          69
+        ]
+      ],
+      "observed": {
+        "event": 11,
+        "slot": 11,
+        "lag": 8,
+        "source_event": 3,
+        "gate": "free",
+        "old": 1,
+        "visible": null,
+        "recent": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "entry": "free",
+        "tilt": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "target": 0
+      }
+    },
+    "return-8-full": {
+      "sha256": "42ea6884077d993718c9fca1138dac7a629f55f434d00cf707a7c67bca042837",
+      "events": 25,
+      "contacts": 163,
+      "seconds": 25.068193,
+      "seed": 25133,
+      "start": 9.432421,
+      "attacks": [
+        [
+          16,
+          69
+        ],
+        [
+          138,
+          71
+        ],
+        [
+          229,
+          69
+        ],
+        [
+          334,
+          71
+        ],
+        [
+          421,
+          69
+        ],
+        [
+          612,
+          67
+        ],
+        [
+          736,
+          69
+        ]
+      ],
+      "observed": {
+        "event": 11,
+        "slot": 11,
+        "lag": 8,
+        "source_event": 3,
+        "gate": "ornament",
+        "old": 1,
+        "visible": 1,
+        "recent": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "entry": "ornament",
+        "tilt": [
+          0.0,
+          -0.4422148090768523,
+          0.4422148090768523
+        ],
+        "target": 1
+      }
+    },
+    "return-16-hidden": {
+      "sha256": "fa80acfa702b7f9a86e9583437d3759aacae9ae9de1b11fd50d27415702497b9",
+      "events": 25,
+      "contacts": 156,
+      "seconds": 23.560331999999995,
+      "seed": 25152,
+      "start": 17.871821999999998,
+      "attacks": [
+        [
+          8,
+          74
+        ],
+        [
+          13,
+          65
+        ],
+        [
+          19,
+          69
+        ]
+      ],
+      "observed": {
+        "event": 21,
+        "slot": 21,
+        "lag": 16,
+        "source_event": 5,
+        "gate": "free",
+        "old": 1,
+        "visible": null,
+        "recent": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "entry": "free",
+        "tilt": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "target": 0
+      }
+    },
+    "return-16-full": {
+      "sha256": "951e13e727ada385f7aa43520aa96c90625aab280f0f37aaac134275ca46147d",
+      "events": 25,
+      "contacts": 156,
+      "seconds": 23.560331999999995,
+      "seed": 25152,
+      "start": 17.871821999999998,
+      "attacks": [
+        [
+          5,
+          74
+        ],
+        [
+          9,
+          65
+        ],
+        [
+          25,
+          67
+        ],
+        [
+          130,
+          69
+        ]
+      ],
+      "observed": {
+        "event": 21,
+        "slot": 21,
+        "lag": 16,
+        "source_event": 5,
+        "gate": "ornament",
+        "old": 1,
+        "visible": 1,
+        "recent": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "entry": "ornament",
+        "tilt": [
+          0.0,
+          -0.4422148090768523,
+          0.4422148090768523
+        ],
+        "target": 0
+      }
+    },
+    "return-answer-hidden": {
+      "sha256": "66030176a5eda5446cd0efc5a4de4598453a3dbdbd724e488a4ac7774321f6cf",
+      "events": 25,
+      "contacts": 160,
+      "seconds": 25.30096099999999,
+      "seed": 25123,
+      "start": 16.026966999999996,
+      "attacks": [
+        [
+          21,
+          71
+        ],
+        [
+          25,
+          76
+        ],
+        [
+          28,
+          67
+        ],
+        [
+          697,
+          69
+        ],
+        [
+          817,
+          67
+        ]
+      ],
+      "observed": {
+        "event": 18,
+        "slot": 18,
+        "lag": 8,
+        "source_event": 10,
+        "gate": "free",
+        "old": 1,
+        "visible": null,
+        "recent": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "entry": "free",
+        "tilt": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "target": 1
+      }
+    },
+    "return-answer-full": {
+      "sha256": "ee4606e3de2da267e8fcdce1add44cf9e0c811b71338f36c421872e894520d95",
+      "events": 25,
+      "contacts": 164,
+      "seconds": 25.30096099999999,
+      "seed": 25123,
+      "start": 16.026966999999996,
+      "attacks": [
+        [
+          29,
+          71
+        ],
+        [
+          49,
+          67
+        ],
+        [
+          51,
+          76
+        ],
+        [
+          239,
+          72
+        ],
+        [
+          337,
+          71
+        ],
+        [
+          445,
+          72
+        ],
+        [
+          545,
+          71
+        ],
+        [
+          664,
+          69
+        ],
+        [
+          782,
+          67
+        ]
+      ],
+      "observed": {
+        "event": 18,
+        "slot": 18,
+        "lag": 8,
+        "source_event": 10,
+        "gate": "ornament",
+        "old": 1,
+        "visible": 1,
+        "recent": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "entry": "ornament",
+        "tilt": [
+          0.0,
+          -0.4420977436040413,
+          0.4420977436040413
+        ],
+        "target": 1
+      }
+    },
+    "fast-major-strike": {
+      "sha256": "f18591133019cb8345c5777381ba7cf6af93848f8f726a215ef3791ed57d369e",
+      "events": 8,
+      "contacts": 31,
+      "seconds": 7.522207999999998,
+      "seed": 25636,
+      "approach": 4.733217999999999,
+      "arrival": 6.1546379999999985
+    },
+    "fast-major-hold": {
+      "sha256": "78fb8772a6020b129522f82a4c11b2d773da914abbc962b997374f4adea49fdd",
+      "events": 8,
+      "contacts": 29,
+      "seconds": 7.522207999999998,
+      "seed": 25636,
+      "approach": 4.733217999999999,
+      "arrival": 6.1546379999999985
+    },
+    "fast-minor-strike": {
+      "sha256": "2aa5c93a61c58a51fe6d92b078086d9244c1948aff0611f899b8c73485fcfda1",
+      "events": 8,
+      "contacts": 31,
+      "seconds": 7.562039999999999,
+      "seed": 25636,
+      "approach": 4.733217999999999,
+      "arrival": 6.1546379999999985
+    },
+    "fast-minor-hold": {
+      "sha256": "c9f624fc598838e9b764f4adf9e614515d833125bc47e0a97d5de77042643419",
+      "events": 8,
+      "contacts": 29,
+      "seconds": 7.562039999999999,
+      "seed": 25636,
+      "approach": 4.733217999999999,
+      "arrival": 6.1546379999999985
+    },
+    "pulse-dotted": {
+      "sha256": "91999b01ff714918d4d206f6e1b6638d52e41796854cac2f738b5b9889960b67",
+      "events": 9,
+      "contacts": 61,
+      "seconds": 20.25,
+      "seed": 25128,
+      "upper": "buxtehude-buxwv159",
+      "attacks": [
+        [
+          0,
+          52
+        ],
+        [
+          0,
+          55
+        ],
+        [
+          720,
+          60
+        ]
+      ]
+    },
+    "pulse-even": {
+      "sha256": "191d7ed97de505a4af18b9617ad4e41908a4a74f8c2769aba008d746d89708d0",
+      "events": 9,
+      "contacts": 61,
+      "seconds": 20.25,
+      "seed": 25128,
+      "upper": "bach-bwv582",
+      "attacks": [
+        [
+          0,
+          52
+        ],
+        [
+          0,
+          55
+        ],
+        [
+          480,
+          60
+        ]
+      ]
+    },
+    "pulse-three": {
+      "sha256": "805da63527a734b557f92d2284b333b82d3a88eb1e413ce01ff349aadab54061",
+      "events": 9,
+      "contacts": 62,
+      "seconds": 20.25,
+      "seed": 25128,
+      "upper": "bach-bwv1031",
+      "attacks": [
+        [
+          0,
+          52
+        ],
+        [
+          720,
+          55
+        ],
+        [
+          960,
+          60
+        ]
+      ]
+    },
+    "opening-original": {
+      "sha256": "c454ccfdff2a52955a0daa0c38dbd216c8ffef8f9b79dca18692729632a15855",
+      "events": 4,
+      "contacts": 21,
+      "seconds": 13.266776,
+      "seed": 71104
+    },
+    "opening-up": {
+      "sha256": "29f913293c8b7de50b20cd156d9e67ed4f2b2675b0d529b65fa337741f8934b4",
+      "events": 4,
+      "contacts": 21,
+      "seconds": 13.266776,
+      "seed": 71104
+    },
+    "flight-major-before": {
+      "sha256": "4fb7e80d07955b8f318d0b615fb698508497c48beaf0128c51f6241845270cbc",
+      "events": 8,
+      "contacts": 41,
+      "seconds": 7.220001,
+      "seed": 35239,
+      "instrument": "organ",
+      "approach": 4.488049,
+      "arrival": 5.842555
+    },
+    "flight-major-after": {
+      "sha256": "d11465b999c7efdb40935d47573080f2849a525592d21ad6c58b73765c67d16b",
+      "events": 8,
+      "contacts": 38,
+      "seconds": 7.220001,
+      "seed": 35239,
+      "instrument": "organ",
+      "approach": 4.488049,
+      "arrival": 5.842555,
+      "schedule": {
+        "selected": true,
+        "source": "4fb7e80d07955b8f318d0b615fb698508497c48beaf0128c51f6241845270cbc",
+        "before": "Changed earlier attack",
+        "event": 7,
+        "cut": 7680,
+        "pinned": 33,
+        "replayed": [
+          [
+            0,
+            71,
+            210,
+            948
+          ],
+          [
+            5,
+            67,
+            7200,
+            7605
+          ]
+        ],
+        "shifted": [
+          [
+            71,
+            7720,
+            7749
+          ],
+          [
+            76,
+            7697,
+            7726
+          ]
+        ]
+      }
+    },
+    "flight-minor-before": {
+      "sha256": "76e6d4fc10eadad8bc844c135b1345d0b8ea964886e0035db009b31ce798b264",
+      "events": 8,
+      "contacts": 41,
+      "seconds": 7.309049,
+      "seed": 35239,
+      "instrument": "organ",
+      "approach": 4.488049,
+      "arrival": 5.842555
+    },
+    "flight-minor-after": {
+      "sha256": "c7acfd2ab1093212c91b7ced7f8e758a783b949e5e2505c3131ca4aceb7c3451",
+      "events": 8,
+      "contacts": 38,
+      "seconds": 7.309049,
+      "seed": 35239,
+      "instrument": "organ",
+      "approach": 4.488049,
+      "arrival": 5.842555,
+      "schedule": {
+        "selected": true,
+        "source": "76e6d4fc10eadad8bc844c135b1345d0b8ea964886e0035db009b31ce798b264",
+        "before": "Changed earlier attack",
+        "event": 7,
+        "cut": 7680,
+        "pinned": 33,
+        "replayed": [
+          [
+            0,
+            71,
+            210,
+            948
+          ],
+          [
+            5,
+            67,
+            7200,
+            7605
+          ]
+        ],
+        "shifted": [
+          [
+            71,
+            7720,
+            7749
+          ],
+          [
+            76,
+            7697,
+            7726
+          ]
+        ]
+      }
+    },
+    "offbeat-major-before": {
+      "sha256": "5e593648fcd60b73b3bc9e7c4c2db8b7c35db862edc6a0be868a28abd14f71a9",
+      "events": 8,
+      "contacts": 35,
+      "seconds": 7.5227889999999995,
+      "seed": 25636,
+      "instrument": "harpsichord",
+      "approach": 4.978107,
+      "arrival": 6.167947
+    },
+    "offbeat-major-after": {
+      "sha256": "e1ffc90e41d66f525b989b28e705bba6cbf7a307d5755935d0adf10764f07e4c",
+      "events": 8,
+      "contacts": 33,
+      "seconds": 7.5227889999999995,
+      "seed": 25636,
+      "instrument": "harpsichord",
+      "approach": 4.978107,
+      "arrival": 6.167947,
+      "schedule": {
+        "selected": true,
+        "source": "5e593648fcd60b73b3bc9e7c4c2db8b7c35db862edc6a0be868a28abd14f71a9",
+        "before": "Changed earlier attack",
+        "event": 7,
+        "cut": 7680,
+        "pinned": 29,
+        "replayed": [
+          [
+            0,
+            63,
+            0,
+            466
+          ],
+          [
+            0,
+            67,
+            33,
+            478
+          ],
+          [
+            2,
+            79,
+            3360,
+            3801
+          ],
+          [
+            6,
+            77,
+            7440,
+            8628
+          ]
+        ],
+        "shifted": []
+      }
+    },
+    "offbeat-minor-before": {
+      "sha256": "c7bd53d23e402243b2d550646af5d9262e36f6ac4aa8f6ffcd7cc695ce1aaef5",
+      "events": 8,
+      "contacts": 35,
+      "seconds": 7.557053,
+      "seed": 25636,
+      "instrument": "harpsichord",
+      "approach": 4.973725,
+      "arrival": 6.162993
+    },
+    "offbeat-minor-after": {
+      "sha256": "0ced3aacd1d576671ba7f00efd4a428915a79d0170195e8bab5cf0d0c7d9c475",
+      "events": 8,
+      "contacts": 33,
+      "seconds": 7.557053,
+      "seed": 25636,
+      "instrument": "harpsichord",
+      "approach": 4.973725,
+      "arrival": 6.162993,
+      "schedule": {
+        "selected": true,
+        "source": "c7bd53d23e402243b2d550646af5d9262e36f6ac4aa8f6ffcd7cc695ce1aaef5",
+        "before": "Changed earlier attack",
+        "event": 7,
+        "cut": 7680,
+        "pinned": 29,
+        "replayed": [
+          [
+            0,
+            63,
+            0,
+            466
+          ],
+          [
+            0,
+            67,
+            33,
+            478
+          ],
+          [
+            2,
+            79,
+            3360,
+            3801
+          ],
+          [
+            6,
+            77,
+            7440,
+            8628
+          ]
+        ],
+        "shifted": []
+      }
+    },
+    "release-major-before": {
+      "sha256": "1f80d3577ffa785922221454188f9fdd1441d99fde1da250653d2d8b94d57d63",
+      "events": 8,
+      "contacts": 38,
+      "seconds": 7.190122,
+      "seed": 37482,
+      "instrument": "organ",
+      "approach": 4.503164,
+      "arrival": 5.899412
+    },
+    "release-major-after": {
+      "sha256": "5cb373e5aa17612df6598e0fcb4bcc05d4f887458ab7b914790e3b8dde8f603e",
+      "events": 8,
+      "contacts": 35,
+      "seconds": 7.190122,
+      "seed": 37482,
+      "instrument": "organ",
+      "approach": 4.503164,
+      "arrival": 5.899412,
+      "schedule": {
+        "selected": true,
+        "source": "1f80d3577ffa785922221454188f9fdd1441d99fde1da250653d2d8b94d57d63",
+        "before": "Changed earlier attack",
+        "event": 7,
+        "cut": 7680,
+        "pinned": 28,
+        "replayed": [
+          [
+            1,
+            62,
+            518,
+            1840
+          ]
+        ],
+        "shifted": []
+      }
+    },
+    "release-minor-before": {
+      "sha256": "3db253f121cb06cd281f6bcb5fdc33c847dd6b11f929cca146d9b540a7403115",
+      "events": 8,
+      "contacts": 38,
+      "seconds": 7.194896,
+      "seed": 37482,
+      "instrument": "organ",
+      "approach": 4.503164,
+      "arrival": 5.899412
+    },
+    "release-minor-after": {
+      "sha256": "99b2f1bb9c36e592726f3486bf7acd5d210fd3d15115f0d0551aa5480bb36ed2",
+      "events": 8,
+      "contacts": 35,
+      "seconds": 7.194896,
+      "seed": 37482,
+      "instrument": "organ",
+      "approach": 4.503164,
+      "arrival": 5.899412,
+      "schedule": {
+        "selected": true,
+        "source": "3db253f121cb06cd281f6bcb5fdc33c847dd6b11f929cca146d9b540a7403115",
+        "before": "Changed earlier attack",
+        "event": 7,
+        "cut": 7680,
+        "pinned": 28,
+        "replayed": [
+          [
+            1,
+            62,
+            518,
+            1840
+          ]
+        ],
+        "shifted": []
+      }
+    },
+    "support-major-before": {
+      "sha256": "edc2fe85f91a252b9fdda6ffe6a2220daa8b5562e0da9fdf9a67541783791d0a",
+      "events": 8,
+      "contacts": 42,
+      "seconds": 7.303078999999999,
+      "seed": 35239,
+      "instrument": "organ",
+      "approach": 4.608886999999999,
+      "arrival": 5.941522999999999
+    },
+    "support-major-after": {
+      "sha256": "40155ea84e12ed75d016ba129b7605afaf743927a6770aaf3e250687465b0a36",
+      "events": 8,
+      "contacts": 39,
+      "seconds": 7.303078999999999,
+      "seed": 35239,
+      "instrument": "organ",
+      "approach": 4.608886999999999,
+      "arrival": 5.941522999999999,
+      "schedule": {
+        "selected": true,
+        "source": "edc2fe85f91a252b9fdda6ffe6a2220daa8b5562e0da9fdf9a67541783791d0a",
+        "before": "Changed earlier attack",
+        "event": 7,
+        "cut": 7680,
+        "pinned": 34,
+        "replayed": [
+          [
+            0,
+            71,
+            210,
+            948
+          ],
+          [
+            5,
+            64,
+            7200,
+            7654
+          ]
+        ],
+        "shifted": [
+          [
+            71,
+            7709,
+            7738
+          ],
+          [
+            76,
+            7697,
+            7726
+          ]
+        ]
+      }
+    },
+    "support-minor-before": {
+      "sha256": "4110b14a9b9e765515faa9c6edad92fbf59f06e20e5a939733cf6783f8508830",
+      "events": 8,
+      "contacts": 42,
+      "seconds": 7.391100999999999,
+      "seed": 35239,
+      "instrument": "organ",
+      "approach": 4.608886999999999,
+      "arrival": 5.941522999999999
+    },
+    "support-minor-after": {
+      "sha256": "1e693af15a493d054be9cb37dad741a6b677416023027260482c4bc54829166d",
+      "events": 8,
+      "contacts": 39,
+      "seconds": 7.391100999999999,
+      "seed": 35239,
+      "instrument": "organ",
+      "approach": 4.608886999999999,
+      "arrival": 5.941522999999999,
+      "schedule": {
+        "selected": true,
+        "source": "4110b14a9b9e765515faa9c6edad92fbf59f06e20e5a939733cf6783f8508830",
+        "before": "Changed earlier attack",
+        "event": 7,
+        "cut": 7680,
+        "pinned": 34,
+        "replayed": [
+          [
+            0,
+            71,
+            210,
+            948
+          ],
+          [
+            5,
+            64,
+            7200,
+            7654
+          ]
+        ],
+        "shifted": [
+          [
+            71,
+            7709,
+            7738
+          ],
+          [
+            76,
+            7697,
+            7726
+          ]
+        ]
+      }
+    },
+    "history-pulse-short": {
+      "sha256": "8ad75618feefca218b407cacf3b2d67c3a0e0fa6f411bf2815495b601dc984c3",
+      "events": 25,
+      "contacts": 148,
+      "seconds": 25.358417,
+      "seed": 25124,
+      "instrument": "harpsichord",
+      "event": 13,
+      "lag": 8,
+      "mode": "prior-muted",
+      "start": 11.45343,
+      "attacks": [
+        [
+          0,
+          69
+        ],
+        [
+          14,
+          65
+        ],
+        [
+          155,
+          74
+        ]
+      ],
+      "observed": {
+        "event": 13,
+        "slot": 13,
+        "lag": 8,
+        "source_event": 5,
+        "gate": "plain",
+        "old": 1,
+        "visible": null,
+        "recent": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "entry": "plain",
+        "tilt": [
+          0.0,
+          -0.34856796063955786,
+          0.34856796063955786
+        ],
+        "target": 0,
+        "state": "prior-muted",
+        "correction": 0.6971359212791157,
+        "reset": -1
+      }
+    },
+    "history-pulse-full": {
+      "sha256": "e9c2de15d70f7b4217529ea5ea5e783b5d436aaa8bb8df8db718d2ab4974562c",
+      "events": 25,
+      "contacts": 148,
+      "seconds": 25.358417,
+      "seed": 25124,
+      "instrument": "harpsichord",
+      "event": 13,
+      "lag": 8,
+      "mode": "full",
+      "start": 11.45343,
+      "attacks": [
+        [
+          13,
+          69
+        ],
+        [
+          30,
+          65
+        ],
+        [
+          246,
+          74
+        ]
+      ],
+      "observed": {
+        "event": 13,
+        "slot": 13,
+        "lag": 8,
+        "source_event": 5,
+        "gate": "free",
+        "old": 1,
+        "visible": 1,
+        "recent": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "entry": "free",
+        "tilt": [
+          0.0,
+          -0.655661282886393,
+          0.655661282886393
+        ],
+        "target": 1,
+        "state": "full",
+        "correction": 1.311322565772786,
+        "reset": -1
+      }
+    },
+    "history-line-short": {
+      "sha256": "d2d07aa2fc8d550f6f0fbacd02f22015184114d849a708e034ba55ee90208085",
+      "events": 25,
+      "contacts": 151,
+      "seconds": 25.507896000000002,
+      "seed": 25137,
+      "instrument": "harpsichord",
+      "event": 20,
+      "lag": 8,
+      "mode": "prior-muted",
+      "start": 17.812553000000005,
+      "attacks": [
+        [
+          16,
+          55
+        ],
+        [
+          131,
+          67
+        ]
+      ],
+      "observed": {
+        "event": 20,
+        "slot": 20,
+        "lag": 8,
+        "source_event": 12,
+        "gate": "plain",
+        "old": 1,
+        "visible": null,
+        "recent": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "entry": "plain",
+        "tilt": [
+          0.0,
+          -0.3246050960642729,
+          0.3246050960642729
+        ],
+        "target": 0,
+        "state": "prior-muted",
+        "correction": 0.6492101921285458,
+        "reset": -1
+      }
+    },
+    "history-line-full": {
+      "sha256": "9db060611dc6b6ccfd6fb0b5db48d6d5a9f282417981aa298c0c1d78e48abdcc",
+      "events": 25,
+      "contacts": 158,
+      "seconds": 25.507896000000002,
+      "seed": 25137,
+      "instrument": "harpsichord",
+      "event": 20,
+      "lag": 8,
+      "mode": "full",
+      "start": 17.812553000000005,
+      "attacks": [
+        [
+          15,
+          55
+        ],
+        [
+          55,
+          67
+        ],
+        [
+          204,
+          57
+        ],
+        [
+          376,
+          59
+        ],
+        [
+          562,
+          55
+        ]
+      ],
+      "observed": {
+        "event": 20,
+        "slot": 20,
+        "lag": 8,
+        "source_event": 12,
+        "gate": "free",
+        "old": 1,
+        "visible": 1,
+        "recent": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "entry": "free",
+        "tilt": [
+          0.0,
+          -0.6309847255829711,
+          0.6309847255829711
+        ],
+        "target": 1,
+        "state": "full",
+        "correction": 1.2619694511659423,
+        "reset": -1
+      }
+    },
+    "history-organ-short": {
+      "sha256": "ec25ddb078b69649c31818c20d14f610a9cb53268f70e12116dfa54690113c55",
+      "events": 25,
+      "contacts": 166,
+      "seconds": 33.704136999999996,
+      "seed": 27003,
+      "instrument": "organ",
+      "event": 20,
+      "lag": 8,
+      "mode": "prior-muted",
+      "start": 25.555953999999996,
+      "attacks": [
+        [
+          35,
+          71
+        ],
+        [
+          36,
+          64
+        ],
+        [
+          36,
+          67
+        ],
+        [
+          948,
+          65
+        ],
+        [
+          1120,
+          67
+        ],
+        [
+          1288,
+          69
+        ],
+        [
+          1498,
+          67
+        ]
+      ],
+      "observed": {
+        "event": 20,
+        "slot": 20,
+        "lag": 8,
+        "source_event": 12,
+        "gate": "free",
+        "old": 1,
+        "visible": null,
+        "recent": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "entry": "free",
+        "tilt": [
+          0.0,
+          -0.25682380740657856,
+          0.25682380740657856
+        ],
+        "target": 1,
+        "state": "prior-muted",
+        "correction": 0.5136476148131571,
+        "reset": -1
+      }
+    },
+    "history-organ-full": {
+      "sha256": "ae828a6a4e7e922e435c0f00328df4d9a075dbf6df947e777547a67a397dce6f",
+      "events": 25,
+      "contacts": 164,
+      "seconds": 33.704136999999996,
+      "seed": 27003,
+      "instrument": "organ",
+      "event": 20,
+      "lag": 8,
+      "mode": "full",
+      "start": 25.555953999999996,
+      "attacks": [
+        [
+          74,
+          64
+        ],
+        [
+          74,
+          67
+        ],
+        [
+          74,
+          74
+        ],
+        [
+          190,
+          72
+        ],
+        [
+          307,
+          71
+        ]
+      ],
+      "observed": {
+        "event": 20,
+        "slot": 20,
+        "lag": 8,
+        "source_event": 12,
+        "gate": "ornament",
+        "old": 1,
+        "visible": 1,
+        "recent": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "entry": "ornament",
+        "tilt": [
+          0.0,
+          -0.47797187699731836,
+          0.47797187699731836
+        ],
+        "target": 0,
+        "state": "full",
+        "correction": 0.9559437539946367,
+        "reset": -1
+      }
+    },
+    "history-eight-short": {
+      "sha256": "80d067349fa61d4e6a69db03643a80629c33a581045c28849aa48be6cafd4955",
+      "events": 25,
+      "contacts": 173,
+      "seconds": 34.716094,
+      "seed": 27005,
+      "instrument": "harpsichord",
+      "event": 20,
+      "lag": 8,
+      "mode": "cue-muted",
+      "start": 26.175701999999998,
+      "attacks": [
+        [
+          16,
+          67
+        ],
+        [
+          16,
+          71
+        ]
+      ],
+      "observed": {
+        "event": 20,
+        "slot": 20,
+        "lag": 8,
+        "source_event": 12,
+        "gate": "ornament",
+        "old": 0,
+        "visible": null,
+        "recent": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "entry": "plain",
+        "tilt": [
+          0.0,
+          -0.6562653356940894,
+          0.6562653356940894
+        ],
+        "target": 0,
+        "state": "cue-muted",
+        "correction": 1.3125306713881788,
+        "reset": -1
+      }
+    },
+    "history-eight-full": {
+      "sha256": "adec3a30bdf2910e646d6aaaa5020fe76dc35612cb3c6f1b26e9d3b8f6c0ad86",
+      "events": 25,
+      "contacts": 173,
+      "seconds": 34.716094,
+      "seed": 27005,
+      "instrument": "harpsichord",
+      "event": 20,
+      "lag": 8,
+      "mode": "full",
+      "start": 26.175701999999998,
+      "attacks": [
+        [
+          14,
+          71
+        ],
+        [
+          40,
+          67
+        ]
+      ],
+      "observed": {
+        "event": 20,
+        "slot": 20,
+        "lag": 8,
+        "source_event": 12,
+        "gate": "free",
+        "old": 0,
+        "visible": 0,
+        "recent": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "entry": "free",
+        "tilt": [
+          0.0,
+          -0.6314103822281352,
+          0.6314103822281352
+        ],
+        "target": 0,
+        "state": "full",
+        "correction": 1.2628207644562703,
+        "reset": -1
+      }
+    },
+    "history-sixteen-short": {
+      "sha256": "80d067349fa61d4e6a69db03643a80629c33a581045c28849aa48be6cafd4955",
+      "events": 25,
+      "contacts": 173,
+      "seconds": 34.716094,
+      "seed": 27005,
+      "instrument": "harpsichord",
+      "event": 20,
+      "lag": 16,
+      "mode": "cue-muted",
+      "start": 26.175701999999998,
+      "attacks": [
+        [
+          16,
+          67
+        ],
+        [
+          16,
+          71
+        ]
+      ],
+      "observed": {
+        "event": 20,
+        "slot": 20,
+        "lag": 16,
+        "source_event": 4,
+        "gate": "ornament",
+        "old": 0,
+        "visible": null,
+        "recent": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "entry": "plain",
+        "tilt": [
+          0.0,
+          -0.650702299339517,
+          0.650702299339517
+        ],
+        "target": 0,
+        "state": "cue-muted",
+        "correction": 1.301404598679034,
+        "reset": -1
+      }
+    },
+    "history-sixteen-full": {
+      "sha256": "adec3a30bdf2910e646d6aaaa5020fe76dc35612cb3c6f1b26e9d3b8f6c0ad86",
+      "events": 25,
+      "contacts": 173,
+      "seconds": 34.716094,
+      "seed": 27005,
+      "instrument": "harpsichord",
+      "event": 20,
+      "lag": 16,
+      "mode": "full",
+      "start": 26.175701999999998,
+      "attacks": [
+        [
+          14,
+          71
+        ],
+        [
+          40,
+          67
+        ]
+      ],
+      "observed": {
+        "event": 20,
+        "slot": 20,
+        "lag": 16,
+        "source_event": 4,
+        "gate": "free",
+        "old": 0,
+        "visible": 0,
+        "recent": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "entry": "free",
+        "tilt": [
+          0.0,
+          -0.6314103822281352,
+          0.6314103822281352
+        ],
+        "target": 0,
+        "state": "full",
+        "correction": 1.2628207644562703,
+        "reset": -1
+      }
+    },
+    "history-late-bass-plain": {
+      "sha256": "347b368211e21ba3c5884e2724252c597b9ccccac11cb82383daf8a2390a7ff8",
+      "events": 14,
+      "contacts": 37,
+      "seconds": 10.132886000000001,
+      "seed": 27316,
+      "instrument": "organ",
+      "event": 6,
+      "start": 3.565886
+    },
+    "history-late-bass-breath": {
+      "sha256": "3b61525dd1ae2a5dddfbe74c52cc85fb6bed84d7e9abf3feede1ba4b5dfe452a",
+      "events": 14,
+      "contacts": 37,
+      "seconds": 10.132886000000001,
+      "seed": 27316,
+      "instrument": "organ",
+      "event": 6,
+      "start": 3.565886
+    },
+    "history-rising-plain": {
+      "sha256": "d7311eb81ebfb44677589aed456c37a50f6c67b57a5358e0b61581ba9f0885b1",
+      "events": 14,
+      "contacts": 58,
+      "seconds": 14.278490999999999,
+      "seed": 27318,
+      "instrument": "organ",
+      "event": 6,
+      "start": 5.061591
+    },
+    "history-rising-breath": {
+      "sha256": "7b43da15d1cdca71eeb0862421ec92a4518ca8e6df5d31327b4d3d0e64c6c27d",
+      "events": 14,
+      "contacts": 58,
+      "seconds": 14.278490999999999,
+      "seed": 27318,
+      "instrument": "organ",
+      "event": 6,
+      "start": 5.061591
+    },
+    "history-up-plain": {
+      "sha256": "7fcc76dee5e71f6f6a7c7b52babaa1cea3d29d8341d84d616831069e5d29a541",
+      "events": 14,
+      "contacts": 48,
+      "seconds": 15.122335499999998,
+      "seed": 27334,
+      "instrument": "organ",
+      "event": 6,
+      "start": 5.313316499999999
+    },
+    "history-up-breath": {
+      "sha256": "6ba1a2f5e6b1bfd908726ae38380c0ca40aa3537163bebe4555fcb09ca9caf21",
+      "events": 14,
+      "contacts": 48,
+      "seconds": 15.122335499999998,
+      "seed": 27334,
+      "instrument": "organ",
+      "event": 6,
+      "start": 5.313316499999999
+    },
+    "ground-keys-major-before": {
+      "sha256": "fef55b3e0ceed722c419f8d21e823dbc456f520d3a470315b0d17edd360db5fd",
+      "events": 13,
+      "contacts": 97,
+      "seconds": 23.07604,
+      "seed": 71102,
+      "event": 3,
+      "degree": "V",
+      "instrument": "harpsichord",
+      "joins": [
+        {
+          "second": 4.944646,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            74,
+            79,
+            83
+          ],
+          "ties": [],
+          "later": [
+            [
+              5040,
+              84
+            ],
+            [
+              5280,
+              82
+            ],
+            [
+              5505,
+              84
+            ]
+          ],
+          "issues": [
+            "motion",
+            "tie",
+            "duration"
+          ]
+        },
+        {
+          "second": 11.208612,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            71,
+            74,
+            79
+          ],
+          "ties": [
+            [
+              12480,
+              15089
+            ]
+          ],
+          "later": [
+            [
+              11852,
+              74
+            ],
+            [
+              12109,
+              72
+            ],
+            [
+              12240,
+              84
+            ],
+            [
+              12335,
+              74
+            ],
+            [
+              12480,
+              79
+            ],
+            [
+              12599,
+              75
+            ],
+            [
+              12836,
+              74
+            ],
+            [
+              13086,
+              72
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "second": 17.350834,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            74,
+            79,
+            83
+          ],
+          "ties": [],
+          "later": [
+            [
+              19665,
+              75
+            ],
+            [
+              19861,
+              74
+            ],
+            [
+              20036,
+              75
+            ],
+            [
+              20210,
+              77
+            ],
+            [
+              20640,
+              84
+            ],
+            [
+              20676,
+              75
+            ],
+            [
+              20872,
+              77
+            ]
+          ],
+          "issues": [
+            "motion",
+            "tie",
+            "duration"
+          ]
+        }
+      ]
+    },
+    "ground-keys-major-after": {
+      "sha256": "9505454cd5c08f1047550250bc4832ed2e8343f2a4c65b9be2af565b72cd0099",
+      "events": 13,
+      "contacts": 79,
+      "seconds": 23.07604,
+      "seed": 71102,
+      "event": 3,
+      "degree": "V",
+      "instrument": "harpsichord",
+      "joins": [
+        {
+          "second": 4.944646,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            71,
+            74,
+            79
+          ],
+          "ties": [
+            [
+              3840,
+              9351
+            ]
+          ],
+          "later": [],
+          "issues": []
+        },
+        {
+          "second": 11.208612,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            71,
+            74,
+            79
+          ],
+          "ties": [
+            [
+              12480,
+              15453
+            ]
+          ],
+          "later": [
+            [
+              11942,
+              74
+            ],
+            [
+              12160,
+              75
+            ],
+            [
+              12240,
+              84
+            ],
+            [
+              12378,
+              74
+            ],
+            [
+              12480,
+              79
+            ],
+            [
+              12595,
+              72
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "second": 17.350834,
+          "src": [
+            67,
+            72,
+            77
+          ],
+          "dst": [
+            67,
+            71,
+            74
+          ],
+          "ties": [
+            [
+              19200,
+              22810
+            ]
+          ],
+          "later": [
+            [
+              19417,
+              72
+            ],
+            [
+              19573,
+              79
+            ],
+            [
+              19870,
+              77
+            ],
+            [
+              20116,
+              79
+            ],
+            [
+              20465,
+              77
+            ],
+            [
+              20911,
+              75
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    "ground-keys-minor-before": {
+      "sha256": "e825f87484a30659955198902658d8ff92b42e716c0a2024e52858e11cae78b4",
+      "events": 13,
+      "contacts": 91,
+      "seconds": 23.041755999999996,
+      "seed": 71102,
+      "event": 3,
+      "degree": "v",
+      "instrument": "harpsichord",
+      "joins": [
+        {
+          "second": 4.944646,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            74,
+            79,
+            82
+          ],
+          "ties": [],
+          "later": [
+            [
+              5040,
+              84
+            ],
+            [
+              5280,
+              82
+            ],
+            [
+              5505,
+              84
+            ]
+          ],
+          "issues": [
+            "motion",
+            "tie",
+            "duration"
+          ]
+        },
+        {
+          "second": 11.247868,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            70,
+            74,
+            79
+          ],
+          "ties": [
+            [
+              12480,
+              15089
+            ]
+          ],
+          "later": [
+            [
+              11852,
+              74
+            ],
+            [
+              12110,
+              72
+            ],
+            [
+              12240,
+              84
+            ],
+            [
+              12335,
+              74
+            ],
+            [
+              12480,
+              79
+            ],
+            [
+              12600,
+              75
+            ],
+            [
+              12837,
+              74
+            ],
+            [
+              13087,
+              72
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "second": 17.373468,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            70,
+            74,
+            79
+          ],
+          "ties": [],
+          "later": [
+            [
+              20434,
+              74
+            ],
+            [
+              20640,
+              84
+            ],
+            [
+              20667,
+              72
+            ]
+          ],
+          "issues": [
+            "tie"
+          ]
+        }
+      ]
+    },
+    "ground-keys-minor-after": {
+      "sha256": "9beb4e69ddc3304a927d0b9b8701bd18b7964b1a2c9f42bfa11dd0156d5659c1",
+      "events": 13,
+      "contacts": 78,
+      "seconds": 23.041755999999996,
+      "seed": 71102,
+      "event": 3,
+      "degree": "v",
+      "instrument": "harpsichord",
+      "joins": [
+        {
+          "second": 4.944646,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            70,
+            74,
+            79
+          ],
+          "ties": [
+            [
+              3840,
+              9347
+            ]
+          ],
+          "later": [],
+          "issues": []
+        },
+        {
+          "second": 11.247868,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            70,
+            74,
+            79
+          ],
+          "ties": [
+            [
+              12480,
+              15491
+            ]
+          ],
+          "later": [
+            [
+              11942,
+              74
+            ],
+            [
+              12160,
+              75
+            ],
+            [
+              12240,
+              84
+            ],
+            [
+              12378,
+              74
+            ],
+            [
+              12480,
+              79
+            ],
+            [
+              12595,
+              72
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "second": 17.373468,
+          "src": [
+            67,
+            72,
+            77
+          ],
+          "dst": [
+            67,
+            70,
+            74
+          ],
+          "ties": [
+            [
+              19200,
+              26822
+            ]
+          ],
+          "later": [
+            [
+              19417,
+              72
+            ],
+            [
+              19568,
+              79
+            ],
+            [
+              19856,
+              77
+            ],
+            [
+              20102,
+              79
+            ],
+            [
+              20438,
+              77
+            ],
+            [
+              20911,
+              75
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    "ground-ordered-major-before": {
+      "sha256": "09ff2def0b955c01286ccc2be3d7fea8502ed7de8fd7c402dee1080e880eeed9",
+      "events": 13,
+      "contacts": 90,
+      "seconds": 23.603948,
+      "seed": 71103,
+      "event": 3,
+      "degree": "V",
+      "instrument": "harpsichord",
+      "joins": [
+        {
+          "second": 4.762,
+          "src": [
+            67,
+            72,
+            77
+          ],
+          "dst": [
+            67,
+            71,
+            74
+          ],
+          "ties": [],
+          "later": [
+            [
+              4560,
+              79
+            ],
+            [
+              4800,
+              77
+            ]
+          ],
+          "issues": [
+            "tie"
+          ]
+        },
+        {
+          "second": 11.197678,
+          "src": [
+            65,
+            67,
+            72
+          ],
+          "dst": [
+            62,
+            67,
+            71
+          ],
+          "ties": [
+            [
+              11520,
+              16988
+            ]
+          ],
+          "later": [
+            [
+              12240,
+              77
+            ],
+            [
+              12480,
+              72
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "second": 17.70173,
+          "src": [
+            65,
+            67,
+            72
+          ],
+          "dst": [
+            62,
+            67,
+            71
+          ],
+          "ties": [],
+          "later": [
+            [
+              19379,
+              70
+            ],
+            [
+              19515,
+              72
+            ],
+            [
+              19633,
+              70
+            ],
+            [
+              19750,
+              72
+            ]
+          ],
+          "issues": [
+            "tie"
+          ]
+        }
+      ]
+    },
+    "ground-ordered-major-after": {
+      "sha256": "056e7e100ab9df97e21bbcfa9d1556a498e30d67892e6104f5baed730ff1bc7c",
+      "events": 13,
+      "contacts": 73,
+      "seconds": 23.603948,
+      "seed": 71103,
+      "event": 3,
+      "degree": "V",
+      "instrument": "harpsichord",
+      "joins": [
+        {
+          "second": 4.762,
+          "src": [
+            67,
+            72,
+            77
+          ],
+          "dst": [
+            67,
+            71,
+            74
+          ],
+          "ties": [
+            [
+              3840,
+              9370
+            ]
+          ],
+          "later": [],
+          "issues": []
+        },
+        {
+          "second": 11.197678,
+          "src": [
+            65,
+            67,
+            72
+          ],
+          "dst": [
+            62,
+            67,
+            71
+          ],
+          "ties": [
+            [
+              11520,
+              16988
+            ]
+          ],
+          "later": [
+            [
+              11990,
+              77
+            ],
+            [
+              12480,
+              72
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "second": 17.70173,
+          "src": [
+            65,
+            67,
+            72
+          ],
+          "dst": [
+            62,
+            67,
+            71
+          ],
+          "ties": [
+            [
+              19200,
+              26822
+            ]
+          ],
+          "later": [
+            [
+              20640,
+              77
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    "ground-ordered-minor-before": {
+      "sha256": "add7f100a3939dfb38ec8921cbd98b59a15751a813056800582b6226aa95b404",
+      "events": 13,
+      "contacts": 97,
+      "seconds": 23.586571999999997,
+      "seed": 71103,
+      "event": 3,
+      "degree": "v",
+      "instrument": "harpsichord",
+      "joins": [
+        {
+          "second": 4.762,
+          "src": [
+            67,
+            72,
+            77
+          ],
+          "dst": [
+            67,
+            70,
+            74
+          ],
+          "ties": [],
+          "later": [
+            [
+              4560,
+              79
+            ],
+            [
+              4800,
+              77
+            ]
+          ],
+          "issues": [
+            "tie"
+          ]
+        },
+        {
+          "second": 11.164616,
+          "src": [
+            65,
+            67,
+            72
+          ],
+          "dst": [
+            62,
+            67,
+            70
+          ],
+          "ties": [
+            [
+              11520,
+              16988
+            ]
+          ],
+          "later": [
+            [
+              12240,
+              77
+            ],
+            [
+              12480,
+              72
+            ]
+          ],
+          "issues": [
+            "third"
+          ]
+        },
+        {
+          "second": 17.677108,
+          "src": [
+            65,
+            67,
+            72
+          ],
+          "dst": [
+            62,
+            67,
+            70
+          ],
+          "ties": [],
+          "later": [
+            [
+              19467,
+              72
+            ],
+            [
+              19583,
+              70
+            ],
+            [
+              19699,
+              72
+            ]
+          ],
+          "issues": [
+            "tie"
+          ]
+        }
+      ]
+    },
+    "ground-ordered-minor-after": {
+      "sha256": "a88def7f87eedc362ba2ba3e73481fe49a5cc1257848f022c65e1e1969f3e6ab",
+      "events": 13,
+      "contacts": 73,
+      "seconds": 23.586571999999997,
+      "seed": 71103,
+      "event": 3,
+      "degree": "v",
+      "instrument": "harpsichord",
+      "joins": [
+        {
+          "second": 4.762,
+          "src": [
+            67,
+            72,
+            77
+          ],
+          "dst": [
+            67,
+            70,
+            74
+          ],
+          "ties": [
+            [
+              3840,
+              9370
+            ]
+          ],
+          "later": [],
+          "issues": []
+        },
+        {
+          "second": 11.164616,
+          "src": [
+            65,
+            67,
+            72
+          ],
+          "dst": [
+            62,
+            67,
+            70
+          ],
+          "ties": [
+            [
+              11520,
+              16988
+            ]
+          ],
+          "later": [
+            [
+              11990,
+              77
+            ],
+            [
+              12480,
+              72
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "second": 17.677108,
+          "src": [
+            65,
+            67,
+            72
+          ],
+          "dst": [
+            62,
+            67,
+            70
+          ],
+          "ties": [
+            [
+              19200,
+              26822
+            ]
+          ],
+          "later": [
+            [
+              20640,
+              77
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    "ground-organ-major-before": {
+      "sha256": "bf27ee5012e26abc222c062a919e30539e7e32f02a94a348390d2a55aa1b8df7",
+      "events": 13,
+      "contacts": 84,
+      "seconds": 23.147774,
+      "seed": 71102,
+      "event": 3,
+      "degree": "V",
+      "instrument": "organ",
+      "joins": [
+        {
+          "second": 4.942984,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            74,
+            79,
+            83
+          ],
+          "ties": [],
+          "later": [
+            [
+              5040,
+              84
+            ],
+            [
+              5280,
+              82
+            ],
+            [
+              5505,
+              84
+            ]
+          ],
+          "issues": [
+            "motion",
+            "tie",
+            "duration"
+          ]
+        },
+        {
+          "second": 11.207204,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            71,
+            74,
+            79
+          ],
+          "ties": [
+            [
+              12480,
+              15108
+            ]
+          ],
+          "later": [
+            [
+              12240,
+              84
+            ],
+            [
+              12480,
+              79
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "second": 17.3606,
+          "src": [
+            67,
+            72,
+            77
+          ],
+          "dst": [
+            67,
+            71,
+            74
+          ],
+          "ties": [],
+          "later": [],
+          "issues": [
+            "tie"
+          ]
+        }
+      ]
+    },
+    "ground-organ-major-after": {
+      "sha256": "d4a96a58442f2a30167072f84bab9379ed55cc6f520fc7359672b973bfca9b5b",
+      "events": 13,
+      "contacts": 70,
+      "seconds": 23.147774,
+      "seed": 71102,
+      "event": 3,
+      "degree": "V",
+      "instrument": "organ",
+      "joins": [
+        {
+          "second": 4.942984,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            71,
+            74,
+            79
+          ],
+          "ties": [
+            [
+              3840,
+              9333
+            ]
+          ],
+          "later": [],
+          "issues": []
+        },
+        {
+          "second": 11.207204,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            71,
+            74,
+            79
+          ],
+          "ties": [
+            [
+              12480,
+              15453
+            ]
+          ],
+          "later": [
+            [
+              11942,
+              74
+            ],
+            [
+              12160,
+              75
+            ],
+            [
+              12240,
+              84
+            ],
+            [
+              12378,
+              74
+            ],
+            [
+              12480,
+              79
+            ],
+            [
+              12595,
+              72
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "second": 17.3606,
+          "src": [
+            67,
+            72,
+            77
+          ],
+          "dst": [
+            67,
+            71,
+            74
+          ],
+          "ties": [
+            [
+              19200,
+              22954
+            ]
+          ],
+          "later": [
+            [
+              19417,
+              72
+            ],
+            [
+              19571,
+              79
+            ],
+            [
+              19863,
+              77
+            ],
+            [
+              20109,
+              79
+            ],
+            [
+              20451,
+              77
+            ],
+            [
+              20911,
+              75
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    "ground-organ-minor-before": {
+      "sha256": "8673666c97bfd91e3f5bd3ef3ff6393d5f09c0e7866ab73086ec1fa28a0bb2d7",
+      "events": 13,
+      "contacts": 85,
+      "seconds": 23.053844,
+      "seed": 71102,
+      "event": 3,
+      "degree": "v",
+      "instrument": "organ",
+      "joins": [
+        {
+          "second": 4.942984,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            74,
+            79,
+            82
+          ],
+          "ties": [],
+          "later": [
+            [
+              5040,
+              84
+            ],
+            [
+              5280,
+              82
+            ],
+            [
+              5505,
+              84
+            ]
+          ],
+          "issues": [
+            "motion",
+            "tie",
+            "duration"
+          ]
+        },
+        {
+          "second": 11.245466,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            70,
+            74,
+            79
+          ],
+          "ties": [
+            [
+              12480,
+              15108
+            ]
+          ],
+          "later": [
+            [
+              12240,
+              84
+            ],
+            [
+              12480,
+              79
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "second": 17.375542,
+          "src": [
+            67,
+            72,
+            77
+          ],
+          "dst": [
+            67,
+            70,
+            74
+          ],
+          "ties": [],
+          "later": [
+            [
+              20320,
+              68
+            ],
+            [
+              20479,
+              70
+            ],
+            [
+              20613,
+              68
+            ],
+            [
+              20751,
+              67
+            ],
+            [
+              20928,
+              65
+            ]
+          ],
+          "issues": [
+            "tie"
+          ]
+        }
+      ]
+    },
+    "ground-organ-minor-after": {
+      "sha256": "0da5d3c093511730b0bba034e3bbaf91e85b23b4344db910df311d86e0fbc195",
+      "events": 13,
+      "contacts": 77,
+      "seconds": 23.053844,
+      "seed": 71102,
+      "event": 3,
+      "degree": "v",
+      "instrument": "organ",
+      "joins": [
+        {
+          "second": 4.942984,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            70,
+            74,
+            79
+          ],
+          "ties": [
+            [
+              3840,
+              9351
+            ]
+          ],
+          "later": [],
+          "issues": []
+        },
+        {
+          "second": 11.245466,
+          "src": [
+            72,
+            77,
+            79
+          ],
+          "dst": [
+            70,
+            74,
+            79
+          ],
+          "ties": [
+            [
+              12480,
+              15472
+            ]
+          ],
+          "later": [
+            [
+              11942,
+              74
+            ],
+            [
+              12160,
+              75
+            ],
+            [
+              12240,
+              84
+            ],
+            [
+              12378,
+              74
+            ],
+            [
+              12480,
+              79
+            ],
+            [
+              12595,
+              72
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "second": 17.375542,
+          "src": [
+            67,
+            72,
+            77
+          ],
+          "dst": [
+            67,
+            70,
+            74
+          ],
+          "ties": [
+            [
+              19200,
+              26822
+            ]
+          ],
+          "later": [
+            [
+              19417,
+              72
+            ],
+            [
+              19568,
+              79
+            ],
+            [
+              19856,
+              77
+            ],
+            [
+              20102,
+              79
+            ],
+            [
+              20439,
+              77
+            ],
+            [
+              20911,
+              75
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    "ground-restored": {
+      "sha256": "a3f9dabf5810756a200929a466154a7bdde32922480aec83c6003162c2c1ea6f",
+      "events": 13,
+      "contacts": 86,
+      "seconds": 25.153741999999998,
+      "seed": 71105,
+      "instrument": "harpsichord"
+    },
+    "source-chaconne": {
+      "sha256": "1e67c340212f9bbaf22fb4742dbfe241055c6b493a3c22826287f02bcfcadcd5",
+      "events": 13,
+      "contacts": 96,
+      "seconds": 21.409553999999996,
+      "seed": 28038,
+      "instrument": "harpsichord",
+      "event": 10,
+      "start": 15.987044999999997,
+      "entry": 16.590848999999995
+    },
+    "source-passacaille": {
+      "sha256": "6bc50d9dbf82d6fd28bdb47428a7dd273ea67fb404a24b58c39fd271d8be143d",
+      "events": 13,
+      "contacts": 96,
+      "seconds": 21.408451999999997,
+      "seed": 28038,
+      "instrument": "harpsichord",
+      "event": 10,
+      "start": 15.987044999999997,
+      "entry": 16.389580999999996
+    },
+    "continued-harpsichord-major": {
+      "sha256": "2cdefb69c797a9635f3af126bcc94d4f5d8b602ba47aad5738e60967aa9d3495",
+      "audit": {
+        "events": 65,
+        "transfers": 0,
+        "duration": 24.027566,
+        "max_error_s": 3.552713678800501e-15,
+        "witness": "d2904347c09bf7b46755631262bcd679c225d988cb44ed834a4cea8624a4266f"
+      },
+      "events": 13,
+      "contacts": 65,
+      "seconds": 24.027566,
+      "instrument": "harpsichord",
+      "seed": 291403,
+      "schedule": "74c1e6fed6f95e554c5d9682a4a85b83e8a43ef309a77e7c86d38224bc5f98e3",
+      "parts": [
+        {
+          "seed": 291403,
+          "keep": 4,
+          "source": "1227965bccef7b83ed02db54382eca5c1b64d93208220fc4791f0381b96e1604",
+          "history": "6ff0581670565b3e62f57524081261acd72c8b28d744ebae57cf573e235b00a8",
+          "start": 0.0,
+          "arrival": 4.956496,
+          "held": [
+            79
+          ],
+          "source_keys": [
+            72,
+            77,
+            79
+          ],
+          "target_keys": [
+            71,
+            74,
+            79
+          ],
+          "degree": "V",
+          "mode": "ordinary",
+          "resolved": [],
+          "delay_ms": 0,
+          "support": []
+        },
+        {
+          "seed": 292403,
+          "keep": 4,
+          "source": "bcd3fe5980dbfea365948633a5482557348ba863f9102c3f22ffc7553eab7829",
+          "history": "6f182c68dcef6b9ea41d2e00e0362a299429690840b679838452cd0d8dea9e2e",
+          "start": 6.637067999999999,
+          "arrival": 11.856092,
+          "held": [
+            67
+          ],
+          "source_keys": [
+            67,
+            72,
+            77
+          ],
+          "target_keys": [
+            67,
+            71,
+            74
+          ],
+          "degree": "V",
+          "mode": "near",
+          "resolved": [
+            [
+              0,
+              72
+            ]
+          ],
+          "delay_ms": 48,
+          "support": []
+        },
+        {
+          "seed": 293403,
+          "keep": null,
+          "source": "285feda5d02b4c6865b697143cbbbe17a32d3505a1539e37f10f88aab19603c3",
+          "history": "9031d3713f41f7fbf83307f0103cfc961be90e8ca62013e606ea5d0d692da8b7",
+          "start": 13.266787999999998,
+          "arrival": 18.176978,
+          "held": [
+            67
+          ],
+          "source_keys": [
+            65,
+            67,
+            72
+          ],
+          "target_keys": [
+            62,
+            67,
+            71
+          ],
+          "degree": "V",
+          "mode": "near",
+          "resolved": [
+            [
+              2,
+              72
+            ]
+          ],
+          "delay_ms": 0,
+          "support": []
+        }
+      ]
+    },
+    "continued-harpsichord-minor": {
+      "sha256": "487badef4505a44b6fc5158f530ce54ee65b9e27a3a12cee4337988d7825a79b",
+      "audit": {
+        "events": 64,
+        "transfers": 2,
+        "duration": 22.549833999999997,
+        "max_error_s": 3.552713678800501e-15,
+        "witness": "081905c8d39c9ca2f995d72a0246d2b4eb7ede4235e30c9fa15d7fc7a26e63c8"
+      },
+      "events": 13,
+      "contacts": 64,
+      "seconds": 22.549833999999997,
+      "instrument": "harpsichord",
+      "seed": 291503,
+      "schedule": "92bea520042b7823d905396b9ad60d8cf31b764f6612914c5d67c34521381e20",
+      "parts": [
+        {
+          "seed": 291503,
+          "keep": 4,
+          "source": "39b4b37474c93cfb212d3773eff20924107e96ce8afb127c538a90cdf850edda",
+          "history": "b862620ef492942e4dc624e99ea17ec0a06d54286539fb85f5c70c45e323cb63",
+          "start": 0.0,
+          "arrival": 4.714957999999999,
+          "held": [
+            67
+          ],
+          "source_keys": [
+            65,
+            67,
+            72
+          ],
+          "target_keys": [
+            62,
+            67,
+            70
+          ],
+          "degree": "v",
+          "mode": "ordinary",
+          "resolved": [],
+          "delay_ms": 0,
+          "support": []
+        },
+        {
+          "seed": 292503,
+          "keep": 4,
+          "source": "f155d01c7b7c7b0955e2164944ae1413a736053ccab100241ce48b9dc375f294",
+          "history": "466b2b2aa8546efe82235fd2a45e306e10ec123bf3c892edd01ff963c3ed2283",
+          "start": 6.088729999999999,
+          "arrival": 10.893245999999998,
+          "held": [
+            67
+          ],
+          "source_keys": [
+            60,
+            65,
+            67
+          ],
+          "target_keys": [
+            58,
+            62,
+            67
+          ],
+          "degree": "v",
+          "mode": "near",
+          "resolved": [
+            [
+              0,
+              60
+            ]
+          ],
+          "delay_ms": 0,
+          "support": []
+        },
+        {
+          "seed": 293503,
+          "keep": null,
+          "source": "c273b6a2c50b7688c2f84fc26855309183696ec7d3a542c1a776467ebaf9217d",
+          "history": "bb330d2ed9050308fb6cfe0d5d8683f84db6d2167fb9a7a5e99b7d9727949955",
+          "start": 12.498665999999998,
+          "arrival": 17.102337999999996,
+          "held": [
+            67
+          ],
+          "source_keys": [
+            60,
+            65,
+            67
+          ],
+          "target_keys": [
+            58,
+            62,
+            67
+          ],
+          "degree": "v",
+          "mode": "near",
+          "resolved": [],
+          "delay_ms": 0,
+          "support": []
+        }
+      ]
+    },
+    "continued-organ-major": {
+      "sha256": "edffde2a45ecfa95a4b63191c9433b8dcbe2c232eec7007425d81379a6587818",
+      "audit": {
+        "events": 78,
+        "transfers": 0,
+        "duration": 23.638925999999998,
+        "max_error_s": 3.552713678800501e-15,
+        "witness": "422df98b147b1a2c4deef851479136146d42415bd12cf66877eb2fd90d94a539"
+      },
+      "events": 13,
+      "contacts": 78,
+      "seconds": 23.638925999999998,
+      "instrument": "organ",
+      "seed": 291412,
+      "schedule": "f830a08959df62c1f999ef7f3d2e264c7b51e5f384bb9353223ffcd2ea950746",
+      "parts": [
+        {
+          "seed": 291412,
+          "keep": 4,
+          "source": "873d7634e7cbdd9e1a4c47a5b378f214e988ef615a23d6ce6b602f4609edc138",
+          "history": "9011410e3133cde76957fa9c2dabafd32b3027214b2c86af7405732da757ab23",
+          "start": 0.0,
+          "arrival": 4.447392,
+          "held": [
+            79
+          ],
+          "source_keys": [
+            72,
+            77,
+            79
+          ],
+          "target_keys": [
+            71,
+            74,
+            79
+          ],
+          "degree": "V",
+          "mode": "ordinary",
+          "resolved": [],
+          "delay_ms": 0,
+          "support": []
+        },
+        {
+          "seed": 292412,
+          "keep": 4,
+          "source": "8997acb5de22119c6fc7aba12866f898929cec249f92fd01e32f4f0b99270bc0",
+          "history": "3fb11e373ef8c37714656bb00ba0442db933903e9b5a9fc2dd30708eeb3979d7",
+          "start": 5.960284,
+          "arrival": 11.26122,
+          "held": [
+            67
+          ],
+          "source_keys": [
+            67,
+            72,
+            77
+          ],
+          "target_keys": [
+            67,
+            71,
+            74
+          ],
+          "degree": "V",
+          "mode": "near",
+          "resolved": [
+            [
+              0,
+              72
+            ]
+          ],
+          "delay_ms": 48,
+          "support": []
+        },
+        {
+          "seed": 293412,
+          "keep": null,
+          "source": "5ff2c90694a81e255e4177d9bcf98d479af2494a94a171a3ec416ae88eec59c9",
+          "history": "4afc716f8f1a8f690131b56e34c4cfd0cf74d841fd4e11857ed2e4abd19b1662",
+          "start": 12.955537999999999,
+          "arrival": 17.813627999999998,
+          "held": [
+            67
+          ],
+          "source_keys": [
+            67,
+            72,
+            77
+          ],
+          "target_keys": [
+            67,
+            71,
+            74
+          ],
+          "degree": "V",
+          "mode": "near",
+          "resolved": [
+            [
+              0,
+              67
+            ],
+            [
+              1,
+              72
+            ]
+          ],
+          "delay_ms": 46,
+          "support": []
+        }
+      ]
+    },
+    "continued-organ-minor": {
+      "sha256": "6b1d04e5bdd23526b2031ad511dcdcede720304391ee478e9a9651ef3df57c9d",
+      "audit": {
+        "events": 66,
+        "transfers": 0,
+        "duration": 23.543878,
+        "max_error_s": 3.552713678800501e-15,
+        "witness": "ef38017ed8e93b5be7da81220d4372b5a108f08668149b8675d9d07d48c61ef1"
+      },
+      "events": 13,
+      "contacts": 66,
+      "seconds": 23.543878,
+      "instrument": "organ",
+      "seed": 291512,
+      "schedule": "082a054caa8db3d60ba20a5496458faac5144eea6673008f80bb55532e1ff8f1",
+      "parts": [
+        {
+          "seed": 291512,
+          "keep": 4,
+          "source": "585b3a52a02b3dea8d31dcb9e0558d5968150a4350598fd69911c30761a2dc33",
+          "history": "677f8f75d54c94bc497d4a7f7ab5a9689eb66400ba9ede926118a11be82634b7",
+          "start": 0.0,
+          "arrival": 4.750804,
+          "held": [
+            67
+          ],
+          "source_keys": [
+            65,
+            67,
+            72
+          ],
+          "target_keys": [
+            62,
+            67,
+            70
+          ],
+          "degree": "v",
+          "mode": "ordinary",
+          "resolved": [],
+          "delay_ms": 0,
+          "support": []
+        },
+        {
+          "seed": 292512,
+          "keep": 4,
+          "source": "93e77f16db37eeab9c1d68e6f9fe41a3854f9c36cdae8f2877c8f7dd588c30aa",
+          "history": "2d349976682c6a1576dd6e0bb591f010e2269802b2ed33b12776133002fb7f3a",
+          "start": 6.326035999999999,
+          "arrival": 10.952455999999998,
+          "held": [
+            67
+          ],
+          "source_keys": [
+            67,
+            72,
+            77
+          ],
+          "target_keys": [
+            67,
+            70,
+            74
+          ],
+          "degree": "v",
+          "mode": "ordinary",
+          "resolved": [],
+          "delay_ms": 0,
+          "support": [
+            [
+              72,
+              91
+            ],
+            [
+              75,
+              91
+            ],
+            [
+              79,
+              91
+            ]
+          ]
+        },
+        {
+          "seed": 293512,
+          "keep": null,
+          "source": "c37f28cdc72a1f4e44bdab352dd1cccfe7fb98d89c322f1e146805dbafc2ebf1",
+          "history": "b57301c43754e2c3dd20944906aa977221baaa5c2720042c732230a53a018dc0",
+          "start": 12.643685999999999,
+          "arrival": 17.508366,
+          "held": [
+            67
+          ],
+          "source_keys": [
+            60,
+            65,
+            67
+          ],
+          "target_keys": [
+            58,
+            62,
+            67
+          ],
+          "degree": "v",
+          "mode": "reserve",
+          "resolved": [],
+          "delay_ms": 0,
+          "support": [
+            [
+              63,
+              54
+            ]
+          ]
+        }
+      ]
+    },
+    "earlier-8-arc-harpsichord-320060-plain": {
+      "events": 13,
+      "contacts": 48,
+      "seconds": 15.047062,
+      "audit": {
+        "events": 48,
+        "transfers": 0,
+        "duration": 15.047062,
+        "max_error_s": 1.7763568394002505e-15,
+        "witness": "7cda207c359c0a5d74b235ad88c160cd563818adff60c03d28a1452d869cc809"
+      },
+      "schedule": "799ce4175fa46c13f7be9ac34a2bf07a1657b649c30727a13d81c55de0206497",
+      "sha256": "ec4d98f7f563da18d801e19fcbb58756a818c3fd646a6dffa88b81dc78d0fb09",
+      "instrument": "harpsichord",
+      "seed": 30101,
+      "parts": [
+        {
+          "seed": 30101,
+          "keep": 4,
+          "pause": 0,
+          "source": "5c754e1aa75d6c71896fd4b8c944850edb86807f6a480a2084ba53d6ad2f7690",
+          "hand": "614677af1dcf946ca43565b409011c2244c0f33db275318454189f000e7fbe3b"
+        },
+        {
+          "seed": 310001,
+          "keep": 4,
+          "pause": 48,
+          "source": "b017ec784b9dfd8e012d39c3e669c77e0d7e02ee8b87b7b75a29f634cf88bb77",
+          "hand": "2e48e8c15e80f81479ca96b28b596587ac5ccdc7e8cfda0f15a713511cd3d6d9"
+        },
+        {
+          "seed": 320060,
+          "keep": null,
+          "pause": 73,
+          "source": "3a99dceeba5e14506cab5ffff35770ba072fd390e6cd8f4bcb628c7f485a6441",
+          "hand": "f0c5f436639fe2084b11322940cdddca442f5ddbe8a75c1f7b67da4a01786828"
+        }
+      ]
+    },
+    "earlier-8-arc-harpsichord-320060-stroke": {
+      "events": 13,
+      "contacts": 55,
+      "seconds": 15.047062,
+      "audit": {
+        "events": 55,
+        "transfers": 0,
+        "duration": 15.047062,
+        "max_error_s": 1.7763568394002505e-15,
+        "witness": "11d192b1d0c8f1783b03cd5f6a66acc9f96bcc8389da5760847370faaa6138fa"
+      },
+      "schedule": "2511a458f9c77ed0723d5a072f9527f2bf7a2e7df4100360f1925672600efc16",
+      "sha256": "6bcdafcfed5ab196f87f8fc2c15e3e67b55cfe6e72287fffdb45b19c93e0a6dd",
+      "instrument": "harpsichord",
+      "seed": 30101,
+      "parts": [
+        {
+          "seed": 30101,
+          "keep": 4,
+          "pause": 0,
+          "source": "b90db56a017d8f582bba4e6e9217951af954262a1dc7d52d2049510bedf746e3",
+          "hand": "e4e07d432af5c741d812704b64cbab51962ad243e4876b41b070dcd79c3aa3f8"
+        },
+        {
+          "seed": 310001,
+          "keep": 4,
+          "pause": 48,
+          "source": "b017ec784b9dfd8e012d39c3e669c77e0d7e02ee8b87b7b75a29f634cf88bb77",
+          "hand": "74c782e935846878ce735304b7da085d662b5bed2e155d9c9e959d44b542ec27"
+        },
+        {
+          "seed": 320060,
+          "keep": null,
+          "pause": 73,
+          "source": "2d383c2a13744884d8d69b77538f32221483042e6ed625d83a27b97bfde056bb",
+          "hand": "47ebc3915f0339326b9efcebb5e7ba3ac947d4c4aaaf1068374bb3e6ef739645"
+        }
+      ]
+    },
+    "earlier-16-neighbor-harpsichord-320030-plain": {
+      "events": 21,
+      "contacts": 105,
+      "seconds": 23.712331,
+      "audit": {
+        "events": 105,
+        "transfers": 1,
+        "duration": 23.712331,
+        "max_error_s": 3.552713678800501e-15,
+        "witness": "0d1fa823eee5c7b9c2e9517a37a30835f91c39f3554778de0c0837f50882acf6"
+      },
+      "schedule": "edee4a8c970ee5a4defcedda0faefadcda0563b898ebd4e230920f3d8616b2ac",
+      "sha256": "34ccb4a0301be716073a14f49ec964880d331dfc4d155fe05092e0d3d249440e",
+      "instrument": "harpsichord",
+      "seed": 30119,
+      "parts": [
+        {
+          "seed": 30119,
+          "keep": 4,
+          "pause": 0,
+          "source": "5126e9b1cb35bab200859759ad406a1e4bedd50d1980deff470756a2e90c27d4",
+          "hand": "c6e850c793b8203597c17cc005a2af9fca0040891e22ed4571cac9204546874d"
+        },
+        {
+          "seed": 310301,
+          "keep": 4,
+          "pause": 0,
+          "source": "9ee16ca655ec1814406df2c9feae63183dbbced639b69bdc48d15354e851a61f",
+          "hand": "6b396d0a8a16956ea1e00ca43c060299f4017ffbd1e803df08a9530909f81442"
+        },
+        {
+          "seed": 310302,
+          "keep": 4,
+          "pause": 0,
+          "source": "20ada4ecb7f7dfbf4ef4dfcea58aa77ca4eb096708563c0cf000dbb494dd0c41",
+          "hand": "0f7b51665e9cf231bf08f892d44df144ad8c67579b5bd34f75da7ba08cdd281a"
+        },
+        {
+          "seed": 310303,
+          "keep": 4,
+          "pause": 37,
+          "source": "13c0e22dc11d6016f6eafc98b85463dedd3297933d8c9ea9dc4745d2f4816696",
+          "hand": "1e1e5e8b36d422bfdddf166f68d79164255c0c3de5d051c23b6d561eadf8b62e"
+        },
+        {
+          "seed": 320030,
+          "keep": null,
+          "pause": 0,
+          "source": "53db908e0852d9f890a8d25814c1a4fd4a6d0cdffb5e4bde307e11849c424f3f",
+          "hand": "6c0d10aa49726b794b069f9bb681dd925a73662ba07b9bbf2248de2f60b4dd76"
+        }
+      ]
+    },
+    "earlier-16-neighbor-harpsichord-320030-stroke": {
+      "events": 21,
+      "contacts": 116,
+      "seconds": 23.712331,
+      "audit": {
+        "events": 116,
+        "transfers": 1,
+        "duration": 23.712331,
+        "max_error_s": 3.552713678800501e-15,
+        "witness": "0c95b9662d5a3190ec9372b64af2e0e56b558dfe84c75aea7ae199f03936950a"
+      },
+      "schedule": "6871230c55bc2fcb72d06645d681f9afb7b5ee03a7bf382b1a89476056713ed7",
+      "sha256": "0df94988b58fd0159567e6baf2f91a3e16f970304a5348f32f4d94ee4c2b8909",
+      "instrument": "harpsichord",
+      "seed": 30119,
+      "parts": [
+        {
+          "seed": 30119,
+          "keep": 4,
+          "pause": 0,
+          "source": "ebf48609518d6f4635c8d44ae0fbc663da6661ba9121552436217d1041bd2df1",
+          "hand": "4e103efd953049c123450afcb1bc84deefbc461abe81641d99269307dc3ed5be"
+        },
+        {
+          "seed": 310301,
+          "keep": 4,
+          "pause": 0,
+          "source": "9ee16ca655ec1814406df2c9feae63183dbbced639b69bdc48d15354e851a61f",
+          "hand": "e90e278fb34fbc53e9740b31d841f9c4591bab4ea893644514c57e6c0ab542e7"
+        },
+        {
+          "seed": 310302,
+          "keep": 4,
+          "pause": 0,
+          "source": "20ada4ecb7f7dfbf4ef4dfcea58aa77ca4eb096708563c0cf000dbb494dd0c41",
+          "hand": "fb2ee1f6f203ac159d30f44a9efc081c25235658b87486efd0e0c22f23bc4d39"
+        },
+        {
+          "seed": 310303,
+          "keep": 4,
+          "pause": 37,
+          "source": "13c0e22dc11d6016f6eafc98b85463dedd3297933d8c9ea9dc4745d2f4816696",
+          "hand": "78baacf3575ce6e8ab92ca91cc4fc9861eb06effdb413a064c234eb423c478da"
+        },
+        {
+          "seed": 320030,
+          "keep": null,
+          "pause": 0,
+          "source": "c65626f00c6fcf2e825c68ad624364c8a494c4069cf8203f798c58813d4c38ea",
+          "hand": "875d81a9a8a853f2592a75d65fa9bdd67897b0206a781857d4c72b4add42795e"
+        }
+      ]
+    },
+    "earlier-8-neighbor-organ-320053-plain": {
+      "events": 13,
+      "contacts": 59,
+      "seconds": 14.802556,
+      "audit": {
+        "events": 59,
+        "transfers": 0,
+        "duration": 14.802556,
+        "max_error_s": 1.7763568394002505e-15,
+        "witness": "20ac1da44d42e3c7facec9c4eeaf79c1d5c8c2b8abbf7c2ec2fbc0aa128086c0"
+      },
+      "schedule": "9fd1e13ca098a1d065439bfd64a461edab86d279ed59c066a26f9591fc1c401d",
+      "sha256": "d80eebe43bdb0a4a70f5a1c31eba9726a9500c6f4ff8b5b3cb42b2511ad83f80",
+      "instrument": "organ",
+      "seed": 30119,
+      "parts": [
+        {
+          "seed": 30119,
+          "keep": 4,
+          "pause": 0,
+          "source": "fe7f39c0106d313357b61655e0ae4fab16072537d69e6d0158507af7bcc92ea9",
+          "hand": "3f9ac7fdce2c0718ede2dec213c76931163f2331d9bf36fa1cbe1f95b076eff7"
+        },
+        {
+          "seed": 310311,
+          "keep": 4,
+          "pause": 37,
+          "source": "63f049582d40fb36da9f9fd4b8b7511ecc6d5b1ce3de65a71132dc84242bc28a",
+          "hand": "d8157d25622c6a14f642413397c307a30bf35bd32f5c4040b3653de0f43ad611"
+        },
+        {
+          "seed": 320053,
+          "keep": null,
+          "pause": 0,
+          "source": "4afe1f75c0891ad8889ece8628d3ba917e87184011072177aabdbfb2acae5117",
+          "hand": "61a94b0afec43b9c3d44596a4886a2e161cb03b537d10621245d46f4cd3e9932"
+        }
+      ]
+    },
+    "earlier-8-neighbor-organ-320053-stroke": {
+      "events": 13,
+      "contacts": 60,
+      "seconds": 14.802556,
+      "audit": {
+        "events": 60,
+        "transfers": 0,
+        "duration": 14.802556,
+        "max_error_s": 1.7763568394002505e-15,
+        "witness": "631b346205dd10b406b758ecef6e95dc1bded78dc850ca90600d47ca29ccaa03"
+      },
+      "schedule": "4c881a0b34354dda8395a48a6b005387cad33335fc2569873fb43629b947720b",
+      "sha256": "b95282c6724d373dadeda0b063f9b2f80c7e7d9c6e6dadae3c6a92a365a044ae",
+      "instrument": "organ",
+      "seed": 30119,
+      "parts": [
+        {
+          "seed": 30119,
+          "keep": 4,
+          "pause": 0,
+          "source": "5a0f01ce71ec96a7fe43ae14c59fc778b9bef4e42bd90250ae0770ddac736172",
+          "hand": "84fac2c494f8d556ce42c976019a16096540200467a77836d371eff3d4e816d9"
+        },
+        {
+          "seed": 310311,
+          "keep": 4,
+          "pause": 37,
+          "source": "63f049582d40fb36da9f9fd4b8b7511ecc6d5b1ce3de65a71132dc84242bc28a",
+          "hand": "19d75d4e74cf5f7d46a421b2e7580aeb94b0aa048c0b80444f7f6e44bdf4ecbe"
+        },
+        {
+          "seed": 320053,
+          "keep": null,
+          "pause": 0,
+          "source": "2dd9dc72edcea08adbe0b9cd7ea5145d0b759fb590581a9e990657d06d3a96e4",
+          "hand": "73ac94b31919e9faae8d1753857f6b51e578f07533082afd92d61a82349c3603"
+        }
+      ]
+    },
+    "earlier-16-rise-harpsichord-320030-plain": {
+      "events": 21,
+      "contacts": 105,
+      "seconds": 24.755316999999998,
+      "audit": {
+        "events": 105,
+        "transfers": 0,
+        "duration": 24.755316999999998,
+        "max_error_s": 3.552713678800501e-15,
+        "witness": "2241db31744284bc6b7724568b7138f767cd989aef1513e17963ed071beaf7b9"
+      },
+      "schedule": "d41349a6e2acbb32daa526a57bbaa59dbad975e1dd78d795625a8f554088f2cd",
+      "sha256": "b9677ca8384b2e544e24508fdcc97c3145e50f9216836eb05c0b3a591a4c9021",
+      "instrument": "harpsichord",
+      "seed": 30134,
+      "parts": [
+        {
+          "seed": 30134,
+          "keep": 4,
+          "pause": 0,
+          "source": "4a15ee0fb238b52939f1b0cad57ec1ae7fec2e87b3ee476ea987a0820361e1fd",
+          "hand": "cbad3147619bc560664d3beb263538913d38efaf078480d428860ef57d5cb4d8"
+        },
+        {
+          "seed": 310501,
+          "keep": 4,
+          "pause": 0,
+          "source": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+          "hand": "a1c6b6e7ad6cfc23b2a6525da57cb710adc4c2f42913a0e6a4e8cf28f8c1870b"
+        },
+        {
+          "seed": 310502,
+          "keep": 4,
+          "pause": 0,
+          "source": "6847e1d90d460e4bd67becc5720f9f0393ddd3a2a289710784d1ced364a2fe86",
+          "hand": "59c466fd20d6a42e4c39d3339a5e001327f2d0a64686710c8b3ca38370aee9cf"
+        },
+        {
+          "seed": 310503,
+          "keep": 4,
+          "pause": 0,
+          "source": "2b2a585d899cd7b25f7e298ed8922db35c255f2521b0c23f913fa1fa2e0eab93",
+          "hand": "d29b296508ddf5a79741a0e3c488862be787f1b3c1946f81f88067331d2e07eb"
+        },
+        {
+          "seed": 320030,
+          "keep": null,
+          "pause": 0,
+          "source": "9708f929fdb824dea73b3248441d597f99491976b0ea0c74fd20f7657c3d61e4",
+          "hand": "bcef4e9bae37cdcf610d1a275a1a45447bae64e71d2831ceecd313add18fae73"
+        }
+      ]
+    },
+    "earlier-16-rise-harpsichord-320030-stroke": {
+      "events": 21,
+      "contacts": 110,
+      "seconds": 24.755316999999998,
+      "audit": {
+        "events": 110,
+        "transfers": 0,
+        "duration": 24.755316999999998,
+        "max_error_s": 3.552713678800501e-15,
+        "witness": "f4ac7e42e6ea37f48c4e0c22ce7f4595d1d0dde907302ed7fb8cf2171a6f18ea"
+      },
+      "schedule": "cd4d69fad83ec933d8bba458fc5e669c645bf7a0d341a6f1cf4e6b0ef549767c",
+      "sha256": "8dfc7279b85927a59df95d0c79627e476278683d8d2db149c33233bb5e8a1873",
+      "instrument": "harpsichord",
+      "seed": 30134,
+      "parts": [
+        {
+          "seed": 30134,
+          "keep": 4,
+          "pause": 0,
+          "source": "6921f6cb5a610d88250cd449ef1d4c8a989c5ed42e2c1da9fdcbd05d94d22491",
+          "hand": "36c87459cf95af09054dd7e2f611dc57051d929199c7c0840e27543ff3b3d4f7"
+        },
+        {
+          "seed": 310501,
+          "keep": 4,
+          "pause": 0,
+          "source": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+          "hand": "e0ee3e1617f280a1ce358f5109d7ab13c27af7b33acab22a46bf85cf40870aa6"
+        },
+        {
+          "seed": 310502,
+          "keep": 4,
+          "pause": 0,
+          "source": "6847e1d90d460e4bd67becc5720f9f0393ddd3a2a289710784d1ced364a2fe86",
+          "hand": "49f1cccfa8803c298146a380b35aecc43e63ec413f96b6502697ce93ac1f37ad"
+        },
+        {
+          "seed": 310503,
+          "keep": 4,
+          "pause": 0,
+          "source": "2b2a585d899cd7b25f7e298ed8922db35c255f2521b0c23f913fa1fa2e0eab93",
+          "hand": "7a6859087b6e04c66ff99f144ba30e671353b8dfa1dab72ddaf0d6512470c410"
+        },
+        {
+          "seed": 320030,
+          "keep": null,
+          "pause": 0,
+          "source": "f459ac95d2b5739987de88d7f57c3298cdeb4105d8e808379ad8f82e256a8db3",
+          "hand": "7435b8ec56eb9f4f3db7a06185d550c864cbe07f220427ddbafb05eb3c45aa88"
+        }
+      ]
+    },
+    "earlier-8-rise-harpsichord-320051-plain": {
+      "events": 13,
+      "contacts": 63,
+      "seconds": 15.879487,
+      "audit": {
+        "events": 63,
+        "transfers": 0,
+        "duration": 15.879487,
+        "max_error_s": 1.7763568394002505e-15,
+        "witness": "9d572da996a5457444e60a5c71fe6768b53402cdbad47dabdccec7d05be5b033"
+      },
+      "schedule": "fdedcd567d651f54560a9cb97326bd9125f403bd6a78a71c3f84328fca31ea4c",
+      "sha256": "26b06bc3f835500b0c532c1e034cf066930862fd16d1c049775b71ddc322d294",
+      "instrument": "harpsichord",
+      "seed": 30134,
+      "parts": [
+        {
+          "seed": 30134,
+          "keep": 4,
+          "pause": 0,
+          "source": "4a15ee0fb238b52939f1b0cad57ec1ae7fec2e87b3ee476ea987a0820361e1fd",
+          "hand": "cbad3147619bc560664d3beb263538913d38efaf078480d428860ef57d5cb4d8"
+        },
+        {
+          "seed": 310501,
+          "keep": 4,
+          "pause": 0,
+          "source": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+          "hand": "a1c6b6e7ad6cfc23b2a6525da57cb710adc4c2f42913a0e6a4e8cf28f8c1870b"
+        },
+        {
+          "seed": 320051,
+          "keep": null,
+          "pause": 48,
+          "source": "7e4e29dc176733e2c1e0700e6eddf21a8ed17ff6a9dd109390428e6304aa1ca8",
+          "hand": "237adafa904e67edf9bbbb5e275ac6ab980917ba9c3e76bb954bb76a03220450"
+        }
+      ]
+    },
+    "earlier-8-rise-harpsichord-320051-stroke": {
+      "events": 13,
+      "contacts": 74,
+      "seconds": 15.879487,
+      "audit": {
+        "events": 74,
+        "transfers": 0,
+        "duration": 15.879487,
+        "max_error_s": 1.7763568394002505e-15,
+        "witness": "a60086100c5997465d642c991356106dd8f2a662dad3388f1a73dfc85a934745"
+      },
+      "schedule": "65775b40e4b9ff4b8392154d953bac9615b6e3e93a2262b5aff33199325a7829",
+      "sha256": "21c53bd4898eb257b51c7f442730b02fb748c95a4902e6cc00c70cd235b29433",
+      "instrument": "harpsichord",
+      "seed": 30134,
+      "parts": [
+        {
+          "seed": 30134,
+          "keep": 4,
+          "pause": 0,
+          "source": "6921f6cb5a610d88250cd449ef1d4c8a989c5ed42e2c1da9fdcbd05d94d22491",
+          "hand": "36c87459cf95af09054dd7e2f611dc57051d929199c7c0840e27543ff3b3d4f7"
+        },
+        {
+          "seed": 310501,
+          "keep": 4,
+          "pause": 0,
+          "source": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+          "hand": "e0ee3e1617f280a1ce358f5109d7ab13c27af7b33acab22a46bf85cf40870aa6"
+        },
+        {
+          "seed": 320051,
+          "keep": null,
+          "pause": 48,
+          "source": "f996258410482a6b02f5f85481d8228ad34c96eaf4cad3b6198c1cfc98f955a5",
+          "hand": "c3264718d23c57242627215bea2b54f693ee20c9905d9e3418765ff0f36bc225"
+        }
+      ]
+    },
+    "earlier-8-rise-organ-320085-plain": {
+      "events": 13,
+      "contacts": 76,
+      "seconds": 15.746172999999999,
+      "audit": {
+        "events": 76,
+        "transfers": 0,
+        "duration": 15.746172999999999,
+        "max_error_s": 3.552713678800501e-15,
+        "witness": "4fff2fdba5a93ca1fcc1af01fb917b5b97858c4ca79a73b1d1f9646bdc7fb82d"
+      },
+      "schedule": "f56ef064bbd8888bdac51695f7a5e12a1696ecfbad4ea489a543789e8af12f62",
+      "sha256": "a2de514535648038b5985fd2547e51f612733ceb2502bafa85979dab0851a4b5",
+      "instrument": "organ",
+      "seed": 30134,
+      "parts": [
+        {
+          "seed": 30134,
+          "keep": 4,
+          "pause": 0,
+          "source": "7a6b1298fc101f18e0e24d628f427044d91e0ea28699302db2ebbe78c1e11c57",
+          "hand": "8f20b5528b6b0068413726be80cf72ad641929084b7abf2deedde46cd7e30f59"
+        },
+        {
+          "seed": 310511,
+          "keep": 4,
+          "pause": 47,
+          "source": "34c11de49b15b705756de07300a00e426279104c8d9c332f434b8da7f9b5fa1f",
+          "hand": "9ab9cbf9c34690d1aa0bc48643de76e6fb3af50d3c20a567c24b86bbb1089ebc"
+        },
+        {
+          "seed": 320085,
+          "keep": null,
+          "pause": 46,
+          "source": "2db856536c04483d593532bf9d6c283e4a30f9da717ce695871e8d615a963bc2",
+          "hand": "87e5ac9701672359def71501807c2c9c3f4467e2faaa28b33e45426b35be76ec"
+        }
+      ]
+    },
+    "earlier-8-rise-organ-320085-stroke": {
+      "events": 13,
+      "contacts": 81,
+      "seconds": 15.746172999999999,
+      "audit": {
+        "events": 81,
+        "transfers": 0,
+        "duration": 15.746172999999999,
+        "max_error_s": 3.552713678800501e-15,
+        "witness": "6e4f56a453698ca5a09e27f7cc400235328fca73606bda6732787800001bc476"
+      },
+      "schedule": "43a4daf7f09bd90c9ff938b985c8e9f5c022cfa0e342e7da942dfb2ebcc325af",
+      "sha256": "8e6d02e62adfb012e95a2c3d2ad91035ce8927596daf14601b60879dc4c00a5d",
+      "instrument": "organ",
+      "seed": 30134,
+      "parts": [
+        {
+          "seed": 30134,
+          "keep": 4,
+          "pause": 0,
+          "source": "ab35c94a33a9bff9a9a74643588dea1969b40a9af8049ebdf0f8f5156cde3b6e",
+          "hand": "fb62d249d131eee07425944c6dea9cb5355085f855c5e7fc3cfb47c6f9053412"
+        },
+        {
+          "seed": 310511,
+          "keep": 4,
+          "pause": 47,
+          "source": "34c11de49b15b705756de07300a00e426279104c8d9c332f434b8da7f9b5fa1f",
+          "hand": "68e1db22d959cb0a8ea0e93d24ca1e6f740718a83ff6b1f96b345bcc6e054bb5"
+        },
+        {
+          "seed": 320085,
+          "keep": null,
+          "pause": 46,
+          "source": "2b6d33299e59a75af39e48d0653ab7da581a553679e18e72e4ed08e33abed504",
+          "hand": "d8e3cde9b855ed2b23006f39160b3f32b05c426a875389e632c52c3cc0826148"
+        }
+      ]
+    },
+    "flank-major-plain": {
+      "events": 5,
+      "contacts": 23,
+      "seconds": 7.9019580000000005,
+      "audit": {
+        "events": 23,
+        "transfers": 0,
+        "duration": 7.9019580000000005,
+        "max_error_s": 8.881784197001252e-16,
+        "witness": "12c98413c8e3fa0a14c4ab167efe1bbe7e52842d1bd73eb9f762f21cb75af58c"
+      },
+      "seed": 71102,
+      "sha256": "cc6585d6c1cb2a24a5bf86590d4a0cad853c8ec640e48e478aec4917a9fd5a5f"
+    },
+    "flank-major-pince": {
+      "events": 5,
+      "contacts": 25,
+      "seconds": 7.9019580000000005,
+      "audit": {
+        "events": 25,
+        "transfers": 0,
+        "duration": 7.9019580000000005,
+        "max_error_s": 8.881784197001252e-16,
+        "witness": "47bb801b48cc3ab33646bc48bd97bb59b7961d884ac361d815e34a9d1cd4dcef"
+      },
+      "seed": 71102,
+      "sha256": "c61bc11b36c8a1194c84ab4969f6bfa1fd247662d803550f9270c52ed7fb0ad0"
+    },
+    "flank-minor-plain": {
+      "events": 5,
+      "contacts": 23,
+      "seconds": 7.788634,
+      "audit": {
+        "events": 23,
+        "transfers": 0,
+        "duration": 7.788634,
+        "max_error_s": 8.881784197001252e-16,
+        "witness": "a9d7eb2bc86599e0c8e84b26a225269916c4e3a988bdfc41355fc69af54e44ff"
+      },
+      "seed": 71102,
+      "sha256": "4af083f6c44e69618404a65f8dad851db5746f6d972845ffffe79914c1212182"
+    },
+    "flank-minor-pince": {
+      "events": 5,
+      "contacts": 25,
+      "seconds": 7.788634,
+      "audit": {
+        "events": 25,
+        "transfers": 0,
+        "duration": 7.788634,
+        "max_error_s": 8.881784197001252e-16,
+        "witness": "b20051575729c1b0abaae19e6834fb8a5373cce893787c03ace31ca6445a8528"
+      },
+      "seed": 71102,
+      "sha256": "ca60ec793734989a3fe5fa910888ff0e70df6df9fb49369ab2d8bfc651ad6905"
+    },
+    "fixed-dance-chaconne": {
+      "events": 7,
+      "contacts": 37,
+      "seconds": 15.75,
+      "seed": 3320,
+      "sha256": "7dfe718083838343cf76d60e56ddb3f8ce330276badc67f5d3db340828627af3",
+      "schedule": "9ee6d08a7bf20108bd10d5d9e4009cc7baaddf3542119b13ae13cc69d24f24d4",
+      "pulse": {
+        "meter": "3/4",
+        "label": "C",
+        "model": "full",
+        "compact": [
+          0,
+          2
+        ],
+        "opened": [
+          4
+        ],
+        "triples": [],
+        "unconfirmed": []
+      },
+      "clock": "fixed"
+    },
+    "fixed-dance-passacaille": {
+      "events": 7,
+      "contacts": 37,
+      "seconds": 15.75,
+      "seed": 3320,
+      "sha256": "fd78b25e2cad5ecbf178ba7c317e788034f1d1bea12683e200f2010265f275e7",
+      "schedule": "459b5926f873e836e0f83458cf5c4cacd4055f316268c43c9103cfd2b3e4de13",
+      "pulse": {
+        "meter": "3/4",
+        "label": "P",
+        "model": "full",
+        "compact": [
+          0
+        ],
+        "opened": [
+          2,
+          4
+        ],
+        "triples": [
+          2
+        ],
+        "unconfirmed": []
+      },
+      "clock": "fixed"
+    },
+    "source-dance-chaconne": {
+      "events": 7,
+      "contacts": 46,
+      "seconds": 16.575519,
+      "seed": 3320,
+      "sha256": "b2a6db85a88473b11ab8014b448cc09aff55c1e6c834014bb3b9d19208272521",
+      "schedule": "69b66f05391c0ae97361486ab7f31ee4fb81dac6cdad966ec5a183ed51b5f2a6",
+      "pulse": {
+        "meter": "3/4",
+        "label": "C",
+        "model": "full",
+        "compact": [
+          0,
+          2
+        ],
+        "opened": [
+          4
+        ],
+        "triples": [],
+        "unconfirmed": []
+      },
+      "clock": "adaptive"
+    },
+    "source-dance-passacaille": {
+      "events": 7,
+      "contacts": 46,
+      "seconds": 16.579335,
+      "seed": 3320,
+      "sha256": "bca0f0a407e83cafd1e14cd7151df7052778775056b6bc168222973bd1ae653c",
+      "schedule": "ffe105b9f4a14ceb52abead678d16a2e554cbed0dda565f1e81c628f86d020a0",
+      "pulse": {
+        "meter": "3/4",
+        "label": "P",
+        "model": "full",
+        "compact": [
+          0
+        ],
+        "opened": [
+          2,
+          4
+        ],
+        "triples": [
+          2
+        ],
+        "unconfirmed": []
+      },
+      "clock": "adaptive"
+    },
+    "fixed-dance-sicilienne": {
+      "events": 7,
+      "contacts": 39,
+      "seconds": 15.75,
+      "seed": 3333,
+      "sha256": "1f6d159a4295564e7dea648de51ff4b2c2a601e8393cb0f429fec23e3a1cd8e5",
+      "schedule": "3ffe478696c7f14e61f5778a589a4dd9ed1633cfd14f4320e7d5e2249d7c5a0d",
+      "pulse": {
+        "meter": "6/8",
+        "label": "S",
+        "model": "full",
+        "compact": [],
+        "opened": [
+          0,
+          4
+        ],
+        "triples": [
+          4
+        ],
+        "unconfirmed": []
+      },
+      "clock": "fixed"
+    },
+    "fixed-dance-gigue": {
+      "events": 7,
+      "contacts": 39,
+      "seconds": 15.75,
+      "seed": 3333,
+      "sha256": "b7ad236b494962053f3bbfcd52864896231e57af6c0da6208f0df44fffc0094f",
+      "schedule": "234bc74ae774561d4a2442cf6135b31585830a4f4e4834973118580c9f646b24",
+      "pulse": {
+        "meter": "6/8",
+        "label": "G",
+        "model": "full",
+        "compact": [],
+        "opened": [
+          0,
+          4
+        ],
+        "triples": [
+          0,
+          4
+        ],
+        "unconfirmed": []
+      },
+      "clock": "fixed"
+    },
+    "source-dance-sicilienne": {
+      "events": 7,
+      "contacts": 39,
+      "seconds": 17.468151,
+      "seed": 3333,
+      "sha256": "4850635d8785f3923efbbdec0bfc3172f74e800d644d6386216165ada3289958",
+      "schedule": "997e1559b111952440d4122f676a2cbfcd17f2363a9681a03a9ec621f48659ad",
+      "pulse": {
+        "meter": "6/8",
+        "label": "S",
+        "model": "full",
+        "compact": [],
+        "opened": [
+          0,
+          4
+        ],
+        "triples": [
+          4
+        ],
+        "unconfirmed": []
+      },
+      "clock": "adaptive"
+    },
+    "source-dance-gigue": {
+      "events": 7,
+      "contacts": 39,
+      "seconds": 17.458755,
+      "seed": 3333,
+      "sha256": "91251e74988ea0a90f6dd4d5f75a8fdae93a415cc9909e2fe7433cec33f59b3c",
+      "schedule": "9f75e300dcdbc50ff9f10a2fec7284123e942dc386a39e7d5a90460ae3d2bb3e",
+      "pulse": {
+        "meter": "6/8",
+        "label": "G",
+        "model": "full",
+        "compact": [],
+        "opened": [
+          0,
+          4
+        ],
+        "triples": [
+          0,
+          4
+        ],
+        "unconfirmed": []
+      },
+      "clock": "adaptive"
+    },
+    "release-renewed-closing": {
+      "events": 13,
+      "contacts": 93,
+      "seconds": 21.575985,
+      "seed": 33007,
+      "sha256": "d8de66ac53b93b8c133c64ec1549095a52211658ba9f1504972f668595e269de",
+      "schedule": "9230adf82dc5f07c3be63f56678476e60a33aeddceffe847b9c093a8158ebfe2"
+    },
+    "release-held-closing": {
+      "events": 25,
+      "contacts": 139,
+      "seconds": 21.550058,
+      "seed": 33006,
+      "sha256": "16b98628542423d435fb221feec22b4e25b15f66e2c04fb428f382b96aae7985",
+      "schedule": "2aab48b6c62074693b254cb8a3537a036ac1e5bff624218a608a76c80117b242"
+    },
+    "prepare-harpsichord-major-base": {
+      "seed": 28001,
+      "events": 13,
+      "contacts": 82,
+      "sha256": "4256fea4dcff9c2dd1e10b1779648a970458fad35ff9d6fde01409eaf6a7e782",
+      "instrument": "harpsichord",
+      "school": "diruta",
+      "index": 24,
+      "schedule": "605be60991992b6397a5e6ffb6233085fce2a8ac04c8d6c56616e1964cb72170"
+    },
+    "prepare-harpsichord-major-earlier": {
+      "seed": 28001,
+      "events": 13,
+      "contacts": 81,
+      "sha256": "eeed14ebcc78ef0cf61d5ead1938a022cf1319e8f52d09c1083106938d08eeb3",
+      "instrument": "harpsichord",
+      "school": "diruta",
+      "index": 24,
+      "schedule": "bb9824ecffb18d9e0ce840d34c1ccceb0e423c408c05a6d1283a680abbe748de"
+    },
+    "prepare-harpsichord-minor-base": {
+      "seed": 28001,
+      "events": 13,
+      "contacts": 87,
+      "sha256": "68c94eab1f39129fb9b6154bf788b2edba48cfb27fa3c7b8be0edd0eb10fc716",
+      "instrument": "harpsichord",
+      "school": "diruta",
+      "index": 25,
+      "schedule": "c04b9e43bfe754a1108148d84737143d279c2c1efc79aabd8f9001bf260ed4e2"
+    },
+    "prepare-harpsichord-minor-earlier": {
+      "seed": 28001,
+      "events": 13,
+      "contacts": 85,
+      "sha256": "956dcaa55c2682c7a7425670fb26ed9ccfb2eaf386be27e2fdc87adcc971081d",
+      "instrument": "harpsichord",
+      "school": "diruta",
+      "index": 25,
+      "schedule": "06032b90a2135b07b09baed9f9abc97ba29a0da98c33045832f01364efc06a60"
+    },
+    "prepare-organ-major-base": {
+      "seed": 28001,
+      "events": 13,
+      "contacts": 71,
+      "sha256": "c2c0571a7937b01603c7fd7fbd3d1ded6625cc26cc04888da4be4eac8852e08e",
+      "instrument": "organ",
+      "school": "diruta",
+      "index": 36,
+      "schedule": "898ff16a1771a14a16b2b27981705c761ba09e7fdbb2ddefbfe5c3d07c20354a"
+    },
+    "prepare-organ-major-earlier": {
+      "seed": 28001,
+      "events": 13,
+      "contacts": 77,
+      "sha256": "4d1a6ceb2c36d4113cb8b60bf9c6ccddb01acd2f982972f249b1742f164d340f",
+      "instrument": "organ",
+      "school": "diruta",
+      "index": 36,
+      "schedule": "789fd9ff0cf8b43db5bd4382d2281ff7aa7cf265549feb4020263108a3f1d85d"
+    },
+    "prepare-organ-minor-base": {
+      "seed": 28001,
+      "events": 13,
+      "contacts": 79,
+      "sha256": "09febb0e3ba75f06ffc657495057c05b1c0bbe4a93bbff1f6c58ca741e57e2d5",
+      "instrument": "organ",
+      "school": "diruta",
+      "index": 37,
+      "schedule": "2914ef367b714132d6667289d04e223bbfd2af58303400f850921d69261c2ae0"
+    },
+    "prepare-organ-minor-earlier": {
+      "seed": 28001,
+      "events": 13,
+      "contacts": 78,
+      "sha256": "d8ea3d96d14e9ec9cac56fae936344c6575dedf075b59d8fe3f5b47390f3bf1d",
+      "instrument": "organ",
+      "school": "diruta",
+      "index": 37,
+      "schedule": "23e0671680a9e6294763a8705103485679872b61599f336d7d8fc3aac3d4be49"
+    },
+    "answer-organ-41-still": {
+      "contacts": 73,
+      "events": 13,
+      "sha256": "b1e0757c9088e639a61e2782e6f42282b5078b56604f631967173e6d7eede048",
+      "panel": "exposed",
+      "index": 41,
+      "seed": 28003,
+      "slot": 3,
+      "instrument": "organ",
+      "schedule": "a0fbbc7e451c729538b3273839acbc027e0a57601bbda76fc8a7f9eb014afe6a"
+    },
+    "answer-organ-41-moving": {
+      "contacts": 73,
+      "events": 13,
+      "sha256": "dd340f688401d923af200ec8ac7e2364985ca76b38e86c3ee8caca20e249863b",
+      "panel": "exposed",
+      "index": 41,
+      "seed": 28003,
+      "slot": 3,
+      "instrument": "organ",
+      "schedule": "a1e88182fbaeea39bb9060e34107d125938b44967121e61aac0150ed7d43f862"
+    },
+    "answer-organ-88-still": {
+      "contacts": 88,
+      "events": 15,
+      "sha256": "3003a5b56101839146705095c656d5d37c510e4d19ace865554f10cb3e42173a",
+      "panel": "exposed",
+      "index": 88,
+      "seed": 28003,
+      "slot": 4,
+      "instrument": "organ",
+      "schedule": "3cd35f6b33a32c5aaa91b8067a2722312260363a33902b88ae5b7664ba040608"
+    },
+    "answer-organ-88-moving": {
+      "contacts": 87,
+      "events": 15,
+      "sha256": "146ea9420fe8cf9923a038d9c808087f47bf5590b4bcdb264189e828001f4a89",
+      "panel": "exposed",
+      "index": 88,
+      "seed": 28003,
+      "slot": 4,
+      "instrument": "organ",
+      "schedule": "065a55b37a7b03b5d7133674bb4916101d391513d8ed6981f3329cee528b362a"
+    },
+    "answer-organ-19-still": {
+      "contacts": 104,
+      "events": 21,
+      "sha256": "2ed517d9830537f8290de0f302753ef5f714c66f7079f5b32f607cfb14ec84b3",
+      "panel": "fresh",
+      "index": 19,
+      "seed": 35071,
+      "slot": 13,
+      "instrument": "organ",
+      "schedule": "d78734c5b649969bfefd37b609f7a422b81ec11c52a37d7494fde76e42ee60c2"
+    },
+    "answer-organ-19-moving": {
+      "contacts": 106,
+      "events": 21,
+      "sha256": "6b9d97ed21cadf42c7499edea09dc817988cb5c9daafa95533caf637336cc84f",
+      "panel": "fresh",
+      "index": 19,
+      "seed": 35071,
+      "slot": 13,
+      "instrument": "organ",
+      "schedule": "34610743171d01c1930efe924df0f0bb8846c80ac983a92301459d75878ba366"
+    },
+    "answer-harpsichord-25-still": {
+      "contacts": 77,
+      "events": 11,
+      "sha256": "d8189b536ffbeb05dce48daf68bb1f50b131fc01781d74b9006d3ad7724b7b7d",
+      "panel": "fresh",
+      "index": 25,
+      "seed": 35071,
+      "slot": 4,
+      "instrument": "harpsichord",
+      "schedule": "6b3824f09ba9ba6ee4bf958cbde6b9f95c3ccfb27a31b453c125dd5e1d976be7"
+    },
+    "answer-harpsichord-25-moving": {
+      "contacts": 88,
+      "events": 11,
+      "sha256": "2a3a9ee78eeecfb26562b0357d4883b56b2f6bbedd9c43bcb478f14611f9e5fc",
+      "panel": "fresh",
+      "index": 25,
+      "seed": 35071,
+      "slot": 4,
+      "instrument": "harpsichord",
+      "schedule": "a88aa33458ce4ec2c795afb84709e61e33797496ce878e5c2885688bb1caf2ac"
+    },
+    "answer-organ-88-turn": {
+      "seed": 28003,
+      "events": 15,
+      "contacts": 90,
+      "sha256": "0bb6026cfcd30bb737481c72bf950bf94454ea1e27b93703cd4732945be6ef14",
+      "instrument": "organ",
+      "schedule": "8ab3a9cd4a312021dd216563386299d36341909c601613317805951de17b7336"
+    },
+    "answer-organ-19-turn": {
+      "seed": 35071,
+      "events": 21,
+      "contacts": 106,
+      "sha256": "2931e844ed5473e04d2886043c890bf81eb5e3b8e0e169b5d9a6cca474176d9a",
+      "instrument": "organ",
+      "schedule": "34596ecbe8c5b6e23eb88f56e2950be77e2fb17533d111e5e6447c81e1f66df0"
+    },
+    "answer-harpsichord-25-turn": {
+      "seed": 35071,
+      "events": 11,
+      "contacts": 79,
+      "sha256": "a3e640b2fee1b5c2bd57d8c05d7035dee0a2422ed826a770e956c12703c306cc",
+      "instrument": "harpsichord",
+      "schedule": "4fceeca5091bf65e3ce5984c6dd7597d8e2d9e0a216e5bd8ab321400b4ccfd66"
+    },
+    "answer38-harpsichord-major-plain": {
+      "events": 24,
+      "contacts": 130,
+      "seconds": 25.052844000000004,
+      "instrument": "harpsichord",
+      "seed": 38183,
+      "sha256": "d563bde8c22c16d13a35b6299435f90dd9631afa83aa1363d0192cbd8aea913c",
+      "schedule": "6c5e7a0a0fb1f6d2f769874cbba0e396aff10b0d96915e5f6351339f9a722c69"
+    },
+    "answer38-harpsichord-major": {
+      "events": 24,
+      "contacts": 132,
+      "seconds": 25.052844000000004,
+      "instrument": "harpsichord",
+      "seed": 38183,
+      "sha256": "614e11fbd2a07e566863996e8af4e5a91e302a5f5963b904a03fcfac8f5ca521",
+      "schedule": "74522b74d145557939ec135fcce93dd5d864d5cf009f1e7ed38512fd8f81334b"
+    },
+    "answer38-harpsichord-minor-plain": {
+      "events": 24,
+      "contacts": 130,
+      "seconds": 25.0839535,
+      "instrument": "harpsichord",
+      "seed": 38183,
+      "sha256": "1647cdb100729e8b9478532d9c444c23ff6a297481e403da0b2d1b28b125fc9e",
+      "schedule": "e5cd983e12cdc8f2807e7b3f39195999d809f70ed8d255fbfaca9d864cfddd65"
+    },
+    "answer38-harpsichord-minor": {
+      "events": 24,
+      "contacts": 132,
+      "seconds": 25.0839535,
+      "instrument": "harpsichord",
+      "seed": 38183,
+      "sha256": "a999398f6555ea7ba2e08b53b7e8f3212343d52ac7221a862fb12affde6f85e4",
+      "schedule": "15b343c72f1fc8a5e22aea28a4b03abf63b801966581b4fa7ef47981fb658fa7"
+    },
+    "answer38-organ-major-plain": {
+      "events": 24,
+      "contacts": 140,
+      "seconds": 25.047292999999996,
+      "instrument": "organ",
+      "seed": 38183,
+      "sha256": "e911de793a2a676447f6c13093c4c4ab24ef1a95467a1c8e27db8be035060ae4",
+      "schedule": "eed581995eff2d308b77a0eb07606cb28f48305f3898d7779c95837c7e487ff6"
+    },
+    "answer38-organ-major": {
+      "events": 24,
+      "contacts": 142,
+      "seconds": 25.047292999999996,
+      "instrument": "organ",
+      "seed": 38183,
+      "sha256": "9295618e10809ebed7286122f1fb31e47a9484409e2a5302cc38550bfdfa1134",
+      "schedule": "3367647dbe17b1483cc640341b55b4c5ce88f4d04ce1a52a3197667cfda3c2e8"
+    },
+    "answer38-organ-minor-plain": {
+      "events": 24,
+      "contacts": 140,
+      "seconds": 25.092005,
+      "instrument": "organ",
+      "seed": 38183,
+      "sha256": "675f95ff8db87ba1a500134251a5304e811f7574df12b70fac6b01888acefa1b",
+      "schedule": "5137d8b6420a0fbf088018b59824b841d1e6a2254520cd42f0ba3e5107a72b2e"
+    },
+    "answer38-organ-minor": {
+      "events": 24,
+      "contacts": 142,
+      "seconds": 25.092005,
+      "instrument": "organ",
+      "seed": 38183,
+      "sha256": "70e327ab2ebbc4faa6fdea637146d8d0afbb296d2342c6b5fc7944fdc1c02d89",
+      "schedule": "c66048c278b5e2ad133845fbc74d2d211603614a1226ada8ef028c88c60cdda1"
+    }
+  },
+  "comparisons": {
+    "8": {
+      "lag": 8,
+      "cue": 9,
+      "event": 17,
+      "note": 72,
+      "draw": 0.7163000781549919,
+      "probability": [
+        0.30933481951546793,
+        0.2238819729197168
+      ],
+      "hold": [
+        true,
+        false
+      ],
+      "first_tick": 34366,
+      "seconds": 26.735862956250003,
+      "prefix_contacts": 111,
+      "prefix_segments": 111,
+      "fingers_equal": true,
+      "contacts": [
+        [
+          [
+            30764,
+            36480,
+            "R"
+          ]
+        ],
+        [
+          [
+            30764,
+            34366,
+            "R"
+          ],
+          [
+            35906,
+            36480,
+            "R"
+          ]
+        ]
+      ],
+      "same_complete_left": false
+    },
+    "16": {
+      "lag": 16,
+      "cue": 3,
+      "event": 19,
+      "note": 79,
+      "draw": 0.8172418338393796,
+      "probability": [
+        0.1548721068950239,
+        0.23393335608663673
+      ],
+      "hold": [
+        false,
+        true
+      ],
+      "first_tick": 38220,
+      "seconds": 29.1408478125,
+      "prefix_contacts": 111,
+      "prefix_segments": 111,
+      "fingers_equal": true,
+      "contacts": [
+        [
+          [
+            36506,
+            38220,
+            "R"
+          ],
+          [
+            38577,
+            40090,
+            "R"
+          ]
+        ],
+        [
+          [
+            36506,
+            40090,
+            "R"
+          ]
+        ]
+      ],
+      "same_complete_left": true
+    }
+  },
+  "probes": [
+    [
+      "return-8-hidden",
+      "return-8-full",
+      11,
+      0,
+      0.8700299999999999
+    ],
+    [
+      "return-16-hidden",
+      "return-16-full",
+      21,
+      0,
+      0.7598619999999983
+    ],
+    [
+      "return-answer-hidden",
+      "return-answer-full",
+      18,
+      0,
+      0.9170300000000005
+    ],
+    [
+      "fast-major-strike",
+      "fast-major-hold",
+      6,
+      0,
+      2.1
+    ],
+    [
+      "fast-minor-strike",
+      "fast-minor-hold",
+      6,
+      0,
+      2.1
+    ],
+    [
+      "pulse-dotted",
+      "pulse-even",
+      0,
+      0,
+      1.35
+    ],
+    [
+      "pulse-even",
+      "pulse-three",
+      0,
+      0,
+      1.35
+    ],
+    [
+      "pulse-three",
+      "pulse-dotted",
+      0,
+      0,
+      1.35
+    ],
+    [
+      "opening-original",
+      "opening-up",
+      0,
+      0,
+      0.4
+    ],
+    [
+      "flight-major-before",
+      "flight-major-after",
+      6,
+      0,
+      2.0,
+      "organ"
+    ],
+    [
+      "flight-minor-before",
+      "flight-minor-after",
+      6,
+      0,
+      2.0,
+      "organ"
+    ],
+    [
+      "offbeat-major-before",
+      "offbeat-major-after",
+      6,
+      0,
+      2.0,
+      "harpsichord"
+    ],
+    [
+      "offbeat-minor-before",
+      "offbeat-minor-after",
+      6,
+      0,
+      2.0,
+      "harpsichord"
+    ],
+    [
+      "release-major-before",
+      "release-major-after",
+      6,
+      0,
+      2.0,
+      "organ"
+    ],
+    [
+      "release-minor-before",
+      "release-minor-after",
+      6,
+      0,
+      2.0,
+      "organ"
+    ],
+    [
+      "support-major-before",
+      "support-major-after",
+      6,
+      0,
+      2.0,
+      "organ"
+    ],
+    [
+      "support-minor-before",
+      "support-minor-after",
+      6,
+      0,
+      2.0,
+      "organ"
+    ],
+    [
+      "history-pulse-short",
+      "history-pulse-full",
+      13,
+      0,
+      0.8729569999999995,
+      "harpsichord"
+    ],
+    [
+      "history-line-short",
+      "history-line-full",
+      20,
+      0,
+      0.9347069999999995,
+      "harpsichord"
+    ],
+    [
+      "history-organ-short",
+      "history-organ-full",
+      20,
+      0,
+      1.7075479999999992,
+      "organ"
+    ],
+    [
+      "history-eight-short",
+      "history-eight-full",
+      20,
+      0,
+      0.9922189999999986,
+      "harpsichord"
+    ],
+    [
+      "history-sixteen-short",
+      "history-sixteen-full",
+      20,
+      0,
+      0.9922189999999986,
+      "harpsichord"
+    ],
+    [
+      "history-late-bass-plain",
+      "history-late-bass-breath",
+      6,
+      0,
+      0.46,
+      "organ"
+    ],
+    [
+      "history-rising-plain",
+      "history-rising-breath",
+      6,
+      0,
+      0.46,
+      "organ"
+    ],
+    [
+      "history-up-plain",
+      "history-up-breath",
+      6,
+      0,
+      0.46,
+      "organ"
+    ],
+    [
+      "ground-keys-major-before",
+      "ground-keys-major-after",
+      2,
+      0,
+      3.1,
+      "harpsichord"
+    ],
+    [
+      "ground-keys-minor-before",
+      "ground-keys-minor-after",
+      2,
+      0,
+      3.1,
+      "harpsichord"
+    ],
+    [
+      "ground-ordered-major-before",
+      "ground-ordered-major-after",
+      2,
+      0,
+      3.1,
+      "harpsichord"
+    ],
+    [
+      "ground-ordered-minor-before",
+      "ground-ordered-minor-after",
+      2,
+      0,
+      3.1,
+      "harpsichord"
+    ],
+    [
+      "ground-organ-major-before",
+      "ground-organ-major-after",
+      2,
+      0,
+      3.1,
+      "organ"
+    ],
+    [
+      "ground-organ-minor-before",
+      "ground-organ-minor-after",
+      2,
+      0,
+      3.1,
+      "organ"
+    ],
+    [
+      "source-chaconne",
+      "source-passacaille",
+      10,
+      0,
+      1.5,
+      "harpsichord"
+    ],
+    [
+      "flank-major-plain",
+      "flank-major-pince",
+      2,
+      0.065,
+      0.55
+    ],
+    [
+      "flank-minor-plain",
+      "flank-minor-pince",
+      2,
+      0.065,
+      0.55
+    ],
+    [
+      "fixed-dance-chaconne",
+      "fixed-dance-passacaille",
+      2,
+      0.0,
+      1.1
+    ],
+    [
+      "fixed-dance-sicilienne",
+      "fixed-dance-gigue",
+      0,
+      0.0,
+      1.1
+    ],
+    [
+      "prepare-harpsichord-major-base",
+      "prepare-harpsichord-major-earlier",
+      2,
+      0,
+      2.4,
+      "harpsichord"
+    ],
+    [
+      "prepare-harpsichord-minor-base",
+      "prepare-harpsichord-minor-earlier",
+      2,
+      0,
+      2.4,
+      "harpsichord"
+    ],
+    [
+      "prepare-organ-major-base",
+      "prepare-organ-major-earlier",
+      2,
+      0,
+      2.4,
+      "organ"
+    ],
+    [
+      "prepare-organ-minor-base",
+      "prepare-organ-minor-earlier",
+      2,
+      0,
+      2.4,
+      "organ"
+    ],
+    [
+      "answer-organ-41-still",
+      "answer-organ-41-moving",
+      3,
+      0,
+      1.1523,
+      "organ"
+    ],
+    [
+      "answer-organ-88-still",
+      "answer-organ-88-moving",
+      4,
+      0,
+      1.2722,
+      "organ"
+    ],
+    [
+      "answer-organ-19-still",
+      "answer-organ-19-moving",
+      13,
+      0,
+      0.6207,
+      "organ"
+    ],
+    [
+      "answer-harpsichord-25-still",
+      "answer-harpsichord-25-moving",
+      4,
+      0,
+      1.105,
+      "harpsichord"
+    ],
+    [
+      "answer-organ-88-still",
+      "answer-organ-88-turn",
+      4,
+      0,
+      1.2722,
+      "organ"
+    ],
+    [
+      "answer-organ-19-still",
+      "answer-organ-19-turn",
+      13,
+      0,
+      0.6207,
+      "organ"
+    ],
+    [
+      "answer-harpsichord-25-still",
+      "answer-harpsichord-25-turn",
+      4,
+      0,
+      1.105,
+      "harpsichord"
+    ],
+    [
+      "answer38-harpsichord-major-plain",
+      "answer38-harpsichord-major",
+      15,
+      0,
+      1.20662,
+      "harpsichord"
+    ],
+    [
+      "answer38-harpsichord-minor-plain",
+      "answer38-harpsichord-minor",
+      15,
+      0,
+      1.17449,
+      "harpsichord"
+    ],
+    [
+      "answer38-organ-major-plain",
+      "answer38-organ-major",
+      15,
+      0,
+      1.20939,
+      "organ"
+    ],
+    [
+      "answer38-organ-minor-plain",
+      "answer38-organ-minor",
+      15,
+      0,
+      1.17449,
+      "organ"
+    ]
+  ],
+  "history": [
+    {
+      "name": "return-8",
+      "change": [
+        [
+          1,
+          0
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "comparison": {
+        "passed": true,
+        "checks": {
+          "piece": true,
+          "allocation": true,
+          "positions": true,
+          "grips": true,
+          "prefix": true,
+          "fingers": true,
+          "clock": true,
+          "left": true,
+          "left_fingers": true,
+          "opportunity": true,
+          "target": true
+        },
+        "changed": true,
+        "changed_attacks": true,
+        "all_grips": true,
+        "source": "fabc15f68246c0a82e429bce4dfe37b2ca1ebfdbefc6f670cf087d139a0f96ad",
+        "candidate": "42ea6884077d993718c9fca1138dac7a629f55f434d00cf707a7c67bca042837"
+      }
+    },
+    {
+      "name": "return-16",
+      "change": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "comparison": {
+        "passed": true,
+        "checks": {
+          "piece": true,
+          "allocation": true,
+          "positions": true,
+          "grips": true,
+          "prefix": true,
+          "fingers": true,
+          "clock": true,
+          "left": true,
+          "left_fingers": true,
+          "opportunity": true,
+          "target": true
+        },
+        "changed": true,
+        "changed_attacks": true,
+        "all_grips": true,
+        "source": "fa80acfa702b7f9a86e9583437d3759aacae9ae9de1b11fd50d27415702497b9",
+        "candidate": "951e13e727ada385f7aa43520aa96c90625aab280f0f37aaac134275ca46147d"
+      }
+    },
+    {
+      "name": "return-answer",
+      "change": [
+        [
+          5,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "comparison": {
+        "passed": true,
+        "checks": {
+          "piece": true,
+          "allocation": true,
+          "positions": true,
+          "grips": true,
+          "prefix": true,
+          "fingers": true,
+          "clock": true,
+          "left": true,
+          "left_fingers": true,
+          "opportunity": true,
+          "target": true
+        },
+        "changed": true,
+        "changed_attacks": true,
+        "all_grips": true,
+        "source": "66030176a5eda5446cd0efc5a4de4598453a3dbdbd724e488a4ac7774321f6cf",
+        "candidate": "ee4606e3de2da267e8fcdce1add44cf9e0c811b71338f36c421872e894520d95"
+      }
+    }
+  ],
+  "opening": {
+    "prefix": true,
+    "clock": true,
+    "fingers": true,
+    "left": true,
+    "tempo": true,
+    "grips": true,
+    "taps": false,
+    "contacts": [
+      [
+        [
+          76,
+          98
+        ],
+        [
+          79,
+          103
+        ],
+        [
+          84,
+          127
+        ]
+      ],
+      [
+        [
+          76,
+          98
+        ],
+        [
+          79,
+          181
+        ],
+        [
+          84,
+          264
+        ]
+      ]
+    ]
+  },
+  "follow": [
+    [
+      "history-line-short",
+      20
+    ],
+    [
+      "history-line-full",
+      20
+    ],
+    [
+      "history-organ-short",
+      20
+    ],
+    [
+      "history-organ-full",
+      20
+    ],
+    [
+      "history-late-bass-plain",
+      6
+    ],
+    [
+      "history-late-bass-breath",
+      6
+    ],
+    [
+      "ground-keys-major-after",
+      11
+    ],
+    [
+      "ground-keys-minor-after",
+      7
+    ],
+    [
+      "ground-organ-major-after",
+      3
+    ],
+    [
+      "continued-harpsichord-major",
+      7
+    ],
+    [
+      "continued-harpsichord-minor",
+      7
+    ],
+    [
+      "continued-organ-major",
+      7
+    ],
+    [
+      "continued-organ-minor",
+      7
+    ]
+  ],
+  "workerCount": 75,
+  "memoryPairs": [
+    {
+      "name": "earlier-8-arc-harpsichord-320060",
+      "ids": [
+        "earlier-8-arc-harpsichord-320060-plain",
+        "earlier-8-arc-harpsichord-320060-stroke"
+      ],
+      "lag": 8,
+      "cue": 1,
+      "event": 9,
+      "instrument": "harpsichord"
+    },
+    {
+      "name": "earlier-16-neighbor-harpsichord-320030",
+      "ids": [
+        "earlier-16-neighbor-harpsichord-320030-plain",
+        "earlier-16-neighbor-harpsichord-320030-stroke"
+      ],
+      "lag": 16,
+      "cue": 1,
+      "event": 17,
+      "instrument": "harpsichord"
+    },
+    {
+      "name": "earlier-8-neighbor-organ-320053",
+      "ids": [
+        "earlier-8-neighbor-organ-320053-plain",
+        "earlier-8-neighbor-organ-320053-stroke"
+      ],
+      "lag": 8,
+      "cue": 1,
+      "event": 9,
+      "instrument": "organ"
+    },
+    {
+      "name": "earlier-16-rise-harpsichord-320030",
+      "ids": [
+        "earlier-16-rise-harpsichord-320030-plain",
+        "earlier-16-rise-harpsichord-320030-stroke"
+      ],
+      "lag": 16,
+      "cue": 1,
+      "event": 17,
+      "instrument": "harpsichord"
+    },
+    {
+      "name": "earlier-8-rise-harpsichord-320051",
+      "ids": [
+        "earlier-8-rise-harpsichord-320051-plain",
+        "earlier-8-rise-harpsichord-320051-stroke"
+      ],
+      "lag": 8,
+      "cue": 1,
+      "event": 9,
+      "instrument": "harpsichord"
+    },
+    {
+      "name": "earlier-8-rise-organ-320085",
+      "ids": [
+        "earlier-8-rise-organ-320085-plain",
+        "earlier-8-rise-organ-320085-stroke"
+      ],
+      "lag": 8,
+      "cue": 1,
+      "event": 9,
+      "instrument": "organ"
+    }
+  ],
+  "bassPairs": [
+    {
+      "ids": [
+        "flank-major-plain",
+        "flank-major-pince"
+      ],
+      "quality": "major",
+      "turn": [
+        {
+          "end": 2964,
+          "finger": 2,
+          "hand": "L",
+          "pitch": 51,
+          "tick": 2880,
+          "track": 0
+        },
+        {
+          "end": 3043,
+          "finger": 3,
+          "hand": "L",
+          "pitch": 50,
+          "tick": 2977,
+          "track": 1
+        },
+        {
+          "end": 3833,
+          "finger": 2,
+          "hand": "L",
+          "pitch": 51,
+          "tick": 3062,
+          "track": 1
+        }
+      ],
+      "untouched": 22,
+      "at": 2.866327,
+      "approach": 3.768392,
+      "arrival": 5.911158,
+      "sustain_ms": 724.470953125
+    },
+    {
+      "ids": [
+        "flank-minor-plain",
+        "flank-minor-pince"
+      ],
+      "quality": "minor",
+      "turn": [
+        {
+          "end": 2964,
+          "finger": 2,
+          "hand": "L",
+          "pitch": 51,
+          "tick": 2880,
+          "track": 0
+        },
+        {
+          "end": 3043,
+          "finger": 3,
+          "hand": "L",
+          "pitch": 50,
+          "tick": 2977,
+          "track": 1
+        },
+        {
+          "end": 3833,
+          "finger": 2,
+          "hand": "L",
+          "pitch": 51,
+          "tick": 3062,
+          "track": 1
+        }
+      ],
+      "untouched": 22,
+      "at": 2.866327,
+      "approach": 3.768392,
+      "arrival": 5.911158,
+      "sustain_ms": 724.470953125
+    }
+  ],
+  "pulsePairs": [
+    {
+      "ids": [
+        "fixed-dance-chaconne",
+        "fixed-dance-passacaille",
+        "source-dance-chaconne",
+        "source-dance-passacaille"
+      ],
+      "seed": 3320,
+      "previous": [
+        [
+          3300,
+          "collision"
+        ],
+        [
+          3301,
+          "collision"
+        ],
+        [
+          3302,
+          "different context"
+        ],
+        [
+          3303,
+          "collision"
+        ],
+        [
+          3304,
+          "collision"
+        ],
+        [
+          3305,
+          "collision"
+        ],
+        [
+          3306,
+          "different context"
+        ],
+        [
+          3307,
+          "collision"
+        ],
+        [
+          3308,
+          "unattributed"
+        ],
+        [
+          3309,
+          "collision"
+        ],
+        [
+          3310,
+          "collision"
+        ],
+        [
+          3311,
+          "collision"
+        ],
+        [
+          3312,
+          "collision"
+        ],
+        [
+          3313,
+          "collision"
+        ],
+        [
+          3314,
+          "collision"
+        ],
+        [
+          3315,
+          "unattributed"
+        ],
+        [
+          3316,
+          "collision"
+        ],
+        [
+          3317,
+          "collision"
+        ],
+        [
+          3318,
+          "collision"
+        ],
+        [
+          3319,
+          "collision"
+        ]
+      ],
+      "delta": [
+        [
+          5760,
+          8237,
+          65,
+          2
+        ],
+        [
+          5760,
+          8237,
+          69,
+          2
+        ],
+        [
+          6000,
+          8237,
+          65,
+          2
+        ],
+        [
+          6240,
+          8237,
+          69,
+          2
+        ]
+      ],
+      "slot": 2,
+      "offset": 0.0,
+      "left": 7,
+      "unchanged": 35,
+      "proposals": [
+        {
+          "previous": 0,
+          "position": 0,
+          "probabilities": [
+            0.6209044069313953,
+            0.16612978561745875,
+            0.1760144237201832,
+            0.03695138373096285
+          ],
+          "conditional": [
+            0.0,
+            0.9184001165974894,
+            0.3459590948482332,
+            0.13099943609384243
+          ],
+          "draw": [
+            0.5886729436613385,
+            0.7173889163839177
+          ],
+          "phase": 0,
+          "third": false,
+          "long": true,
+          "before": [
+            [
+              5760,
+              60,
+              8237
+            ],
+            [
+              5760,
+              65,
+              8237
+            ],
+            [
+              5760,
+              69,
+              8237
+            ]
+          ],
+          "proposed": [
+            [
+              5760,
+              60,
+              8237
+            ],
+            [
+              5760,
+              65,
+              8237
+            ],
+            [
+              5760,
+              69,
+              8237
+            ]
+          ],
+          "triple": false
+        },
+        {
+          "previous": 0,
+          "position": 0,
+          "probabilities": [
+            0.4808235556925629,
+            0.28244533961038765,
+            0.22051512261652548,
+            0.016215982080523935
+          ],
+          "conditional": [
+            0.0,
+            0.9153643149451701,
+            0.3370007926170772,
+            0.12653048990804194
+          ],
+          "draw": [
+            0.5886729436613385,
+            0.7173889163839177
+          ],
+          "phase": 1,
+          "third": true,
+          "long": true,
+          "before": [
+            [
+              5760,
+              60,
+              8237
+            ],
+            [
+              5760,
+              65,
+              8237
+            ],
+            [
+              5760,
+              69,
+              8237
+            ]
+          ],
+          "proposed": [
+            [
+              5760,
+              60,
+              8237
+            ],
+            [
+              6000,
+              65,
+              8237
+            ],
+            [
+              6240,
+              69,
+              8237
+            ]
+          ],
+          "triple": true
+        }
+      ],
+      "adaptiveClockEqual": false
+    },
+    {
+      "ids": [
+        "fixed-dance-sicilienne",
+        "fixed-dance-gigue",
+        "source-dance-sicilienne",
+        "source-dance-gigue"
+      ],
+      "seed": 3333,
+      "previous": [
+        [
+          3300,
+          "different context"
+        ],
+        [
+          3301,
+          "different context"
+        ],
+        [
+          3302,
+          "adaptive entrance differed"
+        ],
+        [
+          3303,
+          "adaptive entrance differed"
+        ],
+        [
+          3304,
+          "unattributed"
+        ],
+        [
+          3305,
+          "different context"
+        ],
+        [
+          3306,
+          "different context"
+        ],
+        [
+          3307,
+          "different context"
+        ],
+        [
+          3308,
+          "collision"
+        ],
+        [
+          3309,
+          "different context"
+        ],
+        [
+          3310,
+          "unattributed"
+        ],
+        [
+          3311,
+          "collision"
+        ],
+        [
+          3312,
+          "unattributed"
+        ],
+        [
+          3313,
+          "unattributed"
+        ],
+        [
+          3314,
+          "unattributed"
+        ],
+        [
+          3315,
+          "different context"
+        ],
+        [
+          3316,
+          "unattributed"
+        ],
+        [
+          3317,
+          "unattributed"
+        ],
+        [
+          3318,
+          "collision"
+        ],
+        [
+          3319,
+          "different context"
+        ],
+        [
+          3320,
+          "unattributed"
+        ],
+        [
+          3321,
+          "different context"
+        ],
+        [
+          3322,
+          "different context"
+        ],
+        [
+          3323,
+          "different context"
+        ],
+        [
+          3324,
+          "collision"
+        ],
+        [
+          3325,
+          "different context"
+        ],
+        [
+          3326,
+          "unattributed"
+        ],
+        [
+          3327,
+          "different context"
+        ],
+        [
+          3328,
+          "unattributed"
+        ],
+        [
+          3329,
+          "different context"
+        ],
+        [
+          3330,
+          "different context"
+        ],
+        [
+          3331,
+          "different context"
+        ],
+        [
+          3332,
+          "unattributed"
+        ]
+      ],
+      "delta": [
+        [
+          0,
+          2477,
+          64,
+          2
+        ],
+        [
+          480,
+          2477,
+          64,
+          2
+        ],
+        [
+          12000,
+          13997,
+          69,
+          2
+        ],
+        [
+          12240,
+          13997,
+          69,
+          2
+        ]
+      ],
+      "slot": 0,
+      "offset": 0.0,
+      "left": 8,
+      "unchanged": 37,
+      "proposals": [
+        {
+          "previous": -1,
+          "position": 0,
+          "probabilities": [
+            0.15907390341669878,
+            0.18898510136722577,
+            0.19156271113424705,
+            0.46037828408182835
+          ],
+          "conditional": [
+            0.0,
+            0.9533876563508092,
+            0.9067480230891897,
+            0.10646682582170634
+          ],
+          "draw": [
+            0.5521561529387473,
+            0.6784615164127766
+          ],
+          "phase": 3,
+          "third": false,
+          "long": true,
+          "before": [
+            [
+              0,
+              60,
+              2477
+            ],
+            [
+              0,
+              64,
+              2477
+            ],
+            [
+              0,
+              67,
+              2477
+            ]
+          ],
+          "proposed": [
+            [
+              0,
+              60,
+              2477
+            ],
+            [
+              0,
+              64,
+              2477
+            ],
+            [
+              960,
+              67,
+              2477
+            ]
+          ],
+          "triple": false
+        },
+        {
+          "previous": -1,
+          "position": 0,
+          "probabilities": [
+            0.10487315261600742,
+            0.8616144005801083,
+            0.007584215246097411,
+            0.02592823155778693
+          ],
+          "conditional": [
+            0.0,
+            0.9800956209478422,
+            0.959031227783002,
+            0.2229086532756803
+          ],
+          "draw": [
+            0.5521561529387473,
+            0.6784615164127766
+          ],
+          "phase": 1,
+          "third": true,
+          "long": true,
+          "before": [
+            [
+              0,
+              60,
+              2477
+            ],
+            [
+              0,
+              64,
+              2477
+            ],
+            [
+              0,
+              67,
+              2477
+            ]
+          ],
+          "proposed": [
+            [
+              0,
+              60,
+              2477
+            ],
+            [
+              480,
+              64,
+              2477
+            ],
+            [
+              960,
+              67,
+              2477
+            ]
+          ],
+          "triple": true
+        }
+      ],
+      "adaptiveClockEqual": false
+    }
+  ],
+  "recovered": {
+    "release-renewed-closing": {
+      "slot": 11,
+      "join": [
+        [
+          22080,
+          22234,
+          83
+        ],
+        [
+          22270,
+          22368,
+          84
+        ],
+        [
+          22383,
+          22532,
+          83
+        ],
+        [
+          22547,
+          22614,
+          84
+        ],
+        [
+          22629,
+          22696,
+          83
+        ],
+        [
+          22711,
+          22779,
+          84
+        ],
+        [
+          22794,
+          22861,
+          83
+        ],
+        [
+          22876,
+          22943,
+          81
+        ],
+        [
+          22958,
+          23040,
+          83
+        ],
+        [
+          23040,
+          25877,
+          84
+        ]
+      ],
+      "held": [],
+      "time": 17.759983,
+      "arrival": 18.668649
+    },
+    "release-held-closing": {
+      "slot": 23,
+      "join": [
+        [
+          22080,
+          22254,
+          83
+        ],
+        [
+          22269,
+          22366,
+          84
+        ],
+        [
+          22381,
+          22531,
+          83
+        ],
+        [
+          22546,
+          22613,
+          84
+        ],
+        [
+          22628,
+          22696,
+          83
+        ],
+        [
+          22711,
+          22778,
+          84
+        ],
+        [
+          22793,
+          22860,
+          83
+        ],
+        [
+          22875,
+          22943,
+          81
+        ],
+        [
+          22958,
+          23040,
+          83
+        ],
+        [
+          23040,
+          25877,
+          84
+        ]
+      ],
+      "held": [
+        [
+          21205,
+          22944,
+          74
+        ]
+      ],
+      "time": 17.775572,
+      "arrival": 18.692213
+    }
+  },
+  "preparations": {
+    "prepare-harpsichord-major-earlier": {
+      "source": "4256fea4dcff9c2dd1e10b1779648a970458fad35ff9d6fde01409eaf6a7e782",
+      "selected": true,
+      "faults": [
+        {
+          "slot": 2,
+          "issues": [
+            "arrival third",
+            "third line",
+            "sixth line"
+          ]
+        },
+        {
+          "slot": 6,
+          "issues": [
+            "arrival third"
+          ]
+        }
+      ],
+      "refusals": [
+        {
+          "reason": "Earlier finger",
+          "suppressed": []
+        },
+        {
+          "reason": "Earlier finger",
+          "suppressed": [
+            2
+          ]
+        },
+        {
+          "reason": "Earlier finger",
+          "suppressed": [
+            2,
+            6,
+            10
+          ]
+        }
+      ],
+      "start": 1440,
+      "held": [
+        2,
+        6,
+        10
+      ],
+      "suppressed": [],
+      "pinned": 23,
+      "earlier": true,
+      "approach": 2880
+    },
+    "prepare-harpsichord-minor-earlier": {
+      "source": "68c94eab1f39129fb9b6154bf788b2edba48cfb27fa3c7b8be0edd0eb10fc716",
+      "selected": true,
+      "faults": [
+        {
+          "slot": 2,
+          "issues": [
+            "arrival third",
+            "third line",
+            "sixth line"
+          ]
+        },
+        {
+          "slot": 6,
+          "issues": [
+            "arrival third"
+          ]
+        },
+        {
+          "slot": 10,
+          "issues": [
+            "arrival third"
+          ]
+        }
+      ],
+      "refusals": [
+        {
+          "reason": "Earlier finger",
+          "suppressed": []
+        },
+        {
+          "reason": "Earlier finger",
+          "suppressed": [
+            2
+          ]
+        },
+        {
+          "reason": "Earlier finger",
+          "suppressed": [
+            2,
+            6,
+            10
+          ]
+        }
+      ],
+      "start": 1440,
+      "held": [
+        2,
+        6,
+        10
+      ],
+      "suppressed": [],
+      "pinned": 23,
+      "earlier": true,
+      "approach": 2880
+    },
+    "prepare-organ-major-earlier": {
+      "source": "c2c0571a7937b01603c7fd7fbd3d1ded6625cc26cc04888da4be4eac8852e08e",
+      "selected": true,
+      "faults": [
+        {
+          "slot": 2,
+          "issues": [
+            "arrival third",
+            "third line",
+            "sixth line"
+          ]
+        },
+        {
+          "slot": 6,
+          "issues": [
+            "arrival third"
+          ]
+        }
+      ],
+      "refusals": [
+        {
+          "reason": "Earlier finger",
+          "suppressed": []
+        },
+        {
+          "reason": "Earlier finger",
+          "suppressed": [
+            2
+          ]
+        },
+        {
+          "reason": "Earlier finger",
+          "suppressed": [
+            2,
+            10
+          ]
+        }
+      ],
+      "start": 1440,
+      "held": [
+        2,
+        6,
+        10
+      ],
+      "suppressed": [],
+      "pinned": 22,
+      "earlier": true,
+      "approach": 2880
+    },
+    "prepare-organ-minor-earlier": {
+      "source": "09febb0e3ba75f06ffc657495057c05b1c0bbe4a93bbff1f6c58ca741e57e2d5",
+      "selected": true,
+      "faults": [
+        {
+          "slot": 2,
+          "issues": [
+            "arrival third",
+            "third line",
+            "sixth line"
+          ]
+        },
+        {
+          "slot": 6,
+          "issues": [
+            "arrival third"
+          ]
+        },
+        {
+          "slot": 10,
+          "issues": [
+            "arrival third"
+          ]
+        }
+      ],
+      "refusals": [
+        {
+          "reason": "Earlier finger",
+          "suppressed": []
+        },
+        {
+          "reason": "Earlier finger",
+          "suppressed": [
+            2
+          ]
+        },
+        {
+          "reason": "Earlier finger",
+          "suppressed": [
+            2,
+            10
+          ]
+        }
+      ],
+      "start": 1440,
+      "held": [
+        2,
+        6,
+        10
+      ],
+      "suppressed": [],
+      "pinned": 22,
+      "earlier": true,
+      "approach": 2880
+    }
+  },
+  "answers": {
+    "answer38-harpsichord-major": {
+      "index": 10,
+      "slot": 15,
+      "event": 15,
+      "start": 15.246740999999998,
+      "aux": 15.646432549999998,
+      "arrival": [
+        59,
+        62,
+        67
+      ],
+      "source": [
+        60,
+        65,
+        67
+      ],
+      "route": {
+        "role": 5,
+        "direction": 1,
+        "notes": [
+          [
+            21138,
+            21734,
+            62
+          ],
+          [
+            21756,
+            21928,
+            63
+          ],
+          [
+            21950,
+            22550,
+            62
+          ]
+        ],
+        "score": 0.9830107047148725,
+        "fingers": [
+          3,
+          4,
+          3
+        ]
+      }
+    },
+    "answer38-harpsichord-minor": {
+      "index": 11,
+      "slot": 15,
+      "event": 15,
+      "start": 15.239094,
+      "aux": 15.628756853125,
+      "arrival": [
+        58,
+        62,
+        67
+      ],
+      "source": [
+        60,
+        65,
+        67
+      ],
+      "route": {
+        "role": 5,
+        "direction": 1,
+        "notes": [
+          [
+            21148,
+            21734,
+            62
+          ],
+          [
+            21757,
+            21934,
+            63
+          ],
+          [
+            21957,
+            22550,
+            62
+          ]
+        ],
+        "score": 0.9975657693958264,
+        "fingers": [
+          2,
+          3,
+          2
+        ]
+      }
+    },
+    "answer38-organ-major": {
+      "index": 14,
+      "slot": 15,
+      "event": 15,
+      "start": 15.2607525,
+      "aux": 15.6613616125,
+      "arrival": [
+        55,
+        59,
+        62
+      ],
+      "source": [
+        55,
+        60,
+        65
+      ],
+      "route": {
+        "role": 5,
+        "direction": 1,
+        "notes": [
+          [
+            21128,
+            21734,
+            62
+          ],
+          [
+            21756,
+            21927,
+            63
+          ],
+          [
+            21949,
+            22922,
+            62
+          ]
+        ],
+        "score": 0.9974237720964538,
+        "fingers": [
+          3,
+          4,
+          3
+        ]
+      }
+    },
+    "answer38-organ-minor": {
+      "index": 15,
+      "slot": 15,
+      "event": 15,
+      "start": 15.2532235,
+      "aux": 15.642886353125,
+      "arrival": [
+        55,
+        58,
+        62
+      ],
+      "source": [
+        55,
+        60,
+        65
+      ],
+      "route": {
+        "role": 5,
+        "direction": 1,
+        "notes": [
+          [
+            21128,
+            21734,
+            62
+          ],
+          [
+            21757,
+            21934,
+            63
+          ],
+          [
+            21957,
+            22922,
+            62
+          ]
+        ],
+        "score": 0.9972446256196499,
+        "fingers": [
+          3,
+          4,
+          3
+        ]
+      }
+    }
+  }
+}

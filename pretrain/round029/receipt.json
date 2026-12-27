@@ -1,0 +1,481 @@
+{
+  "checkpoint": {
+    "site": "53e7827f480f9160ea9df88c0819a414d0725220",
+    "ui": "fb01970f71ff323a0fa2a21dc4e5e79996bdd954f2e4d039e15263d7abc03d8e",
+    "bridge": "28be51686cae6023cebb21f7822f6516610686de816a8305076689cc49c74b25",
+    "release": "1db03ce80c5d94d5602e846010b8ab3be66b2eb5ebf87982d95d3fef430c4db1",
+    "source": "player-1d47a3183c3d",
+    "checkout": "b91624af0f989cd78ee338aed4b63bd7dbe67fb5",
+    "entry": "reader.chains",
+    "engine": "Pyodide v314.0.8",
+    "members": 318,
+    "model": "a3a2707f420df4f054987fc72766dd832c169a9979e14e06e9b3b9b03a1c64f8",
+    "checkpoint": "1d47a3183c3dd310148ffc29ceb876b5ed5300ea719d4fd5da3243883a806395",
+    "wholeScoreLimit": 32,
+    "transportBridge": "ec75a9ad81cfc508ba8f3feaacbdc5714da73fd0973fe0a7115cf9f584a80611",
+    "session": "c16295f1cc9e747ef851c183512a497f3d2b6c0378ae0419a5625115b75405e0"
+  },
+  "bytes": 2819327,
+  "controls": {
+    "Descending tetrachord": {
+      "sections": 3,
+      "bass": 13,
+      "notes": 66,
+      "peak_rms": 0.12276481118233214
+    },
+    "Chromatic lament": {
+      "sections": 1,
+      "bass": 6,
+      "notes": 55,
+      "peak_rms": 0.11624796054703757
+    },
+    "custom": {
+      "sections": 1,
+      "bass": 4,
+      "notes": 16,
+      "peak_rms": 0.11185739265533672
+    }
+  },
+  "probes": {
+    "major": {
+      "midi": "44b0a187365ee84b3ed9a8840728e6eff0932f067cd0ab6bcdce2591371408bd",
+      "events": 25,
+      "drawn": 21,
+      "B": -48,
+      "Bb": -74,
+      "lagMs": [
+        59,
+        52,
+        71,
+        67
+      ]
+    },
+    "minor": {
+      "midi": "8b47516a684ff6aaa891e1942ce4c1d609928f17e4bfc7c5a180b3f4ee8b9fdf",
+      "events": 25,
+      "drawn": 21,
+      "B": -54,
+      "Bb": -41,
+      "lagMs": [
+        65,
+        64,
+        77,
+        73
+      ]
+    },
+    "organ": {
+      "midi": "c2ff331ba2aaf9e2e33f7cbf01468c11dc2e1a5519544a62e0dbb103647468d1",
+      "events": 26,
+      "drawn": 22,
+      "B": -39,
+      "Bb": -79,
+      "lagMs": [
+        65,
+        58,
+        71,
+        95
+      ]
+    }
+  },
+  "figures": {
+    "held": 12,
+    "signed": 12,
+    "moving": 12
+  },
+  "direct": {
+    "all_distinct_ledgers": 172,
+    "all_distinct_midi": 161,
+    "repertoire": 10,
+    "repertoire_contacts": 561,
+    "repertoire_ledgers": 10,
+    "repertoire_midi": 10,
+    "requests": 175,
+    "requests_contacts": 13811,
+    "requests_distinct_ledgers": 164,
+    "requests_distinct_midi": 153,
+    "requests_ledgers": 175,
+    "requests_midi": 175
+  },
+  "ordinary": {
+    "held": 12,
+    "instructions": 9,
+    "moving": 12,
+    "requests": 175,
+    "signed": 12
+  },
+  "worker": 57,
+  "arrivals": {
+    "new": {
+      "played": 96,
+      "flight25": 2,
+      "fixed26": 9,
+      "assignments": 261,
+      "delays": 2
+    },
+    "controls": {
+      "played": 13,
+      "flight25": 4
+    },
+    "stress": {
+      "played": 192,
+      "flight25": 22,
+      "fixed26": 8,
+      "assignments": 236,
+      "delays": 2
+    },
+    "short": {
+      "played": 96,
+      "flight25": 7
+    }
+  },
+  "returns": {
+    "unchanged": 2,
+    "tamper": 14,
+    "changed": 8,
+    "withheld": 4,
+    "invalid": 8
+  },
+  "saved": 117,
+  "contacts": 8480,
+  "rounding_ms": 2.5,
+  "contrasts": 54,
+  "earlier": {
+    "counts": {
+      "contacts": 3875,
+      "transfers": 24,
+      "previous": 2668,
+      "fingers": 38,
+      "keys": 38,
+      "physical": 38,
+      "pauses": 12,
+      "parallel": 0,
+      "pledged": 33,
+      "movement": 187,
+      "sevenths": 42,
+      "missing_holds": 0,
+      "same_rank": 42,
+      "trace_mismatch": 0,
+      "verified_motion_and_physical": 38,
+      "no_written_faults_and_verified": 38
+    },
+    "motions": {
+      "cantizans": 30,
+      "exact": 39,
+      "all": 39,
+      "target_attacks": 39,
+      "unambiguous": 39,
+      "target_guide": 39,
+      "tenorizans": 3,
+      "bind": 6
+    },
+    "max_pause_ms": 49
+  },
+  "live": {
+    "open": {
+      "events": 65,
+      "transfers": 0,
+      "duration": 24.080748,
+      "max_error_s": 3.552713678800501e-15,
+      "witness": "42d33b59ba71d1ce6dbbea1476d06b5cdb5373c07fdac81566abbe0f7deee4b3",
+      "midi": "1be442911eb2c8545dc62f6b89fd9c03cd38d6fd9c7b18a2208f65c126633dd4",
+      "bass": 13,
+      "rms_floor": 0.08565544568726452,
+      "max_lag": 0.10176989569161066
+    },
+    "counted": {
+      "events": 176,
+      "transfers": 0,
+      "duration": 49.01714899999999,
+      "max_error_s": 7.105427357601002e-15,
+      "witness": "90647194c37553c145831b2118ac2a4eaf26b0c0d234e15ae065177701d2cc9a",
+      "midi": "0b914d9822f0905fcab2e5a3780cd514ee44679697b131da6491d1237392f992",
+      "bass": 36,
+      "rms_floor": 0.0836538392631576,
+      "max_lag": 0.13649331065759895
+    }
+  },
+  "panels": {
+    "frozen": {
+      "totals": {
+        "direct": {
+          "requests": 48,
+          "physical": 8,
+          "complete": 2,
+          "physical_and_music": 18,
+          "waits": 0,
+          "max_wait": 0
+        },
+        "fingers": {
+          "requests": 48,
+          "physical": 34,
+          "complete": 6,
+          "physical_and_music": 24,
+          "waits": 55,
+          "max_wait": 80
+        },
+        "planned": {
+          "requests": 48,
+          "physical": 47,
+          "complete": 47,
+          "physical_and_music": 95,
+          "waits": 39,
+          "max_wait": 80
+        },
+        "local": 24,
+        "saved_ms": 942,
+        "modes": {
+          "ordinary": 80,
+          "near": 60,
+          "reserve": 3
+        },
+        "promised": 72,
+        "changed_left": 41,
+        "changed_clock": 61,
+        "initial_declines": 1,
+        "planned_declines": 1,
+        "old_approaches": {
+          "ok": 46,
+          "fault": 2
+        },
+        "new_approaches": {
+          "ok": 48
+        }
+      },
+      "durations": {
+        "baseline": {
+          "n": 48,
+          "clean": 46,
+          "ms80": 43,
+          "before": 222,
+          "after": 212,
+          "active_before": 21,
+          "active_after": 17,
+          "extra_left": 0
+        },
+        "joined": {
+          "n": 48,
+          "clean": 48,
+          "ms80": 46,
+          "before": 208,
+          "after": 201,
+          "active_before": 17,
+          "active_after": 12,
+          "extra_left": 0
+        },
+        "losses80": [],
+        "gains80": [
+          292410,
+          293501,
+          292502
+        ]
+      }
+    },
+    "confirm": {
+      "totals": {
+        "direct": {
+          "requests": 48,
+          "physical": 12,
+          "complete": 0,
+          "physical_and_music": 13,
+          "waits": 0,
+          "max_wait": 0
+        },
+        "fingers": {
+          "requests": 48,
+          "physical": 38,
+          "complete": 2,
+          "physical_and_music": 21,
+          "waits": 54,
+          "max_wait": 75
+        },
+        "planned": {
+          "requests": 48,
+          "physical": 48,
+          "complete": 48,
+          "physical_and_music": 96,
+          "waits": 32,
+          "max_wait": 72
+        },
+        "local": 21,
+        "saved_ms": 567,
+        "modes": {
+          "ordinary": 63,
+          "near": 63,
+          "clarify": 1,
+          "reserve": 17
+        },
+        "promised": 86,
+        "changed_left": 48,
+        "changed_clock": 80,
+        "initial_declines": 0,
+        "planned_declines": 0,
+        "old_approaches": {
+          "ok": 34,
+          "fault": 14
+        },
+        "new_approaches": {
+          "ok": 48
+        }
+      },
+      "durations": {
+        "baseline": {
+          "n": 48,
+          "clean": 34,
+          "ms80": 33,
+          "before": 224,
+          "after": 271,
+          "active_before": 23,
+          "active_after": 31,
+          "extra_left": 0
+        },
+        "joined": {
+          "n": 48,
+          "clean": 48,
+          "ms80": 46,
+          "before": 214,
+          "after": 212,
+          "active_before": 21,
+          "active_after": 17,
+          "extra_left": 0
+        },
+        "losses80": [
+          297411
+        ],
+        "gains80": [
+          297400,
+          298400,
+          296401,
+          298402,
+          296403,
+          296412,
+          296413,
+          296500,
+          297500,
+          298500,
+          297501,
+          298501,
+          298502,
+          297511
+        ]
+      }
+    },
+    "verify": {
+      "totals": {
+        "direct": {
+          "requests": 48,
+          "physical": 9,
+          "complete": 2,
+          "physical_and_music": 19,
+          "waits": 0,
+          "max_wait": 0
+        },
+        "fingers": {
+          "requests": 48,
+          "physical": 44,
+          "complete": 10,
+          "physical_and_music": 28,
+          "waits": 53,
+          "max_wait": 80
+        },
+        "planned": {
+          "requests": 48,
+          "physical": 48,
+          "complete": 48,
+          "physical_and_music": 96,
+          "waits": 49,
+          "max_wait": 74
+        },
+        "local": 10,
+        "saved_ms": 346,
+        "modes": {
+          "ordinary": 83,
+          "near": 55,
+          "reserve": 6
+        },
+        "promised": 80,
+        "changed_left": 47,
+        "changed_clock": 61,
+        "initial_declines": 0,
+        "planned_declines": 0,
+        "old_approaches": {
+          "ok": 45,
+          "fault": 3
+        },
+        "new_approaches": {
+          "ok": 48
+        }
+      },
+      "durations": {
+        "baseline": {
+          "n": 48,
+          "clean": 45,
+          "ms80": 43,
+          "before": 215,
+          "after": 243,
+          "active_before": 19,
+          "active_after": 22,
+          "extra_left": 0
+        },
+        "joined": {
+          "n": 48,
+          "clean": 48,
+          "ms80": 47,
+          "before": 202,
+          "after": 216,
+          "active_before": 17,
+          "active_after": 15,
+          "extra_left": 0
+        },
+        "losses80": [],
+        "gains80": [
+          301401,
+          302410,
+          301411,
+          300413
+        ]
+      }
+    }
+  },
+  "sameIncoming": {
+    "rival": {
+      "jobs": 60,
+      "accepted": 28,
+      "proposals": 129,
+      "elapsed_s": 11.911416711984202,
+      "joins": 28,
+      "waits": 18,
+      "wait_ms": 628,
+      "median_gap": 27.755742187499997,
+      "global_gap_45_250": 8
+    },
+    "planner": {
+      "jobs": 60,
+      "accepted": 60,
+      "proposals": 133,
+      "elapsed_s": 11.717133250960615,
+      "joins": 60,
+      "waits": 34,
+      "wait_ms": 1202,
+      "median_gap": 29.0,
+      "global_gap_45_250": 14
+    }
+  },
+  "inputs": {
+    "takes.json": "880c093322d4c7160450d16bd813176e730cb6d6e083c09a05864681618017c2",
+    "worker.json": "09bbc23b6b9e50cb9c94e69083112d3d3f452c1d799a2f6d91ad10fd212207d9",
+    "live.json": "b1755500ee5ce7466cd1c04c917df10ed7f9bb43ce44983360d6ac238552be0b",
+    "parity.json": "d473b79479c9573c672bc5adcf5b76fcb3038583d102c12310fab5393b17ce03",
+    "checks.json": "4d3f4c5dbaf7e4d0a39972218cde82a2f58f668a59e33ce8bbb2e41ea0aef6ac",
+    "route.json": "f7325ea133c244685f4933ccd60c31256519b60cd37982f008ab92147bca600a",
+    "sound.json": "d04a724212a0cf9b01b13c4efc678bbfa3f2731fa43a7eda2bf22b0ddad768e6",
+    "overlap.json": "818801900f3ef8edcc03ddf0fd29153028d7dd8cd91f0501764727d2666f4150",
+    "chains.json": "0939671e875e1466e8f7663ff0607a238a07fc2a81c2c262598b0791fb2abc3f",
+    "confirm-results.json": "51c4516f05837e12cc52ed0cf9e85deb95d9ac81a21f3e680a42ce16d48d08b9",
+    "verify-results.json": "f9af5288d1a02ba2b612174c78d5919ae1b9d4d2328a3784bf1efeb100bcdfbe",
+    "contact/results.json": "f949e6c8f19eaf2f4853f339cb89a520306904e9adbabcbd6d66b1698f7ed1bb",
+    "rival/results.json": "ba9aa5a9183b58e301c31623446d13e7522d4de6640543081dcf31726cf9d2a0",
+    "prepare/results.json": "afe206371fbef714554b02258ac268c6b20facb5eaf338ee5be14959977811e8",
+    "../../dev/sequence.py": "b10fd30111f371dbb1c1bbff4c55f7291c057a39738ccba468b71157c22b9ad9",
+    "../../dev/serve.py": "613e1672cd736cffbb75168e0964ebe0629501a2964de04dd43f350512c6e48a"
+  }
+}

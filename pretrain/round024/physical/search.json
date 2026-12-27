@@ -1,0 +1,241 @@
+{
+ "archive": "716a9f3652bb97977a10d01b4540038c418a8b127e1dbacf40d9d0ac4cb247ac",
+ "attempted": 192,
+ "declined": 0,
+ "rows_sha256": "58a278d15f4c456f536e9bc4ba4eae1adc764f2b1bdd7672d9d1e857b6b118a8",
+ "by_amount": {
+  "1": {
+   "shift": {
+    "attempted": 24,
+    "changed": 16,
+    "basic": 7,
+    "strict": 2,
+    "errors": {
+     "earlier_release": 9
+    },
+    "observed_breath": 2,
+    "observed_reduction": 0,
+    "first": [
+     {
+      "id": [
+       "C_Dm_1",
+       24034,
+       "organ",
+       "shift"
+      ],
+      "group": "clause",
+      "sha256": "9ecaaa7f1a75d30b544899ef9641e11a928139360d44d2f1811368d27ed74466",
+      "unique": true,
+      "contacts": 56,
+      "transfers": 0,
+      "joins": 7,
+      "held_inner": 0,
+      "moving_inner": 0,
+      "nonexact": 0,
+      "changed": true,
+      "selected": "shift",
+      "heard": "breath",
+      "breath": true,
+      "reduced": false,
+      "gap_ms": 80.56126041666667,
+      "margin_ms": 0.5612604166666667,
+      "prior_margin_ms": 38.66337083333333,
+      "refingered": 0,
+      "errors": [],
+      "risks": [
+       "R_margin_under_10ms"
+      ],
+      "strict": true,
+      "earlier_finger": false
+     }
+    ]
+   },
+   "thin": {
+    "attempted": 24,
+    "changed": 1,
+    "basic": 1,
+    "strict": 0,
+    "errors": {},
+    "observed_breath": 0,
+    "observed_reduction": 0,
+    "first": []
+   },
+   "breath": {
+    "attempted": 24,
+    "changed": 13,
+    "basic": 2,
+    "strict": 1,
+    "errors": {
+     "earlier_release": 11
+    },
+    "observed_breath": 1,
+    "observed_reduction": 0,
+    "first": [
+     {
+      "id": [
+       "C_Dm_1",
+       24034,
+       "organ",
+       "breath"
+      ],
+      "group": "clause",
+      "sha256": "28a8df293c24bd2fc93251ec7c62d6af017fce48a94fc383b19e30969c07b1fa",
+      "unique": true,
+      "contacts": 56,
+      "transfers": 0,
+      "joins": 7,
+      "held_inner": 0,
+      "moving_inner": 0,
+      "nonexact": 0,
+      "changed": true,
+      "selected": "breath",
+      "heard": "breath",
+      "breath": true,
+      "reduced": false,
+      "gap_ms": 90.74437291666666,
+      "margin_ms": 10.744372916666666,
+      "prior_margin_ms": 38.66337083333333,
+      "refingered": 0,
+      "errors": [],
+      "risks": [],
+      "strict": true,
+      "earlier_finger": false
+     }
+    ]
+   }
+  },
+  "0": {
+   "shift": {
+    "attempted": 24,
+    "changed": 18,
+    "basic": 14,
+    "strict": 12,
+    "errors": {
+     "earlier_release": 4
+    },
+    "observed_breath": 12,
+    "observed_reduction": 0,
+    "first": [
+     {
+      "id": [
+       "C_Dm_0",
+       24031,
+       "organ",
+       "shift"
+      ],
+      "group": "clause",
+      "sha256": "fca39e7afa1461845fe78c90295174aeb56cb01dca350c01d6ff1fbb8b162509",
+      "unique": true,
+      "contacts": 28,
+      "transfers": 0,
+      "joins": 7,
+      "held_inner": 2,
+      "moving_inner": 2,
+      "nonexact": 0,
+      "changed": true,
+      "selected": "shift",
+      "heard": "breath",
+      "breath": true,
+      "reduced": false,
+      "gap_ms": 222.64402291666667,
+      "margin_ms": 150.64402291666667,
+      "prior_margin_ms": 237.48415625,
+      "refingered": 0,
+      "errors": [],
+      "risks": [
+       "late_fill"
+      ],
+      "strict": true,
+      "earlier_finger": false
+     }
+    ]
+   },
+   "thin": {
+    "attempted": 24,
+    "changed": 15,
+    "basic": 13,
+    "strict": 12,
+    "errors": {
+     "earlier_release": 2
+    },
+    "observed_breath": 12,
+    "observed_reduction": 11,
+    "first": [
+     {
+      "id": [
+       "C_Dm_0",
+       24032,
+       "organ",
+       "thin"
+      ],
+      "group": "clause",
+      "sha256": "1f26e19319f9724d1e58e3818fadb80743e5b4bf37396e981f6b62bf526e521b",
+      "unique": false,
+      "contacts": 27,
+      "transfers": 0,
+      "joins": 7,
+      "held_inner": 2,
+      "moving_inner": 2,
+      "nonexact": 0,
+      "changed": true,
+      "selected": "thin",
+      "heard": "breath",
+      "breath": true,
+      "reduced": false,
+      "gap_ms": 218.41726666666668,
+      "margin_ms": 137.788225,
+      "prior_margin_ms": 207.788225,
+      "refingered": 0,
+      "errors": [],
+      "risks": [],
+      "strict": true,
+      "earlier_finger": false
+     }
+    ]
+   },
+   "breath": {
+    "attempted": 24,
+    "changed": 15,
+    "basic": 10,
+    "strict": 10,
+    "errors": {
+     "earlier_release": 5
+    },
+    "observed_breath": 10,
+    "observed_reduction": 0,
+    "first": [
+     {
+      "id": [
+       "C_Dm_0",
+       24033,
+       "harpsichord",
+       "breath"
+      ],
+      "group": "clause",
+      "sha256": "b8cb7dd2a2ca3c91aba852d1826cfd5da8faf0c46e3d49bf89c847a035306159",
+      "unique": true,
+      "contacts": 28,
+      "transfers": 0,
+      "joins": 7,
+      "held_inner": 1,
+      "moving_inner": 1,
+      "nonexact": 0,
+      "changed": true,
+      "selected": "breath",
+      "heard": "breath",
+      "breath": true,
+      "reduced": false,
+      "gap_ms": 78.348090625,
+      "margin_ms": 62.348090625,
+      "prior_margin_ms": 84.56765,
+      "refingered": 0,
+      "errors": [],
+      "risks": [],
+      "strict": true,
+      "earlier_finger": false
+     }
+    ]
+   }
+  }
+ }
+}

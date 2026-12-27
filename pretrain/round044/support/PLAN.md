@@ -1,0 +1,7 @@
+# What is actually being sustained?
+
+Use only the saved R043 transfer rows and written plan. The 80 ms result and examples at 72/8, 75/18 and 92/8 are known. This is a diagnosis of 240 exposed joins across 12 designs. No fresh evidence, new model or replays.
+
+* Integrate the recorded tempo over half-open key-down intervals in the exact register. Separate the particular uninterrupted seventh crossing the seam from other contacts on that pitch and from bass support. Require each voice endpoint independently. Measure the longest continuous four-key overlap with the crossing contact on each side, the same pitch overlap irrespective of which contact, and pairwise support of the crossing contact. Compare duration thresholds including zero and the earlier 80 ms. Separate actual occupancy from joint occupancy, and show limits of the old one-fifth metric.
+* Report the final departing principal's release and first arriving principal's attack relative to the seam, including any physical gap across them, plus any intervening documented passing step. Endpoint gaps alone cannot distinguish articulation from an ornament. Count continued coverage, interruptions, turns and transfers. Attribute potential losses to observable boundaries and describe the relevant validation path without guessing what listeners hear.
+* Keep per-join accounting local and a compact reproducible summary. No assumptions about sampled tails, contact loudness, or a human threshold.

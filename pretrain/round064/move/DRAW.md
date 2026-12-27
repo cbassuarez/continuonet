@@ -1,0 +1,5 @@
+# An independent ordinary wave check
+
+The planned 384 new ordinary calls (seeds 646200–646215 shared across the 24 scores) only elicited twelve other rolls. All 384 stayed identical. This is a useful negative control and says nothing about the new movement.
+
+Freeze the current reader e36bfb277862 before the following test. Select the first ten distinct seeds per score starting at 648000 with the ordinary initial draw inside the wave region (first draw below .18 and second below .58). Use the existing seed generator with no changes to the reader, no gesture argument and no selection by performed result. Every request is unique. Preserve all prior legal gestures, bass attacks, registrations, cadential obligations and targets. Record changes of texture and timing, windows of exact repetition and transfer from earlier grips. Keep disclosures of new or inherited failures. Do not use this draw to claim incidence or style. If needed after a revision, keep these results as development and run the following 240 disjoint seeds from the same scheme.

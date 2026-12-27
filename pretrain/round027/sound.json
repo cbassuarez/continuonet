@@ -1,0 +1,925 @@
+{
+  "checkpoint": "649a11f52f6eb9f6d304d621b52d689af5116556815cbc9f11869904e0be3a48",
+  "codec": [
+    "memory-8-full",
+    "memory-8-hidden",
+    "memory-16-full",
+    "memory-16-hidden",
+    "harpsichord-near",
+    "harpsichord-shift",
+    "harpsichord-thin",
+    "harpsichord-breath",
+    "organ-near",
+    "organ-shift",
+    "organ-thin",
+    "organ-breath",
+    "seventh-major",
+    "seventh-minor",
+    "sixth312",
+    "suspension",
+    "simple",
+    "compound",
+    "stretched",
+    "florid",
+    "ground",
+    "roll-up",
+    "roll-down",
+    "roll-rasgueado",
+    "bass-plain",
+    "bass-pince",
+    "held-plain",
+    "held-up",
+    "held-down",
+    "sweep-plain",
+    "crush",
+    "passing",
+    "alternate",
+    "redistribute",
+    "pulse-1",
+    "pulse-2",
+    "pulse-3",
+    "dance-chaconne",
+    "dance-passacaille",
+    "dance-sicilienne",
+    "reference-major",
+    "reference-minor",
+    "clause-major-stay",
+    "clause-major-move",
+    "clause-minor-stay",
+    "clause-minor-move",
+    "gap-major-stay",
+    "gap-major-move",
+    "gap-minor-stay",
+    "gap-minor-move",
+    "study312",
+    "return-8-hidden",
+    "return-8-full",
+    "return-16-hidden",
+    "return-16-full",
+    "return-answer-hidden",
+    "return-answer-full",
+    "fast-major-strike",
+    "fast-major-hold",
+    "fast-minor-strike",
+    "fast-minor-hold",
+    "pulse-dotted",
+    "pulse-even",
+    "pulse-three",
+    "opening-original",
+    "opening-up",
+    "flight-major-before",
+    "flight-major-after",
+    "flight-minor-before",
+    "flight-minor-after",
+    "offbeat-major-before",
+    "offbeat-major-after",
+    "offbeat-minor-before",
+    "offbeat-minor-after",
+    "release-major-before",
+    "release-major-after",
+    "release-minor-before",
+    "release-minor-after",
+    "support-major-before",
+    "support-major-after",
+    "support-minor-before",
+    "support-minor-after",
+    "history-pulse-short",
+    "history-pulse-full",
+    "history-line-short",
+    "history-line-full",
+    "history-organ-short",
+    "history-organ-full",
+    "history-eight-short",
+    "history-eight-full",
+    "history-sixteen-short",
+    "history-sixteen-full",
+    "history-late-bass-plain",
+    "history-late-bass-breath",
+    "history-rising-plain",
+    "history-rising-breath",
+    "history-up-plain",
+    "history-up-breath"
+  ],
+  "contrasts": {
+    "8": {
+      "notes": [
+        [
+          [
+            72,
+            23.7,
+            28.355,
+            0
+          ]
+        ],
+        [
+          [
+            72,
+            23.7,
+            26.735,
+            0
+          ],
+          [
+            72,
+            27.92,
+            28.36,
+            0
+          ]
+        ]
+      ],
+      "before": {
+        "from": 26.435862956250002,
+        "to": 26.70586295625,
+        "peak": 2.2351741790771484e-8,
+        "dbfs": -160,
+        "relative": -136.40408190810479
+      },
+      "after": {
+        "from": 26.735862956250003,
+        "to": 26.935862956250002,
+        "peak": 0.013223771005868912,
+        "dbfs": -53.46640994328921,
+        "relative": -31.271622810895302
+      },
+      "reattack": {
+        "from": 27.92,
+        "to": 28.080000000000002,
+        "peak": 0.2814350910484791,
+        "dbfs": -23.367499974522822,
+        "relative": 0.9038516330623487
+      }
+    },
+    "16": {
+      "notes": [
+        [
+          [
+            79,
+            27.77,
+            29.14,
+            0
+          ],
+          [
+            79,
+            29.44,
+            30.765,
+            0
+          ]
+        ],
+        [
+          [
+            79,
+            27.77,
+            30.765,
+            0
+          ]
+        ]
+      ],
+      "before": {
+        "from": 28.840847812499998,
+        "to": 29.110847812499998,
+        "peak": 2.9802322387695312e-8,
+        "dbfs": -160,
+        "relative": -138.96830689944034
+      },
+      "after": {
+        "from": 29.1408478125,
+        "to": 29.340847812499998,
+        "peak": 0.015468660742044449,
+        "dbfs": -47.520711112050634,
+        "relative": -19.77602414739018
+      },
+      "reattack": {
+        "from": 29.44,
+        "to": 29.6,
+        "peak": 0.19570060819387436,
+        "dbfs": -24.39627812684682,
+        "relative": -3.8842374193637363
+      }
+    }
+  },
+  "gestures": [
+    {
+      "a": "bass-plain",
+      "b": "bass-pince",
+      "start": 2.665,
+      "span": 0.53,
+      "pre": 1.1920928955078125e-7,
+      "peak": 0.3601362705230713,
+      "preFrame": 12097,
+      "rawPre": [
+        1.1920928955078125e-7,
+        1.1920928955078125e-7,
+        1.7881393432617188e-7
+      ],
+      "nullPeak": 1.4901161193847656e-7,
+      "dbfs": -23.327336803458373,
+      "relative": -3.7498855538898592
+    },
+    {
+      "a": "clause-major-stay",
+      "b": "clause-major-move",
+      "start": 12.67,
+      "span": 1.2,
+      "pre": 3.5762786865234375e-7,
+      "peak": 0.49689047038555145,
+      "preFrame": 507144,
+      "rawPre": [
+        0.00004392862319946289,
+        3.8743019104003906e-7,
+        1.4901161193847656e-7
+      ],
+      "nullPeak": 0.00004392862319946289,
+      "dbfs": -21.58575156840788,
+      "relative": 0.4365230300878428
+    },
+    {
+      "a": "clause-minor-stay",
+      "b": "clause-minor-move",
+      "start": 12.67,
+      "span": 1.2,
+      "pre": 3.5762786865234375e-7,
+      "peak": 0.49689051508903503,
+      "preFrame": 507144,
+      "rawPre": [
+        0.00004392862319946289,
+        4.76837158203125e-7,
+        7.748603820800781e-7
+      ],
+      "nullPeak": 0.00004392862319946289,
+      "dbfs": -21.585751602431856,
+      "relative": 0.4365230104715143
+    },
+    {
+      "a": "gap-major-stay",
+      "b": "gap-major-move",
+      "start": 12.46,
+      "span": 1.2,
+      "pre": 1.1920928955078125e-7,
+      "peak": 0.571195438504219,
+      "preFrame": 421848,
+      "rawPre": [
+        1.1920928955078125e-7,
+        1.1920928955078125e-7,
+        1.4901161193847656e-7
+      ],
+      "nullPeak": 1.1920928955078125e-7,
+      "dbfs": -21.30324377562086,
+      "relative": 1.1213591701508736
+    },
+    {
+      "a": "gap-minor-stay",
+      "b": "gap-minor-move",
+      "start": 12.46,
+      "span": 1.2,
+      "pre": 1.1920928955078125e-7,
+      "peak": 0.5711954534053802,
+      "preFrame": 412387,
+      "rawPre": [
+        1.7881393432617188e-7,
+        1.1920928955078125e-7,
+        1.1920928955078125e-7
+      ],
+      "nullPeak": 2.384185791015625e-7,
+      "dbfs": -21.303243770213328,
+      "relative": 1.1213591769033422
+    },
+    {
+      "a": "reference-major",
+      "b": "seventh-major",
+      "start": 3.19,
+      "span": 1.48,
+      "pre": 8.940696716308594e-8,
+      "peak": 0.4246242493391037,
+      "preFrame": 9262,
+      "rawPre": [
+        1.1920928955078125e-7,
+        1.1920928955078125e-7,
+        1.043081283569336e-7
+      ],
+      "nullPeak": 1.1920928955078125e-7,
+      "dbfs": -21.898132096191098,
+      "relative": -0.05106357160643854
+    },
+    {
+      "a": "reference-minor",
+      "b": "seventh-minor",
+      "start": 3.19,
+      "span": 1.48,
+      "pre": 8.940696716308594e-8,
+      "peak": 0.4246242344379425,
+      "preFrame": 21558,
+      "rawPre": [
+        8.940696716308594e-8,
+        1.043081283569336e-7,
+        1.1920928955078125e-7
+      ],
+      "nullPeak": 1.4901161193847656e-7,
+      "dbfs": -21.898132065971456,
+      "relative": -0.05106354858232352
+    },
+    {
+      "a": "held-up",
+      "b": "held-down",
+      "start": 16.065,
+      "span": 0.35,
+      "pre": 1.1920928955078125e-7,
+      "peak": 0.4163323789834976,
+      "preFrame": 302910,
+      "rawPre": [
+        1.341104507446289e-7,
+        2.384185791015625e-7,
+        1.7881393432617188e-7
+      ],
+      "nullPeak": 2.086162567138672e-7,
+      "dbfs": -20.160731214071713,
+      "relative": 0.3185948411491375
+    },
+    {
+      "a": "sweep-plain",
+      "b": "crush",
+      "start": 19.105,
+      "span": 1,
+      "pre": 1.4901161193847656e-7,
+      "peak": 0.5259492546319962,
+      "preFrame": 7107,
+      "rawPre": [
+        1.7881393432617188e-7,
+        2.2351741790771484e-7,
+        1.4901161193847656e-7
+      ],
+      "nullPeak": 7.450580596923828e-7,
+      "dbfs": -20.18335054047394,
+      "relative": 1.7285647645281532
+    },
+    {
+      "a": "sweep-plain",
+      "b": "passing",
+      "start": 19.105,
+      "span": 1,
+      "pre": 2.086162567138672e-7,
+      "peak": 0.5313384830951691,
+      "preFrame": 138321,
+      "rawPre": [
+        1.7881393432617188e-7,
+        1.9371509552001953e-7,
+        2.086162567138672e-7
+      ],
+      "nullPeak": 2.086162567138672e-7,
+      "dbfs": -20.30080183058892,
+      "relative": 1.4427538905068342
+    },
+    {
+      "a": "sweep-plain",
+      "b": "alternate",
+      "start": 19.105,
+      "span": 1,
+      "pre": 1.9371509552001953e-7,
+      "peak": 0.6087726652622223,
+      "preFrame": 138252,
+      "rawPre": [
+        2.384185791015625e-7,
+        2.2351741790771484e-7,
+        1.341104507446289e-7
+      ],
+      "nullPeak": 1.9371509552001953e-7,
+      "dbfs": -19.256259931888646,
+      "relative": 2.2761958775545863
+    },
+    {
+      "a": "sweep-plain",
+      "b": "redistribute",
+      "start": 19.105,
+      "span": 1,
+      "pre": 1.341104507446289e-7,
+      "peak": 0.42394621670246124,
+      "preFrame": 305271,
+      "rawPre": [
+        1.4901161193847656e-7,
+        1.4901161193847656e-7,
+        1.4901161193847656e-7
+      ],
+      "nullPeak": 1.4901161193847656e-7,
+      "dbfs": -23.556381525992673,
+      "relative": -0.8741153459071229
+    },
+    {
+      "a": "harpsichord-near",
+      "b": "harpsichord-thin",
+      "start": 11.745,
+      "span": 0.44,
+      "pre": 1.1920928955078125e-7,
+      "peak": 0.6346263438463211,
+      "preFrame": 387208,
+      "rawPre": [
+        1.1920928955078125e-7,
+        1.1920928955078125e-7,
+        1.1920928955078125e-7
+      ],
+      "nullPeak": 2.384185791015625e-7,
+      "dbfs": -20.583100244684847,
+      "relative": 0.9978477217816363
+    },
+    {
+      "a": "harpsichord-shift",
+      "b": "harpsichord-breath",
+      "start": 11.745,
+      "span": 0.44,
+      "pre": 8.940696716308594e-8,
+      "peak": 0.014739593956619501,
+      "preFrame": 128814,
+      "rawPre": [
+        1.1920928955078125e-7,
+        1.1920928955078125e-7,
+        1.4901161193847656e-7
+      ],
+      "nullPeak": 1.4901161193847656e-7,
+      "dbfs": -52.86358403207946,
+      "relative": -31.33986164265963
+    },
+    {
+      "a": "pulse-1",
+      "b": "pulse-2",
+      "start": 0,
+      "span": 2.3,
+      "pre": 0,
+      "peak": 0.5581975430250168,
+      "preFrame": -1,
+      "rawPre": [
+        0,
+        0,
+        0
+      ],
+      "nullPeak": 1.1920928955078125e-7,
+      "dbfs": -21.921053070078663,
+      "relative": -0.2756466817038817
+    },
+    {
+      "a": "pulse-2",
+      "b": "pulse-3",
+      "start": 0,
+      "span": 2.3,
+      "pre": 0,
+      "peak": 0.5435824543237686,
+      "preFrame": -1,
+      "rawPre": [
+        0,
+        0,
+        0
+      ],
+      "nullPeak": 1.1920928955078125e-7,
+      "dbfs": -21.694468794809495,
+      "relative": -0.5269205522917682
+    },
+    {
+      "a": "pulse-3",
+      "b": "pulse-1",
+      "start": 0,
+      "span": 2.3,
+      "pre": 0,
+      "peak": 0.51765076816082,
+      "preFrame": -1,
+      "rawPre": [
+        0,
+        0,
+        0
+      ],
+      "nullPeak": 1.1920928955078125e-7,
+      "dbfs": -22.60096632020096,
+      "relative": -1.1491881381382905
+    },
+    {
+      "a": "return-8-hidden",
+      "b": "return-8-full",
+      "start": 9.43,
+      "span": 0.8700299999999999,
+      "pre": 1.7881393432617188e-7,
+      "peak": 0.40395616739988327,
+      "preFrame": 388727,
+      "rawPre": [
+        2.384185791015625e-7,
+        1.7881393432617188e-7,
+        1.7881393432617188e-7
+      ],
+      "nullPeak": 2.384185791015625e-7,
+      "dbfs": -21.913956144038803,
+      "relative": 0.08354011925892865
+    },
+    {
+      "a": "return-16-hidden",
+      "b": "return-16-full",
+      "start": 17.87,
+      "span": 0.7598619999999983,
+      "pre": 6.258487701416016e-7,
+      "peak": 0.625993475317955,
+      "preFrame": 682996,
+      "rawPre": [
+        6.258487701416016e-7,
+        5.960464477539062e-7,
+        6.258487701416016e-7
+      ],
+      "nullPeak": 3.5762786865234375e-7,
+      "dbfs": -19.614250934084684,
+      "relative": 1.6726150716936894
+    },
+    {
+      "a": "return-answer-hidden",
+      "b": "return-answer-full",
+      "start": 16.025,
+      "span": 0.9170300000000005,
+      "pre": 6.556510925292969e-7,
+      "peak": 0.6314593553543091,
+      "preFrame": 463482,
+      "rawPre": [
+        5.066394805908203e-7,
+        3.2782554626464844e-7,
+        6.556510925292969e-7
+      ],
+      "nullPeak": 6.556510925292969e-7,
+      "dbfs": -18.542008760978504,
+      "relative": 2.089456891738983
+    },
+    {
+      "a": "fast-major-strike",
+      "b": "fast-major-hold",
+      "start": 4.735,
+      "span": 2.1,
+      "pre": 1.4901161193847656e-7,
+      "peak": 0.5456539541482925,
+      "preFrame": 87372,
+      "rawPre": [
+        1.4901161193847656e-7,
+        1.7881393432617188e-7,
+        1.7881393432617188e-7
+      ],
+      "nullPeak": 1.7881393432617188e-7,
+      "dbfs": -23.60614421889016,
+      "relative": -1.0560037433589544
+    },
+    {
+      "a": "fast-minor-strike",
+      "b": "fast-minor-hold",
+      "start": 4.735,
+      "span": 2.1,
+      "pre": 1.4901161193847656e-7,
+      "peak": 0.660928338766098,
+      "preFrame": 87608,
+      "rawPre": [
+        1.4901161193847656e-7,
+        1.7881393432617188e-7,
+        2.086162567138672e-7
+      ],
+      "nullPeak": 2.086162567138672e-7,
+      "dbfs": -21.88784888772938,
+      "relative": 0.37431123293868085
+    },
+    {
+      "a": "pulse-dotted",
+      "b": "pulse-even",
+      "start": 0,
+      "span": 1.35,
+      "pre": 0,
+      "peak": 0.36138494312763214,
+      "preFrame": -1,
+      "rawPre": [
+        0,
+        0,
+        0
+      ],
+      "nullPeak": 2.980232238769531e-7,
+      "dbfs": -24.75681674766315,
+      "relative": -2.687807431847342
+    },
+    {
+      "a": "pulse-even",
+      "b": "pulse-three",
+      "start": 0,
+      "span": 1.35,
+      "pre": 0,
+      "peak": 0.43905919790267944,
+      "preFrame": -1,
+      "rawPre": [
+        0,
+        0,
+        0
+      ],
+      "nullPeak": 1.1920928955078125e-7,
+      "dbfs": -22.256589731984867,
+      "relative": -0.13343822327579716
+    },
+    {
+      "a": "pulse-three",
+      "b": "pulse-dotted",
+      "start": 0,
+      "span": 1.35,
+      "pre": 0,
+      "peak": 0.402175635099411,
+      "preFrame": -1,
+      "rawPre": [
+        0,
+        0,
+        0
+      ],
+      "nullPeak": 2.384185791015625e-7,
+      "dbfs": -23.23694617861975,
+      "relative": -1.1366122259678222
+    },
+    {
+      "a": "opening-original",
+      "b": "opening-up",
+      "start": 0,
+      "span": 0.4,
+      "pre": 0,
+      "peak": 0.33806854486465454,
+      "preFrame": -1,
+      "rawPre": [
+        0,
+        0,
+        0
+      ],
+      "nullPeak": 8.940696716308594e-8,
+      "dbfs": -22.418383679980177,
+      "relative": -2.1528552154405514
+    },
+    {
+      "a": "flight-major-before",
+      "b": "flight-major-after",
+      "start": 4.49,
+      "span": 2,
+      "instrument": "organ",
+      "pre": 1.7881393432617188e-7,
+      "peak": 0.3098828699439764,
+      "preFrame": 129362,
+      "rawPre": [
+        2.086162567138672e-7,
+        1.7881393432617188e-7,
+        1.7881393432617188e-7
+      ],
+      "nullPeak": 5.21540641784668e-7,
+      "dbfs": -20.47983335919185,
+      "relative": -0.6175355876923837
+    },
+    {
+      "a": "flight-minor-before",
+      "b": "flight-minor-after",
+      "start": 4.49,
+      "span": 2,
+      "instrument": "organ",
+      "pre": 1.7881393432617188e-7,
+      "peak": 0.35758963227272034,
+      "preFrame": 129360,
+      "rawPre": [
+        2.086162567138672e-7,
+        1.7881393432617188e-7,
+        2.086162567138672e-7
+      ],
+      "nullPeak": 5.21540641784668e-7,
+      "dbfs": -19.87833001855633,
+      "relative": 0.010976443786861047
+    },
+    {
+      "a": "offbeat-major-before",
+      "b": "offbeat-major-after",
+      "start": 4.98,
+      "span": 2,
+      "pre": 3.8743019104003906e-7,
+      "peak": 0.5280943661928177,
+      "preFrame": 30521,
+      "rawPre": [
+        4.6193599700927734e-7,
+        4.3213367462158203e-7,
+        4.470348358154297e-7
+      ],
+      "nullPeak": 4.3213367462158203e-7,
+      "dbfs": -23.0147677851523,
+      "relative": -0.6648413924615568
+    },
+    {
+      "a": "offbeat-minor-before",
+      "b": "offbeat-minor-after",
+      "start": 4.975,
+      "span": 2,
+      "pre": 2.384185791015625e-7,
+      "peak": 0.5919416546821594,
+      "preFrame": 135395,
+      "rawPre": [
+        1.4901161193847656e-7,
+        6.556510925292969e-7,
+        2.384185791015625e-7
+      ],
+      "nullPeak": 6.407499313354492e-7,
+      "dbfs": -20.949324544339248,
+      "relative": 1.1949926216183588
+    },
+    {
+      "a": "release-major-before",
+      "b": "release-major-after",
+      "start": 4.505,
+      "span": 2,
+      "instrument": "organ",
+      "pre": 1.1920928955078125e-7,
+      "peak": 0.3547268956899643,
+      "preFrame": 61545,
+      "rawPre": [
+        2.5331974029541016e-7,
+        6.854534149169922e-7,
+        1.1920928955078125e-7
+      ],
+      "nullPeak": 6.854534149169922e-7,
+      "dbfs": -21.289062346047203,
+      "relative": -1.6932558095988215
+    },
+    {
+      "a": "release-minor-before",
+      "b": "release-minor-after",
+      "start": 4.505,
+      "span": 2,
+      "instrument": "organ",
+      "pre": 2.384185791015625e-7,
+      "peak": 0.3547268658876419,
+      "preFrame": 15301,
+      "rawPre": [
+        7.152557373046875e-7,
+        1.1920928955078125e-7,
+        6.854534149169922e-7
+      ],
+      "nullPeak": 7.152557373046875e-7,
+      "dbfs": -21.33050381652729,
+      "relative": -1.7477856185965812
+    },
+    {
+      "a": "support-major-before",
+      "b": "support-major-after",
+      "start": 4.61,
+      "span": 2,
+      "instrument": "organ",
+      "pre": 8.940696716308594e-8,
+      "peak": 0.43047234416007996,
+      "preFrame": 83101,
+      "rawPre": [
+        1.7881393432617188e-7,
+        5.21540641784668e-7,
+        4.917383193969727e-7
+      ],
+      "nullPeak": 7.152557373046875e-7,
+      "dbfs": -18.329066972230123,
+      "relative": 1.5109879294425232
+    },
+    {
+      "a": "support-minor-before",
+      "b": "support-minor-after",
+      "start": 4.61,
+      "span": 2,
+      "instrument": "organ",
+      "pre": 1.1920928955078125e-7,
+      "peak": 0.3429737538099289,
+      "preFrame": 64399,
+      "rawPre": [
+        5.21540641784668e-7,
+        1.1920928955078125e-7,
+        8.940696716308594e-8
+      ],
+      "nullPeak": 5.066394805908203e-7,
+      "dbfs": -19.266988799463554,
+      "relative": 0.6086171791401194
+    },
+    {
+      "a": "history-pulse-short",
+      "b": "history-pulse-full",
+      "start": 11.455,
+      "span": 0.8729569999999995,
+      "pre": 4.76837158203125e-7,
+      "peak": 0.5953975915908813,
+      "preFrame": 408627,
+      "rawPre": [
+        0.000046819448471069336,
+        2.980232238769531e-7,
+        0.000046819448471069336
+      ],
+      "nullPeak": 0.000046819448471069336,
+      "dbfs": -20.77213823942592,
+      "relative": 0.7508963867832672
+    },
+    {
+      "a": "history-line-short",
+      "b": "history-line-full",
+      "start": 17.815,
+      "span": 0.9347069999999995,
+      "pre": 2.980232238769531e-7,
+      "peak": 0.44838757812976837,
+      "preFrame": 41800,
+      "rawPre": [
+        3.2782554626464844e-7,
+        3.2782554626464844e-7,
+        3.2782554626464844e-7
+      ],
+      "nullPeak": 1.7881393432617188e-7,
+      "dbfs": -21.056847048414937,
+      "relative": 0.6328261104068331
+    },
+    {
+      "a": "history-organ-short",
+      "b": "history-organ-full",
+      "start": 25.555,
+      "span": 1.7075479999999992,
+      "instrument": "organ",
+      "pre": 1.4901161193847656e-7,
+      "peak": 0.432378426194191,
+      "preFrame": 688907,
+      "rawPre": [
+        1.7881393432617188e-7,
+        8.940696716308594e-7,
+        2.384185791015625e-7
+      ],
+      "nullPeak": 8.940696716308594e-7,
+      "dbfs": -17.421635711036867,
+      "relative": 2.06404717133527
+    },
+    {
+      "a": "history-eight-short",
+      "b": "history-eight-full",
+      "start": 26.175,
+      "span": 0.9922189999999986,
+      "pre": 5.662441253662109e-7,
+      "peak": 0.34706995636224747,
+      "preFrame": 157069,
+      "rawPre": [
+        3.5762786865234375e-7,
+        0.000001341104507446289,
+        0.0000012516975402832031
+      ],
+      "nullPeak": 0.000001341104507446289,
+      "dbfs": -26.89836641086595,
+      "relative": -3.8078303905242716
+    },
+    {
+      "a": "history-sixteen-short",
+      "b": "history-sixteen-full",
+      "start": 26.175,
+      "span": 0.9922189999999986,
+      "pre": 0.0000012814998626708984,
+      "peak": 0.34706995636224747,
+      "preFrame": 1093734,
+      "rawPre": [
+        0.000001341104507446289,
+        7.748603820800781e-7,
+        7.748603820800781e-7
+      ],
+      "nullPeak": 0.000001341104507446289,
+      "dbfs": -26.898366342443353,
+      "relative": -3.8078303789823487
+    },
+    {
+      "a": "history-late-bass-plain",
+      "b": "history-late-bass-breath",
+      "start": 3.565,
+      "span": 0.46,
+      "instrument": "organ",
+      "pre": 1.1920928955078125e-7,
+      "peak": 0.25870274007320404,
+      "preFrame": 41282,
+      "rawPre": [
+        1.4901161193847656e-7,
+        1.4901161193847656e-7,
+        1.4901161193847656e-7
+      ],
+      "nullPeak": 2.5331974029541016e-7,
+      "dbfs": -19.029824225975606,
+      "relative": 1.4395528565908544
+    },
+    {
+      "a": "history-rising-plain",
+      "b": "history-rising-breath",
+      "start": 5.06,
+      "span": 0.46,
+      "instrument": "organ",
+      "pre": 1.1920928955078125e-7,
+      "peak": 0.25972964614629745,
+      "preFrame": 67141,
+      "rawPre": [
+        1.1920928955078125e-7,
+        1.1920928955078125e-7,
+        1.1920928955078125e-7
+      ],
+      "nullPeak": 1.1920928955078125e-7,
+      "dbfs": -20.51969766414837,
+      "relative": -0.2489818158171163
+    },
+    {
+      "a": "history-up-plain",
+      "b": "history-up-breath",
+      "start": 5.315,
+      "span": 0.46,
+      "instrument": "organ",
+      "pre": 1.4901161193847656e-7,
+      "peak": 0.44485147297382355,
+      "preFrame": 199216,
+      "rawPre": [
+        1.4901161193847656e-7,
+        1.4901161193847656e-7,
+        1.4901161193847656e-7
+      ],
+      "nullPeak": 1.1920928955078125e-7,
+      "dbfs": -16.780231171637816,
+      "relative": 2.4647733104724416
+    }
+  ]
+}

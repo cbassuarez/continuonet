@@ -1,0 +1,5 @@
+# First bounded counterfactual
+
+The five backward failures all reject a parallel fifth entering the 763. The ordinary graph edge has nonzero weight, so preserve the separate counterpoint veto. Inspect the exact old grip just before the failing 763, before its keys exist. When the only violation is this incoming parallel, search that one layer in order of shared exact keys, movement and lexical pitch. Keep the same pitch-class set, all original required movements, the previous carry and the earlier outgoing grip. Admit only an unbroken native graph with no global counterpoint or marking regression, then let the unmodified solver play it. Keep the existing retry order and recipe.
+
+In the remaining seed the 480-tick harmony loses the minor third at the 96-tick checkpoint. Inside the full-score reservation, protect the entry of the resolved third in a short (at most half a quarter) arrival. Retain any existing obligations and require the same native checks. These two mechanisms have disjoint opportunities here. Apply the same code to all six cases once, report failures and costs separately and keep the unmodified replay as rival.

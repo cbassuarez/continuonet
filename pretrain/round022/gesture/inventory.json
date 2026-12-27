@@ -1,0 +1,143 @@
+{
+ "gestures": {
+  "all_grips": 5706,
+  "independent_new_takes": 0,
+  "mr01_shapes": 346,
+  "mr04_rows": {
+   "crush": 63,
+   "return": 55,
+   "single": 48
+  },
+  "mr09_corpus": 65,
+  "previous_positions": 9166,
+  "prior_triplet_same_first_attack_order_and_timing": {
+   "compact": 769,
+   "down": 5,
+   "irregular": 87,
+   "up": 642
+  },
+  "relative_rank_orderings": 34,
+  "repeated_positions": 3378,
+  "roll_sizes": {
+   "2": 754,
+   "3": 1998,
+   "4": 153,
+   "5": 5
+  },
+  "rolls": 2910,
+  "three_key_rolls": 1998,
+  "train_player_count": 7,
+  "train_positions": 3435,
+  "train_sources": 105,
+  "training_kinds": {
+   "compact": 2675,
+   "down": 6,
+   "irregular": 93,
+   "up": 661
+  },
+  "training_works": 3,
+  "turns": 824
+ },
+ "inputs": {
+  "lab/instrument.json": "34b8dd896cf0f3e813be479a982567fe6a7e310a3ec21d53bef946fc1204246b",
+  "local/micro-data/scan-audit.json": "76429211126d10072a612ac18a78e41b0a11d12d2c9cd2690db5550569e329d7",
+  "local/micro-data/scan-sources.json": "40159efe5a7ca3386e957ff8ab45576276612e2411d64e853bc277972798de70",
+  "local/micro-data/scan.jsonl": "25b9fd3d9cc8710c233019153372ea040da1bc33fb1f38ed18b6f405aa1459ba",
+  "local/pretrain/round-009/audio-player/instrument/samples.json": "2f8cccba5da1c21441c9db9a9193769cd3b964e4deb0096ad2b43f558bbd6690",
+  "local/pretrain/round-021/trial/models/touch.json": "54ec0d3e66b829d40779c347a5b9f6bc48e1fe462c5a680398ccbe497d84c9f6",
+  "local/pretrain/round-021/trial/mr06/gestures.json": "5aa197ab3f736f62db1fb0054cd19c28a20d2a4e28b8a9bc448453df9fb68be5",
+  "local/pretrain/round-021/trial/mr06/rules09.json": "5d51224618df5c3845cb75ca779e6400b545d2c35b030ac6ed86eb4ee97e5df5",
+  "local/pretrain/round-021/trial/mr06/timing.json": "b1902761b3fef4712661d92f3fe52752770e874270d044aafa1faa5442c1d42e",
+  "local/round022/gesture/rows.jsonl": "7c29769b84f1e339f532b9e5693b01ac4b99af494093e9f5e1a2fdb274847f70",
+  "local/work/bank/english.json": "7da7af25bbe37d26a50bc371988a758c12e5118f6cab956c3c2803536607c2be",
+  "local/work/timing20/external.json": "fae4d17d0c5d43824e97e1e322217570dd86947f521f2bbd3ecc47ef46948b50",
+  "local/work/timing20/timing.json": "4c42aaba889dc555be941f7520b2fe01d97054e0cffe5819643829469c7549d5",
+  "player/instrument/samples.json": "2f8cccba5da1c21441c9db9a9193769cd3b964e4deb0096ad2b43f558bbd6690",
+  "player/models/touch.json": "54ec0d3e66b829d40779c347a5b9f6bc48e1fe462c5a680398ccbe497d84c9f6",
+  "player/models/touches.json": "2f2b07f297c821ad515b4fe1c7dd8b73d52c3725101115f63c1cd8d94d1832fd"
+ },
+ "instrument": {
+  "catalogue_only_outside_lab": 3,
+  "classes": {
+   "harpsichord": {
+    "pitch_shifts": {
+     "-1": 1,
+     "0": 25,
+     "1": 25
+    },
+    "roots": 25
+   },
+   "organ4": {
+    "pitch_shifts": {
+     "-1": 1,
+     "0": 25,
+     "1": 25
+    },
+    "roots": 25
+   },
+   "organ8": {
+    "pitch_shifts": {
+     "-1": 1,
+     "0": 25,
+     "1": 25
+    },
+    "roots": 25
+   },
+   "release": {
+    "pitch_shifts": {
+     "-1": 2,
+     "0": 25,
+     "1": 24
+    },
+    "roots": 25
+   }
+  },
+  "license": "VCSL CC0, see player/SOURCES.md",
+  "old_english_additional_local": 0,
+  "old_english_manifest": 28,
+  "old_english_shared": 21,
+  "old_english_wav": 21,
+  "physical_keys": 51,
+  "unique_sources": 100,
+  "vcsl_commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "versions": {
+   "cache": {
+    "bytes": 52303462,
+    "manifest": "92e59980c0d9a9b2adaf567a9e2f507659f6ced4c04f9673f727092d665907e4",
+    "unique": 100
+   },
+   "lab": {
+    "bytes": 5433041,
+    "manifest": "9866c7ce0f9b693447dabc4211c2285355122ae621569bfb39f725985de631dd",
+    "unique": 100
+   }
+  }
+ },
+ "recordings": {
+  "all_core": 5761,
+  "all_rows": 20389,
+  "artist_names": 22,
+  "license_index": "local/micro-data/scan-sources.json, see player/SOURCES.md and pretrain/microrhythm/README.md",
+  "new_to_project": 0,
+  "previous_v20_train": 1841,
+  "seconds": 111901.41075,
+  "sources": 697,
+  "sources_beyond_v20": 2,
+  "training_core": {
+   "artists": 13,
+   "exact_previous_train": 1217,
+   "rows": 3614,
+   "tracks": 386,
+   "unique": 3614
+  },
+  "training_exploratory": {
+   "artists": 13,
+   "exact_previous_train": 1,
+   "rows": 9355,
+   "tracks": 417,
+   "unique": 9355
+  },
+  "unique_track_hashes": 697,
+  "unique_v20_sources": 695
+ }
+}

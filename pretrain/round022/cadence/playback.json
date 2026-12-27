@@ -1,0 +1,2819 @@
+{
+  "code": {
+    "check.py": "3561cf154c0c74b43b713792c795c20ed9d6c9ced589f2b5cc99a247bfd183ed",
+    "policy.py": "1cc7b0dece97204b9383a2da7141f7a533e7da484d23a6a502acb3412825ca5c",
+    "probe.py": "02d26177cbad1c860faed384f49aa92bf1d7d0571cf217d4fd366e9239df8168",
+    "worker.py": "eca51a9ec1970ad74d6f8eccf2ad1d7f421c2a8ae5a33d66b3d609b6eca60685"
+  },
+  "counters": {
+    "clock_changed": 0,
+    "clock_declined": 11,
+    "clock_offered": 14,
+    "clock_success": 33,
+    "first_changed": 0,
+    "first_declined": 0,
+    "first_offered": 0,
+    "first_success": 33,
+    "learned_changed": 2,
+    "learned_declined": 11,
+    "learned_differs_clock": 2,
+    "learned_offered": 14,
+    "learned_success": 33,
+    "rules_changed": 5,
+    "rules_declined": 11,
+    "rules_offered": 14,
+    "rules_success": 33
+  },
+  "reference": {
+    "legacy06.py": "f085a8f8455bff33521ab5094232427ad3549949f5a4967b63804dcae9ef62f5",
+    "mr06/mr09.py": "dcaf7a36fbe857b06297458fc911346bbb6eb60b773770ec1137297debfee452",
+    "mr06/perform.py": "df8909b4e6e4993d796b03ef832d9a6cf1eede21b7ec9ca893b04fb2631a6451",
+    "mr06/voice20.py": "7664096309ab53e9b2657bec24a42e098a6a2017f08d4681b535e621b15d5bcd",
+    "play.py": "ab7a6fd6230f7e13b9ffc6ea872c453a176058c93b4737aec954d3b272dd2c27",
+    "reader.py": "62760b032a7a9fb6d0d58dc0d9cd0cbce1c76de693fe1ae43525e929323aa3d2"
+  },
+  "rows": [
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71102,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:85n3*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 27,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "3d2c912bdd7dd507c61e8a5006a7c04cbba8a90fa8785151e10f422f2957c424",
+          "offered": true
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 27,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "3d2c912bdd7dd507c61e8a5006a7c04cbba8a90fa8785151e10f422f2957c424",
+          "offered": false
+        },
+        "learned": {
+          "changed": true,
+          "errors": [],
+          "events": 25,
+          "faults": [],
+          "gestures": [
+            [
+              1,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "44b0a187365ee84b3ed9a8840728e6eff0932f067cd0ab6bcdce2591371408bd",
+          "offered": true
+        },
+        "rules": {
+          "changed": true,
+          "errors": [],
+          "events": 25,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "d853bd7b3eac05ea99ab218f908f843c0235f8c4362777543384f4a4f25c7e6b",
+          "offered": true
+        }
+      },
+      "tag": "major-71102"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71103,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:85n3*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 32,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "e7bb7d34032e04c2a78902d450d17fcd21047e4026de794b39560135a8fdb889",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 32,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "e7bb7d34032e04c2a78902d450d17fcd21047e4026de794b39560135a8fdb889",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 32,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "e7bb7d34032e04c2a78902d450d17fcd21047e4026de794b39560135a8fdb889",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 32,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "e7bb7d34032e04c2a78902d450d17fcd21047e4026de794b39560135a8fdb889",
+          "offered": false
+        }
+      },
+      "tag": "major-71103"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71104,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:85n3*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [
+            "third line",
+            "sixth line"
+          ],
+          "events": 20,
+          "faults": [
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "d79e95f9e572505df607c6855f49bf7d67905e57645698a9c0e037d9090f5daf",
+          "offered": true
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 20,
+          "faults": [
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "d79e95f9e572505df607c6855f49bf7d67905e57645698a9c0e037d9090f5daf",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [
+            "third line",
+            "sixth line"
+          ],
+          "events": 20,
+          "faults": [
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "d79e95f9e572505df607c6855f49bf7d67905e57645698a9c0e037d9090f5daf",
+          "offered": true
+        },
+        "rules": {
+          "changed": false,
+          "errors": [
+            "third line",
+            "sixth line"
+          ],
+          "events": 20,
+          "faults": [
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "d79e95f9e572505df607c6855f49bf7d67905e57645698a9c0e037d9090f5daf",
+          "offered": true
+        }
+      },
+      "tag": "major-71104"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71105,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:85n3*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [
+            "third line",
+            "sixth line"
+          ],
+          "events": 22,
+          "faults": [
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "7baa328fc1bb9afadb5ec9231a9efc62d9dda7fe92d9c4d25567a8d984b2bda1",
+          "offered": true
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 22,
+          "faults": [
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "7baa328fc1bb9afadb5ec9231a9efc62d9dda7fe92d9c4d25567a8d984b2bda1",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [
+            "third line",
+            "sixth line"
+          ],
+          "events": 22,
+          "faults": [
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "7baa328fc1bb9afadb5ec9231a9efc62d9dda7fe92d9c4d25567a8d984b2bda1",
+          "offered": true
+        },
+        "rules": {
+          "changed": false,
+          "errors": [
+            "third line",
+            "sixth line"
+          ],
+          "events": 22,
+          "faults": [
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "7baa328fc1bb9afadb5ec9231a9efc62d9dda7fe92d9c4d25567a8d984b2bda1",
+          "offered": true
+        }
+      },
+      "tag": "major-71105"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71106,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:85n3*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 22,
+          "faults": [],
+          "gestures": [
+            [
+              1,
+              "turn",
+              4
+            ],
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "d3da710932372e21f09181dc3cf23a8230b271c5eff5cc636b36cb8c7f8c2f36",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 22,
+          "faults": [],
+          "gestures": [
+            [
+              1,
+              "turn",
+              4
+            ],
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "d3da710932372e21f09181dc3cf23a8230b271c5eff5cc636b36cb8c7f8c2f36",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 22,
+          "faults": [],
+          "gestures": [
+            [
+              1,
+              "turn",
+              4
+            ],
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "d3da710932372e21f09181dc3cf23a8230b271c5eff5cc636b36cb8c7f8c2f36",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 22,
+          "faults": [],
+          "gestures": [
+            [
+              1,
+              "turn",
+              4
+            ],
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "d3da710932372e21f09181dc3cf23a8230b271c5eff5cc636b36cb8c7f8c2f36",
+          "offered": false
+        }
+      },
+      "tag": "major-71106"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71107,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:85n3*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 24,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "d7cb40ba5a3002bb2d7e6726f479139f944d746a1452e08228712ff164e0af7d",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 24,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "d7cb40ba5a3002bb2d7e6726f479139f944d746a1452e08228712ff164e0af7d",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 24,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "d7cb40ba5a3002bb2d7e6726f479139f944d746a1452e08228712ff164e0af7d",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 24,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "d7cb40ba5a3002bb2d7e6726f479139f944d746a1452e08228712ff164e0af7d",
+          "offered": false
+        }
+      },
+      "tag": "major-71107"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71108,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:85n3*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 29,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "ed4a60259f43849843799a51eac167ffeb47891c1b6de72b77199d65d5ce0882",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 29,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "ed4a60259f43849843799a51eac167ffeb47891c1b6de72b77199d65d5ce0882",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 29,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "ed4a60259f43849843799a51eac167ffeb47891c1b6de72b77199d65d5ce0882",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 29,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "ed4a60259f43849843799a51eac167ffeb47891c1b6de72b77199d65d5ce0882",
+          "offered": false
+        }
+      },
+      "tag": "major-71108"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71109,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:85n3*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 19,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "1f051859816474e6062e19a3806cdce22c6ef330f77143a28d2c2ce33901911b",
+          "offered": true
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 19,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "1f051859816474e6062e19a3806cdce22c6ef330f77143a28d2c2ce33901911b",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 19,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "1f051859816474e6062e19a3806cdce22c6ef330f77143a28d2c2ce33901911b",
+          "offered": true
+        },
+        "rules": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 19,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "1f051859816474e6062e19a3806cdce22c6ef330f77143a28d2c2ce33901911b",
+          "offered": true
+        }
+      },
+      "tag": "major-71109"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71110,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:85n3*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 20,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "7c303221212c7bba19db7cabaf41c394a4ee3478c43f2236b5cf7b5f86123f6b",
+          "offered": true
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 20,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "7c303221212c7bba19db7cabaf41c394a4ee3478c43f2236b5cf7b5f86123f6b",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 20,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "7c303221212c7bba19db7cabaf41c394a4ee3478c43f2236b5cf7b5f86123f6b",
+          "offered": true
+        },
+        "rules": {
+          "changed": true,
+          "errors": [],
+          "events": 18,
+          "faults": [],
+          "gestures": [
+            [
+              1,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "abed7a456456469f3b4f1100b8ed9f1041d7c35ea20a7c861449d85580862936",
+          "offered": true
+        }
+      },
+      "tag": "major-71110"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71111,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:85n3*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 27,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "fac5770f293fb2c7c924e077e19dd687da7d22c0b2dda241e06d35879fe7ce8f",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 27,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "fac5770f293fb2c7c924e077e19dd687da7d22c0b2dda241e06d35879fe7ce8f",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 27,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "fac5770f293fb2c7c924e077e19dd687da7d22c0b2dda241e06d35879fe7ce8f",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 27,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "fac5770f293fb2c7c924e077e19dd687da7d22c0b2dda241e06d35879fe7ce8f",
+          "offered": false
+        }
+      },
+      "tag": "major-71111"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71112,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:85n3*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 24,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "96123c584779f32603e6e37a82e28cc8a9bdc1c9b8fdea9c79b4171220e28b6c",
+          "offered": true
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 24,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "96123c584779f32603e6e37a82e28cc8a9bdc1c9b8fdea9c79b4171220e28b6c",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 24,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "96123c584779f32603e6e37a82e28cc8a9bdc1c9b8fdea9c79b4171220e28b6c",
+          "offered": true
+        },
+        "rules": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 24,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "96123c584779f32603e6e37a82e28cc8a9bdc1c9b8fdea9c79b4171220e28b6c",
+          "offered": true
+        }
+      },
+      "tag": "major-71112"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71113,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:85n3*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 23,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              2
+            ],
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "2a958d49e062542ed7deb7bbf6219d079a81d78888580f5432cb657dc1d31e08",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 23,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              2
+            ],
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "2a958d49e062542ed7deb7bbf6219d079a81d78888580f5432cb657dc1d31e08",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 23,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              2
+            ],
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "2a958d49e062542ed7deb7bbf6219d079a81d78888580f5432cb657dc1d31e08",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 23,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              2
+            ],
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "2a958d49e062542ed7deb7bbf6219d079a81d78888580f5432cb657dc1d31e08",
+          "offered": false
+        }
+      },
+      "tag": "major-71113"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71102,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:853*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 27,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "2146608220804185ce1ded0a5c7bc8c8831a17c2141a0913f7bd93b051989976",
+          "offered": true
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 27,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "2146608220804185ce1ded0a5c7bc8c8831a17c2141a0913f7bd93b051989976",
+          "offered": false
+        },
+        "learned": {
+          "changed": true,
+          "errors": [],
+          "events": 25,
+          "faults": [],
+          "gestures": [
+            [
+              1,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "8b47516a684ff6aaa891e1942ce4c1d609928f17e4bfc7c5a180b3f4ee8b9fdf",
+          "offered": true
+        },
+        "rules": {
+          "changed": true,
+          "errors": [],
+          "events": 25,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "b7a5b74d1e5abd90dcca6fd88216d2670a99060589b652a14584abe223b0be81",
+          "offered": true
+        }
+      },
+      "tag": "minor-71102"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71103,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:853*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 32,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "30d347932fd58b8b812c3713e1097f2190b377c0ca6917f40f953e92236b99d2",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 32,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "30d347932fd58b8b812c3713e1097f2190b377c0ca6917f40f953e92236b99d2",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 32,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "30d347932fd58b8b812c3713e1097f2190b377c0ca6917f40f953e92236b99d2",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 32,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "30d347932fd58b8b812c3713e1097f2190b377c0ca6917f40f953e92236b99d2",
+          "offered": false
+        }
+      },
+      "tag": "minor-71103"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71104,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:853*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [
+            "third line",
+            "sixth line"
+          ],
+          "events": 20,
+          "faults": [
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "fc5062fe23437e65c845d2b97004b4511f84b2d12224bea14983710d742a8dae",
+          "offered": true
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 20,
+          "faults": [
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "fc5062fe23437e65c845d2b97004b4511f84b2d12224bea14983710d742a8dae",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [
+            "third line",
+            "sixth line"
+          ],
+          "events": 20,
+          "faults": [
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "fc5062fe23437e65c845d2b97004b4511f84b2d12224bea14983710d742a8dae",
+          "offered": true
+        },
+        "rules": {
+          "changed": false,
+          "errors": [
+            "third line",
+            "sixth line"
+          ],
+          "events": 20,
+          "faults": [
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "fc5062fe23437e65c845d2b97004b4511f84b2d12224bea14983710d742a8dae",
+          "offered": true
+        }
+      },
+      "tag": "minor-71104"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71105,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:853*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 23,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "14a084b3b6a155f04a92a58629074f52eef555a7df9817264de519ec344695ec",
+          "offered": true
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 23,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "14a084b3b6a155f04a92a58629074f52eef555a7df9817264de519ec344695ec",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 23,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "14a084b3b6a155f04a92a58629074f52eef555a7df9817264de519ec344695ec",
+          "offered": true
+        },
+        "rules": {
+          "changed": false,
+          "errors": [
+            "third line",
+            "sixth line",
+            "changed prefix"
+          ],
+          "events": 23,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              0,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "14a084b3b6a155f04a92a58629074f52eef555a7df9817264de519ec344695ec",
+          "offered": true
+        }
+      },
+      "tag": "minor-71105"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71106,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:853*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 22,
+          "faults": [],
+          "gestures": [
+            [
+              1,
+              "turn",
+              4
+            ],
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "97528536774ef90a9b9d9ed2a352db3463b72ab3e570d043ae91340c12850d9d",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 22,
+          "faults": [],
+          "gestures": [
+            [
+              1,
+              "turn",
+              4
+            ],
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "97528536774ef90a9b9d9ed2a352db3463b72ab3e570d043ae91340c12850d9d",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 22,
+          "faults": [],
+          "gestures": [
+            [
+              1,
+              "turn",
+              4
+            ],
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "97528536774ef90a9b9d9ed2a352db3463b72ab3e570d043ae91340c12850d9d",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 22,
+          "faults": [],
+          "gestures": [
+            [
+              1,
+              "turn",
+              4
+            ],
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "97528536774ef90a9b9d9ed2a352db3463b72ab3e570d043ae91340c12850d9d",
+          "offered": false
+        }
+      },
+      "tag": "minor-71106"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71107,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:853*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 24,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "23279faad3253a653127084d51c406825072e3adc1c18e7acd41a29cc8f1a937",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 24,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "23279faad3253a653127084d51c406825072e3adc1c18e7acd41a29cc8f1a937",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 24,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "23279faad3253a653127084d51c406825072e3adc1c18e7acd41a29cc8f1a937",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 24,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "23279faad3253a653127084d51c406825072e3adc1c18e7acd41a29cc8f1a937",
+          "offered": false
+        }
+      },
+      "tag": "minor-71107"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71108,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:853*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 29,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "d23925af20f7b83fa6dbea056336d0f4a95e93112cf3c28594da0b382b4eee96",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 29,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "d23925af20f7b83fa6dbea056336d0f4a95e93112cf3c28594da0b382b4eee96",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 29,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "d23925af20f7b83fa6dbea056336d0f4a95e93112cf3c28594da0b382b4eee96",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 29,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "d23925af20f7b83fa6dbea056336d0f4a95e93112cf3c28594da0b382b4eee96",
+          "offered": false
+        }
+      },
+      "tag": "minor-71108"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71109,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:853*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 19,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "5fe9feb31a6e345430069999074cdd1fd75a56a80cb3871f953c9676da20a0be",
+          "offered": true
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 19,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "5fe9feb31a6e345430069999074cdd1fd75a56a80cb3871f953c9676da20a0be",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 19,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "5fe9feb31a6e345430069999074cdd1fd75a56a80cb3871f953c9676da20a0be",
+          "offered": true
+        },
+        "rules": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 19,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "5fe9feb31a6e345430069999074cdd1fd75a56a80cb3871f953c9676da20a0be",
+          "offered": true
+        }
+      },
+      "tag": "minor-71109"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71110,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:853*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 20,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "52e53ab56ad228e03e8ba65bcd1c597ea4c9ae57da570ad68521259745228bb5",
+          "offered": true
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 20,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "52e53ab56ad228e03e8ba65bcd1c597ea4c9ae57da570ad68521259745228bb5",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 20,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "52e53ab56ad228e03e8ba65bcd1c597ea4c9ae57da570ad68521259745228bb5",
+          "offered": true
+        },
+        "rules": {
+          "changed": true,
+          "errors": [],
+          "events": 18,
+          "faults": [],
+          "gestures": [
+            [
+              1,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "dae17e1990222a3b17aeaaa2b8cc3dcd1d750004692ca5c871aa551a1c9aedd3",
+          "offered": true
+        }
+      },
+      "tag": "minor-71110"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71111,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:853*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 27,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "b9fc149a8fcb438ca93dad7bc43e46cc43f8581f12877b8ab0dc82dd2b57563e",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 27,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "b9fc149a8fcb438ca93dad7bc43e46cc43f8581f12877b8ab0dc82dd2b57563e",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 27,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "b9fc149a8fcb438ca93dad7bc43e46cc43f8581f12877b8ab0dc82dd2b57563e",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "events": 27,
+          "faults": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "b9fc149a8fcb438ca93dad7bc43e46cc43f8581f12877b8ab0dc82dd2b57563e",
+          "offered": false
+        }
+      },
+      "tag": "minor-71111"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71112,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:853*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line",
+            "changed structure"
+          ],
+          "events": 23,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "1dfc3802bfc70e5df758bb67f8cc410a88ae88d6eafe39706ee3bc71abcea3b6",
+          "offered": true
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 23,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "1dfc3802bfc70e5df758bb67f8cc410a88ae88d6eafe39706ee3bc71abcea3b6",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line",
+            "changed structure"
+          ],
+          "events": 23,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "1dfc3802bfc70e5df758bb67f8cc410a88ae88d6eafe39706ee3bc71abcea3b6",
+          "offered": true
+        },
+        "rules": {
+          "changed": false,
+          "errors": [
+            "held seventh",
+            "third line",
+            "sixth line",
+            "changed structure"
+          ],
+          "events": 23,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "1dfc3802bfc70e5df758bb67f8cc410a88ae88d6eafe39706ee3bc71abcea3b6",
+          "offered": true
+        }
+      },
+      "tag": "minor-71112"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71113,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:853*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 23,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              2
+            ],
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "4aa7200cfdb790047d2a44b4e970127f32dec532f244d9a535fe2143fe72acbb",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 23,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              2
+            ],
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "4aa7200cfdb790047d2a44b4e970127f32dec532f244d9a535fe2143fe72acbb",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 23,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              2
+            ],
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "4aa7200cfdb790047d2a44b4e970127f32dec532f244d9a535fe2143fe72acbb",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 23,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              2
+            ],
+            [
+              2,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "4aa7200cfdb790047d2a44b4e970127f32dec532f244d9a535fe2143fe72acbb",
+          "offered": false
+        }
+      },
+      "tag": "minor-71113"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Bm",
+        "meter": 3,
+        "passes": 1,
+        "seed": 71102,
+        "text": "E3:53*2 F#3:#3*2 G3:6*2 | F#3:#3*3",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 16,
+          "faults": [],
+          "gestures": [],
+          "midi": "25db0b98eefa357360e14d0eb4f62c0e92bcf9ee3fd55c5df3c40cc462ccabd1",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 16,
+          "faults": [],
+          "gestures": [],
+          "midi": "25db0b98eefa357360e14d0eb4f62c0e92bcf9ee3fd55c5df3c40cc462ccabd1",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 16,
+          "faults": [],
+          "gestures": [],
+          "midi": "25db0b98eefa357360e14d0eb4f62c0e92bcf9ee3fd55c5df3c40cc462ccabd1",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 16,
+          "faults": [],
+          "gestures": [],
+          "midi": "25db0b98eefa357360e14d0eb4f62c0e92bcf9ee3fd55c5df3c40cc462ccabd1",
+          "offered": false
+        }
+      },
+      "tag": "sixth312"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Dm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71102,
+        "text": "D3*2 G2:6*2 | Bb2:763*2 A2:85#3*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 26,
+          "faults": [],
+          "gestures": [
+            [
+              1,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "9cbf20035aade965aca4bf088c24d3d9a0a7ecad81b570d3808b3004d411e05f",
+          "offered": true
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 26,
+          "faults": [],
+          "gestures": [
+            [
+              1,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "9cbf20035aade965aca4bf088c24d3d9a0a7ecad81b570d3808b3004d411e05f",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 26,
+          "faults": [],
+          "gestures": [
+            [
+              1,
+              "turn",
+              6
+            ]
+          ],
+          "midi": "9cbf20035aade965aca4bf088c24d3d9a0a7ecad81b570d3808b3004d411e05f",
+          "offered": true
+        },
+        "rules": {
+          "changed": true,
+          "errors": [],
+          "events": 24,
+          "faults": [],
+          "gestures": [
+            [
+              1,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "40c43cffd6e5f4d8d12bb51109e2ca3fb6fd0c4ab4b306f7f6997d3433ef8a94",
+          "offered": true
+        }
+      },
+      "tag": "other-key"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 2,
+        "seed": 71102,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:85n3*2",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 46,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "3743433256cdee3de84bb77d1fcd80ca4ff1db89a97eb6f7daeb1a5d2bcdf14f",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 46,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "3743433256cdee3de84bb77d1fcd80ca4ff1db89a97eb6f7daeb1a5d2bcdf14f",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 46,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "3743433256cdee3de84bb77d1fcd80ca4ff1db89a97eb6f7daeb1a5d2bcdf14f",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 46,
+          "faults": [],
+          "gestures": [
+            [
+              2,
+              "turn",
+              2
+            ]
+          ],
+          "midi": "3743433256cdee3de84bb77d1fcd80ca4ff1db89a97eb6f7daeb1a5d2bcdf14f",
+          "offered": false
+        }
+      },
+      "tag": "repeated"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71102,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:853*2 | C3*4",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": {
+        "3": "v"
+      },
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [
+            "third line",
+            "sixth line"
+          ],
+          "events": 29,
+          "faults": [
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [],
+          "midi": "21428d5bb3aabc4264150a5d61515fccc10b26ccbee5f71a795e5c3137c29e8c",
+          "offered": true
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 29,
+          "faults": [
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [],
+          "midi": "21428d5bb3aabc4264150a5d61515fccc10b26ccbee5f71a795e5c3137c29e8c",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [
+            "third line",
+            "sixth line"
+          ],
+          "events": 29,
+          "faults": [
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [],
+          "midi": "21428d5bb3aabc4264150a5d61515fccc10b26ccbee5f71a795e5c3137c29e8c",
+          "offered": true
+        },
+        "rules": {
+          "changed": false,
+          "errors": [
+            "third line",
+            "sixth line"
+          ],
+          "events": 29,
+          "faults": [
+            "third line",
+            "sixth line"
+          ],
+          "gestures": [],
+          "midi": "21428d5bb3aabc4264150a5d61515fccc10b26ccbee5f71a795e5c3137c29e8c",
+          "offered": true
+        }
+      },
+      "tag": "explicit"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71102,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:853*2 | C3*4",
+        "timing": "micro"
+      },
+      "expected": false,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 29,
+          "faults": [],
+          "gestures": [],
+          "midi": "21428d5bb3aabc4264150a5d61515fccc10b26ccbee5f71a795e5c3137c29e8c",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 29,
+          "faults": [],
+          "gestures": [],
+          "midi": "21428d5bb3aabc4264150a5d61515fccc10b26ccbee5f71a795e5c3137c29e8c",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 29,
+          "faults": [],
+          "gestures": [],
+          "midi": "21428d5bb3aabc4264150a5d61515fccc10b26ccbee5f71a795e5c3137c29e8c",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 29,
+          "faults": [],
+          "gestures": [],
+          "midi": "21428d5bb3aabc4264150a5d61515fccc10b26ccbee5f71a795e5c3137c29e8c",
+          "offered": false
+        }
+      },
+      "tag": "unmarked"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71102,
+        "text": "C3*2 F2:6*2 | Ab2:763*2 G2:85n3*2",
+        "timing": "micro"
+      },
+      "expected": false,
+      "marked": {
+        "3": "pass"
+      },
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 27,
+          "faults": [],
+          "gestures": [],
+          "midi": "3d2c912bdd7dd507c61e8a5006a7c04cbba8a90fa8785151e10f422f2957c424",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 27,
+          "faults": [],
+          "gestures": [],
+          "midi": "3d2c912bdd7dd507c61e8a5006a7c04cbba8a90fa8785151e10f422f2957c424",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 27,
+          "faults": [],
+          "gestures": [],
+          "midi": "3d2c912bdd7dd507c61e8a5006a7c04cbba8a90fa8785151e10f422f2957c424",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 27,
+          "faults": [],
+          "gestures": [],
+          "midi": "3d2c912bdd7dd507c61e8a5006a7c04cbba8a90fa8785151e10f422f2957c424",
+          "offered": false
+        }
+      },
+      "tag": "pass"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71102,
+        "text": "C3*2 F2:6*2 | G2:5n3*2 C3:53*2",
+        "timing": "micro"
+      },
+      "expected": false,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 25,
+          "faults": [],
+          "gestures": [],
+          "midi": "e586927b34c83dccaa009467da2047d97f0e06b2a35882cb22690747cc665214",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 25,
+          "faults": [],
+          "gestures": [],
+          "midi": "e586927b34c83dccaa009467da2047d97f0e06b2a35882cb22690747cc665214",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 25,
+          "faults": [],
+          "gestures": [],
+          "midi": "e586927b34c83dccaa009467da2047d97f0e06b2a35882cb22690747cc665214",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 25,
+          "faults": [],
+          "gestures": [],
+          "midi": "e586927b34c83dccaa009467da2047d97f0e06b2a35882cb22690747cc665214",
+          "offered": false
+        }
+      },
+      "tag": "tonic"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71102,
+        "text": "C3*2 F2:6*2 | F#2:6*2 G2:853*2",
+        "timing": "micro"
+      },
+      "expected": false,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 24,
+          "faults": [],
+          "gestures": [],
+          "midi": "4ab48e4306da30da8110d9e5411a7ca1f689c66275bcbb8edf1bab9cbdfab814",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 24,
+          "faults": [],
+          "gestures": [],
+          "midi": "4ab48e4306da30da8110d9e5411a7ca1f689c66275bcbb8edf1bab9cbdfab814",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 24,
+          "faults": [],
+          "gestures": [],
+          "midi": "4ab48e4306da30da8110d9e5411a7ca1f689c66275bcbb8edf1bab9cbdfab814",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 24,
+          "faults": [],
+          "gestures": [],
+          "midi": "4ab48e4306da30da8110d9e5411a7ca1f689c66275bcbb8edf1bab9cbdfab814",
+          "offered": false
+        }
+      },
+      "tag": "ascending"
+    },
+    {
+      "config": {
+        "bpm": 76,
+        "closing": "key",
+        "instrument": "harpsichord",
+        "key": "Cm",
+        "meter": 4,
+        "passes": 1,
+        "seed": 71102,
+        "text": "C3:53*2 Ab2:7-6*2 | G2:85n3*4",
+        "timing": "micro"
+      },
+      "expected": true,
+      "marked": null,
+      "results": {
+        "clock": {
+          "changed": false,
+          "errors": [],
+          "events": 15,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "f0d3b48b1f097347bfd0e9f3977a89c9b5dfb496b5754210d392f475102d5428",
+          "offered": false
+        },
+        "first": {
+          "changed": false,
+          "errors": [],
+          "events": 15,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "f0d3b48b1f097347bfd0e9f3977a89c9b5dfb496b5754210d392f475102d5428",
+          "offered": false
+        },
+        "learned": {
+          "changed": false,
+          "errors": [],
+          "events": 15,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "f0d3b48b1f097347bfd0e9f3977a89c9b5dfb496b5754210d392f475102d5428",
+          "offered": false
+        },
+        "rules": {
+          "changed": false,
+          "errors": [],
+          "events": 15,
+          "faults": [],
+          "gestures": [
+            [
+              0,
+              "turn",
+              4
+            ]
+          ],
+          "midi": "f0d3b48b1f097347bfd0e9f3977a89c9b5dfb496b5754210d392f475102d5428",
+          "offered": false
+        }
+      },
+      "tag": "suspended"
+    }
+  ],
+  "weights": "c13cfe2f97957090c950c018abfbda2dbb03c8bdd312c67186fb7240309789fd"
+}

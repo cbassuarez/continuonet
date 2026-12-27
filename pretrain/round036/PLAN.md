@@ -1,0 +1,5 @@
+# One chord of preparation in the common reader
+
+Use the R035 result as a bounded rescue for a complete written minor ground. Let the usual reservation search finish before considering any earlier grip. Recheck only an existing proposal on the same seed. Hold all left-hand actions and assignments fixed and keep the original tempo map. Preserve every earlier voice, strike, lift and fingering up to the start of the preceding chord, inside this statement. Never unlock a whole statement, a split figure, an emitted performance, a lookahead or a continuation. Report both the original approach and the actual proof boundary. Leave the public site and the model weights alone.
+
+Expect exact agreement with the R035 one-chord diagnostic on the original and additional 96-request panels. Recheck all joins and retained assignments including the earlier prefix. Compare against ordinary R034 deliveries on the existing replay catalog, stress cases, saved music and targeted stream controls. Verify whole-score playback in the native reader and stock browser worker. No study selector, new retry, or alternate player.

@@ -1,0 +1,226 @@
+{
+  "pins": {
+    "player": "aaf652a923e2ff6f7d0cf7364582a7ca22bfd25d0fbb120674a8354794db5c8c",
+    "site": "28be51686cae6023cebb21f7822f6516610686de816a8305076689cc49c74b25",
+    "adapter": "b10fd30111f371dbb1c1bbff4c55f7291c057a39738ccba468b71157c22b9ad9",
+    "bridge": "ec75a9ad81cfc508ba8f3feaacbdc5714da73fd0973fe0a7115cf9f584a80611"
+  },
+  "stage": "dbfb35e4747cefa96552c79d579d47f55ea18c57251a8afbf168f0a7e7d8a216",
+  "base": "1d47a3183c3dd310148ffc29ceb876b5ed5300ea719d4fd5da3243883a806395",
+  "join29": "73533686c3a6dc77b5f499419fddd0d47916a3edf8f1d1a602febfb5310ce127",
+  "primary": "7b77c64439964f6a89915426d2ff6633a4d7832b1f9b0cf5ca008109141aeadf",
+  "secondary": "2edf6996198339b9b2db1458c7585d02c017ee8d2f01c5035adda5245febedb2",
+  "chains": 43,
+  "complete": 33,
+  "requests": 94,
+  "accepted": 84,
+  "declined": [
+    "finish/7-unison",
+    "finish/10-unison",
+    "removed/2-unison",
+    "removed/3-unison",
+    "regular/8",
+    "projected/harpsichord-unison",
+    "projected/organ-unison",
+    "collision/solo",
+    "collision/unison",
+    "collision/rest"
+  ],
+  "unprojected_byte_parity": 36,
+  "removal_byte_parity": 8,
+  "isolated_sealed_equal_jobs": 84,
+  "changes_from_base": [
+    [
+      "finish/7-solo",
+      0
+    ],
+    [
+      "finish/7-solo",
+      1
+    ],
+    [
+      "finish/7-tacet",
+      0
+    ],
+    [
+      "finish/7-tacet",
+      1
+    ],
+    [
+      "finish/7-unison",
+      0
+    ],
+    [
+      "finish/10-solo",
+      1
+    ],
+    [
+      "finish/10-tacet",
+      1
+    ]
+  ],
+  "contacts": 2737,
+  "transfers": 16,
+  "arrivals": 52,
+  "intended_removals": 12,
+  "paid": 34,
+  "max_drift_s": 7.105427357601002e-15,
+  "fixes": [
+    {
+      "sample": "finish/7-solo",
+      "job": 0,
+      "seed": 284708,
+      "faults": [
+        "held seventh",
+        "third line",
+        "sixth line"
+      ],
+      "join": 13440,
+      "choice": [
+        "ordinary",
+        "reserve"
+      ],
+      "held": [
+        [
+          55,
+          11520,
+          15360
+        ]
+      ]
+    },
+    {
+      "sample": "finish/7-tacet",
+      "job": 0,
+      "seed": 284708,
+      "faults": [
+        "held seventh",
+        "third line",
+        "sixth line"
+      ],
+      "join": 13440,
+      "choice": [
+        "ordinary",
+        "reserve"
+      ],
+      "held": [
+        [
+          55,
+          11520,
+          15360
+        ]
+      ]
+    },
+    {
+      "sample": "finish/7-unison",
+      "job": 0,
+      "seed": 284708,
+      "faults": [
+        "held seventh",
+        "third line",
+        "sixth line"
+      ],
+      "join": 13440,
+      "choice": [
+        "ordinary",
+        "reserve"
+      ],
+      "held": [
+        [
+          55,
+          11520,
+          15360
+        ]
+      ]
+    },
+    {
+      "sample": "finish/10-solo",
+      "job": 1,
+      "seed": 285711,
+      "faults": [
+        "held seventh"
+      ],
+      "join": 5760,
+      "choice": [
+        "near",
+        "reserve"
+      ],
+      "held": [
+        [
+          67,
+          3840,
+          7680
+        ]
+      ]
+    },
+    {
+      "sample": "finish/10-tacet",
+      "job": 1,
+      "seed": 285711,
+      "faults": [
+        "held seventh"
+      ],
+      "join": 5760,
+      "choice": [
+        "near",
+        "reserve"
+      ],
+      "held": [
+        [
+          67,
+          3840,
+          7680
+        ]
+      ]
+    }
+  ],
+  "additional_reader_checks": [
+    {
+      "edit": "before",
+      "outcome": "reserve",
+      "second_held": [
+        [
+          55,
+          11520,
+          15360
+        ]
+      ]
+    },
+    {
+      "edit": "arrival",
+      "outcome": "reserve",
+      "second_held": [
+        [
+          55,
+          11520,
+          15360
+        ]
+      ]
+    },
+    {
+      "edit": "bass",
+      "outcome": "reserve",
+      "second_held": [
+        [
+          55,
+          11520,
+          15360
+        ]
+      ]
+    },
+    {
+      "edit": "tacet",
+      "outcome": "reserve",
+      "second_held": [
+        [
+          55,
+          11520,
+          15360
+        ]
+      ]
+    },
+    {
+      "edit": "partial",
+      "outcome": "refused reattack"
+    }
+  ]
+}

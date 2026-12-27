@@ -1,0 +1,179 @@
+[
+ {
+  "index": 74,
+  "missing": [
+   [
+    19,
+    20,
+    "cantizans",
+    2,
+    73,
+    74
+   ]
+  ],
+  "remaining": [],
+  "reasons": [],
+  "held": true,
+  "mode": "reserve",
+  "pinned": true,
+  "log": {
+   "reference": "d6ce20f5645c9c1730ef8957434ff1abc87b91ebf2385977947460bd4baefa8a",
+   "mode": "reserve",
+   "pinned": true,
+   "slots": [
+    8,
+    18
+   ],
+   "refusals": [
+    {
+     "mode": "ordinary",
+     "reason": "Incomplete retained seventh",
+     "pinned": false
+    }
+   ],
+   "clock": true,
+   "lower": true
+  }
+ },
+ {
+  "index": 90,
+  "missing": [
+   [
+    29,
+    30,
+    "cantizans",
+    2,
+    68,
+    69
+   ]
+  ],
+  "remaining": [],
+  "reasons": [],
+  "held": true,
+  "mode": "clarify",
+  "pinned": true,
+  "log": {
+   "reference": "7c659a6d2c990050225415125ae1a66787d656679a0866e81268b5427e758eac",
+   "mode": "clarify",
+   "pinned": true,
+   "slots": [
+    8,
+    18,
+    28
+   ],
+   "refusals": [
+    {
+     "mode": "ordinary",
+     "reason": "Incomplete retained seventh",
+     "pinned": false
+    },
+    {
+     "mode": "reserve",
+     "reason": "Incomplete retained seventh",
+     "pinned": true
+    }
+   ],
+   "clock": true,
+   "lower": true
+  }
+ },
+ {
+  "index": 92,
+  "missing": [
+   [
+    9,
+    10,
+    "cantizans",
+    0,
+    68,
+    69
+   ],
+   [
+    19,
+    20,
+    "cantizans",
+    2,
+    68,
+    69
+   ],
+   [
+    29,
+    30,
+    "cantizans",
+    2,
+    68,
+    69
+   ]
+  ],
+  "remaining": [],
+  "reasons": [],
+  "held": true,
+  "mode": "reserve",
+  "pinned": true,
+  "log": {
+   "reference": "fca025c9326aaf07483d61e09638a5e487dce3ec6f7f0ea9b6cf0480648414b2",
+   "mode": "reserve",
+   "pinned": true,
+   "slots": [
+    8,
+    18,
+    28
+   ],
+   "refusals": [
+    {
+     "mode": "ordinary",
+     "reason": "Incomplete retained seventh",
+     "pinned": false
+    }
+   ],
+   "clock": true,
+   "lower": true
+  }
+ },
+ {
+  "index": 72,
+  "missing": [
+   [
+    9,
+    10,
+    "cantizans",
+    2,
+    73,
+    74
+   ]
+  ],
+  "remaining": [],
+  "reasons": [],
+  "held": true,
+  "mode": "reserve",
+  "pinned": false,
+  "log": {
+   "reference": "b57372eb7d0f571d10d83ef50bdb22e5bec3c19753933d8963ce27f2f80a3441",
+   "mode": "reserve",
+   "pinned": false,
+   "slots": [
+    8,
+    18
+   ],
+   "refusals": [
+    {
+     "mode": "ordinary",
+     "reason": "Incomplete retained seventh",
+     "pinned": false
+    },
+    {
+     "mode": "reserve",
+     "reason": "Changed pinned clock or lower hand",
+     "pinned": true
+    },
+    {
+     "mode": "withdraw",
+     "reason": "Changed pinned clock or lower hand",
+     "pinned": true
+    }
+   ],
+   "clock": false,
+   "lower": false
+  }
+ }
+]

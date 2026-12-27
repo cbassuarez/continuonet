@@ -1,0 +1,7 @@
+# R036 ordinary reader regression
+
+Before replay, pin the 288 accepted R034 [requests and observations](../../round034/stress/8b73aed4d16c.json) and the R035 [one-slot trial](../../round035/results.json). Call the unchanged request once against the new reader. Use the four eligible organ readings (255, 259, 261, 263) as exposed positives. These are one ground, one seed, two distinct schedules, and eight expected repaired joins. All other requests, including both unresolved harpsichord cases, must preserve every MIDI byte and every finger assignment.
+
+Require the original clock, registration, score, full left-hand assignments, key and finger verification, closing gestures, extensions, supporting notes and obligations. Recount the physical crossings of all 96 written sevenths. On changed readings independently check both ranked downward motions, exact registered hold, arrival bass, early third without its rival and at least one fifth key coverage on each moving side. Match the R035 MIDI, exact joins, prior note and finger changes. Require the trace to name the approach and the preceding editable cutoff separately. Check immutable attacks through their full releases, fingers and transfers against the saved reference.
+
+Preserve exceptions and unexpected changes. This checks offline behavior on the exposed fixtures. It excludes streaming, new musical material and listening judgments.

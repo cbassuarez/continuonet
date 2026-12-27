@@ -1,0 +1,1400 @@
+{
+ "checkpoint": {
+  "site": "53e7827f480f9160ea9df88c0819a414d0725220",
+  "ui": "fb01970f71ff323a0fa2a21dc4e5e79996bdd954f2e4d039e15263d7abc03d8e",
+  "bridge": "28be51686cae6023cebb21f7822f6516610686de816a8305076689cc49c74b25",
+  "release": "1db03ce80c5d94d5602e846010b8ab3be66b2eb5ebf87982d95d3fef430c4db1",
+  "source": "player-6c38808a3485",
+  "checkout": "b91624af0f989cd78ee338aed4b63bd7dbe67fb5",
+  "entry": "reader.chains",
+  "engine": "Pyodide v314.0.8",
+  "members": 339,
+  "model": "c72976bf240740682c77b42135452cd0d49a6e0e303481c51f882e0519324769",
+  "checkpoint": "6c38808a348525bd1913c29259d9fa05986fd9aa83ff02c29fe472f8883ed16e",
+  "wholeScoreLimit": 32,
+  "transportBridge": "ec75a9ad81cfc508ba8f3feaacbdc5714da73fd0973fe0a7115cf9f584a80611",
+  "session": "01e873094ef4fb8378e0a645dbb41b3c49233800e2c143ca42a00661513b7dd6"
+ },
+ "prior": "6dd3c984d1877fb1eee32325c8b2d908d2101c50bebfd47056003235e60ccb27",
+ "parent_receipt": "57a969982702b01a1e208c0cc9336f7fe8d7cd8946b40ea2e3df815a81760f39",
+ "links": 242,
+ "reader": "reader.chains",
+ "hashes": {
+  "PLAN.md": "5fc97bf5dde4c69151022c6b802e2bf60d89b9f1f16eb3ed6b17ffb6af375846",
+  "README.md": "aa237643681a4a401a20323759224dbebca0752ff0d4de105b915ad8d40125ab",
+  "accepted.json": "3b3cd38f0d4cfa13e778f0799eda5de4ef4a4824ccf145ba56363b3c134a3883",
+  "accepted.py": "5a92816f048ccc0977e2f52e4988182641b0f52bd44312c185aa2a4b0ed1f0e1",
+  "auditions.py": "f7eb24a4d500bff5d4e55f4b13bcc3d024e5491b2ead181e62dd2eae1727ded3",
+  "build.py": "216af60f5808696f2403f29d6a2f67b1923d5507c221cbaed85063d34c0022f7",
+  "cancellation.json": "0831a0c3e7b7e19c9e68d801274940cf47d3dae7c33ebec739f316479957382d",
+  "challenge/PLAN.md": "e6282eb8541e9c2ddec09f8a34a92842b4c91d7de05bc27fd7ba799d3f47f25a",
+  "challenge/README.md": "b6e5c5833390114e474783c97844d4ffbaf69e6803f1f5568c11d5899976b94f",
+  "challenge/analysis46.py": "85afccbcf7b15e00b747e7fe29a54cf98f563d0368d8118de7a7e4ad1340f352",
+  "challenge/design.py": "21d61058683fc7fd6e11eeed2fc33ec3d1271844c3dbdf4d02473d3cc21e8405",
+  "challenge/frozen.json": "f03ccb40c0b849e50fea3fbf2ab52e78860ea232484ab6a6899edf667d42c9b0",
+  "challenge/panel.json": "3812729e75a68d55f27bdae1813cb0b409c9837bb3a529a1bef95584b72512cc",
+  "challenge/prospect.py": "bbd1d00864433db3213f5ce50f21bd38791052471641e7791ff4eb9876f64155",
+  "challenge/results.json": "f53075fb6516b7466cc7c75ec0c74132b36bc7c8e8c9ea3cc3fa4445ee4b78a3",
+  "checks.json": "1a0476300fc6efafaa12a42396fb094bfe53428a48cc873ae97082216b8f1aae",
+  "excerpts.json": "2adb0fdc497baf5a17d1a34902968910d4bd4fa7bfc5065d4a41695ffe4a25b1",
+  "excerpts.mjs": "1f81f23cc2859a4feaf07c7aae1379675d45fdc33611903f6d8e5d5f6ff6b9fe",
+  "guard/PLAN.md": "a3edefec1602efc1872f8d7db0f65409db0c52370690cbd5a23508bd552bf682",
+  "guard/README.md": "16cbd32c7334e5a4ef0d07705fce55b9803d998745fcfbf7337df0669c37b188",
+  "guard/capture.py": "ac91aead7c6fbb2342d6e59788289327f825c0655089f1890b5f138258ec375e",
+  "guard/isolation.py": "68572998a4a2aab878db0444f0c309c8496a5a33f2eb91b991387433ebe73153",
+  "guard/player-6c38808a3485-checks.json": "fd844264930076406a2d38301f745a621eceff68c2ec6989e64c2f09dbb233f1",
+  "guard/player-6c38808a3485-isolation.json": "ead39cae35d93f8edc33444a62e7bd918a053585b1ae6986731c6d1aa1e03c53",
+  "guard/report.py": "e48ca321ee8e8a287f6549ad1c5607a444bb71b62b406442469c4ead9fbad681",
+  "guard/seal.json": "ddab8e59ad1cf3efba7f02e3c1550579db7b43b4109d020684947a9b6ea9c80a",
+  "lead/PLAN.md": "3a23572450cb2387fbb0c217d531ccd2ac643484f13fa64873337a88c2a7bc2d",
+  "lead/README.md": "44fb23ff5060507316da8fa840eaa5fa0606053772bff04f25f8a68d90e93633",
+  "lead/after.json": "fb5a719b5f55d3d497617d5c0fa94ada424cd56ba9a217f63586a5ff2d439fb9",
+  "lead/before.json": "26d028ef44c5dc7cc11ba9ef0db68cd837dc087d1563c2d41a89a8d045f26f59",
+  "lead/compare.py": "08e1cc2932ff51a38f89016469c0c12d1afaa047af5f724bebe43de4c14774f7",
+  "lead/eager.json": "b543fc687204bc707e00e490ba752537aa52cb4c03849f0b648d35118a4ad20e",
+  "lead/install.py": "1f6068e9deef78005dbcf28873191c2545c4e807bf65a71985ab30e99acb6afb",
+  "lead/isolation.py": "eb669a87a76e874a9e063481a3d65e9857d0f4c6d79b22a9f67c18590b103b10",
+  "lead/lead46.py": "d0576355b807bb470b3d838f9f5f4597897fc2c191aa94adf83f0bae8018ce0c",
+  "lead/original.json": "032bbbc236b33fd87506366a242912d97a5abbb636c9633772add7e5f68b5fa1",
+  "lead/probe.py": "baaecc9c057874e5d23bd97128b1756a087067e7b5da39e22b8c4b684b74e3a4",
+  "lead/staged.json": "ea3ebb89bd95ed3f925b7cbc729aa34274449958654918433eea4adf6cce8e9c",
+  "links.mjs": "85cc4ed24ccdbefeb96cbd589bbd091692a13f6bb92ee606d6f3f86a441b73e9",
+  "panel.py": "a282f4a2d6d79498fc6fc09456ffaad085680b561059d3cbee9db89faf880f34",
+  "results.json": "fd1968383b9792f4b7f8a21fadaaf3d09c9d2d4a2f17ca7e6e24de6c026a3acb",
+  "route.json": "a064ab6d481cbc66dbe32ba9b088246643272fedd68e4ec8451165de03a894a3",
+  "routes.json": "0d0b5cde7477ed4dd76167f5543a4b15f4d7ba76ba4eec054d9cad999bdaa319",
+  "routes.mjs": "6e53b21d7e587a4de188d5e9dcfeca350fef60ca2891b62d32ffbdbf88c7268f",
+  "support.json": "d03e6fb1844fc1556e20584a7a130daf849b05cea775e45301b256663aa5c0ea",
+  "support.py": "ae0767f550ad20a6b12943b9485a4a77aa58ffc356d9f11fd84d6111b702cfdb",
+  "takes.json": "74802035602e75989a5e0f998a6e2e6bff8fbbad437da52e4e5f69f5d3e7514a",
+  "transfer/PLAN.md": "045f89f9ee9329760268db8b7386df7d1a14ce4e35587443b573882b9eb96930",
+  "transfer/README.md": "aff56cf5272aa078b885bb0648f45f865fbb0bc27097ee6b921fa29654e8373c",
+  "transfer/design46.py": "bfe1ca1793a4c37eb09bfe5f63f6ffcaf608f2ffb98ffc080586920ff0b6229d",
+  "transfer/frozen.json": "13d0a28a34dbbfc8ab31d44f8587bb4f3f5f44b3e3b1419d68aff575cf54c629",
+  "transfer/panel.json": "67d121dc15931563042394e6e0f1d17a72cdecbdee5fa07610c30e8f0dc10435",
+  "transfer/read46.py": "536ef0085332e504e78140cfeeab162778ae6d18cf6bd42dc6a3b6d51b39da38",
+  "transfer/report46.py": "55d196255a814c0cb47018e44638431b35077b230b58cbd4ca120147a6eac447",
+  "transfer/results.json": "1ffa2fba3e6c8c5d4ec04a111194da81310c280f8adbd66ba28fd97bcf5596fa",
+  "worker.json": "397c87eec56199811b2131542062301d2dc7bfb87dcb8831995174e5a5402659"
+ },
+ "audio": {
+  "duration": 31.23,
+  "sha256": "77497b514d105d225c0644306fd3be0f68702b8195c60a5d382509a880152cd7"
+ },
+ "panels": {
+  "40": {
+   "before": {
+    "n": 128,
+    "joins": 320,
+    "miss": 12,
+    "complete": 122,
+    "bound": 859,
+    "wrong": 2,
+    "marks": 114,
+    "silent": 1,
+    "turns": 9,
+    "upper": 12366,
+    "retry": 0
+   },
+   "after": {
+    "n": 128,
+    "joins": 320,
+    "miss": 0,
+    "complete": 128,
+    "bound": 849,
+    "wrong": 0,
+    "marks": 114,
+    "silent": 1,
+    "turns": 10,
+    "upper": 12343,
+    "retry": 8
+   },
+   "differences": {
+    "midi": 8,
+    "hands": 8,
+    "score": 5,
+    "errors": 6,
+    "binds": 6,
+    "upper": 8,
+    "mode": 6,
+    "revised": 8,
+    "n": 8,
+    "omit": 1,
+    "turn": 1,
+    "lower": 1,
+    "clock": 1,
+    "bad": 2
+   }
+  },
+  "42": {
+   "before": {
+    "n": 288,
+    "joins": 192,
+    "miss": 0,
+    "complete": 288,
+    "bound": 2234,
+    "wrong": 2,
+    "marks": 735,
+    "silent": 0,
+    "turns": 14,
+    "upper": 32466,
+    "retry": 0
+   },
+   "after": {
+    "n": 288,
+    "joins": 192,
+    "miss": 0,
+    "complete": 288,
+    "bound": 2232,
+    "wrong": 0,
+    "marks": 735,
+    "silent": 0,
+    "turns": 14,
+    "upper": 32473,
+    "retry": 2
+   },
+   "differences": {
+    "midi": 2,
+    "hands": 2,
+    "bad": 2,
+    "upper": 2,
+    "revised": 2,
+    "n": 2,
+    "lower": 1,
+    "clock": 1,
+    "binds": 1
+   }
+  },
+  "43": {
+   "before": {
+    "n": 96,
+    "joins": 240,
+    "miss": 0,
+    "complete": 96,
+    "bound": 560,
+    "wrong": 1,
+    "marks": 116,
+    "silent": 0,
+    "turns": 9,
+    "upper": 10826,
+    "retry": 0
+   },
+   "after": {
+    "n": 96,
+    "joins": 240,
+    "miss": 0,
+    "complete": 96,
+    "bound": 561,
+    "wrong": 0,
+    "marks": 116,
+    "silent": 0,
+    "turns": 9,
+    "upper": 10815,
+    "retry": 0
+   },
+   "differences": {
+    "midi": 1,
+    "hands": 1,
+    "lower": 1,
+    "clock": 1,
+    "score": 1,
+    "binds": 1,
+    "bad": 1,
+    "upper": 1,
+    "mode": 1,
+    "omit": 1,
+    "n": 1
+   }
+  },
+  "44": {
+   "before": {
+    "n": 32,
+    "joins": 80,
+    "miss": 0,
+    "complete": 32,
+    "bound": 243,
+    "wrong": 0,
+    "marks": 34,
+    "silent": 0,
+    "turns": 6,
+    "upper": 3396,
+    "retry": 0
+   },
+   "after": {
+    "n": 32,
+    "joins": 80,
+    "miss": 0,
+    "complete": 32,
+    "bound": 243,
+    "wrong": 0,
+    "marks": 34,
+    "silent": 0,
+    "turns": 6,
+    "upper": 3396,
+    "retry": 0
+   },
+   "differences": {}
+  },
+  "45": {
+   "before": {
+    "n": 96,
+    "joins": 240,
+    "miss": 7,
+    "complete": 93,
+    "bound": 594,
+    "wrong": 0,
+    "marks": 95,
+    "silent": 0,
+    "turns": 8,
+    "upper": 8377,
+    "retry": 0
+   },
+   "after": {
+    "n": 96,
+    "joins": 240,
+    "miss": 0,
+    "complete": 96,
+    "bound": 586,
+    "wrong": 0,
+    "marks": 95,
+    "silent": 0,
+    "turns": 8,
+    "upper": 8371,
+    "retry": 3
+   },
+   "differences": {
+    "midi": 3,
+    "hands": 3,
+    "score": 3,
+    "errors": 3,
+    "binds": 3,
+    "upper": 3,
+    "mode": 3,
+    "revised": 3,
+    "n": 3
+   }
+  }
+ },
+ "fresh": {
+  "common": 80,
+  "same": 80,
+  "changed": [],
+  "complete_gains": 0,
+  "complete_losses": 0,
+  "unpaired": [],
+  "motions": {
+   "kept": 79,
+   "lost": 0,
+   "added": 0,
+   "changes": []
+  },
+  "changed_preserving": {
+   "registration": 0,
+   "clock": 0,
+   "lower": 0,
+   "lower_keys": 0
+  },
+  "changed_cost": {
+   "attacks": {
+    "old": 0,
+    "new": 0,
+    "dropped": 0,
+    "added": 0
+   },
+   "contacts": {
+    "old": 0,
+    "new": 0,
+    "dropped": 0,
+    "added": 0
+   }
+  },
+  "changes_at_joins": {
+   "total": 0,
+   "gained": 0,
+   "lost": 0,
+   "ties": {},
+   "gain80": 0,
+   "loss80": 0
+  },
+  "changed_upper_slots": 0,
+  "changed_pitch_slots": 0,
+  "label_only": 0,
+  "passages": {
+   "right": {
+    "before": 6945,
+    "after": 6945,
+    "more": 0,
+    "less": 0,
+    "equal": 80
+   },
+   "nonbasic": {
+    "before": 4854,
+    "after": 4854,
+    "more": 0,
+    "less": 0,
+    "equal": 80
+   },
+   "outside": {
+    "before": 1791,
+    "after": 1791,
+    "more": 0,
+    "less": 0,
+    "equal": 80
+   },
+   "offgrip": {
+    "before": 2595,
+    "after": 2595,
+    "more": 0,
+    "less": 0,
+    "equal": 80
+   },
+   "middle": {
+    "before": 3030,
+    "after": 3030,
+    "more": 0,
+    "less": 0,
+    "equal": 80
+   },
+   "moves": {
+    "before": 3516,
+    "after": 3516,
+    "more": 0,
+    "less": 0,
+    "equal": 80
+   },
+   "turns": {
+    "before": 1022,
+    "after": 1022,
+    "more": 0,
+    "less": 0,
+    "equal": 80
+   },
+   "moving_slots": {
+    "before": 908,
+    "after": 908,
+    "more": 0,
+    "less": 0,
+    "equal": 80
+   },
+   "turn_slots": {
+    "before": 655,
+    "after": 655,
+    "more": 0,
+    "less": 0,
+    "equal": 80
+   },
+   "marked_slots": {
+    "before": 953,
+    "after": 953,
+    "more": 0,
+    "less": 0,
+    "equal": 80
+   }
+  },
+  "slots": {
+   "right": {
+    "before": 6945,
+    "after": 6945,
+    "more": 0,
+    "less": 0,
+    "equal": 1408
+   },
+   "nonbasic": {
+    "before": 4854,
+    "after": 4854,
+    "more": 0,
+    "less": 0,
+    "equal": 1408
+   },
+   "outside": {
+    "before": 1791,
+    "after": 1791,
+    "more": 0,
+    "less": 0,
+    "equal": 1408
+   },
+   "offgrip": {
+    "before": 2595,
+    "after": 2595,
+    "more": 0,
+    "less": 0,
+    "equal": 1408
+   },
+   "middle": {
+    "before": 3030,
+    "after": 3030,
+    "more": 0,
+    "less": 0,
+    "equal": 1408
+   },
+   "moves": {
+    "before": 3516,
+    "after": 3516,
+    "more": 0,
+    "less": 0,
+    "equal": 1408
+   },
+   "turns": {
+    "before": 1022,
+    "after": 1022,
+    "more": 0,
+    "less": 0,
+    "equal": 1408
+   },
+   "moving_slots": {
+    "before": 908,
+    "after": 908,
+    "more": 0,
+    "less": 0,
+    "equal": 1408
+   },
+   "turn_slots": {
+    "before": 655,
+    "after": 655,
+    "more": 0,
+    "less": 0,
+    "equal": 1408
+   },
+   "marked_slots": {
+    "before": 953,
+    "after": 953,
+    "more": 0,
+    "less": 0,
+    "equal": 1408
+   }
+  },
+  "by_role": {
+   "body": {
+    "right": {
+     "before": 5328,
+     "after": 5328,
+     "more": 0,
+     "less": 0,
+     "equal": 968
+    },
+    "nonbasic": {
+     "before": 3999,
+     "after": 3999,
+     "more": 0,
+     "less": 0,
+     "equal": 968
+    },
+    "outside": {
+     "before": 1479,
+     "after": 1479,
+     "more": 0,
+     "less": 0,
+     "equal": 968
+    },
+    "offgrip": {
+     "before": 2146,
+     "after": 2146,
+     "more": 0,
+     "less": 0,
+     "equal": 968
+    },
+    "middle": {
+     "before": 2488,
+     "after": 2488,
+     "more": 0,
+     "less": 0,
+     "equal": 968
+    },
+    "moves": {
+     "before": 2853,
+     "after": 2853,
+     "more": 0,
+     "less": 0,
+     "equal": 968
+    },
+    "turns": {
+     "before": 758,
+     "after": 758,
+     "more": 0,
+     "less": 0,
+     "equal": 968
+    },
+    "moving_slots": {
+     "before": 754,
+     "after": 754,
+     "more": 0,
+     "less": 0,
+     "equal": 968
+    },
+    "turn_slots": {
+     "before": 524,
+     "after": 524,
+     "more": 0,
+     "less": 0,
+     "equal": 968
+    },
+    "marked_slots": {
+     "before": 798,
+     "after": 798,
+     "more": 0,
+     "less": 0,
+     "equal": 968
+    }
+   },
+   "approach": {
+    "right": {
+     "before": 1058,
+     "after": 1058,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "nonbasic": {
+     "before": 764,
+     "after": 764,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "outside": {
+     "before": 269,
+     "after": 269,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "offgrip": {
+     "before": 401,
+     "after": 401,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "middle": {
+     "before": 485,
+     "after": 485,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "moves": {
+     "before": 598,
+     "after": 598,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "turns": {
+     "before": 237,
+     "after": 237,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "moving_slots": {
+     "before": 130,
+     "after": 130,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "turn_slots": {
+     "before": 111,
+     "after": 111,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "marked_slots": {
+     "before": 131,
+     "after": 131,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    }
+   },
+   "arrival": {
+    "right": {
+     "before": 472,
+     "after": 472,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "nonbasic": {
+     "before": 91,
+     "after": 91,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "outside": {
+     "before": 43,
+     "after": 43,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "offgrip": {
+     "before": 48,
+     "after": 48,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "middle": {
+     "before": 57,
+     "after": 57,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "moves": {
+     "before": 65,
+     "after": 65,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "turns": {
+     "before": 27,
+     "after": 27,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "moving_slots": {
+     "before": 24,
+     "after": 24,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "turn_slots": {
+     "before": 20,
+     "after": 20,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    },
+    "marked_slots": {
+     "before": 24,
+     "after": 24,
+     "more": 0,
+     "less": 0,
+     "equal": 200
+    }
+   },
+   "finish": {
+    "right": {
+     "before": 87,
+     "after": 87,
+     "more": 0,
+     "less": 0,
+     "equal": 40
+    },
+    "nonbasic": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 40
+    },
+    "outside": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 40
+    },
+    "offgrip": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 40
+    },
+    "middle": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 40
+    },
+    "moves": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 40
+    },
+    "turns": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 40
+    },
+    "moving_slots": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 40
+    },
+    "turn_slots": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 40
+    },
+    "marked_slots": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 40
+    }
+   }
+  },
+  "bind_comparison": {
+   "kept": 420,
+   "lost": 0,
+   "added": 0,
+   "changes": []
+  },
+  "original_valid_same": 80,
+  "exact": {
+   "midi": 80,
+   "structure": 80,
+   "actions": 80,
+   "rows": 80,
+   "fingers": 80,
+   "tempo": 80,
+   "registration": 80,
+   "lines": 80,
+   "cadences": 80
+  },
+  "identical_lower": 80,
+  "identical_turns": [
+   46,
+   51,
+   71
+  ],
+  "strict_gains": [],
+  "strict_losses": [],
+  "turn45": {
+   "same": 3
+  }
+ },
+ "remaining": [
+  {
+   "group": 40,
+   "index": 74,
+   "errors": [],
+   "bad": [],
+   "silent": [
+    [
+     15,
+     16,
+     "tenorizans",
+     0,
+     64,
+     62,
+     23040
+    ]
+   ]
+  }
+ ],
+ "support": {
+  "n": 14,
+  "due": 36,
+  "complete": 36,
+  "held": 36,
+  "ms80": 27,
+  "zero": 7,
+  "wrong": 0,
+  "kept": 75,
+  "marked": 30,
+  "orphan": 0
+ },
+ "challenge": {
+  "common": 31,
+  "same": 29,
+  "changed": [
+   20,
+   28
+  ],
+  "complete_gains": 1,
+  "complete_losses": 0,
+  "unpaired": [
+   30
+  ],
+  "motions": {
+   "kept": 47,
+   "lost": 0,
+   "added": 0,
+   "changes": []
+  },
+  "changed_preserving": {
+   "registration": 2,
+   "clock": 2,
+   "lower": 2,
+   "lower_keys": 2
+  },
+  "changed_cost": {
+   "attacks": {
+    "old": 253,
+    "new": 262,
+    "dropped": 96,
+    "added": 105
+   },
+   "contacts": {
+    "old": 253,
+    "new": 262,
+    "dropped": 115,
+    "added": 124
+   }
+  },
+  "changes_at_joins": {
+   "total": 6,
+   "gained": 2,
+   "lost": 0,
+   "ties": {
+    "boundaries": 2,
+    "fingers": 1,
+    "identical": 1,
+    "new": 2
+   },
+   "gain80": 2,
+   "loss80": 0
+  },
+  "changed_upper_slots": 31,
+  "changed_pitch_slots": 21,
+  "label_only": 0,
+  "passages": {
+   "right": {
+    "before": 3530,
+    "after": 3539,
+    "more": 2,
+    "less": 0,
+    "equal": 29
+   },
+   "nonbasic": {
+    "before": 2354,
+    "after": 2371,
+    "more": 2,
+    "less": 0,
+    "equal": 29
+   },
+   "outside": {
+    "before": 988,
+    "after": 988,
+    "more": 1,
+    "less": 1,
+    "equal": 29
+   },
+   "offgrip": {
+    "before": 1263,
+    "after": 1268,
+    "more": 2,
+    "less": 0,
+    "equal": 29
+   },
+   "middle": {
+    "before": 1447,
+    "after": 1449,
+    "more": 1,
+    "less": 0,
+    "equal": 30
+   },
+   "moves": {
+    "before": 1708,
+    "after": 1718,
+    "more": 2,
+    "less": 0,
+    "equal": 29
+   },
+   "turns": {
+    "before": 560,
+    "after": 563,
+    "more": 1,
+    "less": 1,
+    "equal": 29
+   },
+   "moving_slots": {
+    "before": 447,
+    "after": 452,
+    "more": 2,
+    "less": 0,
+    "equal": 29
+   },
+   "turn_slots": {
+    "before": 343,
+    "after": 348,
+    "more": 2,
+    "less": 0,
+    "equal": 29
+   },
+   "marked_slots": {
+    "before": 473,
+    "after": 478,
+    "more": 2,
+    "less": 0,
+    "equal": 29
+   }
+  },
+  "slots": {
+   "right": {
+    "before": 3530,
+    "after": 3539,
+    "more": 10,
+    "less": 9,
+    "equal": 729
+   },
+   "nonbasic": {
+    "before": 2354,
+    "after": 2371,
+    "more": 10,
+    "less": 8,
+    "equal": 730
+   },
+   "outside": {
+    "before": 988,
+    "after": 988,
+    "more": 8,
+    "less": 8,
+    "equal": 732
+   },
+   "offgrip": {
+    "before": 1263,
+    "after": 1268,
+    "more": 10,
+    "less": 8,
+    "equal": 730
+   },
+   "middle": {
+    "before": 1447,
+    "after": 1449,
+    "more": 9,
+    "less": 8,
+    "equal": 731
+   },
+   "moves": {
+    "before": 1708,
+    "after": 1718,
+    "more": 10,
+    "less": 8,
+    "equal": 730
+   },
+   "turns": {
+    "before": 560,
+    "after": 563,
+    "more": 9,
+    "less": 6,
+    "equal": 733
+   },
+   "moving_slots": {
+    "before": 447,
+    "after": 452,
+    "more": 8,
+    "less": 3,
+    "equal": 737
+   },
+   "turn_slots": {
+    "before": 343,
+    "after": 348,
+    "more": 8,
+    "less": 3,
+    "equal": 737
+   },
+   "marked_slots": {
+    "before": 473,
+    "after": 478,
+    "more": 8,
+    "less": 3,
+    "equal": 737
+   }
+  },
+  "by_role": {
+   "body": {
+    "right": {
+     "before": 2762,
+     "after": 2777,
+     "more": 7,
+     "less": 4,
+     "equal": 520
+    },
+    "nonbasic": {
+     "before": 1952,
+     "after": 1972,
+     "more": 7,
+     "less": 4,
+     "equal": 520
+    },
+    "outside": {
+     "before": 824,
+     "after": 828,
+     "more": 6,
+     "less": 4,
+     "equal": 521
+    },
+    "offgrip": {
+     "before": 1046,
+     "after": 1052,
+     "more": 7,
+     "less": 4,
+     "equal": 520
+    },
+    "middle": {
+     "before": 1208,
+     "after": 1216,
+     "more": 7,
+     "less": 4,
+     "equal": 520
+    },
+    "moves": {
+     "before": 1407,
+     "after": 1421,
+     "more": 7,
+     "less": 4,
+     "equal": 520
+    },
+    "turns": {
+     "before": 420,
+     "after": 428,
+     "more": 7,
+     "less": 2,
+     "equal": 522
+    },
+    "moving_slots": {
+     "before": 366,
+     "after": 369,
+     "more": 5,
+     "less": 2,
+     "equal": 524
+    },
+    "turn_slots": {
+     "before": 274,
+     "after": 279,
+     "more": 6,
+     "less": 1,
+     "equal": 524
+    },
+    "marked_slots": {
+     "before": 389,
+     "after": 392,
+     "more": 5,
+     "less": 2,
+     "equal": 524
+    }
+   },
+   "approach": {
+    "right": {
+     "before": 470,
+     "after": 466,
+     "more": 2,
+     "less": 3,
+     "equal": 88
+    },
+    "nonbasic": {
+     "before": 350,
+     "after": 347,
+     "more": 2,
+     "less": 3,
+     "equal": 88
+    },
+    "outside": {
+     "before": 146,
+     "after": 142,
+     "more": 1,
+     "less": 3,
+     "equal": 89
+    },
+    "offgrip": {
+     "before": 195,
+     "after": 194,
+     "more": 2,
+     "less": 3,
+     "equal": 88
+    },
+    "middle": {
+     "before": 207,
+     "after": 203,
+     "more": 2,
+     "less": 3,
+     "equal": 88
+    },
+    "moves": {
+     "before": 266,
+     "after": 262,
+     "more": 2,
+     "less": 3,
+     "equal": 88
+    },
+    "turns": {
+     "before": 126,
+     "after": 121,
+     "more": 1,
+     "less": 3,
+     "equal": 89
+    },
+    "moving_slots": {
+     "before": 65,
+     "after": 67,
+     "more": 2,
+     "less": 0,
+     "equal": 91
+    },
+    "turn_slots": {
+     "before": 57,
+     "after": 57,
+     "more": 1,
+     "less": 1,
+     "equal": 91
+    },
+    "marked_slots": {
+     "before": 67,
+     "after": 69,
+     "more": 2,
+     "less": 0,
+     "equal": 91
+    }
+   },
+   "arrival": {
+    "right": {
+     "before": 226,
+     "after": 222,
+     "more": 0,
+     "less": 2,
+     "equal": 91
+    },
+    "nonbasic": {
+     "before": 52,
+     "after": 49,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    },
+    "outside": {
+     "before": 18,
+     "after": 17,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    },
+    "offgrip": {
+     "before": 22,
+     "after": 21,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    },
+    "middle": {
+     "before": 32,
+     "after": 30,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    },
+    "moves": {
+     "before": 35,
+     "after": 33,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    },
+    "turns": {
+     "before": 14,
+     "after": 13,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    },
+    "moving_slots": {
+     "before": 16,
+     "after": 15,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    },
+    "turn_slots": {
+     "before": 12,
+     "after": 11,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    },
+    "marked_slots": {
+     "before": 17,
+     "after": 16,
+     "more": 0,
+     "less": 1,
+     "equal": 92
+    }
+   },
+   "finish": {
+    "right": {
+     "before": 72,
+     "after": 74,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    },
+    "nonbasic": {
+     "before": 0,
+     "after": 3,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    },
+    "outside": {
+     "before": 0,
+     "after": 1,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    },
+    "offgrip": {
+     "before": 0,
+     "after": 1,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    },
+    "middle": {
+     "before": 0,
+     "after": 0,
+     "more": 0,
+     "less": 0,
+     "equal": 31
+    },
+    "moves": {
+     "before": 0,
+     "after": 2,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    },
+    "turns": {
+     "before": 0,
+     "after": 1,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    },
+    "moving_slots": {
+     "before": 0,
+     "after": 1,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    },
+    "turn_slots": {
+     "before": 0,
+     "after": 1,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    },
+    "marked_slots": {
+     "before": 0,
+     "after": 1,
+     "more": 1,
+     "less": 0,
+     "equal": 30
+    }
+   }
+  },
+  "bind_comparison": {
+   "kept": 248,
+   "lost": 1,
+   "added": 4,
+   "changes": [
+    {
+     "index": 20,
+     "kept": 4,
+     "lost": [],
+     "added": [
+      [
+       5,
+       2,
+       67
+      ]
+     ],
+     "newly_fulfilled": [],
+     "abandoned_error": [
+      [
+       5,
+       1,
+       60
+      ],
+      [
+       12,
+       1,
+       60
+      ]
+     ]
+    },
+    {
+     "index": 28,
+     "kept": 6,
+     "lost": [
+      [
+       21,
+       0,
+       74
+      ]
+     ],
+     "added": [
+      [
+       17,
+       1,
+       76
+      ],
+      [
+       19,
+       0,
+       67
+      ],
+      [
+       26,
+       0,
+       64
+      ]
+     ],
+     "newly_fulfilled": [],
+     "abandoned_error": []
+    }
+   ]
+  },
+  "original_valid_same": 29,
+  "exact": {
+   "midi": 29,
+   "structure": 30,
+   "actions": 29,
+   "rows": 29,
+   "fingers": 29,
+   "tempo": 31,
+   "registration": 31,
+   "lines": 29,
+   "cadences": 31
+  },
+  "identical_lower": 31,
+  "identical_turns": [
+   5,
+   11,
+   12
+  ],
+  "strict_gains": [
+   20,
+   28
+  ],
+  "strict_losses": [],
+  "turn45": {
+   "same": 3
+  }
+ },
+ "figures": {
+  "held": 12,
+  "signed": 12,
+  "moving": 12
+ },
+ "figure_report": "a5b74a6b162b5003659407d2e9170b4952fd6019e39782738f99cf9b6b7aead9"
+}

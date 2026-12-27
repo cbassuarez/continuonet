@@ -1,0 +1,5177 @@
+{
+ "counts": {
+  "errors": 0,
+  "kinds": {
+   "fingers": 1,
+   "same": 70,
+   "wait": 5
+  },
+  "new_declines": 0,
+  "offered": {
+   "fingers": 1,
+   "fixed": 18,
+   "no pressure": 58,
+   "wait": 5,
+   "wait rejected": 2
+  },
+  "played": 76,
+  "tight": 19,
+  "total": 76
+ },
+ "lock": "944d3543b6d6af420948c3bc0c488e678b097bd2029fdb7f70b0a60ced18d07f",
+ "rows": [
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 5.958890625,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "chosen": 6,
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "pilot",
+   "instrument": "organ",
+   "margin": [
+    5.958890625,
+    21.233513541666667
+   ],
+   "meter": "2/4",
+   "name": "arc",
+   "original": "d09636d1bcba06c4be9ec779013bf5d8ed8861459e891493a25beb034729f0bf",
+   "out": {
+    "fingers": [],
+    "held": 0,
+    "inner": 0,
+    "later_lower": 0,
+    "left": 15,
+    "obligations": 0,
+    "prior": 12,
+    "through_next": false,
+    "total": 42,
+    "transfers": 0,
+    "wait_ticks": 22
+   },
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "following"
+     ]
+    },
+    {
+     "event": 6,
+     "kind": "return",
+     "margin_ms": [
+      5.958890625,
+      21.233513541666667
+     ],
+     "source": "d09636d1bcba06c4be9ec779013bf5d8ed8861459e891493a25beb034729f0bf",
+     "status": "wait"
+    }
+   ],
+   "result": "4ef344d23ba4356b032793b82c68ebdbe1c0d76db737465312e40b9aed71a3e2",
+   "seed": 27101,
+   "status": "wait"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 1.5913208333333333,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "chosen": 6,
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "pilot",
+   "instrument": "organ",
+   "margin": [
+    1.5913208333333333,
+    27.591320833333334
+   ],
+   "meter": "2/4",
+   "name": "skip",
+   "original": "65e6048502632c6aa40597a65a1231350f6bcaf8f1ac02afe5e5389cd36dbbb1",
+   "out": {
+    "fingers": [
+     [
+      5779,
+      62,
+      1,
+      2
+     ],
+     [
+      5883,
+      67,
+      2,
+      4
+     ]
+    ],
+    "held": 0,
+    "inner": 0,
+    "later_lower": 1,
+    "left": 15,
+    "obligations": 0,
+    "prior": 17,
+    "through_next": false,
+    "total": 49,
+    "transfers": 0,
+    "wait_ticks": 0
+   },
+   "report": [
+    {
+     "edits": [
+      [
+       5779,
+       62,
+       2
+      ],
+      [
+       5883,
+       67,
+       4
+      ]
+     ],
+     "event": 6,
+     "kind": "return",
+     "margin_ms": [
+      1.5913208333333333,
+      27.591320833333334
+     ],
+     "range": "entry",
+     "rejected": [],
+     "status": "fingers",
+     "tried": [
+      "entry"
+     ]
+    }
+   ],
+   "result": "65e6048502632c6aa40597a65a1231350f6bcaf8f1ac02afe5e5389cd36dbbb1",
+   "seed": 27106,
+   "status": "fingers"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 7.579094791666667,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "chosen": 6,
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "pilot",
+   "instrument": "organ",
+   "margin": [
+    7.579094791666667,
+    39.14996979166666
+   ],
+   "meter": "2/4",
+   "name": "skip",
+   "original": "08d69dcfbad48c3419878e8f26e1c8fa52d25fded819200ee3d80482d384cde7",
+   "out": {
+    "fingers": [],
+    "held": 0,
+    "inner": 0,
+    "later_lower": 0,
+    "left": 15,
+    "obligations": 0,
+    "prior": 13,
+    "through_next": false,
+    "total": 41,
+    "transfers": 0,
+    "wait_ticks": 54
+   },
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry"
+     ]
+    },
+    {
+     "event": 6,
+     "kind": "return",
+     "margin_ms": [
+      7.579094791666667,
+      39.14996979166666
+     ],
+     "source": "08d69dcfbad48c3419878e8f26e1c8fa52d25fded819200ee3d80482d384cde7",
+     "status": "wait"
+    }
+   ],
+   "result": "8997d55d79d9662974e0e826db466c32024150fd257241b1882bcbf56ef77b7e",
+   "seed": 27108,
+   "status": "wait"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 9,
+     "held": [],
+     "inner": [],
+     "margin": 0.16606666666666667,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 17,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 18,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "pilot",
+   "instrument": "organ",
+   "meter": "3/4",
+   "name": "step",
+   "original": "cb181d8b77aa86978cec1f6a4154b40c324315d149f9e13c5027558256279ef4",
+   "report": [
+    {
+     "event": 9,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "following"
+     ]
+    },
+    {
+     "reason": "Other attacks or releases changed",
+     "status": "wait rejected"
+    }
+   ],
+   "result": "cb181d8b77aa86978cec1f6a4154b40c324315d149f9e13c5027558256279ef4",
+   "seed": 27109,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 0.08005,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "2/4",
+   "name": "turn_down",
+   "original": "7a37a7218d2cd21e0ac1259a0b1521897ddd2b6c4d447544a2b91001a02af744",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "following"
+     ]
+    },
+    {
+     "reason": "Other attacks or releases changed",
+     "status": "wait rejected"
+    }
+   ],
+   "result": "7a37a7218d2cd21e0ac1259a0b1521897ddd2b6c4d447544a2b91001a02af744",
+   "seed": 27301,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 60.27281145833334,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "2/4",
+   "name": "turn_down",
+   "original": "983006f759df4f572113cb906d7d59d7057151d36be6b8841f92a4bdc8bd6865",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "983006f759df4f572113cb906d7d59d7057151d36be6b8841f92a4bdc8bd6865",
+   "seed": 27302,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 69.69991458333334,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "2/4",
+   "name": "turn_down",
+   "original": "353ddfe0cd15ce27533af90c49fd195c8214221408e52ba241a6a0d33c221ab5",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "353ddfe0cd15ce27533af90c49fd195c8214221408e52ba241a6a0d33c221ab5",
+   "seed": 27303,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 41.84409895833333,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "2/4",
+   "name": "turn_down",
+   "original": "632473d6b73b7e5a90a3befd316ddbffbfb0c938bdd7e95f5543f854522857f0",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "632473d6b73b7e5a90a3befd316ddbffbfb0c938bdd7e95f5543f854522857f0",
+   "seed": 27304,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 25.200226041666667,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "2/4",
+   "name": "delayed",
+   "original": "44549d3ee7aa3f5f88dc8df10df0f65e8ba1ef0757d10301e57b583c89bca500",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "44549d3ee7aa3f5f88dc8df10df0f65e8ba1ef0757d10301e57b583c89bca500",
+   "seed": 27305,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 110.78303020833333,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "2/4",
+   "name": "delayed",
+   "original": "82ded930ffcef85c09c84c9f3b9d943dc67fa45f4782a6e540a6e9dd75c68308",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "82ded930ffcef85c09c84c9f3b9d943dc67fa45f4782a6e540a6e9dd75c68308",
+   "seed": 27306,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 2.2200645833333335,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "2/4",
+   "name": "delayed",
+   "original": "11359e5e151d6fcfd975866f2b83d47955ed98c1c9e6d90c1529134dc43de76a",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "event",
+      "following"
+     ]
+    }
+   ],
+   "result": "11359e5e151d6fcfd975866f2b83d47955ed98c1c9e6d90c1529134dc43de76a",
+   "seed": 27307,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 572.08,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "2/4",
+   "name": "delayed",
+   "original": "362c5221a07ceebd1ac464522318a8fe12dbd6f038cce7e3009fdd6e96c21245",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "362c5221a07ceebd1ac464522318a8fe12dbd6f038cce7e3009fdd6e96c21245",
+   "seed": 27308,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 33.24868541666667,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 2,
+     "held": 1,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 3,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "interior"
+    },
+    {
+     "event": 8,
+     "held": 1,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 9,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "interior"
+    },
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "2/4",
+   "name": "low_sixth",
+   "original": "6a05eb60e9507ad72f31b81ec4dad363c9d6cab027d57888739fc39fb3c32ef7",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "6a05eb60e9507ad72f31b81ec4dad363c9d6cab027d57888739fc39fb3c32ef7",
+   "seed": 27309,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 89.86468958333333,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 2,
+     "held": 1,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 3,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "interior"
+    },
+    {
+     "event": 8,
+     "held": 1,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 9,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "interior"
+    },
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "2/4",
+   "name": "low_sixth",
+   "original": "ec3cc0e9273c3c2858ddfed5668ee8de3313ad07093b58ad4ce55c578ae837f1",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "ec3cc0e9273c3c2858ddfed5668ee8de3313ad07093b58ad4ce55c578ae837f1",
+   "seed": 27310,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 114.80019791666666,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 2,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 3,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 8,
+     "held": 1,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 9,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 2,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "2/4",
+   "name": "low_sixth",
+   "original": "7a95c6bb7f5ea9ca94f93d43265e8e5cae9a5cd27d9b2a4760745dda445decf2",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "7a95c6bb7f5ea9ca94f93d43265e8e5cae9a5cd27d9b2a4760745dda445decf2",
+   "seed": 27311,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 27.411261458333332,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 2,
+     "held": 2,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 3,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 8,
+     "held": 1,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 9,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 2,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "2/4",
+   "name": "low_sixth",
+   "original": "17c9f1b4945e32878fb47a8d75f628b2a70b6a2a9d7d0452c72de295fce7e913",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "17c9f1b4945e32878fb47a8d75f628b2a70b6a2a9d7d0452c72de295fce7e913",
+   "seed": 27312,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 72.031934375,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 2,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "2/4",
+   "name": "late_bass",
+   "original": "b58fcdcb2088c62a6d12369ca0dd43044b68331021459a9c7800a92a7e626612",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "b58fcdcb2088c62a6d12369ca0dd43044b68331021459a9c7800a92a7e626612",
+   "seed": 27313,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 0.47485625,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "2/4",
+   "name": "late_bass",
+   "original": "20ee4d961b143a57777b56947eb89fc4f3ea3bd0e834a029d031056514ea03e0",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "event",
+      "following"
+     ]
+    }
+   ],
+   "result": "20ee4d961b143a57777b56947eb89fc4f3ea3bd0e834a029d031056514ea03e0",
+   "seed": 27314,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 2.5459145833333334,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 2,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "2/4",
+   "name": "late_bass",
+   "original": "5d07e84a3dbe815cf73866aecf4b5795fdc01af0e8c756da0e945b7a131eb827",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "following"
+     ]
+    }
+   ],
+   "result": "5d07e84a3dbe815cf73866aecf4b5795fdc01af0e8c756da0e945b7a131eb827",
+   "seed": 27315,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 9.356159375,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "chosen": 6,
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 2,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "margin": [
+    9.356159375,
+    44.798403125
+   ],
+   "meter": "2/4",
+   "name": "late_bass",
+   "original": "347b368211e21ba3c5884e2724252c597b9ccccac11cb82383daf8a2390a7ff8",
+   "out": {
+    "fingers": [],
+    "held": 0,
+    "inner": 0,
+    "later_lower": 0,
+    "left": 15,
+    "obligations": 0,
+    "prior": 8,
+    "through_next": false,
+    "total": 37,
+    "transfers": 1,
+    "wait_ticks": 57
+   },
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "following"
+     ]
+    },
+    {
+     "event": 6,
+     "kind": "return",
+     "margin_ms": [
+      9.356159375,
+      44.798403125
+     ],
+     "source": "347b368211e21ba3c5884e2724252c597b9ccccac11cb82383daf8a2390a7ff8",
+     "status": "wait"
+    }
+   ],
+   "result": "3b61525dd1ae2a5dddfbe74c52cc85fb6bed84d7e9abf3feede1ba4b5dfe452a",
+   "seed": 27316,
+   "status": "wait"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 652.694,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 2,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "3/4",
+   "name": "rising",
+   "original": "32740ff3d941ab79cc16a7689aebe5cb7e2f61c7d3e762a044c17bc390a695ab",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "32740ff3d941ab79cc16a7689aebe5cb7e2f61c7d3e762a044c17bc390a695ab",
+   "seed": 27317,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 3.0578260416666665,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "chosen": 6,
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "margin": [
+    3.0578260416666665,
+    21.071326041666666
+   ],
+   "meter": "3/4",
+   "name": "rising",
+   "original": "d7311eb81ebfb44677589aed456c37a50f6c67b57a5358e0b61581ba9f0885b1",
+   "out": {
+    "fingers": [],
+    "held": 0,
+    "inner": 0,
+    "later_lower": 0,
+    "left": 15,
+    "obligations": 0,
+    "prior": 23,
+    "through_next": false,
+    "total": 58,
+    "transfers": 0,
+    "wait_ticks": 30
+   },
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "following"
+     ]
+    },
+    {
+     "event": 6,
+     "kind": "return",
+     "margin_ms": [
+      3.0578260416666665,
+      21.071326041666666
+     ],
+     "source": "d7311eb81ebfb44677589aed456c37a50f6c67b57a5358e0b61581ba9f0885b1",
+     "status": "wait"
+    }
+   ],
+   "result": "7b43da15d1cdca71eeb0862421ec92a4518ca8e6df5d31327b4d3d0e64c6c27d",
+   "seed": 27318,
+   "status": "wait"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 71.59156145833333,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 2,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "3/4",
+   "name": "rising",
+   "original": "73aeb2a66fc19f21f34e89b616a2863c68cf6558013d4f121d2cddfc70f097c3",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "73aeb2a66fc19f21f34e89b616a2863c68cf6558013d4f121d2cddfc70f097c3",
+   "seed": 27319,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 62.262405208333334,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 2,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "3/4",
+   "name": "rising",
+   "original": "9ec53b0a43cdddc8c85b017f57e92a95f08ced854696e3be6865a0c11e475268",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "9ec53b0a43cdddc8c85b017f57e92a95f08ced854696e3be6865a0c11e475268",
+   "seed": 27320,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 81.07474166666667,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "3/4",
+   "name": "second_inversion",
+   "original": "6cf08adec856a18e1db0a79ee38b6ac98a78aa084977aa587177e2b55913c63c",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "6cf08adec856a18e1db0a79ee38b6ac98a78aa084977aa587177e2b55913c63c",
+   "seed": 27321,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 86.2793125,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "3/4",
+   "name": "second_inversion",
+   "original": "783aa579b145aacc7e7672c8661d41c55714583cfd09abdd76a63118af7c51f5",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "783aa579b145aacc7e7672c8661d41c55714583cfd09abdd76a63118af7c51f5",
+   "seed": 27322,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 106.965221875,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "3/4",
+   "name": "second_inversion",
+   "original": "299202f16ab524bc4448f927eba3dd0be7d932108b4b1468a1c8e8c07d64c102",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "299202f16ab524bc4448f927eba3dd0be7d932108b4b1468a1c8e8c07d64c102",
+   "seed": 27323,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 31.893189583333335,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "3/4",
+   "name": "second_inversion",
+   "original": "5d3d65c20423cd22be1fe664c1b43dc1308d4d289f13a83f35268a8ff76ac59f",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "5d3d65c20423cd22be1fe664c1b43dc1308d4d289f13a83f35268a8ff76ac59f",
+   "seed": 27324,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 66.94745208333333,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "3/4",
+   "name": "dropped",
+   "original": "aae3f4726137312d75d20472016ff529c3c4ab29eeae3ddbe8ce6532961ab043",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "aae3f4726137312d75d20472016ff529c3c4ab29eeae3ddbe8ce6532961ab043",
+   "seed": 27325,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 19.439105208333334,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": [
+      2.2683625,
+      22.2683625
+     ],
+     "phase": "preparation",
+     "scope": "entry",
+     "status": "fingers",
+     "tight": true,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "3/4",
+   "name": "dropped",
+   "original": "9d2f0b7de57b78aacd5d3bec83e1c771cf49b0fb976149e0194890c8376f3238",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "9d2f0b7de57b78aacd5d3bec83e1c771cf49b0fb976149e0194890c8376f3238",
+   "seed": 27326,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 171.93964479166667,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "3/4",
+   "name": "dropped",
+   "original": "21397f4dadca66a29ee40595de8d08db70ee10a7b9c3849fc85dcc101415a56c",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "21397f4dadca66a29ee40595de8d08db70ee10a7b9c3849fc85dcc101415a56c",
+   "seed": 27327,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 160.523121875,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "3/4",
+   "name": "dropped",
+   "original": "5492894505fc2644586cb81724414732d6aaf65cbfd60716af3f8f2af6678906",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "5492894505fc2644586cb81724414732d6aaf65cbfd60716af3f8f2af6678906",
+   "seed": 27328,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 135.671646875,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "3/4",
+   "name": "brief",
+   "original": "bac349c96618cf52b1c73959293c61cc9db406520596749a7828df51ab378731",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "bac349c96618cf52b1c73959293c61cc9db406520596749a7828df51ab378731",
+   "seed": 27329,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 162.737996875,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "3/4",
+   "name": "brief",
+   "original": "88997dafb8adcc7c105d6ce2a782e706b951ebccd2302156c1e96282a23d181d",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "88997dafb8adcc7c105d6ce2a782e706b951ebccd2302156c1e96282a23d181d",
+   "seed": 27330,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 86.56685,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "3/4",
+   "name": "brief",
+   "original": "0a29789dda5f19d86518845ccbff1b133da2e4c30bfd6757c8d26083c7c36ce7",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "0a29789dda5f19d86518845ccbff1b133da2e4c30bfd6757c8d26083c7c36ce7",
+   "seed": 27331,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 45.05609895833334,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "3/4",
+   "name": "brief",
+   "original": "f668043a21ca340984c1e82eb6c14c6c1c9d09c6ea4a6caca74847299fd3fed3",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "f668043a21ca340984c1e82eb6c14c6c1c9d09c6ea4a6caca74847299fd3fed3",
+   "seed": 27332,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 81.40498020833333,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 2,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": [
+      7.374385416666667,
+      34.81566041666667
+     ],
+     "phase": "approach",
+     "scope": "entry",
+     "status": "fingers",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "6/8",
+   "name": "up",
+   "original": "20aca04833bf3c5af902884c4701d80df754b6b80345d28719bc75f3b874fcea",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "20aca04833bf3c5af902884c4701d80df754b6b80345d28719bc75f3b874fcea",
+   "seed": 27333,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 6.073447916666667,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "chosen": 6,
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 2,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": [
+      1.4942552083333334,
+      32.494255208333335
+     ],
+     "phase": "approach",
+     "scope": "entry",
+     "status": "fingers",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "margin": [
+    6.073447916666667,
+    21.674827083333334
+   ],
+   "meter": "6/8",
+   "name": "up",
+   "original": "7fcc76dee5e71f6f6a7c7b52babaa1cea3d29d8341d84d616831069e5d29a541",
+   "out": {
+    "fingers": [],
+    "held": 0,
+    "inner": 0,
+    "later_lower": 0,
+    "left": 15,
+    "obligations": 0,
+    "prior": 18,
+    "through_next": false,
+    "total": 48,
+    "transfers": 0,
+    "wait_ticks": 23
+   },
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "following"
+     ]
+    },
+    {
+     "event": 6,
+     "kind": "return",
+     "margin_ms": [
+      6.073447916666667,
+      21.674827083333334
+     ],
+     "source": "7fcc76dee5e71f6f6a7c7b52babaa1cea3d29d8341d84d616831069e5d29a541",
+     "status": "wait"
+    }
+   ],
+   "result": "6ba1a2f5e6b1bfd908726ae38380c0ca40aa3537163bebe4555fcb09ca9caf21",
+   "seed": 27334,
+   "status": "wait"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 62.747575,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "6/8",
+   "name": "up",
+   "original": "215ff0799e3769b5a814e1279067e1e5876e44d27d307416b2686d207c63acbe",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "215ff0799e3769b5a814e1279067e1e5876e44d27d307416b2686d207c63acbe",
+   "seed": 27335,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 28.437052083333334,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 2,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "6/8",
+   "name": "up",
+   "original": "343a0b626810c13b4a5037f010cd98f5cb415145d749e813a8485a04037458fa",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "343a0b626810c13b4a5037f010cd98f5cb415145d749e813a8485a04037458fa",
+   "seed": 27336,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 41.7198625,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "6/8",
+   "name": "circle",
+   "original": "bce45ff88443a2b4ee37d5a7bc95bc2c345cadac16ee2b5f6a8c63cbf8c063e8",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "bce45ff88443a2b4ee37d5a7bc95bc2c345cadac16ee2b5f6a8c63cbf8c063e8",
+   "seed": 27337,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 39.980528125,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "6/8",
+   "name": "circle",
+   "original": "b06ef32b04810c161a9e4f8f36838c1a4afcc3301c8beaa5fe205819b8598b44",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "b06ef32b04810c161a9e4f8f36838c1a4afcc3301c8beaa5fe205819b8598b44",
+   "seed": 27338,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 32.52722395833333,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "6/8",
+   "name": "circle",
+   "original": "c52d441bdc3b963ba6d1154ed734e4a52179b0cff8c7be1b8e094370cd0545fe",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "c52d441bdc3b963ba6d1154ed734e4a52179b0cff8c7be1b8e094370cd0545fe",
+   "seed": 27339,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 35.414661458333335,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 2,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "6/8",
+   "name": "circle",
+   "original": "85c83d22be78a07d2764fed2c1bda5460192bd1717592275a1195dfbc190da96",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "85c83d22be78a07d2764fed2c1bda5460192bd1717592275a1195dfbc190da96",
+   "seed": 27340,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 11.352125,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 1,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "interior"
+    },
+    {
+     "event": 7,
+     "held": 1,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "6/8",
+   "name": "over",
+   "original": "9a10d8b61322d5f7d5ff1f103930109fac26be08f3db31a156082c4c9af55901",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "9a10d8b61322d5f7d5ff1f103930109fac26be08f3db31a156082c4c9af55901",
+   "seed": 27341,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 10.856525,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 1,
+     "held": 1,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 7,
+     "held": 1,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "6/8",
+   "name": "over",
+   "original": "bed3ab276440e90b68de3910570dc37a25b1c40e14cb36c22d0cc8a061ebc658",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "bed3ab276440e90b68de3910570dc37a25b1c40e14cb36c22d0cc8a061ebc658",
+   "seed": 27342,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 32.56771875,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 1,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "interior"
+    },
+    {
+     "event": 7,
+     "held": 1,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "6/8",
+   "name": "over",
+   "original": "d2a56756bebbaf60ad1624c00a60be5991bf4cb4cc20ec0fd7ba8bcf09038621",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "d2a56756bebbaf60ad1624c00a60be5991bf4cb4cc20ec0fd7ba8bcf09038621",
+   "seed": 27343,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 53.83223958333333,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 1,
+     "held": 1,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 7,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": [
+      1.026425,
+      26.670771875
+     ],
+     "phase": "preparation",
+     "scope": "entry",
+     "status": "fingers",
+     "tight": true,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "6/8",
+   "name": "over",
+   "original": "265a621918c1b42387e3b7bd7a95905a4d1deb5c8dfa6cca676d8617f2c238b0",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "265a621918c1b42387e3b7bd7a95905a4d1deb5c8dfa6cca676d8617f2c238b0",
+   "seed": 27344,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 0.221975,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "6/8",
+   "name": "minor",
+   "original": "4fb2aaab0302a63fe80a8ff023b9068e6fa6670366909284adee8be93539f88f",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "following"
+     ]
+    }
+   ],
+   "result": "4fb2aaab0302a63fe80a8ff023b9068e6fa6670366909284adee8be93539f88f",
+   "seed": 27345,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 0.20634375,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "6/8",
+   "name": "minor",
+   "original": "eb1aecb186f53f5a606bb17b2320ec7296a6d3da6a2af69ce49439347ca4d368",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "event",
+      "following"
+     ]
+    }
+   ],
+   "result": "eb1aecb186f53f5a606bb17b2320ec7296a6d3da6a2af69ce49439347ca4d368",
+   "seed": 27346,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 371.8614666666667,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "6/8",
+   "name": "minor",
+   "original": "6321637053cfa2d73cb0b124c1e54994bf6aeec07d2e9c508b34840403f554c0",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "6321637053cfa2d73cb0b124c1e54994bf6aeec07d2e9c508b34840403f554c0",
+   "seed": 27347,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 5.5525,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "6/8",
+   "name": "minor",
+   "original": "a0e291ea78273629c0c6dd14204eac9ac0179a76aaf7ae4aaea9a22a26f4b7d0",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "following"
+     ]
+    }
+   ],
+   "result": "a0e291ea78273629c0c6dd14204eac9ac0179a76aaf7ae4aaea9a22a26f4b7d0",
+   "seed": 27348,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 29.243084375,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "4/4",
+   "name": "landing",
+   "original": "784764b9f87e226592e911412ce08bd47d8b146f5edc7f60848c1732e32ec6fe",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "784764b9f87e226592e911412ce08bd47d8b146f5edc7f60848c1732e32ec6fe",
+   "seed": 27349,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 0.5187791666666667,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 2,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "4/4",
+   "name": "landing",
+   "original": "2d51a76e837bbf828a5ee9ffd1b50e6a93f02ee9aba8c958bc360527e0a18d26",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "event",
+      "following"
+     ]
+    }
+   ],
+   "result": "2d51a76e837bbf828a5ee9ffd1b50e6a93f02ee9aba8c958bc360527e0a18d26",
+   "seed": 27350,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 11.482175,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": [
+      9.069815625,
+      204.85796458333334
+     ],
+     "phase": "preparation",
+     "scope": "entry",
+     "status": "fingers",
+     "tight": true,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "4/4",
+   "name": "landing",
+   "original": "fd42f236ebd12f101af929365c7248ded00c41ffeb82051213d2a20a49e4bde2",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "fd42f236ebd12f101af929365c7248ded00c41ffeb82051213d2a20a49e4bde2",
+   "seed": 27351,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 40.095071875,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "4/4",
+   "name": "landing",
+   "original": "cdfe40b76f880f52be8b042b48cf6d8d95e5183fb0fa6d2e77ae62e474c57d99",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "cdfe40b76f880f52be8b042b48cf6d8d95e5183fb0fa6d2e77ae62e474c57d99",
+   "seed": 27352,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 47.537875,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "4/4",
+   "name": "upper",
+   "original": "0e396c9640efad27506ff2419c8b4c1b94e731a965a6030f5e92560002885126",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "0e396c9640efad27506ff2419c8b4c1b94e731a965a6030f5e92560002885126",
+   "seed": 27353,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 40.67500625,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "4/4",
+   "name": "upper",
+   "original": "bd6aacdee951692fa615db15b7b24874980c6ee6d53055282f280273d27a8c03",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "bd6aacdee951692fa615db15b7b24874980c6ee6d53055282f280273d27a8c03",
+   "seed": 27354,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 63.89349895833333,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "4/4",
+   "name": "upper",
+   "original": "db388b23ef033d01d0b8c2748407aee344020f2404de670c6aaa6bb29c55c178",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "db388b23ef033d01d0b8c2748407aee344020f2404de670c6aaa6bb29c55c178",
+   "seed": 27355,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 567.078,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "4/4",
+   "name": "upper",
+   "original": "875fe1ce3d9ad83f064ef2d32834c6183678e657953598c2f3655a07cf0fd5aa",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "875fe1ce3d9ad83f064ef2d32834c6183678e657953598c2f3655a07cf0fd5aa",
+   "seed": 27356,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 0.123359375,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 2,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 3,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 8,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 9,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "4/4",
+   "name": "lower",
+   "original": "89cafbaabeb9ca07f1441e8dc85d651effaf585467857debe9716637652d9d45",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "following"
+     ]
+    }
+   ],
+   "result": "89cafbaabeb9ca07f1441e8dc85d651effaf585467857debe9716637652d9d45",
+   "seed": 27357,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 40.27304375,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 2,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "interior"
+    },
+    {
+     "event": 3,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "interior"
+    },
+    {
+     "event": 8,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 9,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "interior"
+    },
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "4/4",
+   "name": "lower",
+   "original": "de05155a2bf3fb4a825e07f557bd88232bb2a3f138af506deef55fc3f2eba4b1",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "de05155a2bf3fb4a825e07f557bd88232bb2a3f138af506deef55fc3f2eba4b1",
+   "seed": 27358,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 2,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 10.60178125,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 2,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 3,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 8,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "interior"
+    },
+    {
+     "event": 9,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "4/4",
+   "name": "lower",
+   "original": "6458fff2df6ca87f732a72b1f28af88a6952160a4a6d7b8701cfdd5ddcc661a2",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "6458fff2df6ca87f732a72b1f28af88a6952160a4a6d7b8701cfdd5ddcc661a2",
+   "seed": 27359,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 546.61,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 2,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 3,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 8,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 9,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "4/4",
+   "name": "lower",
+   "original": "3b02bd32565a367bd7a2a0dbf9e31bf28fdf76d7e660b1b66a49a2f738d0a18d",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "3b02bd32565a367bd7a2a0dbf9e31bf28fdf76d7e660b1b66a49a2f738d0a18d",
+   "seed": 27360,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 47.714765625,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "4/4",
+   "name": "pickup",
+   "original": "087e66a927c6f92dcd17c21e274802178a51fd73e106918398b99166f7f24707",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "087e66a927c6f92dcd17c21e274802178a51fd73e106918398b99166f7f24707",
+   "seed": 27361,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 18.8797,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "harpsichord",
+   "meter": "4/4",
+   "name": "pickup",
+   "original": "e2dd62671af4e3730e8836c32bac39438b96fa2734cd05437ae2cdf4819de3bf",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "e2dd62671af4e3730e8836c32bac39438b96fa2734cd05437ae2cdf4819de3bf",
+   "seed": 27362,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 5.921508333333334,
+     "motions": 0,
+     "tight": true,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "4/4",
+   "name": "pickup",
+   "original": "0c5d98175272fa5a9f10bd8e2ca0a2a3aee5e0196b5c74d763992366fb2712d4",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "following"
+     ]
+    }
+   ],
+   "result": "0c5d98175272fa5a9f10bd8e2ca0a2a3aee5e0196b5c74d763992366fb2712d4",
+   "seed": 27363,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 6,
+     "held": [],
+     "inner": [],
+     "margin": 66.86935,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 11,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "fresh",
+   "instrument": "organ",
+   "meter": "4/4",
+   "name": "pickup",
+   "original": "15f37d223ef273dba9742dde4e445755669f1c2d31f39ec43f84fd05413c8d73",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "15f37d223ef273dba9742dde4e445755669f1c2d31f39ec43f84fd05413c8d73",
+   "seed": 27364,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 8,
+     "held": [],
+     "inner": [],
+     "margin": 0.2549625,
+     "motions": 1,
+     "tight": true,
+     "where": "return"
+    },
+    {
+     "at_cut": 2,
+     "event": 16,
+     "held": [
+      67
+     ],
+     "inner": [],
+     "margin": 28.260433333333335,
+     "motions": 1,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 6,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "turnaround"
+    },
+    {
+     "event": 7,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "turnaround"
+    },
+    {
+     "event": 14,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "turnaround"
+    },
+    {
+     "event": 15,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "turnaround"
+    },
+    {
+     "event": 22,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 23,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "terminal"
+    }
+   ],
+   "group": "controls",
+   "instrument": "organ",
+   "meter": "4/4",
+   "name": "descent",
+   "original": "d3cada8257118988541e501702d9143cb03af4d7626acdb6f48906e59cec4eff",
+   "report": [
+    {
+     "event": 8,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "event",
+      "following"
+     ]
+    },
+    {
+     "event": 16,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "d3cada8257118988541e501702d9143cb03af4d7626acdb6f48906e59cec4eff",
+   "seed": 27001,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 1,
+     "event": 8,
+     "held": [],
+     "inner": [],
+     "margin": 0.21535833333333335,
+     "motions": 1,
+     "tight": true,
+     "where": "return"
+    },
+    {
+     "at_cut": 1,
+     "event": 16,
+     "held": [],
+     "inner": [],
+     "margin": 60.157728125,
+     "motions": 1,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 3,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 4,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 6,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "turnaround"
+    },
+    {
+     "event": 7,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "turnaround"
+    },
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 12,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "interior"
+    },
+    {
+     "event": 14,
+     "held": 2,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "turnaround"
+    },
+    {
+     "event": 15,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "turnaround"
+    },
+    {
+     "event": 19,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 20,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "interior"
+    },
+    {
+     "event": 22,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 23,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "controls",
+   "instrument": "organ",
+   "meter": "2/4",
+   "name": "rise",
+   "original": "57f31ab4e3a5b08268d3de20c8eebf51929053d2bc36af98c23fb513688a3169",
+   "report": [
+    {
+     "event": 8,
+     "kind": "return",
+     "rejected": [],
+     "status": "fixed",
+     "tried": [
+      "entry",
+      "following"
+     ]
+    },
+    {
+     "event": 16,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "57f31ab4e3a5b08268d3de20c8eebf51929053d2bc36af98c23fb513688a3169",
+   "seed": 27007,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 3,
+     "event": 8,
+     "held": [
+      69
+     ],
+     "inner": [
+      69
+     ],
+     "margin": 20.636482291666667,
+     "motions": 1,
+     "tight": false,
+     "where": "return"
+    },
+    {
+     "at_cut": 2,
+     "event": 16,
+     "held": [
+      69
+     ],
+     "inner": [
+      69
+     ],
+     "margin": 30.615128125,
+     "motions": 1,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 1,
+     "held": 1,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 2,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "interior"
+    },
+    {
+     "event": 6,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "turnaround"
+    },
+    {
+     "event": 7,
+     "held": 2,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "turnaround"
+    },
+    {
+     "event": 9,
+     "held": 2,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 10,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 14,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "turnaround"
+    },
+    {
+     "event": 15,
+     "held": 3,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "turnaround"
+    },
+    {
+     "event": 17,
+     "held": 1,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "interior"
+    },
+    {
+     "event": 18,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 22,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 23,
+     "held": 2,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "controls",
+   "instrument": "harpsichord",
+   "meter": "3/4",
+   "name": "leap",
+   "original": "8b57776d753f175099251d67b9dad3efc7333772820c1a223a02cc502e6d8ade",
+   "report": [
+    {
+     "event": 8,
+     "kind": "return",
+     "status": "no pressure"
+    },
+    {
+     "event": 16,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "8b57776d753f175099251d67b9dad3efc7333772820c1a223a02cc502e6d8ade",
+   "seed": 27011,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 2,
+     "event": 6,
+     "held": [
+      71
+     ],
+     "inner": [
+      71
+     ],
+     "margin": 18.6409375,
+     "motions": 1,
+     "tight": false,
+     "where": "return"
+    },
+    {
+     "at_cut": 2,
+     "event": 12,
+     "held": [
+      71
+     ],
+     "inner": [],
+     "margin": 91.51886770833333,
+     "motions": 1,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [
+    {
+     "event": 2,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 3,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "fixed",
+     "tight": true,
+     "where": "interior"
+    },
+    {
+     "event": 4,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "turnaround"
+    },
+    {
+     "event": 5,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "turnaround"
+    },
+    {
+     "event": 8,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 9,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 10,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "turnaround"
+    },
+    {
+     "event": 11,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "turnaround"
+    },
+    {
+     "event": 14,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 15,
+     "held": 0,
+     "kind": "evaded",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "interior"
+    },
+    {
+     "event": 16,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 17,
+     "held": 0,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "controls",
+   "instrument": "organ",
+   "meter": "6/8",
+   "name": "compound",
+   "original": "75f4e6a6d060ab69065a3ffec95237a58fd36f5dac4c3e57a70d0cf59003297a",
+   "report": [
+    {
+     "event": 6,
+     "kind": "return",
+     "status": "no pressure"
+    },
+    {
+     "event": 12,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "75f4e6a6d060ab69065a3ffec95237a58fd36f5dac4c3e57a70d0cf59003297a",
+   "seed": 27017,
+   "status": "same"
+  },
+  {
+   "boundaries": [],
+   "diagnostics": [
+    {
+     "event": 1,
+     "held": 0,
+     "kind": "phrygian",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 2,
+     "held": 0,
+     "kind": "phrygian",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "controls",
+   "instrument": "harpsichord",
+   "meter": "3/4",
+   "name": "short312",
+   "original": "eedf414b37b687084639c854bca6dd56cd5a1b8a88ff399ce8f35613f871e11c",
+   "report": [],
+   "result": "eedf414b37b687084639c854bca6dd56cd5a1b8a88ff399ce8f35613f871e11c",
+   "seed": 71102,
+   "status": "same"
+  },
+  {
+   "boundaries": [],
+   "diagnostics": [
+    {
+     "event": 1,
+     "held": 0,
+     "kind": "half",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 2,
+     "held": 0,
+     "kind": "half",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "controls",
+   "instrument": "harpsichord",
+   "meter": "4/4",
+   "name": "held",
+   "original": "53c1a0243b291f95b3936a9644edf83adfd70d1d838bb988dabe55261f16c070",
+   "report": [],
+   "result": "53c1a0243b291f95b3936a9644edf83adfd70d1d838bb988dabe55261f16c070",
+   "seed": 71102,
+   "status": "same"
+  },
+  {
+   "boundaries": [
+    {
+     "at_cut": 0,
+     "event": 4,
+     "held": [],
+     "inner": [],
+     "margin": 18.203429166666666,
+     "motions": 0,
+     "tight": false,
+     "where": "return"
+    }
+   ],
+   "diagnostics": [],
+   "group": "controls",
+   "instrument": "harpsichord",
+   "meter": "4/4",
+   "name": "suspension",
+   "original": "471e564ca72ccdad99be8db829e0354b5fb3bd875965578ed905c3f216b52b69",
+   "report": [
+    {
+     "event": 4,
+     "kind": "return",
+     "status": "no pressure"
+    }
+   ],
+   "result": "471e564ca72ccdad99be8db829e0354b5fb3bd875965578ed905c3f216b52b69",
+   "seed": 71102,
+   "status": "same"
+  },
+  {
+   "boundaries": [],
+   "diagnostics": [
+    {
+     "event": 3,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "preparation",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    },
+    {
+     "event": 4,
+     "held": 1,
+     "kind": "authentic",
+     "margin": null,
+     "phase": "approach",
+     "scope": null,
+     "status": "no pressure",
+     "tight": false,
+     "where": "terminal"
+    }
+   ],
+   "group": "controls",
+   "instrument": "harpsichord",
+   "meter": "2/4",
+   "name": "end",
+   "original": "2a464dde583e7354a94ed4efa9f37dcb55ac4a950374952010e066ec9393deea",
+   "report": [],
+   "result": "2a464dde583e7354a94ed4efa9f37dcb55ac4a950374952010e066ec9393deea",
+   "seed": 71102,
+   "status": "same"
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+  "checkpoint": "f935c7c4466226912e2896ceb82d73a95e5871b4d2a798aa14908141f35de3b4",
+  "sr": 44100,
+  "windows": [
+    {
+      "name": "through-time",
+      "start": 0,
+      "end": 4.12,
+      "second": 4.7700000000000005,
+      "from": 0.05,
+      "to": 4.0200000000000005,
+      "all": {
+        "first": 0.07795918367346939,
+        "rms": 0.12860601444928485,
+        "relative": 1.3090886420544143
+      },
+      "target": {
+        "first": 0.07795918367346939,
+        "rms": 0.12999402657406608,
+        "relative": 1.3076053138416843
+      },
+      "sameGroups": true,
+      "groups": 47,
+      "changedOver10Ms": 36,
+      "maxChangeMs": 58.13864479166697
+    },
+    {
+      "name": "together-time",
+      "start": 0,
+      "end": 4.65,
+      "second": 5.300000000000001,
+      "from": 0.05,
+      "to": 4.550000000000001,
+      "all": {
+        "first": 0.0843764172335601,
+        "rms": 0.13429345790322367,
+        "relative": 1.3173020865628613
+      },
+      "target": {
+        "first": 0.0843764172335601,
+        "rms": 0.13553940917201257,
+        "relative": 1.3181410549219648
+      },
+      "sameGroups": true,
+      "groups": 54,
+      "changedOver10Ms": 41,
+      "maxChangeMs": 62.547723958333634
+    },
+    {
+      "name": "repeat-time",
+      "start": 0,
+      "end": 6.45,
+      "second": 7.1000000000000005,
+      "from": 0.05,
+      "to": 6.3500000000000005,
+      "all": {
+        "first": 0.08866213151927438,
+        "rms": 0.13079373788722146,
+        "relative": 1.3344624602329145
+      },
+      "target": {
+        "first": 0.08866213151927438,
+        "rms": 0.13175856525090895,
+        "relative": 1.3343950499341755
+      },
+      "sameGroups": true,
+      "groups": 74,
+      "changedOver10Ms": 61,
+      "maxChangeMs": 58.896444791666895
+    },
+    {
+      "name": "circle-time",
+      "start": 0,
+      "end": 5.1,
+      "second": 5.75,
+      "from": 0.05,
+      "to": 5,
+      "all": {
+        "first": 0.08188208616780045,
+        "rms": 0.13817119456790686,
+        "relative": 1.377015840554771
+      },
+      "target": {
+        "first": 0.08188208616780045,
+        "rms": 0.13948068938922933,
+        "relative": 1.3771740487763209
+      },
+      "sameGroups": true,
+      "groups": 59,
+      "changedOver10Ms": 47,
+      "maxChangeMs": 59.0461093750001
+    },
+    {
+      "name": "neighbor-time",
+      "start": 0,
+      "end": 6.1,
+      "second": 6.75,
+      "from": 0.05,
+      "to": 6,
+      "all": {
+        "first": 0.07786848072562358,
+        "rms": 0.1256494286124545,
+        "relative": 1.3203083841262953
+      },
+      "target": {
+        "first": 0.07786848072562358,
+        "rms": 0.126798500233097,
+        "relative": 1.3232925356069503
+      },
+      "sameGroups": true,
+      "groups": 70,
+      "changedOver10Ms": 46,
+      "maxChangeMs": 57.71491250000005
+    },
+    {
+      "name": "thirds",
+      "start": 9.46,
+      "end": 14.96,
+      "second": 6.15,
+      "from": 12.58,
+      "to": 14.92,
+      "all": {
+        "first": 0.15675736961451248,
+        "rms": 0.032327659179976244,
+        "relative": 0.6399530673142793
+      },
+      "target": {
+        "first": 3.12,
+        "rms": 0.049095335349384046,
+        "relative": 0.8853952017802956
+      }
+    }
+  ],
+  "files": {
+    "continuonet-through-time": {
+      "duration": 8.89,
+      "sha256": "fb82750d30fb5f205b47b38519be6019165ba7abc47366dc126fc74c71f62e1a"
+    },
+    "continuonet-together-time": {
+      "duration": 9.95,
+      "sha256": "f5f30e5c443cf6df898499e4075b3de4ba67164a3693d245a2ab96c0cd62339d"
+    },
+    "continuonet-repeat-time": {
+      "duration": 13.55,
+      "sha256": "322565d4230f9f05b3e5266ac205d4dfeac0255479cdb3a61b563097f8f67705"
+    },
+    "continuonet-circle-time": {
+      "duration": 10.85,
+      "sha256": "ec904f5cb1bd0814b9cb9b4f59d7bfd63f2e359f338c62b2aa905f80bd890786"
+    },
+    "continuonet-neighbor-time": {
+      "duration": 12.85,
+      "sha256": "546e3b3b7da4b4fb068337ee4980e514948c1169097b5f2b1e6e317170bac508"
+    },
+    "continuonet-thirds": {
+      "duration": 11.65,
+      "sha256": "d086aa7f7ab9a084b5570fafb050fd1e22722e03d4cf4f0e6d4eccf0742fa23d"
+    },
+    "continuonet-through-full": {
+      "duration": 14.597,
+      "sha256": "02d19c690c6bddec31392a7f15fdf4d5ce02d0170a19327c98a91c2ae81f0685"
+    },
+    "continuonet-neighbor-full": {
+      "duration": 15.434,
+      "sha256": "352fab18bc3cef99cd93c8cb8ad2c32fda66170a507b081a7940640a1128a190"
+    },
+    "continuonet-together-full": {
+      "duration": 16.03,
+      "sha256": "c3ebb554acd1dcb472ab82c68e5120e1630c7e27c1acd170efe70fafcff27d7b"
+    },
+    "continuonet-major-full": {
+      "duration": 19.121,
+      "sha256": "0b60859bbf4a85d23f5773bde09d29beac5d3ae7ecb4ecb8de356a85b86e25f5"
+    },
+    "continuonet-minor-full": {
+      "duration": 19.017,
+      "sha256": "275f9b071be29d7637709a6a83ce7b1d951ed22d3114a789ac30460347cdbee4"
+    },
+    "continuonet-circle-full": {
+      "duration": 22.481,
+      "sha256": "cfee193937351280cf7b00c8d118f7ce0ad5a770f4535925361fcd3582cfdba3"
+    },
+    "continuonet-flourish-full": {
+      "duration": 15.991,
+      "sha256": "5068117c504934a61ff652c9fe0822b737773b60a8b7dc6bd1673416a0aa9370"
+    },
+    "continuonet-binding-full": {
+      "duration": 18.051,
+      "sha256": "65745eec2029bf6448cc6a3fe195a9564ef0412a0fcf40e3710c4507214c2c3c"
+    },
+    "continuonet-repeat-full": {
+      "duration": 24.431,
+      "sha256": "077e7ade72b5c144b83e98fe6d5b6200a266b041d0fe4739ec15062a4e695dfb"
+    }
+  }
+}

@@ -1,0 +1,1331 @@
+{
+  "model": "player-50e43788b5e3",
+  "openings": {
+    "total": 30,
+    "sham": 30,
+    "veto": {
+      "tempo": 1,
+      "prefix": 4,
+      "structure": 1
+    },
+    "matched": 24,
+    "changed": 24,
+    "active": 22
+  },
+  "practice": {
+    "total": 16,
+    "sham": 16,
+    "veto": {
+      "prefix": 4
+    },
+    "matched": 12,
+    "changed": 12,
+    "active": 12
+  },
+  "tests": [
+    {
+      "group": "openings",
+      "name": "Romanesca",
+      "instrument": "organ",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "cd35c47caf9d8708eaadcb9f4bee4d7e88d79b6e2dac6d567ceafe88925ac4cf",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 1,
+      "matched": "a090f81b16ca79fdd698f90f1b67cebd95a20bffe75ba358a1c83910ee1d558c",
+      "first": 5,
+      "changed": true,
+      "active": true,
+      "removed": 10,
+      "added": 22,
+      "first_old": {
+        "slot": 6,
+        "key": 72,
+        "tick": 34885,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 5,
+        "key": 79,
+        "tick": 29280,
+        "kind": "strand"
+      },
+      "attack_count": [
+        88,
+        101
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Passamezzo antico",
+      "instrument": "organ",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "56dce34f6469a9a6998fc37d10db9f605c95ba32a636a65c64efc714d90b1b93",
+      "sham": true,
+      "reference_solves": 2,
+      "sham_solves": 2,
+      "ranked_solves": 1,
+      "matched": "8d61ccd2ff44b9c2cc510e9ee64a389c5c978276b0aec969246774125e9cfa83",
+      "first": 5,
+      "changed": true,
+      "active": true,
+      "removed": 9,
+      "added": 12,
+      "first_old": {
+        "slot": 6,
+        "key": 74,
+        "tick": 24518,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 5,
+        "key": 81,
+        "tick": 19680,
+        "kind": "strand"
+      },
+      "attack_count": [
+        57,
+        59
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Passamezzo moderno",
+      "instrument": "organ",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "4b78847443686a0e3ea7276de0ff58fc5ccd87502ec67a385bfad02ed45e354f",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 1,
+      "matched": "218a0fe26370ee0aaf9fbb0fcd7ee6ba5b3b69c93117aae42f951041c6635fcc",
+      "first": 5,
+      "changed": true,
+      "active": true,
+      "removed": 7,
+      "added": 5,
+      "first_old": {
+        "slot": 7,
+        "key": 76,
+        "tick": 25279,
+        "kind": "diminution-T"
+      },
+      "first_new": {
+        "slot": 5,
+        "key": 76,
+        "tick": 21826,
+        "kind": "division"
+      },
+      "attack_count": [
+        37,
+        34
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Follia",
+      "instrument": "organ",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "f71fc6b42f03981ee8987883c18715779bf6520a2cf876507f9c3ed581b2877e",
+      "sham": true,
+      "reference_solves": 5,
+      "sham_solves": 5,
+      "veto": "tempo",
+      "reason": "tempo differs from accepted reference after 4 solves"
+    },
+    {
+      "group": "openings",
+      "name": "Bourr\u00e9e",
+      "instrument": "organ",
+      "school": "couperin",
+      "seed": 71102,
+      "original": "baeedf1acd7cc5a7f0a9620aca5542b386fbcea1cf5db6984580b24829712dbc",
+      "sham": true,
+      "reference_solves": 8,
+      "sham_solves": 8,
+      "ranked_solves": 8,
+      "matched": "9b15688ceddb1a14155883159ef624c06d9aba99562d3dd7edc6ff7e7e164fb2",
+      "first": 1,
+      "changed": true,
+      "active": true,
+      "removed": 14,
+      "added": 28,
+      "first_old": {
+        "slot": 1,
+        "key": 74,
+        "tick": 960,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 2,
+        "key": 76,
+        "tick": 2152,
+        "kind": "strand"
+      },
+      "attack_count": [
+        82,
+        98
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Canarie",
+      "instrument": "organ",
+      "school": "couperin",
+      "seed": 71102,
+      "original": "da0745e6ea639180688950ff903cbdfd0c6fad7adf8103a3ff0e6d0d07444350",
+      "sham": true,
+      "reference_solves": 2,
+      "sham_solves": 2,
+      "ranked_solves": 2,
+      "matched": "eae9c6cc132645685410495d4a619b56f748a60ce2c5ad84c140a0c0ab10fd57",
+      "first": 3,
+      "changed": true,
+      "active": true,
+      "removed": 17,
+      "added": 23,
+      "first_old": {
+        "slot": 3,
+        "key": 77,
+        "tick": 4320,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 6,
+        "key": 78,
+        "tick": 6959,
+        "kind": "strand"
+      },
+      "attack_count": [
+        80,
+        86
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Corrente",
+      "instrument": "organ",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "4f8a339417152b68105faff69e2a4d57e59db6931b47b8b8467c152507a9b0d5",
+      "sham": true,
+      "reference_solves": 2,
+      "sham_solves": 2,
+      "ranked_solves": 2,
+      "matched": "b07d6690a2a27d11122fd53648a5d096e267d314801fbc9e1d0eac47d9acad75",
+      "first": 0,
+      "changed": true,
+      "active": true,
+      "removed": 11,
+      "added": 25,
+      "first_old": {
+        "slot": 1,
+        "key": 77,
+        "tick": 3120,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 0,
+        "key": 77,
+        "tick": 215,
+        "kind": "strand"
+      },
+      "attack_count": [
+        59,
+        73
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Gavotta",
+      "instrument": "organ",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "61eb9b8faa4b7a67fe45e212b4c3412c74e41422f6d74aae0964272739030329",
+      "sham": true,
+      "reference_solves": 3,
+      "sham_solves": 3,
+      "ranked_solves": 3,
+      "matched": "46628a26c43eea6436183c49a0872071c67b61ee596825bc0802c10cf2c65eb8",
+      "first": 2,
+      "changed": true,
+      "active": true,
+      "removed": 5,
+      "added": 0,
+      "first_old": {
+        "slot": 2,
+        "key": 71,
+        "tick": 2936,
+        "kind": "diminution-S"
+      },
+      "first_new": null,
+      "attack_count": [
+        66,
+        62
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Giga",
+      "instrument": "organ",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "b7c4e06961b67b171e3c91092f5a81bc01b338dd8f3f7732fe5a2040601903ff",
+      "sham": true,
+      "reference_solves": 3,
+      "sham_solves": 3,
+      "ranked_solves": 3,
+      "matched": "9e85ae6c68860b256596aeb5f8ca07a6731b53517036dc1eb653c728a1dc0267",
+      "first": 2,
+      "changed": true,
+      "active": true,
+      "removed": 1,
+      "added": 3,
+      "first_old": {
+        "slot": 23,
+        "key": 77,
+        "tick": 29887,
+        "kind": "division"
+      },
+      "first_new": {
+        "slot": 21,
+        "key": 79,
+        "tick": 25213,
+        "kind": "voice-S"
+      },
+      "attack_count": [
+        79,
+        81
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Marche",
+      "instrument": "organ",
+      "school": "couperin",
+      "seed": 71102,
+      "original": "2d9c46a0b4156e9ff9b2f789f6ed0507efc64cceda4ef6799061b448bb6fb002",
+      "sham": true,
+      "reference_solves": 2,
+      "sham_solves": 2,
+      "ranked_solves": 2,
+      "veto": "prefix"
+    },
+    {
+      "group": "openings",
+      "name": "Menuet",
+      "instrument": "organ",
+      "school": "couperin",
+      "seed": 71102,
+      "original": "7cd642f8e63a6a61c43b948bcdf45ccf207d295577e9de6745f022daa3d50690",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 1,
+      "matched": "c68b3c2fe2c4f3f5541938eac486e344b08350f608794db55a6911ddb7db084d",
+      "first": 1,
+      "changed": true,
+      "active": true,
+      "removed": 7,
+      "added": 25,
+      "first_old": {
+        "slot": 7,
+        "key": 77,
+        "tick": 9120,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 5,
+        "key": 74,
+        "tick": 5760,
+        "kind": "strand"
+      },
+      "attack_count": [
+        60,
+        78
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Passepied",
+      "instrument": "organ",
+      "school": "couperin",
+      "seed": 71102,
+      "original": "ff15fbbe210c51b79dc72ad7e7232c6968c0999a62c3c38cc139fd9bebfee36e",
+      "sham": true,
+      "reference_solves": 5,
+      "sham_solves": 5,
+      "ranked_solves": 5,
+      "veto": "prefix"
+    },
+    {
+      "group": "openings",
+      "name": "Pavane",
+      "instrument": "organ",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "62b7b250141c8fe2341752bcbebd8ac11eba763e8974d3b1c9dd0472936dd917",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 1,
+      "matched": "9fb7b9ce10c68415b26db56bc7d14f5d5aa12ad7e9603da9e78bca2cd3d071c5",
+      "first": 5,
+      "changed": true,
+      "active": true,
+      "removed": 6,
+      "added": 8,
+      "first_old": {
+        "slot": 7,
+        "key": 74,
+        "tick": 10584,
+        "kind": "practice"
+      },
+      "first_new": {
+        "slot": 8,
+        "key": 82,
+        "tick": 12480,
+        "kind": "strand"
+      },
+      "attack_count": [
+        49,
+        57
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Rigaudon",
+      "instrument": "organ",
+      "school": "couperin",
+      "seed": 71102,
+      "original": "e6586d311f8a7baeefeff571b060f3e52848203737008cd48e0637d5933fb042",
+      "sham": true,
+      "reference_solves": 4,
+      "sham_solves": 4,
+      "ranked_solves": 4,
+      "matched": "e58cac89d652c532a8803ba9f9b2ca5724a91d27c9588cabe1670ae32d3a1b41",
+      "first": 0,
+      "changed": true,
+      "active": true,
+      "removed": 21,
+      "added": 23,
+      "first_old": {
+        "slot": 1,
+        "key": 71,
+        "tick": 3311,
+        "kind": "voice-T"
+      },
+      "first_new": {
+        "slot": 0,
+        "key": 76,
+        "tick": 787,
+        "kind": "diminution-A"
+      },
+      "attack_count": [
+        92,
+        93
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Siciliana",
+      "instrument": "organ",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "13b06bbf490e26ebae4bbd5f802bde1aca63af01d29242ffffc3f971e5c7d84b",
+      "sham": true,
+      "reference_solves": 3,
+      "sham_solves": 3,
+      "ranked_solves": 3,
+      "matched": "84325989e7f29116b545a7e04201fa3022dffca653f125f4ee5f4ad83c21f365",
+      "first": 8,
+      "changed": true,
+      "active": false,
+      "removed": 0,
+      "added": 0,
+      "first_old": null,
+      "first_new": null,
+      "attack_count": [
+        60,
+        60
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Romanesca",
+      "instrument": "harpsichord",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "97ecfd96e19637936ffd5c83e16e33101e77de2043d6fcc2951efdf22b4c7cdd",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 1,
+      "matched": "a5405c7e004b62817f2282df85cdf7b8c313dad1c14eb53b6129a20d9d448d9d",
+      "first": 5,
+      "changed": true,
+      "active": true,
+      "removed": 10,
+      "added": 22,
+      "first_old": {
+        "slot": 6,
+        "key": 72,
+        "tick": 34885,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 5,
+        "key": 79,
+        "tick": 29280,
+        "kind": "strand"
+      },
+      "attack_count": [
+        90,
+        103
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Passamezzo antico",
+      "instrument": "harpsichord",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "7bb64966b2008b5dc1c16c47fdd0a03e47affb1d851a12b21a331047e746c856",
+      "sham": true,
+      "reference_solves": 2,
+      "sham_solves": 2,
+      "ranked_solves": 1,
+      "matched": "8c1e3ae13ab183e1934892b9202c9a67c8fc57edaac4c0052d236c6cb3c6873b",
+      "first": 5,
+      "changed": true,
+      "active": true,
+      "removed": 12,
+      "added": 14,
+      "first_old": {
+        "slot": 6,
+        "key": 74,
+        "tick": 24518,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 5,
+        "key": 81,
+        "tick": 19680,
+        "kind": "strand"
+      },
+      "attack_count": [
+        58,
+        60
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Passamezzo moderno",
+      "instrument": "harpsichord",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "6946d104bebab1b8384bfa51ac39af117b7e05a850f4b496f3bd902e637f2261",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 1,
+      "matched": "bdec16c97da7c90cbe5fb09ddb8cc3e510837828b5e1d6c9c280756452a7df99",
+      "first": 5,
+      "changed": true,
+      "active": true,
+      "removed": 7,
+      "added": 8,
+      "first_old": {
+        "slot": 7,
+        "key": 76,
+        "tick": 25279,
+        "kind": "diminution-T"
+      },
+      "first_new": {
+        "slot": 5,
+        "key": 76,
+        "tick": 20966,
+        "kind": "division"
+      },
+      "attack_count": [
+        37,
+        36
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Follia",
+      "instrument": "harpsichord",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "5ff6b3b79ba9aa1920e419c3ab2ac71bce594d36e22b0b6caaa29af5cc7c052e",
+      "sham": true,
+      "reference_solves": 4,
+      "sham_solves": 4,
+      "ranked_solves": 4,
+      "veto": "prefix"
+    },
+    {
+      "group": "openings",
+      "name": "Bourr\u00e9e",
+      "instrument": "harpsichord",
+      "school": "couperin",
+      "seed": 71102,
+      "original": "45b702c7501e48d92f0387b136ad6d10215f78e501c41e82fdbe8d9e04d855ab",
+      "sham": true,
+      "reference_solves": 8,
+      "sham_solves": 8,
+      "ranked_solves": 8,
+      "matched": "f1407cb56eb312cb464934ca110355984f62d230795c52c6011c1421c6895460",
+      "first": 1,
+      "changed": true,
+      "active": true,
+      "removed": 17,
+      "added": 31,
+      "first_old": {
+        "slot": 1,
+        "key": 74,
+        "tick": 960,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 2,
+        "key": 76,
+        "tick": 2152,
+        "kind": "strand"
+      },
+      "attack_count": [
+        85,
+        102
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Canarie",
+      "instrument": "harpsichord",
+      "school": "couperin",
+      "seed": 71102,
+      "original": "34328517ee2d80ff9befb030ac95c5c9465968074374c563bedf41d0c8456e69",
+      "sham": true,
+      "reference_solves": 2,
+      "sham_solves": 2,
+      "ranked_solves": 1,
+      "matched": "998d93d823269d7189e1218de3d55b2f80b3eca38c66f22dbf188518057c9643",
+      "first": 3,
+      "changed": true,
+      "active": true,
+      "removed": 19,
+      "added": 25,
+      "first_old": {
+        "slot": 3,
+        "key": 77,
+        "tick": 4320,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 6,
+        "key": 78,
+        "tick": 6959,
+        "kind": "strand"
+      },
+      "attack_count": [
+        91,
+        96
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Corrente",
+      "instrument": "harpsichord",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "2370b0774c51b951ab72e83a0238dc5ec80f0b9acb60657c03712eac5775e57c",
+      "sham": true,
+      "reference_solves": 2,
+      "sham_solves": 2,
+      "ranked_solves": 2,
+      "matched": "81240d6b0eda06793ff91efc7fa619e96dacbe7e5e02dd7a7570aaf7f9dd9778",
+      "first": 0,
+      "changed": true,
+      "active": true,
+      "removed": 11,
+      "added": 26,
+      "first_old": {
+        "slot": 1,
+        "key": 77,
+        "tick": 3120,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 0,
+        "key": 76,
+        "tick": 0,
+        "kind": "strand"
+      },
+      "attack_count": [
+        59,
+        73
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Gavotta",
+      "instrument": "harpsichord",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "2b2f5005477d994e9edfd321f14553949dbd721481cbb0fcc64dfdcaabd6ab7e",
+      "sham": true,
+      "reference_solves": 2,
+      "sham_solves": 2,
+      "ranked_solves": 2,
+      "matched": "0cd7c62672c8d4923b7551d4f3004eae5c22554d975f04538de8e036ad61812c",
+      "first": 2,
+      "changed": true,
+      "active": true,
+      "removed": 8,
+      "added": 0,
+      "first_old": {
+        "slot": 2,
+        "key": 65,
+        "tick": 3040,
+        "kind": "diminution-A"
+      },
+      "first_new": null,
+      "attack_count": [
+        70,
+        62
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Giga",
+      "instrument": "harpsichord",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "45c977cf087ac46582a946627dfbd22107ef603aa9b98dde607787474497ea54",
+      "sham": true,
+      "reference_solves": 2,
+      "sham_solves": 2,
+      "ranked_solves": 2,
+      "matched": "ac7c21b2299ba21d30b1bc28f2b5809ff33727e71ed940caea16bf5742a9dbdb",
+      "first": 2,
+      "changed": true,
+      "active": true,
+      "removed": 1,
+      "added": 3,
+      "first_old": {
+        "slot": 23,
+        "key": 77,
+        "tick": 29887,
+        "kind": "division"
+      },
+      "first_new": {
+        "slot": 21,
+        "key": 79,
+        "tick": 25213,
+        "kind": "voice-S"
+      },
+      "attack_count": [
+        80,
+        82
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Marche",
+      "instrument": "harpsichord",
+      "school": "couperin",
+      "seed": 71102,
+      "original": "4a3e8a8219c43836b98a83105b5e22dbee5d7f8c6732727ccc762ca14799babf",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 2,
+      "veto": "structure"
+    },
+    {
+      "group": "openings",
+      "name": "Menuet",
+      "instrument": "harpsichord",
+      "school": "couperin",
+      "seed": 71102,
+      "original": "381a43a6302abe7b0ff1b797bab2d649a19f2d02ce6d5544776bb464fd0b9946",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 1,
+      "matched": "30bf10dd24daae066b7ea44037bcf74919cbe37f346fcacd8de8bc50a8a7b62a",
+      "first": 1,
+      "changed": true,
+      "active": true,
+      "removed": 7,
+      "added": 25,
+      "first_old": {
+        "slot": 7,
+        "key": 77,
+        "tick": 9120,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 5,
+        "key": 74,
+        "tick": 5760,
+        "kind": "strand"
+      },
+      "attack_count": [
+        61,
+        78
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Passepied",
+      "instrument": "harpsichord",
+      "school": "couperin",
+      "seed": 71102,
+      "original": "bc2e7cbc4ecd6dde9d4e48881247481552bbcf2212e6449015cb0910b282d411",
+      "sham": true,
+      "reference_solves": 4,
+      "sham_solves": 4,
+      "ranked_solves": 4,
+      "veto": "prefix"
+    },
+    {
+      "group": "openings",
+      "name": "Pavane",
+      "instrument": "harpsichord",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "910f399a0c8d2753deabc0f22dc3f9fa6b604ec3a2146834f2efb2c425eb71b0",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 1,
+      "matched": "2a99752415523f470bf5677fd599ea5bdcc42b4b7e986d24cffc327777785643",
+      "first": 5,
+      "changed": true,
+      "active": true,
+      "removed": 6,
+      "added": 6,
+      "first_old": {
+        "slot": 7,
+        "key": 74,
+        "tick": 10584,
+        "kind": "practice"
+      },
+      "first_new": {
+        "slot": 8,
+        "key": 82,
+        "tick": 12480,
+        "kind": "strand"
+      },
+      "attack_count": [
+        54,
+        58
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Rigaudon",
+      "instrument": "harpsichord",
+      "school": "couperin",
+      "seed": 71102,
+      "original": "90018e8f23997a1950ac49f98bdb188567a88491f05af7b5a647afe297f64670",
+      "sham": true,
+      "reference_solves": 3,
+      "sham_solves": 3,
+      "ranked_solves": 3,
+      "matched": "0dadf490436adaafbf68118669e98b3113eee2a0ef0ec30d440bbbaa4b522eef",
+      "first": 0,
+      "changed": true,
+      "active": true,
+      "removed": 23,
+      "added": 27,
+      "first_old": {
+        "slot": 1,
+        "key": 71,
+        "tick": 3309,
+        "kind": "voice-T"
+      },
+      "first_new": {
+        "slot": 0,
+        "key": 74,
+        "tick": 0,
+        "kind": "diminution-A"
+      },
+      "attack_count": [
+        89,
+        91
+      ]
+    },
+    {
+      "group": "openings",
+      "name": "Siciliana",
+      "instrument": "harpsichord",
+      "school": "diruta",
+      "seed": 71102,
+      "original": "6d0456e58aa7ccb24a2eb0f7d83838c9f60d01223980c30764a89faf92ac55a6",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 1,
+      "matched": "aaa5a2609c660ad427db69cf3eb8afceb140563b002530353e4f0367f6e8206d",
+      "first": 8,
+      "changed": true,
+      "active": false,
+      "removed": 0,
+      "added": 0,
+      "first_old": null,
+      "first_new": null,
+      "attack_count": [
+        61,
+        61
+      ]
+    },
+    {
+      "group": "practice",
+      "name": "fresh",
+      "instrument": "harpsichord",
+      "school": "continuo",
+      "seed": 23001,
+      "original": "fa8467a3d726f0dea761a837fe596314c5992212f4b9137ef704a1fc9fb92de1",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 3,
+      "veto": "prefix"
+    },
+    {
+      "group": "practice",
+      "name": "fresh",
+      "instrument": "organ",
+      "school": "continuo",
+      "seed": 23001,
+      "original": "d157bb56e0575d734a5720bdf7cfb10799ae6667951aebc8d41ab40fc0870bca",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 3,
+      "veto": "prefix"
+    },
+    {
+      "group": "practice",
+      "name": "fresh",
+      "instrument": "harpsichord",
+      "school": "couperin",
+      "seed": 23001,
+      "original": "1ea1bec85cb98d801cdb9f37e3afd3d2863dccaf9953a34d4102c7e1456ef7d2",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 3,
+      "veto": "prefix"
+    },
+    {
+      "group": "practice",
+      "name": "fresh",
+      "instrument": "organ",
+      "school": "couperin",
+      "seed": 23001,
+      "original": "25464fc4ec12ecaa684d0316456cf1da7187623c115f09e3ff8dbae25c447ff8",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 2,
+      "matched": "6f26702ae4ea941fd54a8fb8b62cda98f04fa2f16b52a798fe681f323dd82358",
+      "first": 4,
+      "changed": true,
+      "active": true,
+      "removed": 2,
+      "added": 0,
+      "first_old": {
+        "slot": 4,
+        "key": 67,
+        "tick": 7845,
+        "kind": "practice"
+      },
+      "first_new": null,
+      "attack_count": [
+        36,
+        34
+      ]
+    },
+    {
+      "group": "practice",
+      "name": "fresh",
+      "instrument": "harpsichord",
+      "school": "diruta",
+      "seed": 23001,
+      "original": "f269b97c00b927c1144882ec6bfc100ebda9f55854c716230e601e6f88810b8b",
+      "sham": true,
+      "reference_solves": 2,
+      "sham_solves": 2,
+      "ranked_solves": 2,
+      "matched": "4ebc475caeadc0f72d0954c6e27df30522cc2c862d5858c86f673580678d743a",
+      "first": 4,
+      "changed": true,
+      "active": true,
+      "removed": 3,
+      "added": 0,
+      "first_old": {
+        "slot": 4,
+        "key": 67,
+        "tick": 7829,
+        "kind": "practice"
+      },
+      "first_new": null,
+      "attack_count": [
+        46,
+        44
+      ]
+    },
+    {
+      "group": "practice",
+      "name": "fresh",
+      "instrument": "organ",
+      "school": "diruta",
+      "seed": 23001,
+      "original": "a286c1f244371a43e62edd70dfd53ef5628d0a39b260bf2832d843bad994a1c2",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 2,
+      "matched": "6697ef7a47f3564bb326e38a66d96ff3393733be8fd653927ca46a48f413e3c7",
+      "first": 4,
+      "changed": true,
+      "active": true,
+      "removed": 2,
+      "added": 0,
+      "first_old": {
+        "slot": 4,
+        "key": 71,
+        "tick": 7833,
+        "kind": "practice"
+      },
+      "first_new": null,
+      "attack_count": [
+        45,
+        43
+      ]
+    },
+    {
+      "group": "practice",
+      "name": "fresh",
+      "instrument": "harpsichord",
+      "school": "santamaria",
+      "seed": 23001,
+      "original": "c16338b01ca1986cba661123e99ea1252794fbf52e52b15060dc22a9729527e2",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 2,
+      "matched": "40abeaccd5c866506abe83302e4ca775a516f51af8b13649c17f2b197f898e34",
+      "first": 4,
+      "changed": true,
+      "active": true,
+      "removed": 2,
+      "added": 0,
+      "first_old": {
+        "slot": 4,
+        "key": 71,
+        "tick": 7843,
+        "kind": "practice"
+      },
+      "first_new": null,
+      "attack_count": [
+        31,
+        29
+      ]
+    },
+    {
+      "group": "practice",
+      "name": "fresh",
+      "instrument": "organ",
+      "school": "santamaria",
+      "seed": 23001,
+      "original": "01e7a6596996feb6e2f0e35bbcd64c908fb58ebf40156b93074ef6c8b731928f",
+      "sham": true,
+      "reference_solves": 1,
+      "sham_solves": 1,
+      "ranked_solves": 3,
+      "veto": "prefix"
+    },
+    {
+      "group": "practice",
+      "name": "return",
+      "instrument": "harpsichord",
+      "school": "continuo",
+      "seed": 23002,
+      "original": "2ca849595f895eb8ef6c75d7ed794d01dd03d76c147c75f4a1e23a23fce1d896",
+      "sham": true,
+      "reference_solves": 3,
+      "sham_solves": 3,
+      "ranked_solves": 2,
+      "matched": "23c7d8c5579b18167d8ffae70f9e8b9c04f6ed28ca04a0355ca94bcf942dc01c",
+      "first": 0,
+      "changed": true,
+      "active": true,
+      "removed": 11,
+      "added": 11,
+      "first_old": {
+        "slot": 3,
+        "key": 81,
+        "tick": 8393,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 0,
+        "key": 76,
+        "tick": 0,
+        "kind": "strand"
+      },
+      "attack_count": [
+        56,
+        55
+      ]
+    },
+    {
+      "group": "practice",
+      "name": "return",
+      "instrument": "organ",
+      "school": "continuo",
+      "seed": 23002,
+      "original": "f205dc17f630ef4fb24e4cc4b1c683c3b24ec03de689b3eb65ee71c25dabc396",
+      "sham": true,
+      "reference_solves": 3,
+      "sham_solves": 3,
+      "ranked_solves": 2,
+      "matched": "9e7e38ccd117b670d4955cdae74436f69216078f214cf15a40372c888168feb9",
+      "first": 0,
+      "changed": true,
+      "active": true,
+      "removed": 11,
+      "added": 11,
+      "first_old": {
+        "slot": 3,
+        "key": 81,
+        "tick": 8393,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 0,
+        "key": 76,
+        "tick": 0,
+        "kind": "strand"
+      },
+      "attack_count": [
+        56,
+        55
+      ]
+    },
+    {
+      "group": "practice",
+      "name": "return",
+      "instrument": "harpsichord",
+      "school": "couperin",
+      "seed": 23002,
+      "original": "85f6dbee3550ca2a2e0c2a7e7bba83a0d536817b7dc9ed97cef7e5186f5bc3a5",
+      "sham": true,
+      "reference_solves": 3,
+      "sham_solves": 3,
+      "ranked_solves": 2,
+      "matched": "fb0f9ef0859b2b2cef79c711f810153121a32094545fc40bc1a2edfb4852ca36",
+      "first": 0,
+      "changed": true,
+      "active": true,
+      "removed": 9,
+      "added": 13,
+      "first_old": {
+        "slot": 3,
+        "key": 81,
+        "tick": 8393,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 0,
+        "key": 76,
+        "tick": 0,
+        "kind": "strand"
+      },
+      "attack_count": [
+        52,
+        54
+      ]
+    },
+    {
+      "group": "practice",
+      "name": "return",
+      "instrument": "organ",
+      "school": "couperin",
+      "seed": 23002,
+      "original": "be6250d36abc7a27c100c5dbedbfe1741530691680db2c7ecfa6870ea4eecdca",
+      "sham": true,
+      "reference_solves": 3,
+      "sham_solves": 3,
+      "ranked_solves": 2,
+      "matched": "783be1c1429174e17b5b4f4fd1198d6526c3123950b5643d4a646feabc304314",
+      "first": 0,
+      "changed": true,
+      "active": true,
+      "removed": 9,
+      "added": 13,
+      "first_old": {
+        "slot": 3,
+        "key": 81,
+        "tick": 8393,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 0,
+        "key": 76,
+        "tick": 0,
+        "kind": "strand"
+      },
+      "attack_count": [
+        52,
+        54
+      ]
+    },
+    {
+      "group": "practice",
+      "name": "return",
+      "instrument": "harpsichord",
+      "school": "diruta",
+      "seed": 23002,
+      "original": "bb4be4cbb7a6b3a690f667551299b72d5adaf9c7e507c255d5ef7e076f4548c9",
+      "sham": true,
+      "reference_solves": 3,
+      "sham_solves": 3,
+      "ranked_solves": 2,
+      "matched": "3421408a32fe5f415d467363bfe7fea3bac13c8280d99bb3816adbd7d4cc2998",
+      "first": 0,
+      "changed": true,
+      "active": true,
+      "removed": 9,
+      "added": 10,
+      "first_old": {
+        "slot": 3,
+        "key": 81,
+        "tick": 8393,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 0,
+        "key": 76,
+        "tick": 0,
+        "kind": "strand"
+      },
+      "attack_count": [
+        52,
+        51
+      ]
+    },
+    {
+      "group": "practice",
+      "name": "return",
+      "instrument": "organ",
+      "school": "diruta",
+      "seed": 23002,
+      "original": "15c0ad6b8334670930a1911fc121d2bf28395ab59895f695a5110f82de8cbb0d",
+      "sham": true,
+      "reference_solves": 3,
+      "sham_solves": 3,
+      "ranked_solves": 2,
+      "matched": "920cbafb9f56a11a58894211730f097f49791246fc387a2d48023cbe7fee4992",
+      "first": 0,
+      "changed": true,
+      "active": true,
+      "removed": 9,
+      "added": 10,
+      "first_old": {
+        "slot": 3,
+        "key": 81,
+        "tick": 8393,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 0,
+        "key": 76,
+        "tick": 0,
+        "kind": "strand"
+      },
+      "attack_count": [
+        52,
+        51
+      ]
+    },
+    {
+      "group": "practice",
+      "name": "return",
+      "instrument": "harpsichord",
+      "school": "santamaria",
+      "seed": 23002,
+      "original": "bb4be4cbb7a6b3a690f667551299b72d5adaf9c7e507c255d5ef7e076f4548c9",
+      "sham": true,
+      "reference_solves": 3,
+      "sham_solves": 3,
+      "ranked_solves": 2,
+      "matched": "4a58f3afe381870ce5c06260eb018b0641e6d2627335e70b09d23df5ef0ad15c",
+      "first": 0,
+      "changed": true,
+      "active": true,
+      "removed": 9,
+      "added": 10,
+      "first_old": {
+        "slot": 3,
+        "key": 81,
+        "tick": 8393,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 0,
+        "key": 76,
+        "tick": 0,
+        "kind": "strand"
+      },
+      "attack_count": [
+        52,
+        51
+      ]
+    },
+    {
+      "group": "practice",
+      "name": "return",
+      "instrument": "organ",
+      "school": "santamaria",
+      "seed": 23002,
+      "original": "15c0ad6b8334670930a1911fc121d2bf28395ab59895f695a5110f82de8cbb0d",
+      "sham": true,
+      "reference_solves": 3,
+      "sham_solves": 3,
+      "ranked_solves": 2,
+      "matched": "ce9e0fd2d5a1cadb4e832d44bc7290fd94d51e2423a43fe987fea06d53b18463",
+      "first": 0,
+      "changed": true,
+      "active": true,
+      "removed": 9,
+      "added": 10,
+      "first_old": {
+        "slot": 3,
+        "key": 81,
+        "tick": 8393,
+        "kind": "strand"
+      },
+      "first_new": {
+        "slot": 0,
+        "key": 76,
+        "tick": 0,
+        "kind": "strand"
+      },
+      "attack_count": [
+        52,
+        51
+      ]
+    }
+  ]
+}

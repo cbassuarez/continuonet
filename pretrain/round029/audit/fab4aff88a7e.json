@@ -1,0 +1,2145 @@
+{
+ "archive": "fab4aff88a7ef7c705c6d469a99734837e3df33e7fe9d912bd764e926cde4186",
+ "lock": "50a1d5753fc6a758a937ed8f7b81be9e5534d24473ef6b92f23d2aad19daf77e",
+ "live": "da9a8f25eacd5e9c1bbc1f4a88922e8a07f8cc2a37803002f474a92be42a5382",
+ "alerts": [
+  {
+   "index": 3,
+   "outgoing": 284704,
+   "incoming": 285704,
+   "occurrence": 3,
+   "baseline": [
+    "held seventh",
+    "third line",
+    "sixth line"
+   ],
+   "joined": []
+  },
+  {
+   "index": 7,
+   "outgoing": 284708,
+   "incoming": 285708,
+   "occurrence": 2,
+   "baseline": [
+    "held seventh",
+    "third line",
+    "sixth line"
+   ],
+   "joined": [
+    "held seventh",
+    "third line",
+    "sixth line"
+   ]
+  },
+  {
+   "index": 10,
+   "outgoing": 284711,
+   "incoming": 285711,
+   "occurrence": 3,
+   "baseline": [],
+   "joined": [
+    "held seventh"
+   ]
+  },
+  {
+   "index": 34,
+   "outgoing": 284735,
+   "incoming": 285735,
+   "issue": "additional left pitch or count"
+  }
+ ],
+ "all": {
+  "requests": 38,
+  "modes": {
+   "near": 33,
+   "ordinary": 5
+  },
+  "reference": {
+   "counts": {
+    "contacts": 3888,
+    "transfers": 25,
+    "previous": 2683,
+    "fingers": 7,
+    "keys": 28,
+    "physical": 5,
+    "pauses": 0,
+    "parallel": 5,
+    "pledged": 34,
+    "movement": 898,
+    "sevenths": 42,
+    "missing_holds": 2,
+    "same_rank": 40,
+    "trace_mismatch": 0,
+    "verified_motion_and_physical": 2,
+    "no_written_faults_and_verified": 2
+   },
+   "motions": {
+    "cantizans": 30,
+    "exact": 1,
+    "all": 40,
+    "target_attacks": 5,
+    "unambiguous": 39,
+    "target_guide": 5,
+    "bind": 7,
+    "tenorizans": 3
+   },
+   "max_pause_ms": 0
+  },
+  "joined": {
+   "counts": {
+    "contacts": 3913,
+    "transfers": 21,
+    "previous": 2683,
+    "fingers": 38,
+    "keys": 38,
+    "physical": 38,
+    "pauses": 25,
+    "parallel": 0,
+    "pledged": 34,
+    "movement": 187,
+    "sevenths": 42,
+    "missing_holds": 2,
+    "same_rank": 40,
+    "trace_mismatch": 0,
+    "verified_motion_and_physical": 38,
+    "no_written_faults_and_verified": 36
+   },
+   "motions": {
+    "cantizans": 30,
+    "exact": 40,
+    "all": 40,
+    "target_attacks": 40,
+    "unambiguous": 40,
+    "target_guide": 40,
+    "bind": 7,
+    "tenorizans": 3
+   },
+   "max_pause_ms": 49
+  },
+  "incoming_changes": {
+   "first_midi": 0,
+   "midi": 33,
+   "tempo": 33,
+   "registration": 0,
+   "grip": 31,
+   "later_grip": 24,
+   "unresolved": 0,
+   "parallel": 0,
+   "unprepared": 0,
+   "bass_pitch": 0,
+   "bass_tick": 0,
+   "bass_end": 14,
+   "bass_finger": 12,
+   "bass_absolute": 33,
+   "extra_pitch": 1,
+   "extra_tick": 10,
+   "extra_end": 5,
+   "extra_finger": 1,
+   "extra_absolute": 23,
+   "right_pitch": 32,
+   "right_tick": 33,
+   "right_end": 33,
+   "right_finger": 32,
+   "right_absolute": 33
+  }
+ },
+ "panel": {
+  "requests": 36,
+  "modes": {
+   "near": 31,
+   "ordinary": 5
+  },
+  "reference": {
+   "counts": {
+    "contacts": 3714,
+    "transfers": 22,
+    "previous": 2563,
+    "fingers": 7,
+    "keys": 27,
+    "physical": 5,
+    "pauses": 0,
+    "parallel": 5,
+    "pledged": 32,
+    "movement": 857,
+    "sevenths": 36,
+    "missing_holds": 2,
+    "same_rank": 34,
+    "trace_mismatch": 0,
+    "verified_motion_and_physical": 2,
+    "no_written_faults_and_verified": 2
+   },
+   "motions": {
+    "cantizans": 30,
+    "exact": 1,
+    "all": 38,
+    "target_attacks": 5,
+    "unambiguous": 37,
+    "target_guide": 5,
+    "bind": 7,
+    "tenorizans": 1
+   },
+   "max_pause_ms": 0
+  },
+  "joined": {
+   "counts": {
+    "contacts": 3743,
+    "transfers": 18,
+    "previous": 2563,
+    "fingers": 36,
+    "keys": 36,
+    "physical": 36,
+    "pauses": 23,
+    "parallel": 0,
+    "pledged": 32,
+    "movement": 168,
+    "sevenths": 36,
+    "missing_holds": 2,
+    "same_rank": 34,
+    "trace_mismatch": 0,
+    "verified_motion_and_physical": 36,
+    "no_written_faults_and_verified": 34
+   },
+   "motions": {
+    "cantizans": 30,
+    "exact": 38,
+    "all": 38,
+    "target_attacks": 38,
+    "unambiguous": 38,
+    "target_guide": 38,
+    "bind": 7,
+    "tenorizans": 1
+   },
+   "max_pause_ms": 49
+  },
+  "incoming_changes": {
+   "first_midi": 0,
+   "midi": 31,
+   "tempo": 31,
+   "registration": 0,
+   "grip": 29,
+   "later_grip": 23,
+   "unresolved": 0,
+   "parallel": 0,
+   "unprepared": 0,
+   "bass_pitch": 0,
+   "bass_tick": 0,
+   "bass_end": 12,
+   "bass_finger": 12,
+   "bass_absolute": 31,
+   "extra_pitch": 1,
+   "extra_tick": 9,
+   "extra_end": 5,
+   "extra_finger": 1,
+   "extra_absolute": 22,
+   "right_pitch": 30,
+   "right_tick": 31,
+   "right_end": 31,
+   "right_finger": 30,
+   "right_absolute": 31
+  }
+ },
+ "page": {
+  "requests": 2,
+  "modes": {
+   "near": 2
+  },
+  "reference": {
+   "counts": {
+    "contacts": 174,
+    "transfers": 3,
+    "previous": 120,
+    "fingers": 0,
+    "keys": 1,
+    "physical": 0,
+    "pauses": 0,
+    "parallel": 0,
+    "pledged": 2,
+    "movement": 41,
+    "sevenths": 6,
+    "missing_holds": 0,
+    "same_rank": 6,
+    "trace_mismatch": 0,
+    "verified_motion_and_physical": 0,
+    "no_written_faults_and_verified": 0
+   },
+   "motions": {
+    "tenorizans": 2,
+    "exact": 0,
+    "all": 2,
+    "target_attacks": 0,
+    "unambiguous": 2,
+    "target_guide": 0
+   },
+   "max_pause_ms": 0
+  },
+  "joined": {
+   "counts": {
+    "contacts": 170,
+    "transfers": 3,
+    "previous": 120,
+    "fingers": 2,
+    "keys": 2,
+    "physical": 2,
+    "pauses": 2,
+    "parallel": 0,
+    "pledged": 2,
+    "movement": 19,
+    "sevenths": 6,
+    "missing_holds": 0,
+    "same_rank": 6,
+    "trace_mismatch": 0,
+    "verified_motion_and_physical": 2,
+    "no_written_faults_and_verified": 2
+   },
+   "motions": {
+    "tenorizans": 2,
+    "exact": 2,
+    "all": 2,
+    "target_attacks": 2,
+    "unambiguous": 2,
+    "target_guide": 2
+   },
+   "max_pause_ms": 29
+  },
+  "incoming_changes": {
+   "first_midi": 0,
+   "midi": 2,
+   "tempo": 2,
+   "registration": 0,
+   "grip": 2,
+   "later_grip": 1,
+   "unresolved": 0,
+   "parallel": 0,
+   "unprepared": 0,
+   "bass_pitch": 0,
+   "bass_tick": 0,
+   "bass_end": 2,
+   "bass_finger": 0,
+   "bass_absolute": 2,
+   "extra_pitch": 0,
+   "extra_tick": 1,
+   "extra_end": 0,
+   "extra_finger": 0,
+   "extra_absolute": 1,
+   "right_pitch": 2,
+   "right_tick": 2,
+   "right_end": 2,
+   "right_finger": 2,
+   "right_absolute": 2
+  }
+ },
+ "cases": [
+  {
+   "index": 0,
+   "outgoing": 284701,
+   "incoming": 285701,
+   "mode": "near",
+   "ms": 13,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    34,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     5,
+     5
+    ],
+    "absolute": true,
+    "max_ms": 319.812,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": true,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 313.8181604166667,
+    "max_tick": 5
+   }
+  },
+  {
+   "index": 1,
+   "outgoing": 284702,
+   "incoming": 285702,
+   "mode": "ordinary",
+   "ms": 0,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 1,
+   "motion": [
+    2,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [],
+   "tempo": false,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     5,
+     5
+    ],
+    "absolute": false,
+    "max_ms": 0.0,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": false,
+    "max_ms": 0.0,
+    "max_tick": 0
+   }
+  },
+  {
+   "index": 2,
+   "outgoing": 284703,
+   "incoming": 285703,
+   "mode": "near",
+   "ms": 48,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    22,
+    2
+   ],
+   "baseline_physical": true,
+   "physical": true,
+   "grip": [
+    0
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     5,
+     5
+    ],
+    "absolute": true,
+    "max_ms": 393.4874458333333,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     0,
+     0
+    ],
+    "absolute": false
+   }
+  },
+  {
+   "index": 3,
+   "outgoing": 284704,
+   "incoming": 285704,
+   "mode": "near",
+   "ms": 37,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    10,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": true,
+    "finger": false,
+    "total": [
+     5,
+     5
+    ],
+    "absolute": true,
+    "max_ms": 66.38421354166667,
+    "max_tick": 102
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     0,
+     0
+    ],
+    "absolute": false
+   }
+  },
+  {
+   "index": 4,
+   "outgoing": 284705,
+   "incoming": 285705,
+   "mode": "near",
+   "ms": 0,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    22,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     5,
+     5
+    ],
+    "absolute": true,
+    "max_ms": 26.356,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 22.826270833333332,
+    "max_tick": 0
+   }
+  },
+  {
+   "index": 5,
+   "outgoing": 284706,
+   "incoming": 285706,
+   "mode": "near",
+   "ms": 48,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    2,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     5,
+     5
+    ],
+    "absolute": true,
+    "max_ms": 11.048,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 11.04783125,
+    "max_tick": 0
+   }
+  },
+  {
+   "index": 6,
+   "outgoing": 284707,
+   "incoming": 285707,
+   "mode": "ordinary",
+   "ms": 45,
+   "pledges": 0,
+   "exact": 0,
+   "baseline_exact": 0,
+   "motion": [
+    45,
+    45
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [],
+   "tempo": false,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     5,
+     5
+    ],
+    "absolute": false,
+    "max_ms": 0.0,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": false,
+    "max_ms": 0.0,
+    "max_tick": 0
+   }
+  },
+  {
+   "index": 7,
+   "outgoing": 284708,
+   "incoming": 285708,
+   "mode": "near",
+   "ms": 33,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    3,
+    3
+   ],
+   "baseline_physical": true,
+   "physical": true,
+   "grip": [],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     5,
+     5
+    ],
+    "absolute": true,
+    "max_ms": 1.218,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 1.21764375,
+    "max_tick": 0
+   }
+  },
+  {
+   "index": 8,
+   "outgoing": 284709,
+   "incoming": 285709,
+   "mode": "ordinary",
+   "ms": 18,
+   "pledges": 0,
+   "exact": 0,
+   "baseline_exact": 0,
+   "motion": [
+    9,
+    9
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [],
+   "tempo": false,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     5,
+     5
+    ],
+    "absolute": false,
+    "max_ms": 0.0,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": false,
+    "max_ms": 0.0,
+    "max_tick": 0
+   }
+  },
+  {
+   "index": 9,
+   "outgoing": 284710,
+   "incoming": 285710,
+   "mode": "ordinary",
+   "ms": 0,
+   "pledges": 0,
+   "exact": 0,
+   "baseline_exact": 0,
+   "motion": [
+    21,
+    21
+   ],
+   "baseline_physical": true,
+   "physical": true,
+   "grip": [],
+   "tempo": false,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     5,
+     5
+    ],
+    "absolute": false,
+    "max_ms": 0.0,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": false,
+    "max_ms": 0.0,
+    "max_tick": 0
+   }
+  },
+  {
+   "index": 10,
+   "outgoing": 284711,
+   "incoming": 285711,
+   "mode": "near",
+   "ms": 0,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    33,
+    9
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     5,
+     5
+    ],
+    "absolute": true,
+    "max_ms": 21.04200833333333,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 21.062533333333334,
+    "max_tick": 0
+   }
+  },
+  {
+   "index": 11,
+   "outgoing": 284712,
+   "incoming": 285712,
+   "mode": "ordinary",
+   "ms": 0,
+   "pledges": 0,
+   "exact": 0,
+   "baseline_exact": 0,
+   "motion": [
+    9,
+    9
+   ],
+   "baseline_physical": true,
+   "physical": true,
+   "grip": [],
+   "tempo": false,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     5,
+     5
+    ],
+    "absolute": false,
+    "max_ms": 0.0,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": false,
+    "max_ms": 0.0,
+    "max_tick": 0
+   }
+  },
+  {
+   "index": 12,
+   "outgoing": 284713,
+   "incoming": 285713,
+   "mode": "near",
+   "ms": 0,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    57,
+    3
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": true,
+    "finger": true,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 53.825,
+    "max_tick": 136
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 46.712579166666664,
+    "max_tick": 0
+   }
+  },
+  {
+   "index": 13,
+   "outgoing": 284714,
+   "incoming": 285714,
+   "mode": "near",
+   "ms": 48,
+   "pledges": 2,
+   "exact": 2,
+   "baseline_exact": 0,
+   "motion": [
+    33,
+    3
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": true,
+    "finger": true,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 89.05849895833333,
+    "max_tick": 215
+   },
+   "extra": {
+    "pitch": false,
+    "tick": true,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 85.08945,
+    "max_tick": 9
+   }
+  },
+  {
+   "index": 14,
+   "outgoing": 284715,
+   "incoming": 285715,
+   "mode": "near",
+   "ms": 15,
+   "pledges": 2,
+   "exact": 2,
+   "baseline_exact": 0,
+   "motion": [
+    9,
+    3
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": true,
+    "finger": false,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 68.531,
+    "max_tick": 42
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 61.76745,
+    "max_tick": 0
+   }
+  },
+  {
+   "index": 15,
+   "outgoing": 284716,
+   "incoming": 285716,
+   "mode": "near",
+   "ms": 0,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    3,
+    3
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    2,
+    3,
+    4
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 69.663,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": true,
+    "end": true,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 71.49869166666667,
+    "max_tick": 4
+   }
+  },
+  {
+   "index": 16,
+   "outgoing": 284717,
+   "incoming": 285717,
+   "mode": "near",
+   "ms": 0,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    36,
+    3
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": true,
+    "finger": false,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 60.895,
+    "max_tick": 51
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 54.399903125,
+    "max_tick": 0
+   }
+  },
+  {
+   "index": 17,
+   "outgoing": 284718,
+   "incoming": 285718,
+   "mode": "near",
+   "ms": 27,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    9,
+    3
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": true,
+    "finger": false,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 108.31451770833333,
+    "max_tick": 51
+   },
+   "extra": {
+    "pitch": false,
+    "tick": true,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 108.24545833333333,
+    "max_tick": 2
+   }
+  },
+  {
+   "index": 18,
+   "outgoing": 284719,
+   "incoming": 285719,
+   "mode": "near",
+   "ms": 1,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    16,
+    3
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": true,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 84.69104895833334,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": true,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 85.46026979166666,
+    "max_tick": 1
+   }
+  },
+  {
+   "index": 19,
+   "outgoing": 284720,
+   "incoming": 285720,
+   "mode": "near",
+   "ms": 0,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    33,
+    3
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": true,
+    "finger": true,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 298.3273,
+    "max_tick": 236
+   },
+   "extra": {
+    "pitch": false,
+    "tick": true,
+    "end": true,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 301.95364166666667,
+    "max_tick": 4
+   }
+  },
+  {
+   "index": 20,
+   "outgoing": 284721,
+   "incoming": 285721,
+   "mode": "near",
+   "ms": 48,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    28,
+    3
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 285.0057791666667,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     0,
+     0
+    ],
+    "absolute": false
+   }
+  },
+  {
+   "index": 21,
+   "outgoing": 284722,
+   "incoming": 285722,
+   "mode": "near",
+   "ms": 29,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    12,
+    3
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 50.346102083333335,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": true,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 50.29215416666667,
+    "max_tick": 3
+   }
+  },
+  {
+   "index": 22,
+   "outgoing": 284723,
+   "incoming": 285723,
+   "mode": "near",
+   "ms": 0,
+   "pledges": 2,
+   "exact": 2,
+   "baseline_exact": 0,
+   "motion": [
+    57,
+    3
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": true,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 15.225,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": true,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 14.181055208333333,
+    "max_tick": 1
+   }
+  },
+  {
+   "index": 23,
+   "outgoing": 284724,
+   "incoming": 285724,
+   "mode": "near",
+   "ms": 48,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    12,
+    3
+   ],
+   "baseline_physical": true,
+   "physical": true,
+   "grip": [
+    0
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 20.3191875,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 20.318875,
+    "max_tick": 0
+   }
+  },
+  {
+   "index": 24,
+   "outgoing": 284725,
+   "incoming": 285725,
+   "mode": "near",
+   "ms": 0,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    34,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": true,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 29.222880208333333,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     0,
+     0
+    ],
+    "absolute": false
+   }
+  },
+  {
+   "index": 25,
+   "outgoing": 284726,
+   "incoming": 285726,
+   "mode": "near",
+   "ms": 0,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    22,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": true,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 63.783,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     0,
+     0
+    ],
+    "absolute": false
+   }
+  },
+  {
+   "index": 26,
+   "outgoing": 284727,
+   "incoming": 285727,
+   "mode": "near",
+   "ms": 49,
+   "pledges": 2,
+   "exact": 2,
+   "baseline_exact": 0,
+   "motion": [
+    22,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": true,
+    "finger": true,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 314.63902708333336,
+    "max_tick": 286
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     0,
+     0
+    ],
+    "absolute": false
+   }
+  },
+  {
+   "index": 27,
+   "outgoing": 284728,
+   "incoming": 285728,
+   "mode": "near",
+   "ms": 48,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    6,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 4.194,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     0,
+     0
+    ],
+    "absolute": false
+   }
+  },
+  {
+   "index": 28,
+   "outgoing": 284729,
+   "incoming": 285729,
+   "mode": "near",
+   "ms": 36,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    46,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": true,
+    "finger": false,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 317.21225833333335,
+    "max_tick": 15
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     0,
+     0
+    ],
+    "absolute": false
+   }
+  },
+  {
+   "index": 29,
+   "outgoing": 284730,
+   "incoming": 285730,
+   "mode": "near",
+   "ms": 36,
+   "pledges": 2,
+   "exact": 2,
+   "baseline_exact": 0,
+   "motion": [
+    14,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 2.046,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     0,
+     0
+    ],
+    "absolute": false
+   }
+  },
+  {
+   "index": 30,
+   "outgoing": 284731,
+   "incoming": 285731,
+   "mode": "near",
+   "ms": 19,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    34,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": true,
+    "finger": true,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 229.992,
+    "max_tick": 253
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 193.970109375,
+    "max_tick": 0
+   }
+  },
+  {
+   "index": 31,
+   "outgoing": 284732,
+   "incoming": 285732,
+   "mode": "near",
+   "ms": 36,
+   "pledges": 2,
+   "exact": 2,
+   "baseline_exact": 0,
+   "motion": [
+    10,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": true,
+    "finger": false,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 393.1754125,
+    "max_tick": 559
+   },
+   "extra": {
+    "pitch": false,
+    "tick": true,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 46.275803125,
+    "max_tick": 3
+   }
+  },
+  {
+   "index": 32,
+   "outgoing": 284733,
+   "incoming": 285733,
+   "mode": "near",
+   "ms": 42,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    58,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": true,
+    "finger": true,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 362.27501041666665,
+    "max_tick": 326
+   },
+   "extra": {
+    "pitch": false,
+    "tick": true,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 162.08223333333333,
+    "max_tick": 2
+   }
+  },
+  {
+   "index": 33,
+   "outgoing": 284734,
+   "incoming": 285734,
+   "mode": "near",
+   "ms": 0,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    26,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": true,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 36.839,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 36.7533125,
+    "max_tick": 0
+   }
+  },
+  {
+   "index": 34,
+   "outgoing": 284735,
+   "incoming": 285735,
+   "mode": "near",
+   "ms": 37,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    58,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": true,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 1.566,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": true,
+    "tick": true,
+    "end": true,
+    "finger": true,
+    "total": [
+     0,
+     1
+    ],
+    "absolute": true
+   }
+  },
+  {
+   "index": 35,
+   "outgoing": 284736,
+   "incoming": 285736,
+   "mode": "near",
+   "ms": 37,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    10,
+    2
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     7,
+     7
+    ],
+    "absolute": true,
+    "max_ms": 5.656425,
+    "max_tick": 0
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 5.652575,
+    "max_tick": 0
+   }
+  },
+  {
+   "index": 36,
+   "outgoing": 470812,
+   "incoming": 972532,
+   "mode": "near",
+   "ms": 29,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    34,
+    10
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": true,
+    "finger": false,
+    "total": [
+     5,
+     5
+    ],
+    "absolute": true,
+    "max_ms": 1579.4733385416666,
+    "max_tick": 1581
+   },
+   "extra": {
+    "pitch": false,
+    "tick": true,
+    "end": false,
+    "finger": false,
+    "total": [
+     1,
+     1
+    ],
+    "absolute": true,
+    "max_ms": 40.983161458333335,
+    "max_tick": 12
+   }
+  },
+  {
+   "index": 37,
+   "outgoing": 500705,
+   "incoming": 854555,
+   "mode": "near",
+   "ms": 23,
+   "pledges": 1,
+   "exact": 1,
+   "baseline_exact": 0,
+   "motion": [
+    7,
+    9
+   ],
+   "baseline_physical": false,
+   "physical": true,
+   "grip": [
+    0
+   ],
+   "tempo": true,
+   "bass": {
+    "pitch": false,
+    "tick": false,
+    "end": true,
+    "finger": false,
+    "total": [
+     5,
+     5
+    ],
+    "absolute": true,
+    "max_ms": 221.396,
+    "max_tick": 54
+   },
+   "extra": {
+    "pitch": false,
+    "tick": false,
+    "end": false,
+    "finger": false,
+    "total": [
+     0,
+     0
+    ],
+    "absolute": false
+   }
+  }
+ ],
+ "detailed_sha256": "88eee8aaf760cb8b1755e1ae4901db37f7f1b1ee47b0aabad1c307dc2ca5d6cb"
+}

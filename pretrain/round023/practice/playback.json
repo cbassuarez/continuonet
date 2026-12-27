@@ -1,0 +1,3067 @@
+{
+ "model": "50e43788b5e37f9035cb4ff02ec7e3bbf48a0c0a3020cb84a262a731dfa514bc",
+ "archive": "716a9f3652bb97977a10d01b4540038c418a8b127e1dbacf40d9d0ac4cb247ac",
+ "isolated": true,
+ "prompts": {
+  "fresh": {
+   "key": "C",
+   "meter": 4,
+   "text": "C3*3 B2:6 | A2*2 D3:6*2 | F2 G2:54-53*3 | C3*4",
+   "passes": 1,
+   "light": []
+  },
+  "return": {
+   "key": "Am",
+   "meter": 3,
+   "text": "A2*3 | C3*1.5 B2:6*1.5 | F3*3 | D3*1.5 F3:6*1.5 | E3:54-5#3*3",
+   "passes": 2,
+   "finish": "A2:53*3",
+   "light": [
+    5
+   ]
+  },
+  "uniform": {
+   "key": "C",
+   "meter": "3/2",
+   "text": "C3*6 | F3*6 | G3*6 | C3*6",
+   "passes": 2,
+   "finish": "C3*6",
+   "light": [
+    1,
+    4
+   ]
+  }
+ },
+ "bpm": 76,
+ "florid": 0.5,
+ "masks": {
+  "fresh": {
+   "compared": 1792,
+   "fixed": [],
+   "uniform": false,
+   "first": {
+    "seed": 23001,
+    "masks": {
+     "lottery": [
+      6,
+      7
+     ],
+     "ranked": [
+      4,
+      6
+     ]
+    }
+   },
+   "logits": [
+    1.5439993345875884,
+    0.37100276397988596,
+    1.1093678378613248,
+    1.1140102152104165,
+    0.3663603866307942,
+    0.8056342607061497,
+    0.4346314967262637,
+    1.8523752890918554
+   ]
+  },
+  "return": {
+   "compared": 1792,
+   "fixed": [
+    5,
+    13
+   ],
+   "uniform": false,
+   "first": {
+    "seed": 23002,
+    "masks": {
+     "lottery": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      13,
+      14,
+      15
+     ],
+     "ranked": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      10,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   },
+   "logits": [
+    1.5439993345875884,
+    0.8009918833570578,
+    0.4346314967262637,
+    1.5439993345875884,
+    0.8009918833570578,
+    0.4346314967262637,
+    0.8009918833570578,
+    0.4346314967262637,
+    1.5439993345875884,
+    0.8009918833570578,
+    0.4346314967262637,
+    1.5439993345875884,
+    0.8009918833570578,
+    0.4346314967262637,
+    0.8009918833570578,
+    0.4346314967262637,
+    1.5439993345875884
+   ]
+  },
+  "uniform": {
+   "compared": 1792,
+   "fixed": [
+    1,
+    2,
+    5,
+    8
+   ],
+   "uniform": true,
+   "first": null,
+   "logits": [
+    2.2870067858181193,
+    2.2870067858181193,
+    2.2870067858181193,
+    2.2870067858181193,
+    2.2870067858181193,
+    2.2870067858181193,
+    2.2870067858181193,
+    2.2870067858181193,
+    2.2870067858181193
+   ]
+  }
+ },
+ "results": [
+  {
+   "name": "fresh",
+   "seed": 23001,
+   "school": "continuo",
+   "instrument": "harpsichord",
+   "arms": {
+    "lottery": {
+     "ok": true,
+     "sha256": "fa8467a3d726f0dea761a837fe596314c5992212f4b9137ef704a1fc9fb92de1",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      7,
+      0,
+      38
+     ],
+     "right_kinds": {
+      "diminution-S": 7,
+      "place": 5,
+      "resolution": 4,
+      "spread": 5,
+      "practice": 6,
+      "grace04": 11
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 2,
+      "place": 1
+     },
+     "cadence_steps": 1,
+     "budget": 6,
+     "omitted": [
+      6,
+      7
+     ]
+    },
+    "ranked": {
+     "ok": true,
+     "sha256": "eb9c308a1f43595e48be84c23fb56ece80f796e80373ca88bd1f8b5d25494855",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      7,
+      0,
+      38
+     ],
+     "right_kinds": {
+      "diminution-S": 7,
+      "place": 5,
+      "resolution": 4,
+      "spread": 5,
+      "practice": 3,
+      "grace04": 11,
+      "close07": 3
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 2,
+      "place": 1
+     },
+     "cadence_steps": 1,
+     "budget": 6,
+     "omitted": [
+      4,
+      6
+     ]
+    }
+   },
+   "compare": {
+    "status": "verified",
+    "same_midi": false,
+    "same_tempo": false,
+    "same_registration": true,
+    "bass": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     },
+     "max_release_ticks": 0,
+     "max_onset_ms": 11.032,
+     "max_release_ms": 244.336,
+     "largest_change": {
+      "event": 6,
+      "from_ticks": [
+       11520,
+       15322,
+       48
+      ],
+      "to_ticks": [
+       11520,
+       15322,
+       48
+      ],
+      "lottery": {
+       "action": 12,
+       "gate": 1.0
+      },
+      "ranked": {
+       "action": 21,
+       "gate": 1.0
+      },
+      "release_delta_ms": 244.336
+     }
+    },
+    "left": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     }
+    },
+    "right": {
+     "removed": 6,
+     "added": 6,
+     "first_removed": [
+      5940,
+      7984,
+      65
+     ],
+     "first_added": [
+      5940,
+      8525,
+      65
+     ],
+     "attacks": {
+      "removed": 3,
+      "added": 3,
+      "first_removed": [
+       7835,
+       67
+      ],
+      "first_added": [
+       11594,
+       64
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "fresh",
+   "seed": 23001,
+   "school": "continuo",
+   "instrument": "organ",
+   "arms": {
+    "lottery": {
+     "ok": true,
+     "sha256": "d157bb56e0575d734a5720bdf7cfb10799ae6667951aebc8d41ab40fc0870bca",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      7,
+      0,
+      38
+     ],
+     "right_kinds": {
+      "diminution-S": 7,
+      "place": 8,
+      "resolution": 4,
+      "practice": 6,
+      "grace04": 11,
+      "spread": 2
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 2,
+      "place": 1
+     },
+     "cadence_steps": 1,
+     "budget": 6,
+     "omitted": [
+      6,
+      7
+     ]
+    },
+    "ranked": {
+     "ok": true,
+     "sha256": "d40e02b2ba6ff7901610db25a2596192fa7e75cec69e3b97a934d2e99ada26d7",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      7,
+      0,
+      36
+     ],
+     "right_kinds": {
+      "diminution-S": 7,
+      "place": 9,
+      "resolution": 4,
+      "practice": 3,
+      "grace04": 11,
+      "spread": 2
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 2,
+      "place": 1
+     },
+     "cadence_steps": 1,
+     "budget": 6,
+     "omitted": [
+      4,
+      6
+     ]
+    }
+   },
+   "compare": {
+    "status": "verified",
+    "same_midi": false,
+    "same_tempo": false,
+    "same_registration": true,
+    "bass": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     },
+     "max_release_ticks": 0,
+     "max_onset_ms": 11.032,
+     "max_release_ms": 244.336,
+     "largest_change": {
+      "event": 6,
+      "from_ticks": [
+       11520,
+       15322,
+       48
+      ],
+      "to_ticks": [
+       11520,
+       15322,
+       48
+      ],
+      "lottery": {
+       "action": 12,
+       "gate": 1.0
+      },
+      "ranked": {
+       "action": 21,
+       "gate": 1.0
+      },
+      "release_delta_ms": 244.336
+     }
+    },
+    "left": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     }
+    },
+    "right": {
+     "removed": 5,
+     "added": 3,
+     "first_removed": [
+      6802,
+      7649,
+      59
+     ],
+     "first_added": [
+      6802,
+      7637,
+      59
+     ],
+     "attacks": {
+      "removed": 3,
+      "added": 1,
+      "first_removed": [
+       7835,
+       67
+      ],
+      "first_added": [
+       11554,
+       64
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "fresh",
+   "seed": 23001,
+   "school": "couperin",
+   "instrument": "harpsichord",
+   "arms": {
+    "lottery": {
+     "ok": true,
+     "sha256": "1ea1bec85cb98d801cdb9f37e3afd3d2863dccaf9953a34d4102c7e1456ef7d2",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      7,
+      0,
+      36
+     ],
+     "right_kinds": {
+      "diminution-S": 7,
+      "place": 5,
+      "resolution": 4,
+      "spread": 5,
+      "practice": 15
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 2,
+      "place": 1
+     },
+     "cadence_steps": 1,
+     "budget": 6,
+     "omitted": [
+      6,
+      7
+     ]
+    },
+    "ranked": {
+     "ok": true,
+     "sha256": "d44a375d0591f01a8b0b772578bbf9b8a62e7b26bcf5efcb577da67b8de8ae91",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      7,
+      0,
+      34
+     ],
+     "right_kinds": {
+      "diminution-S": 7,
+      "place": 6,
+      "resolution": 4,
+      "spread": 5,
+      "practice": 12
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 2,
+      "place": 1
+     },
+     "cadence_steps": 1,
+     "budget": 6,
+     "omitted": [
+      4,
+      6
+     ]
+    }
+   },
+   "compare": {
+    "status": "verified",
+    "same_midi": false,
+    "same_tempo": false,
+    "same_registration": true,
+    "bass": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     },
+     "max_release_ticks": 0,
+     "max_onset_ms": 10.3,
+     "max_release_ms": 243.173,
+     "largest_change": {
+      "event": 6,
+      "from_ticks": [
+       11520,
+       15322,
+       48
+      ],
+      "to_ticks": [
+       11520,
+       15322,
+       48
+      ],
+      "lottery": {
+       "action": 12,
+       "gate": 1.0
+      },
+      "ranked": {
+       "action": 21,
+       "gate": 1.0
+      },
+      "release_delta_ms": 243.173
+     }
+    },
+    "left": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     }
+    },
+    "right": {
+     "removed": 6,
+     "added": 4,
+     "first_removed": [
+      5940,
+      7984,
+      65
+     ],
+     "first_added": [
+      5940,
+      8525,
+      65
+     ],
+     "attacks": {
+      "removed": 3,
+      "added": 1,
+      "first_removed": [
+       7843,
+       67
+      ],
+      "first_added": [
+       11594,
+       64
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "fresh",
+   "seed": 23001,
+   "school": "couperin",
+   "instrument": "organ",
+   "arms": {
+    "lottery": {
+     "ok": true,
+     "sha256": "25464fc4ec12ecaa684d0316456cf1da7187623c115f09e3ff8dbae25c447ff8",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      7,
+      0,
+      36
+     ],
+     "right_kinds": {
+      "diminution-S": 7,
+      "place": 8,
+      "resolution": 4,
+      "practice": 15,
+      "spread": 2
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 2,
+      "place": 1
+     },
+     "cadence_steps": 1,
+     "budget": 6,
+     "omitted": [
+      6,
+      7
+     ]
+    },
+    "ranked": {
+     "ok": true,
+     "sha256": "b02b56f29accb0028f89f8158c60360519949b1965d1bc83e22d6640d43c6e40",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      7,
+      0,
+      34
+     ],
+     "right_kinds": {
+      "diminution-S": 7,
+      "place": 9,
+      "resolution": 4,
+      "practice": 12,
+      "spread": 2
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 2,
+      "place": 1
+     },
+     "cadence_steps": 1,
+     "budget": 6,
+     "omitted": [
+      4,
+      6
+     ]
+    }
+   },
+   "compare": {
+    "status": "verified",
+    "same_midi": false,
+    "same_tempo": false,
+    "same_registration": true,
+    "bass": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     },
+     "max_release_ticks": 0,
+     "max_onset_ms": 8.715,
+     "max_release_ms": 9.471,
+     "largest_change": {
+      "event": 6,
+      "from_ticks": [
+       11520,
+       15322,
+       48
+      ],
+      "to_ticks": [
+       11520,
+       15322,
+       48
+      ],
+      "lottery": {
+       "action": 12,
+       "gate": 1.0
+      },
+      "ranked": {
+       "action": 12,
+       "gate": 1.0
+      },
+      "release_delta_ms": 9.471
+     }
+    },
+    "left": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     }
+    },
+    "right": {
+     "removed": 3,
+     "added": 1,
+     "first_removed": [
+      7680,
+      7833,
+      69
+     ],
+     "first_added": [
+      7680,
+      8635,
+      69
+     ],
+     "attacks": {
+      "removed": 2,
+      "added": 0,
+      "first_removed": [
+       7845,
+       67
+      ],
+      "first_added": null
+     }
+    }
+   }
+  },
+  {
+   "name": "fresh",
+   "seed": 23001,
+   "school": "diruta",
+   "instrument": "harpsichord",
+   "arms": {
+    "lottery": {
+     "ok": true,
+     "sha256": "f269b97c00b927c1144882ec6bfc100ebda9f55854c716230e601e6f88810b8b",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      7,
+      0,
+      46
+     ],
+     "right_kinds": {
+      "diminution-S": 7,
+      "place": 5,
+      "resolution": 4,
+      "spread": 5,
+      "practice": 24,
+      "division": 1
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 2,
+      "place": 1
+     },
+     "cadence_steps": 1,
+     "budget": 6,
+     "omitted": [
+      6,
+      7
+     ]
+    },
+    "ranked": {
+     "ok": true,
+     "sha256": "a19dd2ad16864615e68c0ba96a389b3c4791ce5bece59d723fc8a70b92280005",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      7,
+      0,
+      44
+     ],
+     "right_kinds": {
+      "diminution-S": 7,
+      "place": 5,
+      "resolution": 4,
+      "spread": 7,
+      "practice": 21
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "spread": 2,
+      "resolution": 2
+     },
+     "cadence_steps": 1,
+     "budget": 6,
+     "omitted": [
+      4,
+      6
+     ]
+    }
+   },
+   "compare": {
+    "status": "verified",
+    "same_midi": false,
+    "same_tempo": false,
+    "same_registration": true,
+    "bass": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     },
+     "max_release_ticks": 0,
+     "max_onset_ms": 0.12,
+     "max_release_ms": 7.245,
+     "largest_change": {
+      "event": 6,
+      "from_ticks": [
+       11520,
+       15322,
+       48
+      ],
+      "to_ticks": [
+       11520,
+       15322,
+       48
+      ],
+      "lottery": {
+       "action": 12,
+       "gate": 1.0
+      },
+      "ranked": {
+       "action": 12,
+       "gate": 1.0
+      },
+      "release_delta_ms": -7.245
+     }
+    },
+    "left": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     }
+    },
+    "right": {
+     "removed": 4,
+     "added": 2,
+     "first_removed": [
+      7680,
+      7811,
+      65
+     ],
+     "first_added": [
+      7680,
+      8525,
+      65
+     ],
+     "attacks": {
+      "removed": 3,
+      "added": 1,
+      "first_removed": [
+       7829,
+       67
+      ],
+      "first_added": [
+       7783,
+       69
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "fresh",
+   "seed": 23001,
+   "school": "diruta",
+   "instrument": "organ",
+   "arms": {
+    "lottery": {
+     "ok": true,
+     "sha256": "a286c1f244371a43e62edd70dfd53ef5628d0a39b260bf2832d843bad994a1c2",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      7,
+      0,
+      45
+     ],
+     "right_kinds": {
+      "diminution-S": 7,
+      "place": 8,
+      "resolution": 4,
+      "practice": 24,
+      "spread": 2
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 2,
+      "place": 1
+     },
+     "cadence_steps": 1,
+     "budget": 6,
+     "omitted": [
+      6,
+      7
+     ]
+    },
+    "ranked": {
+     "ok": true,
+     "sha256": "eb756a5bf2f40602aef86b6fe721143f06a201cb70f100a079775e48fe6da264",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      7,
+      0,
+      43
+     ],
+     "right_kinds": {
+      "diminution-S": 7,
+      "place": 9,
+      "resolution": 4,
+      "practice": 21,
+      "spread": 2
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 2,
+      "place": 1
+     },
+     "cadence_steps": 1,
+     "budget": 6,
+     "omitted": [
+      4,
+      6
+     ]
+    }
+   },
+   "compare": {
+    "status": "verified",
+    "same_midi": false,
+    "same_tempo": false,
+    "same_registration": true,
+    "bass": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     },
+     "max_release_ticks": 0,
+     "max_onset_ms": 10.032,
+     "max_release_ms": 244.037,
+     "largest_change": {
+      "event": 6,
+      "from_ticks": [
+       11520,
+       15322,
+       48
+      ],
+      "to_ticks": [
+       11520,
+       15322,
+       48
+      ],
+      "lottery": {
+       "action": 12,
+       "gate": 1.0
+      },
+      "ranked": {
+       "action": 21,
+       "gate": 1.0
+      },
+      "release_delta_ms": 244.037
+     }
+    },
+    "left": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     }
+    },
+    "right": {
+     "removed": 4,
+     "added": 2,
+     "first_removed": [
+      7680,
+      7821,
+      69
+     ],
+     "first_added": [
+      7680,
+      8635,
+      69
+     ],
+     "attacks": {
+      "removed": 3,
+      "added": 1,
+      "first_removed": [
+       7833,
+       71
+      ],
+      "first_added": [
+       11554,
+       64
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "fresh",
+   "seed": 23001,
+   "school": "santamaria",
+   "instrument": "harpsichord",
+   "arms": {
+    "lottery": {
+     "ok": true,
+     "sha256": "c16338b01ca1986cba661123e99ea1252794fbf52e52b15060dc22a9729527e2",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      7,
+      0,
+      31
+     ],
+     "right_kinds": {
+      "diminution-S": 7,
+      "place": 5,
+      "resolution": 4,
+      "practice": 9,
+      "spread": 6
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 2,
+      "place": 1
+     },
+     "cadence_steps": 1,
+     "budget": 6,
+     "omitted": [
+      6,
+      7
+     ]
+    },
+    "ranked": {
+     "ok": true,
+     "sha256": "fa614a83fbbcec9f2e1c2c5e9ed77f145d3f918f1c49b92270875486630e62df",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      7,
+      0,
+      29
+     ],
+     "right_kinds": {
+      "diminution-S": 7,
+      "place": 6,
+      "resolution": 4,
+      "practice": 6,
+      "spread": 6
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 2,
+      "place": 1
+     },
+     "cadence_steps": 1,
+     "budget": 6,
+     "omitted": [
+      4,
+      6
+     ]
+    }
+   },
+   "compare": {
+    "status": "verified",
+    "same_midi": false,
+    "same_tempo": false,
+    "same_registration": true,
+    "bass": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     },
+     "max_release_ticks": 0,
+     "max_onset_ms": 9.258,
+     "max_release_ms": 10.308,
+     "largest_change": {
+      "event": 6,
+      "from_ticks": [
+       11520,
+       15322,
+       48
+      ],
+      "to_ticks": [
+       11520,
+       15322,
+       48
+      ],
+      "lottery": {
+       "action": 12,
+       "gate": 1.0
+      },
+      "ranked": {
+       "action": 12,
+       "gate": 1.0
+      },
+      "release_delta_ms": 10.308
+     }
+    },
+    "left": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     }
+    },
+    "right": {
+     "removed": 4,
+     "added": 2,
+     "first_removed": [
+      5842,
+      7984,
+      65
+     ],
+     "first_added": [
+      5842,
+      8525,
+      65
+     ],
+     "attacks": {
+      "removed": 2,
+      "added": 0,
+      "first_removed": [
+       7843,
+       71
+      ],
+      "first_added": null
+     }
+    }
+   }
+  },
+  {
+   "name": "fresh",
+   "seed": 23001,
+   "school": "santamaria",
+   "instrument": "organ",
+   "arms": {
+    "lottery": {
+     "ok": true,
+     "sha256": "01e7a6596996feb6e2f0e35bbcd64c908fb58ebf40156b93074ef6c8b731928f",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      7,
+      0,
+      33
+     ],
+     "right_kinds": {
+      "diminution-S": 7,
+      "place": 8,
+      "resolution": 4,
+      "practice": 12,
+      "spread": 2
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 2,
+      "place": 1
+     },
+     "cadence_steps": 1,
+     "budget": 6,
+     "omitted": [
+      6,
+      7
+     ]
+    },
+    "ranked": {
+     "ok": true,
+     "sha256": "45222f58eb59f71697c1d45e625a3db992ae3ed5027614724ccc712619c8bad5",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      7,
+      0,
+      33
+     ],
+     "right_kinds": {
+      "diminution-S": 7,
+      "place": 11,
+      "resolution": 4,
+      "practice": 9,
+      "spread": 2
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 2,
+      "place": 3
+     },
+     "cadence_steps": 1,
+     "budget": 6,
+     "omitted": [
+      4,
+      6
+     ]
+    }
+   },
+   "compare": {
+    "status": "verified",
+    "same_midi": false,
+    "same_tempo": false,
+    "same_registration": true,
+    "bass": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     },
+     "max_release_ticks": 0,
+     "max_onset_ms": 10.529,
+     "max_release_ms": 10.003,
+     "largest_change": {
+      "event": 5,
+      "from_ticks": [
+       8640,
+       11347,
+       43
+      ],
+      "to_ticks": [
+       8640,
+       11347,
+       43
+      ],
+      "lottery": {
+       "action": 5,
+       "gate": 0.535802
+      },
+      "ranked": {
+       "action": 5,
+       "gate": 0.535802
+      },
+      "release_delta_ms": 10.003
+     }
+    },
+    "left": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     }
+    },
+    "right": {
+     "removed": 8,
+     "added": 8,
+     "first_removed": [
+      5805,
+      7843,
+      65
+     ],
+     "first_added": [
+      5805,
+      8597,
+      65
+     ],
+     "attacks": {
+      "removed": 3,
+      "added": 3,
+      "first_removed": [
+       7843,
+       71
+      ],
+      "first_added": [
+       10091,
+       62
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "return",
+   "seed": 23002,
+   "school": "continuo",
+   "instrument": "harpsichord",
+   "arms": {
+    "lottery": {
+     "ok": true,
+     "sha256": "2ca849595f895eb8ef6c75d7ed794d01dd03d76c147c75f4a1e23a23fce1d896",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      15,
+      0,
+      56
+     ],
+     "right_kinds": {
+      "spread": 14,
+      "place": 5,
+      "diminution-A": 6,
+      "resolution": 8,
+      "strand": 6,
+      "voice-A": 5,
+      "grace04": 5,
+      "practice": 7
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "spread": 9,
+      "resolution": 7,
+      "place": 3
+     },
+     "cadence_steps": 2,
+     "budget": 7,
+     "omitted": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      13,
+      14,
+      15
+     ]
+    },
+    "ranked": {
+     "ok": true,
+     "sha256": "d95f1645133e0bc05599adf7a4d14940b6643508f05d1e43ac9c323475daaee3",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      15,
+      0,
+      55
+     ],
+     "right_kinds": {
+      "strand": 11,
+      "spread": 13,
+      "place": 6,
+      "diminution-A": 6,
+      "resolution": 7,
+      "voice-A": 5,
+      "practice": 7
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 6,
+      "spread": 8,
+      "place": 3
+     },
+     "cadence_steps": 2,
+     "budget": 7,
+     "omitted": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      10,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   },
+   "compare": {
+    "status": "verified",
+    "same_midi": false,
+    "same_tempo": false,
+    "same_registration": true,
+    "bass": {
+     "removed": 2,
+     "added": 2,
+     "first_removed": [
+      8640,
+      10028,
+      50
+     ],
+     "first_added": [
+      8640,
+      10032,
+      50
+     ],
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     },
+     "max_release_ticks": 898,
+     "max_onset_ms": 45.335,
+     "max_release_ms": 797.154,
+     "largest_change": {
+      "event": 5,
+      "from_ticks": [
+       10080,
+       11297,
+       53
+      ],
+      "to_ticks": [
+       10080,
+       10399,
+       53
+      ],
+      "lottery": {
+       "action": 20,
+       "gate": 0.845219
+      },
+      "ranked": {
+       "action": 14,
+       "gate": 0.221468
+      },
+      "release_delta_ms": -797.154
+     }
+    },
+    "left": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     }
+    },
+    "right": {
+     "removed": 25,
+     "added": 24,
+     "first_removed": [
+      101,
+      3059,
+      72
+     ],
+     "first_added": [
+      0,
+      1899,
+      76
+     ],
+     "attacks": {
+      "removed": 18,
+      "added": 17,
+      "first_removed": [
+       101,
+       72
+      ],
+      "first_added": [
+       0,
+       76
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "return",
+   "seed": 23002,
+   "school": "continuo",
+   "instrument": "organ",
+   "arms": {
+    "lottery": {
+     "ok": true,
+     "sha256": "f205dc17f630ef4fb24e4cc4b1c683c3b24ec03de689b3eb65ee71c25dabc396",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      15,
+      0,
+      56
+     ],
+     "right_kinds": {
+      "place": 11,
+      "diminution-A": 6,
+      "resolution": 8,
+      "spread": 8,
+      "strand": 6,
+      "voice-A": 5,
+      "grace04": 5,
+      "practice": 7
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "place": 6,
+      "resolution": 7,
+      "spread": 6
+     },
+     "cadence_steps": 2,
+     "budget": 7,
+     "omitted": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      13,
+      14,
+      15
+     ]
+    },
+    "ranked": {
+     "ok": true,
+     "sha256": "849e28ddac5a167da1787c53d1e9c2c6533440169c9846e8687917ce61dccdd4",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      15,
+      0,
+      55
+     ],
+     "right_kinds": {
+      "strand": 11,
+      "spread": 10,
+      "place": 9,
+      "diminution-A": 6,
+      "resolution": 7,
+      "voice-A": 5,
+      "practice": 7
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 6,
+      "spread": 6,
+      "place": 5
+     },
+     "cadence_steps": 2,
+     "budget": 7,
+     "omitted": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      10,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   },
+   "compare": {
+    "status": "verified",
+    "same_midi": false,
+    "same_tempo": false,
+    "same_registration": true,
+    "bass": {
+     "removed": 3,
+     "added": 3,
+     "first_removed": [
+      8640,
+      10028,
+      50
+     ],
+     "first_added": [
+      8640,
+      10032,
+      50
+     ],
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     },
+     "max_release_ticks": 76,
+     "max_onset_ms": 110.814,
+     "max_release_ms": 113.002,
+     "largest_change": {
+      "event": 7,
+      "from_ticks": [
+       14400,
+       17260,
+       45
+      ],
+      "to_ticks": [
+       14400,
+       17257,
+       45
+      ],
+      "lottery": {
+       "action": 11,
+       "gate": 0.996912
+      },
+      "ranked": {
+       "action": 18,
+       "gate": 0.992092
+      },
+      "release_delta_ms": -113.002
+     }
+    },
+    "left": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     }
+    },
+    "right": {
+     "removed": 26,
+     "added": 25,
+     "first_removed": [
+      81,
+      3058,
+      72
+     ],
+     "first_added": [
+      0,
+      1899,
+      76
+     ],
+     "attacks": {
+      "removed": 18,
+      "added": 17,
+      "first_removed": [
+       81,
+       72
+      ],
+      "first_added": [
+       0,
+       76
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "return",
+   "seed": 23002,
+   "school": "couperin",
+   "instrument": "harpsichord",
+   "arms": {
+    "lottery": {
+     "ok": true,
+     "sha256": "85f6dbee3550ca2a2e0c2a7e7bba83a0d536817b7dc9ed97cef7e5186f5bc3a5",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      15,
+      0,
+      52
+     ],
+     "right_kinds": {
+      "spread": 12,
+      "place": 7,
+      "diminution-A": 6,
+      "resolution": 9,
+      "strand": 6,
+      "voice-A": 3,
+      "diminution-T": 4,
+      "practice": 5
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "spread": 7,
+      "resolution": 8,
+      "place": 4
+     },
+     "cadence_steps": 2,
+     "budget": 7,
+     "omitted": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      13,
+      14,
+      15
+     ]
+    },
+    "ranked": {
+     "ok": true,
+     "sha256": "228a0bfbd7bfaa3aa9d410a569844d67954882daaa696124a05baf32c93c2e9e",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      15,
+      0,
+      54
+     ],
+     "right_kinds": {
+      "strand": 11,
+      "spread": 13,
+      "place": 6,
+      "diminution-A": 6,
+      "resolution": 7,
+      "voice-A": 3,
+      "practice": 8
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 6,
+      "spread": 8,
+      "place": 3
+     },
+     "cadence_steps": 2,
+     "budget": 7,
+     "omitted": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      10,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   },
+   "compare": {
+    "status": "verified",
+    "same_midi": false,
+    "same_tempo": false,
+    "same_registration": true,
+    "bass": {
+     "removed": 1,
+     "added": 1,
+     "first_removed": [
+      24480,
+      25780,
+      53
+     ],
+     "first_added": [
+      24480,
+      25910,
+      53
+     ],
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     },
+     "max_release_ticks": 130,
+     "max_onset_ms": 31.466,
+     "max_release_ms": 94.037,
+     "largest_change": {
+      "event": 12,
+      "from_ticks": [
+       24480,
+       25780,
+       53
+      ],
+      "to_ticks": [
+       24480,
+       25910,
+       53
+      ],
+      "lottery": {
+       "action": 19,
+       "gate": 0.902655
+      },
+      "ranked": {
+       "action": 2,
+       "gate": 1.0
+      },
+      "release_delta_ms": 94.037
+     }
+    },
+    "left": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     }
+    },
+    "right": {
+     "removed": 26,
+     "added": 28,
+     "first_removed": [
+      101,
+      3059,
+      72
+     ],
+     "first_added": [
+      0,
+      1899,
+      76
+     ],
+     "attacks": {
+      "removed": 18,
+      "added": 20,
+      "first_removed": [
+       101,
+       72
+      ],
+      "first_added": [
+       0,
+       76
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "return",
+   "seed": 23002,
+   "school": "couperin",
+   "instrument": "organ",
+   "arms": {
+    "lottery": {
+     "ok": true,
+     "sha256": "be6250d36abc7a27c100c5dbedbfe1741530691680db2c7ecfa6870ea4eecdca",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      15,
+      0,
+      52
+     ],
+     "right_kinds": {
+      "place": 13,
+      "diminution-A": 6,
+      "resolution": 9,
+      "spread": 6,
+      "strand": 6,
+      "voice-A": 3,
+      "diminution-T": 4,
+      "practice": 5
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "place": 7,
+      "resolution": 8,
+      "spread": 4
+     },
+     "cadence_steps": 2,
+     "budget": 7,
+     "omitted": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      13,
+      14,
+      15
+     ]
+    },
+    "ranked": {
+     "ok": true,
+     "sha256": "4b3c039504c9123c572419e1c5150ae8b6e8d4c4663de9f5028963ba2684275c",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      15,
+      0,
+      54
+     ],
+     "right_kinds": {
+      "strand": 11,
+      "spread": 10,
+      "place": 9,
+      "diminution-A": 6,
+      "resolution": 7,
+      "voice-A": 3,
+      "practice": 8
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 6,
+      "spread": 6,
+      "place": 5
+     },
+     "cadence_steps": 2,
+     "budget": 7,
+     "omitted": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      10,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   },
+   "compare": {
+    "status": "verified",
+    "same_midi": false,
+    "same_tempo": false,
+    "same_registration": true,
+    "bass": {
+     "removed": 1,
+     "added": 1,
+     "first_removed": [
+      24480,
+      25834,
+      53
+     ],
+     "first_added": [
+      24480,
+      25910,
+      53
+     ],
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     },
+     "max_release_ticks": 76,
+     "max_onset_ms": 23.481,
+     "max_release_ms": 72.089,
+     "largest_change": {
+      "event": 12,
+      "from_ticks": [
+       24480,
+       25834,
+       53
+      ],
+      "to_ticks": [
+       24480,
+       25910,
+       53
+      ],
+      "lottery": {
+       "action": 19,
+       "gate": 0.902655
+      },
+      "ranked": {
+       "action": 20,
+       "gate": 1.0
+      },
+      "release_delta_ms": 72.089
+     }
+    },
+    "left": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     }
+    },
+    "right": {
+     "removed": 28,
+     "added": 30,
+     "first_removed": [
+      81,
+      3058,
+      72
+     ],
+     "first_added": [
+      0,
+      1899,
+      76
+     ],
+     "attacks": {
+      "removed": 18,
+      "added": 20,
+      "first_removed": [
+       81,
+       72
+      ],
+      "first_added": [
+       0,
+       76
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "return",
+   "seed": 23002,
+   "school": "diruta",
+   "instrument": "harpsichord",
+   "arms": {
+    "lottery": {
+     "ok": true,
+     "sha256": "bb4be4cbb7a6b3a690f667551299b72d5adaf9c7e507c255d5ef7e076f4548c9",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      15,
+      0,
+      52
+     ],
+     "right_kinds": {
+      "spread": 12,
+      "place": 8,
+      "diminution-A": 6,
+      "resolution": 8,
+      "strand": 6,
+      "voice-A": 3,
+      "diminution-T": 4,
+      "practice": 5
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "spread": 7,
+      "resolution": 7,
+      "place": 5
+     },
+     "cadence_steps": 2,
+     "budget": 7,
+     "omitted": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      13,
+      14,
+      15
+     ]
+    },
+    "ranked": {
+     "ok": true,
+     "sha256": "1c6649626be6c1552ca6ae019c01dbeb87ee6409b5cc2dc6034f628a06adf53d",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      15,
+      0,
+      51
+     ],
+     "right_kinds": {
+      "strand": 11,
+      "spread": 13,
+      "place": 7,
+      "diminution-A": 6,
+      "resolution": 6,
+      "voice-A": 3,
+      "practice": 5
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 5,
+      "spread": 8,
+      "place": 4
+     },
+     "cadence_steps": 2,
+     "budget": 7,
+     "omitted": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      10,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   },
+   "compare": {
+    "status": "verified",
+    "same_midi": false,
+    "same_tempo": false,
+    "same_registration": true,
+    "bass": {
+     "removed": 1,
+     "added": 1,
+     "first_removed": [
+      24480,
+      25780,
+      53
+     ],
+     "first_added": [
+      24480,
+      25910,
+      53
+     ],
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     },
+     "max_release_ticks": 130,
+     "max_onset_ms": 34.603,
+     "max_release_ms": 113.448,
+     "largest_change": {
+      "event": 12,
+      "from_ticks": [
+       24480,
+       25780,
+       53
+      ],
+      "to_ticks": [
+       24480,
+       25910,
+       53
+      ],
+      "lottery": {
+       "action": 19,
+       "gate": 0.902655
+      },
+      "ranked": {
+       "action": 2,
+       "gate": 1.0
+      },
+      "release_delta_ms": 113.448
+     }
+    },
+    "left": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     }
+    },
+    "right": {
+     "removed": 25,
+     "added": 24,
+     "first_removed": [
+      101,
+      3059,
+      72
+     ],
+     "first_added": [
+      0,
+      1899,
+      76
+     ],
+     "attacks": {
+      "removed": 17,
+      "added": 16,
+      "first_removed": [
+       101,
+       72
+      ],
+      "first_added": [
+       0,
+       76
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "return",
+   "seed": 23002,
+   "school": "diruta",
+   "instrument": "organ",
+   "arms": {
+    "lottery": {
+     "ok": true,
+     "sha256": "15c0ad6b8334670930a1911fc121d2bf28395ab59895f695a5110f82de8cbb0d",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      15,
+      0,
+      52
+     ],
+     "right_kinds": {
+      "place": 14,
+      "diminution-A": 6,
+      "resolution": 8,
+      "spread": 6,
+      "strand": 6,
+      "voice-A": 3,
+      "diminution-T": 4,
+      "practice": 5
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "place": 8,
+      "resolution": 7,
+      "spread": 4
+     },
+     "cadence_steps": 2,
+     "budget": 7,
+     "omitted": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      13,
+      14,
+      15
+     ]
+    },
+    "ranked": {
+     "ok": true,
+     "sha256": "c34660933c134f639e6834e163ca7e58af0178eeffb5fa1f0fe400a907b05d09",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      15,
+      0,
+      51
+     ],
+     "right_kinds": {
+      "strand": 11,
+      "spread": 10,
+      "place": 10,
+      "diminution-A": 6,
+      "resolution": 6,
+      "voice-A": 3,
+      "practice": 5
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 5,
+      "spread": 6,
+      "place": 6
+     },
+     "cadence_steps": 2,
+     "budget": 7,
+     "omitted": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      10,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   },
+   "compare": {
+    "status": "verified",
+    "same_midi": false,
+    "same_tempo": false,
+    "same_registration": true,
+    "bass": {
+     "removed": 1,
+     "added": 1,
+     "first_removed": [
+      24480,
+      25834,
+      53
+     ],
+     "first_added": [
+      24480,
+      25910,
+      53
+     ],
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     },
+     "max_release_ticks": 76,
+     "max_onset_ms": 25.744,
+     "max_release_ms": 63.571,
+     "largest_change": {
+      "event": 12,
+      "from_ticks": [
+       24480,
+       25834,
+       53
+      ],
+      "to_ticks": [
+       24480,
+       25910,
+       53
+      ],
+      "lottery": {
+       "action": 19,
+       "gate": 0.902655
+      },
+      "ranked": {
+       "action": 2,
+       "gate": 1.0
+      },
+      "release_delta_ms": 63.571
+     }
+    },
+    "left": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     }
+    },
+    "right": {
+     "removed": 26,
+     "added": 25,
+     "first_removed": [
+      81,
+      3058,
+      72
+     ],
+     "first_added": [
+      0,
+      1899,
+      76
+     ],
+     "attacks": {
+      "removed": 18,
+      "added": 17,
+      "first_removed": [
+       81,
+       72
+      ],
+      "first_added": [
+       0,
+       76
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "return",
+   "seed": 23002,
+   "school": "santamaria",
+   "instrument": "harpsichord",
+   "arms": {
+    "lottery": {
+     "ok": true,
+     "sha256": "bb4be4cbb7a6b3a690f667551299b72d5adaf9c7e507c255d5ef7e076f4548c9",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      15,
+      0,
+      52
+     ],
+     "right_kinds": {
+      "spread": 12,
+      "place": 8,
+      "diminution-A": 6,
+      "resolution": 8,
+      "strand": 6,
+      "voice-A": 3,
+      "diminution-T": 4,
+      "practice": 5
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "spread": 7,
+      "resolution": 7,
+      "place": 5
+     },
+     "cadence_steps": 2,
+     "budget": 7,
+     "omitted": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      13,
+      14,
+      15
+     ]
+    },
+    "ranked": {
+     "ok": true,
+     "sha256": "df9408074290b21130a759c3c2bd2d904a52d7bff1cdf828270e7fdde76e815c",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      15,
+      0,
+      51
+     ],
+     "right_kinds": {
+      "strand": 11,
+      "spread": 13,
+      "place": 7,
+      "diminution-A": 6,
+      "resolution": 6,
+      "voice-A": 3,
+      "practice": 5
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 5,
+      "spread": 8,
+      "place": 4
+     },
+     "cadence_steps": 2,
+     "budget": 7,
+     "omitted": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      10,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   },
+   "compare": {
+    "status": "verified",
+    "same_midi": false,
+    "same_tempo": false,
+    "same_registration": true,
+    "bass": {
+     "removed": 1,
+     "added": 1,
+     "first_removed": [
+      24480,
+      25780,
+      53
+     ],
+     "first_added": [
+      24480,
+      25910,
+      53
+     ],
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     },
+     "max_release_ticks": 130,
+     "max_onset_ms": 34.591,
+     "max_release_ms": 113.439,
+     "largest_change": {
+      "event": 12,
+      "from_ticks": [
+       24480,
+       25780,
+       53
+      ],
+      "to_ticks": [
+       24480,
+       25910,
+       53
+      ],
+      "lottery": {
+       "action": 19,
+       "gate": 0.902655
+      },
+      "ranked": {
+       "action": 2,
+       "gate": 1.0
+      },
+      "release_delta_ms": 113.439
+     }
+    },
+    "left": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     }
+    },
+    "right": {
+     "removed": 25,
+     "added": 24,
+     "first_removed": [
+      101,
+      3059,
+      72
+     ],
+     "first_added": [
+      0,
+      1899,
+      76
+     ],
+     "attacks": {
+      "removed": 17,
+      "added": 16,
+      "first_removed": [
+       101,
+       72
+      ],
+      "first_added": [
+       0,
+       76
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "return",
+   "seed": 23002,
+   "school": "santamaria",
+   "instrument": "organ",
+   "arms": {
+    "lottery": {
+     "ok": true,
+     "sha256": "15c0ad6b8334670930a1911fc121d2bf28395ab59895f695a5110f82de8cbb0d",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      15,
+      0,
+      52
+     ],
+     "right_kinds": {
+      "place": 14,
+      "diminution-A": 6,
+      "resolution": 8,
+      "spread": 6,
+      "strand": 6,
+      "voice-A": 3,
+      "diminution-T": 4,
+      "practice": 5
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "place": 8,
+      "resolution": 7,
+      "spread": 4
+     },
+     "cadence_steps": 2,
+     "budget": 7,
+     "omitted": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      13,
+      14,
+      15
+     ]
+    },
+    "ranked": {
+     "ok": true,
+     "sha256": "30cafef97f78ea49274696f908ede9fd07a81b5eb8baa193590c287d16892f78",
+     "registration": {
+      "rank": "8",
+      "from_event": 0
+     },
+     "notes": [
+      15,
+      0,
+      51
+     ],
+     "right_kinds": {
+      "strand": 11,
+      "spread": 10,
+      "place": 10,
+      "diminution-A": 6,
+      "resolution": 6,
+      "voice-A": 3,
+      "practice": 5
+     },
+     "guards": {
+      "hammer_pairs": 0,
+      "missing": 0,
+      "hard": 0,
+      "weak": 0,
+      "cadential_gaps": 0,
+      "reset_under_48ms": 0,
+      "under_145ms": 0
+     },
+     "omitted_right_kinds": {
+      "resolution": 5,
+      "spread": 6,
+      "place": 6
+     },
+     "cadence_steps": 2,
+     "budget": 7,
+     "omitted": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      10,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   },
+   "compare": {
+    "status": "verified",
+    "same_midi": false,
+    "same_tempo": false,
+    "same_registration": true,
+    "bass": {
+     "removed": 1,
+     "added": 1,
+     "first_removed": [
+      24480,
+      25834,
+      53
+     ],
+     "first_added": [
+      24480,
+      25910,
+      53
+     ],
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     },
+     "max_release_ticks": 76,
+     "max_onset_ms": 25.729,
+     "max_release_ms": 63.564,
+     "largest_change": {
+      "event": 12,
+      "from_ticks": [
+       24480,
+       25834,
+       53
+      ],
+      "to_ticks": [
+       24480,
+       25910,
+       53
+      ],
+      "lottery": {
+       "action": 19,
+       "gate": 0.902655
+      },
+      "ranked": {
+       "action": 2,
+       "gate": 1.0
+      },
+      "release_delta_ms": 63.564
+     }
+    },
+    "left": {
+     "removed": 0,
+     "added": 0,
+     "first_removed": null,
+     "first_added": null,
+     "attacks": {
+      "removed": 0,
+      "added": 0,
+      "first_removed": null,
+      "first_added": null
+     }
+    },
+    "right": {
+     "removed": 26,
+     "added": 25,
+     "first_removed": [
+      81,
+      3058,
+      72
+     ],
+     "first_added": [
+      0,
+      1899,
+      76
+     ],
+     "attacks": {
+      "removed": 18,
+      "added": 17,
+      "first_removed": [
+       81,
+       72
+      ],
+      "first_added": [
+       0,
+       76
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

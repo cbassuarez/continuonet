@@ -1,0 +1,1314 @@
+{
+ "pins": {
+  "pretrain/round055/bar/PLAN.md": "fe71e2185cfdf2a82a8bb77497d5d523e792d2835fd0bc14ae7dc991a037024a",
+  "pretrain/round055/bar/data.py": "85f807c9650132e6cf21b52cd1e59edea02cbaa7e03af41c8299083e1d7ac115",
+  "pretrain/round055/bar/fit.py": "0f4ba6155ab3d1d5e7151e0f3c897bccf8c7fe462f0b2b79a965d7fd8494880c",
+  "pretrain/round055/bar/context.py": "6b29c1a5cfb8b003b4bda4467d633cc217dfa694bb20308144be4e8588012367",
+  "pretrain/round054/seams/measure.py": "295379e92fe509af7f472289d00dc4af1f10f38e80b14c2238be02cc25a5165c",
+  "local/round054/player-0be3c97ec64a/keyaudit.py": "6466b37fd932996a44dc16cd411681180164920d6d8842e90b13784b575ff45e",
+  "local/round054/player-0be3c97ec64a/r054/link54.py": "f41d51df880f167d348838c684873ce549cfcebaed8b57e0be5723740010abd9"
+ },
+ "isolated": {
+  "n": 81,
+  "players": 5,
+  "sites": 56,
+  "takes": 43,
+  "by_work": {
+   "1": 9,
+   "2": 27,
+   "3": 7,
+   "4": 9,
+   "5": 29
+  },
+  "by_performer": [
+   2,
+   5,
+   9,
+   27,
+   38
+  ],
+  "manual": 12,
+  "support": 20,
+  "carry": 26,
+  "written": 62,
+  "support_written": 13,
+  "reject": {
+   "short": 67,
+   "before": 26,
+   "held": 2,
+   "reset": 4,
+   "spacing": 1
+  }
+ },
+ "editorial": {
+  "pairs": 19881,
+  "failures": 0,
+  "first_ms": 81.9444,
+  "interval_ms": [
+   180.8261,
+   183.1396
+  ],
+  "reset_ms": 97.8452,
+  "release_before_ms": 36.3372,
+  "post_ms": 61.5079
+ },
+ "current": {
+  "training": {
+   "n": 6,
+   "players": 3,
+   "sites": 3,
+   "takes": 6,
+   "by_work": {
+    "2": 1,
+    "3": 5
+   },
+   "by_performer": [
+    1,
+    2,
+    3
+   ],
+   "manual": 1,
+   "support": 3,
+   "carry": 1,
+   "written": 1,
+   "support_written": 1,
+   "reject": {}
+  },
+  "held": {
+   "4": {
+    "inventory": {
+     "n": 0,
+     "players": 0,
+     "sites": 0,
+     "takes": 0,
+     "by_work": {},
+     "by_performer": [],
+     "manual": 0,
+     "support": 0,
+     "carry": 0,
+     "written": 0,
+     "support_written": 0,
+     "reject": {}
+    },
+    "eligible": false
+   },
+   "5": {
+    "inventory": {
+     "n": 3,
+     "players": 2,
+     "sites": 3,
+     "takes": 3,
+     "by_work": {
+      "5": 3
+     },
+     "by_performer": [
+      1,
+      2
+     ],
+     "manual": 0,
+     "support": 1,
+     "carry": 1,
+     "written": 2,
+     "support_written": 1,
+     "reject": {}
+    },
+    "metrics": {
+     "joint": {
+      "energy": 36.1333,
+      "mae_ms": [
+       41.6018,
+       2.7185,
+       8.0077
+      ]
+     },
+     "editorial": {
+      "energy": 105.2604,
+      "mae_ms": [
+       81.8882,
+       55.8805,
+       17.4247
+      ]
+     },
+     "mean": {
+      "energy": 42.9152,
+      "mae_ms": [
+       41.6018,
+       2.7185,
+       8.0077
+      ]
+     },
+     "median": {
+      "energy": 46.0522,
+      "mae_ms": [
+       41.6018,
+       4.3185,
+       10.3248
+      ]
+     },
+     "independent": {
+      "energy": 33.3601,
+      "mae_ms": [
+       41.6018,
+       2.7185,
+       8.0077
+      ]
+     }
+    },
+    "players": {
+     "n": 2,
+     "energy": {
+      "joint": 36.1333,
+      "editorial": 105.2604,
+      "mean": 42.9152,
+      "median": 46.0522,
+      "independent": 33.3601
+     },
+     "improvements": {
+      "editorial": 2,
+      "mean": 2,
+      "median": 2,
+      "independent": 0
+     },
+     "improvements_all": 2,
+     "min_gain": {
+      "editorial": 49.5931,
+      "mean": 5.9202,
+      "median": 3.9266,
+      "independent": -2.8612
+     }
+    },
+    "excluded": {
+     "n": 2,
+     "energy": {
+      "joint": 42.7162,
+      "editorial": 105.2604,
+      "mean": 52.6347,
+      "median": 52.3771,
+      "independent": 40.4202
+     },
+     "improvements": {
+      "editorial": 2,
+      "mean": 2,
+      "median": 2,
+      "independent": 0
+     },
+     "improvements_all": 2,
+     "min_gain": {
+      "editorial": 36.4274,
+      "mean": 7.6435,
+      "median": 3.4106,
+      "independent": -2.6852
+     }
+    },
+    "excluded_training_players_min": 2,
+    "eligible": true
+   }
+  },
+  "concentration": [
+   {
+    "site": [
+     1,
+     1.0
+    ],
+    "m": [
+     1,
+     1.0
+    ],
+    "w": [
+     1,
+     1.0
+    ]
+   },
+   {
+    "site": [
+     2,
+     0.5
+    ],
+    "m": [
+     1,
+     1.0
+    ],
+    "w": [
+     2,
+     0.5
+    ]
+   },
+   {
+    "site": [
+     2,
+     0.5
+    ],
+    "m": [
+     2,
+     0.5
+    ],
+    "w": [
+     1,
+     1.0
+    ]
+   }
+  ],
+  "clock": {
+   "trials": 59643,
+   "failures": 0,
+   "minimum_ms": {
+    "first_ms": 85.5978,
+    "reset_ms": 66.5923,
+    "release_before_ms": 54.6875,
+    "post_ms": 1.0776
+   },
+   "interval_ms": [
+    178.125,
+    224.0189
+   ],
+   "legal": true,
+   "ideal_invalid": {
+    "joint": 0,
+    "editorial": 0,
+    "mean": 0,
+    "median": 0,
+    "independent": 0
+   }
+  },
+  "summary_ms": {
+   "mean": [
+    190.1,
+    5.5,
+    82.3
+   ],
+   "median": [
+    181.6,
+    2.3,
+    91.9
+   ]
+  },
+  "cells_ms": null,
+  "gate": false
+ },
+ "current_short": {
+  "training": {
+   "n": 7,
+   "players": 3,
+   "sites": 4,
+   "takes": 7,
+   "by_work": {
+    "2": 2,
+    "3": 5
+   },
+   "by_performer": [
+    1,
+    2,
+    4
+   ],
+   "manual": 1,
+   "support": 3,
+   "carry": 1,
+   "written": 2,
+   "support_written": 1,
+   "reject": {
+    "held": 1
+   }
+  },
+  "held": {
+   "4": {
+    "inventory": {
+     "n": 0,
+     "players": 0,
+     "sites": 0,
+     "takes": 0,
+     "by_work": {},
+     "by_performer": [],
+     "manual": 0,
+     "support": 0,
+     "carry": 0,
+     "written": 0,
+     "support_written": 0,
+     "reject": {}
+    },
+    "eligible": false
+   },
+   "5": {
+    "inventory": {
+     "n": 3,
+     "players": 2,
+     "sites": 3,
+     "takes": 3,
+     "by_work": {
+      "5": 3
+     },
+     "by_performer": [
+      1,
+      2
+     ],
+     "manual": 0,
+     "support": 1,
+     "carry": 1,
+     "written": 2,
+     "support_written": 1,
+     "reject": {}
+    },
+    "metrics": {
+     "joint": {
+      "energy": 34.153,
+      "mae_ms": [
+       41.6018,
+       5.0805,
+       8.0077
+      ]
+     },
+     "editorial": {
+      "energy": 105.2604,
+      "mae_ms": [
+       81.8882,
+       55.8805,
+       17.4247
+      ]
+     },
+     "mean": {
+      "energy": 43.5512,
+      "mae_ms": [
+       41.6018,
+       5.0805,
+       8.0077
+      ]
+     },
+     "median": {
+      "energy": 45.0848,
+      "mae_ms": [
+       41.6018,
+       4.3185,
+       10.3248
+      ]
+     },
+     "independent": {
+      "energy": 32.9334,
+      "mae_ms": [
+       41.6018,
+       5.0805,
+       8.0077
+      ]
+     }
+    },
+    "players": {
+     "n": 2,
+     "energy": {
+      "joint": 34.153,
+      "editorial": 105.2604,
+      "mean": 43.5512,
+      "median": 45.0848,
+      "independent": 32.9334
+     },
+     "improvements": {
+      "editorial": 2,
+      "mean": 2,
+      "median": 2,
+      "independent": 0
+     },
+     "improvements_all": 2,
+     "min_gain": {
+      "editorial": 44.676,
+      "mean": 9.3357,
+      "median": 4.2307,
+      "independent": -1.6706
+     }
+    },
+    "excluded": {
+     "n": 2,
+     "energy": {
+      "joint": 39.8971,
+      "editorial": 105.2604,
+      "mean": 49.4915,
+      "median": 55.3933,
+      "independent": 38.4849
+     },
+     "improvements": {
+      "editorial": 2,
+      "mean": 2,
+      "median": 2,
+      "independent": 0
+     },
+     "improvements_all": 2,
+     "min_gain": {
+      "editorial": 33.1878,
+      "mean": 9.3357,
+      "median": 13.3594,
+      "independent": -1.6706
+     }
+    },
+    "excluded_training_players_min": 2,
+    "eligible": true
+   }
+  },
+  "concentration": [
+   {
+    "site": [
+     2,
+     0.75
+    ],
+    "m": [
+     1,
+     1.0
+    ],
+    "w": [
+     2,
+     0.75
+    ]
+   },
+   {
+    "site": [
+     3,
+     0.5
+    ],
+    "m": [
+     3,
+     0.5
+    ],
+    "w": [
+     2,
+     0.9167
+    ]
+   },
+   {
+    "site": [
+     2,
+     0.6667
+    ],
+    "m": [
+     1,
+     1.0
+    ],
+    "w": [
+     2,
+     0.6667
+    ]
+   }
+  ],
+  "clock": {
+   "trials": 59643,
+   "failures": 0,
+   "minimum_ms": {
+    "first_ms": 91.5493,
+    "reset_ms": 72.1951,
+    "release_before_ms": 60.0,
+    "post_ms": 1.3587
+   },
+   "interval_ms": [
+    180.7065,
+    238.1944
+   ],
+   "legal": true,
+   "ideal_invalid": {
+    "joint": 0,
+    "editorial": 0,
+    "mean": 0,
+    "median": 0,
+    "independent": 0
+   }
+  },
+  "summary_ms": {
+   "mean": [
+    196.9,
+    11.2,
+    86.6
+   ],
+   "median": [
+    188.8,
+    2.3,
+    91.9
+   ]
+  },
+  "cells_ms": null,
+  "gate": false
+ },
+ "wide": {
+  "training": {
+   "n": 27,
+   "players": 5,
+   "sites": 21,
+   "takes": 17,
+   "by_work": {
+    "1": 7,
+    "2": 15,
+    "3": 5
+   },
+   "by_performer": [
+    1,
+    1,
+    5,
+    7,
+    13
+   ],
+   "manual": 3,
+   "support": 10,
+   "carry": 7,
+   "written": 19,
+   "support_written": 8,
+   "reject": {
+    "short": 21
+   }
+  },
+  "held": {
+   "4": {
+    "inventory": {
+     "n": 4,
+     "players": 2,
+     "sites": 3,
+     "takes": 4,
+     "by_work": {
+      "4": 4
+     },
+     "by_performer": [
+      2,
+      2
+     ],
+     "manual": 0,
+     "support": 1,
+     "carry": 2,
+     "written": 2,
+     "support_written": 0,
+     "reject": {
+      "short": 4
+     }
+    },
+    "metrics": {
+     "joint": {
+      "energy": 35.0212,
+      "mae_ms": [
+       34.5385,
+       16.9107,
+       20.4425
+      ]
+     },
+     "editorial": {
+      "energy": 190.9487,
+      "mae_ms": [
+       188.1385,
+       21.831,
+       20.4425
+      ]
+     },
+     "mean": {
+      "energy": 47.5487,
+      "mae_ms": [
+       34.5385,
+       16.944,
+       20.4425
+      ]
+     },
+     "median": {
+      "energy": 41.4998,
+      "mae_ms": [
+       18.5385,
+       20.644,
+       20.4425
+      ]
+     },
+     "independent": {
+      "energy": 32.6558,
+      "mae_ms": [
+       34.5385,
+       16.9107,
+       20.4425
+      ]
+     }
+    },
+    "players": {
+     "n": 2,
+     "energy": {
+      "joint": 35.0212,
+      "editorial": 190.9487,
+      "mean": 47.5487,
+      "median": 41.4998,
+      "independent": 32.6558
+     },
+     "improvements": {
+      "editorial": 2,
+      "mean": 2,
+      "median": 2,
+      "independent": 0
+     },
+     "improvements_all": 2,
+     "min_gain": {
+      "editorial": 143.9789,
+      "mean": 11.5174,
+      "median": 3.6988,
+      "independent": -3.9887
+     }
+    },
+    "excluded": {
+     "n": 2,
+     "energy": {
+      "joint": 33.7445,
+      "editorial": 190.9487,
+      "mean": 46.3362,
+      "median": 43.1915,
+      "independent": 31.7575
+     },
+     "improvements": {
+      "editorial": 2,
+      "mean": 2,
+      "median": 2,
+      "independent": 0
+     },
+     "improvements_all": 2,
+     "min_gain": {
+      "editorial": 145.7957,
+      "mean": 10.6814,
+      "median": 0.5683,
+      "independent": -3.1296
+     }
+    },
+    "excluded_training_players_min": 4,
+    "eligible": true
+   },
+   "5": {
+    "inventory": {
+     "n": 20,
+     "players": 4,
+     "sites": 14,
+     "takes": 10,
+     "by_work": {
+      "5": 20
+     },
+     "by_performer": [
+      1,
+      3,
+      5,
+      11
+     ],
+     "manual": 4,
+     "support": 3,
+     "carry": 7,
+     "written": 18,
+     "support_written": 3,
+     "reject": {
+      "short": 17
+     }
+    },
+    "metrics": {
+     "joint": {
+      "energy": 72.9101,
+      "mae_ms": [
+       77.9106,
+       31.2896,
+       19.0392
+      ]
+     },
+     "editorial": {
+      "energy": 208.2598,
+      "mae_ms": [
+       200.2515,
+       41.5923,
+       13.3886
+      ]
+     },
+     "mean": {
+      "energy": 94.1705,
+      "mae_ms": [
+       77.9106,
+       31.2882,
+       19.063
+      ]
+     },
+     "median": {
+      "energy": 90.2701,
+      "mae_ms": [
+       70.4919,
+       31.3991,
+       18.7054
+      ]
+     },
+     "independent": {
+      "energy": 70.7847,
+      "mae_ms": [
+       77.9106,
+       31.2896,
+       19.0392
+      ]
+     }
+    },
+    "players": {
+     "n": 4,
+     "energy": {
+      "joint": 72.9101,
+      "editorial": 208.2598,
+      "mean": 94.1705,
+      "median": 90.2701,
+      "independent": 70.7847
+     },
+     "improvements": {
+      "editorial": 4,
+      "mean": 4,
+      "median": 4,
+      "independent": 0
+     },
+     "improvements_all": 4,
+     "min_gain": {
+      "editorial": 96.8107,
+      "mean": 9.3736,
+      "median": 11.4626,
+      "independent": -4.0671
+     }
+    },
+    "excluded": {
+     "n": 4,
+     "energy": {
+      "joint": 75.2142,
+      "editorial": 208.2598,
+      "mean": 96.4405,
+      "median": 92.8917,
+      "independent": 72.5964
+     },
+     "improvements": {
+      "editorial": 4,
+      "mean": 4,
+      "median": 4,
+      "independent": 0
+     },
+     "improvements_all": 4,
+     "min_gain": {
+      "editorial": 93.2053,
+      "mean": 9.9137,
+      "median": 0.6406,
+      "independent": -4.5085
+     }
+    },
+    "excluded_training_players_min": 4,
+    "eligible": true
+   }
+  },
+  "concentration": [
+   {
+    "site": [
+     3,
+     0.6
+    ],
+    "m": [
+     3,
+     0.4
+    ],
+    "w": [
+     2,
+     0.9333
+    ]
+   },
+   {
+    "site": [
+     9,
+     0.3111
+    ],
+    "m": [
+     4,
+     0.4
+    ],
+    "w": [
+     3,
+     0.8667
+    ]
+   },
+   {
+    "site": [
+     12,
+     0.3667
+    ],
+    "m": [
+     4,
+     0.4444
+    ],
+    "w": [
+     2,
+     0.8667
+    ]
+   }
+  ],
+  "clock": {
+   "trials": 59643,
+   "failures": 0,
+   "minimum_ms": {
+    "first_ms": 133.7891,
+    "reset_ms": 70.9485,
+    "release_before_ms": 35.061,
+    "post_ms": 7.4405
+   },
+   "interval_ms": [
+    205.5536,
+    386.9186
+   ],
+   "legal": true,
+   "ideal_invalid": {
+    "joint": 0,
+    "editorial": 0,
+    "mean": 0,
+    "median": 0,
+    "independent": 0
+   }
+  },
+  "summary_ms": {
+   "mean": [
+    273.6,
+    27.7,
+    79.7
+   ],
+   "median": [
+    289.6,
+    20.3,
+    80.2
+   ]
+  },
+  "cells_ms": [
+   [
+    198.7,
+    8.1,
+    72.1
+   ],
+   [
+    285.1,
+    26.5,
+    82.6
+   ],
+   [
+    337.0,
+    48.7,
+    84.5
+   ]
+  ],
+  "gate": false
+ },
+ "wide_short": {
+  "training": {
+   "n": 28,
+   "players": 5,
+   "sites": 22,
+   "takes": 18,
+   "by_work": {
+    "1": 7,
+    "2": 16,
+    "3": 5
+   },
+   "by_performer": [
+    1,
+    1,
+    6,
+    7,
+    13
+   ],
+   "manual": 3,
+   "support": 10,
+   "carry": 7,
+   "written": 20,
+   "support_written": 8,
+   "reject": {
+    "short": 21,
+    "held": 1
+   }
+  },
+  "held": {
+   "4": {
+    "inventory": {
+     "n": 4,
+     "players": 2,
+     "sites": 3,
+     "takes": 4,
+     "by_work": {
+      "4": 4
+     },
+     "by_performer": [
+      2,
+      2
+     ],
+     "manual": 0,
+     "support": 1,
+     "carry": 2,
+     "written": 2,
+     "support_written": 0,
+     "reject": {
+      "short": 4
+     }
+    },
+    "metrics": {
+     "joint": {
+      "energy": 39.4534,
+      "mae_ms": [
+       44.7052,
+       17.6273,
+       20.4425
+      ]
+     },
+     "editorial": {
+      "energy": 190.9487,
+      "mae_ms": [
+       188.1385,
+       21.831,
+       20.4425
+      ]
+     },
+     "mean": {
+      "energy": 55.1209,
+      "mae_ms": [
+       44.7385,
+       17.644,
+       20.4425
+      ]
+     },
+     "median": {
+      "energy": 57.2826,
+      "mae_ms": [
+       44.3385,
+       20.644,
+       20.4425
+      ]
+     },
+     "independent": {
+      "energy": 37.6566,
+      "mae_ms": [
+       44.7052,
+       17.6273,
+       20.4425
+      ]
+     }
+    },
+    "players": {
+     "n": 2,
+     "energy": {
+      "joint": 39.4534,
+      "editorial": 190.9487,
+      "mean": 55.1209,
+      "median": 57.2826,
+      "independent": 37.6566
+     },
+     "improvements": {
+      "editorial": 2,
+      "mean": 2,
+      "median": 2,
+      "independent": 0
+     },
+     "improvements_all": 2,
+     "min_gain": {
+      "editorial": 140.7688,
+      "mean": 13.5119,
+      "median": 17.0799,
+      "independent": -2.6828
+     }
+    },
+    "excluded": {
+     "n": 2,
+     "energy": {
+      "joint": 39.551,
+      "editorial": 190.9487,
+      "mean": 55.6777,
+      "median": 59.5557,
+      "independent": 38.0501
+     },
+     "improvements": {
+      "editorial": 2,
+      "mean": 2,
+      "median": 2,
+      "independent": 0
+     },
+     "improvements_all": 2,
+     "min_gain": {
+      "editorial": 141.423,
+      "mean": 13.072,
+      "median": 19.7364,
+      "independent": -1.6194
+     }
+    },
+    "excluded_training_players_min": 4,
+    "eligible": true
+   },
+   "5": {
+    "inventory": {
+     "n": 21,
+     "players": 4,
+     "sites": 15,
+     "takes": 10,
+     "by_work": {
+      "5": 21
+     },
+     "by_performer": [
+      1,
+      3,
+      6,
+      11
+     ],
+     "manual": 4,
+     "support": 4,
+     "carry": 7,
+     "written": 19,
+     "support_written": 4,
+     "reject": {
+      "short": 18,
+      "held": 1
+     }
+    },
+    "metrics": {
+     "joint": {
+      "energy": 78.3813,
+      "mae_ms": [
+       85.2402,
+       31.4351,
+       17.3869
+      ]
+     },
+     "editorial": {
+      "energy": 211.3824,
+      "mae_ms": [
+       203.5935,
+       41.7677,
+       13.297
+      ]
+     },
+     "mean": {
+      "energy": 100.0769,
+      "mae_ms": [
+       85.2589,
+       31.4344,
+       17.4091
+      ]
+     },
+     "median": {
+      "energy": 101.2915,
+      "mae_ms": [
+       85.0339,
+       31.549,
+       18.6096
+      ]
+     },
+     "independent": {
+      "energy": 76.4531,
+      "mae_ms": [
+       85.2402,
+       31.4351,
+       17.3869
+      ]
+     }
+    },
+    "players": {
+     "n": 4,
+     "energy": {
+      "joint": 78.3813,
+      "editorial": 211.3824,
+      "mean": 100.0769,
+      "median": 101.2915,
+      "independent": 76.4531
+     },
+     "improvements": {
+      "editorial": 4,
+      "mean": 4,
+      "median": 4,
+      "independent": 0
+     },
+     "improvements_all": 4,
+     "min_gain": {
+      "editorial": 102.5067,
+      "mean": 11.5988,
+      "median": 15.2626,
+      "independent": -3.2201
+     }
+    },
+    "excluded": {
+     "n": 4,
+     "energy": {
+      "joint": 78.1057,
+      "editorial": 211.3824,
+      "mean": 100.0998,
+      "median": 93.4998,
+      "independent": 75.5292
+     },
+     "improvements": {
+      "editorial": 4,
+      "mean": 4,
+      "median": 4,
+      "independent": 0
+     },
+     "improvements_all": 4,
+     "min_gain": {
+      "editorial": 100.3648,
+      "mean": 11.8686,
+      "median": 0.6406,
+      "independent": -4.5085
+     }
+    },
+    "excluded_training_players_min": 4,
+    "eligible": true
+   }
+  },
+  "concentration": [
+   {
+    "site": [
+     4,
+     0.4444
+    ],
+    "m": [
+     3,
+     0.3833
+    ],
+    "w": [
+     2,
+     0.7778
+    ]
+   },
+   {
+    "site": [
+     10,
+     0.2222
+    ],
+    "m": [
+     4,
+     0.6333
+    ],
+    "w": [
+     3,
+     0.65
+    ]
+   },
+   {
+    "site": [
+     12,
+     0.275
+    ],
+    "m": [
+     4,
+     0.3611
+    ],
+    "w": [
+     2,
+     0.65
+    ]
+   }
+  ],
+  "clock": {
+   "trials": 59643,
+   "failures": 0,
+   "minimum_ms": {
+    "first_ms": 123.4375,
+    "reset_ms": 77.9393,
+    "release_before_ms": 34.8837,
+    "post_ms": 10.9375
+   },
+   "interval_ms": [
+    202.9017,
+    374.4594
+   ],
+   "legal": true,
+   "ideal_invalid": {
+    "joint": 0,
+    "editorial": 0,
+    "mean": 0,
+    "median": 0,
+    "independent": 0
+   }
+  },
+  "summary_ms": {
+   "mean": [
+    263.4,
+    26.3,
+    82.0
+   ],
+   "median": [
+    263.8,
+    20.3,
+    80.2
+   ]
+  },
+  "cells_ms": [
+   [
+    192.6,
+    11.7,
+    79.8
+   ],
+   [
+    268.1,
+    23.6,
+    87.0
+   ],
+   [
+    329.6,
+    43.7,
+    79.3
+   ]
+  ],
+  "gate": false
+ },
+ "promote": false,
+ "posthoc": {
+  "all": {
+   "train": {
+    "clear": 34,
+    "solo": 4,
+    "third": 9,
+    "matched": 7,
+    "clear_host": 5,
+    "context": 3
+   },
+   "4": {
+    "clear": 5,
+    "solo": 2,
+    "third": 3,
+    "matched": 1,
+    "clear_host": 1,
+    "context": 0
+   },
+   "5": {
+    "clear": 25,
+    "solo": 7,
+    "third": 7,
+    "matched": 3,
+    "clear_host": 3,
+    "context": 1
+   }
+  },
+  "current": {
+   "train": {
+    "clear": 6,
+    "solo": 0,
+    "third": 1,
+    "matched": 1,
+    "clear_host": 1,
+    "context": 1
+   },
+   "4": {
+    "clear": 0,
+    "solo": 0,
+    "third": 0,
+    "matched": 0,
+    "clear_host": 0,
+    "context": 0
+   },
+   "5": {
+    "clear": 3,
+    "solo": 0,
+    "third": 3,
+    "matched": 2,
+    "clear_host": 2,
+    "context": 1
+   }
+  },
+  "wide": {
+   "train": {
+    "clear": 26,
+    "solo": 2,
+    "third": 4,
+    "matched": 4,
+    "clear_host": 4,
+    "context": 3
+   },
+   "4": {
+    "clear": 3,
+    "solo": 1,
+    "third": 0,
+    "matched": 0,
+    "clear_host": 0,
+    "context": 0
+   },
+   "5": {
+    "clear": 19,
+    "solo": 4,
+    "third": 5,
+    "matched": 3,
+    "clear_host": 3,
+    "context": 1
+   }
+  }
+ }
+}

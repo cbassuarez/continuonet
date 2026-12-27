@@ -1,0 +1,22 @@
+<style>
+  #local { color: var(--pen); white-space: nowrap; font-style: italic; }
+  #checkpoint { inset: auto var(--margin) 56px auto; width: min(480px, 92vw); }
+  #checkpoint p { line-height: 1.35; margin: .7em 0 0; overflow-wrap: anywhere; }
+  #checkpoint a, #local-error { color: var(--pen); }
+  #local-examples a { display: inline-block; margin-right: 1em; }
+  #local-export { margin-left: .75em; }
+  @media (max-width: 999px) { #local span { display: none; } }
+</style>
+<section id="checkpoint" class="sheet" popover aria-labelledby="local-title">
+  <div class="title"><h2 id="local-title">Local checkpoint</h2>
+    <button type="button" popovertarget="checkpoint" popovertargetaction="hide">Close</button>
+  </div>
+  <p id="local-model"></p>
+  <p id="local-mode"></p>
+  <p id="local-reading">Press Play to generate a take.</p>
+  <p id="local-error" hidden></p>
+  <p id="local-examples"></p>
+  <p><a id="local-random" href="./" hidden>Use fresh seeds for this bass</a></p>
+  <p><a href="./checkpoint.json" target="_blank" rel="noopener">Model details</a>
+    <a id="local-export" hidden>Download event data</a></p>
+</section>

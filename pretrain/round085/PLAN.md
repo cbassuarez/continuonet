@@ -1,0 +1,5 @@
+# A figure when its exact shape is unavailable
+
+The strict transfer in R084 recovered movement on two approaches and extended two more. Of the original 211 moving approaches, 28 still ended up with only supporting attacks. The full third and sixth over the written bass have priority. For a movable line, preserve the decision to move if a legal figure remains available. Keep exact matches and intact transfers first. When neither survives ask the normal rank and shape model in the new grip. Avoid stacking a second line on a surviving strand. Do not reinterpret a bound line to gain an ornament or turn a single strike labelled strand into an invitation.
+
+Keep comparing the same development cases, both modes, every register test and both onset and release timing. Count changes separately where a second spread becomes a new line elsewhere in the chord. In particular, compare the new activity with the actual earlier attacks after corrections. Preserve the original successful placement under any movement that depends upon a result with a less safe bass or step. No corpus or parameter change.

@@ -1,0 +1,570 @@
+{
+ "checkpoint": "cc01b511a8f3a1b72b498f754a86d597b1a0a4264c24561d64edf92b638bd45a",
+ "workerCount": 12,
+ "cases": {
+  "source-r049-arc": {
+   "id": 2,
+   "arm": "plain",
+   "sha256": "a57eb37f4eb3c1812ea9aefce85da8320f487e0219ffbd85c3f5cf3db6f96e91",
+   "contacts": 32,
+   "events": 6,
+   "seed": 30102,
+   "instrument": "harpsichord",
+   "seconds": 5.691356999999999
+  },
+  "return-r049-arc": {
+   "id": 2,
+   "arm": "rise",
+   "sha256": "0dbb7b759f67c12b8a79d6a3d3585afc20ba624ad4856e076ef09d684055920f",
+   "contacts": 32,
+   "events": 6,
+   "seed": 30102,
+   "instrument": "harpsichord",
+   "seconds": 5.691356999999999
+  },
+  "source-r049-late": {
+   "id": 2,
+   "arm": "even",
+   "sha256": "0cd538c361712f888f5ce7fbe1a3c1661ae20af1cdf56a619d91c637a9e970a5",
+   "contacts": 32,
+   "events": 6,
+   "seed": 30102,
+   "instrument": "harpsichord",
+   "seconds": 5.691356999999999
+  },
+  "return-r049-late": {
+   "id": 2,
+   "arm": "rise",
+   "sha256": "0dbb7b759f67c12b8a79d6a3d3585afc20ba624ad4856e076ef09d684055920f",
+   "contacts": 32,
+   "events": 6,
+   "seed": 30102,
+   "instrument": "harpsichord",
+   "seconds": 5.691356999999999
+  },
+  "source-r049-middle": {
+   "id": 8,
+   "arm": "even",
+   "sha256": "3fc64684a76db56737fc3484892f134e27050240d73084e46c401a392c520af2",
+   "contacts": 20,
+   "events": 6,
+   "seed": 30105,
+   "instrument": "harpsichord",
+   "seconds": 5.376841
+  },
+  "return-r049-middle": {
+   "id": 8,
+   "arm": "rise",
+   "sha256": "0ec4cc5eb6304ed0f1c97fcc899a131e8fe6fe943ad4232b6d525e1915420ef5",
+   "contacts": 20,
+   "events": 6,
+   "seed": 30105,
+   "instrument": "harpsichord",
+   "seconds": 5.376841
+  },
+  "source-r049-early": {
+   "id": 18,
+   "arm": "even",
+   "sha256": "0a8649ca9f379cf5b8bbf78e0f27381f0ae948ff6d203df0915b592fa5f3a9cf",
+   "contacts": 27,
+   "events": 6,
+   "seed": 30110,
+   "instrument": "harpsichord",
+   "seconds": 5.260762
+  },
+  "return-r049-early": {
+   "id": 18,
+   "arm": "rise",
+   "sha256": "808cddde114f8578c5612ba6a891442bfd804936b3a9c2307fb5518c51631769",
+   "contacts": 27,
+   "events": 6,
+   "seed": 30110,
+   "instrument": "harpsichord",
+   "seconds": 5.260762
+  },
+  "source-r049-broad": {
+   "id": 36,
+   "arm": "even",
+   "sha256": "537eff12f7d739aba97f827fcf5659144fe927a363237d4421b0c39292179b3d",
+   "contacts": 25,
+   "events": 6,
+   "seed": 30119,
+   "instrument": "harpsichord",
+   "seconds": 5.598007999999999
+  },
+  "return-r049-broad": {
+   "id": 36,
+   "arm": "rise",
+   "sha256": "50fe4c632471d8a2c1894155f47ea31b4f81ce2d468d2f79b79c2a06d2d3466e",
+   "contacts": 25,
+   "events": 6,
+   "seed": 30119,
+   "instrument": "harpsichord",
+   "seconds": 5.598007999999999
+  },
+  "source-r049-brief": {
+   "id": 78,
+   "arm": "plain",
+   "sha256": "367fbee155e68563afe06b05df53ab9090172e25f5b8f1c885699a2232d6080b",
+   "contacts": 30,
+   "events": 6,
+   "seed": 30140,
+   "instrument": "harpsichord",
+   "seconds": 6.07966
+  },
+  "return-r049-brief": {
+   "id": 78,
+   "arm": "rise",
+   "sha256": "b0cac2cf53cefe44486115516d3e89504f5afeba22fb9da41ac3507d634da9b8",
+   "contacts": 30,
+   "events": 6,
+   "seed": 30140,
+   "instrument": "harpsichord",
+   "seconds": 6.07966
+  }
+ },
+ "memoryPairs": [
+  {
+   "event": 1,
+   "ids": [
+    "source-r049-arc",
+    "return-r049-arc"
+   ],
+   "name": "arc"
+  },
+  {
+   "event": 1,
+   "ids": [
+    "source-r049-late",
+    "return-r049-late"
+   ],
+   "name": "late"
+  },
+  {
+   "event": 0,
+   "ids": [
+    "source-r049-middle",
+    "return-r049-middle"
+   ],
+   "name": "middle"
+  },
+  {
+   "event": 0,
+   "ids": [
+    "source-r049-early",
+    "return-r049-early"
+   ],
+   "name": "early"
+  },
+  {
+   "event": 1,
+   "ids": [
+    "source-r049-broad",
+    "return-r049-broad"
+   ],
+   "name": "broad"
+  },
+  {
+   "event": 0,
+   "ids": [
+    "source-r049-brief",
+    "return-r049-brief"
+   ],
+   "name": "brief"
+  }
+ ],
+ "changes": {
+  "return-r049-arc": {
+   "mode": "rise",
+   "event": 1,
+   "start": 1.029978,
+   "end": 1.936271,
+   "control": "plain",
+   "relative": [
+    0,
+    0,
+    33.986,
+    118.007
+   ],
+   "attacks": [
+    {
+     "action": 11,
+     "pitch": 57,
+     "track": 2,
+     "on_ms": 20.769,
+     "off_ms": 702.377,
+     "finger": 1,
+     "voice": "v0",
+     "role": "support"
+    },
+    {
+     "action": 12,
+     "pitch": 62,
+     "track": 2,
+     "on_ms": 81.189,
+     "off_ms": 754.3,
+     "finger": 2,
+     "voice": "v1",
+     "role": "support"
+    },
+    {
+     "action": 13,
+     "pitch": 65,
+     "track": 2,
+     "on_ms": 183.147,
+     "off_ms": 809.999,
+     "finger": 4,
+     "voice": "v2",
+     "role": "support"
+    }
+   ],
+   "carried": [],
+   "span_ms": 162.378,
+   "cue_ms": 1029.978,
+   "first_attack_shifts_ms": [
+    0,
+    33.986,
+    118.007
+   ],
+   "law": {
+    "width": 0.1623395844516579,
+    "ratio": 0.3701407702601029,
+    "cell": 9,
+    "draw": 0.7622732192427653
+   },
+   "gaps_ms": [
+    60.42,
+    101.958
+   ]
+  },
+  "return-r049-late": {
+   "mode": "rise",
+   "event": 1,
+   "start": 1.029978,
+   "end": 1.936271,
+   "control": "even",
+   "relative": [
+    0,
+    0,
+    -1.888,
+    36.818
+   ],
+   "attacks": [
+    {
+     "action": 11,
+     "pitch": 57,
+     "track": 2,
+     "on_ms": 20.769,
+     "off_ms": 702.377,
+     "finger": 1,
+     "voice": "v0",
+     "role": "support"
+    },
+    {
+     "action": 12,
+     "pitch": 62,
+     "track": 2,
+     "on_ms": 81.189,
+     "off_ms": 754.3,
+     "finger": 2,
+     "voice": "v1",
+     "role": "support"
+    },
+    {
+     "action": 13,
+     "pitch": 65,
+     "track": 2,
+     "on_ms": 183.147,
+     "off_ms": 809.999,
+     "finger": 4,
+     "voice": "v2",
+     "role": "support"
+    }
+   ],
+   "carried": [],
+   "span_ms": 162.378,
+   "cue_ms": 1029.978,
+   "first_attack_shifts_ms": [
+    0,
+    33.986,
+    118.007
+   ],
+   "law": {
+    "width": 0.1623395844516579,
+    "ratio": 0.3701407702601029,
+    "cell": 9,
+    "draw": 0.7622732192427653
+   },
+   "gaps_ms": [
+    60.42,
+    101.958
+   ]
+  },
+  "return-r049-middle": {
+   "mode": "rise",
+   "event": 0,
+   "start": 0,
+   "end": 0.917835,
+   "control": "even",
+   "relative": [
+    0,
+    0,
+    29.638,
+    33.463
+   ],
+   "attacks": [
+    {
+     "action": 1,
+     "pitch": 76,
+     "track": 2,
+     "on_ms": 0,
+     "off_ms": 807.886,
+     "finger": 1,
+     "voice": "v0",
+     "role": "support"
+    },
+    {
+     "action": 2,
+     "pitch": 79,
+     "track": 2,
+     "on_ms": 92.74,
+     "off_ms": 856.646,
+     "finger": 2,
+     "voice": "v1",
+     "role": "support"
+    },
+    {
+     "action": 3,
+     "pitch": 84,
+     "track": 2,
+     "on_ms": 158.709,
+     "off_ms": 833.7,
+     "finger": 5,
+     "voice": "v2",
+     "role": "support"
+    }
+   ],
+   "carried": [],
+   "span_ms": 158.709,
+   "cue_ms": 0,
+   "first_attack_shifts_ms": [
+    0,
+    88.916,
+    137.675
+   ],
+   "law": {
+    "width": 0.15845370946368484,
+    "ratio": 0.5835476748516664,
+    "cell": 11,
+    "draw": 0.9874924530702012
+   },
+   "gaps_ms": [
+    92.74,
+    65.969
+   ]
+  },
+  "return-r049-early": {
+   "mode": "rise",
+   "event": 0,
+   "start": 0,
+   "end": 0.941276,
+   "control": "even",
+   "relative": [
+    0,
+    0,
+    -18.629,
+    8.824
+   ],
+   "attacks": [
+    {
+     "action": 1,
+     "pitch": 65,
+     "track": 2,
+     "on_ms": 73.537,
+     "off_ms": 753.021,
+     "finger": 1,
+     "voice": "v0",
+     "role": "support"
+    },
+    {
+     "action": 2,
+     "pitch": 69,
+     "track": 2,
+     "on_ms": 117.659,
+     "off_ms": 753.021,
+     "finger": 2,
+     "voice": "v1",
+     "role": "support"
+    },
+    {
+     "action": 3,
+     "pitch": 74,
+     "track": 2,
+     "on_ms": 207.865,
+     "off_ms": 753.021,
+     "finger": 5,
+     "voice": "v2",
+     "role": "support"
+    }
+   ],
+   "carried": [],
+   "span_ms": 134.328,
+   "cue_ms": 0,
+   "first_attack_shifts_ms": [
+    0,
+    16.668,
+    123.542
+   ],
+   "law": {
+    "width": 0.1342068384126969,
+    "ratio": 0.3314314102312601,
+    "cell": 6,
+    "draw": 0.5823203961665249
+   },
+   "gaps_ms": [
+    44.122,
+    90.206
+   ]
+  },
+  "return-r049-broad": {
+   "mode": "rise",
+   "event": 1,
+   "start": 1.017441,
+   "end": 1.843899,
+   "control": "even",
+   "relative": [
+    0,
+    0,
+    18.079,
+    43.045
+   ],
+   "attacks": [
+    {
+     "action": 5,
+     "pitch": 59,
+     "track": 2,
+     "on_ms": 12.053,
+     "off_ms": 589.712,
+     "finger": 1,
+     "voice": "v0",
+     "role": "support"
+    },
+    {
+     "action": 6,
+     "pitch": 62,
+     "track": 2,
+     "on_ms": 92.977,
+     "off_ms": 661.166,
+     "finger": 2,
+     "voice": "v1",
+     "role": "support"
+    },
+    {
+     "action": 7,
+     "pitch": 67,
+     "track": 2,
+     "on_ms": 180.788,
+     "off_ms": 661.166,
+     "finger": 5,
+     "voice": "v2",
+     "role": "support"
+    }
+   ],
+   "carried": [],
+   "span_ms": 168.735,
+   "cue_ms": 1017.441,
+   "first_attack_shifts_ms": [
+    0,
+    79.203,
+    157.544
+   ],
+   "law": {
+    "width": 0.1689361662265528,
+    "ratio": 0.477336758731989,
+    "cell": 10,
+    "draw": 0.8425072238240734
+   },
+   "gaps_ms": [
+    80.924,
+    87.811
+   ]
+  },
+  "return-r049-brief": {
+   "mode": "rise",
+   "event": 0,
+   "start": 0,
+   "end": 0.776003,
+   "control": "plain",
+   "relative": [
+    0,
+    0,
+    4.85,
+    -42.033
+   ],
+   "attacks": [
+    {
+     "action": 1,
+     "pitch": 67,
+     "track": 2,
+     "on_ms": 63.859,
+     "off_ms": 620.802,
+     "finger": 1,
+     "voice": "v0",
+     "role": "support"
+    },
+    {
+     "action": 2,
+     "pitch": 72,
+     "track": 2,
+     "on_ms": 103.467,
+     "off_ms": 620.802,
+     "finger": 2,
+     "voice": "v1",
+     "role": "support"
+    },
+    {
+     "action": 3,
+     "pitch": 79,
+     "track": 2,
+     "on_ms": 136.609,
+     "off_ms": 620.802,
+     "finger": 5,
+     "voice": "v2",
+     "role": "support"
+    }
+   ],
+   "carried": [],
+   "span_ms": 72.75,
+   "cue_ms": 0,
+   "first_attack_shifts_ms": [
+    0,
+    4.85,
+    -42.033
+   ],
+   "law": {
+    "width": 0.07267041037037068,
+    "ratio": 0.5426110999058902,
+    "cell": 1,
+    "draw": 0.15666601484599874
+   },
+   "gaps_ms": [
+    39.608,
+    33.142
+   ]
+  }
+ },
+ "fragments": {
+  "source-r049-arc": "k=C&m=2%2F2&n=1&s=30102&b=C3*1+D3*1+F3*1+E3%3A6*1+%7C+C3*1+D3*1&i=harpsichord&q=68&t=micro&r=mixed&c=key&e=1&p=AQEGAM4BtQG3AbYByQHyCDAAzAE8AKUBQAMfQwGhAT4iEEATGT4dD0ASFUEZDUAQODI9tAE5BIgBPgWOAUEElQE1qAG2AUEMqwE8DbACOQySATSSAaIBNwS_AkMGiAEwrAGGATwAHj4iEDwTDj4RDTwRbUA8FjI2twE1AbABPgKzATkDrgE",
+  "return-r049-arc": "k=C&m=2%2F2&n=1&s=30102&b=C3*1+D3*1+F3*1+E3%3A6*1+%7C+C3*1+D3*1&i=harpsichord&q=68&t=micro&r=mixed&c=key&e=1&p=AQEGAM4BtQG3AbYByQHyCDAAzAE8AKUBQAMfQwGhAT4iEEATGT4dD0ASFUEZDUAQODI9tAE5BIgBPgyHAUEVfTWQAbYBQQyrATwNsAI5DJIBNJIBogE3BL8CQwaIATCsAYYBPAAePiIQPBMOPhENPBFtQDwWMja3ATUBsAE-ArMBOQOuAQ",
+  "source-r049-late": "k=C&m=2%2F2&n=1&s=30102&b=C3*1+D3*1+F3*1+E3%3A6*1+%7C+C3*1+D3*1&i=harpsichord&q=68&t=micro&r=mixed&c=key&e=1&p=AQEGAM4BtQG3AbYByQHyCDAAzAE8AKUBQAMfQwGhAT4iEEATGT4dD0ASFUEZDUAQODI9tAE5BIgBPg2GAUEMhQE1mAG2AUEMqwE8DbACOQySATSSAaIBNwS_AkMGiAEwrAGGATwAHj4iEDwTDj4RDTwRbUA8FjI2twE1AbABPgKzATkDrgE",
+  "return-r049-late": "k=C&m=2%2F2&n=1&s=30102&b=C3*1+D3*1+F3*1+E3%3A6*1+%7C+C3*1+D3*1&i=harpsichord&q=68&t=micro&r=mixed&c=key&e=1&p=AQEGAM4BtQG3AbYByQHyCDAAzAE8AKUBQAMfQwGhAT4iEEATGT4dD0ASFUEZDUAQODI9tAE5BIgBPgyHAUEVfTWQAbYBQQyrATwNsAI5DJIBNJIBogE3BL8CQwaIATCsAYYBPAAePiIQPBMOPhENPBFtQDwWMja3ATUBsAE-ArMBOQOuAQ",
+  "source-r049-middle": "k=C&m=2%2F2&n=1&s=30105&b=C3*1+D3*1+F3*1+E3%3A6*1+%7C+C3*1+D3*1&i=harpsichord&q=68&t=micro&r=mixed&c=key&e=1&p=AQEGALgBpQGoAbABtAGzCDAAnQFMAKIBTw2eAVQMjgEynwGYAU0KtQJKAFdRApYBNZkBngFIA9UCUQiPATSdAa8BVAPhAk8CiAEwqwGyAUwGeDKuAcgBSgDCAU0KuwFRArwB",
+  "return-r049-middle": "k=C&m=2%2F2&n=1&s=30105&b=C3*1+D3*1+F3*1+E3%3A6*1+%7C+C3*1+D3*1&i=harpsichord&q=68&t=micro&r=mixed&c=key&e=1&p=AQEGALgBpQGoAbABtAGzCDAAnQFMAKIBTxOYAVQNhwEymAGYAU0KtQJKAFdRApYBNZkBngFIA9UCUQiPATSdAa8BVAPhAk8CiAEwqwGyAUwGeDKuAcgBSgDCAU0KuwFRArwB",
+  "source-r049-early": "k=Dm&m=4%2F4&n=1&s=30110&b=F3%3A6*1+E3%3A6*1+D3*1+A2*1+%7C+F3%3A6*1+E3%3A6*1&i=harpsichord&q=72&t=micro&r=mixed&c=key&e=1&p=AQEGALwBpAGZAaABygGcCDUAqwFBD4gBRQx8Sg1vNJQBMkMAkAFIF3kyjQGYAUEDd0UFqAFKF3otepwBSACYAUMaG0EdIEMiG0ARFkULFkYZDjUSuAFFAMoBPgXFAUoDwgE0wgG3AUAAsQFDBa8BSAStAQ",
+  "return-r049-early": "k=Dm&m=4%2F4&n=1&s=30110&b=F3%3A6*1+E3%3A6*1+D3*1+A2*1+%7C+F3%3A6*1+E3%3A6*1&i=harpsichord&q=72&t=micro&r=mixed&c=key&e=1&p=AQEGALwBpAGZAaABygGcCDUAqwFBD4gBRQl_ShJtNJIBMkMAkAFIF3kyjQGYAUEDd0UFqAFKF3otepwBSACYAUMaG0EdIEMiG0ARFkULFkYZDjUSuAFFAMoBPgXFAUoDwgE0wgG3AUAAsQFDBa8BSAStAQ",
+  "source-r049-broad": "k=Am&m=4%2F4&n=1&s=30119&b=A2*1+B2%3A6*1+A2*1+E3*1+%7C+A2*1+B2%3A6*1&i=harpsichord&q=66&t=micro&r=mixed&c=key&e=1&p=AQEGAMsBpgGuAbEBzQHgCC0AygE8AqEBQAyVAUUIbi-1AZIBOwNzPgx2Qw1pLYoBrAE8AIsBRQCuAUAGtQI0qAE6RACxATsDcjx5IT4hEy0UxQE8AKUBRQC-AUAHmQEvxgHBATsAugE-ArsBQwK8AQ",
+  "return-r049-broad": "k=Am&m=4%2F4&n=1&s=30119&b=A2*1+B2%3A6*1+A2*1+E3*1+%7C+A2*1+B2%3A6*1&i=harpsichord&q=66&t=micro&r=mixed&c=key&e=1&p=AQEGAMsBpgGuAbEBzQHgCC0AygE8AqEBQAyVAUUIbi-1AZIBOwNzPhByQxJgLYEBrAE8AIsBRQCuAUAGtQI0qAE6RACxATsDcjx5IT4hEy0UxQE8AKUBRQC-AUAHmQEvxgHBATsAugE-ArsBQwK8AQ",
+  "source-r049-brief": "k=C&m=3%2F4&n=1&s=30140&b=E3%3A6*1+D3*2+%7C+F2*1+G2*2+%7C+E3%3A6*1+D3*2&i=harpsichord&q=89&t=micro&r=mixed&c=key&e=1&p=AQEGAJsB5gGTAewBngHACTQAjQFDDW9IB2hPEFgyd-UBRQCQAU0DHkwhFk0ZDkwRGU0dEkoNbk8IE00XvwEpT2pFAHZISiUrSbMBQwDrAkcUDEoJzwFFBQ5HELUBNLoBnQFIAJ4BTFFNMk2fAkUBmAJKA5gCTQOYAg",
+  "return-r049-brief": "k=C&m=3%2F4&n=1&s=30140&b=E3%3A6*1+D3*2+%7C+F2*1+G2*2+%7C+E3%3A6*1+D3*2&i=harpsichord&q=89&t=micro&r=mixed&c=key&e=1&p=AQEGAJsB5gGTAewBngHACTQAjQFDDW9ICGdPBmEygAHlAUUAkAFNAx5MIRZNGQ5MERlNHRJKDW5PCBNNF78BKU9qRQB2SEolK0mzAUMA6wJHFAxKCc8BRQUORxC1ATS6AZ0BSACeAUxRTTJNnwJFAZgCSgOYAk0DmAI"
+ }
+}

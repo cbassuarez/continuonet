@@ -1,0 +1,7 @@
+# Commit the cadence before another use of the same key
+
+In R086 the introduction of a held-note return changed 42 of 400 earlier readings. Nine changed without the detector finding a new return across a change of bass. Withdrawing a failed return on a hand conflict restored four. The other five were at a descending semitone from a 7/6/3. In both C minor examples, a turn proposed on a held F was gone by the end, but the release that had made room for the following B had disappeared with it. In the repeated B minor ground the change was a proposed B turn.
+
+When the seventh should be kept on the new bass, ensure its physical reservation is in place before spending a held key on a new ornament. Likewise, avoid locking in a voice over a simple, spelled Phrygian sixth while the departing pitch still doubles the bass. Allow a return on a corrected grip subject to all the same checks. Keep any compulsory octave or other figure out of this guard. Revisit neither the bank nor the training set. Both listening sources remain excluded.
+
+Check all five cases and the earlier failures of the continuous finger test. Measure the 400 readings against R085, with particular attention to the 36 earlier releases, the retained sevenths, the rising steps, ending type, lost figuration and unaccounted changes. Record the 490 development requests against R085. A change of seed or a passing note inferred from a label is insufficient. Check actual deadlines and note starts and stops, including any held over a bar, and changes on previously clear voices.

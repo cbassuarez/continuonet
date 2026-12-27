@@ -1,0 +1,249 @@
+{
+ "archive": "d55947013383656b8ec7a313bf415c9368e129406f836074bf081ef2af088cbf",
+ "capture": "3b8a395c4d5381b4114eab0b434963d2e76491aacce05bd5a738017a248b094b",
+ "counts": {
+  "harpsichord": {
+   "jobs": 96,
+   "played": 96,
+   "positions": 1132,
+   "shapes": {
+    "compact": 146,
+    "up": 66,
+    "irregular": 105,
+    "down": 31
+   },
+   "up_stops": {
+    "omitted": 1,
+    "outgoing tie": 13,
+    "committed line": 26,
+    "cadence": 15,
+    "eligible": 6,
+    "marked approach": 3,
+    "grip or carry count": 2
+   },
+   "up_free": 24,
+   "up_group": 6,
+   "eligible": {
+    "compact": 15,
+    "irregular": 2,
+    "up": 6
+   },
+   "up_jobs": 47,
+   "up_candidate_jobs": 5,
+   "physical": 96,
+   "judge": 96,
+   "opportunities": 64,
+   "held": 64,
+   "complete": 64,
+   "support80": 56,
+   "marks": 88,
+   "losses": 0,
+   "binds": 273,
+   "unkept": 0
+  },
+  "organ": {
+   "jobs": 24,
+   "played": 24,
+   "positions": 283,
+   "shapes": {
+    "up": 11,
+    "compact": 53,
+    "irregular": 13
+   },
+   "up_stops": {
+    "outgoing tie": 1,
+    "committed line": 8,
+    "grip or carry count": 1,
+    "marked approach": 1
+   },
+   "up_free": 3,
+   "up_group": 0,
+   "eligible": {
+    "compact": 4
+   },
+   "up_jobs": 8,
+   "up_candidate_jobs": 0,
+   "physical": 24,
+   "judge": 24,
+   "opportunities": 16,
+   "held": 16,
+   "complete": 16,
+   "support80": 16,
+   "marks": 23,
+   "losses": 0,
+   "binds": 63,
+   "unkept": 0
+  }
+ },
+ "eligible_harpsichord": [
+  {
+   "index": 46,
+   "design": 9,
+   "seed": 523665,
+   "event": 0,
+   "group": true,
+   "free": true,
+   "eligible": true,
+   "blocked": null,
+   "kind": "up",
+   "gaps": [
+    92.49614375,
+    65.8447125
+   ],
+   "keys": [
+    72,
+    77,
+    81
+   ],
+   "offsets": [
+    15.6773125,
+    108.17345625,
+    174.01816875
+   ],
+   "overlap": 1029.9994312499998
+  },
+  {
+   "index": 48,
+   "design": 9,
+   "seed": 523691,
+   "event": 0,
+   "group": true,
+   "free": true,
+   "eligible": true,
+   "blocked": null,
+   "kind": "up",
+   "gaps": [
+    59.780256249999994,
+    102.69941458333335
+   ],
+   "keys": [
+    72,
+    77,
+    81
+   ],
+   "offsets": [
+    38.32067708333334,
+    98.10093333333333,
+    200.80034791666668
+   ],
+   "overlap": 976.4108520833333
+  },
+  {
+   "index": 48,
+   "design": 9,
+   "seed": 523691,
+   "event": 9,
+   "group": true,
+   "free": true,
+   "eligible": true,
+   "blocked": null,
+   "kind": "up",
+   "gaps": [
+    33.295123958333335,
+    34.069429166666666
+   ],
+   "keys": [
+    67,
+    70,
+    74
+   ],
+   "offsets": [
+    25.552071875,
+    58.84719583333333,
+    92.916625
+   ],
+   "overlap": 435.15952708333333
+  },
+  {
+   "index": 55,
+   "design": 11,
+   "seed": 523794,
+   "event": 0,
+   "group": true,
+   "free": true,
+   "eligible": true,
+   "blocked": null,
+   "kind": "up",
+   "gaps": [
+    52.27746666666667,
+    26.138733333333327
+   ],
+   "keys": [
+    69,
+    72,
+    81
+   ],
+   "offsets": [
+    1.6336708333333334,
+    53.9111375,
+    80.04987083333333
+   ],
+   "overlap": 1801.9389291666666
+  },
+  {
+   "index": 66,
+   "design": 13,
+   "seed": 523949,
+   "event": 3,
+   "group": true,
+   "free": true,
+   "eligible": true,
+   "blocked": null,
+   "kind": "up",
+   "gaps": [
+    44.271093750000006,
+    90.31303125000001
+   ],
+   "keys": [
+    55,
+    60,
+    64
+   ],
+   "offsets": [
+    25.677234375,
+    69.948328125,
+    160.261359375
+   ],
+   "overlap": 739.327265625
+  },
+  {
+   "index": 100,
+   "design": 20,
+   "seed": 524433,
+   "event": 2,
+   "group": true,
+   "free": true,
+   "eligible": true,
+   "blocked": null,
+   "kind": "up",
+   "gaps": [
+    60.3650125,
+    102.15617499999999
+   ],
+   "keys": [
+    55,
+    63,
+    67
+   ],
+   "offsets": [
+    0.0,
+    60.3650125,
+    162.5211875
+   ],
+   "overlap": 966.6141104166666
+  }
+ ],
+ "controls": {
+  "rise": {
+   "declined": 8
+  },
+  "even": {
+   "declined": 7,
+   "explicit": 1
+  },
+  "off": {
+   "off": 8
+  }
+ },
+ "failures": []
+}

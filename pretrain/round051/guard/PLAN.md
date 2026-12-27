@@ -1,0 +1,5 @@
+# R051 handoff boundaries
+
+One sealed interpreter, no changes to the model. Use original short exercise variants and exposed diagnostics only. Screen the first few fixed seeds on a new six-event continuation of the R030 arc and short neighboring widths, selecting an offer for deterministic regression. Include one legacy R042 eight-back contrast and a terminal 763 exercise where feasible. No held-panel reads or listening claims.
+
+Feed the native ordinary reader an entire statement committed through a cut. Replay the exact prior then change an unrelated written slot outside the decision even if it is still unplayed. Test incomplete and missing boundaries, a rest, a split figure, a closed or malformed token, caller interruption and reentry. Distinguish invalid digest from a self-consistent but structurally impossible boundary, no-draw, projection and dedicated paths. Verify held history, measured entries, statement signal, new and legacy offers, pitch and finger evidence. Test an explicit verified turn or stroke on a newly eligible cut. Preserve every refusal and distinguish codec validation from evidence that the prior actually originated here.

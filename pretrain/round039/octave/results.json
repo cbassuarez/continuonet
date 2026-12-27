@@ -1,0 +1,365 @@
+{
+ "archive": "782938bdeb41d9b4dfa7d118158bf5b725aef2a4eae5547788a2d6f9babbe669",
+ "panel": "dd63687b7321da09098e7dc3a7232d3cd7dafc5a3bf632b751798ea4c012bf2e",
+ "evidence": "77d00f64b088b84ea8fa0ab57f8906d359a3b2bb22db0f983594297c313a60e6",
+ "pins": {
+  "run.py": "d717e6b9352660311d532a56aaaf91d2980656ec8ba79eade296456adf56de6a",
+  "commit.py": "b1ef70c2666fcebd6dc107bae74259e8ddfcfc23ca9239c8ada9a4191778f603",
+  "PLAN.md": "38a3351ec48229d5af596f6834f8ab46346d3865635505a584ff523353d7fa02",
+  "trace39.py": "a1c1d285ed0f944df516f3f995147c2ae2e9b792d321645b36541a03a83327d5",
+  "92.json": "bf9bde4f0070a606f035897d49a5f6fbd36c6a6c8500f2481e6bddf9d3746f7a"
+ },
+ "requests": 13,
+ "joins": 32,
+ "changed": [
+  92
+ ],
+ "before": 16,
+ "after": 14,
+ "rows": [
+  {
+   "index": 92,
+   "ordinary": "b0e4514011df6cf7afec4238842ebab39e36a496264aaa27e57cb5aef6d68cb1",
+   "trial": "be1babc78ff40c3923251519d0dd468897c4bfa85a9d0af535756b812e387f80",
+   "changed": true,
+   "base_failed": [
+    7,
+    15
+   ],
+   "slots": [
+    7,
+    15
+   ],
+   "trial_failed": [],
+   "offers": 1,
+   "prior_octave": 55,
+   "proposals": {
+    "retain": 6
+   },
+   "checks": {
+    "cut": 7680,
+    "approach": 7680,
+    "pinned": 56,
+    "suppressed": [],
+    "left": 18,
+    "old_right_removed": 63,
+    "new_right_added": 48,
+    "left_octave": [
+     23061,
+     24925,
+     55,
+     1
+    ],
+    "local_probability": 0.6831207600000001,
+    "added_omissions": []
+   },
+   "choice": {
+    "slot": 16,
+    "key": 55,
+    "on": 23061,
+    "end": 24925,
+    "probability": 0.73344516,
+    "draw": 0.7139201435667738,
+    "width": {
+     "octave": 0.17112,
+     "peak_upper_keys": 3.612767
+    },
+    "grip": [
+     58,
+     62,
+     67
+    ],
+    "score": [
+     43,
+     24.0,
+     2.0,
+     16,
+     "_"
+    ],
+    "kind": "authentic"
+   },
+   "joins": [
+    {
+     "slot": 7,
+     "source": [
+      62,
+      67,
+      72
+     ],
+     "destination": [
+      62,
+      66,
+      69
+     ],
+     "held": 62,
+     "crossing": [
+      62
+     ],
+     "tick": 9600
+    },
+    {
+     "slot": 15,
+     "source": [
+      55,
+      60,
+      62
+     ],
+     "destination": [
+      54,
+      57,
+      62
+     ],
+     "held": 62,
+     "crossing": [
+      62
+     ],
+     "tick": 21120
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "ordinary": "c2deda3cd7729d9da07129a2364b602ea3258a06f18363c1a58304a9bdd5b3b1",
+   "trial": "c2deda3cd7729d9da07129a2364b602ea3258a06f18363c1a58304a9bdd5b3b1",
+   "changed": false,
+   "base_failed": [
+    15
+   ],
+   "slots": [
+    7,
+    15,
+    23
+   ],
+   "trial_failed": [
+    15
+   ],
+   "offers": 3,
+   "prior_octave": null,
+   "proposals": {}
+  },
+  {
+   "index": 34,
+   "ordinary": "c691079e76f3e9923e2fbf4333a5704805f27c5bc4aee3265faea1f9dee4d00f",
+   "trial": "c691079e76f3e9923e2fbf4333a5704805f27c5bc4aee3265faea1f9dee4d00f",
+   "changed": false,
+   "base_failed": [
+    7,
+    15
+   ],
+   "slots": [
+    7,
+    15,
+    23
+   ],
+   "trial_failed": [
+    7,
+    15
+   ],
+   "offers": 3,
+   "prior_octave": null,
+   "proposals": {}
+  },
+  {
+   "index": 38,
+   "ordinary": "d5a64b11e30f64417120b5a07e3e7d429afb6fb3e9df22e4237f641856d1b85e",
+   "trial": "d5a64b11e30f64417120b5a07e3e7d429afb6fb3e9df22e4237f641856d1b85e",
+   "changed": false,
+   "base_failed": [
+    7,
+    15
+   ],
+   "slots": [
+    7,
+    15,
+    23
+   ],
+   "trial_failed": [
+    7,
+    15
+   ],
+   "offers": 3,
+   "prior_octave": null,
+   "proposals": {}
+  },
+  {
+   "index": 42,
+   "ordinary": "fec739d8d3ee5d0e3f969e02a6284c5d7165c89d8a6e6c6b780e27be96af1150",
+   "trial": "fec739d8d3ee5d0e3f969e02a6284c5d7165c89d8a6e6c6b780e27be96af1150",
+   "changed": false,
+   "base_failed": [
+    13
+   ],
+   "slots": [
+    6,
+    13
+   ],
+   "trial_failed": [
+    13
+   ],
+   "offers": 2,
+   "prior_octave": null,
+   "proposals": {}
+  },
+  {
+   "index": 49,
+   "ordinary": "fbb25ddc7861960937f6d716fb757b15f49d8fa18721b4de66dc40b92e8a8d5d",
+   "trial": "fbb25ddc7861960937f6d716fb757b15f49d8fa18721b4de66dc40b92e8a8d5d",
+   "changed": false,
+   "base_failed": [
+    15
+   ],
+   "slots": [
+    7,
+    15,
+    23
+   ],
+   "trial_failed": [
+    15
+   ],
+   "offers": 3,
+   "prior_octave": null,
+   "proposals": {}
+  },
+  {
+   "index": 56,
+   "ordinary": "5db1a72b7362190ca57a026ba4313f7b48e908f360041676dc61a937568a5fbe",
+   "trial": "5db1a72b7362190ca57a026ba4313f7b48e908f360041676dc61a937568a5fbe",
+   "changed": false,
+   "base_failed": [
+    7
+   ],
+   "slots": [
+    7,
+    15
+   ],
+   "trial_failed": [
+    7
+   ],
+   "offers": 3,
+   "prior_octave": null,
+   "proposals": {}
+  },
+  {
+   "index": 57,
+   "ordinary": "77b623ec8e20b68e850fdee423ba727cae771c32297e61e4961a5793d5921b03",
+   "trial": "77b623ec8e20b68e850fdee423ba727cae771c32297e61e4961a5793d5921b03",
+   "changed": false,
+   "base_failed": [
+    7
+   ],
+   "slots": [
+    7,
+    15
+   ],
+   "trial_failed": [
+    7
+   ],
+   "offers": 3,
+   "prior_octave": null,
+   "proposals": {}
+  },
+  {
+   "index": 60,
+   "ordinary": "caea1a979415c3e3f3d2cad2d937a51847740349cd8fb1b8f69d1e7651d94769",
+   "trial": "caea1a979415c3e3f3d2cad2d937a51847740349cd8fb1b8f69d1e7651d94769",
+   "changed": false,
+   "base_failed": [
+    7
+   ],
+   "slots": [
+    7,
+    15
+   ],
+   "trial_failed": [
+    7
+   ],
+   "offers": 3,
+   "prior_octave": 40,
+   "proposals": {
+    "no reversal": 24
+   }
+  },
+  {
+   "index": 61,
+   "ordinary": "d10786077b4d12438ca01b22d878f05364806eec053a5e6dd43a1c785f20771a",
+   "trial": "d10786077b4d12438ca01b22d878f05364806eec053a5e6dd43a1c785f20771a",
+   "changed": false,
+   "base_failed": [
+    7
+   ],
+   "slots": [
+    7,
+    15
+   ],
+   "trial_failed": [
+    7
+   ],
+   "offers": 3,
+   "prior_octave": 40,
+   "proposals": {
+    "no reversal": 24
+   }
+  },
+  {
+   "index": 62,
+   "ordinary": "47f2a38f6fa32e91201b9eecd6017867b3bd5dea4b9f1274f9e5e24d7709b83c",
+   "trial": "47f2a38f6fa32e91201b9eecd6017867b3bd5dea4b9f1274f9e5e24d7709b83c",
+   "changed": false,
+   "base_failed": [
+    7
+   ],
+   "slots": [
+    7,
+    15
+   ],
+   "trial_failed": [
+    7
+   ],
+   "offers": 3,
+   "prior_octave": 40,
+   "proposals": {
+    "no reversal": 6
+   }
+  },
+  {
+   "index": 82,
+   "ordinary": "2ffaa926febf26bcfc9e50b768ab9336cb24a395011d6fbd32699d9e75157db9",
+   "trial": "2ffaa926febf26bcfc9e50b768ab9336cb24a395011d6fbd32699d9e75157db9",
+   "changed": false,
+   "base_failed": [
+    7
+   ],
+   "slots": [
+    7,
+    15,
+    23
+   ],
+   "trial_failed": [
+    7
+   ],
+   "offers": 2,
+   "prior_octave": null,
+   "proposals": {}
+  },
+  {
+   "index": 83,
+   "ordinary": "8c47a38f3015c884ddd1b261a5bbbe05860aa1b8062cb29ef36febb218fbd75e",
+   "trial": "8c47a38f3015c884ddd1b261a5bbbe05860aa1b8062cb29ef36febb218fbd75e",
+   "changed": false,
+   "base_failed": [
+    7
+   ],
+   "slots": [
+    7,
+    15,
+    23
+   ],
+   "trial_failed": [
+    7
+   ],
+   "offers": 2,
+   "prior_octave": null,
+   "proposals": {}
+  }
+ ]
+}

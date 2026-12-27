@@ -1,0 +1,487 @@
+{
+ "pins": {
+  "pretrain/round034/stress/replay.py": "4e9f0f5ea0a1d763c0458c13f2ec1862e7794802fb597550775e38948d9606f3",
+  "local/round034/stress/8b73aed4d16c.jsonl": "a4ad412eb1fb95086d73b7297e18bfe2c444cc9dcec35e2bec5a6bcbf27833d5",
+  "pretrain/round035/results.json": "3b41118887501e8dd6f15da9f53752f5c9e124cb96e5fe540e3844959168b4e3",
+  "pretrain/round036/controls/PLAN.md": "7c7b0a92245dee03ce8642107c9a56c1f393803a7e21f91706dc8c6801ea62f9",
+  "pretrain/round036/controls/run.py": "a11153169bc1c03a2a07d8d1d87135b41927cbd41204fabc75475c734449eff7"
+ },
+ "seal": {
+  "checkpoint": "cda27cae649ac189f9c8e60b292e66689ec0b6e799395072eee7c58099a21157",
+  "archive": "1381c4849d4257bfe8f5f8aafb67e65f43bcc8429a8dae0976a691e6e0ebc8c6",
+  "panel": "0afc8d23ce4da749281bd759db15ed388c14a1e99d23e03d95d7eb2e55188dfd",
+  "plan": "9498440ef7439766720f02746846b4fd738c90dd992a6cc7852e3bc9fe62664f",
+  "requests": "b52033661b71dc8e3a7a6b21c4539fecd6d952b4277cdf96d1ddf37edefa6def",
+  "script": "4e9f0f5ea0a1d763c0458c13f2ec1862e7794802fb597550775e38948d9606f3"
+ },
+ "baseline": "8b73aed4d16ccaad78d97d636403a501802598cc234d7f157665c06797476802",
+ "summary": {
+  "accepted": 288,
+  "signs": 28,
+  "extensions": 5,
+  "supports": 1,
+  "cadences": 720,
+  "contacts": 21776,
+  "sevenths": 96,
+  "previous_holds": 86,
+  "holds": 94,
+  "identical": 284,
+  "ranked_complete": 94,
+  "changed": 4,
+  "verified_new_joins": 8
+ },
+ "cases": [
+  {
+   "index": 243,
+   "midi": "78846ec2e3dd400c19cfa4a2d3396f01dfa64fe0a3af77349ca6c75302079070",
+   "fingers": "c88ae1444e2f5f65863e15d470668f95663e2fac7378790810de2adde2cd9097",
+   "incomplete": [
+    [
+     5760,
+     [
+      "tie"
+     ]
+    ]
+   ]
+  },
+  {
+   "index": 255,
+   "midi": "bc652d66b3b9d5e7289a97a1abb934a95f25f7a0fc591046a9160ce549a70e8d",
+   "fingers": "62acaec70a6a059c0e53a95968727c6c77a40e78fbb096112ec567e9257f112b",
+   "earlier": {
+    "cut": 2880,
+    "approach": 3840,
+    "pinned": 22,
+    "prior_changes": [
+     [
+      2880,
+      2,
+      57
+     ]
+    ],
+    "joins": [
+     {
+      "slot": 3,
+      "join": 5760,
+      "voices": [
+       [
+        56,
+        56
+       ],
+       [
+        61,
+        60
+       ],
+       [
+        66,
+        63
+       ]
+      ],
+      "held": [
+       3840,
+       7594,
+       56
+      ],
+      "moving_ticks": [
+       [
+        1754,
+        1797
+       ],
+       [
+        939,
+        1910
+       ]
+      ],
+      "early_fifth": true,
+      "faults": []
+     },
+     {
+      "slot": 8,
+      "join": 13440,
+      "voices": [
+       [
+        61,
+        60
+       ],
+       [
+        66,
+        63
+       ],
+       [
+        68,
+        68
+       ]
+      ],
+      "held": [
+       11520,
+       15331,
+       68
+      ],
+      "moving_ticks": [
+       [
+        1223,
+        1877
+       ],
+       [
+        1740,
+        1883
+       ]
+      ],
+      "early_fifth": true,
+      "faults": []
+     }
+    ],
+    "removed": [
+     [
+      2880,
+      3797,
+      57,
+      2
+     ]
+    ],
+    "added": [
+     [
+      2880,
+      3794,
+      57,
+      2
+     ]
+    ],
+    "assignments": "62acaec70a6a059c0e53a95968727c6c77a40e78fbb096112ec567e9257f112b"
+   }
+  },
+  {
+   "index": 259,
+   "midi": "bc652d66b3b9d5e7289a97a1abb934a95f25f7a0fc591046a9160ce549a70e8d",
+   "fingers": "62acaec70a6a059c0e53a95968727c6c77a40e78fbb096112ec567e9257f112b",
+   "earlier": {
+    "cut": 2880,
+    "approach": 3840,
+    "pinned": 22,
+    "prior_changes": [
+     [
+      2880,
+      2,
+      57
+     ]
+    ],
+    "joins": [
+     {
+      "slot": 3,
+      "join": 5760,
+      "voices": [
+       [
+        56,
+        56
+       ],
+       [
+        61,
+        60
+       ],
+       [
+        66,
+        63
+       ]
+      ],
+      "held": [
+       3840,
+       7594,
+       56
+      ],
+      "moving_ticks": [
+       [
+        1754,
+        1797
+       ],
+       [
+        939,
+        1910
+       ]
+      ],
+      "early_fifth": true,
+      "faults": []
+     },
+     {
+      "slot": 8,
+      "join": 13440,
+      "voices": [
+       [
+        61,
+        60
+       ],
+       [
+        66,
+        63
+       ],
+       [
+        68,
+        68
+       ]
+      ],
+      "held": [
+       11520,
+       15331,
+       68
+      ],
+      "moving_ticks": [
+       [
+        1223,
+        1877
+       ],
+       [
+        1740,
+        1883
+       ]
+      ],
+      "early_fifth": true,
+      "faults": []
+     }
+    ],
+    "removed": [
+     [
+      2880,
+      3797,
+      57,
+      2
+     ]
+    ],
+    "added": [
+     [
+      2880,
+      3794,
+      57,
+      2
+     ]
+    ],
+    "assignments": "62acaec70a6a059c0e53a95968727c6c77a40e78fbb096112ec567e9257f112b"
+   }
+  },
+  {
+   "index": 261,
+   "midi": "69bb38ab1241f5daf7a8b7919554010faaa57f295dd9bb875e7c8ca8fdc587ff",
+   "fingers": "289476a7cd09f3aaf17fa032fc351e6f69741378850138fdae71a309b2a88f2f",
+   "earlier": {
+    "cut": 2880,
+    "approach": 3840,
+    "pinned": 22,
+    "prior_changes": [
+     [
+      2880,
+      2,
+      57
+     ]
+    ],
+    "joins": [
+     {
+      "slot": 3,
+      "join": 5760,
+      "voices": [
+       [
+        56,
+        56
+       ],
+       [
+        61,
+        60
+       ],
+       [
+        66,
+        63
+       ]
+      ],
+      "held": [
+       3840,
+       7594,
+       56
+      ],
+      "moving_ticks": [
+       [
+        1754,
+        1797
+       ],
+       [
+        939,
+        1910
+       ]
+      ],
+      "early_fifth": true,
+      "faults": []
+     },
+     {
+      "slot": 8,
+      "join": 13440,
+      "voices": [
+       [
+        61,
+        60
+       ],
+       [
+        66,
+        63
+       ],
+       [
+        68,
+        68
+       ]
+      ],
+      "held": [
+       11520,
+       15331,
+       68
+      ],
+      "moving_ticks": [
+       [
+        1171,
+        1877
+       ],
+       [
+        1740,
+        1883
+       ]
+      ],
+      "early_fifth": true,
+      "faults": []
+     }
+    ],
+    "removed": [
+     [
+      2880,
+      3797,
+      57,
+      2
+     ]
+    ],
+    "added": [
+     [
+      2880,
+      3794,
+      57,
+      2
+     ]
+    ],
+    "assignments": "289476a7cd09f3aaf17fa032fc351e6f69741378850138fdae71a309b2a88f2f"
+   }
+  },
+  {
+   "index": 263,
+   "midi": "69bb38ab1241f5daf7a8b7919554010faaa57f295dd9bb875e7c8ca8fdc587ff",
+   "fingers": "289476a7cd09f3aaf17fa032fc351e6f69741378850138fdae71a309b2a88f2f",
+   "earlier": {
+    "cut": 2880,
+    "approach": 3840,
+    "pinned": 22,
+    "prior_changes": [
+     [
+      2880,
+      2,
+      57
+     ]
+    ],
+    "joins": [
+     {
+      "slot": 3,
+      "join": 5760,
+      "voices": [
+       [
+        56,
+        56
+       ],
+       [
+        61,
+        60
+       ],
+       [
+        66,
+        63
+       ]
+      ],
+      "held": [
+       3840,
+       7594,
+       56
+      ],
+      "moving_ticks": [
+       [
+        1754,
+        1797
+       ],
+       [
+        939,
+        1910
+       ]
+      ],
+      "early_fifth": true,
+      "faults": []
+     },
+     {
+      "slot": 8,
+      "join": 13440,
+      "voices": [
+       [
+        61,
+        60
+       ],
+       [
+        66,
+        63
+       ],
+       [
+        68,
+        68
+       ]
+      ],
+      "held": [
+       11520,
+       15331,
+       68
+      ],
+      "moving_ticks": [
+       [
+        1171,
+        1877
+       ],
+       [
+        1740,
+        1883
+       ]
+      ],
+      "early_fifth": true,
+      "faults": []
+     }
+    ],
+    "removed": [
+     [
+      2880,
+      3797,
+      57,
+      2
+     ]
+    ],
+    "added": [
+     [
+      2880,
+      3794,
+      57,
+      2
+     ]
+    ],
+    "assignments": "289476a7cd09f3aaf17fa032fc351e6f69741378850138fdae71a309b2a88f2f"
+   }
+  },
+  {
+   "index": 265,
+   "midi": "f2ee3ef93ff3574adbe7f6bf5d829955ac995608516016a8026c0f841bdcffc4",
+   "fingers": "2e307f2dfcc5f939c6f902cd9a75e84646aeb9f83a90f9d044da2bf85765652b",
+   "incomplete": [
+    [
+     5760,
+     [
+      "tie",
+      "rank"
+     ]
+    ]
+   ]
+  }
+ ],
+ "observations": "4d36873540dc6c0a4afc051961260fc596a69e2dddf176bd76c7a6682d8a8c3e"
+}

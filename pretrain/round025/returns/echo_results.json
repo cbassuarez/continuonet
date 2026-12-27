@@ -1,0 +1,4238 @@
+{
+ "parent": "eb15073f70240e9854148bc2e1d12b3d3cf308281dba4bc39ab5de2baed9056b",
+ "prompts": {
+  "steps": {
+   "text": "C3 D3 E3 F3 | E3 D3 C3 D3",
+   "bpm": 68,
+   "key": "C",
+   "meter": "2/2",
+   "seed": 25121,
+   "instrument": "harpsichord",
+   "school": "continuo",
+   "passes": 3,
+   "finish": "C3*4"
+  },
+  "long": {
+   "text": "C3*2 E3*2 | A2*2 D3*2 | F2*2 A2*2 | D3*2 G2*2",
+   "bpm": 78,
+   "key": "C",
+   "meter": "2/2",
+   "seed": 25121,
+   "instrument": "harpsichord",
+   "school": "continuo",
+   "passes": 3,
+   "finish": "C3*4"
+  }
+ },
+ "counts": {
+  "steps": {
+   "requested": 32,
+   "completed": 32,
+   "eligible_8": 163,
+   "eligible_16": 61,
+   "possible_8": 10,
+   "changed_8": 10,
+   "activity_8": 2,
+   "clean_8": 1,
+   "possible_16": 2,
+   "changed_16": 2
+  },
+  "long": {
+   "requested": 32,
+   "completed": 32,
+   "eligible_8": 12,
+   "eligible_16": 3
+  }
+ },
+ "seeds": [
+  25121,
+  25152
+ ],
+ "clean": [
+  {
+   "case": "steps",
+   "seed": 25133,
+   "event": 11,
+   "lag": 8,
+   "locked": true
+  }
+ ],
+ "attempts": [
+  {
+   "case": "steps",
+   "seed": 25121,
+   "trials": [
+    {
+     "event": 8,
+     "lag": 8,
+     "possible": false,
+     "locked": false,
+     "hidden": {
+      "sha256": "7c9c2ed65e7260ba043998b575ef5c3f5ae0febb0811c64b372a54f5db9461a5",
+      "echo": {
+       "request": {
+        "event": 8,
+        "lag": 8,
+        "hide": true
+       },
+       "status": "hidden",
+       "events": [
+        8
+       ],
+       "rows": [
+        {
+         "event": 8,
+         "slot": 8,
+         "lag": 8,
+         "source_event": 0,
+         "gate": "plain",
+         "old": 1,
+         "visible": null,
+         "recent": [
+          1,
+          1,
+          1,
+          0
+         ],
+         "entry": "plain",
+         "tilt": [
+          0.0,
+          -0.0,
+          0.0
+         ],
+         "target": 0
+        }
+       ]
+      }
+     },
+     "visible": {
+      "sha256": "7c9c2ed65e7260ba043998b575ef5c3f5ae0febb0811c64b372a54f5db9461a5",
+      "echo": {
+       "request": {
+        "event": 8,
+        "lag": 8,
+        "hide": false
+       },
+       "status": "offered",
+       "events": [
+        8
+       ],
+       "rows": [
+        {
+         "event": 8,
+         "slot": 8,
+         "lag": 8,
+         "source_event": 0,
+         "gate": "plain",
+         "old": 1,
+         "visible": 1,
+         "recent": [
+          1,
+          1,
+          1,
+          0
+         ],
+         "entry": "plain",
+         "tilt": [
+          0.0,
+          -0.448686052834966,
+          0.448686052834966
+         ],
+         "target": 0
+        }
+       ]
+      }
+     },
+     "changed": false,
+     "comparison": {
+      "prefix": true,
+      "complete_prior": true,
+      "fingers": true,
+      "clock": true,
+      "tempo": true,
+      "left": true,
+      "left_fingers": true,
+      "grips": true,
+      "omit": true,
+      "registration": true,
+      "bass": true,
+      "seed": true,
+      "before": true,
+      "attacks": true,
+      "distinct": 0,
+      "target": [
+       [
+        [
+         1,
+         64,
+         0.871
+        ],
+        [
+         52,
+         72,
+         45.272
+        ],
+        [
+         102,
+         76,
+         88.802
+        ]
+       ],
+       [
+        [
+         1,
+         64,
+         0.871
+        ],
+        [
+         52,
+         72,
+         45.272
+        ],
+        [
+         102,
+         76,
+         88.802
+        ]
+       ]
+      ]
+     },
+     "activity": false,
+     "source_equal": true,
+     "clean": false
+    }
+   ]
+  },
+  {
+   "case": "steps",
+   "seed": 25123,
+   "trials": [
+    {
+     "event": 18,
+     "lag": 8,
+     "possible": true,
+     "locked": false,
+     "hidden": {
+      "sha256": "66030176a5eda5446cd0efc5a4de4598453a3dbdbd724e488a4ac7774321f6cf",
+      "echo": {
+       "request": {
+        "event": 18,
+        "lag": 8,
+        "hide": true
+       },
+       "status": "hidden",
+       "events": [
+        18
+       ],
+       "rows": [
+        {
+         "event": 18,
+         "slot": 18,
+         "lag": 8,
+         "source_event": 10,
+         "gate": "free",
+         "old": 1,
+         "visible": null,
+         "recent": [
+          1,
+          0,
+          1,
+          1
+         ],
+         "entry": "free",
+         "tilt": [
+          0.0,
+          -0.0,
+          0.0
+         ],
+         "target": 1
+        }
+       ]
+      }
+     },
+     "visible": {
+      "sha256": "322d9762f09d131323ffbe89a205ea392a7e5876f16c1aeed2ee865a2dc3fe61",
+      "echo": {
+       "request": {
+        "event": 18,
+        "lag": 8,
+        "hide": false
+       },
+       "status": "offered",
+       "events": [
+        18
+       ],
+       "rows": [
+        {
+         "event": 18,
+         "slot": 18,
+         "lag": 8,
+         "source_event": 10,
+         "gate": "ornament",
+         "old": 1,
+         "visible": 1,
+         "recent": [
+          1,
+          0,
+          1,
+          1
+         ],
+         "entry": "ornament",
+         "tilt": [
+          0.0,
+          -0.4420977436040413,
+          0.4420977436040413
+         ],
+         "target": 1
+        }
+       ]
+      }
+     },
+     "changed": true,
+     "comparison": {
+      "prefix": true,
+      "complete_prior": true,
+      "fingers": true,
+      "clock": true,
+      "tempo": false,
+      "left": true,
+      "left_fingers": true,
+      "grips": true,
+      "omit": true,
+      "registration": true,
+      "bass": true,
+      "seed": true,
+      "before": true,
+      "attacks": false,
+      "distinct": 14,
+      "target": [
+       [
+        [
+         22,
+         71,
+         21.015
+        ],
+        [
+         26,
+         76,
+         24.836
+        ],
+        [
+         29,
+         67,
+         27.702
+        ],
+        [
+         730,
+         69,
+         697.325
+        ],
+        [
+         855,
+         67,
+         816.73
+        ]
+       ],
+       [
+        [
+         30,
+         71,
+         28.657
+        ],
+        [
+         51,
+         67,
+         48.717
+        ],
+        [
+         53,
+         76,
+         50.628
+        ],
+        [
+         250,
+         72,
+         238.81
+        ],
+        [
+         353,
+         71,
+         337.2
+        ],
+        [
+         466,
+         72,
+         445.142
+        ],
+        [
+         571,
+         71,
+         545.442
+        ],
+        [
+         695,
+         69,
+         663.892
+        ],
+        [
+         819,
+         67,
+         782.341
+        ]
+       ]
+      ]
+     },
+     "activity": false,
+     "source_equal": true,
+     "clean": false,
+     "locked_control": {
+      "event": 18,
+      "lag": 8,
+      "possible": true,
+      "locked": true,
+      "hidden": {
+       "sha256": "66030176a5eda5446cd0efc5a4de4598453a3dbdbd724e488a4ac7774321f6cf",
+       "echo": {
+        "request": {
+         "event": 18,
+         "lag": 8,
+         "hide": true
+        },
+        "status": "hidden",
+        "events": [
+         18
+        ],
+        "rows": [
+         {
+          "event": 18,
+          "slot": 18,
+          "lag": 8,
+          "source_event": 10,
+          "gate": "free",
+          "old": 1,
+          "visible": null,
+          "recent": [
+           1,
+           0,
+           1,
+           1
+          ],
+          "entry": "free",
+          "tilt": [
+           0.0,
+           -0.0,
+           0.0
+          ],
+          "target": 1
+         }
+        ]
+       }
+      },
+      "visible": {
+       "sha256": "ee4606e3de2da267e8fcdce1add44cf9e0c811b71338f36c421872e894520d95",
+       "echo": {
+        "request": {
+         "event": 18,
+         "lag": 8,
+         "hide": false
+        },
+        "status": "offered",
+        "events": [
+         18
+        ],
+        "rows": [
+         {
+          "event": 18,
+          "slot": 18,
+          "lag": 8,
+          "source_event": 10,
+          "gate": "ornament",
+          "old": 1,
+          "visible": 1,
+          "recent": [
+           1,
+           0,
+           1,
+           1
+          ],
+          "entry": "ornament",
+          "tilt": [
+           0.0,
+           -0.4420977436040413,
+           0.4420977436040413
+          ],
+          "target": 1
+         }
+        ]
+       }
+      },
+      "changed": true,
+      "comparison": {
+       "prefix": true,
+       "complete_prior": true,
+       "fingers": true,
+       "clock": true,
+       "tempo": true,
+       "left": true,
+       "left_fingers": true,
+       "grips": true,
+       "omit": true,
+       "registration": true,
+       "bass": true,
+       "seed": true,
+       "before": true,
+       "attacks": false,
+       "distinct": 14,
+       "target": [
+        [
+         [
+          22,
+          71,
+          21.015
+         ],
+         [
+          26,
+          76,
+          24.836
+         ],
+         [
+          29,
+          67,
+          27.702
+         ],
+         [
+          730,
+          69,
+          697.325
+         ],
+         [
+          855,
+          67,
+          816.73
+         ]
+        ],
+        [
+         [
+          30,
+          71,
+          28.657
+         ],
+         [
+          51,
+          67,
+          48.717
+         ],
+         [
+          53,
+          76,
+          50.628
+         ],
+         [
+          250,
+          72,
+          238.81
+         ],
+         [
+          353,
+          71,
+          337.2
+         ],
+         [
+          466,
+          72,
+          445.142
+         ],
+         [
+          571,
+          71,
+          545.442
+         ],
+         [
+          695,
+          69,
+          663.892
+         ],
+         [
+          819,
+          67,
+          782.341
+         ]
+        ]
+       ]
+      },
+      "activity": false,
+      "source_equal": true,
+      "clean": false
+     }
+    }
+   ]
+  },
+  {
+   "case": "steps",
+   "seed": 25128,
+   "trials": [
+    {
+     "event": 10,
+     "lag": 8,
+     "possible": true,
+     "locked": false,
+     "hidden": {
+      "sha256": "d598ba1355f944c11574e81b2a0c3b17195a9376371c6405d922022c76d83c73",
+      "echo": {
+       "request": {
+        "event": 10,
+        "lag": 8,
+        "hide": true
+       },
+       "status": "hidden",
+       "events": [
+        10
+       ],
+       "rows": [
+        {
+         "event": 10,
+         "slot": 10,
+         "lag": 8,
+         "source_event": 2,
+         "gate": "free",
+         "old": 1,
+         "visible": null,
+         "recent": [
+          1,
+          0,
+          1,
+          1
+         ],
+         "entry": "free",
+         "tilt": [
+          0.0,
+          -0.0,
+          0.0
+         ],
+         "target": 1
+        }
+       ]
+      }
+     },
+     "visible": {
+      "sha256": "6c57b455882ccf357fde6354884bc56d06b1a0ccb7c1ae7c70c3aa2d933de337",
+      "echo": {
+       "request": {
+        "event": 10,
+        "lag": 8,
+        "hide": false
+       },
+       "status": "offered",
+       "events": [
+        10
+       ],
+       "rows": [
+        {
+         "event": 10,
+         "slot": 10,
+         "lag": 8,
+         "source_event": 2,
+         "gate": "ornament",
+         "old": 1,
+         "visible": 1,
+         "recent": [
+          1,
+          0,
+          1,
+          1
+         ],
+         "entry": "ornament",
+         "tilt": [
+          0.0,
+          -0.4420977436040413,
+          0.4420977436040413
+         ],
+         "target": 1
+        }
+       ]
+      }
+     },
+     "changed": true,
+     "comparison": {
+      "prefix": true,
+      "complete_prior": true,
+      "fingers": true,
+      "clock": true,
+      "tempo": false,
+      "left": true,
+      "left_fingers": true,
+      "grips": true,
+      "omit": true,
+      "registration": true,
+      "bass": true,
+      "seed": true,
+      "before": true,
+      "attacks": false,
+      "distinct": 5,
+      "target": [
+       [
+        [
+         14,
+         67,
+         14.792
+        ],
+        [
+         62,
+         71,
+         65.509
+        ],
+        [
+         199,
+         76,
+         210.264
+        ]
+       ],
+       [
+        [
+         13,
+         67,
+         13.736
+        ],
+        [
+         112,
+         72,
+         118.34
+        ],
+        [
+         199,
+         76,
+         210.264
+        ],
+        [
+         238,
+         71,
+         251.472
+        ]
+       ]
+      ]
+     },
+     "activity": false,
+     "source_equal": true,
+     "clean": false,
+     "locked_control": {
+      "event": 10,
+      "lag": 8,
+      "possible": true,
+      "locked": true,
+      "hidden": {
+       "sha256": "d598ba1355f944c11574e81b2a0c3b17195a9376371c6405d922022c76d83c73",
+       "echo": {
+        "request": {
+         "event": 10,
+         "lag": 8,
+         "hide": true
+        },
+        "status": "hidden",
+        "events": [
+         10
+        ],
+        "rows": [
+         {
+          "event": 10,
+          "slot": 10,
+          "lag": 8,
+          "source_event": 2,
+          "gate": "free",
+          "old": 1,
+          "visible": null,
+          "recent": [
+           1,
+           0,
+           1,
+           1
+          ],
+          "entry": "free",
+          "tilt": [
+           0.0,
+           -0.0,
+           0.0
+          ],
+          "target": 1
+         }
+        ]
+       }
+      },
+      "visible": {
+       "sha256": "9f643cf45a6b3de41d8445649a3ebe0b947691ea2dab3a6f442661ccfa190f28",
+       "echo": {
+        "request": {
+         "event": 10,
+         "lag": 8,
+         "hide": false
+        },
+        "status": "offered",
+        "events": [
+         10
+        ],
+        "rows": [
+         {
+          "event": 10,
+          "slot": 10,
+          "lag": 8,
+          "source_event": 2,
+          "gate": "ornament",
+          "old": 1,
+          "visible": 1,
+          "recent": [
+           1,
+           0,
+           1,
+           1
+          ],
+          "entry": "ornament",
+          "tilt": [
+           0.0,
+           -0.4420977436040413,
+           0.4420977436040413
+          ],
+          "target": 1
+         }
+        ]
+       }
+      },
+      "changed": true,
+      "comparison": {
+       "prefix": true,
+       "complete_prior": true,
+       "fingers": true,
+       "clock": true,
+       "tempo": true,
+       "left": true,
+       "left_fingers": true,
+       "grips": true,
+       "omit": true,
+       "registration": true,
+       "bass": true,
+       "seed": true,
+       "before": true,
+       "attacks": false,
+       "distinct": 5,
+       "target": [
+        [
+         [
+          14,
+          67,
+          14.792
+         ],
+         [
+          62,
+          71,
+          65.509
+         ],
+         [
+          199,
+          76,
+          210.264
+         ]
+        ],
+        [
+         [
+          13,
+          67,
+          13.736
+         ],
+         [
+          112,
+          72,
+          118.34
+         ],
+         [
+          199,
+          76,
+          210.264
+         ],
+         [
+          238,
+          71,
+          251.472
+         ]
+        ]
+       ]
+      },
+      "activity": false,
+      "source_equal": true,
+      "clean": false
+     }
+    }
+   ]
+  },
+  {
+   "case": "steps",
+   "seed": 25132,
+   "trials": [
+    {
+     "event": 8,
+     "lag": 8,
+     "possible": true,
+     "locked": false,
+     "hidden": {
+      "sha256": "3572b272ec27b568b70b038091882d7b0f1b24f309b16a0e0301b5c14c5b155f",
+      "echo": {
+       "request": {
+        "event": 8,
+        "lag": 8,
+        "hide": true
+       },
+       "status": "hidden",
+       "events": [
+        8
+       ],
+       "rows": [
+        {
+         "event": 8,
+         "slot": 8,
+         "lag": 8,
+         "source_event": 0,
+         "gate": "plain",
+         "old": 1,
+         "visible": null,
+         "recent": [
+          1,
+          0,
+          1,
+          1
+         ],
+         "entry": "plain",
+         "tilt": [
+          0.0,
+          -0.0,
+          0.0
+         ],
+         "target": 0
+        }
+       ]
+      }
+     },
+     "visible": {
+      "sha256": "e9e3cec7685c93f140e09b308ff437e1b39fa5ba10d4cdc6a7c54710a46c8fe5",
+      "echo": {
+       "request": {
+        "event": 8,
+        "lag": 8,
+        "hide": false
+       },
+       "status": "offered",
+       "events": [
+        8
+       ],
+       "rows": [
+        {
+         "event": 8,
+         "slot": 8,
+         "lag": 8,
+         "source_event": 0,
+         "gate": "ornament",
+         "old": 1,
+         "visible": 1,
+         "recent": [
+          1,
+          0,
+          1,
+          1
+         ],
+         "entry": "ornament",
+         "tilt": [
+          0.0,
+          -0.448686052834966,
+          0.448686052834966
+         ],
+         "target": 1
+        }
+       ]
+      }
+     },
+     "changed": true,
+     "comparison": {
+      "prefix": true,
+      "complete_prior": true,
+      "fingers": false,
+      "clock": true,
+      "tempo": false,
+      "left": false,
+      "left_fingers": false,
+      "grips": true,
+      "omit": true,
+      "registration": true,
+      "bass": true,
+      "seed": true,
+      "before": true,
+      "attacks": false,
+      "distinct": 6,
+      "target": [
+       [
+        [
+         0,
+         72,
+         0.0
+        ],
+        [
+         64,
+         76,
+         62.441
+        ],
+        [
+         124,
+         79,
+         120.979
+        ]
+       ],
+       [
+        [
+         0,
+         72,
+         0.0
+        ],
+        [
+         64,
+         76,
+         62.441
+        ],
+        [
+         124,
+         79,
+         120.979
+        ],
+        [
+         254,
+         81,
+         247.811
+        ],
+        [
+         360,
+         79,
+         351.228
+        ],
+        [
+         450,
+         81,
+         439.035
+        ],
+        [
+         540,
+         79,
+         526.842
+        ],
+        [
+         650,
+         77,
+         634.162
+        ],
+        [
+         760,
+         79,
+         741.481
+        ]
+       ]
+      ]
+     },
+     "activity": true,
+     "source_equal": true,
+     "clean": false,
+     "locked_control": {
+      "event": 8,
+      "lag": 8,
+      "possible": true,
+      "locked": true,
+      "hidden": {
+       "sha256": "3572b272ec27b568b70b038091882d7b0f1b24f309b16a0e0301b5c14c5b155f",
+       "echo": {
+        "request": {
+         "event": 8,
+         "lag": 8,
+         "hide": true
+        },
+        "status": "hidden",
+        "events": [
+         8
+        ],
+        "rows": [
+         {
+          "event": 8,
+          "slot": 8,
+          "lag": 8,
+          "source_event": 0,
+          "gate": "plain",
+          "old": 1,
+          "visible": null,
+          "recent": [
+           1,
+           0,
+           1,
+           1
+          ],
+          "entry": "plain",
+          "tilt": [
+           0.0,
+           -0.0,
+           0.0
+          ],
+          "target": 0
+         }
+        ]
+       }
+      },
+      "visible": {
+       "sha256": "e333bbb8304117a03fb86863202d49f4054d69a03a8f47c62ff1a719e16afa12",
+       "echo": {
+        "request": {
+         "event": 8,
+         "lag": 8,
+         "hide": false
+        },
+        "status": "offered",
+        "events": [
+         8
+        ],
+        "rows": [
+         {
+          "event": 8,
+          "slot": 8,
+          "lag": 8,
+          "source_event": 0,
+          "gate": "ornament",
+          "old": 1,
+          "visible": 1,
+          "recent": [
+           1,
+           0,
+           1,
+           1
+          ],
+          "entry": "ornament",
+          "tilt": [
+           0.0,
+           -0.448686052834966,
+           0.448686052834966
+          ],
+          "target": 1
+         }
+        ]
+       }
+      },
+      "changed": true,
+      "comparison": {
+       "prefix": true,
+       "complete_prior": true,
+       "fingers": false,
+       "clock": true,
+       "tempo": true,
+       "left": false,
+       "left_fingers": false,
+       "grips": true,
+       "omit": true,
+       "registration": true,
+       "bass": true,
+       "seed": true,
+       "before": true,
+       "attacks": false,
+       "distinct": 6,
+       "target": [
+        [
+         [
+          0,
+          72,
+          0.0
+         ],
+         [
+          64,
+          76,
+          62.441
+         ],
+         [
+          124,
+          79,
+          120.979
+         ]
+        ],
+        [
+         [
+          0,
+          72,
+          0.0
+         ],
+         [
+          64,
+          76,
+          62.441
+         ],
+         [
+          124,
+          79,
+          120.979
+         ],
+         [
+          254,
+          81,
+          247.811
+         ],
+         [
+          360,
+          79,
+          351.228
+         ],
+         [
+          450,
+          81,
+          439.035
+         ],
+         [
+          540,
+          79,
+          526.842
+         ],
+         [
+          650,
+          77,
+          634.162
+         ],
+         [
+          760,
+          79,
+          741.481
+         ]
+        ]
+       ]
+      },
+      "activity": true,
+      "source_equal": true,
+      "clean": false
+     }
+    }
+   ]
+  },
+  {
+   "case": "steps",
+   "seed": 25133,
+   "trials": [
+    {
+     "event": 11,
+     "lag": 8,
+     "possible": true,
+     "locked": false,
+     "hidden": {
+      "sha256": "fabc15f68246c0a82e429bce4dfe37b2ca1ebfdbefc6f670cf087d139a0f96ad",
+      "echo": {
+       "request": {
+        "event": 11,
+        "lag": 8,
+        "hide": true
+       },
+       "status": "hidden",
+       "events": [
+        11
+       ],
+       "rows": [
+        {
+         "event": 11,
+         "slot": 11,
+         "lag": 8,
+         "source_event": 3,
+         "gate": "free",
+         "old": 1,
+         "visible": null,
+         "recent": [
+          1,
+          0,
+          1,
+          0
+         ],
+         "entry": "free",
+         "tilt": [
+          0.0,
+          -0.0,
+          0.0
+         ],
+         "target": 0
+        }
+       ]
+      }
+     },
+     "visible": {
+      "sha256": "c94fc946a6493d27a6e51f288043a15534107eab46b23e2194a75a87023793e7",
+      "echo": {
+       "request": {
+        "event": 11,
+        "lag": 8,
+        "hide": false
+       },
+       "status": "offered",
+       "events": [
+        11
+       ],
+       "rows": [
+        {
+         "event": 11,
+         "slot": 11,
+         "lag": 8,
+         "source_event": 3,
+         "gate": "ornament",
+         "old": 1,
+         "visible": 1,
+         "recent": [
+          1,
+          0,
+          1,
+          0
+         ],
+         "entry": "ornament",
+         "tilt": [
+          0.0,
+          -0.4422148090768523,
+          0.4422148090768523
+         ],
+         "target": 1
+        }
+       ]
+      }
+     },
+     "changed": true,
+     "comparison": {
+      "prefix": true,
+      "complete_prior": true,
+      "fingers": true,
+      "clock": true,
+      "tempo": false,
+      "left": true,
+      "left_fingers": true,
+      "grips": true,
+      "omit": true,
+      "registration": true,
+      "bass": true,
+      "seed": true,
+      "before": true,
+      "attacks": false,
+      "distinct": 8,
+      "target": [
+       [
+        [
+         62,
+         69,
+         56.189
+        ]
+       ],
+       [
+        [
+         18,
+         69,
+         16.313
+        ],
+        [
+         152,
+         71,
+         137.755
+        ],
+        [
+         253,
+         69,
+         229.289
+        ],
+        [
+         369,
+         71,
+         334.418
+        ],
+        [
+         464,
+         69,
+         420.514
+        ],
+        [
+         675,
+         67,
+         611.74
+        ],
+        [
+         812,
+         69,
+         735.9
+        ]
+       ]
+      ]
+     },
+     "activity": true,
+     "source_equal": true,
+     "clean": false,
+     "locked_control": {
+      "event": 11,
+      "lag": 8,
+      "possible": true,
+      "locked": true,
+      "hidden": {
+       "sha256": "fabc15f68246c0a82e429bce4dfe37b2ca1ebfdbefc6f670cf087d139a0f96ad",
+       "echo": {
+        "request": {
+         "event": 11,
+         "lag": 8,
+         "hide": true
+        },
+        "status": "hidden",
+        "events": [
+         11
+        ],
+        "rows": [
+         {
+          "event": 11,
+          "slot": 11,
+          "lag": 8,
+          "source_event": 3,
+          "gate": "free",
+          "old": 1,
+          "visible": null,
+          "recent": [
+           1,
+           0,
+           1,
+           0
+          ],
+          "entry": "free",
+          "tilt": [
+           0.0,
+           -0.0,
+           0.0
+          ],
+          "target": 0
+         }
+        ]
+       }
+      },
+      "visible": {
+       "sha256": "42ea6884077d993718c9fca1138dac7a629f55f434d00cf707a7c67bca042837",
+       "echo": {
+        "request": {
+         "event": 11,
+         "lag": 8,
+         "hide": false
+        },
+        "status": "offered",
+        "events": [
+         11
+        ],
+        "rows": [
+         {
+          "event": 11,
+          "slot": 11,
+          "lag": 8,
+          "source_event": 3,
+          "gate": "ornament",
+          "old": 1,
+          "visible": 1,
+          "recent": [
+           1,
+           0,
+           1,
+           0
+          ],
+          "entry": "ornament",
+          "tilt": [
+           0.0,
+           -0.4422148090768523,
+           0.4422148090768523
+          ],
+          "target": 1
+         }
+        ]
+       }
+      },
+      "changed": true,
+      "comparison": {
+       "prefix": true,
+       "complete_prior": true,
+       "fingers": true,
+       "clock": true,
+       "tempo": true,
+       "left": true,
+       "left_fingers": true,
+       "grips": true,
+       "omit": true,
+       "registration": true,
+       "bass": true,
+       "seed": true,
+       "before": true,
+       "attacks": false,
+       "distinct": 8,
+       "target": [
+        [
+         [
+          62,
+          69,
+          56.189
+         ]
+        ],
+        [
+         [
+          18,
+          69,
+          16.313
+         ],
+         [
+          152,
+          71,
+          137.755
+         ],
+         [
+          253,
+          69,
+          229.289
+         ],
+         [
+          369,
+          71,
+          334.418
+         ],
+         [
+          464,
+          69,
+          420.514
+         ],
+         [
+          675,
+          67,
+          611.74
+         ],
+         [
+          812,
+          69,
+          735.9
+         ]
+        ]
+       ]
+      },
+      "activity": true,
+      "source_equal": true,
+      "clean": true
+     }
+    }
+   ]
+  },
+  {
+   "case": "steps",
+   "seed": 25143,
+   "trials": [
+    {
+     "event": 13,
+     "lag": 8,
+     "possible": true,
+     "locked": false,
+     "hidden": {
+      "sha256": "f093867f9e2058b65f281cbe6a771d09b2989b7d536242073d784e143dbc4054",
+      "echo": {
+       "request": {
+        "event": 13,
+        "lag": 8,
+        "hide": true
+       },
+       "status": "hidden",
+       "events": [
+        13
+       ],
+       "rows": [
+        {
+         "event": 13,
+         "slot": 13,
+         "lag": 8,
+         "source_event": 5,
+         "gate": "free",
+         "old": 1,
+         "visible": null,
+         "recent": [
+          1,
+          0,
+          1,
+          1
+         ],
+         "entry": "free",
+         "tilt": [
+          0.0,
+          -0.0,
+          0.0
+         ],
+         "target": 1
+        }
+       ]
+      }
+     },
+     "visible": {
+      "sha256": "c0d5f5afc58c33d99d67c233c1122438313bc8ce212d30a32cfdc5fd23b5f365",
+      "echo": {
+       "request": {
+        "event": 13,
+        "lag": 8,
+        "hide": false
+       },
+       "status": "offered",
+       "events": [
+        13
+       ],
+       "rows": [
+        {
+         "event": 13,
+         "slot": 13,
+         "lag": 8,
+         "source_event": 5,
+         "gate": "ornament",
+         "old": 1,
+         "visible": 1,
+         "recent": [
+          1,
+          0,
+          1,
+          1
+         ],
+         "entry": "ornament",
+         "tilt": [
+          0.0,
+          -0.4422148090768523,
+          0.4422148090768523
+         ],
+         "target": 1
+        }
+       ]
+      }
+     },
+     "changed": true,
+     "comparison": {
+      "prefix": true,
+      "complete_prior": true,
+      "fingers": true,
+      "clock": true,
+      "tempo": false,
+      "left": true,
+      "left_fingers": true,
+      "grips": true,
+      "omit": true,
+      "registration": true,
+      "bass": true,
+      "seed": true,
+      "before": true,
+      "attacks": false,
+      "distinct": 15,
+      "target": [
+       [
+        [
+         29,
+         69,
+         26.421
+        ],
+        [
+         69,
+         77,
+         62.863
+        ],
+        [
+         72,
+         74,
+         65.596
+        ],
+        [
+         183,
+         67,
+         166.724
+        ],
+        [
+         330,
+         65,
+         300.649
+        ],
+        [
+         442,
+         67,
+         402.688
+        ],
+        [
+         596,
+         69,
+         542.991
+        ],
+        [
+         761,
+         71,
+         693.315
+        ]
+       ],
+       [
+        [
+         0,
+         69,
+         0.0
+        ],
+        [
+         54,
+         74,
+         49.197
+        ],
+        [
+         112,
+         77,
+         102.039
+        ],
+        [
+         231,
+         71,
+         210.454
+        ],
+        [
+         346,
+         69,
+         315.226
+        ],
+        [
+         546,
+         67,
+         497.438
+        ],
+        [
+         681,
+         69,
+         620.431
+        ]
+       ]
+      ]
+     },
+     "activity": false,
+     "source_equal": true,
+     "clean": false,
+     "locked_control": {
+      "event": 13,
+      "lag": 8,
+      "possible": true,
+      "locked": true,
+      "hidden": {
+       "sha256": "f093867f9e2058b65f281cbe6a771d09b2989b7d536242073d784e143dbc4054",
+       "echo": {
+        "request": {
+         "event": 13,
+         "lag": 8,
+         "hide": true
+        },
+        "status": "hidden",
+        "events": [
+         13
+        ],
+        "rows": [
+         {
+          "event": 13,
+          "slot": 13,
+          "lag": 8,
+          "source_event": 5,
+          "gate": "free",
+          "old": 1,
+          "visible": null,
+          "recent": [
+           1,
+           0,
+           1,
+           1
+          ],
+          "entry": "free",
+          "tilt": [
+           0.0,
+           -0.0,
+           0.0
+          ],
+          "target": 1
+         }
+        ]
+       }
+      },
+      "visible": {
+       "sha256": "8af96807c758db121a1b168719ed11b5a29169a715f6561671d029437b3b0fd5",
+       "echo": {
+        "request": {
+         "event": 13,
+         "lag": 8,
+         "hide": false
+        },
+        "status": "offered",
+        "events": [
+         13
+        ],
+        "rows": [
+         {
+          "event": 13,
+          "slot": 13,
+          "lag": 8,
+          "source_event": 5,
+          "gate": "ornament",
+          "old": 1,
+          "visible": 1,
+          "recent": [
+           1,
+           0,
+           1,
+           1
+          ],
+          "entry": "ornament",
+          "tilt": [
+           0.0,
+           -0.4422148090768523,
+           0.4422148090768523
+          ],
+          "target": 1
+         }
+        ]
+       }
+      },
+      "changed": true,
+      "comparison": {
+       "prefix": true,
+       "complete_prior": true,
+       "fingers": true,
+       "clock": true,
+       "tempo": true,
+       "left": true,
+       "left_fingers": true,
+       "grips": true,
+       "omit": true,
+       "registration": true,
+       "bass": true,
+       "seed": true,
+       "before": true,
+       "attacks": false,
+       "distinct": 15,
+       "target": [
+        [
+         [
+          29,
+          69,
+          26.421
+         ],
+         [
+          69,
+          77,
+          62.863
+         ],
+         [
+          72,
+          74,
+          65.596
+         ],
+         [
+          183,
+          67,
+          166.724
+         ],
+         [
+          330,
+          65,
+          300.649
+         ],
+         [
+          442,
+          67,
+          402.688
+         ],
+         [
+          596,
+          69,
+          542.991
+         ],
+         [
+          761,
+          71,
+          693.315
+         ]
+        ],
+        [
+         [
+          0,
+          69,
+          0.0
+         ],
+         [
+          54,
+          74,
+          49.197
+         ],
+         [
+          112,
+          77,
+          102.039
+         ],
+         [
+          231,
+          71,
+          210.454
+         ],
+         [
+          346,
+          69,
+          315.226
+         ],
+         [
+          546,
+          67,
+          497.438
+         ],
+         [
+          681,
+          69,
+          620.431
+         ]
+        ]
+       ]
+      },
+      "activity": false,
+      "source_equal": true,
+      "clean": false
+     }
+    }
+   ]
+  },
+  {
+   "case": "steps",
+   "seed": 25147,
+   "trials": [
+    {
+     "event": 12,
+     "lag": 8,
+     "possible": true,
+     "locked": false,
+     "hidden": {
+      "sha256": "895ad9e5873fdc793e1bf63f9a6b33d351ee50f9cd733fae3d3a538bdb7464b4",
+      "echo": {
+       "request": {
+        "event": 12,
+        "lag": 8,
+        "hide": true
+       },
+       "status": "hidden",
+       "events": [
+        12
+       ],
+       "rows": [
+        {
+         "event": 12,
+         "slot": 12,
+         "lag": 8,
+         "source_event": 4,
+         "gate": "free",
+         "old": 1,
+         "visible": null,
+         "recent": [
+          0,
+          1,
+          1,
+          1
+         ],
+         "entry": "free",
+         "tilt": [
+          0.0,
+          -0.0,
+          0.0
+         ],
+         "target": 0
+        }
+       ]
+      }
+     },
+     "visible": {
+      "sha256": "328937ed23a3dfb204b6133fb3217b2f79673bb7bba9a1ed673280e94f7b23c3",
+      "echo": {
+       "request": {
+        "event": 12,
+        "lag": 8,
+        "hide": false
+       },
+       "status": "offered",
+       "events": [
+        12
+       ],
+       "rows": [
+        {
+         "event": 12,
+         "slot": 12,
+         "lag": 8,
+         "source_event": 4,
+         "gate": "ornament",
+         "old": 1,
+         "visible": 1,
+         "recent": [
+          0,
+          1,
+          1,
+          1
+         ],
+         "entry": "ornament",
+         "tilt": [
+          0.0,
+          -0.448686052834966,
+          0.448686052834966
+         ],
+         "target": 0
+        }
+       ]
+      }
+     },
+     "changed": true,
+     "comparison": {
+      "prefix": true,
+      "complete_prior": true,
+      "fingers": false,
+      "clock": true,
+      "tempo": false,
+      "left": true,
+      "left_fingers": true,
+      "grips": false,
+      "omit": true,
+      "registration": true,
+      "bass": true,
+      "seed": true,
+      "before": true,
+      "attacks": false,
+      "distinct": 7,
+      "target": [
+       [
+        [
+         9,
+         71,
+         8.885
+        ],
+        [
+         75,
+         67,
+         74.044
+        ],
+        [
+         135,
+         64,
+         133.278
+        ]
+       ],
+       [
+        [
+         1,
+         71,
+         0.987
+        ],
+        [
+         11,
+         62,
+         10.86
+        ],
+        [
+         20,
+         67,
+         19.745
+        ],
+        [
+         103,
+         64,
+         101.686
+        ]
+       ]
+      ]
+     },
+     "activity": false,
+     "source_equal": true,
+     "clean": false,
+     "locked_control": {
+      "event": 12,
+      "lag": 8,
+      "possible": true,
+      "locked": true,
+      "hidden": {
+       "sha256": "895ad9e5873fdc793e1bf63f9a6b33d351ee50f9cd733fae3d3a538bdb7464b4",
+       "echo": {
+        "request": {
+         "event": 12,
+         "lag": 8,
+         "hide": true
+        },
+        "status": "hidden",
+        "events": [
+         12
+        ],
+        "rows": [
+         {
+          "event": 12,
+          "slot": 12,
+          "lag": 8,
+          "source_event": 4,
+          "gate": "free",
+          "old": 1,
+          "visible": null,
+          "recent": [
+           0,
+           1,
+           1,
+           1
+          ],
+          "entry": "free",
+          "tilt": [
+           0.0,
+           -0.0,
+           0.0
+          ],
+          "target": 0
+         }
+        ]
+       }
+      },
+      "visible": {
+       "sha256": "7a4cace5285489a0c8453b59d69aaab4c9a832f06434d8a668a1e6920a652bd7",
+       "echo": {
+        "request": {
+         "event": 12,
+         "lag": 8,
+         "hide": false
+        },
+        "status": "offered",
+        "events": [
+         12
+        ],
+        "rows": [
+         {
+          "event": 12,
+          "slot": 12,
+          "lag": 8,
+          "source_event": 4,
+          "gate": "ornament",
+          "old": 1,
+          "visible": 1,
+          "recent": [
+           0,
+           1,
+           1,
+           1
+          ],
+          "entry": "ornament",
+          "tilt": [
+           0.0,
+           -0.448686052834966,
+           0.448686052834966
+          ],
+          "target": 0
+         }
+        ]
+       }
+      },
+      "changed": true,
+      "comparison": {
+       "prefix": true,
+       "complete_prior": true,
+       "fingers": true,
+       "clock": true,
+       "tempo": true,
+       "left": true,
+       "left_fingers": true,
+       "grips": true,
+       "omit": true,
+       "registration": true,
+       "bass": true,
+       "seed": true,
+       "before": true,
+       "attacks": false,
+       "distinct": 7,
+       "target": [
+        [
+         [
+          9,
+          71,
+          8.885
+         ],
+         [
+          75,
+          67,
+          74.044
+         ],
+         [
+          135,
+          64,
+          133.278
+         ]
+        ],
+        [
+         [
+          1,
+          71,
+          0.987
+         ],
+         [
+          11,
+          62,
+          10.86
+         ],
+         [
+          20,
+          67,
+          19.745
+         ],
+         [
+          103,
+          64,
+          101.686
+         ]
+        ]
+       ]
+      },
+      "activity": false,
+      "source_equal": true,
+      "clean": false
+     }
+    }
+   ]
+  },
+  {
+   "case": "steps",
+   "seed": 25151,
+   "trials": [
+    {
+     "event": 15,
+     "lag": 8,
+     "possible": true,
+     "locked": false,
+     "hidden": {
+      "sha256": "618ddf6abc3f5427637e7894d5a1e510c43b1208d41b5422667b5c79e132c847",
+      "echo": {
+       "request": {
+        "event": 15,
+        "lag": 8,
+        "hide": true
+       },
+       "status": "hidden",
+       "events": [
+        15
+       ],
+       "rows": [
+        {
+         "event": 15,
+         "slot": 15,
+         "lag": 8,
+         "source_event": 7,
+         "gate": "free",
+         "old": 1,
+         "visible": null,
+         "recent": [
+          0,
+          1,
+          1,
+          0
+         ],
+         "entry": "free",
+         "tilt": [
+          0.0,
+          -0.0,
+          0.0
+         ],
+         "target": 0
+        }
+       ]
+      }
+     },
+     "visible": {
+      "sha256": "02c4ea26d0beaa673dc1e956da58247b3e9f6588e0e04f1048fd2e579b9d5641",
+      "echo": {
+       "request": {
+        "event": 15,
+        "lag": 8,
+        "hide": false
+       },
+       "status": "offered",
+       "events": [
+        15
+       ],
+       "rows": [
+        {
+         "event": 15,
+         "slot": 15,
+         "lag": 8,
+         "source_event": 7,
+         "gate": "ornament",
+         "old": 1,
+         "visible": 1,
+         "recent": [
+          0,
+          1,
+          1,
+          0
+         ],
+         "entry": "ornament",
+         "tilt": [
+          0.0,
+          -0.4422148090768523,
+          0.4422148090768523
+         ],
+         "target": 0
+        }
+       ]
+      }
+     },
+     "changed": true,
+     "comparison": {
+      "prefix": true,
+      "complete_prior": true,
+      "fingers": true,
+      "clock": true,
+      "tempo": false,
+      "left": true,
+      "left_fingers": true,
+      "grips": false,
+      "omit": true,
+      "registration": true,
+      "bass": true,
+      "seed": true,
+      "before": true,
+      "attacks": false,
+      "distinct": 5,
+      "target": [
+       [
+        [
+         18,
+         65,
+         16.806
+        ],
+        [
+         65,
+         74,
+         60.688
+        ]
+       ],
+       [
+        [
+         17,
+         72,
+         15.872
+        ],
+        [
+         17,
+         65,
+         15.872
+        ],
+        [
+         129,
+         74,
+         120.442
+        ]
+       ]
+      ]
+     },
+     "activity": false,
+     "source_equal": true,
+     "clean": false,
+     "locked_control": {
+      "event": 15,
+      "lag": 8,
+      "possible": true,
+      "locked": true,
+      "hidden": {
+       "sha256": "618ddf6abc3f5427637e7894d5a1e510c43b1208d41b5422667b5c79e132c847",
+       "echo": {
+        "request": {
+         "event": 15,
+         "lag": 8,
+         "hide": true
+        },
+        "status": "hidden",
+        "events": [
+         15
+        ],
+        "rows": [
+         {
+          "event": 15,
+          "slot": 15,
+          "lag": 8,
+          "source_event": 7,
+          "gate": "free",
+          "old": 1,
+          "visible": null,
+          "recent": [
+           0,
+           1,
+           1,
+           0
+          ],
+          "entry": "free",
+          "tilt": [
+           0.0,
+           -0.0,
+           0.0
+          ],
+          "target": 0
+         }
+        ]
+       }
+      },
+      "visible": {
+       "sha256": "369e10a71a5d147d5a9879b6208723b9443d6addc4fc32704c947ced77d528fc",
+       "echo": {
+        "request": {
+         "event": 15,
+         "lag": 8,
+         "hide": false
+        },
+        "status": "offered",
+        "events": [
+         15
+        ],
+        "rows": [
+         {
+          "event": 15,
+          "slot": 15,
+          "lag": 8,
+          "source_event": 7,
+          "gate": "ornament",
+          "old": 1,
+          "visible": 1,
+          "recent": [
+           0,
+           1,
+           1,
+           0
+          ],
+          "entry": "ornament",
+          "tilt": [
+           0.0,
+           -0.4422148090768523,
+           0.4422148090768523
+          ],
+          "target": 0
+         }
+        ]
+       }
+      },
+      "changed": true,
+      "comparison": {
+       "prefix": true,
+       "complete_prior": true,
+       "fingers": true,
+       "clock": true,
+       "tempo": true,
+       "left": true,
+       "left_fingers": true,
+       "grips": false,
+       "omit": true,
+       "registration": true,
+       "bass": true,
+       "seed": true,
+       "before": true,
+       "attacks": false,
+       "distinct": 5,
+       "target": [
+        [
+         [
+          18,
+          65,
+          16.806
+         ],
+         [
+          65,
+          74,
+          60.688
+         ]
+        ],
+        [
+         [
+          17,
+          72,
+          15.872
+         ],
+         [
+          17,
+          65,
+          15.872
+         ],
+         [
+          129,
+          74,
+          120.442
+         ]
+        ]
+       ]
+      },
+      "activity": false,
+      "source_equal": true,
+      "clean": false
+     }
+    },
+    {
+     "event": 16,
+     "lag": 8,
+     "possible": true,
+     "locked": false,
+     "hidden": {
+      "sha256": "618ddf6abc3f5427637e7894d5a1e510c43b1208d41b5422667b5c79e132c847",
+      "echo": {
+       "request": {
+        "event": 16,
+        "lag": 8,
+        "hide": true
+       },
+       "status": "hidden",
+       "events": [
+        16
+       ],
+       "rows": [
+        {
+         "event": 16,
+         "slot": 16,
+         "lag": 8,
+         "source_event": 8,
+         "gate": "free",
+         "old": 1,
+         "visible": null,
+         "recent": [
+          1,
+          1,
+          0,
+          0
+         ],
+         "entry": "free",
+         "tilt": [
+          0.0,
+          -0.0,
+          0.0
+         ],
+         "target": 1
+        }
+       ]
+      }
+     },
+     "visible": {
+      "sha256": "3f9e265d8c879890ba0e7e21b2681e55b94f391a76cf71af511de662436ccaeb",
+      "echo": {
+       "request": {
+        "event": 16,
+        "lag": 8,
+        "hide": false
+       },
+       "status": "offered",
+       "events": [
+        16
+       ],
+       "rows": [
+        {
+         "event": 16,
+         "slot": 16,
+         "lag": 8,
+         "source_event": 8,
+         "gate": "ornament",
+         "old": 1,
+         "visible": 1,
+         "recent": [
+          1,
+          1,
+          0,
+          0
+         ],
+         "entry": "ornament",
+         "tilt": [
+          0.0,
+          -0.448686052834966,
+          0.448686052834966
+         ],
+         "target": 1
+        }
+       ]
+      }
+     },
+     "changed": true,
+     "comparison": {
+      "prefix": false,
+      "complete_prior": false,
+      "fingers": false,
+      "clock": true,
+      "tempo": false,
+      "left": false,
+      "left_fingers": false,
+      "grips": true,
+      "omit": true,
+      "registration": true,
+      "bass": true,
+      "seed": true,
+      "before": true,
+      "attacks": false,
+      "distinct": 14,
+      "target": [
+       [
+        [
+         10,
+         67,
+         9.696
+        ],
+        [
+         16,
+         76,
+         15.513
+        ],
+        [
+         36,
+         72,
+         34.905
+        ],
+        [
+         106,
+         74,
+         102.777
+        ],
+        [
+         201,
+         76,
+         194.888
+        ],
+        [
+         314,
+         77,
+         304.451
+        ],
+        [
+         474,
+         79,
+         459.586
+        ],
+        [
+         605,
+         77,
+         586.602
+        ],
+        [
+         775,
+         76,
+         751.433
+        ]
+       ],
+       [
+        [
+         0,
+         79,
+         0.0
+        ],
+        [
+         0,
+         67,
+         0.0
+        ],
+        [
+         0,
+         72,
+         0.0
+        ],
+        [
+         118,
+         77,
+         114.412
+        ],
+        [
+         236,
+         76,
+         228.823
+        ]
+       ]
+      ]
+     },
+     "activity": false,
+     "source_equal": true,
+     "clean": false,
+     "locked_control": {
+      "event": 16,
+      "lag": 8,
+      "possible": true,
+      "locked": true,
+      "hidden": {
+       "sha256": "618ddf6abc3f5427637e7894d5a1e510c43b1208d41b5422667b5c79e132c847",
+       "echo": {
+        "request": {
+         "event": 16,
+         "lag": 8,
+         "hide": true
+        },
+        "status": "hidden",
+        "events": [
+         16
+        ],
+        "rows": [
+         {
+          "event": 16,
+          "slot": 16,
+          "lag": 8,
+          "source_event": 8,
+          "gate": "free",
+          "old": 1,
+          "visible": null,
+          "recent": [
+           1,
+           1,
+           0,
+           0
+          ],
+          "entry": "free",
+          "tilt": [
+           0.0,
+           -0.0,
+           0.0
+          ],
+          "target": 1
+         }
+        ]
+       }
+      },
+      "visible": {
+       "sha256": "eb479ecc2f7dc12d05fce59446fc27b8463c85ecb8ec51c359538f76d56324aa",
+       "echo": {
+        "request": {
+         "event": 16,
+         "lag": 8,
+         "hide": false
+        },
+        "status": "offered",
+        "events": [
+         16
+        ],
+        "rows": [
+         {
+          "event": 16,
+          "slot": 16,
+          "lag": 8,
+          "source_event": 8,
+          "gate": "ornament",
+          "old": 1,
+          "visible": 1,
+          "recent": [
+           1,
+           1,
+           0,
+           0
+          ],
+          "entry": "ornament",
+          "tilt": [
+           0.0,
+           -0.448686052834966,
+           0.448686052834966
+          ],
+          "target": 1
+         }
+        ]
+       }
+      },
+      "changed": true,
+      "comparison": {
+       "prefix": false,
+       "complete_prior": false,
+       "fingers": false,
+       "clock": true,
+       "tempo": true,
+       "left": false,
+       "left_fingers": false,
+       "grips": true,
+       "omit": true,
+       "registration": true,
+       "bass": true,
+       "seed": true,
+       "before": true,
+       "attacks": false,
+       "distinct": 14,
+       "target": [
+        [
+         [
+          10,
+          67,
+          9.696
+         ],
+         [
+          16,
+          76,
+          15.513
+         ],
+         [
+          36,
+          72,
+          34.905
+         ],
+         [
+          106,
+          74,
+          102.777
+         ],
+         [
+          201,
+          76,
+          194.888
+         ],
+         [
+          314,
+          77,
+          304.451
+         ],
+         [
+          474,
+          79,
+          459.586
+         ],
+         [
+          605,
+          77,
+          586.602
+         ],
+         [
+          775,
+          76,
+          751.433
+         ]
+        ],
+        [
+         [
+          0,
+          79,
+          0.0
+         ],
+         [
+          0,
+          67,
+          0.0
+         ],
+         [
+          0,
+          72,
+          0.0
+         ],
+         [
+          118,
+          77,
+          114.412
+         ],
+         [
+          236,
+          76,
+          228.823
+         ]
+        ]
+       ]
+      },
+      "activity": false,
+      "source_equal": true,
+      "clean": false
+     }
+    },
+    {
+     "event": 16,
+     "lag": 16,
+     "possible": true,
+     "locked": false,
+     "hidden": {
+      "sha256": "618ddf6abc3f5427637e7894d5a1e510c43b1208d41b5422667b5c79e132c847",
+      "echo": {
+       "request": {
+        "event": 16,
+        "lag": 16,
+        "hide": true
+       },
+       "status": "hidden",
+       "events": [
+        16
+       ],
+       "rows": [
+        {
+         "event": 16,
+         "slot": 16,
+         "lag": 16,
+         "source_event": 0,
+         "gate": "free",
+         "old": 1,
+         "visible": null,
+         "recent": [
+          1,
+          1,
+          0,
+          0
+         ],
+         "entry": "free",
+         "tilt": [
+          0.0,
+          -0.0,
+          0.0
+         ],
+         "target": 1
+        }
+       ]
+      }
+     },
+     "visible": {
+      "sha256": "3f9e265d8c879890ba0e7e21b2681e55b94f391a76cf71af511de662436ccaeb",
+      "echo": {
+       "request": {
+        "event": 16,
+        "lag": 16,
+        "hide": false
+       },
+       "status": "offered",
+       "events": [
+        16
+       ],
+       "rows": [
+        {
+         "event": 16,
+         "slot": 16,
+         "lag": 16,
+         "source_event": 0,
+         "gate": "ornament",
+         "old": 1,
+         "visible": 1,
+         "recent": [
+          1,
+          1,
+          0,
+          0
+         ],
+         "entry": "ornament",
+         "tilt": [
+          0.0,
+          -0.448686052834966,
+          0.448686052834966
+         ],
+         "target": 1
+        }
+       ]
+      }
+     },
+     "changed": true,
+     "comparison": {
+      "prefix": false,
+      "complete_prior": false,
+      "fingers": false,
+      "clock": true,
+      "tempo": false,
+      "left": false,
+      "left_fingers": false,
+      "grips": true,
+      "omit": true,
+      "registration": true,
+      "bass": true,
+      "seed": true,
+      "before": true,
+      "attacks": false,
+      "distinct": 14,
+      "target": [
+       [
+        [
+         10,
+         67,
+         9.696
+        ],
+        [
+         16,
+         76,
+         15.513
+        ],
+        [
+         36,
+         72,
+         34.905
+        ],
+        [
+         106,
+         74,
+         102.777
+        ],
+        [
+         201,
+         76,
+         194.888
+        ],
+        [
+         314,
+         77,
+         304.451
+        ],
+        [
+         474,
+         79,
+         459.586
+        ],
+        [
+         605,
+         77,
+         586.602
+        ],
+        [
+         775,
+         76,
+         751.433
+        ]
+       ],
+       [
+        [
+         0,
+         79,
+         0.0
+        ],
+        [
+         0,
+         67,
+         0.0
+        ],
+        [
+         0,
+         72,
+         0.0
+        ],
+        [
+         118,
+         77,
+         114.412
+        ],
+        [
+         236,
+         76,
+         228.823
+        ]
+       ]
+      ]
+     },
+     "activity": false,
+     "source_equal": true,
+     "clean": false,
+     "locked_control": {
+      "event": 16,
+      "lag": 16,
+      "possible": true,
+      "locked": true,
+      "hidden": {
+       "sha256": "618ddf6abc3f5427637e7894d5a1e510c43b1208d41b5422667b5c79e132c847",
+       "echo": {
+        "request": {
+         "event": 16,
+         "lag": 16,
+         "hide": true
+        },
+        "status": "hidden",
+        "events": [
+         16
+        ],
+        "rows": [
+         {
+          "event": 16,
+          "slot": 16,
+          "lag": 16,
+          "source_event": 0,
+          "gate": "free",
+          "old": 1,
+          "visible": null,
+          "recent": [
+           1,
+           1,
+           0,
+           0
+          ],
+          "entry": "free",
+          "tilt": [
+           0.0,
+           -0.0,
+           0.0
+          ],
+          "target": 1
+         }
+        ]
+       }
+      },
+      "visible": {
+       "sha256": "eb479ecc2f7dc12d05fce59446fc27b8463c85ecb8ec51c359538f76d56324aa",
+       "echo": {
+        "request": {
+         "event": 16,
+         "lag": 16,
+         "hide": false
+        },
+        "status": "offered",
+        "events": [
+         16
+        ],
+        "rows": [
+         {
+          "event": 16,
+          "slot": 16,
+          "lag": 16,
+          "source_event": 0,
+          "gate": "ornament",
+          "old": 1,
+          "visible": 1,
+          "recent": [
+           1,
+           1,
+           0,
+           0
+          ],
+          "entry": "ornament",
+          "tilt": [
+           0.0,
+           -0.448686052834966,
+           0.448686052834966
+          ],
+          "target": 1
+         }
+        ]
+       }
+      },
+      "changed": true,
+      "comparison": {
+       "prefix": false,
+       "complete_prior": false,
+       "fingers": false,
+       "clock": true,
+       "tempo": true,
+       "left": false,
+       "left_fingers": false,
+       "grips": true,
+       "omit": true,
+       "registration": true,
+       "bass": true,
+       "seed": true,
+       "before": true,
+       "attacks": false,
+       "distinct": 14,
+       "target": [
+        [
+         [
+          10,
+          67,
+          9.696
+         ],
+         [
+          16,
+          76,
+          15.513
+         ],
+         [
+          36,
+          72,
+          34.905
+         ],
+         [
+          106,
+          74,
+          102.777
+         ],
+         [
+          201,
+          76,
+          194.888
+         ],
+         [
+          314,
+          77,
+          304.451
+         ],
+         [
+          474,
+          79,
+          459.586
+         ],
+         [
+          605,
+          77,
+          586.602
+         ],
+         [
+          775,
+          76,
+          751.433
+         ]
+        ],
+        [
+         [
+          0,
+          79,
+          0.0
+         ],
+         [
+          0,
+          67,
+          0.0
+         ],
+         [
+          0,
+          72,
+          0.0
+         ],
+         [
+          118,
+          77,
+          114.412
+         ],
+         [
+          236,
+          76,
+          228.823
+         ]
+        ]
+       ]
+      },
+      "activity": false,
+      "source_equal": true,
+      "clean": false
+     }
+    }
+   ]
+  },
+  {
+   "case": "steps",
+   "seed": 25152,
+   "trials": [
+    {
+     "event": 8,
+     "lag": 8,
+     "possible": true,
+     "locked": false,
+     "hidden": {
+      "sha256": "fa80acfa702b7f9a86e9583437d3759aacae9ae9de1b11fd50d27415702497b9",
+      "echo": {
+       "request": {
+        "event": 8,
+        "lag": 8,
+        "hide": true
+       },
+       "status": "hidden",
+       "events": [
+        8
+       ],
+       "rows": [
+        {
+         "event": 8,
+         "slot": 8,
+         "lag": 8,
+         "source_event": 0,
+         "gate": "plain",
+         "old": 1,
+         "visible": null,
+         "recent": [
+          1,
+          1,
+          1,
+          0
+         ],
+         "entry": "plain",
+         "tilt": [
+          0.0,
+          -0.0,
+          0.0
+         ],
+         "target": 1
+        }
+       ]
+      }
+     },
+     "visible": {
+      "sha256": "6d3fe63b86f7584d0c42714d163fe8a38b0fd8ae2f8ceed4dfa04542cede9226",
+      "echo": {
+       "request": {
+        "event": 8,
+        "lag": 8,
+        "hide": false
+       },
+       "status": "offered",
+       "events": [
+        8
+       ],
+       "rows": [
+        {
+         "event": 8,
+         "slot": 8,
+         "lag": 8,
+         "source_event": 0,
+         "gate": "ornament",
+         "old": 1,
+         "visible": 1,
+         "recent": [
+          1,
+          1,
+          1,
+          0
+         ],
+         "entry": "ornament",
+         "tilt": [
+          0.0,
+          -0.448686052834966,
+          0.448686052834966
+         ],
+         "target": 1
+        }
+       ]
+      }
+     },
+     "changed": true,
+     "comparison": {
+      "prefix": true,
+      "complete_prior": true,
+      "fingers": false,
+      "clock": true,
+      "tempo": false,
+      "left": false,
+      "left_fingers": false,
+      "grips": false,
+      "omit": true,
+      "registration": true,
+      "bass": true,
+      "seed": true,
+      "before": true,
+      "attacks": false,
+      "distinct": 3,
+      "target": [
+       [
+        [
+         0,
+         64,
+         0.0
+        ],
+        [
+         322,
+         72,
+         320.354
+        ],
+        [
+         643,
+         76,
+         639.713
+        ]
+       ],
+       [
+        [
+         0,
+         65,
+         0.0
+        ],
+        [
+         45,
+         64,
+         44.77
+        ],
+        [
+         322,
+         72,
+         320.354
+        ],
+        [
+         643,
+         76,
+         639.713
+        ]
+       ]
+      ]
+     },
+     "activity": false,
+     "source_equal": true,
+     "clean": false,
+     "locked_control": {
+      "event": 8,
+      "lag": 8,
+      "possible": true,
+      "locked": true,
+      "hidden": {
+       "sha256": "fa80acfa702b7f9a86e9583437d3759aacae9ae9de1b11fd50d27415702497b9",
+       "echo": {
+        "request": {
+         "event": 8,
+         "lag": 8,
+         "hide": true
+        },
+        "status": "hidden",
+        "events": [
+         8
+        ],
+        "rows": [
+         {
+          "event": 8,
+          "slot": 8,
+          "lag": 8,
+          "source_event": 0,
+          "gate": "plain",
+          "old": 1,
+          "visible": null,
+          "recent": [
+           1,
+           1,
+           1,
+           0
+          ],
+          "entry": "plain",
+          "tilt": [
+           0.0,
+           -0.0,
+           0.0
+          ],
+          "target": 1
+         }
+        ]
+       }
+      },
+      "visible": {
+       "sha256": "8da8deca20b9d51f9c802fcd660a298c5dcf8005f7954601c80a072ed173521c",
+       "echo": {
+        "request": {
+         "event": 8,
+         "lag": 8,
+         "hide": false
+        },
+        "status": "offered",
+        "events": [
+         8
+        ],
+        "rows": [
+         {
+          "event": 8,
+          "slot": 8,
+          "lag": 8,
+          "source_event": 0,
+          "gate": "ornament",
+          "old": 1,
+          "visible": 1,
+          "recent": [
+           1,
+           1,
+           1,
+           0
+          ],
+          "entry": "ornament",
+          "tilt": [
+           0.0,
+           -0.448686052834966,
+           0.448686052834966
+          ],
+          "target": 1
+         }
+        ]
+       }
+      },
+      "changed": true,
+      "comparison": {
+       "prefix": true,
+       "complete_prior": true,
+       "fingers": true,
+       "clock": true,
+       "tempo": true,
+       "left": false,
+       "left_fingers": false,
+       "grips": false,
+       "omit": true,
+       "registration": true,
+       "bass": true,
+       "seed": true,
+       "before": true,
+       "attacks": false,
+       "distinct": 3,
+       "target": [
+        [
+         [
+          0,
+          64,
+          0.0
+         ],
+         [
+          322,
+          72,
+          320.354
+         ],
+         [
+          643,
+          76,
+          639.713
+         ]
+        ],
+        [
+         [
+          0,
+          65,
+          0.0
+         ],
+         [
+          45,
+          64,
+          44.77
+         ],
+         [
+          322,
+          72,
+          320.354
+         ],
+         [
+          643,
+          76,
+          639.713
+         ]
+        ]
+       ]
+      },
+      "activity": false,
+      "source_equal": true,
+      "clean": false
+     }
+    },
+    {
+     "event": 21,
+     "lag": 8,
+     "possible": true,
+     "locked": false,
+     "hidden": {
+      "sha256": "fa80acfa702b7f9a86e9583437d3759aacae9ae9de1b11fd50d27415702497b9",
+      "echo": {
+       "request": {
+        "event": 21,
+        "lag": 8,
+        "hide": true
+       },
+       "status": "hidden",
+       "events": [
+        21
+       ],
+       "rows": [
+        {
+         "event": 21,
+         "slot": 21,
+         "lag": 8,
+         "source_event": 13,
+         "gate": "free",
+         "old": 1,
+         "visible": null,
+         "recent": [
+          1,
+          1,
+          1,
+          1
+         ],
+         "entry": "free",
+         "tilt": [
+          0.0,
+          -0.0,
+          0.0
+         ],
+         "target": 0
+        }
+       ]
+      }
+     },
+     "visible": {
+      "sha256": "9dbf9b5a3011fad7ea9fad8612e90faed9c0686745210b6b31b7194da5fc62a9",
+      "echo": {
+       "request": {
+        "event": 21,
+        "lag": 8,
+        "hide": false
+       },
+       "status": "offered",
+       "events": [
+        21
+       ],
+       "rows": [
+        {
+         "event": 21,
+         "slot": 21,
+         "lag": 8,
+         "source_event": 13,
+         "gate": "ornament",
+         "old": 1,
+         "visible": 1,
+         "recent": [
+          1,
+          1,
+          1,
+          1
+         ],
+         "entry": "ornament",
+         "tilt": [
+          0.0,
+          -0.4422148090768523,
+          0.4422148090768523
+         ],
+         "target": 0
+        }
+       ]
+      }
+     },
+     "changed": true,
+     "comparison": {
+      "prefix": true,
+      "complete_prior": true,
+      "fingers": true,
+      "clock": true,
+      "tempo": false,
+      "left": true,
+      "left_fingers": true,
+      "grips": true,
+      "omit": true,
+      "registration": true,
+      "bass": true,
+      "seed": true,
+      "before": true,
+      "attacks": false,
+      "distinct": 7,
+      "target": [
+       [
+        [
+         10,
+         74,
+         7.915
+        ],
+        [
+         16,
+         65,
+         12.664
+        ],
+        [
+         24,
+         69,
+         18.997
+        ]
+       ],
+       [
+        [
+         6,
+         74,
+         4.749
+        ],
+        [
+         11,
+         65,
+         8.707
+        ],
+        [
+         32,
+         67,
+         25.329
+        ],
+        [
+         164,
+         69,
+         129.81
+        ]
+       ]
+      ]
+     },
+     "activity": false,
+     "source_equal": true,
+     "clean": false,
+     "locked_control": {
+      "event": 21,
+      "lag": 8,
+      "possible": true,
+      "locked": true,
+      "hidden": {
+       "sha256": "fa80acfa702b7f9a86e9583437d3759aacae9ae9de1b11fd50d27415702497b9",
+       "echo": {
+        "request": {
+         "event": 21,
+         "lag": 8,
+         "hide": true
+        },
+        "status": "hidden",
+        "events": [
+         21
+        ],
+        "rows": [
+         {
+          "event": 21,
+          "slot": 21,
+          "lag": 8,
+          "source_event": 13,
+          "gate": "free",
+          "old": 1,
+          "visible": null,
+          "recent": [
+           1,
+           1,
+           1,
+           1
+          ],
+          "entry": "free",
+          "tilt": [
+           0.0,
+           -0.0,
+           0.0
+          ],
+          "target": 0
+         }
+        ]
+       }
+      },
+      "visible": {
+       "sha256": "951e13e727ada385f7aa43520aa96c90625aab280f0f37aaac134275ca46147d",
+       "echo": {
+        "request": {
+         "event": 21,
+         "lag": 8,
+         "hide": false
+        },
+        "status": "offered",
+        "events": [
+         21
+        ],
+        "rows": [
+         {
+          "event": 21,
+          "slot": 21,
+          "lag": 8,
+          "source_event": 13,
+          "gate": "ornament",
+          "old": 1,
+          "visible": 1,
+          "recent": [
+           1,
+           1,
+           1,
+           1
+          ],
+          "entry": "ornament",
+          "tilt": [
+           0.0,
+           -0.4422148090768523,
+           0.4422148090768523
+          ],
+          "target": 0
+         }
+        ]
+       }
+      },
+      "changed": true,
+      "comparison": {
+       "prefix": true,
+       "complete_prior": true,
+       "fingers": true,
+       "clock": true,
+       "tempo": true,
+       "left": true,
+       "left_fingers": true,
+       "grips": true,
+       "omit": true,
+       "registration": true,
+       "bass": true,
+       "seed": true,
+       "before": true,
+       "attacks": false,
+       "distinct": 7,
+       "target": [
+        [
+         [
+          10,
+          74,
+          7.915
+         ],
+         [
+          16,
+          65,
+          12.664
+         ],
+         [
+          24,
+          69,
+          18.997
+         ]
+        ],
+        [
+         [
+          6,
+          74,
+          4.749
+         ],
+         [
+          11,
+          65,
+          8.707
+         ],
+         [
+          32,
+          67,
+          25.329
+         ],
+         [
+          164,
+          69,
+          129.81
+         ]
+        ]
+       ]
+      },
+      "activity": false,
+      "source_equal": true,
+      "clean": false
+     }
+    },
+    {
+     "event": 21,
+     "lag": 16,
+     "possible": true,
+     "locked": false,
+     "hidden": {
+      "sha256": "fa80acfa702b7f9a86e9583437d3759aacae9ae9de1b11fd50d27415702497b9",
+      "echo": {
+       "request": {
+        "event": 21,
+        "lag": 16,
+        "hide": true
+       },
+       "status": "hidden",
+       "events": [
+        21
+       ],
+       "rows": [
+        {
+         "event": 21,
+         "slot": 21,
+         "lag": 16,
+         "source_event": 5,
+         "gate": "free",
+         "old": 1,
+         "visible": null,
+         "recent": [
+          1,
+          1,
+          1,
+          1
+         ],
+         "entry": "free",
+         "tilt": [
+          0.0,
+          -0.0,
+          0.0
+         ],
+         "target": 0
+        }
+       ]
+      }
+     },
+     "visible": {
+      "sha256": "9dbf9b5a3011fad7ea9fad8612e90faed9c0686745210b6b31b7194da5fc62a9",
+      "echo": {
+       "request": {
+        "event": 21,
+        "lag": 16,
+        "hide": false
+       },
+       "status": "offered",
+       "events": [
+        21
+       ],
+       "rows": [
+        {
+         "event": 21,
+         "slot": 21,
+         "lag": 16,
+         "source_event": 5,
+         "gate": "ornament",
+         "old": 1,
+         "visible": 1,
+         "recent": [
+          1,
+          1,
+          1,
+          1
+         ],
+         "entry": "ornament",
+         "tilt": [
+          0.0,
+          -0.4422148090768523,
+          0.4422148090768523
+         ],
+         "target": 0
+        }
+       ]
+      }
+     },
+     "changed": true,
+     "comparison": {
+      "prefix": true,
+      "complete_prior": true,
+      "fingers": true,
+      "clock": true,
+      "tempo": false,
+      "left": true,
+      "left_fingers": true,
+      "grips": true,
+      "omit": true,
+      "registration": true,
+      "bass": true,
+      "seed": true,
+      "before": true,
+      "attacks": false,
+      "distinct": 7,
+      "target": [
+       [
+        [
+         10,
+         74,
+         7.915
+        ],
+        [
+         16,
+         65,
+         12.664
+        ],
+        [
+         24,
+         69,
+         18.997
+        ]
+       ],
+       [
+        [
+         6,
+         74,
+         4.749
+        ],
+        [
+         11,
+         65,
+         8.707
+        ],
+        [
+         32,
+         67,
+         25.329
+        ],
+        [
+         164,
+         69,
+         129.81
+        ]
+       ]
+      ]
+     },
+     "activity": false,
+     "source_equal": true,
+     "clean": false,
+     "locked_control": {
+      "event": 21,
+      "lag": 16,
+      "possible": true,
+      "locked": true,
+      "hidden": {
+       "sha256": "fa80acfa702b7f9a86e9583437d3759aacae9ae9de1b11fd50d27415702497b9",
+       "echo": {
+        "request": {
+         "event": 21,
+         "lag": 16,
+         "hide": true
+        },
+        "status": "hidden",
+        "events": [
+         21
+        ],
+        "rows": [
+         {
+          "event": 21,
+          "slot": 21,
+          "lag": 16,
+          "source_event": 5,
+          "gate": "free",
+          "old": 1,
+          "visible": null,
+          "recent": [
+           1,
+           1,
+           1,
+           1
+          ],
+          "entry": "free",
+          "tilt": [
+           0.0,
+           -0.0,
+           0.0
+          ],
+          "target": 0
+         }
+        ]
+       }
+      },
+      "visible": {
+       "sha256": "951e13e727ada385f7aa43520aa96c90625aab280f0f37aaac134275ca46147d",
+       "echo": {
+        "request": {
+         "event": 21,
+         "lag": 16,
+         "hide": false
+        },
+        "status": "offered",
+        "events": [
+         21
+        ],
+        "rows": [
+         {
+          "event": 21,
+          "slot": 21,
+          "lag": 16,
+          "source_event": 5,
+          "gate": "ornament",
+          "old": 1,
+          "visible": 1,
+          "recent": [
+           1,
+           1,
+           1,
+           1
+          ],
+          "entry": "ornament",
+          "tilt": [
+           0.0,
+           -0.4422148090768523,
+           0.4422148090768523
+          ],
+          "target": 0
+         }
+        ]
+       }
+      },
+      "changed": true,
+      "comparison": {
+       "prefix": true,
+       "complete_prior": true,
+       "fingers": true,
+       "clock": true,
+       "tempo": true,
+       "left": true,
+       "left_fingers": true,
+       "grips": true,
+       "omit": true,
+       "registration": true,
+       "bass": true,
+       "seed": true,
+       "before": true,
+       "attacks": false,
+       "distinct": 7,
+       "target": [
+        [
+         [
+          10,
+          74,
+          7.915
+         ],
+         [
+          16,
+          65,
+          12.664
+         ],
+         [
+          24,
+          69,
+          18.997
+         ]
+        ],
+        [
+         [
+          6,
+          74,
+          4.749
+         ],
+         [
+          11,
+          65,
+          8.707
+         ],
+         [
+          32,
+          67,
+          25.329
+         ],
+         [
+          164,
+          69,
+          129.81
+         ]
+        ]
+       ]
+      },
+      "activity": false,
+      "source_equal": true,
+      "clean": false
+     }
+    }
+   ]
+  },
+  {
+   "case": "long",
+   "seed": 25123,
+   "trials": [
+    {
+     "event": 18,
+     "lag": 8,
+     "possible": false,
+     "locked": false,
+     "hidden": {
+      "sha256": "43923dd827d304216cba8b2bf46dfc563cf57774b9d4ac45e8bb559eeca8b525",
+      "echo": {
+       "request": {
+        "event": 18,
+        "lag": 8,
+        "hide": true
+       },
+       "status": "hidden",
+       "events": [
+        18
+       ],
+       "rows": [
+        {
+         "event": 18,
+         "slot": 18,
+         "lag": 8,
+         "source_event": 10,
+         "gate": "free",
+         "old": 1,
+         "visible": null,
+         "recent": [
+          1,
+          1,
+          1,
+          1
+         ],
+         "entry": "free",
+         "tilt": [
+          0.0,
+          -0.0,
+          0.0
+         ],
+         "target": 1
+        }
+       ]
+      }
+     },
+     "visible": {
+      "sha256": "43923dd827d304216cba8b2bf46dfc563cf57774b9d4ac45e8bb559eeca8b525",
+      "echo": {
+       "request": {
+        "event": 18,
+        "lag": 8,
+        "hide": false
+       },
+       "status": "offered",
+       "events": [
+        18
+       ],
+       "rows": [
+        {
+         "event": 18,
+         "slot": 18,
+         "lag": 8,
+         "source_event": 10,
+         "gate": "free",
+         "old": 1,
+         "visible": 1,
+         "recent": [
+          1,
+          1,
+          1,
+          1
+         ],
+         "entry": "free",
+         "tilt": [
+          0.0,
+          -0.37092908827770354,
+          0.37092908827770354
+         ],
+         "target": 1
+        }
+       ]
+      }
+     },
+     "changed": false,
+     "comparison": {
+      "prefix": true,
+      "complete_prior": true,
+      "fingers": true,
+      "clock": true,
+      "tempo": true,
+      "left": true,
+      "left_fingers": true,
+      "grips": true,
+      "omit": true,
+      "registration": true,
+      "bass": true,
+      "seed": true,
+      "before": true,
+      "attacks": true,
+      "distinct": 0,
+      "target": [
+       [
+        [
+         18,
+         81,
+         14.74
+        ],
+        [
+         19,
+         84,
+         15.559
+        ],
+        [
+         70,
+         76,
+         57.322
+        ],
+        [
+         332,
+         72,
+         271.869
+        ],
+        [
+         605,
+         74,
+         495.423
+        ],
+        [
+         854,
+         76,
+         699.325
+        ],
+        [
+         1221,
+         77,
+         999.854
+        ],
+        [
+         1447,
+         76,
+         1184.921
+        ]
+       ],
+       [
+        [
+         18,
+         81,
+         14.74
+        ],
+        [
+         19,
+         84,
+         15.559
+        ],
+        [
+         70,
+         76,
+         57.322
+        ],
+        [
+         332,
+         72,
+         271.869
+        ],
+        [
+         605,
+         74,
+         495.423
+        ],
+        [
+         854,
+         76,
+         699.325
+        ],
+        [
+         1221,
+         77,
+         999.854
+        ],
+        [
+         1447,
+         76,
+         1184.921
+        ]
+       ]
+      ]
+     },
+     "activity": false,
+     "source_equal": true,
+     "clean": false
+    }
+   ]
+  }
+ ],
+ "declined": [],
+ "panel": "87e75818cfd358893b2a0b5b69a028afe02893bccab3f1ffc865b33eed98abcf"
+}

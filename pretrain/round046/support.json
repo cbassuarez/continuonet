@@ -1,0 +1,4802 @@
+{
+ "source": "fd1968383b9792f4b7f8a21fadaaf3d09c9d2d4a2f17ca7e6e24de6c026a3acb",
+ "before": {
+  "n": 14,
+  "due": 36,
+  "complete": 17,
+  "held": 26,
+  "ms80": 15,
+  "zero": 17,
+  "wrong": 5,
+  "kept": 94,
+  "marked": 30,
+  "orphan": 0
+ },
+ "after": {
+  "n": 14,
+  "due": 36,
+  "complete": 36,
+  "held": 36,
+  "ms80": 27,
+  "zero": 7,
+  "wrong": 0,
+  "kept": 75,
+  "marked": 30,
+  "orphan": 0
+ },
+ "details": [
+  {
+   "lower": [
+    [],
+    []
+   ],
+   "tempo": [
+    [],
+    []
+   ],
+   "before": {
+    "group": 40,
+    "index": 10,
+    "sha": "188d41cc16c5d9f7060455e3edf9c996780848a079221982543ecf7a236e7a2a",
+    "joins": [
+     {
+      "slot": 6,
+      "role": "repeat",
+      "start": 7680,
+      "join": 9600,
+      "stop": 11520,
+      "issues": [
+       "ranks",
+       "tie",
+       "third",
+       "coverage"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 69,
+      "held": null,
+      "overlap": [
+       0,
+       0
+      ],
+      "ms80": false,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [],
+      "downbeat": [
+       64,
+       76
+      ],
+      "probe": [
+       64,
+       69,
+       76
+      ]
+     },
+     {
+      "slot": 14,
+      "role": "repeat",
+      "start": 19200,
+      "join": 21120,
+      "stop": 23040,
+      "issues": [
+       "tie"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 69,
+      "held": null,
+      "overlap": [
+       0,
+       0
+      ],
+      "ms80": false,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       61,
+       64,
+       69
+      ],
+      "before": [],
+      "downbeat": [
+       61
+      ],
+      "probe": [
+       61,
+       64,
+       69
+      ]
+     },
+     {
+      "slot": 22,
+      "role": "finish",
+      "start": 30720,
+      "join": 32640,
+      "stop": 34560,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 34531,
+       "finger": 5,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 30477,
+       "track": 2
+      },
+      "overlap": [
+       1923.1392833333334,
+       1856.2794239583334
+      ],
+      "ms80": true,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       61,
+       64,
+       69
+      ],
+      "before": [
+       62,
+       67,
+       69
+      ],
+      "downbeat": [
+       69
+      ],
+      "probe": [
+       61,
+       64,
+       69
+      ]
+     }
+    ],
+    "kept": 7,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "turnaround",
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "turnaround",
+      15,
+      16,
+      "cantizans",
+      0,
+      61,
+      62
+     ]
+    ]
+   },
+   "after": {
+    "group": 40,
+    "index": 10,
+    "sha": "a886070a9ee04a3f158ab32b70bba0943166549c19071210c153d0fc46fa651c",
+    "joins": [
+     {
+      "slot": 6,
+      "role": "repeat",
+      "start": 7680,
+      "join": 9600,
+      "stop": 11520,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 13102,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 9387,
+       "track": 2,
+       "transfer": {
+        "end": 11386,
+        "fingers": [
+         3,
+         2
+        ],
+        "start": 11337
+       }
+      },
+      "overlap": [
+       0,
+       1194.932115625
+      ],
+      "ms80": false,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     },
+     {
+      "slot": 14,
+      "role": "repeat",
+      "start": 19200,
+      "join": 21120,
+      "stop": 23040,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 24960,
+       "finger": 5,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 20880,
+       "track": 2
+      },
+      "overlap": [
+       52.182577083333335,
+       262.33263125
+      ],
+      "ms80": false,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       61,
+       64,
+       69
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       61,
+       69
+      ],
+      "probe": [
+       61,
+       64,
+       69
+      ]
+     },
+     {
+      "slot": 22,
+      "role": "finish",
+      "start": 30720,
+      "join": 32640,
+      "stop": 34560,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 34531,
+       "finger": 4,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 30720,
+       "track": 2
+      },
+      "overlap": [
+       1910.7585583333334,
+       1854.275884375
+      ],
+      "ms80": true,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       61,
+       64,
+       69
+      ],
+      "before": [
+       67,
+       69
+      ],
+      "downbeat": [
+       69
+      ],
+      "probe": [
+       61,
+       64,
+       69
+      ]
+     }
+    ],
+    "kept": 5,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "turnaround",
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "turnaround",
+      15,
+      16,
+      "cantizans",
+      0,
+      61,
+      62
+     ]
+    ]
+   }
+  },
+  {
+   "lower": [
+    [],
+    []
+   ],
+   "tempo": [
+    [],
+    []
+   ],
+   "before": {
+    "group": 40,
+    "index": 14,
+    "sha": "6f6ad7dde1dc03e1bd0554b56ac68392a853d3a1665054614d21825dd31f2d8f",
+    "joins": [
+     {
+      "slot": 6,
+      "role": "repeat",
+      "start": 7680,
+      "join": 9600,
+      "stop": 11520,
+      "issues": [
+       "ranks",
+       "tie",
+       "third",
+       "coverage"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 69,
+      "held": null,
+      "overlap": [
+       0,
+       0
+      ],
+      "ms80": false,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [],
+      "downbeat": [
+       64,
+       76
+      ],
+      "probe": [
+       64,
+       69,
+       76
+      ]
+     },
+     {
+      "slot": 14,
+      "role": "repeat",
+      "start": 19200,
+      "join": 21120,
+      "stop": 23040,
+      "issues": [
+       "tie"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 69,
+      "held": null,
+      "overlap": [
+       0,
+       0
+      ],
+      "ms80": false,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       61,
+       64,
+       69
+      ],
+      "before": [],
+      "downbeat": [
+       61,
+       69
+      ],
+      "probe": [
+       61,
+       64,
+       69
+      ]
+     },
+     {
+      "slot": 22,
+      "role": "finish",
+      "start": 30720,
+      "join": 32640,
+      "stop": 34560,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 34531,
+       "finger": 5,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 30475,
+       "track": 2
+      },
+      "overlap": [
+       1943.3884875,
+       1992.361078125
+      ],
+      "ms80": true,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       61,
+       64,
+       69
+      ],
+      "before": [
+       62,
+       67,
+       69
+      ],
+      "downbeat": [
+       69
+      ],
+      "probe": [
+       61,
+       64,
+       69
+      ]
+     }
+    ],
+    "kept": 6,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "turnaround",
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "turnaround",
+      15,
+      16,
+      "cantizans",
+      0,
+      61,
+      62
+     ]
+    ]
+   },
+   "after": {
+    "group": 40,
+    "index": 14,
+    "sha": "2a12526af7ddfedf02ea802fb53e124412a79af237a09ba44e26f75617a6ccc1",
+    "joins": [
+     {
+      "slot": 6,
+      "role": "repeat",
+      "start": 7680,
+      "join": 9600,
+      "stop": 11520,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 13354,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 9387,
+       "track": 2
+      },
+      "overlap": [
+       0,
+       1461.182521875
+      ],
+      "ms80": false,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     },
+     {
+      "slot": 14,
+      "role": "repeat",
+      "start": 19200,
+      "join": 21120,
+      "stop": 23040,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 24960,
+       "finger": 5,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 20880,
+       "track": 2
+      },
+      "overlap": [
+       102.04646666666666,
+       1523.842896875
+      ],
+      "ms80": true,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       61,
+       64,
+       69
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       61,
+       69
+      ],
+      "probe": [
+       61,
+       64,
+       69
+      ]
+     },
+     {
+      "slot": 22,
+      "role": "finish",
+      "start": 30720,
+      "join": 32640,
+      "stop": 34560,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 34531,
+       "finger": 5,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 30475,
+       "track": 2
+      },
+      "overlap": [
+       1939.2580125,
+       1992.361078125
+      ],
+      "ms80": true,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       61,
+       64,
+       69
+      ],
+      "before": [
+       62,
+       67,
+       69
+      ],
+      "downbeat": [
+       69
+      ],
+      "probe": [
+       61,
+       64,
+       69
+      ]
+     }
+    ],
+    "kept": 4,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "turnaround",
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "turnaround",
+      15,
+      16,
+      "cantizans",
+      0,
+      61,
+      62
+     ]
+    ]
+   }
+  },
+  {
+   "lower": [
+    [],
+    []
+   ],
+   "tempo": [
+    [],
+    []
+   ],
+   "before": {
+    "group": 40,
+    "index": 41,
+    "sha": "23a5dcfdbc633d8142e59c7cfc5b2e7808a5e7dea60df38780bd5a99c2124e68",
+    "joins": [
+     {
+      "slot": 5,
+      "role": "repeat",
+      "start": 5760,
+      "join": 7680,
+      "stop": 8640,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 8448,
+       "finger": 1,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 3858,
+       "track": 2
+      },
+      "overlap": [
+       317.92343125,
+       23.6944375
+      ],
+      "ms80": false,
+      "source": [
+       69,
+       74,
+       79
+      ],
+      "destination": [
+       69,
+       72,
+       76
+      ],
+      "before": [
+       69,
+       74
+      ],
+      "downbeat": [
+       69
+      ],
+      "probe": [
+       69,
+       72
+      ]
+     },
+     {
+      "slot": 12,
+      "role": "repeat",
+      "start": 14400,
+      "join": 16320,
+      "stop": 17280,
+      "issues": [
+       "ranks",
+       "tie",
+       "coverage"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 69,
+      "held": null,
+      "overlap": [
+       0,
+       0
+      ],
+      "ms80": false,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       64,
+       69,
+       72
+      ],
+      "before": [],
+      "downbeat": [
+       64
+      ],
+      "probe": [
+       64,
+       69,
+       72
+      ]
+     },
+     {
+      "slot": 19,
+      "role": "finish",
+      "start": 23040,
+      "join": 24960,
+      "stop": 25920,
+      "issues": [
+       "ranks",
+       "coverage"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 69,
+      "held": {
+       "end": 28757,
+       "finger": 4,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 24056,
+       "track": 2
+      },
+      "overlap": [
+       51.91288541666667,
+       0
+      ],
+      "ms80": false,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       64,
+       69,
+       72
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       64,
+       69
+      ],
+      "probe": [
+       64,
+       69,
+       72
+      ]
+     }
+    ],
+    "kept": 8,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "turnaround",
+      13,
+      14,
+      "tenorizans",
+      0,
+      64,
+      62
+     ]
+    ]
+   },
+   "after": {
+    "group": 40,
+    "index": 41,
+    "sha": "c948b88a5b2db279dc42e37b1d7804b86ac0be5b6a4f5963a5f468617d40a5fa",
+    "joins": [
+     {
+      "slot": 5,
+      "role": "repeat",
+      "start": 5760,
+      "join": 7680,
+      "stop": 8640,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 8787,
+       "finger": 1,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 3858,
+       "track": 2
+      },
+      "overlap": [
+       317.92343125,
+       572.6155729166667
+      ],
+      "ms80": true,
+      "source": [
+       69,
+       74,
+       79
+      ],
+      "destination": [
+       69,
+       72,
+       76
+      ],
+      "before": [
+       69,
+       74
+      ],
+      "downbeat": [
+       69
+      ],
+      "probe": [
+       69,
+       72,
+       76
+      ]
+     },
+     {
+      "slot": 12,
+      "role": "repeat",
+      "start": 14400,
+      "join": 16320,
+      "stop": 17280,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 17199,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 16046,
+       "track": 2
+      },
+      "overlap": [
+       0,
+       328.7783
+      ],
+      "ms80": false,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       72
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       64,
+       69
+      ],
+      "probe": [
+       64,
+       69,
+       72
+      ]
+     },
+     {
+      "slot": 19,
+      "role": "finish",
+      "start": 23040,
+      "join": 24960,
+      "stop": 25920,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 25910,
+       "finger": 4,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 21377,
+       "track": 2
+      },
+      "overlap": [
+       1233.8199479166667,
+       598.1029083333333
+      ],
+      "ms80": true,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       60,
+       64,
+       69
+      ],
+      "before": [
+       62,
+       69
+      ],
+      "downbeat": [
+       69
+      ],
+      "probe": [
+       60,
+       64,
+       69
+      ]
+     }
+    ],
+    "kept": 6,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "turnaround",
+      13,
+      14,
+      "tenorizans",
+      0,
+      64,
+      62
+     ]
+    ]
+   }
+  },
+  {
+   "lower": [
+    [],
+    []
+   ],
+   "tempo": [
+    [],
+    []
+   ],
+   "before": {
+    "group": 40,
+    "index": 44,
+    "sha": "5792051d5c3af5f1883430c0dc5647a7e158212ed22970c5b55398f5b0ded5fb",
+    "joins": [
+     {
+      "slot": 5,
+      "role": "repeat",
+      "start": 5760,
+      "join": 7680,
+      "stop": 8640,
+      "issues": [
+       "third"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 69,
+      "held": {
+       "end": 8442,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 3892,
+       "track": 2
+      },
+      "overlap": [
+       290.989115625,
+       32.51980416666667
+      ],
+      "ms80": false,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69
+      ],
+      "probe": [
+       64,
+       69
+      ]
+     },
+     {
+      "slot": 12,
+      "role": "repeat",
+      "start": 14400,
+      "join": 16320,
+      "stop": 17280,
+      "issues": [
+       "ranks",
+       "tie"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 57,
+      "held": null,
+      "overlap": [
+       0,
+       0
+      ],
+      "ms80": false,
+      "source": [
+       57,
+       62,
+       67
+      ],
+      "destination": [
+       61,
+       64,
+       69
+      ],
+      "before": [],
+      "downbeat": [
+       61,
+       64
+      ],
+      "probe": [
+       61,
+       64,
+       69
+      ]
+     },
+     {
+      "slot": 19,
+      "role": "finish",
+      "start": 23040,
+      "join": 24960,
+      "stop": 25920,
+      "issues": [
+       "ranks",
+       "coverage"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 69,
+      "held": {
+       "end": 25758,
+       "finger": 4,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 24611,
+       "track": 2
+      },
+      "overlap": [
+       146.01305833333333,
+       0
+      ],
+      "ms80": false,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       64,
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     }
+    ],
+    "kept": 9,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "terminal",
+      20,
+      21,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "turnaround",
+      6,
+      7,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "turnaround",
+      13,
+      14,
+      "cantizans",
+      0,
+      61,
+      62
+     ]
+    ]
+   },
+   "after": {
+    "group": 40,
+    "index": 44,
+    "sha": "311977c1871fc612eb25b50d1636a1df17b3e8579b61df120d90bf96e24736c2",
+    "joins": [
+     {
+      "slot": 5,
+      "role": "repeat",
+      "start": 5760,
+      "join": 7680,
+      "stop": 8640,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 11520,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 3892,
+       "track": 2
+      },
+      "overlap": [
+       290.989115625,
+       657.0478614583334
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     },
+     {
+      "slot": 12,
+      "role": "repeat",
+      "start": 14400,
+      "join": 16320,
+      "stop": 17280,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 17724,
+       "finger": 5,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 16077,
+       "track": 2
+      },
+      "overlap": [
+       61.217275,
+       716.49164375
+      ],
+      "ms80": false,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       61,
+       64,
+       69
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       61,
+       69
+      ],
+      "probe": [
+       61,
+       64,
+       69
+      ]
+     },
+     {
+      "slot": 19,
+      "role": "finish",
+      "start": 23040,
+      "join": 24960,
+      "stop": 25920,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 28757,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 23040,
+       "track": 2
+      },
+      "overlap": [
+       146.75802291666668,
+       795.29296875
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     }
+    ],
+    "kept": 7,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "terminal",
+      20,
+      21,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "turnaround",
+      6,
+      7,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "turnaround",
+      13,
+      14,
+      "cantizans",
+      0,
+      61,
+      62
+     ]
+    ]
+   }
+  },
+  {
+   "lower": [
+    [],
+    []
+   ],
+   "tempo": [
+    [],
+    []
+   ],
+   "before": {
+    "group": 40,
+    "index": 47,
+    "sha": "0084fafe5c308b3bd87abaf0c38038f464e5b6b9964a60ff3a3aa0e7d4e685e6",
+    "joins": [
+     {
+      "slot": 5,
+      "role": "repeat",
+      "start": 5760,
+      "join": 7680,
+      "stop": 8640,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 8455,
+       "finger": 1,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 3893,
+       "track": 2
+      },
+      "overlap": [
+       677.2836979166667,
+       507.7885625
+      ],
+      "ms80": true,
+      "source": [
+       69,
+       74,
+       79
+      ],
+      "destination": [
+       69,
+       72,
+       76
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       76
+      ],
+      "probe": [
+       69,
+       72,
+       76
+      ]
+     },
+     {
+      "slot": 12,
+      "role": "repeat",
+      "start": 14400,
+      "join": 16320,
+      "stop": 17280,
+      "issues": [
+       "third"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 57,
+      "held": {
+       "end": 17504,
+       "finger": 1,
+       "hand": "R",
+       "pitch": 57,
+       "tick": 14429,
+       "track": 2
+      },
+      "overlap": [
+       653.64219375,
+       399.313715625
+      ],
+      "ms80": false,
+      "source": [
+       57,
+       62,
+       67
+      ],
+      "destination": [
+       57,
+       60,
+       64
+      ],
+      "before": [
+       57
+      ],
+      "downbeat": [
+       57,
+       60
+      ],
+      "probe": [
+       57,
+       58,
+       64
+      ]
+     },
+     {
+      "slot": 19,
+      "role": "finish",
+      "start": 23040,
+      "join": 24960,
+      "stop": 25920,
+      "issues": [
+       "ranks",
+       "tie",
+       "coverage"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 69,
+      "held": null,
+      "overlap": [
+       0,
+       0
+      ],
+      "ms80": false,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       64,
+       69,
+       72
+      ],
+      "before": [],
+      "downbeat": [
+       64
+      ],
+      "probe": [
+       64,
+       69,
+       72
+      ]
+     }
+    ],
+    "kept": 6,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "terminal",
+      20,
+      21,
+      "tenorizans",
+      0,
+      64,
+      62
+     ],
+     [
+      "turnaround",
+      6,
+      7,
+      "tenorizans",
+      2,
+      76,
+      74
+     ]
+    ]
+   },
+   "after": {
+    "group": 40,
+    "index": 47,
+    "sha": "4d3aadc907327f0b8cd14fb8a75b4c3d6f9bc200d3579ace635ab5ebddf30581",
+    "joins": [
+     {
+      "slot": 5,
+      "role": "repeat",
+      "start": 5760,
+      "join": 7680,
+      "stop": 8640,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 11482,
+       "finger": 1,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 3893,
+       "track": 2,
+       "transfer": {
+        "end": 7790,
+        "fingers": [
+         1,
+         2
+        ],
+        "start": 7740
+       }
+      },
+      "overlap": [
+       250.238503125,
+       725.2992395833334
+      ],
+      "ms80": true,
+      "source": [
+       69,
+       74,
+       79
+      ],
+      "destination": [
+       69,
+       72,
+       76
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       72,
+       76
+      ],
+      "probe": [
+       69,
+       72,
+       76
+      ]
+     },
+     {
+      "slot": 12,
+      "role": "repeat",
+      "start": 14400,
+      "join": 16320,
+      "stop": 17280,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 57,
+      "held": {
+       "end": 17504,
+       "finger": 1,
+       "hand": "R",
+       "pitch": 57,
+       "tick": 14400,
+       "track": 2
+      },
+      "overlap": [
+       660.8567875,
+       653.756709375
+      ],
+      "ms80": true,
+      "source": [
+       57,
+       62,
+       67
+      ],
+      "destination": [
+       57,
+       60,
+       64
+      ],
+      "before": [
+       57,
+       67
+      ],
+      "downbeat": [
+       57
+      ],
+      "probe": [
+       57,
+       60,
+       64
+      ]
+     },
+     {
+      "slot": 19,
+      "role": "finish",
+      "start": 23040,
+      "join": 24960,
+      "stop": 25920,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 25877,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 24367,
+       "track": 2,
+       "transfer": {
+        "end": 25202,
+        "fingers": [
+         2,
+         3
+        ],
+        "start": 25156
+       }
+      },
+      "overlap": [
+       0,
+       309.719375
+      ],
+      "ms80": false,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       72
+      ],
+      "before": [
+       69,
+       74
+      ],
+      "downbeat": [
+       64,
+       69
+      ],
+      "probe": [
+       64,
+       69,
+       72
+      ]
+     }
+    ],
+    "kept": 5,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "terminal",
+      20,
+      21,
+      "tenorizans",
+      0,
+      64,
+      62
+     ],
+     [
+      "turnaround",
+      6,
+      7,
+      "tenorizans",
+      2,
+      76,
+      74
+     ]
+    ]
+   }
+  },
+  {
+   "lower": [
+    [],
+    []
+   ],
+   "tempo": [
+    [],
+    []
+   ],
+   "before": {
+    "group": 40,
+    "index": 77,
+    "sha": "7c2dd6957e99388c47fd94c46ea663265186afaea1aacbd7c76d12a19450f0ea",
+    "joins": [
+     {
+      "slot": 6,
+      "role": "repeat",
+      "start": 8640,
+      "join": 11040,
+      "stop": 11520,
+      "issues": [
+       "tie"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 69,
+      "held": null,
+      "overlap": [
+       0,
+       0
+      ],
+      "ms80": false,
+      "source": [
+       69,
+       74,
+       79
+      ],
+      "destination": [
+       69,
+       72,
+       76
+      ],
+      "before": [],
+      "downbeat": [
+       69
+      ],
+      "probe": [
+       69,
+       72,
+       76
+      ]
+     },
+     {
+      "slot": 14,
+      "role": "finish",
+      "start": 20160,
+      "join": 22560,
+      "stop": 23040,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 22894,
+       "finger": 1,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 17345,
+       "track": 2
+      },
+      "overlap": [
+       469.90652083333333,
+       334.40149583333334
+      ],
+      "ms80": true,
+      "source": [
+       69,
+       74,
+       79
+      ],
+      "destination": [
+       69,
+       72,
+       76
+      ],
+      "before": [
+       69,
+       79
+      ],
+      "downbeat": [
+       69,
+       72,
+       76
+      ],
+      "probe": [
+       69,
+       72,
+       76
+      ]
+     }
+    ],
+    "kept": 8,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "terminal",
+      15,
+      16,
+      "tenorizans",
+      2,
+      76,
+      74
+     ]
+    ]
+   },
+   "after": {
+    "group": 40,
+    "index": 77,
+    "sha": "a91329530c619db981bc0a1fb46ab6ee5eb3e7865c80ca3ef64d68aac9756b9d",
+    "joins": [
+     {
+      "slot": 6,
+      "role": "repeat",
+      "start": 8640,
+      "join": 11040,
+      "stop": 11520,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 11672,
+       "finger": 1,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 5839,
+       "track": 2
+      },
+      "overlap": [
+       1027.4211354166666,
+       388.1850375
+      ],
+      "ms80": true,
+      "source": [
+       69,
+       74,
+       79
+      ],
+      "destination": [
+       69,
+       72,
+       76
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       72
+      ],
+      "probe": [
+       69,
+       72,
+       76
+      ]
+     },
+     {
+      "slot": 14,
+      "role": "finish",
+      "start": 20160,
+      "join": 22560,
+      "stop": 23040,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 25762,
+       "finger": 1,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 17345,
+       "track": 2,
+       "transfer": {
+        "end": 21835,
+        "fingers": [
+         1,
+         2
+        ],
+        "start": 21784
+       }
+      },
+      "overlap": [
+       1522.7448541666668,
+       334.40149583333334
+      ],
+      "ms80": true,
+      "source": [
+       69,
+       74,
+       79
+      ],
+      "destination": [
+       69,
+       72,
+       76
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       72,
+       76
+      ],
+      "probe": [
+       69,
+       72,
+       76
+      ]
+     }
+    ],
+    "kept": 7,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "terminal",
+      15,
+      16,
+      "tenorizans",
+      2,
+      76,
+      74
+     ]
+    ]
+   }
+  },
+  {
+   "lower": [
+    [
+     {
+      "end": 19176,
+      "finger": 1,
+      "hand": "L",
+      "pitch": 50,
+      "tick": 18720,
+      "track": 0
+     }
+    ],
+    [
+     {
+      "end": 19188,
+      "finger": 1,
+      "hand": "L",
+      "pitch": 50,
+      "tick": 18720,
+      "track": 0
+     }
+    ]
+   ],
+   "tempo": [
+    [
+     [
+      17280,
+      851876
+     ],
+     [
+      18720,
+      1073986
+     ],
+     [
+      19200,
+      1077867
+     ]
+    ],
+    [
+     [
+      17280,
+      848295
+     ],
+     [
+      18720,
+      1096173
+     ],
+     [
+      19200,
+      1078486
+     ]
+    ]
+   ],
+   "before": {
+    "group": 40,
+    "index": 120,
+    "sha": "6cf234be924e7ee2abe518ecdd06e62483351d39a3a837ce439cb239b26106d2",
+    "joins": [
+     {
+      "slot": 5,
+      "role": "repeat",
+      "start": 7680,
+      "join": 9120,
+      "stop": 9600,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 74,
+      "held": {
+       "end": 10625,
+       "finger": 5,
+       "hand": "R",
+       "pitch": 74,
+       "tick": 5500,
+       "track": 2
+      },
+      "overlap": [
+       142.98807708333334,
+       118.32945208333334
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       72,
+       74
+      ],
+      "destination": [
+       66,
+       69,
+       74
+      ],
+      "before": [
+       72,
+       74
+      ],
+      "downbeat": [
+       66,
+       74
+      ],
+      "probe": [
+       66,
+       69,
+       74
+      ]
+     },
+     {
+      "slot": 12,
+      "role": "finish",
+      "start": 17280,
+      "join": 18720,
+      "stop": 19200,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 74,
+      "held": {
+       "end": 21091,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 74,
+       "tick": 16800,
+       "track": 2
+      },
+      "overlap": [
+       988.5311083333333,
+       359.11406875
+      ],
+      "ms80": true,
+      "source": [
+       72,
+       74,
+       79
+      ],
+      "destination": [
+       69,
+       74,
+       78
+      ],
+      "before": [
+       74
+      ],
+      "downbeat": [
+       74,
+       78
+      ],
+      "probe": [
+       69,
+       74,
+       78
+      ]
+     }
+    ],
+    "kept": 4,
+    "wrong": [
+     {
+      "prior": [
+       12,
+       0,
+       67
+      ],
+      "tick": 17280,
+      "assigned": 72,
+      "attacked": true,
+      "witnessed": true,
+      "linked": true
+     }
+    ],
+    "orphan": [],
+    "marked": [
+     [
+      "terminal",
+      13,
+      14,
+      "cantizans",
+      2,
+      78,
+      79
+     ],
+     [
+      "turnaround",
+      6,
+      7,
+      "cantizans",
+      0,
+      66,
+      67
+     ]
+    ]
+   },
+   "after": {
+    "group": 40,
+    "index": 120,
+    "sha": "d260e4a3d33433d387c9977f4864d5bf38e03db4f2d3d7132c2d9c1c8853b75f",
+    "joins": [
+     {
+      "slot": 5,
+      "role": "repeat",
+      "start": 7680,
+      "join": 9120,
+      "stop": 9600,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 74,
+      "held": {
+       "end": 10625,
+       "finger": 5,
+       "hand": "R",
+       "pitch": 74,
+       "tick": 5500,
+       "track": 2
+      },
+      "overlap": [
+       142.98807708333334,
+       118.32945208333334
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       72,
+       74
+      ],
+      "destination": [
+       66,
+       69,
+       74
+      ],
+      "before": [
+       72,
+       74
+      ],
+      "downbeat": [
+       66,
+       74
+      ],
+      "probe": [
+       66,
+       69,
+       74
+      ]
+     },
+     {
+      "slot": 12,
+      "role": "finish",
+      "start": 17280,
+      "join": 18720,
+      "stop": 19200,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 74,
+      "held": {
+       "end": 21091,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 74,
+       "tick": 16800,
+       "track": 2
+      },
+      "overlap": [
+       846.52771875,
+       366.532846875
+      ],
+      "ms80": true,
+      "source": [
+       72,
+       74,
+       79
+      ],
+      "destination": [
+       69,
+       74,
+       78
+      ],
+      "before": [
+       74,
+       79
+      ],
+      "downbeat": [
+       74,
+       78
+      ],
+      "probe": [
+       69,
+       74,
+       78
+      ]
+     }
+    ],
+    "kept": 4,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "terminal",
+      13,
+      14,
+      "cantizans",
+      2,
+      78,
+      79
+     ],
+     [
+      "turnaround",
+      6,
+      7,
+      "cantizans",
+      0,
+      66,
+      67
+     ]
+    ]
+   }
+  },
+  {
+   "lower": [
+    [],
+    []
+   ],
+   "tempo": [
+    [],
+    []
+   ],
+   "before": {
+    "group": 40,
+    "index": 124,
+    "sha": "f5d44f5050b4cf6931efe8fd5308d6ed172572690adaf3b841e154de76ddf039",
+    "joins": [
+     {
+      "slot": 5,
+      "role": "repeat",
+      "start": 7680,
+      "join": 9120,
+      "stop": 9600,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 74,
+      "held": {
+       "end": 11520,
+       "finger": 5,
+       "hand": "R",
+       "pitch": 74,
+       "tick": 5500,
+       "track": 2
+      },
+      "overlap": [
+       148.14610833333333,
+       424.81665625
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       72,
+       74
+      ],
+      "destination": [
+       66,
+       69,
+       74
+      ],
+      "before": [
+       72,
+       74
+      ],
+      "downbeat": [
+       66,
+       74
+      ],
+      "probe": [
+       66,
+       69,
+       74
+      ]
+     },
+     {
+      "slot": 12,
+      "role": "finish",
+      "start": 17280,
+      "join": 18720,
+      "stop": 19200,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 74,
+      "held": {
+       "end": 21091,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 74,
+       "tick": 16800,
+       "track": 2
+      },
+      "overlap": [
+       1139.4108385416666,
+       481.87577708333333
+      ],
+      "ms80": true,
+      "source": [
+       72,
+       74,
+       79
+      ],
+      "destination": [
+       69,
+       74,
+       78
+      ],
+      "before": [
+       74
+      ],
+      "downbeat": [
+       74,
+       78
+      ],
+      "probe": [
+       69,
+       74,
+       78
+      ]
+     }
+    ],
+    "kept": 5,
+    "wrong": [
+     {
+      "prior": [
+       12,
+       0,
+       67
+      ],
+      "tick": 17280,
+      "assigned": 72,
+      "attacked": true,
+      "witnessed": true,
+      "linked": true
+     }
+    ],
+    "orphan": [],
+    "marked": [
+     [
+      "terminal",
+      13,
+      14,
+      "cantizans",
+      2,
+      78,
+      79
+     ],
+     [
+      "turnaround",
+      6,
+      7,
+      "cantizans",
+      0,
+      66,
+      67
+     ]
+    ]
+   },
+   "after": {
+    "group": 40,
+    "index": 124,
+    "sha": "1a8dbb0e3a1fcb37cf72d17687a80a6a3943828d5477e8d74663eba090c4d68d",
+    "joins": [
+     {
+      "slot": 5,
+      "role": "repeat",
+      "start": 7680,
+      "join": 9120,
+      "stop": 9600,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 74,
+      "held": {
+       "end": 11520,
+       "finger": 5,
+       "hand": "R",
+       "pitch": 74,
+       "tick": 5500,
+       "track": 2
+      },
+      "overlap": [
+       148.14610833333333,
+       424.81665625
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       72,
+       74
+      ],
+      "destination": [
+       66,
+       69,
+       74
+      ],
+      "before": [
+       72,
+       74
+      ],
+      "downbeat": [
+       66,
+       74
+      ],
+      "probe": [
+       66,
+       69,
+       74
+      ]
+     },
+     {
+      "slot": 12,
+      "role": "finish",
+      "start": 17280,
+      "join": 18720,
+      "stop": 19200,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 74,
+      "held": {
+       "end": 21091,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 74,
+       "tick": 16800,
+       "track": 2
+      },
+      "overlap": [
+       429.16330416666665,
+       481.87577708333333
+      ],
+      "ms80": true,
+      "source": [
+       72,
+       74,
+       79
+      ],
+      "destination": [
+       69,
+       74,
+       78
+      ],
+      "before": [
+       74
+      ],
+      "downbeat": [
+       74,
+       78
+      ],
+      "probe": [
+       69,
+       74,
+       78
+      ]
+     }
+    ],
+    "kept": 5,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "terminal",
+      13,
+      14,
+      "cantizans",
+      2,
+      78,
+      79
+     ],
+     [
+      "turnaround",
+      6,
+      7,
+      "cantizans",
+      0,
+      66,
+      67
+     ]
+    ]
+   }
+  },
+  {
+   "lower": [
+    [],
+    []
+   ],
+   "tempo": [
+    [],
+    []
+   ],
+   "before": {
+    "group": 45,
+    "index": 8,
+    "sha": "0251c748feda0dc87716e157d39a31db09e0bea063ea12be8ee4542562244df1",
+    "joins": [
+     {
+      "slot": 5,
+      "role": "repeat",
+      "start": 7680,
+      "join": 8640,
+      "stop": 11520,
+      "issues": [
+       "ranks",
+       "third",
+       "coverage"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 62,
+      "held": {
+       "end": 12659,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 62,
+       "tick": 7814,
+       "track": 2,
+       "transfer": {
+        "end": 10324,
+        "fingers": [
+         3,
+         2
+        ],
+        "start": 10268
+       }
+      },
+      "overlap": [
+       609.425503125,
+       0
+      ],
+      "ms80": false,
+      "source": [
+       55,
+       60,
+       62
+      ],
+      "destination": [
+       57,
+       62,
+       66
+      ],
+      "before": [
+       62
+      ],
+      "downbeat": [
+       62,
+       69
+      ],
+      "probe": [
+       57,
+       62,
+       69
+      ]
+     },
+     {
+      "slot": 12,
+      "role": "repeat",
+      "start": 19200,
+      "join": 20160,
+      "stop": 23040,
+      "issues": [
+       "third"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 62,
+      "held": {
+       "end": 22160,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 62,
+       "tick": 17487,
+       "track": 2
+      },
+      "overlap": [
+       119.31523125,
+       57.66866666666667
+      ],
+      "ms80": false,
+      "source": [
+       60,
+       62,
+       67
+      ],
+      "destination": [
+       57,
+       62,
+       66
+      ],
+      "before": [
+       60,
+       62
+      ],
+      "downbeat": [
+       62,
+       69
+      ],
+      "probe": [
+       57,
+       62,
+       69
+      ]
+     },
+     {
+      "slot": 19,
+      "role": "finish",
+      "start": 30720,
+      "join": 31680,
+      "stop": 34560,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 62,
+      "held": {
+       "end": 34517,
+       "finger": 1,
+       "hand": "R",
+       "pitch": 62,
+       "tick": 28864,
+       "track": 2
+      },
+      "overlap": [
+       697.686240625,
+       2262.50715625
+      ],
+      "ms80": true,
+      "source": [
+       62,
+       67,
+       72
+      ],
+      "destination": [
+       62,
+       66,
+       69
+      ],
+      "before": [
+       62
+      ],
+      "downbeat": [
+       62
+      ],
+      "probe": [
+       62,
+       66,
+       69
+      ]
+     }
+    ],
+    "kept": 9,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "turnaround",
+      6,
+      7,
+      "cantizans",
+      2,
+      66,
+      67
+     ],
+     [
+      "turnaround",
+      13,
+      14,
+      "cantizans",
+      2,
+      66,
+      67
+     ]
+    ]
+   },
+   "after": {
+    "group": 45,
+    "index": 8,
+    "sha": "12042638518f9a0253d51766334c5b7caf7b9ef8cab7b27df9a5c13a6f3b1736",
+    "joins": [
+     {
+      "slot": 5,
+      "role": "repeat",
+      "start": 7680,
+      "join": 8640,
+      "stop": 11520,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 62,
+      "held": {
+       "end": 12646,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 62,
+       "tick": 7406,
+       "track": 2
+      },
+      "overlap": [
+       609.425503125,
+       1559.052125
+      ],
+      "ms80": true,
+      "source": [
+       60,
+       62,
+       67
+      ],
+      "destination": [
+       57,
+       62,
+       66
+      ],
+      "before": [
+       62
+      ],
+      "downbeat": [
+       62,
+       66
+      ],
+      "probe": [
+       57,
+       62,
+       66
+      ]
+     },
+     {
+      "slot": 12,
+      "role": "repeat",
+      "start": 19200,
+      "join": 20160,
+      "stop": 23040,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 62,
+      "held": {
+       "end": 24845,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 62,
+       "tick": 19715,
+       "track": 2
+      },
+      "overlap": [
+       0,
+       1954.9678
+      ],
+      "ms80": false,
+      "source": [
+       60,
+       62,
+       67
+      ],
+      "destination": [
+       57,
+       62,
+       66
+      ],
+      "before": [
+       62
+      ],
+      "downbeat": [
+       62,
+       66
+      ],
+      "probe": [
+       57,
+       62,
+       66
+      ]
+     },
+     {
+      "slot": 19,
+      "role": "finish",
+      "start": 30720,
+      "join": 31680,
+      "stop": 34560,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 62,
+      "held": {
+       "end": 34517,
+       "finger": 1,
+       "hand": "R",
+       "pitch": 62,
+       "tick": 28803,
+       "track": 2
+      },
+      "overlap": [
+       697.686240625,
+       2262.50715625
+      ],
+      "ms80": true,
+      "source": [
+       62,
+       67,
+       72
+      ],
+      "destination": [
+       62,
+       66,
+       69
+      ],
+      "before": [
+       62
+      ],
+      "downbeat": [
+       62
+      ],
+      "probe": [
+       62,
+       66,
+       69
+      ]
+     }
+    ],
+    "kept": 6,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "turnaround",
+      6,
+      7,
+      "cantizans",
+      2,
+      66,
+      67
+     ],
+     [
+      "turnaround",
+      13,
+      14,
+      "cantizans",
+      2,
+      66,
+      67
+     ]
+    ]
+   }
+  },
+  {
+   "lower": [
+    [],
+    []
+   ],
+   "tempo": [
+    [],
+    []
+   ],
+   "before": {
+    "group": 45,
+    "index": 22,
+    "sha": "fa76e9cb4a785bb1ca5921084c1a70f8ef35f016dcce0c12ff9212df30c16379",
+    "joins": [
+     {
+      "slot": 6,
+      "role": "repeat",
+      "start": 11520,
+      "join": 14400,
+      "stop": 15360,
+      "issues": [
+       "tie"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 66,
+      "held": null,
+      "overlap": [
+       0,
+       0
+      ],
+      "ms80": false,
+      "source": [
+       64,
+       66,
+       71
+      ],
+      "destination": [
+       61,
+       66,
+       70
+      ],
+      "before": [],
+      "downbeat": [
+       66,
+       70
+      ],
+      "probe": [
+       61,
+       66,
+       70
+      ]
+     },
+     {
+      "slot": 14,
+      "role": "repeat",
+      "start": 26880,
+      "join": 29760,
+      "stop": 30720,
+      "issues": [
+       "ranks",
+       "coverage"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 66,
+      "held": {
+       "end": 30545,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 66,
+       "tick": 29280,
+       "track": 2
+      },
+      "overlap": [
+       265.2489375,
+       0
+      ],
+      "ms80": false,
+      "source": [
+       59,
+       64,
+       66
+      ],
+      "destination": [
+       61,
+       66,
+       70
+      ],
+      "before": [
+       66
+      ],
+      "downbeat": [
+       66,
+       70
+      ],
+      "probe": [
+       61,
+       66,
+       70
+      ]
+     },
+     {
+      "slot": 22,
+      "role": "finish",
+      "start": 42240,
+      "join": 45120,
+      "stop": 46080,
+      "issues": [
+       "ranks",
+       "tie",
+       "coverage"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 66,
+      "held": null,
+      "overlap": [
+       0,
+       0
+      ],
+      "ms80": false,
+      "source": [
+       59,
+       64,
+       66
+      ],
+      "destination": [
+       61,
+       66,
+       70
+      ],
+      "before": [],
+      "downbeat": [
+       61,
+       70
+      ],
+      "probe": [
+       61,
+       64,
+       70
+      ]
+     }
+    ],
+    "kept": 8,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "terminal",
+      23,
+      24,
+      "cantizans",
+      2,
+      70,
+      71
+     ],
+     [
+      "turnaround",
+      7,
+      8,
+      "cantizans",
+      2,
+      70,
+      71
+     ],
+     [
+      "turnaround",
+      15,
+      16,
+      "cantizans",
+      2,
+      70,
+      71
+     ]
+    ]
+   },
+   "after": {
+    "group": 45,
+    "index": 22,
+    "sha": "30ce8d8d669390262afe290493e1ff01627a887f63a1fbc1be3ef53e970bafdd",
+    "joins": [
+     {
+      "slot": 6,
+      "role": "repeat",
+      "start": 11520,
+      "join": 14400,
+      "stop": 15360,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 66,
+      "held": {
+       "end": 16382,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 66,
+       "tick": 14160,
+       "track": 2
+      },
+      "overlap": [
+       0,
+       692.753121875
+      ],
+      "ms80": false,
+      "source": [
+       64,
+       66,
+       71
+      ],
+      "destination": [
+       61,
+       66,
+       70
+      ],
+      "before": [
+       66
+      ],
+      "downbeat": [
+       66,
+       70
+      ],
+      "probe": [
+       61,
+       66,
+       70
+      ]
+     },
+     {
+      "slot": 14,
+      "role": "repeat",
+      "start": 26880,
+      "join": 29760,
+      "stop": 30720,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 66,
+      "held": {
+       "end": 32554,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 66,
+       "tick": 29143,
+       "track": 2
+      },
+      "overlap": [
+       265.2489375,
+       743.062509375
+      ],
+      "ms80": true,
+      "source": [
+       64,
+       66,
+       71
+      ],
+      "destination": [
+       61,
+       66,
+       70
+      ],
+      "before": [
+       66,
+       71
+      ],
+      "downbeat": [
+       66,
+       70
+      ],
+      "probe": [
+       61,
+       66,
+       70
+      ]
+     },
+     {
+      "slot": 22,
+      "role": "finish",
+      "start": 42240,
+      "join": 45120,
+      "stop": 46080,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 66,
+      "held": {
+       "end": 49862,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 66,
+       "tick": 42240,
+       "track": 2
+      },
+      "overlap": [
+       0,
+       703.67934375
+      ],
+      "ms80": false,
+      "source": [
+       64,
+       66,
+       71
+      ],
+      "destination": [
+       61,
+       66,
+       70
+      ],
+      "before": [
+       66
+      ],
+      "downbeat": [
+       61,
+       66,
+       70
+      ],
+      "probe": [
+       61,
+       66,
+       70
+      ]
+     }
+    ],
+    "kept": 6,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "terminal",
+      23,
+      24,
+      "cantizans",
+      2,
+      70,
+      71
+     ],
+     [
+      "turnaround",
+      7,
+      8,
+      "cantizans",
+      2,
+      70,
+      71
+     ],
+     [
+      "turnaround",
+      15,
+      16,
+      "cantizans",
+      2,
+      70,
+      71
+     ]
+    ]
+   }
+  },
+  {
+   "lower": [
+    [],
+    []
+   ],
+   "tempo": [
+    [],
+    []
+   ],
+   "before": {
+    "group": 45,
+    "index": 64,
+    "sha": "7e812b27cd4f42d70ed5242995964ba2e9a4e31d491ec0a532a4f7bdc396c268",
+    "joins": [
+     {
+      "slot": 6,
+      "role": "repeat",
+      "start": 8640,
+      "join": 9600,
+      "stop": 11520,
+      "issues": [
+       "ranks",
+       "coverage"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 69,
+      "held": {
+       "end": 10648,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 9369,
+       "track": 2
+      },
+      "overlap": [
+       36.60223125,
+       0
+      ],
+      "ms80": false,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     },
+     {
+      "slot": 14,
+      "role": "repeat",
+      "start": 20160,
+      "join": 21120,
+      "stop": 23040,
+      "issues": [
+       "ranks",
+       "coverage"
+      ],
+      "native": "Incomplete retained seventh",
+      "ok": false,
+      "root": 69,
+      "held": {
+       "end": 22656,
+       "finger": 4,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 20865,
+       "track": 2
+      },
+      "overlap": [
+       64.553125,
+       0
+      ],
+      "ms80": false,
+      "source": [
+       62,
+       67,
+       69
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       64,
+       69,
+       73
+      ],
+      "probe": [
+       65,
+       69,
+       73
+      ]
+     },
+     {
+      "slot": 22,
+      "role": "finish",
+      "start": 31680,
+      "join": 32640,
+      "stop": 34560,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 34531,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 30720,
+       "track": 2
+      },
+      "overlap": [
+       625.1664583333334,
+       1793.5049614583334
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     }
+    ],
+    "kept": 9,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "turnaround",
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "turnaround",
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ]
+   },
+   "after": {
+    "group": 45,
+    "index": 64,
+    "sha": "1e6669320ae96fcfb5bc93ef635ed379119ba1e72d15d22084cccb7b4fb017b1",
+    "joins": [
+     {
+      "slot": 6,
+      "role": "repeat",
+      "start": 8640,
+      "join": 9600,
+      "stop": 11520,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 11721,
+       "finger": 4,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 8640,
+       "track": 2,
+       "transfer": {
+        "end": 10160,
+        "fingers": [
+         4,
+         3
+        ],
+        "start": 10112
+       }
+      },
+      "overlap": [
+       649.454975,
+       1111.731525
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     },
+     {
+      "slot": 14,
+      "role": "repeat",
+      "start": 20160,
+      "join": 21120,
+      "stop": 23040,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 25717,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 20196,
+       "track": 2
+      },
+      "overlap": [
+       175.783125,
+       1225.73654375
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     },
+     {
+      "slot": 22,
+      "role": "finish",
+      "start": 31680,
+      "join": 32640,
+      "stop": 34560,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 34531,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 30720,
+       "track": 2
+      },
+      "overlap": [
+       145.16577083333334,
+       1790.5950020833334
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     }
+    ],
+    "kept": 6,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "turnaround",
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "turnaround",
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ]
+   }
+  },
+  {
+   "lower": [
+    [
+     {
+      "end": 8633,
+      "finger": 2,
+      "hand": "L",
+      "pitch": 46,
+      "tick": 7680,
+      "track": 0
+     },
+     {
+      "end": 9511,
+      "finger": 3,
+      "hand": "L",
+      "pitch": 45,
+      "tick": 8640,
+      "track": 0
+     },
+     {
+      "end": 12394,
+      "finger": 1,
+      "hand": "L",
+      "pitch": 52,
+      "tick": 11520,
+      "track": 0
+     },
+     {
+      "end": 13390,
+      "finger": 1,
+      "hand": "L",
+      "pitch": 55,
+      "tick": 12480,
+      "track": 0
+     },
+     {
+      "end": 14393,
+      "finger": 2,
+      "hand": "L",
+      "pitch": 48,
+      "tick": 13440,
+      "track": 0
+     },
+     {
+      "end": 15200,
+      "finger": 3,
+      "hand": "L",
+      "pitch": 45,
+      "tick": 14400,
+      "track": 0
+     }
+    ],
+    [
+     {
+      "end": 8550,
+      "finger": 2,
+      "hand": "L",
+      "pitch": 46,
+      "tick": 7680,
+      "track": 0
+     },
+     {
+      "end": 9511,
+      "finger": 1,
+      "hand": "L",
+      "pitch": 45,
+      "tick": 8640,
+      "track": 0
+     },
+     {
+      "end": 12473,
+      "finger": 3,
+      "hand": "L",
+      "pitch": 52,
+      "tick": 11520,
+      "track": 0
+     },
+     {
+      "end": 13390,
+      "finger": 2,
+      "hand": "L",
+      "pitch": 55,
+      "tick": 12480,
+      "track": 0
+     },
+     {
+      "end": 14325,
+      "finger": 3,
+      "hand": "L",
+      "pitch": 48,
+      "tick": 13440,
+      "track": 0
+     },
+     {
+      "end": 15200,
+      "finger": 1,
+      "hand": "L",
+      "pitch": 45,
+      "tick": 14400,
+      "track": 0
+     }
+    ]
+   ],
+   "tempo": [
+    [
+     [
+      7680,
+      708455
+     ],
+     [
+      8640,
+      655101
+     ],
+     [
+      9600,
+      717647
+     ],
+     [
+      10560,
+      650461
+     ],
+     [
+      11520,
+      707742
+     ],
+     [
+      12480,
+      649238
+     ],
+     [
+      13440,
+      680191
+     ],
+     [
+      14400,
+      642870
+     ],
+     [
+      15360,
+      729019
+     ],
+     [
+      16320,
+      632155
+     ],
+     [
+      17280,
+      709354
+     ],
+     [
+      18240,
+      753370
+     ],
+     [
+      19200,
+      798286
+     ]
+    ],
+    [
+     [
+      7680,
+      710229
+     ],
+     [
+      8640,
+      662412
+     ],
+     [
+      9600,
+      712892
+     ],
+     [
+      10560,
+      661781
+     ],
+     [
+      11520,
+      704073
+     ],
+     [
+      12480,
+      660215
+     ],
+     [
+      13440,
+      670553
+     ],
+     [
+      14400,
+      644346
+     ],
+     [
+      15360,
+      723754
+     ],
+     [
+      16320,
+      632227
+     ],
+     [
+      17280,
+      708844
+     ],
+     [
+      18240,
+      763289
+     ],
+     [
+      19200,
+      799610
+     ]
+    ]
+   ],
+   "before": {
+    "group": 43,
+    "index": 72,
+    "sha": "feb961ca94fe372de19b40345776eb7652541cc9738ca50ffd5f2ab449d0954e",
+    "joins": [
+     {
+      "slot": 8,
+      "role": "repeat",
+      "start": 7680,
+      "join": 8640,
+      "stop": 9600,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 11328,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 8160,
+       "track": 2
+      },
+      "overlap": [
+       0,
+       487.23136875
+      ],
+      "ms80": false,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     },
+     {
+      "slot": 18,
+      "role": "finish",
+      "start": 17280,
+      "join": 18240,
+      "stop": 19200,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 21091,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 17280,
+       "track": 2
+      },
+      "overlap": [
+       120.44239791666666,
+       503.0314270833333
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     }
+    ],
+    "kept": 4,
+    "wrong": [
+     {
+      "prior": [
+       8,
+       0,
+       62
+      ],
+      "tick": 7680,
+      "assigned": 67,
+      "attacked": true,
+      "witnessed": false,
+      "linked": true
+     }
+    ],
+    "orphan": [],
+    "marked": [
+     [
+      "internal",
+      5,
+      6,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "internal",
+      15,
+      16,
+      "cantizans",
+      1,
+      73,
+      74
+     ],
+     [
+      "terminal",
+      19,
+      20,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "turnaround",
+      9,
+      10,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ]
+   },
+   "after": {
+    "group": 43,
+    "index": 72,
+    "sha": "8ecf1d87ed83ad9a6d2ebbeca983f71e889306ce10bb39eb4e2b52a43136ad9a",
+    "joins": [
+     {
+      "slot": 8,
+      "role": "repeat",
+      "start": 7680,
+      "join": 8640,
+      "stop": 9600,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 10363,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 7680,
+       "track": 2
+      },
+      "overlap": [
+       432.055975,
+       400.8972625
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     },
+     {
+      "slot": 18,
+      "role": "finish",
+      "start": 17280,
+      "join": 18240,
+      "stop": 19200,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 21091,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 17280,
+       "track": 2
+      },
+      "overlap": [
+       120.35580416666667,
+       509.6544260416667
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       67,
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     }
+    ],
+    "kept": 5,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "internal",
+      5,
+      6,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "internal",
+      15,
+      16,
+      "cantizans",
+      1,
+      73,
+      74
+     ],
+     [
+      "terminal",
+      19,
+      20,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "turnaround",
+      9,
+      10,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ]
+   }
+  },
+  {
+   "lower": [
+    [],
+    []
+   ],
+   "tempo": [
+    [],
+    []
+   ],
+   "before": {
+    "group": 42,
+    "index": 68,
+    "sha": "492c8c1724bca7221d4bf7cff5a387d1361fe071b2a664c79b239d81f913534a",
+    "joins": [
+     {
+      "slot": 6,
+      "role": "repeat",
+      "start": 11520,
+      "join": 13440,
+      "stop": 15360,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 19065,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 11520,
+       "track": 2
+      },
+      "overlap": [
+       1215.6416677083334,
+       430.78408333333334
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     },
+     {
+      "slot": 14,
+      "role": "finish",
+      "start": 26880,
+      "join": 28800,
+      "stop": 30720,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 34407,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 26880,
+       "track": 2
+      },
+      "overlap": [
+       1193.8800739583332,
+       1084.6844833333334
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     }
+    ],
+    "kept": 7,
+    "wrong": [
+     {
+      "prior": [
+       14,
+       1,
+       67
+      ],
+      "tick": 26880,
+      "assigned": 69,
+      "attacked": true,
+      "witnessed": false,
+      "linked": true
+     }
+    ],
+    "orphan": [],
+    "marked": [
+     [
+      "terminal",
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "turnaround",
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ]
+   },
+   "after": {
+    "group": 42,
+    "index": 68,
+    "sha": "ed5f08803e77d9cc0649b536a607912455e6adf6587bb6ee7823aae7918bb4a1",
+    "joins": [
+     {
+      "slot": 6,
+      "role": "repeat",
+      "start": 11520,
+      "join": 13440,
+      "stop": 15360,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 19065,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 11520,
+       "track": 2
+      },
+      "overlap": [
+       1215.6416677083334,
+       430.78408333333334
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     },
+     {
+      "slot": 14,
+      "role": "finish",
+      "start": 26880,
+      "join": 28800,
+      "stop": 30720,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 34502,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 28302,
+       "track": 2
+      },
+      "overlap": [
+       160.67027395833333,
+       1146.4703083333334
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     }
+    ],
+    "kept": 7,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "terminal",
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "turnaround",
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ]
+   }
+  },
+  {
+   "lower": [
+    [
+     {
+      "end": 19187,
+      "finger": 2,
+      "hand": "L",
+      "pitch": 53,
+      "tick": 17280,
+      "track": 0
+     }
+    ],
+    [
+     {
+      "end": 19085,
+      "finger": 1,
+      "hand": "L",
+      "pitch": 53,
+      "tick": 17280,
+      "track": 0
+     }
+    ]
+   ],
+   "tempo": [
+    [
+     [
+      11520,
+      742390
+     ],
+     [
+      13440,
+      711159
+     ],
+     [
+      15360,
+      801305
+     ],
+     [
+      17280,
+      744808
+     ],
+     [
+      19200,
+      733062
+     ],
+     [
+      21120,
+      697075
+     ],
+     [
+      23040,
+      732055
+     ],
+     [
+      24960,
+      705377
+     ],
+     [
+      26880,
+      720682
+     ],
+     [
+      28800,
+      814849
+     ],
+     [
+      30720,
+      915245
+     ]
+    ],
+    [
+     [
+      11520,
+      740512
+     ],
+     [
+      13440,
+      704593
+     ],
+     [
+      15360,
+      810230
+     ],
+     [
+      17280,
+      699382
+     ],
+     [
+      19200,
+      752194
+     ],
+     [
+      21120,
+      709029
+     ],
+     [
+      23040,
+      732133
+     ],
+     [
+      24960,
+      703672
+     ],
+     [
+      26880,
+      721420
+     ],
+     [
+      28800,
+      815184
+     ],
+     [
+      30720,
+      915034
+     ]
+    ]
+   ],
+   "before": {
+    "group": 42,
+    "index": 92,
+    "sha": "73015daaad13f36aed5c8e3bb2354ae7aa4d053d3b270eba9d09068601198db6",
+    "joins": [
+     {
+      "slot": 6,
+      "role": "repeat",
+      "start": 11520,
+      "join": 13440,
+      "stop": 15360,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 17105,
+       "finger": 3,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 11520,
+       "track": 2
+      },
+      "overlap": [
+       1233.4500520833333,
+       1171.189978125
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     },
+     {
+      "slot": 14,
+      "role": "finish",
+      "start": 26880,
+      "join": 28800,
+      "stop": 30720,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 34502,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 27531,
+       "track": 2
+      },
+      "overlap": [
+       221.45957291666667,
+       1510.8658541666666
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     }
+    ],
+    "kept": 4,
+    "wrong": [
+     {
+      "prior": [
+       6,
+       1,
+       67
+      ],
+      "tick": 11520,
+      "assigned": 69,
+      "attacked": true,
+      "witnessed": false,
+      "linked": true
+     }
+    ],
+    "orphan": [],
+    "marked": [
+     [
+      "terminal",
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "turnaround",
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ]
+   },
+   "after": {
+    "group": 42,
+    "index": 92,
+    "sha": "13ed8cb32b5dbd1834182e403142089f7c015be8fd5070b5efdab26eb5af861f",
+    "joins": [
+     {
+      "slot": 6,
+      "role": "repeat",
+      "start": 11520,
+      "join": 13440,
+      "stop": 15360,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 15500,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 11520,
+       "track": 2
+      },
+      "overlap": [
+       705.8005,
+       1312.3044625
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     },
+     {
+      "slot": 14,
+      "role": "finish",
+      "start": 26880,
+      "join": 28800,
+      "stop": 30720,
+      "issues": [],
+      "native": true,
+      "ok": true,
+      "root": 69,
+      "held": {
+       "end": 34502,
+       "finger": 2,
+       "hand": "R",
+       "pitch": 69,
+       "tick": 27530,
+       "track": 2
+      },
+      "overlap": [
+       222.43783333333334,
+       1511.487
+      ],
+      "ms80": true,
+      "source": [
+       67,
+       69,
+       74
+      ],
+      "destination": [
+       64,
+       69,
+       73
+      ],
+      "before": [
+       69
+      ],
+      "downbeat": [
+       69,
+       73
+      ],
+      "probe": [
+       64,
+       69,
+       73
+      ]
+     }
+    ],
+    "kept": 2,
+    "wrong": [],
+    "orphan": [],
+    "marked": [
+     [
+      "terminal",
+      15,
+      16,
+      "cantizans",
+      2,
+      73,
+      74
+     ],
+     [
+      "turnaround",
+      7,
+      8,
+      "cantizans",
+      2,
+      73,
+      74
+     ]
+    ]
+   }
+  }
+ ]
+}

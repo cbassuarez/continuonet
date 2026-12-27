@@ -1,0 +1,443 @@
+{
+ "player": "player-16c2763d2d43",
+ "files": {
+  "trace39.py": "a1c1d285ed0f944df516f3f995147c2ae2e9b792d321645b36541a03a83327d5",
+  "octave.py": "7b7c0694203fc3fe5bdf7d1f3cf155d9b5e6c58aa74422a49989636f04c58e40",
+  "report.py": "f2f2346a5e49d390be9bb3d0e954ddf1b5f7d86abb8d884e8dc0e03bd6f083ec"
+ },
+ "trace": "7f35e5e2f3cf71a24ba328b314b126370d75024b3bdc74cba897ca9cde2004a1",
+ "sources": 13,
+ "joins": 32,
+ "faulty": 16,
+ "faults": {
+  "ranks": 10,
+  "third": 1,
+  "coverage": 3,
+  "tie": 14
+ },
+ "proposals": 36,
+ "unique_midi": 34,
+ "reservations": 546,
+ "refusals": {
+  "Earlier action or left hand": 72
+ },
+ "first_difference": {
+  "shortened": 1,
+  "upper attacks": 4,
+  "lengthened": 7,
+  "left": 1
+ },
+ "same_statement": 11,
+ "offline_sources": 12,
+ "offline_proposals": 33,
+ "extra_octave": [
+  {
+   "added_octave": 55,
+   "arrival": 16,
+   "octave_probability": 0.73344516,
+   "width_draw": 0.7139201435667738
+  },
+  {
+   "added_octave": null,
+   "arrival": 16,
+   "octave_probability": 0.6831207600000001,
+   "width_draw": 0.7139201435667738
+  },
+  {
+   "added_octave": null,
+   "arrival": 16,
+   "octave_probability": 0.6831207600000001,
+   "width_draw": 0.7139201435667738
+  },
+  {
+   "added_octave": null,
+   "arrival": 16,
+   "octave_probability": 0.68135844,
+   "width_draw": 0.7139201435667738
+  }
+ ],
+ "octave_contact_only": [
+  [
+   {
+    "cut": 7680,
+    "physical": true
+   },
+   {
+    "cut": 5760,
+    "physical": true
+   }
+  ],
+  [
+   {
+    "cut": 7680,
+    "physical": false
+   },
+   {
+    "cut": 5760,
+    "physical": true
+   }
+  ],
+  [
+   {
+    "cut": 7680,
+    "physical": false
+   },
+   {
+    "cut": 5760,
+    "physical": true
+   }
+  ]
+ ],
+ "cases": [
+  {
+   "index": 12,
+   "failed": [
+    15
+   ],
+   "proposals": 3,
+   "first_divergence": {
+    "new": 20935,
+    "new_kind": [
+     "resolution",
+     14
+    ],
+    "old": 21064,
+    "old_kind": [
+     "resolution",
+     14
+    ],
+    "pitch": 65,
+    "slot": 12,
+    "tick": 17280,
+    "track": 2
+   },
+   "kind": "shortened",
+   "approach": 14,
+   "offline_slot": 12,
+   "cross_statement": false,
+   "release_delta_ms": -101.695
+  },
+  {
+   "index": 34,
+   "failed": [
+    7,
+    15
+   ],
+   "proposals": 3,
+   "first_divergence": {
+    "new": 5366,
+    "new_kind": [
+     "voice-T",
+     3
+    ],
+    "old": null,
+    "old_kind": null,
+    "pitch": 71,
+    "slot": 3,
+    "tick": 3860,
+    "track": 2
+   },
+   "kind": "upper attacks",
+   "approach": 6,
+   "offline_slot": 2,
+   "cross_statement": false
+  },
+  {
+   "index": 38,
+   "failed": [
+    7,
+    15
+   ],
+   "proposals": 3,
+   "first_divergence": {
+    "new": 5366,
+    "new_kind": [
+     "voice-T",
+     3
+    ],
+    "old": null,
+    "old_kind": null,
+    "pitch": 71,
+    "slot": 3,
+    "tick": 3860,
+    "track": 2
+   },
+   "kind": "upper attacks",
+   "approach": 6,
+   "offline_slot": 2,
+   "cross_statement": false
+  },
+  {
+   "index": 42,
+   "failed": [
+    13
+   ],
+   "proposals": 2,
+   "first_divergence": {
+    "new": 11520,
+    "new_kind": [
+     "resolution",
+     6
+    ],
+    "old": null,
+    "old_kind": null,
+    "pitch": 66,
+    "slot": 6,
+    "tick": 10080,
+    "track": 2
+   },
+   "kind": "upper attacks",
+   "approach": 12,
+   "offline_slot": 6,
+   "cross_statement": true
+  },
+  {
+   "index": 49,
+   "failed": [
+    15
+   ],
+   "proposals": 3,
+   "first_divergence": {
+    "new": 16552,
+    "new_kind": [
+     "strand",
+     11
+    ],
+    "old": 17099,
+    "old_kind": [
+     "strand",
+     11
+    ],
+    "pitch": 76,
+    "slot": 10,
+    "tick": 15840,
+    "track": 2
+   },
+   "kind": "upper attacks",
+   "approach": 14,
+   "offline_slot": 10,
+   "cross_statement": false
+  },
+  {
+   "index": 56,
+   "failed": [
+    7
+   ],
+   "proposals": 3,
+   "first_divergence": {
+    "new": 11290,
+    "new_kind": [
+     "resolution",
+     7
+    ],
+    "old": 9370,
+    "old_kind": [
+     "resolution",
+     6
+    ],
+    "pitch": 59,
+    "slot": 3,
+    "tick": 3840,
+    "track": 2
+   },
+   "kind": "lengthened",
+   "approach": 6,
+   "offline_slot": 3,
+   "cross_statement": false,
+   "release_delta_ms": 1448.088
+  },
+  {
+   "index": 57,
+   "failed": [
+    7
+   ],
+   "proposals": 3,
+   "first_divergence": {
+    "new": 11290,
+    "new_kind": [
+     "resolution",
+     7
+    ],
+    "old": 9370,
+    "old_kind": [
+     "resolution",
+     6
+    ],
+    "pitch": 59,
+    "slot": 3,
+    "tick": 3840,
+    "track": 2
+   },
+   "kind": "lengthened",
+   "approach": 6,
+   "offline_slot": 3,
+   "cross_statement": false,
+   "release_delta_ms": 1403.139
+  },
+  {
+   "index": 60,
+   "failed": [
+    7
+   ],
+   "proposals": 3,
+   "first_divergence": {
+    "new": 11434,
+    "new_kind": [
+     "resolution",
+     7
+    ],
+    "old": 9514,
+    "old_kind": [
+     "resolution",
+     6
+    ],
+    "pitch": 59,
+    "slot": 3,
+    "tick": 3840,
+    "track": 2
+   },
+   "kind": "lengthened",
+   "approach": 6,
+   "offline_slot": 3,
+   "cross_statement": false,
+   "release_delta_ms": 1455.752
+  },
+  {
+   "index": 61,
+   "failed": [
+    7
+   ],
+   "proposals": 3,
+   "first_divergence": {
+    "new": 11434,
+    "new_kind": [
+     "resolution",
+     7
+    ],
+    "old": 9514,
+    "old_kind": [
+     "resolution",
+     6
+    ],
+    "pitch": 59,
+    "slot": 3,
+    "tick": 3840,
+    "track": 2
+   },
+   "kind": "lengthened",
+   "approach": 6,
+   "offline_slot": 3,
+   "cross_statement": false,
+   "release_delta_ms": 1406.975
+  },
+  {
+   "index": 62,
+   "failed": [
+    7
+   ],
+   "proposals": 3,
+   "first_divergence": {
+    "new": 12221,
+    "new_kind": [
+     "voice-A",
+     8
+    ],
+    "old": 11333,
+    "old_kind": [
+     "voice-A",
+     7
+    ],
+    "pitch": 71,
+    "slot": 3,
+    "tick": 4413,
+    "track": 2
+   },
+   "kind": "lengthened",
+   "approach": 6,
+   "offline_slot": 3,
+   "cross_statement": false,
+   "release_delta_ms": 786.547
+  },
+  {
+   "index": 82,
+   "failed": [
+    7
+   ],
+   "proposals": 2,
+   "first_divergence": {
+    "new": 12672,
+    "new_kind": [
+     "place",
+     8
+    ],
+    "old": 10027,
+    "old_kind": [
+     "place",
+     6
+    ],
+    "pitch": 62,
+    "slot": 4,
+    "tick": 6743,
+    "track": 2
+   },
+   "kind": "lengthened",
+   "approach": 6,
+   "offline_slot": 4,
+   "cross_statement": false,
+   "release_delta_ms": 2488.593
+  },
+  {
+   "index": 83,
+   "failed": [
+    7
+   ],
+   "proposals": 2,
+   "first_divergence": {
+    "new": 12672,
+    "new_kind": [
+     "place",
+     8
+    ],
+    "old": 10027,
+    "old_kind": [
+     "place",
+     6
+    ],
+    "pitch": 62,
+    "slot": 4,
+    "tick": 6743,
+    "track": 2
+   },
+   "kind": "lengthened",
+   "approach": 6,
+   "offline_slot": 4,
+   "cross_statement": false,
+   "release_delta_ms": 2480.996
+  },
+  {
+   "index": 92,
+   "failed": [
+    7,
+    15
+   ],
+   "proposals": 3,
+   "first_divergence": {
+    "new": null,
+    "new_kind": null,
+    "old": 24925,
+    "old_kind": [
+     "cadence-octave",
+     16
+    ],
+    "pitch": 55,
+    "slot": 16,
+    "tick": 23061,
+    "track": 1
+   },
+   "kind": "left",
+   "approach": 6,
+   "offline_slot": null,
+   "cross_statement": null
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "checkpoint": "5e8929a885f959f0d998d804360bf2a2260760b04c914fb2ec405e5be440b5a4",
+ "workerCount": 4,
+ "cases": {
+  "plain-r043-g-organ": {
+   "instrument": "organ",
+   "events": 17,
+   "seconds": 28.728403999999998,
+   "contacts": 118,
+   "seed": 420233,
+   "sha256": "914111eb81e621cc5d0b1a08c5cd01f3c1980ed29f341bb72958ac087b51a49c"
+  },
+  "return-r043-g-organ": {
+   "instrument": "organ",
+   "events": 17,
+   "seconds": 28.728403999999998,
+   "contacts": 114,
+   "seed": 420233,
+   "sha256": "1eb950b49827f77a47761147e867e568c04482fc194c9e2a33d1bcc11183a1c6"
+  },
+  "plain-r043-a-keys": {
+   "instrument": "harpsichord",
+   "events": 17,
+   "seconds": 26.981274,
+   "contacts": 126,
+   "seed": 420113,
+   "sha256": "b55a19e23aea942268d0ed619b3a9a608da06249fbcd385d9e4b4ca16b0efc8c"
+  },
+  "return-r043-a-keys": {
+   "instrument": "harpsichord",
+   "events": 17,
+   "seconds": 26.981274,
+   "contacts": 112,
+   "seed": 420113,
+   "sha256": "1310f6eafb6e73ac6e947c1263a68cf79748e95185fe41856763caa541084abd"
+  },
+  "plain-r043-g-keys": {
+   "instrument": "harpsichord",
+   "events": 17,
+   "seconds": 28.827787999999995,
+   "contacts": 112,
+   "seed": 420216,
+   "sha256": "9e21745df281deb913e1952bdeb0d58b8bdea897a9177fc956cdbec677ec1205"
+  },
+  "return-r043-g-keys": {
+   "instrument": "harpsichord",
+   "events": 17,
+   "seconds": 28.827787999999995,
+   "contacts": 116,
+   "seed": 420216,
+   "sha256": "d9c16f0ed54d1db684029c6f120fb5b57870ff5db7f854ff76609f4b6559f8a9"
+  },
+  "plain-r043-a-organ": {
+   "instrument": "organ",
+   "events": 17,
+   "seconds": 26.782321999999997,
+   "contacts": 124,
+   "seed": 420130,
+   "sha256": "e53b5a50d56bd1488e22bbaa97b9b6aed47c01680e052a6853265acfa5aa4ad9"
+  },
+  "return-r043-a-organ": {
+   "instrument": "organ",
+   "events": 17,
+   "seconds": 26.782321999999997,
+   "contacts": 109,
+   "seed": 420130,
+   "sha256": "dc1e40073e8c94cb5c1344c0d6c98224da2c5311fafe2ef4900a955a50b22d26"
+  }
+ },
+ "memoryPairs": [
+  {
+   "name": "r043-g-organ",
+   "ids": [
+    "plain-r043-g-organ",
+    "return-r043-g-organ"
+   ],
+   "event": 7,
+   "instrument": "organ"
+  },
+  {
+   "name": "r043-a-keys",
+   "ids": [
+    "plain-r043-a-keys",
+    "return-r043-a-keys"
+   ],
+   "event": 7,
+   "instrument": "harpsichord"
+  },
+  {
+   "name": "r043-g-keys",
+   "ids": [
+    "plain-r043-g-keys",
+    "return-r043-g-keys"
+   ],
+   "event": 7,
+   "instrument": "harpsichord"
+  },
+  {
+   "name": "r043-a-organ",
+   "ids": [
+    "plain-r043-a-organ",
+    "return-r043-a-organ"
+   ],
+   "event": 7,
+   "instrument": "organ"
+  }
+ ],
+ "changes": {
+  "return-r043-g-organ": {
+   "position": 7,
+   "join": 10.803987999999999,
+   "qual": "v",
+   "earlier": [
+    [
+     55,
+     60,
+     65
+    ],
+    [
+     58,
+     62,
+     67
+    ]
+   ],
+   "now": [
+    [
+     55,
+     60,
+     65
+    ],
+    [
+     55,
+     58,
+     62
+    ]
+   ],
+   "held": 55,
+   "oldFaults": [
+    "held seventh",
+    "third line",
+    "sixth line"
+   ],
+   "crossings": [
+    [],
+    [
+     {
+      "tick": 11520,
+      "end": 17194,
+      "pitch": 55,
+      "track": 2,
+      "hand": "R",
+      "finger": 1
+     }
+    ]
+   ]
+  },
+  "return-r043-a-keys": {
+   "position": 7,
+   "join": 9.820522,
+   "qual": "V",
+   "earlier": [
+    [
+     62,
+     67,
+     69
+    ],
+    [
+     64,
+     69,
+     73
+    ]
+   ],
+   "now": [
+    [
+     62,
+     67,
+     69
+    ],
+    [
+     61,
+     64,
+     69
+    ]
+   ],
+   "held": 69,
+   "oldFaults": [
+    "held seventh",
+    "third line",
+    "sixth line"
+   ],
+   "crossings": [
+    [],
+    [
+     {
+      "tick": 13166,
+      "end": 15805,
+      "pitch": 69,
+      "track": 2,
+      "hand": "R",
+      "finger": 5
+     }
+    ]
+   ]
+  },
+  "return-r043-g-keys": {
+   "position": 7,
+   "join": 10.971763999999999,
+   "qual": "v",
+   "earlier": [
+    [
+     72,
+     77,
+     79
+    ],
+    [
+     74,
+     79,
+     82
+    ]
+   ],
+   "now": [
+    [
+     72,
+     77,
+     79
+    ],
+    [
+     70,
+     74,
+     79
+    ]
+   ],
+   "held": 79,
+   "oldFaults": [
+    "held seventh",
+    "third line",
+    "sixth line"
+   ],
+   "crossings": [
+    [],
+    [
+     {
+      "tick": 12997,
+      "end": 15824,
+      "pitch": 79,
+      "track": 2,
+      "hand": "R",
+      "finger": 4
+     }
+    ]
+   ]
+  },
+  "return-r043-a-organ": {
+   "position": 7,
+   "join": 10.088475999999998,
+   "qual": "V",
+   "earlier": [
+    [
+     62,
+     67,
+     69
+    ],
+    [
+     64,
+     69,
+     73
+    ]
+   ],
+   "now": [
+    [
+     62,
+     67,
+     69
+    ],
+    [
+     61,
+     64,
+     69
+    ]
+   ],
+   "held": 69,
+   "oldFaults": [
+    "held seventh",
+    "third line",
+    "sixth line"
+   ],
+   "crossings": [
+    [],
+    [
+     {
+      "tick": 11520,
+      "end": 15274,
+      "pitch": 69,
+      "track": 2,
+      "hand": "R",
+      "finger": 4
+     }
+    ]
+   ]
+  }
+ },
+ "fragments": {
+  "plain-r043-g-organ": "k=Cm&m=4%2F4&n=2&s=420233&b=C3*2+Eb3%3A6*2+%7C+F3*2+D3%3A6*2+%7C+C3*2+F2*2+%7C+Ab2%3A763*2+G2%3A853*2&i=organ&q=79&t=micro&r=mixed&c=key&f=C3*4&e=1&p=AQIRALcCpAKyAqkCuAK2As0CugLPAqkCrQKjArsCrgLCAtQC8iwwAKUCPACjAkMAmAE_FyBBOR4_JEpITyQ-AR0_I05GAiFIIykzK50CQwCPATwBsAI_BokCSIsBkQE1kgGnAjgNsAE6ngEQPBNERAEeQSbdAT4oDzwSEDITpwI6AKYBNQOOAjivARs-ByA6FRFBESM4Aho6Gyg-Cx0wIqwCPACNBz8AmQE3A5sCQ5kBmAEpnAGkAkEAlgE4CZgCQ7kBJEQnIUEmTywnxgI3AtIBPygkQSknPygkQSymATU5GDcfHjgqISskpwI6AKwCPgRVQwMuRDQhRiMcRCUbQyMaQSYbPycgQSMiMCTNAkMAjwI_BLQCPAKRB0iMAhpDH40CMx6nAkHzARZDGxs1G6sCOACfAkGkAZ8DMokBkgI-Axs6F_wBPwcUPhYYPxoTPhUoPCoePiBuMHO5AkgAlgE_A58CPAadAkOVAZUBKZ0BrAJEAI4BPAHvBEECbkN6IkErJUYVHj8VE0gRHj4IGUQdJj8CHywkwAJBAMACQwCcAUihAZwBK6EB0QI-ANQCRgS4AkMEIUEiIUMiiAIwiAL4BTwA9AUkBfQFPxDnBUgA6QU",
+  "return-r043-g-organ": "k=Cm&m=4%2F4&n=2&s=420233&b=C3*2+Eb3%3A6*2+%7C+F3*2+D3%3A6*2+%7C+C3*2+F2*2+%7C+Ab2%3A763*2+G2%3A853*2&i=organ&q=79&t=micro&r=mixed&c=key&f=C3*4&e=1&p=AQIRALcCpAKyAqkCuAK2As0CugLPAqkCrQKjArsCrgLCAtQC8iwwAKUCPACjAkMAmAE_FyBBOR4_JEpITyQ-AR0_I05GAiFIIykzK50CQwCPATwBsAI_BokCSIsBkQE1kgGnAjgNsAE6ngEQPBNERAEeQSbdAT4oDzwSEDITpwI6AKYBNQOOAjivARs-ByA6FRFBESM4Aho6Gyg-Cx0wIqwCPADABj8AmQE3A5sCQ5kBmAEpnAGkAkEAlgE4CZgCQ7kBJEQnIUEmTywnxgI3AMcHPyokQSknPygkQSymAT43GDwdFzojFzgaFCsVpwI6AKwCPgG5AjC5As0CPwCPAjwIswJDigIaPx-MAjMepwI8A5YCNwGaATibASI6JBY4GSE-FxY3DyI_DBs1G6sCOACpAUFr0AE6SiFEIUo4BRk6Gxg8GRsyHpICPgAMRgIQSBIPRhEWSBghRiQWRBggRiKDATCIAbkCPwCtAkiXAbcCQ0hOKVysAkQFVUEAzgRGYBBEFBNDFBNEFFpKQh5IIsUBRgEPRBQRLBTAAkMA-ApNoQGEASuhAdECPgDUAkYVoQIwvwL4BTwA4gUkBfQFPxDNBQ",
+  "plain-r043-a-keys": "k=Dm&m=4%2F4&n=2&s=420113&b=D3*2+F3%3A6*2+%7C+G3*2+E3%3A6*2+%7C+D3*2+G2*2+%7C+Bb2%3A763*2+A2%3A85%233*2&i=harpsichord&q=84&t=micro&r=mixed&c=key&f=D3*4&e=1&p=AQIRAKsCnwKmApYClgKEAowCkALGApsCqAKYArACmQKyAtgClCoyAKkCPgDfBEMEIUEhFUMYEkoOtQFBBRZDFxZBFxFDEhBBEcoCRWSzATUmkQJDzAENSgsUQQYLQBEQQREZNyCSAjoV8wFDB9UDNIoC_QE8BZ0BPqkBIUgiRDwJODI98wE-ABNKFYECQQT9ASv9AfMBPgAdQCAaQR0VQBcWPh4dRgt6QxfcAjwCIjomIjwjIi4lhQI-AJUBRQf5ATyaARY-HBlAIhFBGhEtE4UCQACFAkkAkAJFAyJGJRRFFw5GEg1FEQ1GEA5FEbkFMo0BlwJKAE1BCKoETUkhSiYnTSyhATWjAfgBSiMiTCMhTSIkSkghSCQcSiEmNyamAj4I9AFGAnNDBY8ERW8WRhcSRRUQRhYWSBkTRhYyNDmRAkgChgJAASQ-Kh1AIhI-Hh88Kxk-JSJAKysyMIsCQQCwAkoCxgRFDCFGJBpFHtsBK-ABUEMAuAFGBw1IEBFGFOkBLu4BrwJDAZ8CRQOiAU8iH00mH08mIkonmQFGGRJIExdGGxlIGxlGGhgtHdYCRQCxCEkAIUAJzwJKGwxJDwxKDxBJE15KYR5JIIIBMoIB3QVKANkFQQ7OBQ",
+  "return-r043-a-keys": "k=Dm&m=4%2F4&n=2&s=420113&b=D3*2+F3%3A6*2+%7C+G3*2+E3%3A6*2+%7C+D3*2+G2*2+%7C+Bb2%3A763*2+A2%3A85%233*2&i=harpsichord&q=84&t=micro&r=mixed&c=key&f=D3*4&e=1&p=AQIRAKsCnwKmApYClgKEAowCkALGApsCqAKYArACmQKyAtgClCoyAKkCPgDfBEMEIUEhFUMYEkoOtQFBBRZDFxZBFxFDEhBBEcoCRWSzATUmkQJDzAENSgsUQQYLQBEQQREZNyCSAjoV8wFDB9UDNIoC_QE8BZ0BPqkBIUgiRDwJODI98wE-ABNKFYECQQT9ASv9AfMBPgAdQCAaQR0VQBcWPh4dRgt6QxfwATwCIjomIjwjIi4lhQI-APIBRQAlRishSCsfSisWSCIcRiAXRSOBAy0mhQI9AJACQATYATKMApcCPgClAkEEnQFGTSRFJihKLKEBQFccQSMhNSn4AT4D_QFFBbEBSgH3AUaxARVFFhNGFA9FESU3JqYCQwCeBD4CnAJGC_IBSPMBE0YUEzQUkQJIAPYBQAMiPiocQCESPh4gPCwZPiUhQCsrMjCLAkEA8wFKAMgERQwgRiQaRR3eASvjAVBDALgBRgcNSBARRhTpAS7uAa8CRQCfAUMBmQJPJR9NJh9PJiJKJ5kBRhIiSCYVRhseRSTTCC0i1gJJANgCQAnPAjLPAt0FSgDZBUEQzAU",
+  "plain-r043-g-keys": "k=Cm&m=4%2F4&n=2&s=420216&b=C3*2+Eb3%3A6*2+%7C+F3*2+D3%3A6*2+%7C+C3*2+F2*2+%7C+Ab2%3A763*2+G2%3A853*2&i=harpsichord&q=79&t=micro&r=mixed&c=key&f=C3*4&e=1&p=AQIRALICoQK7AqsC0QLFAsMCpwLMApsCwQKiArYCrwK3As0Chi0wAKYCSwCnAU8M6AJUCb0ETZ4BF0saGkohF0gcCUoTEjMVmAJLAJ0CUGAbUiAZUCEVTyFaNV-RAk0AngJIFYACUACAAjKmAqoBRgOLAk0KngJSAJ4CMJ4CzwJPAFVIBKECSwi2AlRLTE9RqQEpqQHDAlAA8gFIB4QDTQJoT3QiTSYRSxIQTRO9A1QsUCxRrwJPAFJKSx1UCkpLFx1KIR1PFVBIDJABVEVMK1CMAkoApwJPFfUBUgD1ATCSAroCSADfBFQAUksMuQRPSE5UUiZPKXozfZkCVCNoT2qJATWOAb8CQQajBE0A1gREAaUBRrEBEkgTEEoWFUsWEUoTD0gXGzIgjgJGAOgBMKICkAJLAE1DBZsCSAOhAU9LPktImwFKGhdIGhRKFxNIGBRGGB8pIJoCRAAXSADdAUEEgwJDFhVEGWhGfhREGRZDGRJNAEFEGS4sM7UCQwBJSABMQQGKAk1QRUhLTU1RSCtKywJGAEs-A-sBQwnPCEpEUkZXRkpLWTBbkgY_AZAGSBn9BQ",
+  "return-r043-g-keys": "k=Cm&m=4%2F4&n=2&s=420216&b=C3*2+Eb3%3A6*2+%7C+F3*2+D3%3A6*2+%7C+C3*2+F2*2+%7C+Ab2%3A763*2+G2%3A853*2&i=harpsichord&q=79&t=micro&r=mixed&c=key&f=C3*4&e=1&p=AQIRALICoQK7AqsC0QLFAsMCpwLMApsCwQKiArYCrwK3As0Chi0wAKYCSwCnAU8M6AJUCb0ETZ4BF0saGkohF0gcCUoTEjMVmAJLAJ0CUGAbUiAZUCEVTyFaNV-RAk0AngJQAFdIBC1KQRhUFEJLEB5KJB9QEUpIEoYBVDtLMlCqAUYAFE0V8gFSAPIBMJYCzwJPAFVICJ4CSwa0AlRKS09QqQEpqQHDAlAA8gFIB5sBTQKTAkqaAR9LIBhKGCJUGUdIDYMDLESvAlQAUU0BTE9TS0sCHk0hjQFUK1VPV8EDSykeKyGMAkoAhAJGBOABMKMCugJIA90ESwjwA1RIT09TJlQpejN9mQJUI2hPao4BNY4BvwJBBaQETQGlAkQBpQFGsQESSBMQShYVSxYRShMPSBcbMiCOAkYA6AFNBMABS8EBHE0dPjBAkAJLAEtICaABQwCWAk9HQUtLmwFKGhZIGRNKFhNIGBVGGSApIZoCRAAXSADdAUEEgwJDFhVEGWhGfhREGRZDGRJNABhEGS4sM7UCQwCSC0gATkECiQJNUERISlJNVUQrRssCPgXvAUYE9gEwxAKSBj8AkQZIF4AG",
+  "plain-r043-a-organ": "k=Dm&m=4%2F4&n=2&s=420130&b=D3*2+F3%3A6*2+%7C+G3*2+E3%3A6*2+%7C+D3*2+G2*2+%7C+Bb2%3A763*2+A2%3A85%233*2&i=organ&q=84&t=micro&r=mixed&c=key&f=D3*4&e=1&p=AQIRAKUCoAKlApYCtAKIAqYCmALAApsCpQKLApECmQKwAsMC7CkyAJQCNQCYAjkAuQI-ACk8LiI-JRo8Hh4-Ih5BISdAKB8-JIkDNSWeAkUV_gE3iwKZAkMARjoGigJGQyBFIyRGJiJDJx1GIkU0SoUCPACJAkMIgQJIiQF4MoUBoQJFACU-BdAGQQfMAUMaJUUnIUMlI0UoJUMnIEUmI0APGEoYIEEHHCsf-AFGAB1DCIwBSBceRiMhRSQjRiUcQRIhRQwYQxbvAkYHHUogHi4ipAJFACFGIyNFJiNGJx9FI0ZKSkUtSZICSQBERQT9AUAB-wFMQkNJRYwBMowBvQJKAJUCQQSlAkUCyARNkgIlNSiWAkoAigFBAoQCTdIBRDdHowJGB4ABQwWkAT4BUUBkFT4WFTwXFDoXbDRwgQI8AP8BQwEbSAr0AUUVHUYiFUUcHUMmIUEnIkAsLzI0gQI-AMMCQQAwOQK_AUAwJEEpCUM6JEEpCDoPGzwgIUULFisZigI6AIwCQxESRiEeQx8UQSIbQx-KAy6HAa4CPgGYAjkFhQE6hgEWPBcSOhMhOSJNRTIcLSavAkkAwwJAAq0CRQL_BzK_AsMFSgDABSYGvQVBAb4F",
+  "return-r043-a-organ": "k=Dm&m=4%2F4&n=2&s=420130&b=D3*2+F3%3A6*2+%7C+G3*2+E3%3A6*2+%7C+D3*2+G2*2+%7C+Bb2%3A763*2+A2%3A85%233*2&i=organ&q=84&t=micro&r=mixed&c=key&f=D3*4&e=1&p=AQIRAKUCoAKlApYCtAKIAqYCmALAApsCpQKLApECmQKwAsMC7CkyAJQCNQCYAjkAuQI-ACk8LiI-JRo8Hh4-Ih5BISdAKB8-JIkDNSWeAkUV_gE3iwKZAkMARjoGigJGQyBFIyRGJiJDJx1GIkU0SoUCPACJAkMIgQJIiQF4MoUBoQJFACU-BdAGQQfMAUMaJUUnIUMlI0UoJUMnIEUmI0APGEoYIEEHHCsf-AFGAB1DCIwBSBceRiMhRSQjRiUcQRIhRQwYQxbvAkYHHUogHi4ipAJFALIELaYCkgJAAJgCPQKFAjKWAr0CPgDbBDkGpQJFSsUBQcgBsgE1KJYCOQKEAkXSAUQ3R6MCRgGaAjoQvwE8ywEdPiAmNCmBAkAA_wFDAP8BSBLtATL5AYECSgAwRQSmAUEC_AFILCRKKQlNOiZGIR9KCAhFGzNNHxYrGYoCQwC7BD4HSEYKEkghHkYfFDwEFD4VFUUJGzwNEkYShwE-ARg8GRA-EhI8ExQ-FdUCLjOuAkUA5AQtsAKvAj0CrQJAAqsCMr8CwwVBAMUFSgPEBSYDvQVNAMMF"
+ }
+}

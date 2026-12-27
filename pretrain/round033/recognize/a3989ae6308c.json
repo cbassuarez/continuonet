@@ -1,0 +1,1865 @@
+{
+ "canonical": 672,
+ "checks": {
+  "alternatives": {
+   "CHACONNE": {
+    "attempted": 4,
+    "canonical_differs_generic": 0,
+    "matches_canonical": 4,
+    "matches_generic": 4
+   },
+   "GIGUE": {
+    "attempted": 4,
+    "canonical_differs_generic": 0,
+    "matches_canonical": 4,
+    "matches_generic": 4
+   },
+   "PASSACAILLE": {
+    "attempted": 4,
+    "canonical_differs_generic": 0,
+    "matches_canonical": 4,
+    "matches_generic": 4
+   },
+   "SICILIENNE": {
+    "attempted": 4,
+    "canonical_differs_generic": 0,
+    "matches_canonical": 4,
+    "matches_generic": 4
+   },
+   "ciaccona": {
+    "attempted": 4,
+    "canonical_differs_generic": 0,
+    "matches_canonical": 4,
+    "matches_generic": 4
+   },
+   "passacaglia": {
+    "attempted": 4,
+    "canonical_differs_generic": 0,
+    "matches_canonical": 4,
+    "matches_generic": 4
+   },
+   "siciliana": {
+    "attempted": 4,
+    "canonical_differs_generic": 0,
+    "matches_canonical": 4,
+    "matches_generic": 4
+   },
+   "siciliene": {
+    "attempted": 4,
+    "canonical_differs_generic": 0,
+    "matches_canonical": 4,
+    "matches_generic": 4
+   }
+  },
+  "repeats": 8
+ },
+ "comparisons": {
+  "fixed 3/4 chaconne passacaille": {
+   "accuracy": 0.5,
+   "attempted": 48,
+   "ceilings": {
+    "body": 0.5208333333333333,
+    "contacts": 0.5208333333333333,
+    "features": 0.5208333333333333
+   },
+   "chance": 0.5,
+   "changes": {
+    "attacks": 2,
+    "body": 2,
+    "clock": 0,
+    "closing": 1,
+    "contacts": 2,
+    "features": 2,
+    "first": 0,
+    "left": 2,
+    "lifts": 2,
+    "midi": 2,
+    "right": 2,
+    "second": 2
+   },
+   "exact": {
+    "at_least": 256,
+    "mean": 0.5,
+    "n": 256,
+    "p": 1.0
+   },
+   "gate": false,
+   "keyboards": {
+    "harpsichord": {
+     "accuracy": 0.5,
+     "attempted": 24,
+     "body_changes": {
+      "same_clock": 2,
+      "same_clock_left": 0,
+      "same_left": 0
+     },
+     "ceilings": {
+      "body": 0.5416666666666666,
+      "contacts": 0.5416666666666666,
+      "features": 0.5416666666666666
+     },
+     "changes": {
+      "attacks": 2,
+      "body": 2,
+      "clock": 0,
+      "closing": 1,
+      "contacts": 2,
+      "features": 2,
+      "first": 0,
+      "left": 2,
+      "lifts": 2,
+      "midi": 2,
+      "right": 2,
+      "second": 2
+     },
+     "complete": 24,
+     "confusion": [
+      [
+       0.4583333333333333,
+       0.5416666666666667
+      ],
+      [
+       0.4583333333333333,
+       0.5416666666666667
+      ]
+     ],
+     "lines": {
+      "0": 0.5,
+      "1": 0.5,
+      "2": 0.5,
+      "3": 0.5,
+      "4": 0.5,
+      "5": 0.5,
+      "6": 0.5,
+      "7": 0.5
+     },
+     "sham": 0.5,
+     "unique": {
+      "attacks": {
+       "1": 22,
+       "2": 2
+      },
+      "body": {
+       "1": 22,
+       "2": 2
+      },
+      "clock": {
+       "1": 24
+      },
+      "closing": {
+       "1": 23,
+       "2": 1
+      },
+      "contacts": {
+       "1": 22,
+       "2": 2
+      },
+      "features": {
+       "1": 22,
+       "2": 2
+      },
+      "first": {
+       "1": 24
+      },
+      "left": {
+       "1": 22,
+       "2": 2
+      },
+      "lifts": {
+       "1": 22,
+       "2": 2
+      },
+      "midi": {
+       "1": 22,
+       "2": 2
+      },
+      "right": {
+       "1": 22,
+       "2": 2
+      },
+      "second": {
+       "1": 22,
+       "2": 2
+      }
+     }
+    },
+    "organ": {
+     "accuracy": 0.5,
+     "attempted": 24,
+     "body_changes": {},
+     "ceilings": {
+      "body": 0.5,
+      "contacts": 0.5,
+      "features": 0.5
+     },
+     "changes": {
+      "attacks": 0,
+      "body": 0,
+      "clock": 0,
+      "closing": 0,
+      "contacts": 0,
+      "features": 0,
+      "first": 0,
+      "left": 0,
+      "lifts": 0,
+      "midi": 0,
+      "right": 0,
+      "second": 0
+     },
+     "complete": 24,
+     "confusion": [
+      [
+       0.5,
+       0.5
+      ],
+      [
+       0.5,
+       0.5
+      ]
+     ],
+     "lines": {
+      "0": 0.5,
+      "1": 0.5,
+      "2": 0.5,
+      "3": 0.5,
+      "4": 0.5,
+      "5": 0.5,
+      "6": 0.5,
+      "7": 0.5
+     },
+     "sham": 0.5,
+     "unique": {
+      "attacks": {
+       "1": 24
+      },
+      "body": {
+       "1": 24
+      },
+      "clock": {
+       "1": 24
+      },
+      "closing": {
+       "1": 24
+      },
+      "contacts": {
+       "1": 24
+      },
+      "features": {
+       "1": 24
+      },
+      "first": {
+       "1": 24
+      },
+      "left": {
+       "1": 24
+      },
+      "lifts": {
+       "1": 24
+      },
+      "midi": {
+       "1": 24
+      },
+      "right": {
+       "1": 24
+      },
+      "second": {
+       "1": 24
+      }
+     }
+    }
+   },
+   "labels": [
+    "chaconne",
+    "passacaille"
+   ],
+   "matched": 48
+  },
+  "fixed 3/4 chaconne passacaille sicilienne": {
+   "accuracy": 0.3333333333333333,
+   "attempted": 48,
+   "ceilings": {
+    "body": 0.3472222222222222,
+    "contacts": 0.3472222222222222,
+    "features": 0.3472222222222222
+   },
+   "chance": 0.3333333333333333,
+   "changes": {
+    "attacks": 2,
+    "body": 2,
+    "clock": 0,
+    "closing": 1,
+    "contacts": 2,
+    "features": 2,
+    "first": 0,
+    "left": 2,
+    "lifts": 2,
+    "midi": 2,
+    "right": 2,
+    "second": 2
+   },
+   "keyboards": {
+    "harpsichord": {
+     "accuracy": 0.3333333333333333,
+     "attempted": 24,
+     "body_changes": {
+      "same_clock": 2,
+      "same_clock_left": 0,
+      "same_left": 0
+     },
+     "ceilings": {
+      "body": 0.36111111111111105,
+      "contacts": 0.36111111111111105,
+      "features": 0.36111111111111105
+     },
+     "changes": {
+      "attacks": 2,
+      "body": 2,
+      "clock": 0,
+      "closing": 1,
+      "contacts": 2,
+      "features": 2,
+      "first": 0,
+      "left": 2,
+      "lifts": 2,
+      "midi": 2,
+      "right": 2,
+      "second": 2
+     },
+     "complete": 24,
+     "confusion": [
+      [
+       0.4027777777777778,
+       0.29861111111111105,
+       0.29861111111111105
+      ],
+      [
+       0.4027777777777778,
+       0.29861111111111105,
+       0.29861111111111105
+      ],
+      [
+       0.4027777777777778,
+       0.29861111111111105,
+       0.29861111111111105
+      ]
+     ],
+     "lines": {
+      "0": 0.3333333333333333,
+      "1": 0.3333333333333333,
+      "2": 0.3333333333333333,
+      "3": 0.3333333333333333,
+      "4": 0.3333333333333333,
+      "5": 0.3333333333333333,
+      "6": 0.3333333333333333,
+      "7": 0.3333333333333333
+     },
+     "sham": 0.3333333333333333,
+     "unique": {
+      "attacks": {
+       "1": 22,
+       "2": 2
+      },
+      "body": {
+       "1": 22,
+       "2": 2
+      },
+      "clock": {
+       "1": 24
+      },
+      "closing": {
+       "1": 23,
+       "2": 1
+      },
+      "contacts": {
+       "1": 22,
+       "2": 2
+      },
+      "features": {
+       "1": 22,
+       "2": 2
+      },
+      "first": {
+       "1": 24
+      },
+      "left": {
+       "1": 22,
+       "2": 2
+      },
+      "lifts": {
+       "1": 22,
+       "2": 2
+      },
+      "midi": {
+       "1": 22,
+       "2": 2
+      },
+      "right": {
+       "1": 22,
+       "2": 2
+      },
+      "second": {
+       "1": 22,
+       "2": 2
+      }
+     }
+    },
+    "organ": {
+     "accuracy": 0.3333333333333333,
+     "attempted": 24,
+     "body_changes": {},
+     "ceilings": {
+      "body": 0.3333333333333333,
+      "contacts": 0.3333333333333333,
+      "features": 0.3333333333333333
+     },
+     "changes": {
+      "attacks": 0,
+      "body": 0,
+      "clock": 0,
+      "closing": 0,
+      "contacts": 0,
+      "features": 0,
+      "first": 0,
+      "left": 0,
+      "lifts": 0,
+      "midi": 0,
+      "right": 0,
+      "second": 0
+     },
+     "complete": 24,
+     "confusion": [
+      [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ]
+     ],
+     "lines": {
+      "0": 0.3333333333333333,
+      "1": 0.3333333333333333,
+      "2": 0.3333333333333333,
+      "3": 0.3333333333333333,
+      "4": 0.3333333333333333,
+      "5": 0.3333333333333333,
+      "6": 0.3333333333333333,
+      "7": 0.3333333333333333
+     },
+     "sham": 0.3333333333333333,
+     "unique": {
+      "attacks": {
+       "1": 24
+      },
+      "body": {
+       "1": 24
+      },
+      "clock": {
+       "1": 24
+      },
+      "closing": {
+       "1": 24
+      },
+      "contacts": {
+       "1": 24
+      },
+      "features": {
+       "1": 24
+      },
+      "first": {
+       "1": 24
+      },
+      "left": {
+       "1": 24
+      },
+      "lifts": {
+       "1": 24
+      },
+      "midi": {
+       "1": 24
+      },
+      "right": {
+       "1": 24
+      },
+      "second": {
+       "1": 24
+      }
+     }
+    }
+   },
+   "labels": [
+    "chaconne",
+    "passacaille",
+    "sicilienne"
+   ],
+   "matched": 48
+  },
+  "fixed 6/8 chaconne passacaille sicilienne": {
+   "accuracy": 0.3333333333333333,
+   "attempted": 48,
+   "ceilings": {
+    "body": 0.3472222222222222,
+    "contacts": 0.3472222222222222,
+    "features": 0.3472222222222222
+   },
+   "chance": 0.3333333333333333,
+   "changes": {
+    "attacks": 2,
+    "body": 2,
+    "clock": 0,
+    "closing": 0,
+    "contacts": 2,
+    "features": 2,
+    "first": 1,
+    "left": 1,
+    "lifts": 2,
+    "midi": 2,
+    "right": 2,
+    "second": 2
+   },
+   "keyboards": {
+    "harpsichord": {
+     "accuracy": 0.3333333333333333,
+     "attempted": 24,
+     "body_changes": {
+      "same_clock": 1,
+      "same_clock_left": 0,
+      "same_left": 0
+     },
+     "ceilings": {
+      "body": 0.3472222222222222,
+      "contacts": 0.3472222222222222,
+      "features": 0.3472222222222222
+     },
+     "changes": {
+      "attacks": 1,
+      "body": 1,
+      "clock": 0,
+      "closing": 0,
+      "contacts": 1,
+      "features": 1,
+      "first": 1,
+      "left": 1,
+      "lifts": 1,
+      "midi": 1,
+      "right": 1,
+      "second": 1
+     },
+     "complete": 24,
+     "confusion": [
+      [
+       0.3888888888888889,
+       0.3055555555555555,
+       0.3055555555555555
+      ],
+      [
+       0.3888888888888889,
+       0.3055555555555555,
+       0.3055555555555555
+      ],
+      [
+       0.3888888888888889,
+       0.3055555555555555,
+       0.3055555555555555
+      ]
+     ],
+     "lines": {
+      "0": 0.3333333333333333,
+      "1": 0.3333333333333333,
+      "2": 0.3333333333333333,
+      "3": 0.3333333333333333,
+      "4": 0.3333333333333333,
+      "5": 0.3333333333333333,
+      "6": 0.3333333333333333,
+      "7": 0.3333333333333333
+     },
+     "sham": 0.3333333333333333,
+     "unique": {
+      "attacks": {
+       "1": 23,
+       "2": 1
+      },
+      "body": {
+       "1": 23,
+       "2": 1
+      },
+      "clock": {
+       "1": 24
+      },
+      "closing": {
+       "1": 24
+      },
+      "contacts": {
+       "1": 23,
+       "2": 1
+      },
+      "features": {
+       "1": 23,
+       "2": 1
+      },
+      "first": {
+       "1": 23,
+       "2": 1
+      },
+      "left": {
+       "1": 23,
+       "2": 1
+      },
+      "lifts": {
+       "1": 23,
+       "2": 1
+      },
+      "midi": {
+       "1": 23,
+       "2": 1
+      },
+      "right": {
+       "1": 23,
+       "2": 1
+      },
+      "second": {
+       "1": 23,
+       "2": 1
+      }
+     }
+    },
+    "organ": {
+     "accuracy": 0.3333333333333333,
+     "attempted": 24,
+     "body_changes": {
+      "same_clock": 1,
+      "same_clock_left": 1,
+      "same_left": 1
+     },
+     "ceilings": {
+      "body": 0.3472222222222222,
+      "contacts": 0.3472222222222222,
+      "features": 0.3472222222222222
+     },
+     "changes": {
+      "attacks": 1,
+      "body": 1,
+      "clock": 0,
+      "closing": 0,
+      "contacts": 1,
+      "features": 1,
+      "first": 0,
+      "left": 0,
+      "lifts": 1,
+      "midi": 1,
+      "right": 1,
+      "second": 1
+     },
+     "complete": 24,
+     "confusion": [
+      [
+       0.3055555555555555,
+       0.3055555555555555,
+       0.3888888888888889
+      ],
+      [
+       0.3055555555555555,
+       0.3055555555555555,
+       0.3888888888888889
+      ],
+      [
+       0.3055555555555555,
+       0.3055555555555555,
+       0.3888888888888889
+      ]
+     ],
+     "lines": {
+      "0": 0.3333333333333333,
+      "1": 0.3333333333333333,
+      "2": 0.3333333333333333,
+      "3": 0.3333333333333333,
+      "4": 0.3333333333333333,
+      "5": 0.3333333333333333,
+      "6": 0.3333333333333333,
+      "7": 0.3333333333333333
+     },
+     "sham": 0.3333333333333333,
+     "unique": {
+      "attacks": {
+       "1": 23,
+       "2": 1
+      },
+      "body": {
+       "1": 23,
+       "2": 1
+      },
+      "clock": {
+       "1": 24
+      },
+      "closing": {
+       "1": 24
+      },
+      "contacts": {
+       "1": 23,
+       "2": 1
+      },
+      "features": {
+       "1": 23,
+       "2": 1
+      },
+      "first": {
+       "1": 24
+      },
+      "left": {
+       "1": 24
+      },
+      "lifts": {
+       "1": 23,
+       "2": 1
+      },
+      "midi": {
+       "1": 23,
+       "2": 1
+      },
+      "right": {
+       "1": 23,
+       "2": 1
+      },
+      "second": {
+       "1": 23,
+       "2": 1
+      }
+     }
+    }
+   },
+   "labels": [
+    "chaconne",
+    "passacaille",
+    "sicilienne"
+   ],
+   "matched": 48
+  },
+  "fixed 6/8 sicilienne gigue": {
+   "accuracy": 0.5,
+   "attempted": 48,
+   "ceilings": {
+    "body": 0.53125,
+    "contacts": 0.53125,
+    "features": 0.53125
+   },
+   "chance": 0.5,
+   "changes": {
+    "attacks": 3,
+    "body": 3,
+    "clock": 0,
+    "closing": 0,
+    "contacts": 3,
+    "features": 3,
+    "first": 2,
+    "left": 2,
+    "lifts": 3,
+    "midi": 3,
+    "right": 3,
+    "second": 3
+   },
+   "exact": {
+    "at_least": 256,
+    "mean": 0.5,
+    "n": 256,
+    "p": 1.0
+   },
+   "gate": false,
+   "keyboards": {
+    "harpsichord": {
+     "accuracy": 0.5,
+     "attempted": 24,
+     "body_changes": {
+      "same_clock": 1,
+      "same_clock_left": 0,
+      "same_left": 0
+     },
+     "ceilings": {
+      "body": 0.5208333333333333,
+      "contacts": 0.5208333333333333,
+      "features": 0.5208333333333333
+     },
+     "changes": {
+      "attacks": 1,
+      "body": 1,
+      "clock": 0,
+      "closing": 0,
+      "contacts": 1,
+      "features": 1,
+      "first": 1,
+      "left": 1,
+      "lifts": 1,
+      "midi": 1,
+      "right": 1,
+      "second": 1
+     },
+     "complete": 24,
+     "confusion": [
+      [
+       0.5416666666666666,
+       0.4583333333333333
+      ],
+      [
+       0.5416666666666666,
+       0.4583333333333333
+      ]
+     ],
+     "lines": {
+      "0": 0.5,
+      "1": 0.5,
+      "2": 0.5,
+      "3": 0.5,
+      "4": 0.5,
+      "5": 0.5,
+      "6": 0.5,
+      "7": 0.5
+     },
+     "sham": 0.5,
+     "unique": {
+      "attacks": {
+       "1": 23,
+       "2": 1
+      },
+      "body": {
+       "1": 23,
+       "2": 1
+      },
+      "clock": {
+       "1": 24
+      },
+      "closing": {
+       "1": 24
+      },
+      "contacts": {
+       "1": 23,
+       "2": 1
+      },
+      "features": {
+       "1": 23,
+       "2": 1
+      },
+      "first": {
+       "1": 23,
+       "2": 1
+      },
+      "left": {
+       "1": 23,
+       "2": 1
+      },
+      "lifts": {
+       "1": 23,
+       "2": 1
+      },
+      "midi": {
+       "1": 23,
+       "2": 1
+      },
+      "right": {
+       "1": 23,
+       "2": 1
+      },
+      "second": {
+       "1": 23,
+       "2": 1
+      }
+     }
+    },
+    "organ": {
+     "accuracy": 0.5,
+     "attempted": 24,
+     "body_changes": {
+      "same_clock": 2,
+      "same_clock_left": 1,
+      "same_left": 1
+     },
+     "ceilings": {
+      "body": 0.5416666666666666,
+      "contacts": 0.5416666666666666,
+      "features": 0.5416666666666666
+     },
+     "changes": {
+      "attacks": 2,
+      "body": 2,
+      "clock": 0,
+      "closing": 0,
+      "contacts": 2,
+      "features": 2,
+      "first": 1,
+      "left": 1,
+      "lifts": 2,
+      "midi": 2,
+      "right": 2,
+      "second": 2
+     },
+     "complete": 24,
+     "confusion": [
+      [
+       0.2916666666666667,
+       0.7083333333333333
+      ],
+      [
+       0.2916666666666667,
+       0.7083333333333333
+      ]
+     ],
+     "lines": {
+      "0": 0.5,
+      "1": 0.5,
+      "2": 0.5,
+      "3": 0.5,
+      "4": 0.5,
+      "5": 0.5,
+      "6": 0.5,
+      "7": 0.5
+     },
+     "sham": 0.5,
+     "unique": {
+      "attacks": {
+       "1": 22,
+       "2": 2
+      },
+      "body": {
+       "1": 22,
+       "2": 2
+      },
+      "clock": {
+       "1": 24
+      },
+      "closing": {
+       "1": 24
+      },
+      "contacts": {
+       "1": 22,
+       "2": 2
+      },
+      "features": {
+       "1": 22,
+       "2": 2
+      },
+      "first": {
+       "1": 23,
+       "2": 1
+      },
+      "left": {
+       "1": 23,
+       "2": 1
+      },
+      "lifts": {
+       "1": 22,
+       "2": 2
+      },
+      "midi": {
+       "1": 22,
+       "2": 2
+      },
+      "right": {
+       "1": 22,
+       "2": 2
+      },
+      "second": {
+       "1": 22,
+       "2": 2
+      }
+     }
+    }
+   },
+   "labels": [
+    "sicilienne",
+    "gigue"
+   ],
+   "matched": 48
+  },
+  "ordinary 3/4 chaconne passacaille": {
+   "accuracy": 0.5,
+   "attempted": 48,
+   "ceilings": {
+    "body": 0.5208333333333333,
+    "contacts": 0.5208333333333333,
+    "features": 0.5208333333333333
+   },
+   "chance": 0.5,
+   "changes": {
+    "attacks": 2,
+    "body": 2,
+    "clock": 2,
+    "closing": 1,
+    "contacts": 2,
+    "features": 2,
+    "first": 1,
+    "left": 2,
+    "lifts": 2,
+    "midi": 2,
+    "right": 2,
+    "second": 2
+   },
+   "exact": {
+    "at_least": 256,
+    "mean": 0.5,
+    "n": 256,
+    "p": 1.0
+   },
+   "gate": false,
+   "keyboards": {
+    "harpsichord": {
+     "accuracy": 0.5,
+     "attempted": 24,
+     "body_changes": {
+      "same_clock": 0,
+      "same_clock_left": 0,
+      "same_left": 0
+     },
+     "ceilings": {
+      "body": 0.5416666666666666,
+      "contacts": 0.5416666666666666,
+      "features": 0.5416666666666666
+     },
+     "changes": {
+      "attacks": 2,
+      "body": 2,
+      "clock": 2,
+      "closing": 1,
+      "contacts": 2,
+      "features": 2,
+      "first": 1,
+      "left": 2,
+      "lifts": 2,
+      "midi": 2,
+      "right": 2,
+      "second": 2
+     },
+     "complete": 24,
+     "confusion": [
+      [
+       0.5,
+       0.5
+      ],
+      [
+       0.5,
+       0.5
+      ]
+     ],
+     "lines": {
+      "0": 0.5,
+      "1": 0.5,
+      "2": 0.5,
+      "3": 0.5,
+      "4": 0.5,
+      "5": 0.5,
+      "6": 0.5,
+      "7": 0.5
+     },
+     "sham": 0.5,
+     "unique": {
+      "attacks": {
+       "1": 22,
+       "2": 2
+      },
+      "body": {
+       "1": 22,
+       "2": 2
+      },
+      "clock": {
+       "1": 22,
+       "2": 2
+      },
+      "closing": {
+       "1": 23,
+       "2": 1
+      },
+      "contacts": {
+       "1": 22,
+       "2": 2
+      },
+      "features": {
+       "1": 22,
+       "2": 2
+      },
+      "first": {
+       "1": 23,
+       "2": 1
+      },
+      "left": {
+       "1": 22,
+       "2": 2
+      },
+      "lifts": {
+       "1": 22,
+       "2": 2
+      },
+      "midi": {
+       "1": 22,
+       "2": 2
+      },
+      "right": {
+       "1": 22,
+       "2": 2
+      },
+      "second": {
+       "1": 22,
+       "2": 2
+      }
+     }
+    },
+    "organ": {
+     "accuracy": 0.5,
+     "attempted": 24,
+     "body_changes": {},
+     "ceilings": {
+      "body": 0.5,
+      "contacts": 0.5,
+      "features": 0.5
+     },
+     "changes": {
+      "attacks": 0,
+      "body": 0,
+      "clock": 0,
+      "closing": 0,
+      "contacts": 0,
+      "features": 0,
+      "first": 0,
+      "left": 0,
+      "lifts": 0,
+      "midi": 0,
+      "right": 0,
+      "second": 0
+     },
+     "complete": 24,
+     "confusion": [
+      [
+       0.5,
+       0.5
+      ],
+      [
+       0.5,
+       0.5
+      ]
+     ],
+     "lines": {
+      "0": 0.5,
+      "1": 0.5,
+      "2": 0.5,
+      "3": 0.5,
+      "4": 0.5,
+      "5": 0.5,
+      "6": 0.5,
+      "7": 0.5
+     },
+     "sham": 0.5,
+     "unique": {
+      "attacks": {
+       "1": 24
+      },
+      "body": {
+       "1": 24
+      },
+      "clock": {
+       "1": 24
+      },
+      "closing": {
+       "1": 24
+      },
+      "contacts": {
+       "1": 24
+      },
+      "features": {
+       "1": 24
+      },
+      "first": {
+       "1": 24
+      },
+      "left": {
+       "1": 24
+      },
+      "lifts": {
+       "1": 24
+      },
+      "midi": {
+       "1": 24
+      },
+      "right": {
+       "1": 24
+      },
+      "second": {
+       "1": 24
+      }
+     }
+    }
+   },
+   "labels": [
+    "chaconne",
+    "passacaille"
+   ],
+   "matched": 48
+  },
+  "ordinary 3/4 chaconne passacaille sicilienne": {
+   "accuracy": 0.3333333333333333,
+   "attempted": 48,
+   "ceilings": {
+    "body": 0.3472222222222222,
+    "contacts": 0.3472222222222222,
+    "features": 0.3472222222222222
+   },
+   "chance": 0.3333333333333333,
+   "changes": {
+    "attacks": 2,
+    "body": 2,
+    "clock": 2,
+    "closing": 1,
+    "contacts": 2,
+    "features": 2,
+    "first": 1,
+    "left": 2,
+    "lifts": 2,
+    "midi": 2,
+    "right": 2,
+    "second": 2
+   },
+   "keyboards": {
+    "harpsichord": {
+     "accuracy": 0.3333333333333333,
+     "attempted": 24,
+     "body_changes": {
+      "same_clock": 0,
+      "same_clock_left": 0,
+      "same_left": 0
+     },
+     "ceilings": {
+      "body": 0.36111111111111105,
+      "contacts": 0.36111111111111105,
+      "features": 0.36111111111111105
+     },
+     "changes": {
+      "attacks": 2,
+      "body": 2,
+      "clock": 2,
+      "closing": 1,
+      "contacts": 2,
+      "features": 2,
+      "first": 1,
+      "left": 2,
+      "lifts": 2,
+      "midi": 2,
+      "right": 2,
+      "second": 2
+     },
+     "complete": 24,
+     "confusion": [
+      [
+       0.4444444444444444,
+       0.27777777777777773,
+       0.27777777777777773
+      ],
+      [
+       0.4444444444444444,
+       0.27777777777777773,
+       0.27777777777777773
+      ],
+      [
+       0.4444444444444444,
+       0.27777777777777773,
+       0.27777777777777773
+      ]
+     ],
+     "lines": {
+      "0": 0.3333333333333333,
+      "1": 0.3333333333333333,
+      "2": 0.3333333333333333,
+      "3": 0.3333333333333333,
+      "4": 0.3333333333333333,
+      "5": 0.3333333333333333,
+      "6": 0.3333333333333333,
+      "7": 0.3333333333333333
+     },
+     "sham": 0.3333333333333333,
+     "unique": {
+      "attacks": {
+       "1": 22,
+       "2": 2
+      },
+      "body": {
+       "1": 22,
+       "2": 2
+      },
+      "clock": {
+       "1": 22,
+       "2": 2
+      },
+      "closing": {
+       "1": 23,
+       "2": 1
+      },
+      "contacts": {
+       "1": 22,
+       "2": 2
+      },
+      "features": {
+       "1": 22,
+       "2": 2
+      },
+      "first": {
+       "1": 23,
+       "2": 1
+      },
+      "left": {
+       "1": 22,
+       "2": 2
+      },
+      "lifts": {
+       "1": 22,
+       "2": 2
+      },
+      "midi": {
+       "1": 22,
+       "2": 2
+      },
+      "right": {
+       "1": 22,
+       "2": 2
+      },
+      "second": {
+       "1": 22,
+       "2": 2
+      }
+     }
+    },
+    "organ": {
+     "accuracy": 0.3333333333333333,
+     "attempted": 24,
+     "body_changes": {},
+     "ceilings": {
+      "body": 0.3333333333333333,
+      "contacts": 0.3333333333333333,
+      "features": 0.3333333333333333
+     },
+     "changes": {
+      "attacks": 0,
+      "body": 0,
+      "clock": 0,
+      "closing": 0,
+      "contacts": 0,
+      "features": 0,
+      "first": 0,
+      "left": 0,
+      "lifts": 0,
+      "midi": 0,
+      "right": 0,
+      "second": 0
+     },
+     "complete": 24,
+     "confusion": [
+      [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ]
+     ],
+     "lines": {
+      "0": 0.3333333333333333,
+      "1": 0.3333333333333333,
+      "2": 0.3333333333333333,
+      "3": 0.3333333333333333,
+      "4": 0.3333333333333333,
+      "5": 0.3333333333333333,
+      "6": 0.3333333333333333,
+      "7": 0.3333333333333333
+     },
+     "sham": 0.3333333333333333,
+     "unique": {
+      "attacks": {
+       "1": 24
+      },
+      "body": {
+       "1": 24
+      },
+      "clock": {
+       "1": 24
+      },
+      "closing": {
+       "1": 24
+      },
+      "contacts": {
+       "1": 24
+      },
+      "features": {
+       "1": 24
+      },
+      "first": {
+       "1": 24
+      },
+      "left": {
+       "1": 24
+      },
+      "lifts": {
+       "1": 24
+      },
+      "midi": {
+       "1": 24
+      },
+      "right": {
+       "1": 24
+      },
+      "second": {
+       "1": 24
+      }
+     }
+    }
+   },
+   "labels": [
+    "chaconne",
+    "passacaille",
+    "sicilienne"
+   ],
+   "matched": 48
+  },
+  "ordinary 6/8 chaconne passacaille sicilienne": {
+   "accuracy": 0.3333333333333333,
+   "attempted": 48,
+   "ceilings": {
+    "body": 0.3333333333333333,
+    "contacts": 0.3333333333333333,
+    "features": 0.3333333333333333
+   },
+   "chance": 0.3333333333333333,
+   "changes": {
+    "attacks": 0,
+    "body": 0,
+    "clock": 0,
+    "closing": 0,
+    "contacts": 0,
+    "features": 0,
+    "first": 0,
+    "left": 0,
+    "lifts": 0,
+    "midi": 0,
+    "right": 0,
+    "second": 0
+   },
+   "keyboards": {
+    "harpsichord": {
+     "accuracy": 0.3333333333333333,
+     "attempted": 24,
+     "body_changes": {},
+     "ceilings": {
+      "body": 0.3333333333333333,
+      "contacts": 0.3333333333333333,
+      "features": 0.3333333333333333
+     },
+     "changes": {
+      "attacks": 0,
+      "body": 0,
+      "clock": 0,
+      "closing": 0,
+      "contacts": 0,
+      "features": 0,
+      "first": 0,
+      "left": 0,
+      "lifts": 0,
+      "midi": 0,
+      "right": 0,
+      "second": 0
+     },
+     "complete": 24,
+     "confusion": [
+      [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ]
+     ],
+     "lines": {
+      "0": 0.3333333333333333,
+      "1": 0.3333333333333333,
+      "2": 0.3333333333333333,
+      "3": 0.3333333333333333,
+      "4": 0.3333333333333333,
+      "5": 0.3333333333333333,
+      "6": 0.3333333333333333,
+      "7": 0.3333333333333333
+     },
+     "sham": 0.3333333333333333,
+     "unique": {
+      "attacks": {
+       "1": 24
+      },
+      "body": {
+       "1": 24
+      },
+      "clock": {
+       "1": 24
+      },
+      "closing": {
+       "1": 24
+      },
+      "contacts": {
+       "1": 24
+      },
+      "features": {
+       "1": 24
+      },
+      "first": {
+       "1": 24
+      },
+      "left": {
+       "1": 24
+      },
+      "lifts": {
+       "1": 24
+      },
+      "midi": {
+       "1": 24
+      },
+      "right": {
+       "1": 24
+      },
+      "second": {
+       "1": 24
+      }
+     }
+    },
+    "organ": {
+     "accuracy": 0.3333333333333333,
+     "attempted": 24,
+     "body_changes": {},
+     "ceilings": {
+      "body": 0.3333333333333333,
+      "contacts": 0.3333333333333333,
+      "features": 0.3333333333333333
+     },
+     "changes": {
+      "attacks": 0,
+      "body": 0,
+      "clock": 0,
+      "closing": 0,
+      "contacts": 0,
+      "features": 0,
+      "first": 0,
+      "left": 0,
+      "lifts": 0,
+      "midi": 0,
+      "right": 0,
+      "second": 0
+     },
+     "complete": 24,
+     "confusion": [
+      [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ]
+     ],
+     "lines": {
+      "0": 0.3333333333333333,
+      "1": 0.3333333333333333,
+      "2": 0.3333333333333333,
+      "3": 0.3333333333333333,
+      "4": 0.3333333333333333,
+      "5": 0.3333333333333333,
+      "6": 0.3333333333333333,
+      "7": 0.3333333333333333
+     },
+     "sham": 0.3333333333333333,
+     "unique": {
+      "attacks": {
+       "1": 24
+      },
+      "body": {
+       "1": 24
+      },
+      "clock": {
+       "1": 24
+      },
+      "closing": {
+       "1": 24
+      },
+      "contacts": {
+       "1": 24
+      },
+      "features": {
+       "1": 24
+      },
+      "first": {
+       "1": 24
+      },
+      "left": {
+       "1": 24
+      },
+      "lifts": {
+       "1": 24
+      },
+      "midi": {
+       "1": 24
+      },
+      "right": {
+       "1": 24
+      },
+      "second": {
+       "1": 24
+      }
+     }
+    }
+   },
+   "labels": [
+    "chaconne",
+    "passacaille",
+    "sicilienne"
+   ],
+   "matched": 48
+  },
+  "ordinary 6/8 sicilienne gigue": {
+   "accuracy": 0.5,
+   "attempted": 48,
+   "ceilings": {
+    "body": 0.5,
+    "contacts": 0.5,
+    "features": 0.5
+   },
+   "chance": 0.5,
+   "changes": {
+    "attacks": 0,
+    "body": 0,
+    "clock": 0,
+    "closing": 0,
+    "contacts": 0,
+    "features": 0,
+    "first": 0,
+    "left": 0,
+    "lifts": 0,
+    "midi": 0,
+    "right": 0,
+    "second": 0
+   },
+   "exact": {
+    "at_least": 256,
+    "mean": 0.5,
+    "n": 256,
+    "p": 1.0
+   },
+   "gate": false,
+   "keyboards": {
+    "harpsichord": {
+     "accuracy": 0.5,
+     "attempted": 24,
+     "body_changes": {},
+     "ceilings": {
+      "body": 0.5,
+      "contacts": 0.5,
+      "features": 0.5
+     },
+     "changes": {
+      "attacks": 0,
+      "body": 0,
+      "clock": 0,
+      "closing": 0,
+      "contacts": 0,
+      "features": 0,
+      "first": 0,
+      "left": 0,
+      "lifts": 0,
+      "midi": 0,
+      "right": 0,
+      "second": 0
+     },
+     "complete": 24,
+     "confusion": [
+      [
+       0.5,
+       0.5
+      ],
+      [
+       0.5,
+       0.5
+      ]
+     ],
+     "lines": {
+      "0": 0.5,
+      "1": 0.5,
+      "2": 0.5,
+      "3": 0.5,
+      "4": 0.5,
+      "5": 0.5,
+      "6": 0.5,
+      "7": 0.5
+     },
+     "sham": 0.5,
+     "unique": {
+      "attacks": {
+       "1": 24
+      },
+      "body": {
+       "1": 24
+      },
+      "clock": {
+       "1": 24
+      },
+      "closing": {
+       "1": 24
+      },
+      "contacts": {
+       "1": 24
+      },
+      "features": {
+       "1": 24
+      },
+      "first": {
+       "1": 24
+      },
+      "left": {
+       "1": 24
+      },
+      "lifts": {
+       "1": 24
+      },
+      "midi": {
+       "1": 24
+      },
+      "right": {
+       "1": 24
+      },
+      "second": {
+       "1": 24
+      }
+     }
+    },
+    "organ": {
+     "accuracy": 0.5,
+     "attempted": 24,
+     "body_changes": {},
+     "ceilings": {
+      "body": 0.5,
+      "contacts": 0.5,
+      "features": 0.5
+     },
+     "changes": {
+      "attacks": 0,
+      "body": 0,
+      "clock": 0,
+      "closing": 0,
+      "contacts": 0,
+      "features": 0,
+      "first": 0,
+      "left": 0,
+      "lifts": 0,
+      "midi": 0,
+      "right": 0,
+      "second": 0
+     },
+     "complete": 24,
+     "confusion": [
+      [
+       0.5,
+       0.5
+      ],
+      [
+       0.5,
+       0.5
+      ]
+     ],
+     "lines": {
+      "0": 0.5,
+      "1": 0.5,
+      "2": 0.5,
+      "3": 0.5,
+      "4": 0.5,
+      "5": 0.5,
+      "6": 0.5,
+      "7": 0.5
+     },
+     "sham": 0.5,
+     "unique": {
+      "attacks": {
+       "1": 24
+      },
+      "body": {
+       "1": 24
+      },
+      "clock": {
+       "1": 24
+      },
+      "closing": {
+       "1": 24
+      },
+      "contacts": {
+       "1": 24
+      },
+      "features": {
+       "1": 24
+      },
+      "first": {
+       "1": 24
+      },
+      "left": {
+       "1": 24
+      },
+      "lifts": {
+       "1": 24
+      },
+      "midi": {
+       "1": 24
+      },
+      "right": {
+       "1": 24
+      },
+      "second": {
+       "1": 24
+      }
+     }
+    }
+   },
+   "labels": [
+    "sicilienne",
+    "gigue"
+   ],
+   "matched": 48
+  }
+ },
+ "controls": 48,
+ "failures": [],
+ "pins": {
+  "archive": "77a7e48f9af4ec6aa5306d70cec829e0b9ea48dadc98c770f97e78ae44604169",
+  "checkpoint": "a3989ae6308c3a715c814067e45774624f30ea959a4c29b3f5655e04b7ee519b",
+  "dance": false,
+  "folds": "8c79480675694c2dea9f2c42e1ec0cf256c6616e9bbdbf772c55c8c95543d05f",
+  "observations": "c42224bae98807e2bd0b44216f7ac793b8150f76b2619992550d84826eb7b990",
+  "panel": "bb91db7c0a1c96d58e3048ee7614e400d7ef96ce026dcdd6122287c641cf151f",
+  "plan": "a5ff408e54ac7f340b9e63969951b29d0f2348b16a5957589b3f68492c04faaf",
+  "replay": "ebbdc826024fc6fbd7cd1b2c9d0a8056a6f4d2f99313e281e20a7a83683b0e94",
+  "scorer": "4aba73813813f3d83daf042ce3ab1229ac7df93f297b048b90bea1764fee0b35"
+ }
+}

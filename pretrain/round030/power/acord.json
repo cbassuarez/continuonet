@@ -1,0 +1,554 @@
+{
+ "pins": {
+  "pretrain/round025/returns/measurements.json": "4f4598d17b13e925a3e5ba002703e89701075a30097f38d7d733072f4a0c0b7a",
+  "pretrain/round026/sequence/stream26.py": "3039a43cc1e2b811d46e6ae5615d280604bec5b0484c70587d1ac025915983ae",
+  "pretrain/round026/sequence/results.json": "b65367986f29e340028379f17cb15a18a79634acce7c7f15952601b45804610c",
+  "pretrain/round026/pace/pace.py": "5f1724ff73496b757fb0978c7a301f181fbd7fcca22b892baf5481f6922b6d7f",
+  "pretrain/round027/earlier/cue27.py": "048795ede971c75e6ea055687f15109e654d9288858ec71ae41a92609589bb3f",
+  "pretrain/round027/earlier/results.json": "01a24d650cb7eb682635f15dbc33ccd5a9ccded371171934f21cc58303157a85",
+  "local/round027/earlier/pairs.json": "839c9b17c2f6ff9109e5edf107681013aeb36ed6bf1edb50adfd54b0e41f3315",
+  "local/round027/player-649a11f52f6e/r027/manifest.json": "f68801bb8d232f8f3782417deda3c9dd82f798d339ea88d51a1268694a7aaf5b",
+  "local/round027/player-649a11f52f6e/r027/state.bin": "99cb8e752b55fc350919b3db5e52866789084e945d3aac3bb72354ef05018159"
+ },
+ "groups": {
+  "1": {
+   "8": {
+    "counts": {
+     "supervised": 2135,
+     "has_distance": 2030,
+     "r025": 80,
+     "has_both": 1923,
+     "same_written": 80,
+     "contiguous": 1762,
+     "resets": 161
+    },
+    "all": {
+     "n": 1762,
+     "sites": 68,
+     "players": 7,
+     "takes": 32,
+     "manual": 315,
+     "old_active": 294,
+     "player_sites": 412,
+     "variable_player_sites": 103,
+     "delta": 0.17182291501520355,
+     "negative": 0,
+     "binary_switch": 0.015032093802111412,
+     "median": 0.012704245544778153,
+     "neutral": 0.007256872538285507
+    },
+    "manual": {
+     "n": 315,
+     "sites": 68,
+     "players": 6,
+     "takes": 6,
+     "manual": 315,
+     "old_active": 71,
+     "player_sites": 315,
+     "variable_player_sites": 0,
+     "delta": 0.16169057469254594,
+     "negative": 0,
+     "binary_switch": 0.015488346114068801,
+     "median": 0.01400292911097294,
+     "neutral": 0.0075225838149037
+    },
+    "r025": {
+     "n": 74,
+     "sites": 3,
+     "players": 6,
+     "takes": 25,
+     "manual": 12,
+     "old_active": 7,
+     "player_sites": 18,
+     "variable_player_sites": 1,
+     "delta": 0.16615217879347316,
+     "negative": 0,
+     "binary_switch": 0.010565969273877552,
+     "median": 0.009991099581869911,
+     "neutral": 0.005055733115907687
+    },
+    "same": {
+     "n": 74,
+     "sites": 3,
+     "players": 6,
+     "takes": 25,
+     "manual": 12,
+     "old_active": 7,
+     "player_sites": 18,
+     "variable_player_sites": 1,
+     "delta": 0.16615217879347316,
+     "negative": 0,
+     "binary_switch": 0.010565969273877552,
+     "median": 0.009991099581869911,
+     "neutral": 0.005055733115907687
+    }
+   },
+   "16": {
+    "counts": {
+     "supervised": 2135,
+     "has_distance": 1833,
+     "r025": 106,
+     "has_both": 1717,
+     "same_written": 50,
+     "contiguous": 1210,
+     "resets": 507
+    },
+    "all": {
+     "n": 1210,
+     "sites": 52,
+     "players": 7,
+     "takes": 31,
+     "manual": 220,
+     "old_active": 174,
+     "player_sites": 308,
+     "variable_player_sites": 66,
+     "delta": 0.14206149361650927,
+     "negative": 0,
+     "binary_switch": 0.011877773801850615,
+     "median": 0.009884991011714209,
+     "neutral": 0.005740989660131431
+    },
+    "manual": {
+     "n": 220,
+     "sites": 52,
+     "players": 6,
+     "takes": 6,
+     "manual": 220,
+     "old_active": 46,
+     "player_sites": 220,
+     "variable_player_sites": 0,
+     "delta": 0.126179780404249,
+     "negative": 0,
+     "binary_switch": 0.011844322979499545,
+     "median": 0.010454091937473998,
+     "neutral": 0.005748279064926116
+    },
+    "r025": {
+     "n": 91,
+     "sites": 4,
+     "players": 6,
+     "takes": 30,
+     "manual": 16,
+     "old_active": 13,
+     "player_sites": 23,
+     "variable_player_sites": 4,
+     "delta": 0.14004290189594215,
+     "negative": 0,
+     "binary_switch": 0.010207666876476219,
+     "median": 0.008365067106329269,
+     "neutral": 0.004952318077968605
+    },
+    "same": {
+     "n": 42,
+     "sites": 2,
+     "players": 6,
+     "takes": 27,
+     "manual": 8,
+     "old_active": 3,
+     "player_sites": 11,
+     "variable_player_sites": 1,
+     "delta": 0.1387288912077429,
+     "negative": 0,
+     "binary_switch": 0.007663717215107314,
+     "median": 0.007543376039199462,
+     "neutral": 0.003691912143274677
+    }
+   }
+  },
+  "2": {
+   "8": {
+    "counts": {
+     "supervised": 1388,
+     "has_distance": 1321,
+     "r025": 27,
+     "has_both": 1033,
+     "same_written": 0,
+     "resets": 355,
+     "contiguous": 678
+    },
+    "all": {
+     "n": 678,
+     "sites": 25,
+     "players": 7,
+     "takes": 32,
+     "manual": 142,
+     "old_active": 217,
+     "player_sites": 154,
+     "variable_player_sites": 70,
+     "delta": 0.15590021849230437,
+     "negative": 0,
+     "binary_switch": 0.029069977503448936,
+     "median": 0.030330054872888763,
+     "neutral": 0.014156169456345432
+    },
+    "manual": {
+     "n": 142,
+     "sites": 25,
+     "players": 6,
+     "takes": 6,
+     "manual": 142,
+     "old_active": 44,
+     "player_sites": 142,
+     "variable_player_sites": 0,
+     "delta": 0.1536129995505873,
+     "negative": 0,
+     "binary_switch": 0.027560643514333728,
+     "median": 0.027574112320857956,
+     "neutral": 0.013364814640069599
+    },
+    "r025": {
+     "n": 26,
+     "sites": 1,
+     "players": 6,
+     "takes": 26,
+     "manual": 5,
+     "old_active": 8,
+     "player_sites": 6,
+     "variable_player_sites": 3,
+     "delta": 0.14397073314664335,
+     "negative": 0,
+     "binary_switch": 0.02345692644422796,
+     "median": 0.026937509636607355,
+     "neutral": 0.011324182557306045
+    },
+    "same": {
+     "n": 0
+    }
+   },
+   "16": {
+    "counts": {
+     "supervised": 1388,
+     "has_distance": 1083,
+     "r025": 0,
+     "has_both": 944,
+     "same_written": 0,
+     "resets": 646,
+     "contiguous": 298
+    },
+    "all": {
+     "n": 298,
+     "sites": 12,
+     "players": 6,
+     "takes": 27,
+     "manual": 64,
+     "old_active": 98,
+     "player_sites": 68,
+     "variable_player_sites": 29,
+     "delta": 0.1296624633412872,
+     "negative": 0,
+     "binary_switch": 0.022777925812104166,
+     "median": 0.023493913035894494,
+     "neutral": 0.011193703709286002
+    },
+    "manual": {
+     "n": 64,
+     "sites": 12,
+     "players": 6,
+     "takes": 6,
+     "manual": 64,
+     "old_active": 22,
+     "player_sites": 64,
+     "variable_player_sites": 0,
+     "delta": 0.12504024224829735,
+     "negative": 0,
+     "binary_switch": 0.019437992418956555,
+     "median": 0.015610733883273074,
+     "neutral": 0.00956016069183045
+    },
+    "r025": {
+     "n": 0
+    },
+    "same": {
+     "n": 0
+    }
+   }
+  },
+  "3": {
+   "8": {
+    "counts": {
+     "supervised": 2189,
+     "has_distance": 2058,
+     "r025": 61,
+     "has_both": 1961,
+     "same_written": 61,
+     "contiguous": 1832,
+     "resets": 129
+    },
+    "all": {
+     "n": 1832,
+     "sites": 64,
+     "players": 7,
+     "takes": 35,
+     "manual": 335,
+     "old_active": 114,
+     "player_sites": 430,
+     "variable_player_sites": 76,
+     "delta": 0.18127972738142778,
+     "negative": 0,
+     "binary_switch": 0.014329967608833483,
+     "median": 0.01231058539239585,
+     "neutral": 0.006899699609195969
+    },
+    "manual": {
+     "n": 335,
+     "sites": 64,
+     "players": 7,
+     "takes": 7,
+     "manual": 335,
+     "old_active": 14,
+     "player_sites": 335,
+     "variable_player_sites": 0,
+     "delta": 0.18569087652936497,
+     "negative": 0,
+     "binary_switch": 0.0141140503702882,
+     "median": 0.012149354764862695,
+     "neutral": 0.006761685887139949
+    },
+    "r025": {
+     "n": 60,
+     "sites": 2,
+     "players": 7,
+     "takes": 32,
+     "manual": 12,
+     "old_active": 2,
+     "player_sites": 14,
+     "variable_player_sites": 1,
+     "delta": 0.19216508837242283,
+     "negative": 0,
+     "binary_switch": 0.012514103054647289,
+     "median": 0.011587337015390105,
+     "neutral": 0.006024192278231008
+    },
+    "same": {
+     "n": 60,
+     "sites": 2,
+     "players": 7,
+     "takes": 32,
+     "manual": 12,
+     "old_active": 2,
+     "player_sites": 14,
+     "variable_player_sites": 1,
+     "delta": 0.19216508837242283,
+     "negative": 0,
+     "binary_switch": 0.012514103054647289,
+     "median": 0.011587337015390105,
+     "neutral": 0.006024192278231008
+    }
+   },
+   "16": {
+    "counts": {
+     "supervised": 2189,
+     "has_distance": 1803,
+     "r025": 25,
+     "has_both": 1707,
+     "same_written": 0,
+     "contiguous": 1249,
+     "resets": 458
+    },
+    "all": {
+     "n": 1249,
+     "sites": 48,
+     "players": 7,
+     "takes": 35,
+     "manual": 207,
+     "old_active": 64,
+     "player_sites": 317,
+     "variable_player_sites": 47,
+     "delta": 0.15485139687894273,
+     "negative": 0,
+     "binary_switch": 0.012519811696158702,
+     "median": 0.010679176608411676,
+     "neutral": 0.006078834718093647
+    },
+    "manual": {
+     "n": 207,
+     "sites": 48,
+     "players": 7,
+     "takes": 7,
+     "manual": 207,
+     "old_active": 5,
+     "player_sites": 207,
+     "variable_player_sites": 0,
+     "delta": 0.16161057109346466,
+     "negative": 0,
+     "binary_switch": 0.01320913414732144,
+     "median": 0.010998389657336058,
+     "neutral": 0.0063964557323493605
+    },
+    "r025": {
+     "n": 0
+    },
+    "same": {
+     "n": 0
+    }
+   }
+  },
+  "4": {
+   "8": {
+    "counts": {
+     "supervised": 957,
+     "has_distance": 842,
+     "r025": 0,
+     "has_both": 698,
+     "same_written": 0,
+     "contiguous": 548,
+     "resets": 150
+    },
+    "all": {
+     "n": 548,
+     "sites": 22,
+     "players": 6,
+     "takes": 30,
+     "manual": 110,
+     "old_active": 179,
+     "player_sites": 122,
+     "variable_player_sites": 48,
+     "delta": 0.16938387854016895,
+     "negative": 0,
+     "binary_switch": 0.02316373947268523,
+     "median": 0.023853229436720098,
+     "neutral": 0.01146931854117073
+    },
+    "manual": {
+     "n": 110,
+     "sites": 22,
+     "players": 6,
+     "takes": 6,
+     "manual": 110,
+     "old_active": 35,
+     "player_sites": 110,
+     "variable_player_sites": 0,
+     "delta": 0.17235534747200645,
+     "negative": 0,
+     "binary_switch": 0.02323289455467362,
+     "median": 0.02272693823490786,
+     "neutral": 0.011478134605729794
+    },
+    "r025": {
+     "n": 0
+    },
+    "same": {
+     "n": 0
+    }
+   },
+   "16": {
+    "counts": {
+     "supervised": 957,
+     "has_distance": 727,
+     "r025": 0,
+     "has_both": 454,
+     "same_written": 0,
+     "resets": 406,
+     "contiguous": 48
+    },
+    "all": {
+     "n": 48,
+     "sites": 2,
+     "players": 5,
+     "takes": 24,
+     "manual": 10,
+     "old_active": 22,
+     "player_sites": 10,
+     "variable_player_sites": 7,
+     "delta": 0.13506449610684942,
+     "negative": 0,
+     "binary_switch": 0.025594681822786843,
+     "median": 0.027097964484417956,
+     "neutral": 0.012667693264634959
+    },
+    "manual": {
+     "n": 10,
+     "sites": 2,
+     "players": 5,
+     "takes": 5,
+     "manual": 10,
+     "old_active": 2,
+     "player_sites": 10,
+     "variable_player_sites": 0,
+     "delta": 0.13111682321635088,
+     "negative": 0,
+     "binary_switch": 0.0256433631782948,
+     "median": 0.028252567323824234,
+     "neutral": 0.012790980309435523
+    },
+    "r025": {
+     "n": 0
+    },
+    "same": {
+     "n": 0
+    }
+   }
+  },
+  "5": {
+   "8": {
+    "counts": {
+     "supervised": 1917,
+     "has_distance": 1808,
+     "r025": 0,
+     "has_both": 1506,
+     "same_written": 0,
+     "resets": 818,
+     "contiguous": 688
+    },
+    "all": {
+     "n": 688,
+     "sites": 26,
+     "players": 6,
+     "takes": 30,
+     "manual": 150,
+     "old_active": 104,
+     "player_sites": 156,
+     "variable_player_sites": 47,
+     "delta": 0.18307592902076758,
+     "negative": 0,
+     "binary_switch": 0.02657056605705865,
+     "median": 0.023015642255940202,
+     "neutral": 0.012936809830334269
+    },
+    "manual": {
+     "n": 150,
+     "sites": 26,
+     "players": 6,
+     "takes": 6,
+     "manual": 150,
+     "old_active": 36,
+     "player_sites": 150,
+     "variable_player_sites": 0,
+     "delta": 0.1768998928395578,
+     "negative": 0,
+     "binary_switch": 0.02694892283271712,
+     "median": 0.025063695179196918,
+     "neutral": 0.01314109333458793
+    },
+    "r025": {
+     "n": 0
+    },
+    "same": {
+     "n": 0
+    }
+   },
+   "16": {
+    "counts": {
+     "supervised": 1917,
+     "has_distance": 1780,
+     "r025": 62,
+     "has_both": 1622,
+     "same_written": 0,
+     "resets": 1622
+    },
+    "all": {
+     "n": 0
+    },
+    "manual": {
+     "n": 0
+    },
+    "r025": {
+     "n": 0
+    },
+    "same": {
+     "n": 0
+    }
+   }
+  }
+ }
+}

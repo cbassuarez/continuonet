@@ -1,0 +1,492 @@
+{
+ "player": "player-cda27cae649a",
+ "method": "744295cc188dab1ef5818131b376d73182fd5d4498b6699081e535917bc54e74",
+ "plan": "333b4a2de104b0f8caf1c250c0ab4a79fdc8a3471d4d5d4b5c0183c647de9632",
+ "sources": "678b9ca295e9c169dd28fd4c3cd943e588d4e064ab5fb739966def85ea0f969d",
+ "trials": "7a7e356b112ca7e627185667ae367790a7374e8d37e0931f6c4dd6045d8842fe",
+ "overall": {
+  "slots": 76,
+  "requests": 45,
+  "feasible": 46,
+  "requests_with_any": 35,
+  "third": 32,
+  "fifth": 28,
+  "preferred": {
+   "3": 18,
+   "5": 28
+  },
+  "routes": 85,
+  "declined": {
+   "committed line": 17
+  },
+  "refusals": {
+   "alteration or unison": 32,
+   "no fixed fingering": 73,
+   "step": 28,
+   "host transfer": 3,
+   "no room for return": 15
+  }
+ },
+ "controls": {
+  "accepted_with_negative_controls": 85
+ },
+ "panel": {
+  "exposed": {
+   "slots": 40,
+   "requests": 17,
+   "feasible": 22,
+   "requests_with_any": 15,
+   "third": 13,
+   "fifth": 13,
+   "preferred": {
+    "3": 9,
+    "5": 13
+   },
+   "routes": 39,
+   "declined": {
+    "committed line": 11
+   },
+   "refusals": {
+    "alteration or unison": 24,
+    "no fixed fingering": 39,
+    "step": 13,
+    "host transfer": 1
+   }
+  },
+  "fresh": {
+   "slots": 36,
+   "requests": 28,
+   "feasible": 24,
+   "requests_with_any": 20,
+   "third": 19,
+   "fifth": 15,
+   "preferred": {
+    "5": 15,
+    "3": 9
+   },
+   "routes": 46,
+   "declined": {
+    "committed line": 6
+   },
+   "refusals": {
+    "no fixed fingering": 34,
+    "alteration or unison": 8,
+    "step": 15,
+    "no room for return": 15,
+    "host transfer": 2
+   }
+  }
+ },
+ "degree": {
+  "V": {
+   "slots": 33,
+   "requests": 20,
+   "feasible": 18,
+   "requests_with_any": 15,
+   "third": 9,
+   "fifth": 11,
+   "preferred": {
+    "5": 11,
+    "3": 7
+   },
+   "routes": 22,
+   "declined": {
+    "committed line": 5
+   },
+   "refusals": {
+    "alteration or unison": 32,
+    "no fixed fingering": 20,
+    "step": 28,
+    "host transfer": 3,
+    "no room for return": 7
+   }
+  },
+  "v": {
+   "slots": 43,
+   "requests": 25,
+   "feasible": 28,
+   "requests_with_any": 20,
+   "third": 23,
+   "fifth": 17,
+   "preferred": {
+    "3": 11,
+    "5": 17
+   },
+   "routes": 63,
+   "declined": {
+    "committed line": 12
+   },
+   "refusals": {
+    "no fixed fingering": 53,
+    "no room for return": 8
+   }
+  }
+ },
+ "instrument": {
+  "harpsichord": {
+   "slots": 44,
+   "requests": 28,
+   "feasible": 26,
+   "requests_with_any": 20,
+   "third": 19,
+   "fifth": 15,
+   "preferred": {
+    "3": 11,
+    "5": 15
+   },
+   "routes": 46,
+   "declined": {
+    "committed line": 10
+   },
+   "refusals": {
+    "alteration or unison": 16,
+    "no fixed fingering": 38,
+    "step": 18,
+    "host transfer": 3,
+    "no room for return": 15
+   }
+  },
+  "organ": {
+   "slots": 32,
+   "requests": 17,
+   "feasible": 20,
+   "requests_with_any": 15,
+   "third": 13,
+   "fifth": 13,
+   "preferred": {
+    "3": 7,
+    "5": 13
+   },
+   "routes": 39,
+   "declined": {
+    "committed line": 7
+   },
+   "refusals": {
+    "alteration or unison": 16,
+    "no fixed fingering": 35,
+    "step": 10
+   }
+  }
+ },
+ "prior": {
+  "False": {
+   "slots": 14,
+   "requests": 14,
+   "feasible": 9,
+   "requests_with_any": 9,
+   "third": 4,
+   "fifth": 9,
+   "preferred": {
+    "5": 9
+   },
+   "routes": 16,
+   "declined": {
+    "committed line": 3
+   },
+   "refusals": {
+    "alteration or unison": 10,
+    "step": 7,
+    "no fixed fingering": 8,
+    "no room for return": 3
+   }
+  },
+  "True": {
+   "slots": 62,
+   "requests": 39,
+   "feasible": 37,
+   "requests_with_any": 30,
+   "third": 28,
+   "fifth": 19,
+   "preferred": {
+    "3": 18,
+    "5": 19
+   },
+   "routes": 69,
+   "declined": {
+    "committed line": 14
+   },
+   "refusals": {
+    "alteration or unison": 22,
+    "no fixed fingering": 65,
+    "step": 21,
+    "host transfer": 3,
+    "no room for return": 12
+   }
+  }
+ },
+ "school": {
+  "continuo": {
+   "slots": 8,
+   "requests": 6,
+   "feasible": 6,
+   "requests_with_any": 5,
+   "third": 4,
+   "fifth": 6,
+   "preferred": {
+    "5": 6
+   },
+   "routes": 13,
+   "declined": {},
+   "refusals": {
+    "no fixed fingering": 10,
+    "alteration or unison": 6,
+    "step": 3
+   }
+  },
+  "couperin": {
+   "slots": 21,
+   "requests": 13,
+   "feasible": 12,
+   "requests_with_any": 9,
+   "third": 6,
+   "fifth": 11,
+   "preferred": {
+    "5": 11,
+    "3": 1
+   },
+   "routes": 24,
+   "declined": {
+    "committed line": 7
+   },
+   "refusals": {
+    "alteration or unison": 12,
+    "step": 7,
+    "host transfer": 1,
+    "no fixed fingering": 8,
+    "no room for return": 4
+   }
+  },
+  "diruta": {
+   "slots": 31,
+   "requests": 17,
+   "feasible": 20,
+   "requests_with_any": 14,
+   "third": 18,
+   "fifth": 4,
+   "preferred": {
+    "3": 16,
+    "5": 4
+   },
+   "routes": 33,
+   "declined": {
+    "committed line": 5
+   },
+   "refusals": {
+    "alteration or unison": 6,
+    "no fixed fingering": 43,
+    "step": 11,
+    "no room for return": 11
+   }
+  },
+  "santamaria": {
+   "slots": 16,
+   "requests": 9,
+   "feasible": 8,
+   "requests_with_any": 7,
+   "third": 4,
+   "fifth": 7,
+   "preferred": {
+    "5": 7,
+    "3": 1
+   },
+   "routes": 15,
+   "declined": {
+    "committed line": 5
+   },
+   "refusals": {
+    "alteration or unison": 8,
+    "step": 7,
+    "no fixed fingering": 12,
+    "host transfer": 2
+   }
+  }
+ },
+ "design": {
+  "Am": {
+   "slots": 3,
+   "requests": 2,
+   "feasible": 2,
+   "requests_with_any": 2,
+   "third": 1,
+   "fifth": 1,
+   "preferred": {
+    "3": 1,
+    "5": 1
+   },
+   "routes": 3,
+   "declined": {
+    "committed line": 1
+   },
+   "refusals": {
+    "no fixed fingering": 4,
+    "step": 1
+   }
+  },
+  "Am-2/4": {
+   "slots": 2,
+   "requests": 2,
+   "feasible": 0,
+   "requests_with_any": 0,
+   "third": 0,
+   "fifth": 0,
+   "preferred": {},
+   "routes": 0,
+   "declined": {
+    "committed line": 1
+   },
+   "refusals": {
+    "host transfer": 2,
+    "step": 1,
+    "no fixed fingering": 1
+   }
+  },
+  "Am-6/8": {
+   "slots": 10,
+   "requests": 7,
+   "feasible": 10,
+   "requests_with_any": 7,
+   "third": 8,
+   "fifth": 4,
+   "preferred": {
+    "5": 4,
+    "3": 6
+   },
+   "routes": 16,
+   "declined": {},
+   "refusals": {
+    "no fixed fingering": 20,
+    "step": 4
+   }
+  },
+  "Bm-2/4": {
+   "slots": 4,
+   "requests": 3,
+   "feasible": 2,
+   "requests_with_any": 2,
+   "third": 2,
+   "fifth": 0,
+   "preferred": {
+    "3": 2
+   },
+   "routes": 2,
+   "declined": {},
+   "refusals": {
+    "no room for return": 11,
+    "step": 3
+   }
+  },
+  "Bm-6/8": {
+   "slots": 3,
+   "requests": 3,
+   "feasible": 3,
+   "requests_with_any": 3,
+   "third": 3,
+   "fifth": 3,
+   "preferred": {
+    "5": 3
+   },
+   "routes": 9,
+   "declined": {},
+   "refusals": {
+    "step": 2,
+    "no fixed fingering": 1
+   }
+  },
+  "Dm-4/4": {
+   "slots": 3,
+   "requests": 3,
+   "feasible": 2,
+   "requests_with_any": 2,
+   "third": 1,
+   "fifth": 1,
+   "preferred": {
+    "3": 1,
+    "5": 1
+   },
+   "routes": 3,
+   "declined": {
+    "committed line": 1
+   },
+   "refusals": {
+    "no fixed fingering": 4,
+    "step": 1
+   }
+  },
+  "Fm": {
+   "slots": 37,
+   "requests": 15,
+   "feasible": 20,
+   "requests_with_any": 13,
+   "third": 12,
+   "fifth": 12,
+   "preferred": {
+    "3": 8,
+    "5": 12
+   },
+   "routes": 36,
+   "declined": {
+    "committed line": 10
+   },
+   "refusals": {
+    "alteration or unison": 24,
+    "no fixed fingering": 35,
+    "step": 12,
+    "host transfer": 1
+   }
+  },
+  "Fm-3/4": {
+   "slots": 8,
+   "requests": 6,
+   "feasible": 3,
+   "requests_with_any": 3,
+   "third": 2,
+   "fifth": 3,
+   "preferred": {
+    "5": 3
+   },
+   "routes": 8,
+   "declined": {
+    "committed line": 4
+   },
+   "refusals": {
+    "alteration or unison": 2,
+    "step": 1,
+    "no room for return": 4,
+    "no fixed fingering": 1
+   }
+  },
+  "Fm-4/4": {
+   "slots": 6,
+   "requests": 4,
+   "feasible": 4,
+   "requests_with_any": 3,
+   "third": 3,
+   "fifth": 4,
+   "preferred": {
+    "5": 4
+   },
+   "routes": 8,
+   "declined": {},
+   "refusals": {
+    "no fixed fingering": 7,
+    "alteration or unison": 6,
+    "step": 3
+   }
+  }
+ },
+ "departure_ms": [
+  229.556,
+  419.363,
+  587.991
+ ],
+ "third_ms": [
+  0.0,
+  10.464,
+  105.163
+ ],
+ "length_ms": [
+  673.926,
+  1266.0015,
+  1794.822
+ ]
+}

@@ -1,0 +1,1049 @@
+{
+ "source": "9efd09b7d3b49a07c0b18e25a6ab6090c699a0ceccdbaad7a25d28689f713f8d",
+ "script": "6d0386d4ec1606bdffa8cb13713dd1916679505d25535a73c540c41bfa658005",
+ "captures": {
+  "known-baseline": "ecbbccf7db87474775a3b0b520cf513a47824cd894a22575d310e52e0378af15",
+  "known-windows": "0bf075369195d30ec56466a7cd52e0322ccfe6951e9e5572d9397a161647275b",
+  "known-balance": "7eeeebc4fa87b62bd55a15970de43c837034949878bd1def40007dc172d90a71",
+  "known-both": "09857f38d3bf33fe42aab8f999d3afbc02615f5bea60540126f258a2adbe366d",
+  "fresh-baseline": "730b6045bf138e12852cbe82df5b18aad56c8a94899782c9589d301d7bec9ecf",
+  "fresh-windows": "5b7de9e165337951687dbe1052dee7b0e29b4aec385f632c808e30cd4c8c0a3b",
+  "fresh-balance": "12a9afe26d7caac3525df49b91bd788e85bbd5a898810ec86f1e2eaddfb6dbee",
+  "fresh-both": "7ee7c37b70a8454ca371b23005ebb2b1a08312ffccb10dd96da511e41fcebfa6"
+ },
+ "known": {
+  "config": "1d0c4e9ab6969dd470876ee4ace62e11d877344e0f936123d5f3ffa71dfbb64c",
+  "own": {
+   "baseline": {
+    "n": 51,
+    "hits": 10,
+    "midway": 13
+   },
+   "windows": {
+    "n": 50,
+    "hits": 8,
+    "midway": 14
+   },
+   "balance": {
+    "n": 47,
+    "hits": 14,
+    "midway": 11
+   },
+   "both": {
+    "n": 49,
+    "hits": 13,
+    "midway": 13
+   }
+  },
+  "common": {
+   "n": 45,
+   "cases": 12,
+   "lines": 6,
+   "hit": {
+    "baseline": 10,
+    "windows": 6,
+    "balance": 12,
+    "both": 12
+   },
+   "reference_hit": {
+    "baseline": 10,
+    "windows": 9,
+    "balance": 12,
+    "both": 15
+   },
+   "forecast_changed": {
+    "baseline": 0,
+    "windows": 4,
+    "balance": 2,
+    "both": 5
+   },
+   "played_changed": {
+    "baseline": 0,
+    "windows": 10,
+    "balance": 9,
+    "both": 19
+   }
+  },
+  "aligned": {
+   "n": 34,
+   "cases": 12,
+   "lines": 6,
+   "hit": {
+    "baseline": 8,
+    "windows": 4,
+    "balance": 10,
+    "both": 10
+   },
+   "reference_hit": {
+    "baseline": 8,
+    "windows": 7,
+    "balance": 10,
+    "both": 13
+   },
+   "forecast_changed": {
+    "baseline": 0,
+    "windows": 3,
+    "balance": 2,
+    "both": 4
+   },
+   "played_changed": {
+    "baseline": 0,
+    "windows": 9,
+    "balance": 9,
+    "both": 18
+   }
+  },
+  "same_history": {
+   "n": 15,
+   "cases": 12,
+   "lines": 6,
+   "hit": {
+    "baseline": 1,
+    "windows": 1,
+    "balance": 2,
+    "both": 7
+   },
+   "reference_hit": {
+    "baseline": 1,
+    "windows": 1,
+    "balance": 2,
+    "both": 7
+   },
+   "forecast_changed": {
+    "baseline": 0,
+    "windows": 0,
+    "balance": 0,
+    "both": 0
+   },
+   "played_changed": {
+    "baseline": 0,
+    "windows": 2,
+    "balance": 5,
+    "both": 9
+   }
+  },
+  "by_line": {
+   "0": {
+    "n": 2,
+    "cases": 2,
+    "lines": 1,
+    "hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "reference_hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "forecast_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "played_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 2,
+     "both": 0
+    }
+   },
+   "1": {
+    "n": 5,
+    "cases": 2,
+    "lines": 1,
+    "hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 1
+    },
+    "reference_hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 1
+    },
+    "forecast_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "played_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 2,
+     "both": 2
+    }
+   },
+   "2": {
+    "n": 2,
+    "cases": 2,
+    "lines": 1,
+    "hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "reference_hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "forecast_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "played_changed": {
+     "baseline": 0,
+     "windows": 2,
+     "balance": 0,
+     "both": 2
+    }
+   },
+   "3": {
+    "n": 2,
+    "cases": 2,
+    "lines": 1,
+    "hit": {
+     "baseline": 1,
+     "windows": 1,
+     "balance": 2,
+     "both": 2
+    },
+    "reference_hit": {
+     "baseline": 1,
+     "windows": 1,
+     "balance": 2,
+     "both": 2
+    },
+    "forecast_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "played_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 1,
+     "both": 1
+    }
+   },
+   "4": {
+    "n": 2,
+    "cases": 2,
+    "lines": 1,
+    "hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 2
+    },
+    "reference_hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 2
+    },
+    "forecast_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "played_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 2
+    }
+   },
+   "5": {
+    "n": 2,
+    "cases": 2,
+    "lines": 1,
+    "hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 2
+    },
+    "reference_hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 2
+    },
+    "forecast_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "played_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 2
+    }
+   }
+  },
+  "retained": [
+   {
+    "case": 2,
+    "slot": 0,
+    "line": 0,
+    "tick": 0,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "single",
+     "windows": "single",
+     "balance": "rapid",
+     "both": "single"
+    }
+   },
+   {
+    "case": 3,
+    "slot": 0,
+    "line": 0,
+    "tick": 0,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "single",
+     "windows": "single",
+     "balance": "rapid",
+     "both": "single"
+    }
+   },
+   {
+    "case": 6,
+    "slot": 3,
+    "line": 1,
+    "tick": 5760,
+    "forecast": "late",
+    "heard": {
+     "baseline": "split",
+     "windows": "split",
+     "balance": "split",
+     "both": "split"
+    }
+   },
+   {
+    "case": 6,
+    "slot": 9,
+    "line": 1,
+    "tick": 15840,
+    "forecast": "rest",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 6,
+    "slot": 10,
+    "line": 1,
+    "tick": 17280,
+    "forecast": "rapid",
+    "heard": {
+     "baseline": "split",
+     "windows": "split",
+     "balance": "single",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 7,
+    "slot": 1,
+    "line": 1,
+    "tick": 2880,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 7,
+    "slot": 8,
+    "line": 1,
+    "tick": 14400,
+    "forecast": "offbeat",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "late",
+     "both": "late"
+    }
+   },
+   {
+    "case": 10,
+    "slot": 0,
+    "line": 2,
+    "tick": 0,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "early",
+     "windows": "four",
+     "balance": "early",
+     "both": "four"
+    }
+   },
+   {
+    "case": 11,
+    "slot": 0,
+    "line": 2,
+    "tick": 0,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "early",
+     "windows": "four",
+     "balance": "early",
+     "both": "four"
+    }
+   },
+   {
+    "case": 14,
+    "slot": 11,
+    "line": 3,
+    "tick": 14400,
+    "forecast": "four",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "four",
+     "both": "four"
+    }
+   },
+   {
+    "case": 15,
+    "slot": 11,
+    "line": 3,
+    "tick": 14400,
+    "forecast": "rapid",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 18,
+    "slot": 0,
+    "line": 4,
+    "tick": 0,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "triple"
+    }
+   },
+   {
+    "case": 19,
+    "slot": 0,
+    "line": 4,
+    "tick": 0,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "triple"
+    }
+   },
+   {
+    "case": 22,
+    "slot": 0,
+    "line": 5,
+    "tick": 0,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "split",
+     "windows": "split",
+     "balance": "split",
+     "both": "triple"
+    }
+   },
+   {
+    "case": 23,
+    "slot": 0,
+    "line": 5,
+    "tick": 0,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "single",
+     "windows": "single",
+     "balance": "single",
+     "both": "triple"
+    }
+   }
+  ]
+ },
+ "fresh": {
+  "config": "25316ad2047609551ea0d4e2ceecfcee19c206052056cf586678e1ad241a6d56",
+  "own": {
+   "baseline": {
+    "n": 60,
+    "hits": 16,
+    "midway": 22
+   },
+   "windows": {
+    "n": 58,
+    "hits": 18,
+    "midway": 20
+   },
+   "balance": {
+    "n": 61,
+    "hits": 24,
+    "midway": 23
+   },
+   "both": {
+    "n": 60,
+    "hits": 21,
+    "midway": 21
+   }
+  },
+  "common": {
+   "n": 55,
+   "cases": 11,
+   "lines": 6,
+   "hit": {
+    "baseline": 16,
+    "windows": 17,
+    "balance": 19,
+    "both": 17
+   },
+   "reference_hit": {
+    "baseline": 16,
+    "windows": 16,
+    "balance": 22,
+    "both": 17
+   },
+   "forecast_changed": {
+    "baseline": 0,
+    "windows": 4,
+    "balance": 3,
+    "both": 6
+   },
+   "played_changed": {
+    "baseline": 0,
+    "windows": 10,
+    "balance": 14,
+    "both": 14
+   }
+  },
+  "aligned": {
+   "n": 35,
+   "cases": 10,
+   "lines": 5,
+   "hit": {
+    "baseline": 9,
+    "windows": 10,
+    "balance": 12,
+    "both": 12
+   },
+   "reference_hit": {
+    "baseline": 9,
+    "windows": 10,
+    "balance": 13,
+    "both": 11
+   },
+   "forecast_changed": {
+    "baseline": 0,
+    "windows": 3,
+    "balance": 1,
+    "both": 3
+   },
+   "played_changed": {
+    "baseline": 0,
+    "windows": 6,
+    "balance": 11,
+    "both": 11
+   }
+  },
+  "same_history": {
+   "n": 20,
+   "cases": 10,
+   "lines": 5,
+   "hit": {
+    "baseline": 6,
+    "windows": 6,
+    "balance": 6,
+    "both": 6
+   },
+   "reference_hit": {
+    "baseline": 6,
+    "windows": 6,
+    "balance": 6,
+    "both": 6
+   },
+   "forecast_changed": {
+    "baseline": 0,
+    "windows": 0,
+    "balance": 0,
+    "both": 0
+   },
+   "played_changed": {
+    "baseline": 0,
+    "windows": 2,
+    "balance": 3,
+    "both": 3
+   }
+  },
+  "by_line": {
+   "0": {
+    "n": 0,
+    "cases": 0,
+    "lines": 0,
+    "hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "reference_hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "forecast_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "played_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    }
+   },
+   "1": {
+    "n": 2,
+    "cases": 2,
+    "lines": 1,
+    "hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "reference_hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "forecast_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "played_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    }
+   },
+   "2": {
+    "n": 2,
+    "cases": 2,
+    "lines": 1,
+    "hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "reference_hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "forecast_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "played_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    }
+   },
+   "3": {
+    "n": 2,
+    "cases": 2,
+    "lines": 1,
+    "hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "reference_hit": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "forecast_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "played_changed": {
+     "baseline": 0,
+     "windows": 2,
+     "balance": 2,
+     "both": 2
+    }
+   },
+   "4": {
+    "n": 10,
+    "cases": 2,
+    "lines": 1,
+    "hit": {
+     "baseline": 4,
+     "windows": 4,
+     "balance": 4,
+     "both": 4
+    },
+    "reference_hit": {
+     "baseline": 4,
+     "windows": 4,
+     "balance": 4,
+     "both": 4
+    },
+    "forecast_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "played_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 1,
+     "both": 1
+    }
+   },
+   "5": {
+    "n": 4,
+    "cases": 2,
+    "lines": 1,
+    "hit": {
+     "baseline": 2,
+     "windows": 2,
+     "balance": 2,
+     "both": 2
+    },
+    "reference_hit": {
+     "baseline": 2,
+     "windows": 2,
+     "balance": 2,
+     "both": 2
+    },
+    "forecast_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    },
+    "played_changed": {
+     "baseline": 0,
+     "windows": 0,
+     "balance": 0,
+     "both": 0
+    }
+   }
+  },
+  "retained": [
+   {
+    "case": 6,
+    "slot": 0,
+    "line": 1,
+    "tick": 0,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "four",
+     "windows": "four",
+     "balance": "four",
+     "both": "four"
+    }
+   },
+   {
+    "case": 7,
+    "slot": 0,
+    "line": 1,
+    "tick": 0,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "four",
+     "windows": "four",
+     "balance": "four",
+     "both": "four"
+    }
+   },
+   {
+    "case": 10,
+    "slot": 1,
+    "line": 2,
+    "tick": 1440,
+    "forecast": "rapid",
+    "heard": {
+     "baseline": "offbeat",
+     "windows": "offbeat",
+     "balance": "offbeat",
+     "both": "offbeat"
+    }
+   },
+   {
+    "case": 11,
+    "slot": 1,
+    "line": 2,
+    "tick": 1440,
+    "forecast": "rapid",
+    "heard": {
+     "baseline": "offbeat",
+     "windows": "offbeat",
+     "balance": "offbeat",
+     "both": "offbeat"
+    }
+   },
+   {
+    "case": 14,
+    "slot": 0,
+    "line": 3,
+    "tick": 0,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "late",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 15,
+    "slot": 0,
+    "line": 3,
+    "tick": 0,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "late",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 18,
+    "slot": 0,
+    "line": 4,
+    "tick": 0,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 18,
+    "slot": 2,
+    "line": 4,
+    "tick": 2880,
+    "forecast": "rapid",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 18,
+    "slot": 3,
+    "line": 4,
+    "tick": 4320,
+    "forecast": "rapid",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 18,
+    "slot": 6,
+    "line": 4,
+    "tick": 8640,
+    "forecast": "single",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 18,
+    "slot": 10,
+    "line": 4,
+    "tick": 14400,
+    "forecast": "offbeat",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 19,
+    "slot": 0,
+    "line": 4,
+    "tick": 0,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 19,
+    "slot": 2,
+    "line": 4,
+    "tick": 2880,
+    "forecast": "rapid",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 19,
+    "slot": 3,
+    "line": 4,
+    "tick": 4320,
+    "forecast": "rapid",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 19,
+    "slot": 6,
+    "line": 4,
+    "tick": 8640,
+    "forecast": "single",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 19,
+    "slot": 10,
+    "line": 4,
+    "tick": 14400,
+    "forecast": "offbeat",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "late",
+     "both": "late"
+    }
+   },
+   {
+    "case": 22,
+    "slot": 0,
+    "line": 5,
+    "tick": 0,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 22,
+    "slot": 1,
+    "line": 5,
+    "tick": 1440,
+    "forecast": "rapid",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 23,
+    "slot": 0,
+    "line": 5,
+    "tick": 0,
+    "forecast": "triple",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   },
+   {
+    "case": 23,
+    "slot": 1,
+    "line": 5,
+    "tick": 1440,
+    "forecast": "rapid",
+    "heard": {
+     "baseline": "rapid",
+     "windows": "rapid",
+     "balance": "rapid",
+     "both": "rapid"
+    }
+   }
+  ]
+ }
+}

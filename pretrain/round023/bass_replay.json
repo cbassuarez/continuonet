@@ -1,0 +1,175 @@
+{
+  "model": "player-50e43788b5e3",
+  "weights": "d9a12368cb1d530185d764ef1eb079f2c9eea1be2e26844d0d577f06293b5e73",
+  "readings": "2523bd3a6592857b2e78a3e507d79e501c0d898d0127e39c59823066e5f7060b",
+  "predictor": "four",
+  "passed": true,
+  "harpsichord": {
+    "pairs": 411,
+    "supported": 199,
+    "outside": {
+      "duration": 0,
+      "interval": 6,
+      "bass": 0
+    },
+    "moved_quarter": 8,
+    "crossed_bin": 22,
+    "same_omission_moved_quarter": 4,
+    "arms": {
+      "lottery": {
+        "short": 8,
+        "expected_short": 7.582890992653037,
+        "mean_gate": 0.8939464213300892,
+        "mean_expected": 0.8903409101047172
+      },
+      "ranked": {
+        "short": 13,
+        "expected_short": 7.802476315978402,
+        "mean_gate": 0.8876094045688024,
+        "mean_expected": 0.8898173385788577
+      }
+    }
+  },
+  "organ": {
+    "pairs": 411,
+    "supported": 199,
+    "outside": {
+      "duration": 0,
+      "interval": 6,
+      "bass": 0
+    },
+    "moved_quarter": 0,
+    "crossed_bin": 16,
+    "same_omission_moved_quarter": 0,
+    "arms": {
+      "lottery": {
+        "short": 0,
+        "expected_short": 4.9142912124650335,
+        "mean_gate": 0.964994550892133,
+        "mean_expected": 0.9105048185767544
+      },
+      "ranked": {
+        "short": 0,
+        "expected_short": 4.930500920468234,
+        "mean_gate": 0.9651369035550149,
+        "mean_expected": 0.9104159930249045
+      }
+    }
+  },
+  "focus": [
+    {
+      "group": "practice",
+      "name": "return",
+      "instrument": "harpsichord",
+      "school": "continuo",
+      "seed": 23002,
+      "event": 5,
+      "slot": 5,
+      "delta": -0.6236111111111111,
+      "duration_ms": -751.8198989583333,
+      "release_ms": -797.1543989583333,
+      "written": 1.5,
+      "beat": 1.5,
+      "meter": 3,
+      "bass": 53,
+      "next_bass": 52,
+      "lottery": {
+        "gate": 0.8451388888888889,
+        "prior": [
+          0.9930555555555556,
+          0.9409722222222222,
+          0.8802083333333334,
+          0.9638888888888889
+        ],
+        "expected": 0.9281785427522323,
+        "bin": 4,
+        "probability": 0.0923023013103511,
+        "short": 0.0035199037512388966,
+        "omitted": true,
+        "motion": 20
+      },
+      "support": {
+        "duration": 35,
+        "duration_phase": 0,
+        "interval": 1023,
+        "exact": 0,
+        "history_length": 4,
+        "duration_in_range": true,
+        "interval_in_range": true,
+        "bass_in_range": true
+      },
+      "ranked": {
+        "gate": 0.22152777777777777,
+        "prior": [
+          0.9930555555555556,
+          0.9409722222222222,
+          0.8802083333333334,
+          0.9666666666666667
+        ],
+        "expected": 0.928351799001946,
+        "bin": 0,
+        "probability": 0.003498623135841625,
+        "short": 0.003498623135841625,
+        "omitted": true,
+        "motion": 14
+      }
+    },
+    {
+      "group": "practice",
+      "name": "return",
+      "instrument": "harpsichord",
+      "school": "continuo",
+      "seed": 23002,
+      "event": 12,
+      "slot": 13,
+      "delta": 0.0,
+      "duration_ms": 7.032322916666772,
+      "release_ms": -1.940677083330229,
+      "written": 1.5,
+      "beat": 1.5,
+      "meter": 3,
+      "bass": 53,
+      "next_bass": 52,
+      "lottery": {
+        "gate": 0.9930555555555556,
+        "prior": [
+          0.9930555555555556,
+          0.7506944444444444,
+          0.9930555555555556,
+          0.8972222222222223
+        ],
+        "expected": 0.9256679703207564,
+        "bin": 6,
+        "probability": 0.6120952427863238,
+        "short": 0.0041888972527000645,
+        "omitted": true,
+        "motion": 2
+      },
+      "support": {
+        "duration": 35,
+        "duration_phase": 0,
+        "interval": 1023,
+        "exact": 0,
+        "history_length": 4,
+        "duration_in_range": true,
+        "interval_in_range": true,
+        "bass_in_range": true
+      },
+      "ranked": {
+        "gate": 0.9930555555555556,
+        "prior": [
+          0.9930555555555556,
+          0.7506944444444444,
+          0.9930555555555556,
+          0.8972222222222223
+        ],
+        "expected": 0.9256679703207564,
+        "bin": 6,
+        "probability": 0.6120952427863238,
+        "short": 0.0041888972527000645,
+        "omitted": true,
+        "motion": 2
+      }
+    }
+  ]
+}

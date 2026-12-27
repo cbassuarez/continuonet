@@ -1,0 +1,717 @@
+{
+ "passed_earlier": [],
+ "passed_held": [
+  "Schumann"
+ ],
+ "seconds": 1.14,
+ "sets": {
+  "Chopin": {
+   "groups": 20,
+   "marks": 252,
+   "n": 28743,
+   "passed": false,
+   "positive_groups": 16,
+   "rate": 0.0177355,
+   "scores": {
+    "clock": {
+     "brier": 0.0176063,
+     "expanded_better": 14,
+     "expected": 0.0179763,
+     "loss": 0.0936812,
+     "positive": 4.3054572
+    },
+    "constant": {
+     "brier": 0.0174377,
+     "expanded_better": 10,
+     "expected": 0.0136359,
+     "loss": 0.0896609,
+     "positive": 4.2950495
+    },
+    "expanded": {
+     "brier": 0.0171352,
+     "expanded_better": 0,
+     "expected": 0.0174276,
+     "loss": 0.0869971,
+     "positive": 4.0649738
+    },
+    "extra_only": {
+     "brier": 0.0173687,
+     "expanded_better": 7,
+     "expected": 0.0154231,
+     "loss": 0.0886461,
+     "positive": 3.9650418
+    },
+    "old": {
+     "brier": 0.0177458,
+     "expanded_better": 14,
+     "expected": 0.0222083,
+     "loss": 0.0959001,
+     "positive": 4.483745
+    },
+    "past": {
+     "brier": 0.0172595,
+     "expanded_better": 15,
+     "expected": 0.017191,
+     "loss": 0.091694,
+     "positive": 4.1799239
+    },
+    "shuffle": {
+     "brier": 0.0170279,
+     "expanded_better": 11,
+     "expected": 0.0169319,
+     "loss": 0.0828043,
+     "positive": 3.985655
+    }
+   }
+  },
+  "Czerny": {
+   "groups": 8,
+   "marks": 56,
+   "n": 4182,
+   "passed": false,
+   "positive_groups": 4,
+   "rate": 0.016665,
+   "scores": {
+    "clock": {
+     "brier": 0.0162597,
+     "expanded_better": 7,
+     "expected": 0.0121778,
+     "loss": 0.0776541,
+     "positive": 3.9731773
+    },
+    "constant": {
+     "brier": 0.0163965,
+     "expanded_better": 7,
+     "expected": 0.0136359,
+     "loss": 0.0850781,
+     "positive": 4.2950495
+    },
+    "expanded": {
+     "brier": 0.0153858,
+     "expanded_better": 0,
+     "expected": 0.011272,
+     "loss": 0.0675631,
+     "positive": 3.3744074
+    },
+    "extra_only": {
+     "brier": 0.0159747,
+     "expanded_better": 6,
+     "expected": 0.0114469,
+     "loss": 0.0762926,
+     "positive": 3.6938336
+    },
+    "old": {
+     "brier": 0.0155084,
+     "expanded_better": 3,
+     "expected": 0.0132883,
+     "loss": 0.0670978,
+     "positive": 3.3811562
+    },
+    "past": {
+     "brier": 0.0159982,
+     "expanded_better": 6,
+     "expected": 0.0121611,
+     "loss": 0.0720879,
+     "positive": 3.5619617
+    },
+    "shuffle": {
+     "brier": 0.0154853,
+     "expanded_better": 6,
+     "expected": 0.0114688,
+     "loss": 0.0706911,
+     "positive": 3.6174106
+    }
+   }
+  },
+  "Haydn": {
+   "groups": 9,
+   "marks": 363,
+   "n": 10172,
+   "passed": false,
+   "positive_groups": 9,
+   "rate": 0.0371031,
+   "scores": {
+    "clock": {
+     "brier": 0.0354283,
+     "expanded_better": 9,
+     "expected": 0.0114725,
+     "loss": 0.1598145,
+     "positive": 4.0829962
+    },
+    "constant": {
+     "brier": 0.0362772,
+     "expanded_better": 8,
+     "expected": 0.0136359,
+     "loss": 0.1725799,
+     "positive": 4.2950495
+    },
+    "expanded": {
+     "brier": 0.0332577,
+     "expanded_better": 0,
+     "expected": 0.0150203,
+     "loss": 0.1355427,
+     "positive": 3.3658478
+    },
+    "extra_only": {
+     "brier": 0.0350135,
+     "expanded_better": 8,
+     "expected": 0.0163999,
+     "loss": 0.1518038,
+     "positive": 3.7075946
+    },
+    "old": {
+     "brier": 0.033067,
+     "expanded_better": 6,
+     "expected": 0.0154322,
+     "loss": 0.1470559,
+     "positive": 3.7406554
+    },
+    "past": {
+     "brier": 0.0341833,
+     "expanded_better": 7,
+     "expected": 0.0151755,
+     "loss": 0.1443499,
+     "positive": 3.5660771
+    },
+    "shuffle": {
+     "brier": 0.0337066,
+     "expanded_better": 6,
+     "expected": 0.0148183,
+     "loss": 0.1403985,
+     "positive": 3.542535
+    }
+   }
+  },
+  "Schumann": {
+   "groups": 6,
+   "marks": 108,
+   "n": 7434,
+   "passed": true,
+   "positive_groups": 5,
+   "rate": 0.0190776,
+   "scores": {
+    "clock": {
+     "brier": 0.0183824,
+     "expanded_better": 4,
+     "expected": 0.0180075,
+     "loss": 0.0826439,
+     "positive": 3.7658067
+    },
+    "constant": {
+     "brier": 0.0187432,
+     "expanded_better": 4,
+     "expected": 0.0136359,
+     "loss": 0.095407,
+     "positive": 4.2950495
+    },
+    "expanded": {
+     "brier": 0.0166776,
+     "expanded_better": 0,
+     "expected": 0.0181582,
+     "loss": 0.068422,
+     "positive": 3.472116
+    },
+    "extra_only": {
+     "brier": 0.0168946,
+     "expanded_better": 3,
+     "expected": 0.0169914,
+     "loss": 0.0686167,
+     "positive": 3.4208127
+    },
+    "old": {
+     "brier": 0.0175116,
+     "expanded_better": 6,
+     "expected": 0.0201551,
+     "loss": 0.0773831,
+     "positive": 4.3934245
+    },
+    "past": {
+     "brier": 0.0186859,
+     "expanded_better": 4,
+     "expected": 0.0177752,
+     "loss": 0.0858115,
+     "positive": 3.9683929
+    },
+    "shuffle": {
+     "brier": 0.0172071,
+     "expanded_better": 4,
+     "expected": 0.0168967,
+     "loss": 0.0728272,
+     "positive": 3.5971641
+    }
+   }
+  },
+  "bach_en_fr_suites/test": {
+   "groups": 12,
+   "marks": 668,
+   "n": 29497,
+   "passed": false,
+   "positive_groups": 12,
+   "rate": 0.0218227,
+   "scores": {
+    "clock": {
+     "brier": 0.0202724,
+     "expanded_better": 11,
+     "expected": 0.0134015,
+     "loss": 0.0926543,
+     "positive": 3.5758072
+    },
+    "constant": {
+     "brier": 0.0214135,
+     "expanded_better": 12,
+     "expected": 0.0136359,
+     "loss": 0.1071599,
+     "positive": 4.2950495
+    },
+    "expanded": {
+     "brier": 0.0184895,
+     "expanded_better": 0,
+     "expected": 0.0155515,
+     "loss": 0.0719585,
+     "positive": 2.6526829
+    },
+    "extra_only": {
+     "brier": 0.0209523,
+     "expanded_better": 12,
+     "expected": 0.0170119,
+     "loss": 0.0956787,
+     "positive": 3.5858847
+    },
+    "old": {
+     "brier": 0.0179988,
+     "expanded_better": 3,
+     "expected": 0.0171685,
+     "loss": 0.0689693,
+     "positive": 2.465654
+    },
+    "past": {
+     "brier": 0.0190411,
+     "expanded_better": 10,
+     "expected": 0.0152081,
+     "loss": 0.0750739,
+     "positive": 2.7924531
+    },
+    "shuffle": {
+     "brier": 0.0186925,
+     "expanded_better": 9,
+     "expected": 0.0151656,
+     "loss": 0.0731821,
+     "positive": 2.731031
+    }
+   }
+  },
+  "buxtehude/external": {
+   "groups": 2,
+   "marks": 224,
+   "n": 3060,
+   "passed": false,
+   "positive_groups": 2,
+   "rate": 0.0738467,
+   "scores": {
+    "clock": {
+     "brier": 0.0705575,
+     "expanded_better": 0,
+     "expected": 0.0191199,
+     "loss": 0.3143927,
+     "positive": 4.0260877
+    },
+    "constant": {
+     "brier": 0.0720187,
+     "expanded_better": 1,
+     "expected": 0.0136359,
+     "loss": 0.3298912,
+     "positive": 4.2950495
+    },
+    "expanded": {
+     "brier": 0.070077,
+     "expanded_better": 0,
+     "expected": 0.0176225,
+     "loss": 0.3446855,
+     "positive": 4.4620421
+    },
+    "extra_only": {
+     "brier": 0.0717516,
+     "expanded_better": 1,
+     "expected": 0.0145489,
+     "loss": 0.3610094,
+     "positive": 4.7020247
+    },
+    "old": {
+     "brier": 0.0697304,
+     "expanded_better": 1,
+     "expected": 0.0210011,
+     "loss": 0.3523729,
+     "positive": 4.5274267
+    },
+    "past": {
+     "brier": 0.0702419,
+     "expanded_better": 0,
+     "expected": 0.018724,
+     "loss": 0.3375858,
+     "positive": 4.3481365
+    },
+    "shuffle": {
+     "brier": 0.0701602,
+     "expanded_better": 0,
+     "expected": 0.0176531,
+     "loss": 0.3187704,
+     "positive": 4.1088075
+    }
+   }
+  },
+  "couperin_clavecin/test": {
+   "groups": 1,
+   "marks": 108,
+   "n": 1228,
+   "passed": false,
+   "positive_groups": 1,
+   "rate": 0.0879479,
+   "scores": {
+    "clock": {
+     "brier": 0.083356,
+     "expanded_better": 0,
+     "expected": 0.0175002,
+     "loss": 0.3594291,
+     "positive": 3.9143316
+    },
+    "constant": {
+     "brier": 0.0857353,
+     "expanded_better": 0,
+     "expected": 0.0136359,
+     "loss": 0.3902627,
+     "positive": 4.2950495
+    },
+    "expanded": {
+     "brier": 0.0839464,
+     "expanded_better": 0,
+     "expected": 0.0182584,
+     "loss": 0.4165399,
+     "positive": 4.5512066
+    },
+    "extra_only": {
+     "brier": 0.0855193,
+     "expanded_better": 1,
+     "expected": 0.0197078,
+     "loss": 0.4257872,
+     "positive": 4.631265
+    },
+    "old": {
+     "brier": 0.0835481,
+     "expanded_better": 0,
+     "expected": 0.0186514,
+     "loss": 0.4157946,
+     "positive": 4.5396604
+    },
+    "past": {
+     "brier": 0.0827584,
+     "expanded_better": 0,
+     "expected": 0.0175186,
+     "loss": 0.3632879,
+     "positive": 3.9615641
+    },
+    "shuffle": {
+     "brier": 0.0835765,
+     "expanded_better": 0,
+     "expected": 0.0175031,
+     "loss": 0.3651752,
+     "positive": 3.9778939
+    }
+   }
+  },
+  "cpe_bach_keyboard/test": {
+   "groups": 33,
+   "marks": 1681,
+   "n": 32447,
+   "passed": false,
+   "positive_groups": 27,
+   "rate": 0.0455059,
+   "scores": {
+    "clock": {
+     "brier": 0.0435733,
+     "expanded_better": 28,
+     "expected": 0.0104333,
+     "loss": 0.2046003,
+     "positive": 4.2679159
+    },
+    "constant": {
+     "brier": 0.0444508,
+     "expanded_better": 28,
+     "expected": 0.0136359,
+     "loss": 0.2085551,
+     "positive": 4.2950495
+    },
+    "expanded": {
+     "brier": 0.0419538,
+     "expanded_better": 0,
+     "expected": 0.0133918,
+     "loss": 0.1818118,
+     "positive": 3.6597298
+    },
+    "extra_only": {
+     "brier": 0.0433286,
+     "expanded_better": 28,
+     "expected": 0.0150515,
+     "loss": 0.194187,
+     "positive": 3.8773981
+    },
+    "old": {
+     "brier": 0.0416894,
+     "expanded_better": 21,
+     "expected": 0.0140876,
+     "loss": 0.1944476,
+     "positive": 3.9605156
+    },
+    "past": {
+     "brier": 0.04249,
+     "expanded_better": 23,
+     "expected": 0.0133791,
+     "loss": 0.1856624,
+     "positive": 3.7768555
+    },
+    "shuffle": {
+     "brier": 0.0423111,
+     "expanded_better": 21,
+     "expected": 0.0132322,
+     "loss": 0.1833526,
+     "positive": 3.6818012
+    }
+   }
+  },
+  "handel_keyboard/test": {
+   "groups": 1,
+   "marks": 5,
+   "n": 786,
+   "passed": false,
+   "positive_groups": 1,
+   "rate": 0.0063613,
+   "scores": {
+    "clock": {
+     "brier": 0.006436,
+     "expanded_better": 0,
+     "expected": 0.0096911,
+     "loss": 0.0386252,
+     "positive": 4.5421833
+    },
+    "constant": {
+     "brier": 0.0063738,
+     "expanded_better": 0,
+     "expected": 0.0136359,
+     "loss": 0.0409646,
+     "positive": 4.2950495
+    },
+    "expanded": {
+     "brier": 0.0069873,
+     "expanded_better": 0,
+     "expected": 0.0093656,
+     "loss": 0.0472787,
+     "positive": 5.901476
+    },
+    "extra_only": {
+     "brier": 0.0065971,
+     "expanded_better": 0,
+     "expected": 0.0131522,
+     "loss": 0.0420246,
+     "positive": 4.5187261
+    },
+    "old": {
+     "brier": 0.0069557,
+     "expanded_better": 1,
+     "expected": 0.0084559,
+     "loss": 0.0475621,
+     "positive": 6.0912375
+    },
+    "past": {
+     "brier": 0.006731,
+     "expanded_better": 0,
+     "expected": 0.0092727,
+     "loss": 0.046549,
+     "positive": 5.8281427
+    },
+    "shuffle": {
+     "brier": 0.0067865,
+     "expanded_better": 0,
+     "expected": 0.0100584,
+     "loss": 0.0433115,
+     "positive": 5.1886195
+    }
+   }
+  },
+  "rameau/external": {
+   "groups": 2,
+   "marks": 239,
+   "n": 3250,
+   "passed": false,
+   "positive_groups": 2,
+   "rate": 0.0873641,
+   "scores": {
+    "clock": {
+     "brier": 0.0766719,
+     "expanded_better": 2,
+     "expected": 0.0249639,
+     "loss": 0.2947517,
+     "positive": 3.1956977
+    },
+    "constant": {
+     "brier": 0.0851675,
+     "expanded_better": 2,
+     "expected": 0.0136359,
+     "loss": 0.3877636,
+     "positive": 4.2950495
+    },
+    "expanded": {
+     "brier": 0.0717184,
+     "expanded_better": 0,
+     "expected": 0.0331852,
+     "loss": 0.2503859,
+     "positive": 2.6769873
+    },
+    "extra_only": {
+     "brier": 0.0821373,
+     "expanded_better": 2,
+     "expected": 0.0206022,
+     "loss": 0.3444509,
+     "positive": 3.8019928
+    },
+    "old": {
+     "brier": 0.0658036,
+     "expanded_better": 0,
+     "expected": 0.0433027,
+     "loss": 0.2242089,
+     "positive": 2.3073191
+    },
+    "past": {
+     "brier": 0.072883,
+     "expanded_better": 2,
+     "expected": 0.0299726,
+     "loss": 0.2535169,
+     "positive": 2.7496599
+    },
+    "shuffle": {
+     "brier": 0.0731745,
+     "expanded_better": 2,
+     "expected": 0.0311965,
+     "loss": 0.2550548,
+     "positive": 2.7332859
+    }
+   }
+  },
+  "scarlatti_sonatas/dev": {
+   "groups": 22,
+   "marks": 249,
+   "n": 10592,
+   "passed": false,
+   "positive_groups": 18,
+   "rate": 0.0285571,
+   "scores": {
+    "clock": {
+     "brier": 0.0256691,
+     "expanded_better": 16,
+     "expected": 0.0161149,
+     "loss": 0.1076331,
+     "positive": 3.2649478
+    },
+    "constant": {
+     "brier": 0.0279643,
+     "expanded_better": 20,
+     "expected": 0.0136359,
+     "loss": 0.1359919,
+     "positive": 4.2950495
+    },
+    "expanded": {
+     "brier": 0.0242587,
+     "expanded_better": 0,
+     "expected": 0.0176956,
+     "loss": 0.0893943,
+     "positive": 2.6459934
+    },
+    "extra_only": {
+     "brier": 0.0271926,
+     "expanded_better": 18,
+     "expected": 0.0150489,
+     "loss": 0.1244265,
+     "positive": 3.6851481
+    },
+    "old": {
+     "brier": 0.0230976,
+     "expanded_better": 6,
+     "expected": 0.0204205,
+     "loss": 0.0840899,
+     "positive": 2.4482377
+    },
+    "past": {
+     "brier": 0.0253416,
+     "expanded_better": 19,
+     "expected": 0.0170717,
+     "loss": 0.1003843,
+     "positive": 3.1134496
+    },
+    "shuffle": {
+     "brier": 0.0244881,
+     "expanded_better": 14,
+     "expected": 0.0178589,
+     "loss": 0.0909789,
+     "positive": 2.6972885
+    }
+   }
+  },
+  "scarlatti_sonatas/late": {
+   "groups": 23,
+   "marks": 191,
+   "n": 9336,
+   "passed": false,
+   "positive_groups": 17,
+   "rate": 0.0288688,
+   "scores": {
+    "clock": {
+     "brier": 0.0259413,
+     "expanded_better": 15,
+     "expected": 0.0187043,
+     "loss": 0.102289,
+     "positive": 2.8364563
+    },
+    "constant": {
+     "brier": 0.0282675,
+     "expanded_better": 19,
+     "expected": 0.0136359,
+     "loss": 0.1373264,
+     "positive": 4.2950495
+    },
+    "expanded": {
+     "brier": 0.0248982,
+     "expanded_better": 0,
+     "expected": 0.0191292,
+     "loss": 0.0922025,
+     "positive": 2.40467
+    },
+    "extra_only": {
+     "brier": 0.0272979,
+     "expanded_better": 17,
+     "expected": 0.0148525,
+     "loss": 0.1194248,
+     "positive": 3.3978153
+    },
+    "old": {
+     "brier": 0.0243464,
+     "expanded_better": 11,
+     "expected": 0.0235683,
+     "loss": 0.0884908,
+     "positive": 2.2295165
+    },
+    "past": {
+     "brier": 0.0261575,
+     "expanded_better": 19,
+     "expected": 0.0187403,
+     "loss": 0.1077141,
+     "positive": 2.8520106
+    },
+    "shuffle": {
+     "brier": 0.0253589,
+     "expanded_better": 19,
+     "expected": 0.0194352,
+     "loss": 0.0972203,
+     "positive": 2.5665387
+    }
+   }
+  }
+ }
+}

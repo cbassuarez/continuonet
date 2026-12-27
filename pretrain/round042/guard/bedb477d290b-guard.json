@@ -1,0 +1,630 @@
+{
+ "seal": "bedb477d290b9e2a3032e5bf219418bd15eb2f9538f51cb4a3052c1af8833192",
+ "reference": "b4af0dbef8fefca3c6237e7d8b05fb71b2b834359f58141bcbf888295addbf74",
+ "sources": {
+  "local/round030/takes-player-aaf652a923e2/source.json": "5beca1d750489a5a286fc1f2a781a321f22332d13f85695a540b40f74afc84cb",
+  "pretrain/round028/stream/frozen.json": "50a1d5753fc6a758a937ed8f7b81be9e5534d24473ef6b92f23d2aad19daf77e",
+  "pretrain/round027/fresh.json": "a25c17abfcb6b142904954a7bfe42c86d8c1872c376287fefb0d2478ca07a029"
+ },
+ "script": "cd380b85ffe605af5990c1ad1ffc954acf0b84765e25dc4fe6668c7608aa5009",
+ "proof": "42308bba654b0831876cc0c7234fb7c2bc22431b9b3049976b81e8eb3cbd8226",
+ "totals": {
+  "requests": 42,
+  "offer_count": 16,
+  "status": {
+   "no report": 30,
+   "unchanged": 4,
+   "declined": 8
+  },
+  "repeated": [
+   "chain16-plain",
+   "chain8-plain",
+   "steps",
+   "chain8-stroke",
+   "compound",
+   "chain8-plain"
+  ]
+ },
+ "rows": {
+  "chain8-plain": [
+   {
+    "midi": "4a15ee0fb238b52939f1b0cad57ec1ae7fec2e87b3ee476ea987a0820361e1fd",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 4,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "7e4e29dc176733e2c1e0700e6eddf21a8ed17ff6a9dd109390428e6304aa1ca8",
+    "status": "unchanged",
+    "offers": [
+     {
+      "event": 1,
+      "lag": 8,
+      "delta": 0.3088762285,
+      "depth": 9,
+      "cue": 0,
+      "changed": false
+     }
+    ],
+    "attempts": [],
+    "carried": 8,
+    "played": 5,
+    "resets": 0
+   }
+  ],
+  "chain8-stroke": [
+   {
+    "midi": "6921f6cb5a610d88250cd449ef1d4c8a989c5ed42e2c1da9fdcbd05d94d22491",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 4,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "7e4e29dc176733e2c1e0700e6eddf21a8ed17ff6a9dd109390428e6304aa1ca8",
+    "status": "declined",
+    "offers": [
+     {
+      "event": 1,
+      "lag": 8,
+      "delta": 0.4764764827,
+      "depth": 9,
+      "cue": 1,
+      "changed": true
+     }
+    ],
+    "attempts": [
+     {
+      "event": 1,
+      "reason": "changed keys"
+     }
+    ],
+    "carried": 8,
+    "played": 5,
+    "resets": 0
+   }
+  ],
+  "chain16-plain": [
+   {
+    "midi": "5126e9b1cb35bab200859759ad406a1e4bedd50d1980deff470756a2e90c27d4",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "9ee16ca655ec1814406df2c9feae63183dbbced639b69bdc48d15354e851a61f",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 4,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "20ada4ecb7f7dfbf4ef4dfcea58aa77ca4eb096708563c0cf000dbb494dd0c41",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 8,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "13c0e22dc11d6016f6eafc98b85463dedd3297933d8c9ea9dc4745d2f4816696",
+    "status": "declined",
+    "offers": [
+     {
+      "event": 1,
+      "lag": 8,
+      "delta": 0.7021829611,
+      "depth": 13,
+      "cue": 0,
+      "changed": true
+     }
+    ],
+    "attempts": [
+     {
+      "event": 1,
+      "reason": "changed keys"
+     }
+    ],
+    "carried": 12,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "53db908e0852d9f890a8d25814c1a4fd4a6d0cdffb5e4bde307e11849c424f3f",
+    "status": "declined",
+    "offers": [
+     {
+      "event": 1,
+      "lag": 16,
+      "delta": 0.8083779668,
+      "depth": 16,
+      "cue": 0,
+      "changed": true
+     }
+    ],
+    "attempts": [
+     {
+      "event": 1,
+      "reason": "changed keys"
+     }
+    ],
+    "carried": 16,
+    "played": 5,
+    "resets": 0
+   }
+  ],
+  "chain16-stroke": [
+   {
+    "midi": "ebf48609518d6f4635c8d44ae0fbc663da6661ba9121552436217d1041bd2df1",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "9ee16ca655ec1814406df2c9feae63183dbbced639b69bdc48d15354e851a61f",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 4,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "20ada4ecb7f7dfbf4ef4dfcea58aa77ca4eb096708563c0cf000dbb494dd0c41",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 8,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "13c0e22dc11d6016f6eafc98b85463dedd3297933d8c9ea9dc4745d2f4816696",
+    "status": "declined",
+    "offers": [
+     {
+      "event": 1,
+      "lag": 8,
+      "delta": 0.8443152116,
+      "depth": 13,
+      "cue": 0,
+      "changed": true
+     }
+    ],
+    "attempts": [
+     {
+      "event": 1,
+      "reason": "changed keys"
+     }
+    ],
+    "carried": 12,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "53db908e0852d9f890a8d25814c1a4fd4a6d0cdffb5e4bde307e11849c424f3f",
+    "status": "declined",
+    "offers": [
+     {
+      "event": 1,
+      "lag": 16,
+      "delta": 0.9224455451,
+      "depth": 16,
+      "cue": 1,
+      "changed": true
+     }
+    ],
+    "attempts": [
+     {
+      "event": 1,
+      "reason": "changed keys"
+     }
+    ],
+    "carried": 16,
+    "played": 5,
+    "resets": 0
+   }
+  ],
+  "rest": [
+   {
+    "midi": "4a15ee0fb238b52939f1b0cad57ec1ae7fec2e87b3ee476ea987a0820361e1fd",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "b547c2ac8285f5492456fa4f54817ec80b7be54d1f9bc6b6263d2fcd245b69ad",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 4,
+    "played": 4,
+    "resets": 1
+   },
+   {
+    "midi": "7e4e29dc176733e2c1e0700e6eddf21a8ed17ff6a9dd109390428e6304aa1ca8",
+    "status": "unchanged",
+    "offers": [],
+    "attempts": [],
+    "carried": 8,
+    "played": 5,
+    "resets": 0
+   }
+  ],
+  "bare": [
+   {
+    "midi": "4a15ee0fb238b52939f1b0cad57ec1ae7fec2e87b3ee476ea987a0820361e1fd",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "b547c2ac8285f5492456fa4f54817ec80b7be54d1f9bc6b6263d2fcd245b69ad",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 4,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "7e4e29dc176733e2c1e0700e6eddf21a8ed17ff6a9dd109390428e6304aa1ca8",
+    "status": "unchanged",
+    "offers": [
+     {
+      "event": 1,
+      "lag": 8,
+      "delta": 0.3088762285,
+      "depth": 9,
+      "cue": 0,
+      "changed": false
+     }
+    ],
+    "attempts": [],
+    "carried": 8,
+    "played": 5,
+    "resets": 0
+   }
+  ],
+  "preview": [
+   {
+    "midi": "4a15ee0fb238b52939f1b0cad57ec1ae7fec2e87b3ee476ea987a0820361e1fd",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 4,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "7e4e29dc176733e2c1e0700e6eddf21a8ed17ff6a9dd109390428e6304aa1ca8",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 8,
+    "played": 1,
+    "resets": 0
+   }
+  ],
+  "marked": [
+   {
+    "midi": "4a15ee0fb238b52939f1b0cad57ec1ae7fec2e87b3ee476ea987a0820361e1fd",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 4,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "7e4e29dc176733e2c1e0700e6eddf21a8ed17ff6a9dd109390428e6304aa1ca8",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 8,
+    "played": 5,
+    "resets": 0
+   }
+  ],
+  "different": [
+   {
+    "midi": "4a15ee0fb238b52939f1b0cad57ec1ae7fec2e87b3ee476ea987a0820361e1fd",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "0bc60215bbe440e1bb7ead41dd177936fa948ce0909c5c4926b7f0e38d5784fa",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 4,
+    "played": 4,
+    "resets": 0
+   },
+   {
+    "midi": "7e4e29dc176733e2c1e0700e6eddf21a8ed17ff6a9dd109390428e6304aa1ca8",
+    "status": "unchanged",
+    "offers": [],
+    "attempts": [],
+    "carried": 8,
+    "played": 5,
+    "resets": 0
+   }
+  ],
+  "compound": [
+   {
+    "midi": "3d4f744c052d99b8febb106e8d99be5fb2b2d8cc7a4c7539959f95e6c3bb3562",
+    "status": "declined",
+    "offers": [
+     {
+      "event": 10,
+      "lag": 8,
+      "delta": 0.9514972554,
+      "depth": 10,
+      "cue": 1,
+      "changed": true
+     },
+     {
+      "event": 11,
+      "lag": 8,
+      "delta": 0.9393232086,
+      "depth": 11,
+      "cue": 1,
+      "changed": true
+     },
+     {
+      "event": 18,
+      "lag": 16,
+      "delta": 1.1020339783,
+      "depth": 16,
+      "cue": 1,
+      "changed": false
+     }
+    ],
+    "attempts": [
+     {
+      "event": 10,
+      "reason": "changed score"
+     },
+     {
+      "event": 11,
+      "reason": "changed fingers"
+     }
+    ],
+    "carried": 0,
+    "played": 25,
+    "resets": 0
+   }
+  ],
+  "omit": [
+   {
+    "midi": "9e11b490262df409dd04074e7973fc37e863282f22225cfce35deb4e353bc8bb",
+    "status": "declined",
+    "offers": [
+     {
+      "event": 11,
+      "lag": 8,
+      "delta": 0.9393232086,
+      "depth": 11,
+      "cue": 1,
+      "changed": true
+     },
+     {
+      "event": 18,
+      "lag": 16,
+      "delta": 1.1020890852,
+      "depth": 16,
+      "cue": 1,
+      "changed": false
+     }
+    ],
+    "attempts": [
+     {
+      "event": 11,
+      "reason": "changed fingers"
+     }
+    ],
+    "carried": 0,
+    "played": 25,
+    "resets": 0
+   }
+  ],
+  "preview-first-pass": [
+   {
+    "midi": "3d4f744c052d99b8febb106e8d99be5fb2b2d8cc7a4c7539959f95e6c3bb3562",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 8,
+    "resets": 0
+   }
+  ],
+  "compound-study": [
+   {
+    "midi": "3d4f744c052d99b8febb106e8d99be5fb2b2d8cc7a4c7539959f95e6c3bb3562",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 25,
+    "resets": 0
+   }
+  ],
+  "steps": [
+   {
+    "midi": "f219ab2c7ea572f730b5a05920019626d359d6fa56a1b689e81ff3f740557578",
+    "status": "declined",
+    "offers": [
+     {
+      "event": 11,
+      "lag": 8,
+      "delta": 0.7569693217,
+      "depth": 11,
+      "cue": 0,
+      "changed": false
+     },
+     {
+      "event": 16,
+      "lag": 16,
+      "delta": 1.2087648836,
+      "depth": 16,
+      "cue": 1,
+      "changed": false
+     },
+     {
+      "event": 18,
+      "lag": 16,
+      "delta": 1.0846336738,
+      "depth": 16,
+      "cue": 0,
+      "changed": true
+     },
+     {
+      "event": 19,
+      "lag": 16,
+      "delta": 1.033046525,
+      "depth": 16,
+      "cue": 0,
+      "changed": false
+     }
+    ],
+    "attempts": [
+     {
+      "event": 18,
+      "reason": "changed keys"
+     }
+    ],
+    "carried": 0,
+    "played": 25,
+    "resets": 0
+   }
+  ],
+  "split": [
+   {
+    "midi": "b345cbbe1193d2e065335784bf58915c42f24778d08045b8591e22fa7327d0d5",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 13,
+    "resets": 3
+   }
+  ],
+  "split-kept": [
+   {
+    "midi": "b345cbbe1193d2e065335784bf58915c42f24778d08045b8591e22fa7327d0d5",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 8,
+    "resets": 2
+   }
+  ],
+  "held-v": [
+   {
+    "midi": "6e121279e7d0999323cf02011218bbae33340b0eb0cfea3a64cd9ac540aa4d3c",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 14,
+    "resets": 0
+   }
+  ],
+  "held-kept-v": [
+   {
+    "midi": "6e121279e7d0999323cf02011218bbae33340b0eb0cfea3a64cd9ac540aa4d3c",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 8,
+    "resets": 0
+   }
+  ],
+  "held-V": [
+   {
+    "midi": "2a1ff765a631248b3b661416a16d6eebd8d97abc88be7529b41a25653c6421a1",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 14,
+    "resets": 0
+   }
+  ],
+  "held-kept-V": [
+   {
+    "midi": "2a1ff765a631248b3b661416a16d6eebd8d97abc88be7529b41a25653c6421a1",
+    "status": "no report",
+    "offers": [],
+    "attempts": [],
+    "carried": 0,
+    "played": 8,
+    "resets": 0
+   }
+  ]
+ }
+}

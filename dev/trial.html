@@ -1,0 +1,52 @@
+<style>
+#r22 {display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 20px;margin-top:10px;font-size:16px;}
+#r22 label, #r22 output {white-space:nowrap;}
+#r22 b {color:var(--pen);font-weight:normal;font-style:italic;}
+#r22 .hands {display:flex;gap:1em;flex-wrap:wrap;}
+#r22-join {width:3.2em;}
+#r22-result {margin-left:auto;}
+#r22-result, #r22 .hands {font-variant-numeric:tabular-nums;}
+#r22 sub {color:var(--pen);margin-left:1px;}
+#r22 select {max-width:175px;}
+@media(max-width:760px){
+  #r22 {font-size:14px;gap:0 10px;}
+  #r22 select {max-width:138px;}
+  #r22-result {margin-left:0;}
+  #r22 .hands {width:100%;}
+}
+</style>
+<div id="r22" inert>
+  <label><b>R022</b> <select id="r22-case" aria-label="Study passage">
+    <option value="">Passage</option>
+    <option value="major">A♭ → G major</option>
+    <option value="minor">A♭ → G minor</option>
+    <option value="travel">Change register</option>
+    <option value="roll">Broken chord</option>
+    <option value="turn">Final turn</option>
+    <option value="six">Compound meter</option>
+  </select></label>
+  <label><select id="r22-mode" aria-label="Interpretation">
+    <option value="reference">R021 original</option>
+    <optgroup label="On the fifth">
+      <option value="cadence">Learned approach</option>
+      <option value="plain">Plain approach</option>
+      <option value="duration">Duration only</option>
+    </optgroup>
+    <optgroup label="At the new clause">
+      <option value="near">Stay close</option>
+      <option value="shift">Move register</option>
+      <option value="thin">Land lightly</option>
+      <option value="breath">Take a breath</option>
+      <option value="choose">Player decides</option>
+      <option value="cross">Choose a crossing</option>
+    </optgroup>
+    <optgroup label="Explicit gestures">
+      <option value="up">Roll up</option>
+      <option value="down">Roll down</option>
+      <option value="rasgueado">Rasgueado</option>
+    </optgroup>
+  </select></label>
+  <label id="r22-at" hidden>at bass <input id="r22-join" min="2" max="256" type="number" value="5"></label>
+  <div class="hands" aria-live="off"><output id="r22-lh"></output><output id="r22-rh"></output></div>
+  <span id="r22-result"></span>
+</div>

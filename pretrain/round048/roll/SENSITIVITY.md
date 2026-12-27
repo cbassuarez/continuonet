@@ -1,0 +1,3 @@
+# Distribution audit after the main fit
+
+The full point forecast missed the gates and the independent cross of marginal gaps scored slightly better on both reserved works. Keep the existing fits, both facts and all test rows. For the empirical distribution, finish the performer exclusion check by scoring each musician with that musician excluded in all three training works, then averaging across musicians. Count direction of the energy-score difference against each fixed control. Report first-only and later-only degradation separately. Test the exact Python interface at ordinary and invalid boundaries and compare the atomic draws to the stored weights. No new model or selection.

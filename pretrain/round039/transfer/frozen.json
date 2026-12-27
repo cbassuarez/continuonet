@@ -1,0 +1,265 @@
+{
+ "plan": "5db31aea410c7f19208f3e295e7fb91e9332a742b0dbbe91d89a0bf5b27edd2d",
+ "method": "f964c137c077c5330c4a010fceef93dc079d75216fd5aa29a3ef484296904c64",
+ "parser": {
+  "figures.py": "1b5f8299c2612d3d0e10fb0cb27cd3ab3ff8f4ed7a8e58985bf9ad76c18a7a0e",
+  "train.py": "26d2c8c3a9dae9d0a085cb8649e0bcf1bef57937d21692659b9d601fcf9a1024",
+  "figcheck.py": "a59d10669bb50291f9b1e2f45bdcfafae609e266d1de6efe091177a866a245bb"
+ },
+ "sources": {
+  "028/frozen": {
+   "sha256": "30d2116f8686127803b78bfc7177e98c546b568567d79b1a411830e3af516d8a",
+   "requests": 112,
+   "distinct": 4
+  },
+  "028/stream/frozen": {
+   "sha256": "50a1d5753fc6a758a937ed8f7b81be9e5534d24473ef6b92f23d2aad19daf77e",
+   "requests": 24,
+   "distinct": 1
+  },
+  "028/withdrawal/frozen": {
+   "sha256": "587392469bceacf0d855c8fc0dfe3e4081d718b130da492d90e8bae811d8e5c0",
+   "requests": 96,
+   "distinct": 4
+  },
+  "035/transfer/panel": {
+   "sha256": "9b33154f27121ba284a8898546abf90b8acab0512e07e37d6d650c178c659651",
+   "requests": 96,
+   "distinct": 6
+  },
+  "038/transfer/panel": {
+   "sha256": "022a568308cfe8266fb4b0ac409961d2f38d2479cba5beb4bbfa671d19e644e6",
+   "requests": 96,
+   "distinct": 12
+  }
+ },
+ "earlier_shapes": 25,
+ "roles": {
+  "return": 192,
+  "pre-ending": 48,
+  "terminal": 48
+ },
+ "seeds": [
+  39127,
+  39181
+ ],
+ "designs": {
+  "Cm-4/4-3": {
+   "depth": 3,
+   "positions": 22,
+   "root": 7,
+   "prior_degree": [
+    6,
+    5,
+    3
+   ],
+   "intervals": [
+    5,
+    5,
+    2,
+    3,
+    5,
+    11
+   ]
+  },
+  "Cm-4/4-2": {
+   "depth": 2,
+   "positions": 22,
+   "root": 7,
+   "prior_degree": [
+    null,
+    5,
+    3
+   ],
+   "intervals": [
+    5,
+    9,
+    10,
+    3,
+    5,
+    11
+   ]
+  },
+  "Cm-4/4-0": {
+   "depth": 0,
+   "positions": 22,
+   "root": 7,
+   "prior_degree": [
+    null,
+    null,
+    null
+   ],
+   "intervals": [
+    5,
+    9,
+    3,
+    5,
+    10,
+    11
+   ]
+  },
+  "Dm-3/4-3": {
+   "depth": 3,
+   "positions": 21,
+   "root": 9,
+   "prior_degree": [
+    6,
+    3,
+    5
+   ],
+   "intervals": [
+    8,
+    2,
+    5,
+    9,
+    8,
+    11
+   ]
+  },
+  "Dm-3/4-2": {
+   "depth": 2,
+   "positions": 21,
+   "root": 9,
+   "prior_degree": [
+    null,
+    3,
+    5
+   ],
+   "intervals": [
+    8,
+    6,
+    1,
+    9,
+    8,
+    11
+   ]
+  },
+  "Dm-3/4-0": {
+   "depth": 0,
+   "positions": 21,
+   "root": 9,
+   "prior_degree": [
+    null,
+    null,
+    null
+   ],
+   "intervals": [
+    8,
+    6,
+    3,
+    5,
+    10,
+    11
+   ]
+  },
+  "Am-6/8-3": {
+   "depth": 3,
+   "positions": 21,
+   "root": 4,
+   "prior_degree": [
+    6,
+    5,
+    3
+   ],
+   "intervals": [
+    2,
+    8,
+    2,
+    3,
+    5,
+    11
+   ]
+  },
+  "Am-6/8-2": {
+   "depth": 2,
+   "positions": 21,
+   "root": 4,
+   "prior_degree": [
+    null,
+    5,
+    3
+   ],
+   "intervals": [
+    2,
+    3,
+    7,
+    3,
+    5,
+    11
+   ]
+  },
+  "Am-6/8-0": {
+   "depth": 0,
+   "positions": 21,
+   "root": 4,
+   "prior_degree": [
+    null,
+    null,
+    null
+   ],
+   "intervals": [
+    2,
+    3,
+    3,
+    9,
+    3,
+    11
+   ]
+  },
+  "Gm-2/4-3": {
+   "depth": 3,
+   "positions": 22,
+   "root": 2,
+   "prior_degree": [
+    3,
+    6,
+    5
+   ],
+   "intervals": [
+    10,
+    5,
+    7,
+    2,
+    8,
+    11
+   ]
+  },
+  "Gm-2/4-2": {
+   "depth": 2,
+   "positions": 22,
+   "root": 2,
+   "prior_degree": [
+    null,
+    6,
+    5
+   ],
+   "intervals": [
+    10,
+    4,
+    8,
+    2,
+    8,
+    11
+   ]
+  },
+  "Gm-2/4-0": {
+   "depth": 0,
+   "positions": 22,
+   "root": 2,
+   "prior_degree": [
+    null,
+    null,
+    null
+   ],
+   "intervals": [
+    10,
+    4,
+    3,
+    5,
+    10,
+    11
+   ]
+  }
+ },
+ "panel": "cdc43a090b7b6083b75650886e3cf10c2c1a7bc84fe088fe531b54c806fb6a38"
+}

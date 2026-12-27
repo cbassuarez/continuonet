@@ -1,0 +1,9 @@
+        # write() folds a marked finish into a single pass. Preserve its boundary
+        # after figure conversion, with the same note and omission indices.
+        edit(files, 'script.js', 'else if (finish) config.finish = finish;', """else if (finish) config.finish = finish;
+  else if (of.finish && of.passes === 1 && of.notes.length > 1) {
+    const split = text.lastIndexOf(' ');
+    config.finish = text.slice(split + 1);
+    config.text = text.slice(0, split).replace(/ [|]$/, '');
+  }""")
+        info['singlePassFinish']=True

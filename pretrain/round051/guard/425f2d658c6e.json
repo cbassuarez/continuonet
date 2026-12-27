@@ -1,0 +1,66 @@
+{
+ "sha256": "425f2d658c6e91c6bb5bea3f2d262e5873798b5bbd012b00b086789db4c1863c",
+ "zip": "d9a56853bbf90b5f7bf7e6b052786b097663735c14e7ed5e9a89753f39681fd5",
+ "checks": {
+  "check.py": "cbab7eb0e00541fb340d8513922357b9250511d78135b7c54d29195a2a7e889a",
+  "proof.py": "42308bba654b0831876cc0c7234fb7c2bc22431b9b3049976b81e8eb3cbd8226",
+  "PLAN.md": "21dfa3c881f82a2edc7daaed328a98ba16c165ad5388d6ce127a4679b617709f",
+  "cues.json": "5886ab483e4052bdb8acc21a7822996e0de72b4854d297772ba8a88fba3b88bc",
+  "panel.json": "16c4c012279bf204ed911965fc434f1b99c9b2545b812d9b81fc470351f4e8e7"
+ },
+ "cases": {
+  "six": {
+   "keep": 6,
+   "width": 6,
+   "history": 6,
+   "missing": 0,
+   "pause": 0,
+   "keys": 32,
+   "midi": "6910ab33b47b4e2df339e7098375752db932d5b08eba570a26150cc04c253a63",
+   "token": "18d01118942f8e481c6933fe3ccb78ababfbc61f06eb5091a7e10cce0c4eafe8",
+   "status": null,
+   "offers": [],
+   "stroke": null
+  }
+ },
+ "invalid": {
+  "digest": "Damaged hand history",
+  "draw-True": "Invalid statement boundary",
+  "tiny-True": "accepted without an offer",
+  "bypass-True": "accepted without an offer",
+  "projection-True": "accepted without an offer",
+  "draw-'6'": "Invalid statement boundary",
+  "tiny-'6'": "accepted without an offer",
+  "bypass-'6'": "accepted without an offer",
+  "projection-'6'": "accepted without an offer",
+  "draw-7": "Invalid statement boundary",
+  "tiny-7": "accepted without an offer",
+  "bypass-7": "accepted without an offer",
+  "projection-7": "accepted without an offer",
+  "draw-9": "Invalid statement boundary",
+  "tiny-9": "accepted without an offer",
+  "bypass-9": "accepted without an offer",
+  "projection-9": "accepted without an offer",
+  "draw-8": "Invalid statement boundary",
+  "tiny-8": "accepted without an offer",
+  "bypass-8": "accepted without an offer",
+  "projection-8": "accepted without an offer",
+  "draw-5": "Invalid statement boundary",
+  "tiny-5": "accepted without an offer",
+  "bypass-5": "accepted without an offer",
+  "projection-5": "accepted without an offer",
+  "draw-6.0": "Invalid statement boundary",
+  "tiny-6.0": "accepted without an offer",
+  "bypass-6.0": "accepted without an offer",
+  "projection-6.0": "accepted without an offer",
+  "draw-missing": "accepted without an offer",
+  "draw-rest": "Invalid statement boundary",
+  "draw-local": "Invalid statement boundary",
+  "draw-closed": "Not an open R029 return"
+ },
+ "boolean_local": {
+  "ordinary": "Malformed written return",
+  "bypass": "accepted and next ordinary rejected: Malformed written return",
+  "edited": "accepted and next ordinary rejected: Malformed written return"
+ }
+}

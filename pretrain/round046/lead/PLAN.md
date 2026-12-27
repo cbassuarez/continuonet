@@ -1,0 +1,7 @@
+# Production-shaped test of the six exposed failures
+
+Use only the old R040 exercises that invoked R044 whole-score rehearsal, including its eleven delivered revisions and six unresolved cases. Capture emitted pitches, timing, keyboard assignments, original marked directions, seventh joins and pending ornament commitments on the old archive. Use separate process invocations to test a private integration with no changes to the sealed tree. Preserve all ordinary successes or explain any disagreements. Use the earlier six outcomes for comparison. A physically sounded attack in the wrong assigned rank still counts as a bind failure. Include explicit, continuation and cancellation controls on exposed requests. No new music or transfer test.
+
+## Revision after observing the first private replay
+
+One eligible but already valid reading changed despite identical successful directions and binds. Two older successes had a real arrival in the wrong rank. Preserve the existing mode order and accept the first successful old reading that also passes the played-direction and bind checks. Only if every such attempt fails, run the same reservation modes once more on a fresh whole request with a lost direction or a pinned short arrival. Verify that all nine valid old readings remain identical and that the six unresolved readings and two latent rank failures clear. Preserve the first replay separately, including any discrepancy.

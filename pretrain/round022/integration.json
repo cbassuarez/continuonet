@@ -1,0 +1,270 @@
+{
+  "model": "a950d858826f26e7272c2fe4b0a68cc2a1a7053ff9b5de0e6b15cf3c61e2396d",
+  "parent": "6d2cc87be84c66127218b596386f36708fb59702078397af644493c74f96b752",
+  "files": 283,
+  "archive": "b1d9b6dda143f8e8ac8183665faa03d292332cb9fc175dd624dd66fa7d76c5b0",
+  "panel": {
+    "near": {
+      "accepted": 63,
+      "observed": {
+        "near": 63
+      }
+    },
+    "shift": {
+      "accepted": 40,
+      "observed": {
+        "thin": 17,
+        "breath": 20,
+        "full": 3
+      }
+    },
+    "thin": {
+      "accepted": 8,
+      "observed": {
+        "breath": 5,
+        "thin": 3
+      },
+      "with_shift": 8,
+      "different": 4
+    },
+    "breath": {
+      "accepted": 28,
+      "observed": {
+        "breath": 28
+      },
+      "with_shift": 27,
+      "different": 16
+    }
+  },
+  "takes": {
+    "major": {
+      "reference": {
+        "sha256": "3d2c912bdd7dd507c61e8a5006a7c04cbba8a90fa8785151e10f422f2957c424",
+        "changed": false
+      },
+      "cadence": {
+        "sha256": "44b0a187365ee84b3ed9a8840728e6eff0932f067cd0ab6bcdce2591371408bd",
+        "changed": true
+      },
+      "duration": {
+        "sha256": "3d2c912bdd7dd507c61e8a5006a7c04cbba8a90fa8785151e10f422f2957c424",
+        "changed": false
+      },
+      "plain": {
+        "sha256": "d853bd7b3eac05ea99ab218f908f843c0235f8c4362777543384f4a4f25c7e6b",
+        "changed": true
+      }
+    },
+    "minor": {
+      "reference": {
+        "sha256": "2146608220804185ce1ded0a5c7bc8c8831a17c2141a0913f7bd93b051989976",
+        "changed": false
+      },
+      "cadence": {
+        "sha256": "8b47516a684ff6aaa891e1942ce4c1d609928f17e4bfc7c5a180b3f4ee8b9fdf",
+        "changed": true
+      },
+      "duration": {
+        "sha256": "2146608220804185ce1ded0a5c7bc8c8831a17c2141a0913f7bd93b051989976",
+        "changed": false
+      },
+      "plain": {
+        "sha256": "b7a5b74d1e5abd90dcca6fd88216d2670a99060589b652a14584abe223b0be81",
+        "changed": true
+      }
+    },
+    "roll": {
+      "reference": {
+        "sha256": "c454ccfdff2a52955a0daa0c38dbd216c8ffef8f9b79dca18692729632a15855",
+        "changed": false
+      },
+      "up": {
+        "sha256": "769108c792825d860c177b47495af919fd47d38bea9994d8c1f3a6b006d0212a",
+        "changed": true
+      },
+      "down": {
+        "sha256": "d4a9a54adb326fc900ff07a0d56672086f02412fcf6aa5aeb4ada15c1ab4b5ac",
+        "changed": true
+      },
+      "rasgueado": {
+        "sha256": "51ce4ff4eef0933af097f86990421b9dc365e6ecb9e9b492af12c0ed572c92a3",
+        "changed": true
+      }
+    },
+    "join6": {
+      "near": {
+        "sha256": "11800575f33b1e8f474539f3f8478d175bafb93ca5564fced61de3d3a0f7027e",
+        "changed": false,
+        "selected": "near",
+        "choice": "near",
+        "keys": [
+          65,
+          69,
+          72
+        ],
+        "gap_ms": 0.0,
+        "available": [
+          "near"
+        ]
+      },
+      "shift": {
+        "sha256": "1cb06c7e3b3ba0a974ab1fac34505bde2a2ae05e608c3d8a912d6e54ccff76a3",
+        "changed": true,
+        "selected": "shift",
+        "choice": "breath",
+        "keys": [
+          57,
+          62,
+          65
+        ],
+        "gap_ms": 146.28,
+        "available": [
+          "breath"
+        ]
+      },
+      "thin": {
+        "sha256": "46cf3a8ce0fa90044662cd382db66ecf3614d0a71db7b22f0f57ed92802e2924",
+        "changed": true,
+        "selected": "thin",
+        "choice": "breath",
+        "keys": [
+          57,
+          65
+        ],
+        "gap_ms": 146.28,
+        "available": [
+          "breath"
+        ]
+      },
+      "breath": {
+        "sha256": "947dab886aaf87dba105a08a23066e54a2d36a4607dd8e6a2e912e00dad03923",
+        "changed": true,
+        "selected": "breath",
+        "choice": "breath",
+        "keys": [
+          57,
+          62,
+          65
+        ],
+        "gap_ms": 78.016,
+        "available": [
+          "breath"
+        ]
+      },
+      "choose": {
+        "sha256": "11800575f33b1e8f474539f3f8478d175bafb93ca5564fced61de3d3a0f7027e",
+        "changed": false,
+        "selected": "near",
+        "choice": "near",
+        "keys": [
+          65,
+          69,
+          72
+        ],
+        "gap_ms": 0.0,
+        "available": [
+          "near",
+          "breath"
+        ]
+      },
+      "cross": {
+        "sha256": "1cb06c7e3b3ba0a974ab1fac34505bde2a2ae05e608c3d8a912d6e54ccff76a3",
+        "changed": true,
+        "selected": "shift",
+        "choice": "breath",
+        "keys": [
+          57,
+          62,
+          65
+        ],
+        "gap_ms": 146.28,
+        "available": [
+          "breath"
+        ]
+      }
+    },
+    "join1": {
+      "shift": {
+        "sha256": "927906007edfb9c356d737dc8366f44c2cf47b660e24fbdc8ee9e8d24c27bafe",
+        "changed": true,
+        "selected": "shift",
+        "choice": "thin",
+        "keys": [
+          52,
+          57
+        ],
+        "gap_ms": 14.147,
+        "available": [
+          "thin"
+        ]
+      },
+      "breath": {
+        "sha256": "7f22283e34cad4e70fdbda81907c5bdcc9026fe0e6a153635fb236d36199d0fa",
+        "changed": true,
+        "selected": "breath",
+        "choice": "breath",
+        "keys": [
+          52,
+          57,
+          60
+        ],
+        "gap_ms": 78.258,
+        "available": [
+          "breath"
+        ]
+      },
+      "choose": {
+        "sha256": "dda4ba650ee10246c63b878f45b67e540d3f5e94a0e8334781c29abb25fec648",
+        "changed": false,
+        "selected": "near",
+        "choice": "near",
+        "keys": [
+          64,
+          69,
+          72
+        ],
+        "gap_ms": 0.0,
+        "available": [
+          "near",
+          "thin",
+          "breath"
+        ]
+      },
+      "cross": {
+        "sha256": "927906007edfb9c356d737dc8366f44c2cf47b660e24fbdc8ee9e8d24c27bafe",
+        "changed": true,
+        "selected": "shift",
+        "choice": "thin",
+        "keys": [
+          52,
+          57
+        ],
+        "gap_ms": 14.147,
+        "available": [
+          "thin",
+          "breath"
+        ]
+      }
+    },
+    "fresh": {
+      "reference": {
+        "sha256": "72303516047697ec1400537f907aa653eb3be6f5493853d23538e2e297555bc5",
+        "changed": false
+      },
+      "cadence": {
+        "sha256": "72303516047697ec1400537f907aa653eb3be6f5493853d23538e2e297555bc5",
+        "changed": false
+      }
+    },
+    "return": {
+      "reference": {
+        "sha256": "6d1809b2da7ec6e53143f9d5384e8e7291bba0c9b9a6ca7800982852beffe9ed",
+        "changed": false
+      },
+      "cadence": {
+        "sha256": "6d1809b2da7ec6e53143f9d5384e8e7291bba0c9b9a6ca7800982852beffe9ed",
+        "changed": false
+      }
+    }
+  }
+}

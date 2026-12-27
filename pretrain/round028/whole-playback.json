@@ -1,0 +1,299 @@
+{
+  "joins": {
+    "major": {
+      "contacts": 79,
+      "truncated": [],
+      "seconds_error": 3.552713678800501e-15,
+      "original_fingers": true,
+      "solution": true,
+      "keys": true,
+      "violations": [],
+      "failures": []
+    },
+    "minor": {
+      "contacts": 67,
+      "truncated": [],
+      "seconds_error": 3.552713678800501e-15,
+      "original_fingers": true,
+      "solution": true,
+      "keys": true,
+      "violations": [],
+      "failures": []
+    }
+  },
+  "major": [
+    {
+      "seed": 420940,
+      "midi": "6178075af9c6f1fb42abe3fe57c53184c7066069aff95dea3be272b45ce30548",
+      "ground": {
+        "source": "d3cbcd281226937089187abf0e7d54afde3128cba6f4ad1b82bde49e63dc9ba9",
+        "selected": true,
+        "faults": [
+          {
+            "slot": 6,
+            "issues": [
+              "arrival third"
+            ]
+          }
+        ],
+        "refusals": [],
+        "start": 11520,
+        "held": [
+          6,
+          10
+        ],
+        "suppressed": [],
+        "pinned": 53
+      },
+      "approaches": [
+        {
+          "event": 3,
+          "degree": "V",
+          "clause": "return",
+          "faults": []
+        },
+        {
+          "event": 7,
+          "degree": "V",
+          "clause": "return",
+          "faults": []
+        },
+        {
+          "event": 11,
+          "degree": "V",
+          "clause": "before-finish",
+          "faults": []
+        }
+      ]
+    }
+  ],
+  "minor": [
+    {
+      "seed": 949749,
+      "midi": "c5c3a531ce6367beddf710a4194540cd0a90429ed9df67d53ae8d2e2fbd6cb5e",
+      "ground": {
+        "source": "5f370220aa250e60ee79fa85ee3c94d2265c3fde2fd1ca6e7511eab40a8c5dae",
+        "selected": true,
+        "faults": [
+          {
+            "slot": 2,
+            "issues": [
+              "held seventh"
+            ]
+          },
+          {
+            "slot": 10,
+            "issues": [
+              "held seventh"
+            ]
+          }
+        ],
+        "refusals": [
+          {
+            "reason": "Earlier action or left hand",
+            "suppressed": []
+          }
+        ],
+        "start": 3840,
+        "held": [
+          2,
+          6,
+          10
+        ],
+        "suppressed": [
+          2
+        ],
+        "pinned": 26
+      },
+      "approaches": [
+        {
+          "event": 3,
+          "degree": "v",
+          "clause": "return",
+          "faults": []
+        },
+        {
+          "event": 7,
+          "degree": "v",
+          "clause": "return",
+          "faults": []
+        },
+        {
+          "event": 11,
+          "degree": "v",
+          "clause": "before-finish",
+          "faults": []
+        }
+      ]
+    }
+  ],
+  "source": "c0c2eb9203bb21ca5504d182d2245d1bf6978effdf23e1f62d6231e42c4ed110",
+  "matched": {
+    "joins": {
+      "major": {
+        "contacts": 89,
+        "truncated": [],
+        "seconds_error": 3.552713678800501e-15,
+        "original_fingers": true,
+        "solution": true,
+        "keys": true,
+        "violations": [],
+        "failures": []
+      },
+      "minor": {
+        "contacts": 89,
+        "truncated": [],
+        "seconds_error": 3.552713678800501e-15,
+        "original_fingers": true,
+        "solution": true,
+        "keys": true,
+        "violations": [],
+        "failures": []
+      }
+    },
+    "major": [
+      {
+        "seed": 470812,
+        "midi": "a0d096e701cebba74fb4b1101449aecfb590ad844d1b66dafeb9878af5fba0b5",
+        "ground": {
+          "source": "a0d096e701cebba74fb4b1101449aecfb590ad844d1b66dafeb9878af5fba0b5",
+          "selected": false,
+          "faults": [
+            {
+              "slot": 6,
+              "issues": [
+                "held seventh"
+              ]
+            }
+          ],
+          "refusals": [
+            {
+              "reason": "Earlier finger",
+              "suppressed": []
+            },
+            {
+              "reason": "Earlier finger",
+              "suppressed": [
+                6
+              ]
+            },
+            {
+              "reason": "Earlier finger",
+              "suppressed": [
+                6,
+                10
+              ]
+            }
+          ]
+        },
+        "approaches": [
+          {
+            "event": 3,
+            "degree": "V",
+            "clause": "return",
+            "faults": []
+          },
+          {
+            "event": 7,
+            "degree": "V",
+            "clause": "return",
+            "faults": [
+              "held seventh"
+            ]
+          },
+          {
+            "event": 11,
+            "degree": "V",
+            "clause": "before-finish",
+            "faults": []
+          }
+        ]
+      }
+    ],
+    "minor": [
+      {
+        "seed": 500705,
+        "midi": "57c57a41b2f1a34723a10b655b1576a9da98a3462641cb9ce45d4ce4e948bd09",
+        "ground": {
+          "source": "574df178e72b94b634dcf38d0347447e9848b11df565b7a71d46861bf225e0aa",
+          "selected": true,
+          "faults": [
+            {
+              "slot": 6,
+              "issues": [
+                "held seventh"
+              ]
+            }
+          ],
+          "refusals": [],
+          "start": 11520,
+          "held": [
+            6,
+            10
+          ],
+          "suppressed": [],
+          "pinned": 56
+        },
+        "approaches": [
+          {
+            "event": 3,
+            "degree": "v",
+            "clause": "return",
+            "faults": []
+          },
+          {
+            "event": 7,
+            "degree": "v",
+            "clause": "return",
+            "faults": []
+          },
+          {
+            "event": 11,
+            "degree": "v",
+            "clause": "before-finish",
+            "faults": []
+          }
+        ]
+      }
+    ]
+  },
+  "retry": {
+    "seed": 28004,
+    "midi": "c21934ae22f6ae688aa72472933d20af5762ad2c43c4168d339cd99d679534f8",
+    "ground": {
+      "source": "5bfef3c800685a21148259508acdc0ad57cac54560cadffe75c96f5ffb707ef5",
+      "selected": true,
+      "faults": [
+        {
+          "slot": 8,
+          "issues": [
+            "held seventh",
+            "third line",
+            "sixth line"
+          ]
+        }
+      ],
+      "refusals": [],
+      "start": 11520,
+      "held": [
+        8
+      ],
+      "suppressed": [],
+      "pinned": 57
+    },
+    "approaches": [
+      {
+        "event": 4,
+        "degree": "V",
+        "clause": "return",
+        "faults": []
+      },
+      {
+        "event": 9,
+        "degree": "V",
+        "clause": "before-finish",
+        "faults": []
+      }
+    ]
+  }
+}
