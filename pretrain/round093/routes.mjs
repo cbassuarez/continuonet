@@ -17,7 +17,9 @@ assert.equal(bank.checkpoint,info.checkpoint);
 assert.notEqual(info.checkpoint,old.info.checkpoint);
 for(const k of ['entry','ui','bridge','transportBridge','wholeScoreLimit']){
   assert.ok(k in info);
-  assert.deepEqual(info[k],old.info[k]);
+  // R104 moved the existing florid request straight into the shared reader.
+  const expected=k==='transportBridge'&&version==='104'?(await json('audit.json')).transport:old.info[k];
+  assert.deepEqual(info[k],expected);
 }
 const prior=await json('../../local/round'+previous+'/links.json');
 assert.equal(Object.keys(prior.takes).length,old.count);

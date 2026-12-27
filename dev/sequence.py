@@ -17,8 +17,15 @@ def bridge(source):
         src = src.replace(old,new)
     start = "    for attempt in range(c.pop('tries', 1)):"
     edit(start,project + start)
-    edit('p = reader.chains(**c, rh_options=hand)', '''project = (lambda trial: schedule(trial)[2]) if 'continuation' in c and (hands or silent) else None
-            p = reader.chains(**c, rh_options=hand, projection=project)''')
+    # The shared reader already assigns omissions, including the optional
+    # figures. Keep the amount itself so every hand sees the same request.
+    edit(src[src.index('def thin('):src.index('def bare(')], '')
+    edit("""hand = {'school': school}
+            if florid < 1 or light:
+                hand['omit'] = thin(c, florid, light)
+            p = reader.chains(**c, rh_options=hand)""",
+        """project = (lambda trial: schedule(trial)[2]) if 'continuation' in c and (hands or silent) else None
+            p = reader.chains(**c, school=school, florid=florid, light=sorted(light), projection=project)""")
     edit("seed=c['seed'], length=length, bass=bass, notes=notes,", """seed=c['seed'], length=length, bass=bass, notes=notes,
         **({'join29': p['round024']['join29']} if 'join29' in p['round024'] else {}),""")
     compile(src,'bridge.py','exec')

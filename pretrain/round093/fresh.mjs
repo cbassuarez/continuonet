@@ -54,8 +54,15 @@ try{
     await page.waitForFunction(()=>!document.documentElement.classList.contains('loading'),{timeout:60000});
     assert.equal(await page.$('#local,#checkpoint,#r22'),null);
     await page.evaluate(async()=>{
-      const {Performance}=await import('./audio.js'), add=Performance.prototype.add;
+      const {Performance,Keyboard}=await import('./audio.js'), add=Performance.prototype.add;
+      const note=Keyboard.prototype.note;
+      window.keys=[];
+      Keyboard.prototype.note=function(m,a,b,rank,...args){
+        window.keys.push([m,a-window.anchor,b-window.anchor,rank]);
+        return note.call(this,m,a,b,rank,...args);
+      };
       Performance.prototype.add=function(r,...args){
+        window.anchor=this.start;
         window.hit={midi:r.sha256,seed:r.seed,notes:r.notes.length,bass:r.bass};
         window.scheduled=structuredClone(r.notes);
         return add.call(this,r,...args);
@@ -77,6 +84,17 @@ try{
     }
     assert.ok(max<1e-8,[id,max].join(' '));
     r.maxSeconds=max;
+    if(bank.cases[id].witness){
+      const notes=bank.cases[id].witness;
+      await page.waitForFunction(n=>window.keys.some(([m,a])=>m===n[0]&&Math.abs(a-n[1])<1e-7),
+          {timeout:125000},notes.at(-1));
+      const actual=await page.evaluate(()=>window.keys);
+      r.struck=notes.map(([m,a,b,h])=>{
+        const heard=actual.filter(([key,u,v,rank])=>m===key&&h===rank&&Math.abs(a-u)<1e-7&&Math.abs(b-v)<1e-7);
+        assert.equal(heard.length,1,id);
+        return heard[0];
+      });
+    }
     r.path=path;
     assert.ok(r.sent.length && r.sent.every(c=>!c.stroke && !c.study && !c.ending));
     assert.ok(r.sent.some(c=>c.seed===r.hit.seed&&c.passes===Number(params.get('n'))));
@@ -88,6 +106,7 @@ try{
     if(!r.identical)console.log('configuration',JSON.stringify(r.sent));
     assert.equal(r.sent[0].style,config.takes[id].config.style);
     assert.equal(r.sent[0].instrument,config.takes[id].config.instrument);
+    if(version==='104')assert.equal(r.sent[0].florid,config.takes[id].config.florid);
     if(r.fixed){
       assert.equal(r.hit.seed,bank.cases[id].seed);
       assert.ok(r.identical,id);
