@@ -1,0 +1,12 @@
+# A diminution belongs to a phrase
+
+I want a returning figure to sound related to what I heard last time. If I have just heard the same quick move in the same place, let another division answer it when the hand has a choice. Keep the voice and where it goes. A long note offers room, but that alone is no reason to start a new melody. On a pedal let the harmony speak again. On a moving bass a longer run can be part of a phrase already given to divisions. Keep the dance steps, the cadence and the possibility of a plain arrival.
+
+## Tests fixed before building
+
+* Restore R119 placement exactly at all levels, including partial masks, and its normal cadence retry. No newly extended scalar lines on held or repeated support, partial bars, weak settings, cadence points or unchosen passages. Reserve the separate question of new broken harmony on those supports for the parallel hand study. Protect existing plain, grouped, struck and sectional roll readings.
+* Admit longer measured choices only within an R113 section of moving divisions, inside a full, long value. Use the R120 fits for interval and phase. Prefer fewer reversals and no repeated four-note loop. Test on different moving contours and meters and observe actual fingers. Report how often the new choices sound. If a direction loses its dance, withhold it.
+* At a real repeat, observe earlier key strikes from the same written statement including the pickup phase. Use only the previous committed statement, external or in the same reading. Leave copied source patterns available. Favor a different continuation only when a hand candidate in the same voice leads to the same destination. Never invent a fresh seed, select a preferred retry, alter a promised resolution or learn from a proposed but unplayed note.
+* Repeat the same seed across the join, replay the chain, then withdraw the prior-contact comparison alone. Check which changes reach audible attacks and the joint hand. Give it a different bass, pickup and slightly changed figure. Compare the fixed R119 and R120 panels, all previous tests of sectional memory, omissions and the pulse. Run fresh Play on the selected integrated version. Do not collect another blind vote.
+
+The intervention on repeats is a performance direction. The amount of repetition a player wants is an open listening question. The two supplied performance studies stay separate and no recording supplies labels.

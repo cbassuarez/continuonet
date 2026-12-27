@@ -1,0 +1,7 @@
+# Missing evaluation cells
+
+Before the first development score, counting the eligible cells revealed **no** unchanged single-bass pulses on ACoRD 004. Work 001 also has none. The first fitting attempt stopped when it requested that empty score. No loss can be assigned to it. Keep 004 for the full-pulse safety test. Keep the original 005 and earlier edition panels untouched until selection.
+
+Among the training performances 002 contributes 1,145 opportunities, 003 contributes 360. Re-estimate the entire joint model twice from initialization, leaving out one of those works including all its players and takes. Evaluate on the missing work and average the two transfer losses for the performance component. Each fold uses the same topology, epoch 56, seed 10801, 35% performance weight, 24 steps and byte codec from R108. Hyperparameters were originally chosen with these works present. These are development comparisons. Check pulse and group counts separately from underlying pieces. Never fill a missing test with an example already seen by its own fit. Report whether 005 can answer the transfer question. Keep unsupported heads out.
+
+The adaptation uses a mixture of the original joint likelihood and that same objective restricted to eligible pulses. Derive the probability of a group given activity as joint group probability divided by activity, bounded away from zero and one when evaluating. The fine-tuning grid is 25% and 55% eligible loss, at steps 4, 12 and 24. When no fine-tuning qualifies retain the main fit unaltered.

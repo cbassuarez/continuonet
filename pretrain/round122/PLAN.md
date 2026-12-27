@@ -1,0 +1,11 @@
+# Let the harmony carry
+
+I want the instrument to keep speaking. On an exposed, repeated bass, let different fingers leave and come back, together or just apart. Give the other notes time to ring. Do this lightly at a low setting, more freely when florid. Don't follow every long bass with a scalar turn. If the player has begun a section of moving divisions over a changing bass, listen to how that line reaches the next grip. A whole passage of arpeggiando, a written suspension or a close has a claim of its own.
+
+## Shared reader trial
+
+The practice team delivered a proposal for returning to the keys of a sounding grip. The received SHA-256 is `2b0b757d0186f0eb61214a3946b1d7e7a423b04c9e0e63ae5794ab0b139282ad`. Test it without any change of harmony or extra player. The timing and preferences are written directions using R116 pluck measurements. There is no fit on a private recording.
+
+Reserve space ahead of the old strand and test the actual hand after projection. Distinguish a random omission from an explicit one. Do not use ornament budget elsewhere. Keep the unmodified zero. Keep partial dance bars, existing roll plans, marked passaggi over moving support, compound figures, rests, protected resolutions and the cadence player. Give organ no harpsichord decay. Remove R121's long substitution on ordinary complete measures. Its paired passaggio scores lost too much continuity. Keep a possible extended choice on a true, exceptional long value inside the marked passage only.
+
+Test levels 0, .25, .5, .75 and 1. In the five-D report (seed 71111 and three others) count attacks over the sounded bass, out-of-chord notes and time with no finger, exhausted fingers and depleted samples. Repeat with a moving bass, an isolated eight-quarter F, a long dominant, multiple tonalities, pickups, other meters, both instruments, real and artificial denials. Check close approaches, fixed figures, exact projected silence, a bare bass, unbroken returns and real physical commitment, including simultaneous lifts. Use additional unseen seeds for a check after selection. Compare R119, R120 and R121. Keep failed trials. Record what becomes audible through the normal UI before judging the result. No change to the production interface.
