@@ -1,0 +1,5 @@
+# Try a different landing when the hand is still too far away
+
+After the preceding repairs six complete joins still fail across five panels. On some, delaying a key would disturb a moving voice elsewhere. I should be able to find a different inversion by looking at the fingers that were sounding immediately before the cut, even when the posture sampled near the previous attack was different.
+
+On an otherwise refused return with a written suspension, compare a few more first grips in the native graph. Rank them by a physical estimate from the immutable released fingers, the existing R022 movement distribution and the distance from the present plan. Give each first grip a legal path to the fourth. A static chord in this calculation is only an estimate of travel. The performance still needs to pass the full series of ordinary pitch, hand, fingering and motion checks. Never relax an obligation. Avoid extra search on already playable paths. Run the same trial against novel material, including altered durations and negative controls. Check search time as well as playable examples.

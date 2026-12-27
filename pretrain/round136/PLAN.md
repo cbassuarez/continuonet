@@ -1,0 +1,5 @@
+# Give the following phrase a viable beginning before leaving the first
+
+Fifteen first segments never reached the return checks. They were discarded for lack of a preparation in the two previewed bass events. The following notes are a forecast. A player should be able to plan them, then take a different path on returning, subject to any real debt left by the first hand.
+
+Only after a counterpoint decline, consider the preparation, suspension and resolution at the very start of the preview. Respect the last sounding grip and the exact obligations of the preceding path. Test existing graph edges and normal hand and counterpoint checks. Require the held dissonance and step in that draft, and truncate it at the same written place. The discarded contacts cannot appear in issued history. Verify the actual return using only that history. Preserve every prior success exactly. Report gained first segments and completed returns separately. Never change an explicit command or insert a shadow performance into the state.

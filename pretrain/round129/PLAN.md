@@ -1,0 +1,9 @@
+# Take the prepared voice through its resolution
+
+An eight-bar return can start with one ordinary chord, then an A held under a ninth that falls to the octave. I can't choose the two opening grips in isolation if that leaves no way to carry the ninth into its resolution. I want a real preparation and step, a legal hand across the previous release and the same written destination.
+
+## Scope fixed before implementation
+
+Reproduce the practice team's Sarabanda failure in the shared R128 reader at 94885 through 94888. Keep the signed earlier hand unchanged. With the ordinary first path, the existing closer entrance and the thinner alternative, find the first exact failure. Use only the reader's graph. On failure to find a compatible entrance, and only on a compound second slot with a required motion to the third inside the same bass event, consider other legal resolution grips. Keep the existing fourth and everything following it in the entrance guide. Test the written voices, joined hands, held preparation, exact resolution, bass and all declared obligations in the final result. No new seed, pause allowance or later editing. Preserve already viable routes where possible. A different earlier success in the practice caller's seed retry loop is a separate question.
+
+Use the practice research proposal in dev/practice/suspension.py (received SHA-256 dd58d14d62a859e78b50ab941240f2790dbca5c12512ac620574fa86d3023886) as an independent control. The private incoming request in local/round129/import/request.json has SHA-256 afd1cc445d713c30c8717b78e19f246e72a269c7c1c8dab085759687cda5a142. Keep that replay out of the model. Also build fresh prior hands and independently generated short progressions. Cover 9–8, 4–3, 7–6 where the grammar permits, a compound with no obligation, resolution on another event, a broken signed prior and off controls. Measure lost and newly viable seeds separately. Keep prior performances available on the same player path.

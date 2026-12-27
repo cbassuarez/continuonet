@@ -1,0 +1,5 @@
+# Promise the opening time before trying a division
+
+I can move the first finger of a division only if the division itself can still speak. R132 correctly withdrew four attempts whose first notes hit the key later than the proposed phrase expected. Rereading their pitch and onset logs exposed exactly why the native trial said no. A different entrance retained the line but changed the following upper support.
+
+Keep the proposal, the keyboard trial and the observation of the actual attack in agreement from the start. Test a delay only on the first chord member and only before the trial. Respect the original minimum intervals. Preserve all later attacks and releases, including handoffs and the held dissonance. Check a full reread with the earlier event choices reserved, as in R128, if the new onset would change a later decision. Protect the first solution on each already successful seed. Keep the same negative controls and unchanged proof on the signed hands. No alteration to the key ledger after acceptance.

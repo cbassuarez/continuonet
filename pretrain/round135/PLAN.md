@@ -1,0 +1,5 @@
+# Look one chord past the resolution
+
+When the previous phrase owes a note on the downbeat, I can't take the nearest attractive chord and let the line vanish. On four refused entries a path exists through the hand, the preparation and the written step, and first rejoins the original positions at the fifth grip. The signed exit fixes the motion. The source of this diagnosis is R134 reach.json.
+
+After the present search fails, and only with an actual incoming obligation, try changing the first free grip after the resolution. Follow positive edges of the reader's own graph and keep the original fifth grip and everything following it in the entrance search. Preserve the existing price for the placement of the hand, prefer a small change, require the owed pitch on the downbeat in its correct voice, and run the entire physical and counterpoint proof as before. No displacement of the debt, extra pause or late note repair. Count the old successes separately. Test all four panels and another draw. Diagnose failed leads with previewed suspensions separately.

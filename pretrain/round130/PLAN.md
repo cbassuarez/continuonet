@@ -1,0 +1,7 @@
+# A small lead from the bass at a difficult return
+
+I can land a bass on time and settle the weight of the upper grip a little later if that buys the distance my other hand has to travel. I want to hear a held preparation and its release on the written change. No extra stop, shortened dissonance or rewriting of what the player has already sounded.
+
+R129 left 25 declined entrances in two seed panels. The hand diagnosis gives 18 with a binding right hand and an available left. These are discovery cases. Keep every success exactly, including first takes, joins, releases and voicings. After exhausting ordinary proposals and the through-resolution search, consider a small displacement of the first upper grip inside the reader before commitment. Keep the lower hand, time map and release schedule fixed. Exclude incoming debts, controls, projections and gestures that cannot move as a unit. Measure the required time in the hand graph, re-read the proposal and prove both the originally limited join and the sounding suspension with the original checks.
+
+Use a fresh set of keys, durations and seeds for a separate test. Keep failed predecessors, failed preparation and failed physical joins distinct. Test the reported four returns, fixed hands, substitutions, earlier memory, rolls, short gestures and negative controls. Check the effect through the real player. The practice lane remains independent.

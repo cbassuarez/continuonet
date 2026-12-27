@@ -1,0 +1,5 @@
+# Prepare the seventh even if the first voicing fails
+
+The first complete draft can fail its counterpoint check before there is any playable return to compare. On one G to A with a written 7–6 the opening G belonged to the wrong voice. A closer first grip gives the inner voice the G, keeps the second and third grips and resolves on the written beat. There are twelve rejected drafts of this kind on the comparison panels.
+
+Try a bounded early layout only after a counterpoint decline, when the verified earlier hand and the actual new score expose this exact fault on the second slot. Use existing intervals, paths and movement probabilities. Try the first two grips, then include the third if necessary. Keep the frozen fourth and later grips. Confirm the final sounding preparation and movement as in R129. No fallback on invalid input, explicit interventions, projected schedules or an earlier debt outside the graph. Audit prior successes, the reported Sarabanda and a new panel of varied speeds and minor keys. A change to a validated old performance is a regression.
