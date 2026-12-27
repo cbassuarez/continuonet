@@ -1,0 +1,7 @@
+# The first chord must be free to ring
+
+An answer buried in the second chord can lose its chance because the first one lifts a finger too soon. I will check each inflection on the existing contact and allow the free hand to leave that one inflection out. The moving chord after it still deserves consideration. Keep the original uninterrupted roll on any whole-hand failure.
+
+I traced twelve declined R155 answers on the R153 first panel. Seven of them changed the length of an opening contact through a different decision about holding out a key. Two changed the sectional measurements, one the next grip, one the bar crossing and one the order recorded immediately before a crossing. The last of these needs an exact reconstruction of the old approach. A neighbor across the bar can require **three** prepared keys. Preserve that preparation. Do not relax the sounding comparison to achieve a better count.
+
+Use the original first and last four chord times and the actual paired strokes as release obligations. Try a turn with the full ordinary hold forecast before that hand commits. Reject a local proposal which cannot keep them. Preserve all later checks and test again against both R152 and R155. Measure where each pitch class sounds inside the long figures and listen for a change in the bass or dominance of one chord member. Check the existing quantized R064 ranking against its withdrawal. A more varied figure that loses the chord, changes the closing route or stiffens the clock fails.

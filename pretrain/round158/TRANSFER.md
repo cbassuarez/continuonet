@@ -1,0 +1,7 @@
+# Sealed transfer check
+
+The R158 source archive has SHA-256 81481d823890b83591624340356a2c8d5b2bad694a3a6cf8b6c5ffc2eff68c96. Compare R152 and R158 on ten further basses, without changes based on these outcomes. The first group uses the initial roll draws only, as in R153. The second uses 32 ordinary seeds per bass without looking at any draw. Keep the two panels separate. The last group asks for named rolls and includes explicit zero and organ controls.
+
+Retain refusals and developments where the model forms a partial section or a complete one. Measure pitches and captured fingers after the full solve. For matched calls require the bass, clocks, all other notes, total attack counts, existing section, entrances, exits, joint attacks, formal periods, cadential and upper-grip decisions, and the opportunities that can still be played. An octave exchange has to preserve the count of leaps and the harmonic phase in folded arches. A reduction in the longest exact repeated order can still leave considerable repetition inside a gesture. Count that too. Check that unrelated controls have identical performances. Use the original release and hand checks plus altered-trace negatives.
+
+Separately run the R106 form and memory, R113 divisions, R119 dance and meter, R120 moving pitches, R121 returns and R143 arrival panels. Do not claim improved style or cadences from this change. Playback examples may come from R153. Check which contacts reach the site player. Keep the public deployment untouched.
