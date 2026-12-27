@@ -1,0 +1,9 @@
+# The corrected hand must still play its part
+
+I want a grip that has been simplified for a later arrival to keep ringing. I also want to hear the roll I actually played when I decide how to enter again. The next test separates those two faults in R126.
+
+Four of twelve new seeds had a long, empty F at florid. The hand at the medial cadence three slots later had run out of choices. The denials persisted even after finding a valid replacement harmony. Keep the first complete physical solution available. In one trial on that same solved voicing, try the acoustic returns on the now simplified, remote long grip only. Accept only if the old schedule is exactly recoverable by joining the new lifts back together and the second complete fingering passes independently. No added retries on the cadence itself. No changes of seed, written support, later attacks, phrase length, omissions or release of an obligation. Measure which of the four this actually helps, and whether pitches in either hand elsewhere change. Keep earlier divisions and sectional rolls.
+
+In another seed a performed rise widened a compact initial spread on the third quarter of an earlier bar. Recheck timing preferences in a proposed stroke using the acoustic prefix as it would be heard. Keep the original pitches and gestures. If a new outcome would contradict a later turn, decline that specific proposal. Require the same roll to survive whenever the preference remains valid. Compare original and revised probabilities, measure any lost gestures. Respect the actual metrical phase and joined history.
+
+Recheck R126's whole attack, presence, timing and grouped circuit measures and single-finger runs, then repeat on twelve new seeds fixed by the late split. Validate on the section panel and the 16-chord and return tests, ordinary dance, pickups, the long dominant and the actual instrument. The two studies and audio references remain outside the fit.

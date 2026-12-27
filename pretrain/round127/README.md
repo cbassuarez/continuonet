@@ -1,0 +1,5 @@
+# Check the pulse again after a roll
+
+R126 could consult the correct past at proposal time and still leave stale evidence. An accepted rise widened an earlier chord on seed 4281762. R127 replays any affected later timing comparison before accepting that stroke. On the four comparison panels the five altered scores still supported the original decisions. The roll survived. The complete MIDI remained identical to R126. The independent check starts from the notes rather than the proposal history.
+
+A separate experiment tried a second physical solution on an earlier long grip simplified during a later closing attempt. To accept it, undo only the new intervening returns and their little preceding releases. The whole original performance must then match, including time, hands, destinations and surrounding motions. The stricter proof found **no recoveries**. The additional pluck could alter a later tempo or gesture during the second solve. [R128](../round128/README.md) fixes those choices during the trial and keeps the same proof. [The paired ledger](../round128/recheck.json) includes the negative comparison.

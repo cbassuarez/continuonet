@@ -1,0 +1,5 @@
+# Stay with the same dance while I try the lift
+
+The first complete R127 re-reading preserved the four long-note silences. A new pluck changed the later pulse through played history, so the proof of identical surroundings quite properly rejected it. Turning off the later clock change alone in a separate diagnostic recovered only one of the four.
+
+Keep the same strict test. In the second physical trial, hold the existing tempo, gesture donor and touch of every event. Hear all the new contacts as usual. Keep the fixed, unedited original as the fallback. Allow a required entrance by preserving that finger throughout the new trial. Test whether the proposal changes only releases immediately before a returned key and the corresponding attacks. Require exact recovery of the first entire schedule, including the tempo, by cancelling these pairs. Compare with R126 before the test. Do not change a protected passage, a written resolution, another hand's gesture or any projected tone. Keep the more general issue of entering an actual written suspension on a repeat separate.

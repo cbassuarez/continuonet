@@ -35,8 +35,13 @@ def compare(v):
     assert old['retries'][0]==new['retries'][0]
     j,f=new['retries'][0]
     assert j==5 and min(x[0]for x in f['notes'])>=19200
-    assert [64,19225,20057,19802]in new['lifts']
-    assert [19225,64,19802]in new['next'] and any(a==19802 and m==72 for a,m,_ in new['next'])
+    # The played clock can move the release by a tick. The obligation
+    # here is an actual lift at the onset of the previously denied octave.
+    start,= [a for a,b,m,h in f['notes']if m==64 and h==2]
+    end,= [b for m,a,b,t in new['lifts']if m==64 and a==start and t==f['tick']]
+    if v in ('123','125'):assert (start,end,f['tick'])==(19225,20057,19802)
+    assert end>f['tick'] and [start,64,f['tick']]in new['next']
+    assert any(a==f['tick'] and m==72 for a,m,_ in new['next'])
     assert new['returns']>old['returns']==0 and new['gap']<old['gap']
     for k in ('written','cadence'):assert old[k]==new[k]
     return dict(checkpoint=spec['checkpoint'],prior=old,current=new)
