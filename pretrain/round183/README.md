@@ -4,7 +4,7 @@ R183 is the distribution build of the [R182 research player](../round182/README.
 
 ## Download
 
-Download [player.zip](https://huggingface.co/cbassuarez/ContinuoNet/resolve/42c3da81a892be3bf19865c6d61b45a4efe55848/player.zip?download=true) from the verified R183 revision on Hugging Face. The [R183 files](https://huggingface.co/cbassuarez/ContinuoNet/tree/42c3da81a892be3bf19865c6d61b45a4efe55848) include the model card, evaluation, Bach demonstration, source credits, component licenses and checksums. The research repository keeps the version record in [candidate.json](candidate.json).
+Download [player.zip](https://huggingface.co/cbassuarez/ContinuoNet/resolve/9214b75bd6535f211be1426ee34cb24a291f3249/player.zip?download=true) from the verified R183 revision on Hugging Face. The [R183 files](https://huggingface.co/cbassuarez/ContinuoNet/tree/9214b75bd6535f211be1426ee34cb24a291f3249) include the model card, evaluation, Bach demonstration, source credits, component licenses and checksums. The research repository keeps the version record in [candidate.json](candidate.json).
 
 The R183 ZIP is 2,716,899 bytes. Its SHA-256 is `83c36fb0ada0b8db32fcabeb294490c05c0130bd9c6615272fef6ae52bfca919`. This archive contains Python code. Verify the archive before running it. With Python 3.14 and NumPy 2.4.2 installed, run the following from the repository root.
 

@@ -42,7 +42,7 @@ The build verifies the parent ZIP against its archived ledger and candidate. It 
 
 The manifest digest covers file names and content hashes before the manifest itself is added. The archive hash covers every byte of the finished ZIP. Save the new candidate, paired comparison and release notes for this round in the research tree. Keep the actual player, site staging tree and worker logs under `local/`.
 
-To rebuild the illustrated R183 card, pass `--video /path/to/passacaglia-r183.mp4` to `release/package.py`. Use the [published screen recording](https://huggingface.co/cbassuarez/ContinuoNet/resolve/42c3da81a892be3bf19865c6d61b45a4efe55848/passacaglia-r183.mp4). The packager checks its SHA-256 and includes the video in the checksum list. Omitting the flag gives a text link to the saved take.
+To rebuild the illustrated R183 card, pass `--video /path/to/passacaglia-r183.mp4` to `release/package.py`. Use the [published screen recording](https://huggingface.co/cbassuarez/ContinuoNet/resolve/9214b75bd6535f211be1426ee34cb24a291f3249/passacaglia-r183.mp4). The packager checks its SHA-256 and includes the video in the checksum list. Omitting the flag gives a text link to the saved take.
 
 ## Written repeats and playback
 

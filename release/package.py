@@ -83,7 +83,7 @@ def prepare(player, lab, comparison, out, posttrain, video=None):
         # Only the public, reviewed screen recording belongs in this model folder.
         require(meta['name']=='ContinuoNet R183', 'The video belongs to R183')
         data = video.read_bytes()
-        require(sha256(data).hexdigest()=='a41e6e1d6a151bbd7001657b0b553629de9fc15c32056359531f5f813dd3aaef', 'Unverified screen recording')
+        require(sha256(data).hexdigest()=='66453f0ccdf2969416d431e10cf720bf6cb9c831280b778dda833acf9619ad38', 'Unverified screen recording')
         texts['passacaglia-r183.mp4'] = data
         demo, credit = (HERE/'PASSACAGLIA.md').read_text().strip().rsplit('\n\n',1)
         demo = demo.replace('{HUB}',meta['model'])
