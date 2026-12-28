@@ -12,8 +12,8 @@ import launch
 class TestSession(unittest.TestCase):
     def test_undo_session_is_only_compatible_with_original_r175(self):
         from store import compatible_session, R175_CONTROLS
-        a, b = R175_CONTROLS
-        for actual, expected in ((a, b), (b, a), (a, a), ('other', 'other')):
+        a, b, c = R175_CONTROLS
+        for actual, expected in ((a, b), (b, a), (a, c), (c, b), (c, a), (a, a), ('other', 'other')):
             self.assertTrue(compatible_session(actual, expected))
         for actual, expected in ((a, 'other'), (None, a), (None, None), ('other', b)):
             self.assertFalse(compatible_session(actual, expected))

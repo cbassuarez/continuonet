@@ -2,6 +2,7 @@
 // contain the ordinary score/take, never a run identifier, label or note.
 import { targets } from './map.mjs';
 import { mount } from './ui.mjs';
+import { bookmark, labelAt } from './position.mjs';
 
 const manifest = await (await fetch('./checkpoint.json')).json();
 const { checkpoint, model } = manifest;
@@ -12,7 +13,7 @@ async function api(path, options) {
   return body;
 }
 
-export function training({ restore, replay, showRound }) {
+export function training({ restore, replay, play, showRound, showPosition }) {
   const ui = mount();
   const tools = document.getElementById('training-tools');
   const history = document.createElement('select'), status = document.createElement('span');
@@ -24,7 +25,13 @@ export function training({ restore, replay, showRound }) {
   again.title = 'Replay these exact keys and times without drawing a new seed';
   retry.textContent = 'Retry save';
   retry.hidden = true;
-  tools.append(history, again, status, retry);
+  const position = document.createElement('span'), fresh = document.createElement('button');
+  fresh.textContent = 'New take';
+  fresh.type = 'button';
+  fresh.onclick = () => { if (!clock && !loading) play(); };
+  position.id = 'tr-position';
+  position.hidden = fresh.hidden = true;
+  tools.append(history, again, fresh, position, status, retry);
 
   const pending = new Set(), summaries = new Map();
   let active, clock, image, ink = [], time = 0, loading = false, message = '';
@@ -35,7 +42,16 @@ export function training({ restore, replay, showRound }) {
       history.add(new Option([at, item.title, item.marked + ' marked'].join(' · '), item.runId));
     }
   }
+  function canResume() {
+    return !!active?.revision && !clock && time > 0 && time < active.run.length-.001;
+  }
   function report() {
+    fresh.hidden = position.hidden = !canResume();
+    fresh.disabled = loading;
+    if (!position.hidden) {
+      const text = 'Paused at ' + labelAt(time);
+      if (position.textContent !== text) position.textContent = text;
+    }
     const failed = [...pending].find(s => s.error);
     retry.hidden = !failed;
     const text = failed ? 'Unsaved · ' + failed.error : message || (pending.size ? 'Saving…' :
@@ -119,7 +135,8 @@ export function training({ restore, replay, showRound }) {
 
   function advance() {
     const {run, marks} = active, before = run.heardUntil;
-    time = Math.min(run.length, Math.max(0, clock.now));
+    time = Math.min(run.length, Math.max(clock.resumeAt || 0, clock.now));
+    run.playhead = time;
     run.heardUntil = Math.max(before, time);
     // A live mark may have been saved before its measure finished.
     if (time > before && run.targets.some(t => marks[t.id] && t.end > before && t.end <= time)) dirty(active);
@@ -127,8 +144,8 @@ export function training({ restore, replay, showRound }) {
   function follow(performance) {
     if (clock === performance) return;
     clock = performance;
-    ink = [];
-    time = 0;
+    if (!performance.resumeAt) ink = [];
+    time = performance.resumeAt || 0;
     const timer = setInterval(() => {
       if (clock !== performance) return;
       advance();
@@ -178,23 +195,31 @@ export function training({ restore, replay, showRound }) {
       const row = await api('runs/' + id);
       if (clock || active !== before || pending.size) return;
       if (row.checkpoint !== checkpoint || row.model !== model) throw new Error('Player changed');
-      restore(row.run.piece);
+      const at = bookmark(row.run);
+      const partial = at > 0 && at < row.run.length-.001;
+      const column = partial ? row.run.bass.findLast(b => b[0] <= at)?.[1] : 0;
+      restore(row.run.piece, column ?? 0);
       active = row;
-      time = row.run.heardUntil;
+      time = at;
       paint();
-      showRound(row.run, 1 + row.run.rounds.findLastIndex(t => t <= time));
+      if (partial) showPosition(row.run, at);
+      else showRound(row.run, 1 + row.run.rounds.findLastIndex(t => t <= time));
     } catch (error) { message = error.message; }
     finally { loading = false; history.value = ''; report(); }
   };
-  again.onclick = () => {
+  function playSaved(resumeAt) {
     if (!active || clock) return;
     const {notes, bass, length, rounds} = active.run;
     // The native replay path accepts floating point seconds. Do not round to
     // the 5 ms sharing format or silently drop earlier rounds.
-    replay({notes, bass: bass.map(b => b[0]), length, rounds: rounds.length, trainingRun: active.runId});
-  };
+    return replay({notes, bass: bass.map(b => b[0]), length, rounds: rounds.length,
+                   trainingRun: active.runId, resumeAt});
+  }
+  again.onclick = () => playSaved(0);
   report();
   return {
+    canResume,
+    resume() { if (canResume()) return playSaved(time); },
     draw(layout) { image = layout; paint(); },
     inscribed(written) {
       const next = written.map(column => column?.round);

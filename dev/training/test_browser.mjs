@@ -52,7 +52,7 @@ try{
   };
   const score='k=C&m=4%2F4&n=2&s=71102&b=C3*4+%7C+F3*4+%7C+G3*4+%7C+C3*4&i=harpsichord&r=mixed&e=1&q=180&t=auto&c=key';
   const ready='html:not(.loading) body:not([aria-busy]) #training';
-  const saved=()=>page.waitForFunction(()=>document.querySelector('#training-tools span').textContent==='Saved locally',{timeout:7000});
+  const saved=()=>page.waitForFunction(()=>document.querySelector('#training-tools [role=status]').textContent==='Saved locally',{timeout:7000});
   const latest=()=>page.evaluate(async()=>{
     const {runs} = await (await fetch('/api/training/runs')).json();
     return runs.length? (await fetch('/api/training/runs/'+runs[0].runId)).json():null;
@@ -206,9 +206,31 @@ try{
   await page.setViewport({width:1420,height:910,hasTouch:true});await wait(320);
   await page.click('#training-tools button');
   await page.waitForSelector('#play[data-on=true]');
-  await waitInk('upper',1);await wait(200);await page.click('#stop');await stop();await saved();
+  await waitInk('upper',1);await waitColumn(1,1);await wait(200);await page.click('#stop');await stop();await saved();
   const replay=await latest();
   assert.equal(replay.runId,completed.runId);assert.deepEqual(replay.run.notes,completed.run.notes);
+  // A stopped review has its own cursor, independent of the furthest heard release.
+  const cursor=replay.run.playhead;
+  assert.ok(cursor>0 && cursor<replay.run.heardUntil);
+  await page.reload(); await page.waitForSelector(ready);
+  await page.waitForFunction(()=>document.querySelector('#training-tools select').options.length===2);
+  await page.select('#training-tools select',completed.runId);
+  await page.waitForSelector('#tr-position:not([hidden])');
+  assert.equal(await page.$eval('#play',e=>e.textContent.trim()),'Resume');
+  const inkAtStop=(await heads()).map(h=>h.i);
+  assert.ok(inkAtStop.length>1);
+  await page.click('#play');
+  await page.waitForSelector('#play[data-on=true]');
+  await waitColumn(2,1);
+  const afterResume=(await heads()).map(h=>h.i);
+  assert.ok(inkAtStop.every(i=>afterResume.includes(i)));
+  await page.click('#stop'); await stop(); await saved();
+  const resumed=await latest();
+  assert.equal(resumed.runId,replay.runId);
+  assert.deepEqual(resumed.marks,replay.marks);
+  assert.deepEqual(resumed.run.notes,replay.run.notes);
+  assert.ok(resumed.run.playhead>cursor && resumed.run.heardUntil===replay.run.heardUntil);
+  console.log('Stopped, reopened and resumed with the same keyboard contacts and ratings');
   await page.select('#tr-target',ending);
   await page.click('button[data-grade=""]');await saved();
   assert.ok(!(await latest()).marks[ending]);expected.delete(ending);

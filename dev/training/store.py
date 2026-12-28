@@ -22,11 +22,13 @@ LIMIT = 8 * 1024 * 1024
 PREFIX = '/api/training/'
 
 
-# R175 before and after the Undo guard. Only training/ui.mjs differs.
+# R175 with the original controls, the Undo guard, and saved-position replay.
+# All three share the same reader, keyboard, bridge, contact and target mapping.
 # Keep the source session on each take and keep the original plan sealed.
 R175_CONTROLS = (
     'e93e1a1beff61acf65d13b895b8aa1201d151046384839818e6b621f9da5b3ca',
     'a69a8379a37687e77b0bd9abac96ea169e16623612ad0fa6e10a67ce1bc77c50',
+    'c670e360a962ee56fb13810e89f68d908f50dc2d8bd4392e5dda722d55d44fce',
 )
 
 

@@ -17,7 +17,7 @@ from practice import portable
 def install(files, info):
     # Restrict training to this server's regular lab. The debug export and
     # public site are independent of it. Read the same winning worker input.
-    for name in ('map.mjs', 'ui.mjs', 'ui.css', 'session.mjs'):
+    for name in ('map.mjs', 'ui.mjs', 'ui.css', 'session.mjs', 'position.mjs'):
         files['training/' + name] = (HERE / name).read_bytes()
     serve.edit(files, 'plain/index.html', '</head>',
                '<link rel="stylesheet" href="./training/ui.css">\n</head>')
@@ -31,16 +31,24 @@ def install(files, info):
 
     insert("const $ = (id) => document.getElementById(id);", """
 import { training } from './training/session.mjs';
+import { retrace, cue } from './training/position.mjs';
 import { upbeat } from './music.js';
 const trainer = training({
-  restore(saved) {
+  restore(saved, column) {
     halt();
     piece = structuredClone(saved);
-    selected = 0;
+    selected = column;
     show();
     changed({ opened: true });
   },
-  replay,
+  replay, play,
+  showPosition(run, at) {
+    written = [];
+    retrace(strike, written, {bass:-1,note:0}, run, piece, at);
+    draw({follow:true});
+    inscribe();
+    transport();
+  },
   showRound(run, number) {
     const bass = run.bass.filter(b => b[2] === number);
     if (!bass.length) return;
@@ -75,6 +83,22 @@ const trainer = training({
            "  trainer.join(mine, reading, options, piece, upbeat(piece), whole?.name);")
     insert("    mine.add(take, { count: body(), rounds: take.rounds, last: true });",
            "    trainer.listen(mine, take, piece, body(), upbeat(piece), whole?.name);")
+    # Keep the complete take and note indices when resuming part way through.
+    serve.edit(files, 'plain/script.js', '    mine.add(take,', '    cue(mine, take);\n    mine.add(take,')
+    insert('  const from = { bass: -1, note: 0 }, mine = performance;', """
+  if (mine.resumeAt) {
+    written = [];
+    retrace(strike, written, from, mine, piece, mine.resumeAt);
+    inscribe();
+    if (mine.shown >= 0) mine.onBass(mine.bass[mine.shown][1], mine.bass[mine.shown][2]);
+  } else {""")
+    serve.edit(files, 'plain/script.js',
+               '  const step = () => { if (performance !== mine) return; struck(from);',
+               '  }\n  const step = () => { if (performance !== mine) return; struck(from);')
+    insert("  label('play', on ? 'pause' : 'play', on ? 'Pause' : 'Play');",
+           "  if (!performance && !busy && trainer.canResume()) label('play','play','Resume');")
+    insert("async function toggle() {",
+           "  if (opened && !performance && !busy && trainer.canResume()) return trainer.resume();")
     # The two paths both stop via Performance.stop, including explicit halt.
     serve.edit(files, 'plain/audio.js', '    clearInterval(this.timer);',
                "    clearInterval(this.timer);\n    this.trainingStop?.();")

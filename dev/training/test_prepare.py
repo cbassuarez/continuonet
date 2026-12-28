@@ -102,7 +102,7 @@ def realize(data):
         return target
 
     def test_r175_undo_preserves_plan_and_take_identity(self):
-        old, new = store.R175_CONTROLS
+        old, _, new = store.R175_CONTROLS
         self.info.update(session=old, lasso=True)
         (self.adapter/'checkpoint.json').write_bytes(p.encode(self.info))
         self.plan = p.freeze(CATALOG, self.adapter, lasso=True)
