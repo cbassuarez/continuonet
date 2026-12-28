@@ -1,0 +1,7 @@
+# Duration transfer
+
+I want the same notes, hands, clock, registration, crossing and ending, with a longer contact on the earlier of three keys only where R158 offered an inflection. Keep even the earlier player's declined readings. Compare R158 against the frozen R161 archive c3d4179fa0319466d22b705562dafa498472a904ceaae7efd468ee6d6cc70f58.
+
+Use ten fresh, originally written bass lines with moving first inversions, sustained unisons and changes of register. In each line use two untouched seeds per initial gesture draw, twenty consecutive unconditioned seeds with mixed amounts and tempos, four named requests and an off and an organ control. Keep the names and numerator of failed gestures. All three panels share material. None supplies training labels, correction examples or a threshold for a subsequent candidate. The earlier R153 and R158 exercises and all held independent studies remain separate.
+
+Check actual delivered lengths and fingers in every pair, including transfers. Within targeted turns assess overlap counts, role strength in dry key samples using 8, 12 and 16 dB comparisons, and the fifth relative both to the root class and to the sounding bass. Repeat with the installed keyboard and room for changed positions. Use the existing 12 dB center as the principal diagnostic. Report loss cases alongside gains and the complete mix difference. These are contact and sound measurements. Do not infer a listener preference.
