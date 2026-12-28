@@ -6,7 +6,8 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0,str(ROOT/'dev'))
+sys.path[:0] = [str(ROOT/'dev'), str(ROOT/'release')]
+import editor
 import serve
 import upbeat
 from practice import portable
@@ -14,10 +15,14 @@ from practice import portable
 
 def adapter(files, player):
     info={}
+    original_audio = files['audio.js']
     serve.case_response(files,player)
     upbeat.notation(files,serve.edit)
     serve.score_transport(files,player,info,whole=True)
     portable.install(files,serve.edit,recall=(player/'r167/named167.py').is_file())
+    if not (player/'r174/case.js').is_file() and files['audio.js'] != original_audio:
+        raise ValueError('Unexpected change to audio.js')
+    editor.install(files,serve.edit)
     return info
 
 
@@ -68,8 +73,6 @@ def assemble(site, player, repo):
             for token in (b'127.0.0.1',b'/api/training',b'fixedSeed',b'checkpoint.js',b'./training/'):
                 if token in raw:
                     raise ValueError(f'Unexpected local code in {name}')
-    if not (player/'r174/case.js').is_file() and files['audio.js'] != original['audio.js']:
-        raise ValueError('Unexpected change to audio.js')
     for k in ('instrument.json','preview.png'):
         if files[k] != original[k]:
             raise ValueError(f'Unexpected change to {k}')

@@ -65,17 +65,36 @@ try {
   await page.waitForSelector('#play[data-on=true]');
   await page.waitForSelector('#keys-struck > *');
   await page.click('#stop');
-  await page.waitForFunction(async (v) => {
+  // Wait for the final sample batch as well as the scripts before cutting the network.
+  const instruments = JSON.parse(await readFile(resolve(folder, 'instrument.json')));
+  const samples = new Set(['room.flac']);
+  for (const ranks of Object.values(instruments.keys))
+    for (const sample of Object.values(ranks)) if (Array.isArray(sample)) samples.add(sample[0] + '.mp3');
+  await page.waitForFunction(async (v, sounds) => {
     const names = (await (await caches.open('continuo-1')).keys()).map(r=>r.url);
-    return names.length>135 && ['bridge.py','player.zip','source.css','form.js','organ_return.py','worker.js']
+    return sounds.every(s=>names.some(n=>n.endsWith('/samples/'+s))) && ['bridge.py','player.zip','source.css','form.js','repeats.js','repeat_menu.js','organ_return.py','worker.js']
       .every(k=>names.some(n=>n.endsWith('/'+k+'?v='+v)));
-  }, {timeout:60000},meta.version);
-  for (const file of ['worker.js','bridge.py','player.zip','organ_return.py','form.js','source.css'])
+  }, {timeout:60000},meta.version,[...samples]);
+  for (const file of ['worker.js','bridge.py','player.zip','organ_return.py','form.js','source.css','repeats.js','repeat_menu.js'])
     assert(requests.has(file+'?v='+meta.version),file);
   // Restart with an existing service worker controlling a newly loaded document.
   await page.setOfflineMode(true);
   await page.reload({waitUntil:'domcontentloaded'});
   await ready();
+  await page.select('#preset','Passepied');
+  const order = () => page.evaluate(async () => {
+    const {configuration, piece} = await import(document.querySelector('script[src*="script.js"]').src);
+    return [piece.notes.length, configuration().text.replaceAll('|',' ').trim().split(/\s+/).length,
+      document.querySelectorAll('[data-repeat]').length, document.querySelectorAll('[data-handrepeat]').length];
+  });
+  assert.deepEqual(await order(), [42,84,4,4]);
+  await page.click('#repeat-menu');
+  await page.waitForSelector('#repeat-list input');
+  await page.evaluate(() => document.querySelector('#repeat-list input').click());
+  assert.deepEqual(await order(), [42,63,2,2]);
+  await page.keyboard.press('Escape');
+  await page.click('#undo');
+  assert.deepEqual(await order(), [42,84,4,4]);
   await page.select('#preset','Rondeau');
   await page.click('#play');
   await page.waitForSelector('#play[data-on=true]',{timeout:60000});

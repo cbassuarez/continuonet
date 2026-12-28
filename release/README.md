@@ -22,12 +22,20 @@ node release/test_lab.mjs "$out/site"
 "$py" -IB release/package.py --player "$player" --lab "$out/site" \
     --comparison "$out/pairs/comparison.json" --study release/STUDY.md --out "$out/model"
 "$py" -IB "$out/model/example.py"
+node release/editor/tab_test.mjs "$out/site/public/labs/continuonet"
+node release/editor/repeats_test.mjs "$out/site/public/labs/continuonet"
 node release/test_preview.mjs "$out/site" "$out/model"
 ~~~
 
 The build verifies the parent ZIP against its archived ledger and candidate. It writes an inference package in a temporary directory, removes study entry points and private exercises, preserves the input validators and credits, and stores the touch bank as lossless columns. Verification compares full per-preset schedules, reader digests and replays across both instruments. A change to any comparison needs investigation. These tests do not measure preference.
 
 The manifest digest covers file names and content hashes before the manifest itself is added. The archive hash covers every byte of the finished ZIP. Save the new candidate, paired comparison and release notes for this round in the research tree. Keep the actual player, site staging tree and worker logs under `local/`.
+
+## Written repeats and playback
+
+Each pair of signs plays its passage twice per round. Select a bass note, open **Repeats** beside the whole-piece count, then choose the first and last notes. Each binary dance starts with one pair for A and one for B. Both can be switched independently. The rondeau keeps its written refrain and couplets.
+
+The optional `z` field lists disjoint, one-based, inclusive pairs in order. For example, `1-2.3-4` plays bass notes 1, 2, 1, 2, 3, 4, 3, 4. A reserved closing note stays outside the pairs. Old addresses without `z` play literally. The player and take keep the expanded timeline. The playhead and upper staff follow the corresponding written notes even after a delayed animation frame. A suspended audio scheduler skips missed attacks when it resumes.
 
 ## Review
 
@@ -41,7 +49,7 @@ A pre-release may also be heard on the private trainer. Prepare a [partition](..
 
 ## Publication order
 
-Review the final model card and player with the owner. With approval, use the reviewed model directory alone for the Hub release. Check every file against SHA256SUMS and confirm the anonymous download at the new commit. Then copy the changed assets identified by the site's release.json and that manifest into the portfolio, verify the site and publish. Compare the deployed ZIP with the Hub download. The old site builder targets an earlier reader and must not regenerate the release.
+Review the final model card and player with the owner. With approval, use the reviewed model directory alone for the Hub release. Check every file against SHA256SUMS and confirm the anonymous download at the new commit. Then copy the changed assets identified by the site's release.json and that manifest into the portfolio, rebuild the short-link worker with the same address, take and engraving modules, verify the site and publish. Compare the deployed ZIP with the Hub download. The old site builder targets an earlier reader and must not regenerate the release.
 
 ## Evidence
 
