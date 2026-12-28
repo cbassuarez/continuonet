@@ -17,7 +17,7 @@ import sqlite3
 from tempfile import TemporaryDirectory
 from uuid import UUID
 
-DEFAULT = Path(__file__).resolve().parents[2] / 'local/training'
+DEFAULT = Path(__file__).resolve().parents[2] / 'local/training/lasso'
 LIMIT = 8 * 1024 * 1024
 PREFIX = '/api/training/'
 
@@ -47,6 +47,58 @@ def seconds(x):
     return type(x) in (int, float) and 0 <= x < float('inf')
 
 
+def heard(target, until):
+    # Preserve the legacy player tolerance only for its structural regions.
+    tolerance = 1e-7 if target['kind'] == 'lasso' else .02
+    return target['end'] <= until + tolerance
+
+
+def validate_lassos(run):
+    """A lasso refers to exact contacts of this take, never a time slice."""
+    from bisect import bisect_right
+    targets = run['targets']
+    lassos = [t for t in targets if t['kind'] == 'lasso']
+    if not lassos:
+        return
+    bars = sorted((t['start'], t['round'], t['measure']) for t in targets if t['kind'] == 'measure')
+    starts = [bar[0] for bar in bars]
+    notes = run['notes']
+    require(bars and isinstance(notes, list), 'Lasso requires mapped notes')
+    for t in lassos:
+        require(set(t) == {'id', 'kind', 'label', 'scope', 'round', 'measure', 'start', 'end', 'noteIndices'}
+                and t['label'] == 'Lasso' and t['scope'] in ('notes', 'measure', 'transition', 'ending'),
+                'Invalid lasso metadata')
+        uid = t['id']
+        require(isinstance(uid, str) and uid.startswith('lasso-') and run_id(uid[6:]), 'Invalid lasso ID')
+        ids = t['noteIndices']
+        require(isinstance(ids, list) and ids and len(ids) <= len(notes)
+                and all(type(i) is int and 0 <= i < len(notes) and (j == 0 or i > ids[j-1])
+                        for j, i in enumerate(ids)), 'Invalid lasso indices')
+        selected = [notes[i] for i in ids]
+        require(all(isinstance(n, list) and len(n) == 4 and type(n[0]) is int and 0 <= n[0] <= 127
+                    and seconds(n[1]) and seconds(n[2]) and n[1] < n[2] for n in selected),
+                'Invalid lasso contact')
+        start = min(n[1] for n in selected)
+        end = max(n[2] for n in selected)
+        require(t['start'] == start and t['end'] == end, 'Lasso timing mismatch')
+
+        def bar_at(onset):
+            # An early pickup or late tail belongs to the nearest outer bar.
+            return bars[max(0, bisect_right(starts, onset + 1e-7)-1)][1:]
+
+        require((t['round'], t['measure']) == bar_at(start), 'Lasso anchor mismatch')
+        rounds = {bar_at(n[1])[0] for n in selected}
+        require(len(rounds) == 1 or (t['scope'] == 'transition' and max(rounds)-min(rounds) == 1),
+                'Invalid lasso round span')
+
+
+def lasso_contact_changed(before, after, old, current):
+    if not current:
+        return False
+    return (current['kind'] != 'lasso' or old['noteIndices'] != current['noteIndices']
+            or any(before['notes'][i] != after['notes'][i] for i in old['noteIndices']))
+
+
 def validate(data):
     require(isinstance(data, dict), 'Expected a snapshot')
     run_id(data.get('runId'))
@@ -62,11 +114,12 @@ def validate(data):
     ids = set()
     for t in run['targets']:
         require(isinstance(t, dict) and isinstance(t.get('id'), str) and 0 < len(t['id']) <= 256
-                and t['id'] not in ids and t.get('kind') in ('measure', 'transition', 'ending')
+                and t['id'] not in ids and t.get('kind') in ('measure', 'transition', 'ending', 'lasso')
                 and all(type(t.get(k)) is int and t[k] >= 1 for k in ('round', 'measure'))
                 and seconds(t.get('start')) and seconds(t.get('end')) and t['end'] > t['start'],
                 'Invalid or duplicate target')
         ids.add(t['id'])
+    validate_lassos(run)
     require(isinstance(data.get('marks'), dict), 'Expected full marks map')
     marks = {}
     for key, mark in data['marks'].items():
@@ -107,6 +160,10 @@ def summary(data, info, run, marks, created, now):
 
 def save(directory, info, data):
     run, marks = validate(data)
+    if info.get('lasso'):
+        require(all(t['kind'] == 'lasso' for t in run['targets'] if t['id'] in marks),
+                'Draw a lasso before rating')
+        require(run.get('session') == info['session'], 'Different training session')
     if data.get('checkpoint') != (info.get('checkpoint') or info['model']):
         return 409, dict(ok=False, error='Checkpoint changed. Reload the player.')
     snapshot = encode(dict(run=run, marks=marks))
@@ -117,6 +174,7 @@ def save(directory, info, data):
         row = db.execute('SELECT * FROM runs WHERE id=?', (uid,)).fetchone()
         now = datetime.now(timezone.utc).isoformat(timespec='microseconds')
         old_times, old_marks, created = {}, {}, now
+        rescoped = set()
         if row:
             old = json.loads(row['summary'])
             rev = old['revision']
@@ -132,9 +190,15 @@ def save(directory, info, data):
                 return 409, dict(ok=False, error='Playback history changed', revision=rev)
             old_times, old_marks, created = json.loads(row['marked_at']), previous['marks'], old['createdAt']
             targets = {t['id']: t for t in previous['run']['targets']}
+            incoming = {t['id']: t for t in run['targets']}
+            if any(lasso_contact_changed(previous['run'], run, t, incoming.get(t['id']))
+                   for t in targets.values() if t['kind'] == 'lasso'):
+                return 409, dict(ok=False, error='Lasso contacts changed', revision=rev)
+            rescoped = {key for key in old_marks.keys() & marks.keys()
+                        if targets[key]['kind'] == 'lasso' and targets[key]['scope'] != incoming[key]['scope']}
             for key, mark in old_marks.items():
                 current = marks.get(key, {})
-                if key not in marks or mark['rating'] != current['rating'] or (
+                if key in rescoped or key not in marks or mark['rating'] != current['rating'] or (
                         mark['note'].strip() and not current['note'].strip()):
                     event = dict(runId=uid, checkpoint=old['checkpoint'], model=old['model'],
                                  revision=data['revision'], previousRevision=rev,
@@ -142,7 +206,7 @@ def save(directory, info, data):
                                  rating=current.get('rating'), cleared=key not in marks,
                                  retractedAt=now, eligible=False)
                     db.execute('INSERT INTO retractions VALUES (?)', (encode(event),))
-        times = {k: old_times[k] if old_marks.get(k) == mark else now for k, mark in marks.items()}
+        times = {k: old_times[k] if old_marks.get(k) == mark and k not in rescoped else now for k, mark in marks.items()}
         meta = summary(data, info, run, marks, created, now)
         db.execute('INSERT OR REPLACE INTO runs VALUES (?, ?, ?, ?, ?)',
                    (uid, encode(meta), snapshot, encode(times), now))
@@ -215,16 +279,16 @@ def export(directory):
                 runs.write(encode(dict(**meta, run=run)) + '\n')
                 counts['runs'] += 1
                 identity = {k: meta[k] for k in ('runId', 'revision', 'checkpoint', 'model', 'player', 'source')}
-                heard = run.get('heardUntil', 0)
+                until = run.get('heardUntil', 0)
                 for target in run['targets']:
                     key = target['id']
                     if key not in snap['marks']:
                         continue
                     mark = snap['marks'][key]
                     use = (mark['rating'] in ('good', 'bad') and run['source'] == 'generated'
-                           and target['end'] <= heard + .02)
+                           and heard(target, until))
                     line = encode(dict(**identity, **mark, target=target, markedAt=times[key],
-                                       heardUntil=heard, eligible=use)) + '\n'
+                                       heardUntil=until, eligible=use)) + '\n'
                     labels.write(line)
                     counts['labels'] += 1
                     if use:

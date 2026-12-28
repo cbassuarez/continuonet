@@ -91,6 +91,88 @@ def realize(data):
     def prepare(self, data):
         return p.examples(data, self.plan, self.player, self.adapter)
 
+    def lasso(self, sample, ids, rating='good', scope='notes', note=''):
+        run = sample['run']
+        notes = [run['notes'][i] for i in ids]
+        target = dict(id='lasso-' + str(uuid4()), kind='lasso', label='Lasso', scope=scope,
+                      round=1, measure=1+ids[0], start=min(n[1] for n in notes),
+                      end=max(n[2] for n in notes), noteIndices=ids)
+        run['targets'].append(target)
+        sample['marks'][target['id']] = dict(rating=rating, note=note)
+        return target
+
+    def test_exact_lassos_keep_gaps_and_do_not_duplicate_one_rating(self):
+        plan = p.freeze(CATALOG, self.adapter, lasso=True)
+        sample = self.make(marks={'r1-m4': dict(rating='bad')})
+        outer = self.lasso(sample, [0,2], scope='transition', note='private')
+        self.lasso(sample, [1], rating='bad')
+        self.lasso(sample, [3], rating=None, note='ungraded')
+        data = self.export(sample)
+        legacy, _ = self.prepare(data)
+        self.assertEqual([r['target']['id'] for r in legacy], ['r1-m4'])
+        self.plan = plan
+        rows, blocked = self.prepare(data)
+        self.assertEqual((len(rows), blocked), (2,0))
+        selected = {r['rating']: r for r in rows}
+        self.assertEqual(selected['good']['target'], outer)
+        self.assertEqual(selected['good']['selectedNotes'], [sample['run']['notes'][i] for i in (0,2)])
+        self.assertEqual(selected['bad']['selectedNotes'], [sample['run']['notes'][1]])
+        self.assertNotIn('private', str(rows))
+        self.assertNotIn('ungraded', str(rows))
+        # The unheard context is never graded but still has to match the issued schedule.
+        data['runs'][0]['run']['notes'][3][0] += 12
+        with self.assertRaisesRegex(ValueError, 'replay failed'):
+            self.prepare(data)
+
+    def test_lasso_shared_note_overlaps_only_and_clear(self):
+        self.plan = p.freeze(CATALOG, self.adapter, lasso=True)
+        first = self.make(marks={})
+        self.lasso(first, [0,2])
+        self.lasso(first, [1,2], rating='bad')
+        extra = self.lasso(first, [3], rating='bad')
+        after = deepcopy(first)
+        after.update(revision=2)
+        del after['marks'][extra['id']]
+        after['run']['targets'].pop()
+        data = self.export(first,after)
+        self.assertEqual(len(data['retractions']), 1)
+        review = []
+        result = p.examples(data, self.plan, self.player, self.adapter, review=review)
+        self.assertEqual(result, ([],2))
+        self.assertEqual(len(review), 1)
+        self.assertFalse(review[0]['fit'])
+        self.assertEqual(sorted(r['target']['noteIndices'] for r in review[0]['judgments']), [[0,2],[1,2]])
+
+    def test_lasso_hearing_threshold_and_ending(self):
+        self.plan = p.freeze(CATALOG, self.adapter, lasso=True)
+        sample = self.make(marks={})
+        sample['run'].update(heardUntil=3.59, completed=False)
+        self.lasso(sample, [0,2], scope='ending')
+        self.lasso(sample, [1], scope='measure')
+        self.lasso(sample, [3])
+        data = self.export(sample)
+        self.assertEqual(len(data['eligible']),2)
+        rows, blocked = self.prepare(data)
+        self.assertEqual(([r['target']['noteIndices'] for r in rows],blocked), ([[1]],0))
+
+    def test_lasso_invalid_and_moved_contacts(self):
+        info = dict(self.info,lasso=True)
+        with self.assertRaisesRegex(ValueError, 'Draw a lasso'):
+            store.save(self.root,info,self.make())
+        first = self.make(marks={})
+        target = self.lasso(first,[0,2])
+        for ids in [[],[2,0],[0,2,2],[-1,2],[0,4],[False,2],[0,2.0]]:
+            with self.assertRaises(ValueError):
+                store.validate_lassos(dict(first['run'],targets=first['run']['targets'][:-1]+[dict(target,noteIndices=ids)]))
+        self.assertEqual(store.save(self.root,info,first)[0],200)
+        first['revision'] += 1
+        target['noteIndices'] = [0,1,2]
+        self.assertEqual(store.save(self.root,info,first)[0],409)
+        target['noteIndices'] = [0,2]
+        target['scope'] = 'transition'
+        self.assertEqual(store.save(self.root,info,first)[0],200)
+        self.assertEqual(len(self.export()['retractions']),1)
+
     def test_custom_development_keeps_unseen_work_and_protects_held_motion(self):
         self.plan = p.freeze(CATALOG, self.adapter, custom=True)
         fresh = self.make('F3*4 C3*4 A2*4 E3*4')

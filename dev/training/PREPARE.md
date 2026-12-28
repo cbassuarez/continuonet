@@ -1,6 +1,6 @@
 # Prepare local listening judgments
 
-Keep the plan, exports and results private. This tool does no fitting. Each output row is one explicit judgment on the named measure, transition or ending. It gives no preference between two performances and assigns no blame to individual notes.
+Keep the plan, exports and results private. This tool does no fitting. Each row is one explicit judgment about the circled notes as a group. It gives no preference between two performances. Preserve its exact membership and its single rating.
 
 ## Before listening
 
@@ -17,9 +17,11 @@ From the repository root, set ADAPTER to the local session directory and PLAYER 
 
 ```sh
 y=.venv/bin/python
-d=local/training
-"$y" -IB dev/training/prepare.py plan --catalog "$d/catalog.json" --adapter "$ADAPTER" --out "$d/plan.json"
+d=local/training/lasso173
+"$y" -IB dev/training/prepare.py plan --lasso --catalog "$d/catalog.json" --adapter "$ADAPTER" --out "$d/plan.json"
 ```
+
+Use a fresh directory for the version 2 lasso plan. The previous version 1 plans remain readable for archived structural ratings. Each plan accepts only the corresponding kind of judgment. A lasso server rejects attempts to save a rating on a structural target.
 
 Matching ignores key, octave, figures, tempo, uniform duration scaling, instrument and seed. The planner rejects shared runs of eight bass pitches or whole shorter excerpts across families using diatonic motion. This can merge unrelated short patterns and miss distant arrangements. Check lineage manually. Unlisted shapes are excluded by default. To include improvisation on newly entered basses, use `--custom-development` when making the plan. This keeps unlisted material of at least four pitched notes together as one development work and omits close matches to held material. Check for other relationships before use. Keep reported diagnostic pieces out of fitting. The plan timestamp excludes earlier takes and marks in both partitions. Earlier matching exposure anywhere in this export also retires the whole held family. A local timestamp and file digest cannot establish absence of prior exposure elsewhere.
 
@@ -35,16 +37,15 @@ Use the digest recorded before listening as PLAN_SHA. Use a new private output d
 
 The tool checks current labels against the export, revisions and retractions, pins the saved adapter files, and invokes verify.py on a temporary snapshot of the selected rows. Use only trusted local player and adapter code. The verifier reconstructs scheduled notes and targets. Playback position is the application's report, with no independent evidence of audibility or attention.
 
-- A fully heard measure or transition can survive Stop in an open repeat or finite run. The row then carries `targetCompleted: true` and `takeCompleted: false`. The end of a transition includes its arrival window. Endings require a finished and completed take through the final scheduled release.
-- Imported replays, unmarked comments, unreached targets, seed 531607 and superseded votes are excluded. Current corrections survive. Duplicate rows or mixed revisions invalidate the export. Both evaluation files exclude votes with overlapping intervals on an identical schedule or repeated instrument and key windows at microsecond resolution. Similar passages may remain correlated.
-- Keep `holdout.jsonl` sealed until confirmation. Analyze `development.jsonl` by work and scope. Join back to the private export by run ID, revision and target ID for context or a corrected note. Notes and scores are omitted from the output. The receipt records input digests and aggregate counts. An empty partition supplies no evidence.
+- A loop can survive Stop after every selected note has reached its release. The row then carries `targetCompleted: true` and `takeCompleted: false`. An ending additionally requires the completed take through the final scheduled release.
+- The sole membership list is `target.noteIndices`, sorted zero-based indices into the issued notes for this exact take. The corresponding `selectedNotes` are the pitch, onset, release and rank tuples in that order. Apply a judgment once to the group. Every other index has zero direct feedback. Never expand by pitch, duration, time range, chord, measure, scope or instrument. Never assign independent per-note votes.
+- Imported replays, comments without a grade, unreached releases, seed 531607 and superseded votes are excluded. Corrections survive. Duplicate rows or mixed revisions invalidate the export.
+- Keep `holdout.jsonl` sealed until confirmation. Analyze `development.jsonl` by work and scope. The receipt records input digests and counts. An empty partition supplies no evidence.
 
 ## Review overlapping marks locally
 
-A measure can be good even if the following transition is bad. The last measure and ending can also cover exactly the same seconds. Mark them independently. After replay, `review/overlaps.jsonl` preserves these related judgments together for development review. The file belongs only in the private evaluation folder.
+Two loops can overlap in time with no shared notes. They stay separate. Loops that share any note index on the same verified performance are set aside together. After replay, `review/overlaps.jsonl` groups those judgments for private development review. Each preserves its exact contacts, run, revision, scope, rating and label digest. If any member belongs to a held work the whole connected group stays out of review.
 
-Each line groups the connected overlaps and repeats. Each judgment retains its own work, run, revision, round, target, rating and label digest. A repeated passage in another take can connect two groups. Matching sound does not imply the same judgment. If any member belongs to a held work, the entire connected group stays out of the review file. The receipt counts review groups and judgments separately. Their counts are already included in `overlappingOrRepeated`.
-
-Keep these groups out of individual fitting and validation counts. Use the separate scopes to investigate a possible change or design a matched comparison. A note alone stays in the original export without a good or bad label. To find a comment, match the run ID, revision and target ID in the private labels export.
+Keep these groups out of independent fitting and validation counts. The receipt includes them in `overlappingOrRepeated`. Use the separate judgments to investigate a possible change or design a matched comparison. Comments stay in the private labels export. Find one by run ID, revision and target ID.
 
 Run `.venv/bin/python -IB dev/training/test_prepare.py -v` with Node available. Tests use synthetic votes, a temporary database and a miniature synthetic reader and scheduler.

@@ -14,6 +14,9 @@ from tempfile import TemporaryDirectory
 from uuid import UUID
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from store import heard, validate_lassos
+
 SPLITS = ('development', 'holdout')
 FILES = ('runs', 'labels', 'eligible', 'retractions')
 ADAPTER = ('checkpoint.json', 'bridge.py', 'organ_return.py', 'audio.js', 'map.mjs')
@@ -102,7 +105,7 @@ def related(left, right):
     return any(left[i:i+size] in right for i in range(len(left)-size+1))
 
 
-def freeze(catalog, adapter, custom=False):
+def freeze(catalog, adapter, custom=False, *, lasso=False):
     """Only declared basses and trusted adapter files are visible at this point."""
     assignments, motions = {}, []
     for group in catalog:
@@ -124,7 +127,9 @@ def freeze(catalog, adapter, custom=False):
     # unknown variants from inflating the independent-work count.
     if custom:
         require(not any(v['work']=='custom' for v in assignments.values()), 'Reserved work name')
-    return dict(version=1, custom=custom, createdAt=datetime.now(timezone.utc).isoformat(), scores=assignments, motions=motions,
+    schema = dict(version=2, lasso=True) if lasso else dict(version=1)
+    return dict(**schema, custom=custom, createdAt=datetime.now(timezone.utc).isoformat(),
+                scores=assignments, motions=motions,
                 adapter={k: digest((adapter/k).read_bytes()) for k in ADAPTER})
 
 
@@ -151,11 +156,12 @@ def current(data):
         runs[uid] = row
         for t in run['targets']:
             ref = uid, t['id']
-            require(ref not in targets and t['kind'] in ('measure', 'transition', 'ending')
+            require(ref not in targets and t['kind'] in ('measure', 'transition', 'ending', 'lasso')
                     and type(t['start']) in (float, int) and positive(t['end'])
                     and 0 <= t['start'] < t['end'] <= run['length'] + 1e-7
                     and all(type(t[k]) is int and t[k] >= 1 for k in ('round', 'measure')), 'Invalid target')
             targets[ref] = encode(t)
+        validate_lassos(run)
     eligible = []
     for label in data['labels']:
         uid, t = label['runId'], label['target']
@@ -167,7 +173,7 @@ def current(data):
         rating, note = label['rating'], label['note']
         require(rating in (None, 'good', 'bad') and isinstance(note, str)
                 and (rating or note.strip()) and label['markedAt'], 'Invalid mark')
-        use = bool(rating and row['source'] == 'generated' and t['end'] <= label['heardUntil'] + .02)
+        use = bool(rating and row['source'] == 'generated' and heard(t, label['heardUntil']))
         require(label['eligible'] is use, 'Incorrect eligibility')
         if use:
             eligible.append(label)
@@ -225,6 +231,12 @@ def conflict_groups(records):
     spans, first = defaultdict(list), {}
     for i, r in enumerate(records):
         t = r['target']
+        if t.get('kind') == 'lasso':
+            # Sets may interleave in time. Only the same physical note can join them.
+            for idx in t['noteIndices']:
+                prev = first.setdefault((r['takeDigest'], idx), i)
+                parent[root(i)] = root(prev)
+            continue
         spans[r['takeDigest']].append((t['start'], t['end'], i))
         parent[i] = root(first.setdefault(r['windowDigest'], i))
     # Each interval beginning before the furthest active end connects to
@@ -271,7 +283,9 @@ def completed(run):
 
 def examples(data, plan, player, adapter, *, review=None):
     pins = {k: digest((adapter/k).read_bytes()) for k in ADAPTER}
-    require(plan['version'] == 1 and plan['adapter'] == pins, 'Adapter changed since plan')
+    lasso = plan['version'] == 2 and plan.get('lasso') is True
+    require(lasso or (plan['version'] == 1 and 'lasso' not in plan), 'Unsupported plan')
+    require(plan['adapter'] == pins, 'Adapter changed since plan')
     meta = decode((adapter/'checkpoint.json').read_bytes())
     require(meta['training'] is True and meta['bridge'] == pins['bridge.py']
             and meta['model'] == digest(player.with_suffix('.zip').read_bytes()), 'Unexpected player or bridge')
@@ -297,6 +311,8 @@ def examples(data, plan, player, adapter, *, review=None):
             prior.update(owner for owner, other in plan['motions'] if related(motion, other))
     selected, keep = {}, []
     for vote in votes:
+        if (vote['target']['kind'] == 'lasso') != lasso:
+            continue
         uid = vote['runId']
         row, group = runs[uid], work[uid]
         run = row['run']
@@ -310,7 +326,7 @@ def examples(data, plan, player, adapter, *, review=None):
                 and row['player'] == meta['source'] and run['adapter'] == meta['bridge'], 'Run identity mismatch')
         if vote['target']['end'] > run['heardUntil'] + 1e-7:
             continue
-        if vote['target']['kind'] == 'ending' and not completed(run):
+        if (vote['target']['scope'] if lasso else vote['target']['kind']) == 'ending' and not completed(run):
             continue
         steps = run['segments']
         seeds = [v for step in steps for v in (step['seed'], step['input']['seed'])]
@@ -329,15 +345,22 @@ def examples(data, plan, player, adapter, *, review=None):
         run = row['run']
         instrument = run['piece']['instrument']
         start, end = t['start'], t['end']
-        window = [[m, round(max(a-start, 0)*1e6), round((min(b, end)-start)*1e6), rank]
-                  for m, a, b, rank in run['notes'] if a < end and b > start]
+        if lasso:
+            selected_notes = [run['notes'][i] for i in t['noteIndices']]
+            window = [instrument, list(zip(t['noteIndices'], selected_notes))]
+        else:
+            timed = [[m, round(max(a-start, 0)*1e6), round((min(b, end)-start)*1e6), rank]
+                     for m, a, b, rank in run['notes'] if a < end and b > start]
+            window = [instrument, round((end-start)*1e6), sorted(timed)]
         record = dict(work[uid], **{k: vote[k] for k in IDENTITY}, adapter=run['adapter'], session=run['session'],
                       use='single-take evaluation', takeCompleted=completed(run), targetCompleted=True,
                       target=t, rating=vote['rating'], markedAt=vote['markedAt'], heardUntil=run['heardUntil'],
                       runDigest=digest(encode(row)), labelDigest=digest(encode(vote)),
                       seeds=[s['seed'] for s in run['segments']],
                       takeDigest=digest(encode([instrument, run['notes'], run['length']])),
-                      windowDigest=digest(encode([instrument, round((end-start)*1e6), sorted(window)])))
+                      windowDigest=digest(encode(window)))
+        if lasso:
+            record.update(use='one lasso judgment', selectedNotes=selected_notes)
         records.append(record)
     return separate(records, review)
 
@@ -349,6 +372,8 @@ def main():
     lock.add_argument('--catalog', type=Path, required=True)
     lock.add_argument('--custom-development',action='store_true',
                       help='Group unlisted basses as one development work, except close matches to held works')
+    lock.add_argument('--lasso', action='store_true',
+                      help='Freeze a separate version 2 plan for exact lasso note groups only')
     prep = sub.add_parser('prepare')
     prep.add_argument('--directory', type=Path, required=True)
     prep.add_argument('--player', type=Path, required=True)
@@ -359,7 +384,7 @@ def main():
         p.add_argument('--out', type=Path, required=True)
     args = parser.parse_args()
     if args.command == 'plan':
-        payload = encode(freeze(decode(args.catalog.read_bytes()), args.adapter, args.custom_development)) + b'\n'
+        payload = encode(freeze(decode(args.catalog.read_bytes()), args.adapter, args.custom_development, lasso=args.lasso)) + b'\n'
         with args.out.open('xb') as f:
             f.write(payload)
         print(digest(payload))

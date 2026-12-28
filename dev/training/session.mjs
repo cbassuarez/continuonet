@@ -95,15 +95,20 @@ export function training({ restore, replay, showRound }) {
     let round = run?.rounds.length || 1;
     while (round > 1 && run.rounds[round - 1] > time) --round;
     ui.update({
-      image, ink, time, round,
+      image, ink, time, round, run, busy: !!clock,
       review(number) { if (!clock && run) showRound(run, number); },
       playing: !!clock && clock.instrument.context.state === 'running',
       runId: s?.runId ?? null, targets: run?.targets ?? [], marks: s?.marks ?? {},
       save(target, {rating, note}) {
-        if (!s || s !== active || !run.targets.some(t => t.id === target.id)) return;
+        if (!s || s !== active || target.kind !== 'lasso' || !target.noteIndices.length) return;
         const before = s.marks[target.id];
-        if (rating || note) s.marks[target.id] = {rating, note};
-        else delete s.marks[target.id];
+        if (rating || note.trim()) {
+          run.targets = before ? run.targets.map(t => t.id === target.id ? target : t) : [...run.targets, target];
+          s.marks[target.id] = {rating, note};
+        } else {
+          run.targets = run.targets.filter(t => t.id !== target.id);
+          delete s.marks[target.id];
+        }
         message = '';
         dirty(s, before?.rating === rating ? 160 : 0);
         paint();
@@ -154,7 +159,10 @@ export function training({ restore, replay, showRound }) {
     const {run} = active;
     Object.assign(run, {notes, bass, rounds, length, closed, finished: last});
     run.stops[bass.length - 1] = length;
-    run.targets = targets(run);
+    // A stream only appends contacts. Keep each saved lasso in the original
+    // index space while the measure and ending map grows around it.
+    const retained = (run.targets ?? []).filter(t => t.kind === 'lasso');
+    run.targets = [...targets(run), ...retained];
     follow(performance);
     advance();
     if (active.revision) dirty(active);

@@ -39,7 +39,22 @@ const results = checks.map(({run,readings}) => {
   }
   for (const field of ['notes','bass','rounds','length','closed']) same(perf[field],run[field]);
   const map = targets({...perf,piece:run.piece,count:run.count,upbeat:run.upbeat,finished:perf.closed});
-  same(map,run.targets);
-  return {notes:perf.notes.length,targets:map.length,segments:readings.length};
+  // Lasso selections are user input. Replay validates the indices against
+  // exact scheduled notes, independently of the unchanged structural map.
+  same(map,run.targets.filter(t => t.kind !== 'lasso'));
+  for (const t of run.targets.filter(t => t.kind === 'lasso')) {
+    const ids = t.noteIndices;
+    assert.ok(Array.isArray(ids) && ids.length);
+    let start = Infinity, end = -Infinity;
+    for (const [i,idx] of ids.entries()) {
+      assert.ok(Number.isSafeInteger(idx) && idx >= 0 && idx < perf.notes.length && (!i || ids[i-1] < idx));
+      same(perf.notes[idx], run.notes[idx]);
+      start = Math.min(start, perf.notes[idx][1]);
+      end = Math.max(end, perf.notes[idx][2]);
+    }
+    same(start, t.start);
+    same(end, t.end);
+  }
+  return {notes:perf.notes.length,targets:run.targets.length,segments:readings.length};
 });
 process.stdout.write(JSON.stringify(results));

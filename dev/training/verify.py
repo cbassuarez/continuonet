@@ -15,7 +15,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE),str(HERE.parent)]
 import serve
-from store import DEFAULT
+from store import DEFAULT, encode, heard, validate_lassos
 
 
 def require(ok, reason):
@@ -44,7 +44,8 @@ def certify(directory, player, adapter):
         require(m['eligible'] and m['rating'] in ('good','bad') and ident not in labels,
                 'Unknown or duplicate label')
         labels.add(ident)
-        require(t in row['run']['targets'] and t['end']<=row['run']['heardUntil']+.02,
+        require(any(encode(t) == encode(u) for u in row['run']['targets'])
+                and heard(t, row['run']['heardUntil']),
                 'Missing playback or target')
     sys.path[:0] = [str(player),str(adapter)]
     os.chdir(player)
@@ -55,6 +56,7 @@ def certify(directory, player, adapter):
     for row in runs.values():
         require(row['model']==serve.sha(archive), 'Archive mismatch')
         run = row['run']
+        validate_lassos(run)
         require(run['source']=='generated' and run['segments'], 'Missing issued segments')
         readings = []
         for step in run['segments']:

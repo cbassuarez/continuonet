@@ -1,38 +1,40 @@
 # Listen and mark a take
 
-Run from the ContinuoNet checkout with a sealed player and the original site available. The first launch may need `--fetch-runtime` to cache the pinned Pyodide and NumPy files. The ordinary local lab on this port is the training view. The public site has no recording endpoint.
+Start the private trainer from the ContinuoNet checkout with the sealed player and original site available. The first launch may need `--fetch-runtime` to cache the pinned Pyodide and NumPy files. The public site has no recording endpoint.
 
 ```sh
-.venv/bin/python -IB dev/training/launch.py --port 8860 --player local/round165/player-87834deebbb4
+.venv/bin/python -IB dev/training/launch.py --port 8864 --data local/training/lasso173 \
+  --player local/round173/player-b1873a67075b
 ```
 
-Choose a bass and press Play. Click inside a measure, on a barline, or on End. Each click advances through good, bad and unmarked. The select menu and buttons do the same thing without needing to hit a narrow barline. An ending is a separate judgment from the final measure. For continuous playback press Last round to ask the reader to finish.
+Choose a bass and press **Play**. Draw a loop on the staff with a mouse, pen or finger. The player closes the loop when you lift. Blue rings show the noteheads whose centers are inside. A single head, several beats or notes on both sides of a barline can form one group. A key held across a barline counts once, even when its written bass has several tied heads. A rest or an ambiguous bass with no unique attack has no selectable key.
 
-- The notes on the staff decide which round a click rates. Faded notes still belong to the previous round. As the player writes new notes, each column switches separately. A barline follows the column immediately before it. The round selector shows which take a click marked.
-- **Y** and **N** mark the sounding measure. Shift-click a target to add a note such as “Beat 4, no trill”. Focus in the note field holds that selection as the next measure begins.
-- Choose a round to correct an earlier decision. Follow returns to the live position. Edit bass restores the usual editor.
-- Replay uses the exact scheduled notes. Saved takes reopens a marked performance on this checkpoint. Normal Play starts a fresh take. Share contains no marks or comments.
+- **Y** or **Good** marks the group green. **N** or **Bad** marks it red. **Enter** opens the note field. Type a comment such as “Beat 4, no trill” and press **Enter** to leave the field. A comment alone carries no rating.
+- **Esc** cancels a loop or deselects. Drawing a new loop leaves existing ratings in place. Choose a saved loop to change a rating. **Clear** removes the rating and keeps a written comment. Delete the comment as well to remove the entry.
+- **Notes**, **Measure**, **Transition** and **Ending** describe the same circled keys. Crossing a barline suggests Transition. A loop spanning two successive rounds is always a transition. Use **Last round** during continuous playing to finish, then rate an ending.
+- The visible notes at the start of your gesture decide the round. Audio continues while you draw. Faded notes belong to the prior round. After playback, select a round to review its written notes. For a loop across a repeat, switch between the two rounds to inspect both sides. On touch screens, use two fingers to scroll a long score.
+- **Edit bass** restores the editor. **Saved takes** reopens a marked performance. **Replay** uses the exact scheduled notes. **Play** starts a fresh take. Share contains no marks or comments.
 
-A first mark or note saves the take on this machine. The database stays under ignored `local/training/`. Wait for “Saved locally” before closing the page. Retry save if the server was interrupted. A browser replay of an imported link has no verified generating input and is kept apart from new training examples.
+The first rating or comment saves the take in the private folder you chose. Wait for **Saved locally** before closing the page. Use **Retry save** if interrupted. Imported links have no verified generating input and stay separate. The browser collects feedback locally. It never trains or publishes a model.
 
-## Prepare training examples
+## Prepare judgments
 
-[Declare whole works and a session](PREPARE.md) before collecting training examples. A UI trial belongs outside the fitting window.
+[Declare works and freeze a lasso plan](PREPARE.md) before collecting examples. Keep the plan, database, exports and free text on this computer.
 
 ```sh
-.venv/bin/python -IB dev/training/store.py export
+.venv/bin/python -IB dev/training/store.py export --directory local/training/lasso173
 ```
 
-The private export contains the current runs, labels, eligible votes and a separate retraction history. A label is eligible only when it has an explicit good or bad rating on a generated performance and playback reached its end. Join by run ID and revision. Preserve the scope of each judgment. A comment alone supplies no polarity. Avoid counting overlapping windows as independent examples.
+A loop has one rating for exactly its selected note indices. The start and end times check that playback reached their releases. Uncircled notes have no rating, including simultaneous keys and notes between the selected attacks. Keep the full schedule for replay verification only. The evaluation files carry the selected notes and omit free text.
 
-Reproduce the issued keys and timings with `verify.py --player PATH --adapter PATH` in a fresh interpreter. The adapter directory contains the original local bridge, organ registration, scheduling module and target map from this session. No fitting or public upload runs in the browser. Keep the database, exported records and notes local.
-
-## Verify without adding examples
+## Test in isolation
 
 ```sh
-node --test dev/training/map.test.mjs
-.venv/bin/python -IB dev/training/test_store.py -v
-node dev/training/test_browser.mjs --player local/round165/player-87834deebbb4
+node --test dev/training/*.test.mjs
+.venv/bin/python -IB dev/training/test_launch.py
+.venv/bin/python -IB dev/training/test_store.py
+.venv/bin/python -IB dev/training/test_prepare.py
+node dev/training/test_browser.mjs --player local/round173/player-b1873a67075b
 ```
 
-The browser test opens a separate loopback server and temporary database. It checks clicks, corrections, notes, saved replay, stop, continuous playback and the last round.
+The browser test opens a separate loopback server and temporary database. It checks live drawing, repeated rounds, corrections, saved playback, touch input, export and replay verification.

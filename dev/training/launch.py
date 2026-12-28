@@ -10,6 +10,7 @@ ROOT = HERE.parents[1]
 sys.path[:0] = [str(HERE), str(HERE.parent)]
 import serve
 import store
+import note_patch
 from practice import portable
 
 
@@ -77,7 +78,9 @@ const trainer = training({
     # The two paths both stop via Performance.stop, including explicit halt.
     serve.edit(files, 'plain/audio.js', '    clearInterval(this.timer);',
                "    clearInterval(this.timer);\n    this.trainingStop?.();")
-    info.update(training=True, bridge=serve.sha(files['bridge.py']))
+    files['training/selection.mjs'] = (HERE/'selection.mjs').read_bytes()
+    note_patch.install(files, serve.edit)
+    info.update(lasso=True, training=True, bridge=serve.sha(files['bridge.py']))
     info['session'] = serve.fingerprint({k:v for k,v in files.items() if k != 'checkpoint.json'})
     files['checkpoint.json'] = json.dumps(info, indent=2).encode()
 
@@ -99,8 +102,19 @@ def preserve(directory, files, info):
     for source in ('checkpoint.json','bridge.py','organ_return.py','plain/audio.js','training/map.mjs'):
         dest = path/Path(source).name
         if dest.exists():
-            if dest.read_bytes() != files[source]:
-                raise ValueError('Changed annotation adapter ' + source)
+            saved = dest.read_bytes()
+            if saved == files[source]:
+                continue
+            if source == 'checkpoint.json':
+                # Session fingerprints cover the served files. A git commit
+                # after launch can change just the descriptive checkout ID.
+                # Keep the collection-time manifest and the frozen plan valid.
+                pinned = json.loads(saved)
+                if 'checkout' in pinned and pinned == dict(info, checkout=pinned['checkout']):
+                    info.update(pinned)
+                    files[source] = saved
+                    continue
+            raise ValueError('Changed annotation adapter ' + source)
         else:
             dest.write_bytes(files[source])
 
@@ -109,8 +123,8 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--player', type=Path, required=True)
     p.add_argument('--site', type=Path, default=ROOT.parent / 'cbassuarez.github.io')
-    p.add_argument('--port', type=int, default=8860)
-    p.add_argument('--data', type=Path, default=ROOT / 'local/training')
+    p.add_argument('--port', type=int, default=8864)
+    p.add_argument('--data', type=Path, default=store.DEFAULT)
     p.add_argument('--fetch-runtime', action='store_true')
     args = p.parse_args()
     with TemporaryDirectory() as tmp:

@@ -1,182 +1,257 @@
-// Run with the project's Python 3.14 environment. Never write test labels
-// to an existing server, even when a real listener has another tab open.
+// Isolated Play and replay. Every test owns a temporary database and loopback port.
 import assert from 'node:assert/strict';
-import {spawn, execFileSync} from 'node:child_process';
+import {spawn,execFileSync} from 'node:child_process';
 import {createRequire} from 'node:module';
 import {mkdtemp, readdir, writeFile, readFile, rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createInterface} from 'node:readline';
+import {once} from 'node:events';
 import {setTimeout as wait} from 'node:timers/promises';
-
-const root = fileURLToPath(new URL('../../', import.meta.url));
-const site = process.env.CONTINUONET_SITE || resolve(root, '../cbassuarez.github.io');
-const puppeteer = createRequire(resolve(site, 'package.json'))('puppeteer-core');
-const python = resolve(root, '.venv/bin/python');
+const root = fileURLToPath(new URL('../../',import.meta.url));
+const site = process.env.CONTINUONET_SITE || resolve(root,'../cbassuarez.github.io');
+const puppeteer = createRequire(resolve(site,'package.json'))('puppeteer-core');
+const python = resolve(root,'.venv/bin/python');
 const args = process.argv.slice(2);
-if (!args.includes('--player') || args.some(arg => arg.startsWith('--data') || arg.startsWith('--port')))
+if (!args.includes('--player') || args.some(x=>x.startsWith('--data')||x.startsWith('--port')))
   throw new Error('Pass --player DIRECTORY [--site SITE]');
-const dir = await mkdtemp(resolve(tmpdir(), 'continuonet-check-'));
-const server = spawn(python, ['-IB', 'dev/training/launch.py', ...args, '--data', dir, '--port', '0'],
-  {cwd: root, stdio: ['ignore','pipe','inherit']});
-let browser;
-try {
-  const {value} = await createInterface({input:server.stdout})[Symbol.asyncIterator]().next();
-  const url = value?.split(' ')[0];
-  const sessions = await readdir(resolve(dir,'adapters'));
-  assert.equal(sessions.length,1);
-  const adapter = resolve(dir,'adapters',sessions[0]);
-  const prep = (...args) => execFileSync(python,['-IB','dev/training/prepare.py',...args,'--adapter',adapter],{cwd:root,encoding:'utf8'}).trim();
-  const catalog = resolve(dir,'catalog.json'), plan = resolve(dir,'plan.json');
+const dir = await mkdtemp(resolve(tmpdir(),'continuonet-lasso-'));
+const script = name=>['-IB','dev/training/'+name+'.py'];
+const server = spawn(python,[...script('launch'),...args,'--data',dir,'--port','0'],
+  {cwd:root,stdio:['ignore','pipe','inherit']});
+let browser,page;
+try{
+  const lines=createInterface({input:server.stdout});
+  const [value]=await once(lines,'line');
+  lines.close();server.stdout.resume();
+  const url=value?.split(' ')[0];
+  assert.match(url ?? '', /^http:\/\/127\.0\.0\.1:\d+\/labs\/continuonet\/$/);
+  const [session]=await readdir(resolve(dir,'adapters'));
+  const adapter=resolve(dir,'adapters',session);
+  const prepare=(...a)=>execFileSync(python,[...script('prepare'),...a,'--adapter',adapter],{cwd:root,encoding:'utf8'}).trim();
+  const catalog=resolve(dir,'catalog.json'),plan=resolve(dir,'plan.json');
   await writeFile(catalog,JSON.stringify([
     {work:'test',split:'development',basses:['C3*4 | F3*4 | G3*4 | C3*4']},
     {work:'second',split:'holdout',basses:['G2*2 A2*2 B2*2 C3*2']}
   ]));
-  const frozen = prep('plan','--catalog',catalog,'--out',plan);
-  assert.match(url ?? '', /^http:\/\/127\.0\.0\.1:\d+\/labs\/continuonet\/$/);
-  browser = await puppeteer.launch({executablePath:process.env.CHROME_PATH ||
-    '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless:true,
-    args:['--mute-audio','--disable-background-networking']});
-  const page = await browser.newPage(), errors = [];
-  await page.setViewport({width:1420,height:910});
-  page.on('pageerror', e => errors.push(e.message));
-  page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
-  page.on('request', request => {
-    if (!request.url().startsWith(new URL(url).origin + '/') && /^https?:/.test(request.url()))
-      errors.push('External request ' + request.url());
+  const digest=prepare('plan','--lasso','--catalog',catalog,'--out',plan);
+  browser=await puppeteer.launch({executablePath:process.env.CHROME_PATH ||
+    '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+    headless:true,pipe:true,args:['--mute-audio','--disable-background-networking','--disable-extensions',
+    '--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1']});
+  page=await browser.newPage();
+  const errors=[];
+  await page.setViewport({width:1420,height:910,hasTouch:true});
+  page.on('pageerror',e=>{errors.push(e.message);console.error(e.message)});
+  page.on('request',r=>{
+    if(!r.url().startsWith(new URL(url).origin+'/')&&/^https?:/.test(r.url()))errors.push('off site');
   });
-  const ready = 'html:not(.loading) body:not([aria-busy]) #training';
-  const hit = id => page.locator('[data-target="' + id + '"] rect').setTimeout(4000).click();
-  const saved = () => page.waitForFunction(() => document.querySelector('#training-tools span').textContent === 'Saved locally');
-  const latest = () => page.evaluate(async () => {
+  const capture=async name=>{
+    if(process.env.TRAINING_CAPTURE)await page.screenshot({path:resolve(process.env.TRAINING_CAPTURE,name+'.png'),fullPage:true});
+  };
+  const score='k=C&m=4%2F4&n=2&s=71102&b=C3*4+%7C+F3*4+%7C+G3*4+%7C+C3*4&i=harpsichord&r=mixed&e=1&q=180&t=auto&c=key';
+  const ready='html:not(.loading) body:not([aria-busy]) #training';
+  const saved=()=>page.waitForFunction(()=>document.querySelector('#training-tools span').textContent==='Saved locally',{timeout:7000});
+  const latest=()=>page.evaluate(async()=>{
     const {runs} = await (await fetch('/api/training/runs')).json();
-    return (await fetch('/api/training/runs/' + runs[0].runId)).json();
+    return runs.length? (await fetch('/api/training/runs/'+runs[0].runId)).json():null;
   });
-  const stopped = () => page.waitForSelector('#play[data-on=false]');
-  async function capture(name) {
-    if (process.env.TRAINING_CAPTURE)
-      await page.screenshot({path:resolve(process.env.TRAINING_CAPTURE,name+'.png'),fullPage:true});
+  const heads=()=>page.evaluate(()=>[...document.querySelectorAll('#scroll [data-note-index][data-round]')].map(n=>{
+    const r=n.getBoundingClientRect();
+    return {i:+n.dataset.noteIndex,round:+n.dataset.round,part:n.dataset.part,
+            x:r.left+r.width/2,y:r.top+r.height/2,w:r.width,h:r.height};
+  }));
+  async function path(points,release=true){
+    const [[x,y],...tail]=points;
+    await page.mouse.move(x,y);await page.mouse.down();
+    for(const [u,v] of tail)await page.mouse.move(u,v,{steps:2});
+    if(release)await page.mouse.up();
   }
-  const score = 'k=C&m=4%2F4&n=2&s=71102&b=C3*4+%7C+F3*4+%7C+G3*4+%7C+C3*4&i=harpsichord&r=mixed&e=1&q=180&t=auto&c=key';
-  await page.goto(url + '#' + score);
+  const box=({x,y},r=3)=>[[x-r,y-r],[x+r,y-r],[x+r,y+r],[x-r,y+r],[x-r,y-r]];
+  const drawn=()=>page.$$eval('#training-score [data-selected=true]',els=>[...new Set(els.map(n=>+n.dataset.contact))].sort((a,b)=>a-b));
+  const waitInk=(part,n)=>page.waitForSelector('[data-part="'+part+'"][data-note-index][data-round="'+n+'"]',{timeout:35000});
+  const waitColumn=(c,n)=>page.waitForSelector('[data-bass-column="'+c+'"][data-note-index][data-round="'+n+'"]',{timeout:35000});
+  const stop=()=>page.waitForSelector('#play[data-on=false]',{timeout:40000});
+  const chosen=async()=>page.$eval('#tr-target',s=>s.value);
+  const targetBy=(row,id)=>row.run.targets.find(t=>t.id===id);
+  const expected=new Map();
+  const remember=(row,id,indices,grade,scope)=>{
+    const t=targetBy(row,id);
+    assert.ok(t && t.kind==='lasso');
+    assert.deepEqual(t.noteIndices,indices);
+    assert.equal(row.marks[id].rating,grade);
+    assert.equal(t.scope,scope);
+    expected.set(id,{indices,grade,scope,notes:indices.map(i=>row.run.notes[i])});
+  };
+  // First group spans upper notes over two basses. Their simultaneous keys
+  // on the lower staff must stay outside the selection.
+  await page.goto(url+'#'+score);
   await page.waitForSelector(ready);
   await page.click('#play');
-  await page.waitForSelector('#training-score [data-target="r1-m1"]');
-  await hit('r1-m1');
-  await hit('r1-m1-r1-m2');
-  await hit('r1-m1-r1-m2');
-  await page.type('#tr-note','Beat 4, no trill');
-  await page.keyboard.press('Enter');
-  await saved();
-  await capture('marks');
-  const first = await latest();
-  assert.equal(first.marks['r1-m1'].rating,'good');
-  assert.deepEqual(first.marks['r1-m1-r1-m2'], {rating:'bad',note:'Beat 4, no trill'});
-  assert(first.run.segments[0].input.seed && first.run.segments[0].sha256);
-  await page.click('#tr-live');
-  await page.waitForSelector('[data-target="r2-m1"]');
-  // Half-faded staff during a repeat. Rate the old column and its
-  // outgoing barline before the ink reaches them, then the new one.
-  assert(await page.$('#keys-struck g[opacity]'));
-  await hit('r1-m4');
-  assert.equal(await page.$eval('#tr-round', e=>e.value),'1');
-  await hit('r1-m3-r1-m4');
-  await saved();
-  const overlap = await latest();
-  assert.equal(overlap.marks['r1-m4'].rating,'good');
-  assert.equal(overlap.marks['r1-m3-r1-m4'].rating,'good');
-  assert(!overlap.marks['r2-m4'] && !overlap.marks['r2-m3-r2-m4']);
-  await capture('overlap');
-  await hit('r2-m1');
-  await hit('r2-m1');
-  await page.waitForSelector('[data-target="r2-m4"]');
-  await hit('r2-m4');
-  await hit('r2-m4');
-  await hit('r2-ending');
-  await stopped();
-  await saved();
-  const end = await latest();
-  assert.equal(end.marks['r2-m1'].rating,'bad');
-  assert.equal(end.marks['r1-m4'].rating,'good');
-  assert.equal(end.marks['r2-m4'].rating,'bad');
-  assert.equal(end.marks['r2-ending'].rating,'good');
-  assert(end.run.completed);
-  await page.reload();
-  await page.waitForSelector(ready + ' option:nth-child(2)');
-  await page.select('#training-tools select',end.runId);
-  await page.waitForSelector('#training-score [data-grade=good]');
-  await page.select('#tr-round','1');
-  await page.waitForSelector('[data-target="r1-m4"][data-grade=good]');
-  await page.select('#tr-round','2');
-  await page.waitForSelector('[data-target="r2-m4"][data-grade=bad]');
+  await waitInk('upper',1); await waitColumn(2,1); await wait(100);
+  await capture('initial');
+  await page.keyboard.press('y');
+  assert.equal(await latest(),null);
+  let visible=await heads();
+  const bass=visible.filter(n=>n.part==='bass');
+  const [a,b,c]=bass;
+  const low=Math.min(a.y,b.y,c.y)-23;
+  const top=Math.min(...visible.map(h=>h.y))-12;
+  const left=a.x-15, right=c.x-31;
+  const firstIndices=visible.filter(n=>n.x>left && n.x<right && n.y<low && n.y>top).map(n=>n.i).sort((a,b)=>a-b);
+  assert.ok(firstIndices.length>=2 && !firstIndices.includes(a.i) && !firstIndices.includes(b.i));
+  await path([[left,low],[left,top],[right,top],[right,low],[left,low]],false);
+  await capture('loop');
+  await page.mouse.up();
+  assert.deepEqual(await drawn(),firstIndices);
+  await page.focus('#tr-scope');await page.select('#tr-scope','transition');
+  await page.keyboard.press('n'); await saved();
+  const group=await chosen();
+  await page.click('#tr-note');await page.type('#tr-note','Beat 4, no trill');await page.keyboard.press('Enter');await saved();
+  const one=await latest();
+  remember(one,group,firstIndices,'bad','transition');
+  assert.equal(one.marks[group].note,'Beat 4, no trill');
+  await capture('picked');
+  // Old and new rounds share a staff. Grab the old final bass, keep drawing
+  // until the player replaces that very column, then release and rate it.
+  await waitColumn(0,2);await wait(90);
+  visible=await heads();
+  const faded=visible.findLast(n=>n.part==='bass' && n.round===1);
+  assert.ok(faded);
+  await path(box(faded,2),false);
+  await waitColumn(3,2);
+  await page.mouse.up(); await page.keyboard.press('y');await saved();
+  const previous=await chosen();
+  const mixed=await latest();
+  remember(mixed,previous,[faded.i],'good','notes');
+  assert.equal(targetBy(mixed,previous).round,1);
+  assert.equal(await page.$eval('#tr-round',s=>s.value),'1');
+  assert.deepEqual(await drawn(),[]);
+  await stop();await saved();
+  const now=(await heads()).find(n=>n.part==='bass' && Math.abs(n.x-faded.x)<1);
+  assert.ok(now && now.round===2 && now.i!==faded.i);
+  await path(box(now,2));await page.select('#tr-scope','ending');
+  await page.click('button[data-grade=good]');await saved();
+  const ending=await chosen();
+  remember(await latest(),ending,[now.i],'good','ending');
+  await page.click('button[data-grade=bad]');await saved();
+  const completed=await latest();
+  assert.ok(completed.run.completed);
+  remember(completed,ending,[now.i],'bad','ending');
+  // Selection alone, empty loops and cancelled gestures supply no feedback.
+  await path(box({x:left,y:low+1},1));
+  assert.deepEqual(await drawn(),[]);
+  await page.keyboard.press('n');
+  assert.equal((await latest()).revision,completed.revision);
+  await path(box(now,2),false);await page.keyboard.press('Escape');await page.mouse.up();
+  assert.deepEqual(await drawn(),[]);
+  await page.reload();await page.waitForSelector(ready);
+  await page.waitForFunction(()=>document.querySelector('#training-tools select').options.length===2);
+  await page.select('#training-tools select',completed.runId);
+  await page.waitForSelector('#tr-target option:nth-child(4)');
+  await page.select('#tr-target',group);
+  await waitInk('upper',1);await wait(250);
+  assert.deepEqual(await drawn(),firstIndices);
+  assert.equal(await page.$eval('#tr-note',e=>e.value),'Beat 4, no trill');
+  await page.setViewport({width:390,height:844,hasTouch:true});await wait(460);await capture('mobile');
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  assert.deepEqual(await drawn(),firstIndices);
+  // An actual touch sequence on the wrapped staff. Stop before grading,
+  // so no additional target or change to the existing votes should persist.
+  const phoneBass=(await heads()).find(n=>n.part==='bass');
+  const loop=box(phoneBass,5);
+  await page.touchscreen.touchStart(...loop.shift());
+  for(const p of loop)await page.touchscreen.touchMove(...p);
+  await page.touchscreen.touchEnd();
+  assert.deepEqual(await drawn(),[phoneBass.i]);
+  assert.equal((await latest()).revision,completed.revision);
+  await page.setViewport({width:1420,height:910,hasTouch:true});await wait(320);
   await page.click('#training-tools button');
   await page.waitForSelector('#play[data-on=true]');
-  await wait(400);
-  await page.click('#play');
-  await stopped();
-  await hit('r1-m1');
-  await hit('r1-m1');
-  await page.click('#stop');
-  await saved();
-  const replay = await latest();
-  assert.equal(replay.runId, end.runId);
-  assert(!replay.marks['r1-m1']);
-  assert.deepEqual(replay.run.notes, end.run.notes);
-  await page.setViewport({width:390,height:844});
-  await wait(300);
-  await capture('mobile');
-  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
-  await page.setViewport({width:1260,height:820});
-  await page.goto(url + '#' + score.replace('n=2','n=0'));
-  await page.waitForFunction(() => !document.body.classList.contains('training-open'));
-  await page.click('#play');
-  await page.waitForSelector('[data-target="r1-m1"]');
-  await page.keyboard.press('y');
-  await page.waitForSelector('[data-kind=transition][data-target="r1-m4-r2-m1"]');
-  await hit('r1-m4-r2-m1');
+  await waitInk('upper',1);await wait(200);await page.click('#stop');await stop();await saved();
+  const replay=await latest();
+  assert.equal(replay.runId,completed.runId);assert.deepEqual(replay.run.notes,completed.run.notes);
+  await page.select('#tr-target',ending);
+  await page.click('button[data-grade=""]');await saved();
+  assert.ok(!(await latest()).marks[ending]);expected.delete(ending);
+  console.log('Closed take, old ink, comment, replay, phone and clear verified');
+  await page.goto(url+'#'+score.replace('n=2','n=0'));await page.waitForSelector(ready);
+  await page.waitForFunction(()=>!document.body.classList.contains('training-open'));
+  await page.click('#play');await waitInk('upper',1);await waitColumn(1,1);
+  const v=(await heads()).filter(n=>n.part==='upper')[0];
+  await path(box(v)); await page.select('#tr-scope','measure');await page.keyboard.press('y');await saved();
+  const measure=await chosen();
+  remember(await latest(),measure,[v.i],'good','measure');
+  await waitColumn(0,2);
+  // Two islands of ink, separated by two intentionally excluded basses.
+  const basses=(await heads()).filter(n=>n.part==='bass');
+  const fresh=basses[0], old=basses.at(-1);
+  assert.equal(fresh.round,2);assert.equal(old.round,1);
+  const y=Math.max(fresh.y,old.y)+22;
+  await path([[fresh.x-2,fresh.y-2],[fresh.x+2,fresh.y-2],[fresh.x+2,y],
+    [old.x-2,y],[old.x-2,old.y-2],[old.x+2,old.y-2],[old.x+2,y+10],[fresh.x-2,y+10]]);
+  const pair=[old.i,fresh.i];
+  assert.deepEqual(await drawn(),pair);
+  assert.equal(await page.$eval('#tr-scope',e=>e.disabled && e.value),'transition');
+  await page.keyboard.press('n');await saved();
+  const join=await chosen();
+  remember(await latest(),join,pair,'bad','transition');
   await page.click('#last');
-  await page.waitForSelector('[data-kind=ending]');
-  await hit(await page.$eval('[data-kind=ending]', e => e.dataset.target));
-  await stopped();
-  await saved();
-  const stream = await latest();
-  assert.notEqual(stream.runId, end.runId);
-  assert(stream.run.completed && stream.run.segments.length >= 2);
-  assert.equal(stream.marks['r1-m4-r2-m1'].rating,'good');
-  assert.equal(stream.marks['r1-m1'].rating,'good');
+  await stop();await saved();
+  const live=await latest();
+  assert.ok(live.run.completed && live.run.segments.length>=2);
+  remember(live,measure,[v.i],'good','measure');
+  assert.notEqual(live.runId,completed.runId);
+  const last=(await heads()).findLast(n=>n.part==='bass');
+  await path(box(last,2)); await page.select('#tr-scope','ending');await page.keyboard.press('n');await saved();
+  const tail=await chosen();
+  remember(await latest(),tail,[last.i],'bad','ending');
+  await page.select('#tr-target',join);await wait(120);
+  assert.deepEqual(await drawn(),[old.i]);
+  await page.select('#tr-round','2');await wait(120);
+  assert.deepEqual(await drawn(),[fresh.i]);
+  assert.equal(await chosen(),join);
   assert.deepEqual(errors,[]);
-  const cmd = ['-IB','dev/training/store.py','export','--directory',dir];
-  console.log(execFileSync(python, cmd, {cwd:root,encoding:'utf8'}).trim());
-  const verify = ['-IB','dev/training/verify.py','--directory',dir,
-    '--adapter',resolve(dir,'adapters',stream.run.session),'--player',args[args.indexOf('--player')+1]];
-  const proof = JSON.parse(execFileSync(python,verify,{cwd:root,encoding:'utf8'}));
-  assert.equal(proof.runs,2);
-  assert.equal(proof.eligible,9);
-  assert.deepEqual(proof.scopes,{measure:4,transition:3,ending:2});
-  const out = resolve(dir,'review');
-  const receipt = JSON.parse(prep('prepare','--plan',plan,'--digest',frozen,'--directory',dir,'--out',out,
-    '--player',args[args.indexOf('--player')+1]));
-  assert.equal(receipt.eligible,proof.eligible);
-  assert.equal(receipt.kept + receipt.overlappingOrRepeated,proof.eligible);
-  assert(receipt.kept > 0 && receipt.overlappingOrRepeated >= 2);
-  assert.equal(await readFile(resolve(out,'holdout.jsonl'),'utf8'),'');
-  const context = (await readFile(resolve(out,'review','overlaps.jsonl'),'utf8')).trim();
-  const groups = context.split('\n').map(line=>JSON.parse(line));
-  const members = groups.flatMap(group=>group.judgments);
-  assert.ok(groups.every(group=>group.fit===false));
-  assert.equal(receipt.reviewGroups,groups.length);
-  assert.equal(receipt.reviewJudgments,members.length);
-  assert.equal(members.length,receipt.overlappingOrRepeated);
-  assert.ok(!context.includes('Beat 4, no trill'));
-  assert.ok(groups.some(g=>g.judgments.some(r=>r.runId===end.runId && r.target.id==='r2-m4' && r.rating==='bad') &&
-                            g.judgments.some(r=>r.runId===end.runId && r.target.id==='r2-ending' && r.rating==='good')));
-  assert.ok(!members.some(r=>r.runId===end.runId && r.target.id==='r1-m1'));
-  console.log('Verified scope preparation',receipt.kept,receipt.overlappingOrRepeated);
-  console.log('Passed vote correction, note, repeated measures, replay, mobile, stream, ending',
-              end.checkpoint, end.run.notes.length, stream.run.segments.length);
+  const invoke=(name,...opts)=>execFileSync(python,[...script(name),...opts,'--directory',dir],{cwd:root,encoding:'utf8'});
+  invoke('store','export');
+  const player=args[args.indexOf('--player')+1];
+  const check=JSON.parse(invoke('verify','--adapter',adapter,'--player',player));
+  assert.deepEqual(check.scopes,{lasso:expected.size});
+  const output=resolve(dir,'review');
+  const receipt=JSON.parse(prepare('prepare','--plan',plan,'--digest',digest,'--directory',dir,
+                                 '--out',output,'--player',player));
+  assert.equal(check.runs,2);
+  assert.equal(await readFile(resolve(output,'holdout.jsonl'),'utf8'),'');
+  assert.equal(receipt.eligible,expected.size);assert.equal(receipt.kept,expected.size);
+  const payload=await readFile(resolve(output,'development.jsonl'),'utf8');
+  assert.ok(!payload.includes('Beat 4'));
+  const items=payload.trim().split('\n').map(line=>JSON.parse(line));
+  for(const r of items){
+    const item=expected.get(r.target.id);
+    assert.deepEqual(r.target.noteIndices,item.indices);
+    assert.deepEqual(r.selectedNotes,item.notes);
+    assert.equal(r.rating,item.grade);assert.equal(r.target.scope,item.scope);
+    expected.delete(r.target.id);
+  }
+  assert.equal(expected.size,0);
+  console.log('Export, exact schedule verification and lasso-only preparation passed',check);
+} catch(error) {
+  if(page) {
+    console.error(await page.evaluate(()=>[document.querySelector('#training')?.innerText,document.querySelector('#status')?.value]).catch(()=>null));
+    if(process.env.TRAINING_CAPTURE)await page.screenshot({path:resolve(process.env.TRAINING_CAPTURE,'error.png')}).catch(()=>{});
+  }
+  throw error;
 } finally {
-  await browser?.close();
-  server.kill();
-  await rm(dir, {recursive:true,force:true});
+  try {
+    await browser?.close();
+  } finally {
+    if(server.exitCode===null && server.signalCode===null){
+      const finished=once(server,'exit');
+      server.kill();
+      await finished;
+    }
+    server.stdout.destroy();
+    await rm(dir,{recursive:true,force:true});
+  }
 }
