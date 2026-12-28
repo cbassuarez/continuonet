@@ -1,16 +1,32 @@
 # ContinuoNet
 
-[Play in the browser](https://cbassuarez.com/labs/continuonet/) · [Model card](https://huggingface.co/cbassuarez/ContinuoNet) · [Run in Python](#run-in-python) · [Research](#research) · [Citation](#citation) · [Credits](#credits)
+[![Play in the browser](https://img.shields.io/badge/Play-in_the_browser-A42419?style=flat)](https://cbassuarez.com/labs/continuonet/)
+[![Hugging Face model, v1.0.0](https://img.shields.io/badge/Hugging_Face-v1.0.0-FFD21E?style=flat&logo=huggingface)](https://huggingface.co/cbassuarez/ContinuoNet)
+[![DOI 10.57967/hf/12854](https://img.shields.io/badge/DOI-10.57967%2Fhf%2F12854-266A91?style=flat&logo=doi&logoColor=white)](https://doi.org/10.57967/hf/12854)
 
 ContinuoNet plays figured bass on harpsichord and organ. You write the bass line and use figures to specify intervals above it. The player decides how the other voices move, when to ornament a note and how long each finger stays on its key.
 
-[![The first bar of each of four organ variations on Bach’s Passacaglia. The bass repeats a low C and its octave. The upper parts change each time.](docs/passacaglia.svg)][bach]
+[Run in Python](#run-in-python) · [Research](#research) · [Citation](#citation) · [Credits](#credits)
 
-**[Hear four variations on Bach’s Passacaglia in C minor, BWV 582][bach]** · Organ · 1 min 34 s
+<a href="https://huggingface.co/cbassuarez/ContinuoNet/resolve/v1.0.0/passacaglia-r183.mp4">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/passacaglia-still.png">
+    <img src="docs/passacaglia.gif" alt="The opening of the fourth organ variation. The upper notes appear above Bach’s bass as the playhead moves across both staves. Watch the full performance with sound." width="100%">
+  </picture>
+</a>
 
-Press **Play** to hear the saved performance. Bach wrote the eight-bar bass. We added figures, and ContinuoNet improvised the upper parts. The score above puts the first bar of each variation side by side.
+**[Watch all four variations with sound](https://huggingface.co/cbassuarez/ContinuoNet/resolve/v1.0.0/passacaglia-r183.mp4)** · Organ · 1 min 37 s · [Open the saved take][bach]
+
+Bach wrote the eight-bar bass of the *Passacaglia in C minor*, BWV 582. We added figures, and ContinuoNet improvised the upper parts. The silent preview shows the opening of the fourth variation.
 
 Listen for the low C at **0:45**. The chord above it holds until the bass moves up an octave. At **1:08** the same bass returns, but this time a voice dips from C to G and climbs back before the bass moves.
+
+<details>
+<summary>Compare the first bar of all four variations</summary>
+
+[![Four openings over the same low C and its octave, with different upper voices.](docs/passacaglia.svg)][bach]
+
+</details>
 
 ## Try a suspension
 

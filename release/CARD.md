@@ -1,4 +1,5 @@
 ---
+library_name: continuonet
 license: other
 license_name: component-specific-terms
 license_link: LICENSE.md
