@@ -152,6 +152,19 @@ def trial_ui(files):
     edit(files, 'staff.js', 'data-key="${m}"', 'data-hand="${hand ?? \'unknown\'}" data-key="${m}"')
 
 
+def case_response(files,player):
+    """Only the new sealed keyboards include a shared pluck response."""
+    script=player/'r174/case.js'
+    if not script.is_file():
+        return False
+    anchor='    merge.connect(reverb).connect(this.out);'
+    edit(files,'audio.js',anchor,anchor+'\n    caseResponse(c, this.input, this.out);')
+    edit(files,'audio.js','export class Keyboard {',script.read_text().strip()+'\n\nexport class Keyboard {')
+    if sha(files['audio.js'])!='b737365877a4995b436a929d993aeffd5da90ad2401051e9903ddfa6fa3f7c21':
+        raise ValueError('Keyboard differs from the checked case response')
+    return True
+
+
 def score_transport(files, player, info, whole=True):
     """Use identical request formation and streaming on loopback and the site."""
     if whole:
@@ -165,6 +178,9 @@ def score_transport(files, player, info, whole=True):
     if (player/'r029/join29.py').is_file():
         from sequence import transport
         transport(files,edit)
+        if (player/'r174/pickup/entrance.py').is_file():
+            edit(files,'bridge.py','light=sorted(light), projection=project)',
+                 'light=sorted(light), projection=project, pickup_protected=bool(hands or silent))')
         info['transportBridge']=sha(files['bridge.py'])
     if (player/'r050/style50.py').is_file():
         # Forward the editor's existing genre through the shared worker configuration.
@@ -250,6 +266,8 @@ def snapshot(site, player, temp, native=False, fetch=False, whole=False):
         from upbeat import notation
         notation(files, edit)
         info['upbeat']=True
+    if case_response(files,player):
+        info['keyboard']=sha(files['audio.js'])
     original = {k:files[k] for k in ('index.html','staff.js','take.js','audio.js','players.js')}
     edit(files, 'index.html', '<title>', '<title>Local · ')
     edit(files, 'index.html', '<a href="/labs">labs</a>',

@@ -1,0 +1,11 @@
+# R174 · Keyboard integration for listening
+
+Rebuild with `.venv/bin/python -IB pretrain/round174/build.py` from the checkout root. The builder checks the archived R172 ZIP and every member against its ledger. It reconstructs the rhythm, hand and ornament audition and requires its full fingerprint to agree before adding the changes below. See [the compact listening build](../round175/README.md).
+
+- The `playing` modules and `audition.json` preserve the integrated meter, inégalité, trill shape, inner-part, shared-hand, scalar and wide-alternation studies. The pre-integration fingerprint starts with `bc6f38dbda87`. The hand can decline an offer after comparison with a complete native reading.
+- `spacing.py` resamples wide structural grips within the learned path distribution. It keeps neighboring grips fixed first and allows changes at increasing distances when needed. The existing hand, literal harmony, carry and cadence checks still apply. An explicit left octave can already provide support. Wide positions remain possible if the vocabulary or the full hand cannot supply a closer one.
+- `debt.py` checks a proposed outgoing hand against the first preview triad. A conflict enters the same literal rehearsal as a substituted sixth. An issued promise is never discarded.
+- `pickup/` implements the compatible keyboard proposals from the practice trials. A lighter pickup or a renewed downbeat requires a successful rehearsal, with the old reading retained on a failed proposal. Local request state keeps the rehearsal separate from other calls. Masked and silent material bypass this choice. The rank and acoustic estimates are from synthetic keyboard exercises. There is no new sample bank or viol.
+- `case.js` is loaded by the lab builder for this reader. The shared, energy-dependent filter bank affects the harpsichord audio path. The formulas describe an approximation and carry no waveform data.
+
+The keyboard sources for meter use the R098 edition audit. The trill and unequal-pair estimates use the earlier aggregate performance observations. Retain the parent source notices and restrictions. The model remains for local evaluation. No separate post-training scorer or listener labels are included.

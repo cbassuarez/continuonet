@@ -1,0 +1,90 @@
+{
+  "fingers15.py": [
+    [
+      97,
+      98,
+      "def _hand(hand,notes,time,unit,links=None):\n"
+    ],
+    [
+      101,
+      101,
+      "    if links:\n        for (i,j),cost in links.items():\n            edges[j].append((i,cost))\n            last[i]=max(j,last[i])\n"
+    ]
+  ],
+  "group15.py": [
+    [
+      32,
+      32,
+      "    # A full metrical template already passed the moving-voice gates.\n    # Never remap its adjacent short and long values as an even quintuplet.\n    if r.get('shaped') and r.get('type')=='diminution':\n        a=list(r['onsets'])\n        if r['action']!='bind':a.append(player.b)\n        if len(a)==6 and not even(a[:5],a[5]):return events\n"
+    ]
+  ],
+  "play.py": [
+    [
+      362,
+      362,
+      "            from playing import shake\n            chosen=shake.offer(kb.right,i,chosen)\n            from playing import inner_parts\n            chosen=inner_parts.propose(kb.right,i,chosen)\n            from playing import shared_grip\n            chosen=shared_grip.propose(kb.right,i,chosen)\n"
+    ]
+  ],
+  "r064/guide64.py": [
+    [
+      118,
+      118,
+      "    # Neighbor shakes, brief returns and chord sweeps are distinct gestures.\n    # If a variation rocks between distant pitches for three complete\n    # cycles, rehearse the next route with the same clock and harmonic anchors.\n    trail=old[-5:]+out\n    for j in range(5,len(trail)):\n        if (abs(trail[j]-trail[j-1])>2 and trail[j]==trail[j-2]==trail[j-4]\n            and trail[j-1]==trail[j-3]==trail[j-5]):return line\n"
+    ]
+  ],
+  "r068/tie68.py": [
+    [
+      40,
+      41,
+      "    # Two sweeps can introduce a shake. Leave its continuing alternation\n    # to the checked auxiliary and principal in the closing part.\n    pairs=3 if space>=2.48 and abs(keys[1]-keys[0])<=2 else 2\n"
+    ]
+  ],
+  "r107/inside107.py": [
+    [
+      65,
+      65,
+      "    # A displaced third key, if reachable, was offered first. Keep the\n    # sounding grip when the only remaining motion is a long wide shake.\n    if len(keys)==2 and n>=6 and abs(keys[1]-keys[0])>2:return\n"
+    ]
+  ],
+  "reader.py": [
+    [
+      49,
+      49,
+      "from playing import inner_parts\n\nfrom playing import shared_grip\n\n@shared_grip.checked\n@inner_parts.invite\n"
+    ]
+  ],
+  "voice12.py": [
+    [
+      276,
+      276,
+      "        from playing import division\n        row=self.log[-1]\n        for proposal in division.offers(self,i,c):\n            if self._perform_written(i,proposal,events):\n                row['shaped']=proposal['shaped']\n                return True\n            row.pop('rejection',None)\n        return self._perform_written(i,c,events)\n    def _perform_written(self,i,c,events):\n"
+    ],
+    [
+      289,
+      289,
+      "        if c.get('shaped'):\n            from playing import division\n            timing=division.pair_timing(c,timing)\n"
+    ],
+    [
+      511,
+      511,
+      "        from playing import scalar\n        masses=scalar.balance(self,i,masses,cands,X)\n"
+    ]
+  ],
+  "voice15.py": [
+    [
+      44,
+      45,
+      "                from playing import shake,inner_parts\n                from playing import shared_grip\n                rescue=dispatch170.retry(run,args,config,result,check,(bar169,couple170,shake,inner_parts,shared_grip))\n"
+    ],
+    [
+      49,
+      49,
+      "            from playing import scalar\n            check=scalar.finger(result[0],check)\n"
+    ],
+    [
+      332,
+      332,
+      "        from playing import scalar\n        scalar.free_fingers(self,i,window,promised,endfixed)\n"
+    ]
+  ]
+}

@@ -89,9 +89,9 @@ The release stores the touch examples as numeric columns, preserving all 9,166 w
 
 The performance corpus covers few works and players. Hand checks constrain a model of reach and contact. A player at a physical instrument may still choose a different fingering. Style and meter can have little audible effect on some inputs. Learned memory can change a forecast while leaving the final gesture identical.
 
-Three changes in the R172 reader matter for listening.
+These earlier results describe R172. They serve as listening checks for later readers.
 
-- The organ Siciliana at seed 71107 played on R167. The previous section promised D5 over the next F bass. R167 accepted the resulting sixth. R172 requires an F–A–C triad there and refuses that handoff.
+- The organ Siciliana at seed 71107 played on R167. The previous section promised D5 over the next F bass. R167 accepted the resulting sixth. R172 required an F–A–C triad there and refused that handoff.
 - In 399 of 400 earlier checks R172 preserved the tested direction or held key. In one B-minor example the upper voice reached an interior B4 by descending from C♯5 instead of rising from A♯4. The final half cadence kept its held key and arrival pitches. Timing can differ.
 - Four of 36 older comparisons changed across settings of one A-minor sicilienne. Over a C bass, the player replaced C–E–A with C–E–C. This removes the sixth but leaves the fifth missing.
 
