@@ -161,6 +161,17 @@ try {
   assert.equal(receipt.kept + receipt.overlappingOrRepeated,proof.eligible);
   assert(receipt.kept > 0 && receipt.overlappingOrRepeated >= 2);
   assert.equal(await readFile(resolve(out,'holdout.jsonl'),'utf8'),'');
+  const context = (await readFile(resolve(out,'review','overlaps.jsonl'),'utf8')).trim();
+  const groups = context.split('\n').map(line=>JSON.parse(line));
+  const members = groups.flatMap(group=>group.judgments);
+  assert.ok(groups.every(group=>group.fit===false));
+  assert.equal(receipt.reviewGroups,groups.length);
+  assert.equal(receipt.reviewJudgments,members.length);
+  assert.equal(members.length,receipt.overlappingOrRepeated);
+  assert.ok(!context.includes('Beat 4, no trill'));
+  assert.ok(groups.some(g=>g.judgments.some(r=>r.runId===end.runId && r.target.id==='r2-m4' && r.rating==='bad') &&
+                            g.judgments.some(r=>r.runId===end.runId && r.target.id==='r2-ending' && r.rating==='good')));
+  assert.ok(!members.some(r=>r.runId===end.runId && r.target.id==='r1-m1'));
   console.log('Verified scope preparation',receipt.kept,receipt.overlappingOrRepeated);
   console.log('Passed vote correction, note, repeated measures, replay, mobile, stream, ending',
               end.checkpoint, end.run.notes.length, stream.run.segments.length);

@@ -187,6 +187,58 @@ def realize(data):
         self.assertEqual(p.conflicts([dict(takeDigest='t', windowDigest=k, target=dict(start=i,end=i+1))
                                       for i,k in enumerate('ab')]), set())
 
+    def test_review_keeps_scopes_distinct_without_inflating_evaluation(self):
+        first = self.make(marks={'r1-m1':dict(rating='bad'), 'r1-m2':dict(rating='good'),
+                                 'r1-m1-r1-m2':dict(rating='good')})
+        corrected = dict(first, revision=4, marks={
+            'r1-m1':dict(rating='good'), 'r1-m1-r1-m2':dict(rating='bad', note='private annotation'),
+            'r1-m3':dict(note='comment only'), 'r1-m4':dict(rating='bad'),
+            'r1-ending':dict(rating='good')})
+        held = self.make(B,seed=2,marks={'r1-m4':dict(rating='good'), 'r1-ending':dict(rating='bad')})
+        data = self.export(first,corrected,held)
+        review = []
+        rows, blocked = p.examples(data, self.plan, self.player, self.adapter, review=review)
+        self.assertEqual((rows, blocked), ([],6))
+        self.assertEqual(len(review),2)
+        self.assertTrue(all(g['fit'] is False for g in review))
+        judgments = [r for group in review for r in group['judgments']]
+        self.assertEqual({r['target']['id']:r['rating'] for r in judgments},
+                         {'r1-m1':'good','r1-m1-r1-m2':'bad','r1-m4':'bad','r1-ending':'good'})
+        self.assertTrue(all(r['use']=='context only' and r['revision']==4 for r in judgments))
+        self.assertNotIn(held['runId'], str(review))
+        self.assertNotIn('private annotation', str(review))
+        self.assertNotIn('comment only', str(review))
+
+    def test_join_links_adjacent_measures_without_merging_their_votes(self):
+        marks = {'r1-m3':dict(rating='good'), 'r1-m3-r1-m4':dict(rating='bad'),
+                 'r1-m4':dict(rating='good'), 'r1-ending':dict(rating='bad')}
+        for done in (True,False):
+            sample = self.make(marks=marks)
+            sample['run']['completed'] = done
+            saved = self.root
+            self.root = saved/str(done)
+            data = self.export(sample)
+            self.root = saved
+            groups = []
+            rows, blocked = p.examples(data, self.plan, self.player, self.adapter, review=groups)
+            self.assertEqual((rows,blocked,len(groups)), ([],3+int(done),1))
+            judgments = groups[0]['judgments']
+            self.assertEqual({r['target']['id']:r['rating'] for r in judgments},
+                             {k:v['rating'] for k,v in marks.items() if done or k!='r1-ending'})
+            self.assertEqual(len({r['labelDigest'] for r in judgments}),blocked)
+
+    def test_review_withholds_transitive_held_connections_and_respects_adjacency(self):
+        def row(take, start, end, window, split='development'):
+            return dict(takeDigest=take, target=dict(start=start,end=end), windowDigest=window, split=split)
+        linked = [row('first',0,1,'one'),row('first',.75,1.25,'bridge'),
+                  row('first',1,2,'two'),row('other',4,5,'two'),
+                  row('other',4.8,5.1,'held','holdout')]
+        separate = row('first',2,3,'three')
+        review = []
+        self.assertEqual(p.separate(linked+[separate],review),([separate],len(linked)))
+        self.assertEqual(review,[])
+        self.assertEqual(p.conflict_groups(linked),[list(range(5))])
+
     def test_scope_and_grouping(self):
         shifted = 'D3*2 E3*2 F#3:6*2 G3*2'
         self.assertEqual(p.contour(p.parse(shifted)), p.contour(p.parse(A)))

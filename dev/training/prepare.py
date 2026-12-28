@@ -212,22 +212,55 @@ def replay(player, adapter, rows, votes):
     require(all(report[k] == v for k, v in expected.items()), 'Incomplete replay coverage')
 
 
-def conflicts(records):
-    """Exclude every side of a duplicate or overlapping judgment, regardless of rating."""
-    spans, windows = defaultdict(list), defaultdict(list)
+def conflict_groups(records):
+    """Connected sets of repeated windows and overlapping intervals on identical takes."""
+    parent = list(range(len(records)))
+
+    def root(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    spans, first = defaultdict(list), {}
     for i, r in enumerate(records):
         t = r['target']
         spans[r['takeDigest']].append((t['start'], t['end'], i))
-        windows[r['windowDigest']].append(i)
-    blocked = {i for group in windows.values() if len(group) > 1 for i in group}
+        parent[i] = root(first.setdefault(r['windowDigest'], i))
+    # Each interval beginning before the furthest active end connects to
+    # the same component. Touching endpoints have no overlap.
     for group in spans.values():
         furthest, owner = 0, None
         for start, end, i in sorted(group):
             if start < furthest:
-                blocked.update([i, owner])
+                parent[root(i)] = root(owner)
             if end > furthest:
                 furthest, owner = end, i
-    return blocked
+    groups = defaultdict(list)
+    for i in range(len(records)):
+        groups[root(i)].append(i)
+    return [g for g in groups.values() if len(g) > 1]
+
+
+def conflicts(records):
+    return {i for group in conflict_groups(records) for i in group}
+
+
+def separate(records, review=None):
+    """Keep the single-take evaluation disjoint from private diagnostic groups."""
+    groups = conflict_groups(records)
+    blocked = {i for group in groups for i in group}
+    if review is not None:
+        for group in groups:
+            items = [records[i] for i in group]
+            # Even a transitive connection to a held answer disqualifies
+            # an entire group from development review.
+            if not all(r['split'] == 'development' for r in items):
+                continue
+            items.sort(key=lambda r: (r['runId'], r['target']['start'], r['target']['id']))
+            review.append(dict(use='development review only', fit=False,
+                               judgments=[dict(r, use='context only') for r in items]))
+    return [r for i, r in enumerate(records) if i not in blocked], len(blocked)
 
 
 def completed(run):
@@ -236,7 +269,7 @@ def completed(run):
             and run['heardUntil'] + 1e-7 >= max(run['length'], max(n[2] for n in run['notes'])))
 
 
-def examples(data, plan, player, adapter):
+def examples(data, plan, player, adapter, *, review=None):
     pins = {k: digest((adapter/k).read_bytes()) for k in ADAPTER}
     require(plan['version'] == 1 and plan['adapter'] == pins, 'Adapter changed since plan')
     meta = decode((adapter/'checkpoint.json').read_bytes())
@@ -306,8 +339,7 @@ def examples(data, plan, player, adapter):
                       takeDigest=digest(encode([instrument, run['notes'], run['length']])),
                       windowDigest=digest(encode([instrument, round((end-start)*1e6), sorted(window)])))
         records.append(record)
-    blocked = conflicts(records)
-    return [r for i, r in enumerate(records) if i not in blocked], len(blocked)
+    return separate(records, review)
 
 
 def main():
@@ -336,13 +368,20 @@ def main():
     require(digest(payload) == args.digest, 'Plan changed')
     root = args.directory/'export'
     data, raw = snapshot(root)
-    rows, overlaps = examples(data, decode(payload), args.player.resolve(), args.adapter.resolve())
+    review = []
+    rows, overlaps = examples(data, decode(payload), args.player.resolve(), args.adapter.resolve(),
+                              review=review)
     require(snapshot(root)[1] == raw, 'Export changed during preparation')
     args.out.mkdir(mode=0o700)
     for split in SPLITS:
         group = [r for r in rows if r['split'] == split]
         (args.out/(split+'.jsonl')).write_bytes(lines(group))
+    diagnostics = lines(review)
+    (args.out/'review').mkdir(mode=0o700)
+    (args.out/'review'/'overlaps.jsonl').write_bytes(diagnostics)
     receipt = dict(plan=args.digest, inputs={k: digest(v) for k, v in raw.items()},
+                   reviewGroups=len(review), reviewJudgments=sum(len(g['judgments']) for g in review),
+                   reviewDigest=digest(diagnostics),
                    current=len(data['labels']), eligible=len(data['eligible']),
                    overlappingOrRepeated=overlaps, kept=len(rows))
     (args.out/'receipt.json').write_bytes(encode(receipt) + b'\n')

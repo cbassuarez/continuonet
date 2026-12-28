@@ -36,7 +36,15 @@ Use the digest recorded before listening as PLAN_SHA. Use a new private output d
 The tool checks current labels against the export, revisions and retractions, pins the saved adapter files, and invokes verify.py on a temporary snapshot of the selected rows. Use only trusted local player and adapter code. The verifier reconstructs scheduled notes and targets. Playback position is the application's report, with no independent evidence of audibility or attention.
 
 - A fully heard measure or transition can survive Stop in an open repeat or finite run. The row then carries `targetCompleted: true` and `takeCompleted: false`. The end of a transition includes its arrival window. Endings require a finished and completed take through the final scheduled release.
-- Imported replays, unmarked comments, unreached targets, seed 531607 and superseded votes are excluded. Current corrections survive. Duplicate rows or mixed revisions invalidate the export. All votes with overlapping intervals on an identical schedule or repeated instrument and key windows at microsecond resolution are withheld. Similar passages may remain correlated.
+- Imported replays, unmarked comments, unreached targets, seed 531607 and superseded votes are excluded. Current corrections survive. Duplicate rows or mixed revisions invalidate the export. Both evaluation files exclude votes with overlapping intervals on an identical schedule or repeated instrument and key windows at microsecond resolution. Similar passages may remain correlated.
 - Keep `holdout.jsonl` sealed until confirmation. Analyze `development.jsonl` by work and scope. Join back to the private export by run ID, revision and target ID for context or a corrected note. Notes and scores are omitted from the output. The receipt records input digests and aggregate counts. An empty partition supplies no evidence.
+
+## Review overlapping marks locally
+
+A measure can be good even if the following transition is bad. The last measure and ending can also cover exactly the same seconds. Mark them independently. After replay, `review/overlaps.jsonl` preserves these related judgments together for development review. The file belongs only in the private evaluation folder.
+
+Each line groups the connected overlaps and repeats. Each judgment retains its own work, run, revision, round, target, rating and label digest. A repeated passage in another take can connect two groups. Matching sound does not imply the same judgment. If any member belongs to a held work, the entire connected group stays out of the review file. The receipt counts review groups and judgments separately. Their counts are already included in `overlappingOrRepeated`.
+
+Keep these groups out of individual fitting and validation counts. Use the separate scopes to investigate a possible change or design a matched comparison. A note alone stays in the original export without a good or bad label. To find a comment, match the run ID, revision and target ID in the private labels export.
 
 Run `.venv/bin/python -IB dev/training/test_prepare.py -v` with Node available. Tests use synthetic votes, a temporary database and a miniature synthetic reader and scheduler.
