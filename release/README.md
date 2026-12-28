@@ -2,6 +2,10 @@
 
 The model download and the keyboard lab use the same sealed player. The browser adapter adds score entry, form, continuation, registration and saved playback. The [listening trainer](../dev/training/README.md) is a separate loopback application. Nothing in this directory creates a remote repository, uploads a file or edits the website.
 
+## R183
+
+[R183](../pretrain/round183/README.md) builds the general reader from the compact R175 base and tracked articulation code. For this release, set `PARENT=182` and `ROUND=183`. Use the local R182 candidate to locate the research parent for the paired comparison. The R183 builder itself has no dependency on that private player. Keep the comparison parent and listening data out of the model folder.
+
 ## Build
 
 Start at the research root with a Python 3.14 environment containing NumPy 2.4.2, Node, Chrome, the portfolio checkout next to this repository with its dependencies installed and the pinned research parent under `local/roundNNN/`. The build needs the original portfolio editor at `dev.serve.SITE_REFERENCE`. The reference and keyboard samples stay in their own repository. If the numerical runtime has never been cached, run the [local player](../dev/README.md) with `--fetch-runtime` once.
@@ -13,8 +17,15 @@ set -eu
 py=.venv/bin/python
 base=local/round${PARENT:?}
 out=local/round${ROUND:?}
-source=$base/$( "$py" -c "import json; print(json.load(open('pretrain/round$PARENT/candidate.json'))['source'])" )
-"$py" -IB release/build.py --parent "$PARENT" --version "$ROUND" --compact --out "$out"
+if [ "$ROUND" = 183 ]; then
+    test "$PARENT" = 182
+    source=$base/player-e13f104675c6
+    "$py" -IB pretrain/round183/seal.py --out "$out"
+    cmp "$out/candidate.json" pretrain/round183/candidate.json
+else
+    source=$base/$( "$py" -c "import json; print(json.load(open('pretrain/round$PARENT/candidate.json'))['source'])" )
+    "$py" -IB release/build.py --parent "$PARENT" --version "$ROUND" --compact --out "$out"
+fi
 player=$out/$( "$py" -c "import json; print(json.load(open('$out/candidate.json'))['source'])" )
 "$py" -IB release/compare.py --parent "$source" --player "$player" --out "$out/pairs" --seed 71102 --seed 71107
 "$py" -IB release/lab.py --player "$player" --out "$out/site"

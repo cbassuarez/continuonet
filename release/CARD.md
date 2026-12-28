@@ -23,39 +23,42 @@ Play the same line again with a different seed to hear another reading. A repeat
 
 This research release by Seb Suarez runs locally on CPU in Python or in a browser worker. The model produces symbolic performance data. The web instrument supplies the harpsichord and organ sounds separately.
 
+[Hear four variations on Bach’s Passacaglia in C minor, BWV 582](https://github.com/cbassuarez/continuonet#continuonet). The project README links to the saved organ performance and shows how each variation opens.
+
 ## What changed in this version
 
-In D minor an unfigured F may call for F–A–C. Earlier readers could quietly replace that C with D, turning the harmony into a sixth chord. The player now checks for that substitution while respecting a written sixth. It can also make room for a prepared fourth by holding two upper keys through a change of bass, then stepping down to the third. Recent work on meter and ornament looks at the previous bar and whether a flourish would repeat the same block of attacks.
+On harpsichord, a finger can stay down as the next two notes of a broken chord enter. This lets the chord ring while the other fingers move. A wider reach or a crossing can take a little more time, which the hand can recover before the next pulse. In some open spaces the right hand can play a short scale instead.
 
-## Try four bars
+The reader rehearses each change and checks the other keys, their releases and the route into the next figure. If a change fails those checks, the earlier reading stands. The release includes these general playing rules. Personal edits tied to a particular performance, their selection lists and the recordings used in listening studies stay private.
 
-Download `player.zip` and check its SHA-256 against [SHA256SUMS](./SHA256SUMS). This archive contains Python code and numeric weights. Review it before running. Use Python 3.14 and NumPy 2.4.2 in a clean environment with assertions enabled.
+## Try a suspension
+
+Download [player.zip](./player.zip) and check its SHA-256 against [SHA256SUMS](./SHA256SUMS). It contains executable Python code and numeric weights. Use Python 3.14 with assertions enabled.
 
 ```sh
+python3.14 -m venv .venv
+source .venv/bin/activate
 python -m pip install numpy==2.4.2
-python -m zipfile -e player.zip player
-cd player
+python -m zipfile -e player.zip continuonet-r{ROUND}
+cd continuonet-r{ROUND}
+python
 ```
 
-Run the following in that directory.
-
 ```python
-import hashlib
+from pathlib import Path
 import reader
 
 take = reader.chains(
-    text="C3*4 | F3*4 | G3*4 | C3*4",
-    key="C", meter="4/4", bpm=84, passes=1,
-    instrument="harpsichord", seed=71102,
+    "C3*4 | F3*4 | G3:4-3*4 | C3*4",
+    key="C", meter="4/4", instrument="organ", bpm=84, seed=426,
 )
 midi = reader.verified24(take)
-performance = reader.performance(take)
-print(len(performance["contacts"]), hashlib.sha256(midi).hexdigest())
+Path("suspension.mid").write_bytes(midi)
 ```
 
-The four notes last four quarter notes each. For a first-inversion triad, try replacing `F3*4` with `F3:6*4`. Keep the seed fixed to compare readings. A call can raise `reader.NoReading` if the player cannot verify a performance.
+Listen to [the saved organ take](https://cbassuarez.com/labs/continuonet/#k=C&m=4%2F4&n=1&s=426&b=C3*4+%7C+F3*4+%7C+G3%3A4-3*4+%7C+C3*4&i=organ&q=84&p=AQEEALsEzQSVBbwUMAC3BDwMlAFAAJ0EQwCaBD6yASI8JiI7JyE8JqQBPr4BIDwmvgc1JqoEQQPPAkUCtARA0AIiQSUjQyYfQSIjQCYiPiYcQB8dNyCQBT4ArgRDAIwEO8sCygJFyAEhRyIbRRwhQyYXMB6XBjwAkwZAApkGQwKZBg). At 5.80 seconds the bass moves from F to G. The right index finger keeps middle C down, so it becomes a fourth above the new bass. On beat three, the thumb takes B. In [the plain version](https://cbassuarez.com/labs/continuonet/#k=C&m=4%2F4&n=1&s=426&b=C3*4+%7C+F3*4+%7C+G3*4+%7C+C3*4&i=organ&q=84&p=AQEEALsEzQThBNcUMAC3BDwMlAFAAJ0EQwCaBD6yASI8JiI7JyE8JqQBPr4BIDwm2QQ1JqoEQQO2BEUCI0MmIUUmI0gmIkUmrAM3sAPdBDsA4QRDBsYEPgfOA0DRAyBBIRtAHCI-JhswIOUGPADhBkAC6QZDA-cG) B sounds as soon as the bass moves. To reproduce it, remove `:4-3` and save the result as `plain.mid`.
 
-For this build the original example produced **{CONTACTS} contacts** and MIDI SHA-256 `{MIDI}`. [The example script](./example.py) also checks the archive digest. Browser code and Python call the same reader. Browser score editing, repeated sections, rests, registration and saved-take timing are handled by the lab adapter.
+For this build the suspension produced **{CONTACTS} contacts** and MIDI SHA-256 `{MIDI}`. Inspect the fingers with `reader.performance(take)["contacts"]`. [The example script](./example.py) checks the archive and reproduces the digest. A call can raise `reader.NoReading` if the player cannot verify a performance.
 
 ## How the player learns
 
@@ -89,9 +92,9 @@ The release stores the touch examples as numeric columns, preserving all 9,166 w
 
 The performance corpus covers few works and players. Hand checks constrain a model of reach and contact. A player at a physical instrument may still choose a different fingering. Style and meter can have little audible effect on some inputs. Learned memory can change a forecast while leaving the final gesture identical.
 
-These earlier results describe R172. They serve as listening checks for later readers.
+Earlier comparisons exposed three limitations worth listening for.
 
-- The organ Siciliana at seed 71107 played on R167. The previous section promised D5 over the next F bass. R167 accepted the resulting sixth. R172 required an F–A–C triad there and refused that handoff.
+- The organ Siciliana at seed 71107 played on R167. The previous section promised D5 over the next F bass. R167 accepted the resulting sixth. R172 required an F–A–C triad and refused the handoff. R183 passed this request in the catalogue check.
 - In 399 of 400 earlier checks R172 preserved the tested direction or held key. In one B-minor example the upper voice reached an interior B4 by descending from C♯5 instead of rising from A♯4. The final half cadence kept its held key and arrival pitches. Timing can differ.
 - Four of 36 older comparisons changed across settings of one A-minor sicilienne. Over a C bass, the player replaced C–E–A with C–E–C. This removes the sixth but leaves the fifth missing.
 

@@ -11,8 +11,8 @@ EXAMPLE = """
 import hashlib, json, os, sys
 sys.path.insert(0,os.getcwd())
 import reader
-take = reader.chains(text="C3*4 | F3*4 | G3*4 | C3*4", key="C",
-                     meter="4/4", bpm=84, passes=1, instrument="harpsichord", seed=71102)
+take = reader.chains(text="C3*4 | F3*4 | G3:4-3*4 | C3*4", key="C",
+                     meter="4/4", bpm=84, passes=1, instrument="organ", seed=426)
 midi = reader.verified24(take)
 performance = reader.performance(take)
 print(json.dumps(dict(contacts=len(performance["contacts"]),midi=hashlib.sha256(midi).hexdigest())))
