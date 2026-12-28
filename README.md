@@ -72,6 +72,8 @@ The [release checks](pretrain/round183/README.md#verification) compare the notes
 
 ContinuoNet is a research project by Seb Suarez. The Bach example uses the [BWV 582 ground](player/SOURCES.md#written-keyboard-variations) typeset by Urs Metzger, [Versilian](https://versilian-studios.com/vcsl/) instrument samples and [Bravura](https://github.com/steinbergmedia/bravura) music symbols.
 
+Copyright 2026 Seb Suarez. The original ContinuoNet Python and JavaScript code is licensed under the [Apache License 2.0](LICENSE). This grant covers the code only. Weights, data, editions, demonstrations and third-party materials retain their own terms.
+
 The ACoRD-derived keyboard models and demonstrations carry [CC BY-NC-SA 4.0](player/ACoRD-LICENSE.txt). The separate TAVERN piano models carry [CC BY-SA 4.0](player/studies/repeats/tavern/LICENSE). See [sources, adaptations and terms](player/SOURCES.md) for the full credits.
 
 [plain]: https://cbassuarez.com/labs/continuonet/#k=C&m=4%2F4&n=1&s=426&b=C3*4+%7C+F3*4+%7C+G3*4+%7C+C3*4&i=organ&q=84&p=AQEEALsEzQThBNcUMAC3BDwMlAFAAJ0EQwCaBD6yASI8JiI7JyE8JqQBPr4BIDwm2QQ1JqoEQQO2BEUCI0MmIUUmI0gmIkUmrAM3sAPdBDsA4QRDBsYEPgfOA0DRAyBBIRtAHCI-JhswIOUGPADhBkAC6QZDA-cG

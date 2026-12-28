@@ -92,15 +92,11 @@ The release stores the touch examples as numeric columns, preserving all 9,166 w
 
 The performance corpus covers few works and players. Hand checks constrain a model of reach and contact. A player at a physical instrument may still choose a different fingering. Style and meter can have little audible effect on some inputs. Learned memory can change a forecast while leaving the final gesture identical.
 
-Earlier comparisons exposed three limitations worth listening for.
-
-- The organ Siciliana at seed 71107 played on R167. The previous section promised D5 over the next F bass. R167 accepted the resulting sixth. R172 required an F–A–C triad and refused the handoff. R183 passed this request in the catalogue check.
-- In 399 of 400 earlier checks R172 preserved the tested direction or held key. In one B-minor example the upper voice reached an interior B4 by descending from C♯5 instead of rising from A♯4. The final half cadence kept its held key and arrival pitches. Timing can differ.
-- Four of 36 older comparisons changed across settings of one A-minor sicilienne. Over a C bass, the player replaced C–E–A with C–E–C. This removes the sixth but leaves the fifth missing.
-
 The lab can retry a refused reading with a different seed. To reproduce a particular result, record the winning seed, score, settings and reader version or save the take. Timings in a shared browser replay are quantized to 5 ms. Independent runs on different numerical runtimes can disagree.
 
 ## Sources and terms
+
+The original ContinuoNet code is licensed under [Apache 2.0](./LICENSE-APACHE-2.0.txt). The weights and demonstration performances have separate terms. ContinuoNet claims no ownership of your music. Existing rights in any material you use or reproduce still apply.
 
 The [ACoRD dataset](https://hdl.handle.net/11234/1-5963) by Adam Štefunko, Suhit Chiruthapudi, Carlos Eduardo Cancino-Chacón and Jan Hajič jr. supplies aligned continuo performances. Its derived models and demonstrations retain CC BY-NC-SA 4.0. The separate piano-variation models derived from [TAVERN](https://github.com/jcdevaney/TAVERN) by Johanna Devaney, Claire Arthur, Nathaniel Condit-Schultz and Kirsten Nisula retain CC BY-SA 4.0.
 

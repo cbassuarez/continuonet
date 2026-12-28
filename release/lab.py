@@ -32,12 +32,15 @@ def assemble(site, player, repo):
     archive, members = serve.player_archive(player, b'')
     manifest = json.loads((player/serve.manifest(player)).read_bytes())
     files['player.zip'] = archive
+    files['LICENSE-APACHE-2.0.txt'] = (ROOT/'LICENSE').read_bytes()
     adapter(files,player)
     edit = serve.edit
     size = len(archive)
     edit(files,'parts.js',"'player.zip': [2320701, 2320701]",f"'player.zip': [{size}, {size}]")
     edit(files,'index.html','with <a href="https://github.com/cbassuarez/continuo/blob/main/player/SOURCES.md">',
          f'with a <a href="https://huggingface.co/{repo}">model card</a> and <a href="https://github.com/cbassuarez/continuonet/blob/main/player/SOURCES.md">')
+    edit(files, 'index.html', "The player's models are shared for noncommercial use, and the credits list the other scores and recordings behind them.",
+         'Original ContinuoNet code is licensed under <a href="./LICENSE-APACHE-2.0.txt">Apache 2.0</a>. The ACoRD-derived keyboard models and demonstrations are for noncommercial use.')
     edit(files,'index.html','<link rel="modulepreload" href="./presets.js">',
          '<link rel="modulepreload" href="./presets.js">\n  <link rel="modulepreload" href="./form.js">\n  <link rel="modulepreload" href="./source.js">')
     edit(files,'early.js',"at('bridge.py'), at('instrument.json')",

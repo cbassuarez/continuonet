@@ -86,12 +86,20 @@ def prepare(player, lab, comparison, out, posttrain):
     (out/'README.md').write_text(card)
     for name,raw in texts.items():
         (out/name).write_bytes(raw)
-    for name in ('example.py','LICENSE.md'):
-        shutil.copyfile(HERE/name,out/name)
-    for name,src in [('score-credits.json','round074/credits.json'),
-                     ('pulse-editions.json','round098/editions.json'),
-                     ('dance-editions.json','round056/dance/editions.json')]:
-        shutil.copyfile(ROOT/'pretrain'/src,out/name)
+    shutil.copyfile(HERE/'example.py',out/'example.py')
+    credits = {'score-credits.json': 'pretrain/round074/credits.json',
+               'pulse-editions.json': 'pretrain/round098/editions.json',
+               'dance-editions.json': 'pretrain/round056/dance/editions.json',
+               'LICENSE-APACHE-2.0.txt': 'LICENSE'}
+    for name, src in credits.items():
+        shutil.copyfile(ROOT/src, out/name)
+    terms = (HERE/'LICENSE.md').read_text()
+    targets = {**credits, 'TAVERN-LICENSE.txt': 'player/studies/repeats/tavern/LICENSE',
+               'ACoRD-LICENSE.txt': 'player/ACoRD-LICENSE.txt', 'SOURCES.md': 'player/SOURCES.md'}
+    for name, src in targets.items():
+        terms = terms.replace(f'](../{src})', f'](./{name})')
+    require('](../' not in terms, 'Unresolved license reference')
+    (out/'LICENSE.md').write_text(terms)
     shutil.copyfile(archive,out/'player.zip')
     evaluation = dict(name=meta['name'],archive=fingerprint,checkpoint=meta['checkpoint'],
                       example=example,comparisons=rows)
