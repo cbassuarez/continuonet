@@ -1,6 +1,6 @@
 # ContinuoNet
 
-[Play in the browser](https://cbassuarez.com/labs/continuonet/) · [Model card](https://huggingface.co/cbassuarez/ContinuoNet) · [Run in Python](#run-in-python) · [Research](#research) · [Credits](#credits)
+[Play in the browser](https://cbassuarez.com/labs/continuonet/) · [Model card](https://huggingface.co/cbassuarez/ContinuoNet) · [Run in Python](#run-in-python) · [Research](#research) · [Citation](#citation) · [Credits](#credits)
 
 ContinuoNet plays figured bass on harpsichord and organ. You write the bass line and use figures to specify intervals above it. The player decides how the other voices move, when to ornament a note and how long each finger stays on its key.
 
@@ -25,7 +25,7 @@ The figure `4-3` asks for that resolution. In both examples, `*4` gives the G fo
 
 ## Run in Python
 
-Download **[player.zip](https://huggingface.co/cbassuarez/ContinuoNet/resolve/9214b75bd6535f211be1426ee34cb24a291f3249/player.zip?download=true)** from Hugging Face and [verify the R183 checksum](pretrain/round183/README.md#download). The archive contains the Python reader and weights. It runs on CPU without the training data.
+Download **[ContinuoNet 1.0.0 (player.zip)](https://huggingface.co/cbassuarez/ContinuoNet/resolve/ae5fa7f1c5afc6c01bff5bafe5c3ab9137eb84d3/player.zip?download=true)** from Hugging Face and [verify the R183 checksum](pretrain/round183/README.md#download). The archive contains the Python reader and weights. It runs on CPU without the training data.
 
 From the folder containing the ZIP, start a clean Python session.
 
@@ -67,6 +67,12 @@ The [release checks](pretrain/round183/README.md#verification) compare the notes
 | [Did a smaller download change the music?](pretrain/round175/README.md) | The full and compact readers agreed on all 156 requests across 39 basses, two keyboards and two seeds. |
 
 [Build a release](release/README.md) · [Fingering](player/FINGERING.md) · [Ornament timing](player/TIMING15.md) · [Local listening tools](dev/training/README.md)
+
+## Citation
+
+Sebastian Suarez-Solis (2026). *ContinuoNet* (version 1.0.0, R183). Hugging Face. [https://doi.org/10.57967/hf/12854](https://doi.org/10.57967/hf/12854)
+
+The [model files](https://huggingface.co/cbassuarez/ContinuoNet/tree/v1.0.0) and [source code](https://github.com/cbassuarez/continuonet/tree/v1.0.0) share the tag `v1.0.0`. See [CITATION.cff](CITATION.cff) for the machine-readable citation.
 
 ## Credits
 

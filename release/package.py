@@ -12,6 +12,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0,str(HERE))
 from example import smoke
+from versions import public_version
 
 
 def require(ok, message):
@@ -44,6 +45,8 @@ def prepare(player, lab, comparison, out, posttrain, video=None):
     for name,digest in meta['assets'].items():
         path = lab/'public/labs/continuonet'/name
         require(sha256(path.read_bytes()).hexdigest()==digest, 'Lab has changed: '+name)
+    version = public_version(meta['name'], fingerprint)
+    require(meta.get('releaseVersion') == version, 'Site and package release versions differ')
     rows = json.loads(comparison.read_bytes())
     require(rows and {(r['instrument']) for r in rows}=={'harpsichord','organ'}, 'Missing keyboard')
     require(len({(r['instrument'],r['seed']) for r in rows})==len(rows), 'Duplicate comparison')
@@ -89,6 +92,7 @@ def prepare(player, lab, comparison, out, posttrain, video=None):
         demo = demo.replace('{HUB}',meta['model'])
         demo_credits = credit+'\n\n'
     card = card.replace('{DEMO}',demo).replace('{DEMO_CREDITS}',demo_credits)
+    card = card.replace('{VERSION}', ' '+version if version else '')
     for mark,value in {'ROUND':meta['name'].split(' R')[1],'CHECKS':tests,'POSTTRAIN':posttrain,
                        'CONTACTS':str(example['contacts']),'MIDI':example['midi']}.items():
         require('{'+mark+'}' in card, 'Missing model card field')
@@ -115,6 +119,8 @@ def prepare(player, lab, comparison, out, posttrain, video=None):
     shutil.copyfile(archive,out/'player.zip')
     evaluation = dict(name=meta['name'],archive=fingerprint,checkpoint=meta['checkpoint'],
                       example=example,comparisons=rows)
+    if version:
+        evaluation['releaseVersion'] = version
     (out/'evaluation.json').write_text(json.dumps(evaluation,indent=2)+'\n')
     (out/'SHA256SUMS').write_text(''.join(f'{sha256(p.read_bytes()).hexdigest()}  {p.name}\n'
                                            for p in sorted(out.iterdir())))

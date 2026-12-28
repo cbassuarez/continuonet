@@ -13,7 +13,7 @@ tags:
 - reinforcement-learning
 ---
 
-# ContinuoNet · R{ROUND}
+# ContinuoNet{VERSION} · R{ROUND}
 
 [Play in the browser](https://cbassuarez.com/labs/continuonet/) · [Download the reader and weights](./player.zip) · [Source credits](./SOURCES.md) · [Evaluation](./evaluation.json)
 

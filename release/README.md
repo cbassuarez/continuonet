@@ -2,6 +2,14 @@
 
 The model download and the keyboard lab use the same sealed player. The browser adapter adds score entry, form, continuation, registration and saved playback. The [listening trainer](../dev/training/README.md) is a separate loopback application. Nothing in this directory creates a remote repository, uploads a file or edits the website.
 
+## Public versions
+
+[ContinuoNet 1.0.0](../pretrain/round183/README.md) is research checkpoint R183. The [Hub release](https://huggingface.co/cbassuarez/ContinuoNet/tree/v1.0.0) and [GitHub source](https://github.com/cbassuarez/continuonet/tree/v1.0.0) use the same tag. [DOI 10.57967/hf/12854](https://doi.org/10.57967/hf/12854) cites the model.
+
+The release table in [versions.py](versions.py) ties each published version to the research name and the full SHA-256 of `player.zip`. For a new release, add a new entry and keep earlier entries unchanged. The site and evaluation record the public number in `releaseVersion`. The site's `version` remains the cache key for its assets.
+
+After checking the public files, tag the verified Hub commit and the corresponding GitHub commit. Keep download URLs pinned to the full Hub revision. For a model with a new DOI, check the revision at DataCite and update the citation. Never move an existing release tag.
+
 ## R183
 
 [R183](../pretrain/round183/README.md) builds the general reader from the compact R175 base and tracked articulation code. For this release, set `PARENT=182` and `ROUND=183`. Use the local R182 candidate to locate the research parent for the paired comparison. The R183 builder itself has no dependency on that private player. Keep the comparison parent and listening data out of the model folder.
@@ -42,7 +50,7 @@ The build verifies the parent ZIP against its archived ledger and candidate. It 
 
 The manifest digest covers file names and content hashes before the manifest itself is added. The archive hash covers every byte of the finished ZIP. Save the new candidate, paired comparison and release notes for this round in the research tree. Keep the actual player, site staging tree and worker logs under `local/`.
 
-To rebuild the illustrated R183 card, pass `--video /path/to/passacaglia-r183.mp4` to `release/package.py`. Use the [published screen recording](https://huggingface.co/cbassuarez/ContinuoNet/resolve/9214b75bd6535f211be1426ee34cb24a291f3249/passacaglia-r183.mp4). The packager checks its SHA-256 and includes the video in the checksum list. Omitting the flag gives a text link to the saved take.
+To rebuild the illustrated R183 card, pass `--video /path/to/passacaglia-r183.mp4` to `release/package.py`. Use the [published screen recording](https://huggingface.co/cbassuarez/ContinuoNet/resolve/ae5fa7f1c5afc6c01bff5bafe5c3ab9137eb84d3/passacaglia-r183.mp4). The packager checks its SHA-256 and includes the video in the checksum list. Omitting the flag gives a text link to the saved take.
 
 ## Written repeats and playback
 

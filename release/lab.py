@@ -10,6 +10,7 @@ sys.path[:0] = [str(ROOT/'dev'), str(ROOT/'release')]
 import editor
 import serve
 import upbeat
+from versions import public_version
 from practice import portable
 
 
@@ -69,6 +70,17 @@ def assemble(site, player, repo):
             for k in versioned:
                 text = text.replace(repr(k), repr(k+'?v='+key))
         files[name] = text.encode()
+    # The HTML is revalidated at navigation. A release label must not change
+    # the cache keys for an already deployed set of modules.
+    release_version = public_version(manifest['name'], serve.sha(archive))
+    if release_version:
+        tag = 'v' + release_version
+        product, checkpoint = manifest['name'].rsplit(' ', 1)
+        label = f'{product} {release_version} ({checkpoint})'
+        edit(files, 'index.html', '<a href="https://github.com/cbassuarez/continuo">ContinuoNet</a>',
+             f'<a href="https://github.com/cbassuarez/continuonet/tree/{tag}">{label}</a>')
+        edit(files, 'index.html', 'continuonet/blob/main/player/SOURCES.md',
+             f'continuonet/blob/{tag}/player/SOURCES.md')
     # Smoke checks against the actual worker and player, independent of the
     # static output writer. No local examples, diagnostic routes or feedback.
     for name,raw in files.items():
@@ -83,6 +95,8 @@ def assemble(site, player, repo):
     release = dict(name=manifest['name'],checkpoint=manifest['sha256'],archive=serve.sha(archive),
                    model='https://huggingface.co/'+repo,editor=serve.SITE_REFERENCE,
                    bytes=size,members=members,version=key,assets=assets)
+    if release_version:
+        release['releaseVersion'] = release_version
     files['release.json'] = (json.dumps(release,indent=2)+'\n').encode()
     return files,release
 

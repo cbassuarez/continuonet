@@ -1,6 +1,6 @@
-<video controls playsinline preload="metadata" width="100%" src="{HUB}/resolve/main/passacaglia-r183.mp4?v=66453f0ccdf2"></video>
+<video controls playsinline preload="metadata" width="100%" src="{HUB}/resolve/9214b75bd6535f211be1426ee34cb24a291f3249/passacaglia-r183.mp4"></video>
 
-**[Four organ variations on Bach’s Passacaglia in C minor, BWV 582]({HUB}/resolve/main/passacaglia-r183.mp4?v=66453f0ccdf2)** · [Open the saved take and compare the four openings](https://github.com/cbassuarez/continuonet#continuonet)
+**[Four organ variations on Bach’s Passacaglia in C minor, BWV 582]({HUB}/resolve/9214b75bd6535f211be1426ee34cb24a291f3249/passacaglia-r183.mp4)** · [Open the saved take and compare the four openings](https://github.com/cbassuarez/continuonet/tree/v1.0.0#continuonet)
 
 Bach wrote the eight-bar bass. We added figures and ContinuoNet improvised the upper parts. Listen at **0:45** and **1:08**. Over the same low C, the organ holds a chord the first time. The next time, one voice dips to G and climbs back.
 

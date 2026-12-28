@@ -1,0 +1,15 @@
+"""Public releases are bound to exact player bytes, independently of web caching."""
+
+# Append new releases here. Existing versions always identify the same archive.
+RELEASES = {
+    '1.0.0': ('ContinuoNet R183', '83c36fb0ada0b8db32fcabeb294490c05c0130bd9c6615272fef6ae52bfca919'),
+}
+
+
+def public_version(name, archive):
+    for version, (label, digest) in RELEASES.items():
+        if digest == archive:
+            if name != label:
+                raise ValueError('Archive has the wrong research checkpoint name')
+            return version
+    return None

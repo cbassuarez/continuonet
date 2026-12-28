@@ -43,8 +43,17 @@ try {
   page.on('requestfailed',r=>{if(!r.url().includes('favicon'))console.warn('Failed',r.url().split('?')[0],r.failure());});
   const score = '#k=C&m=4%2F4&n=1&b=C3*4+%7C+F3*4+%7C+G3*4+%7C+C3*4&i=harpsichord&e=1&q=150';
   const ready = async () => page.waitForSelector('html:not(.loading) body:not([aria-busy])',{timeout:70000});
+  const checkRelease = async () => {
+    if (!meta.releaseVersion) return;
+    const about = await page.$eval('#about p a', a => [a.textContent, a.href]);
+    assert.deepEqual(about, [
+      `ContinuoNet ${meta.releaseVersion} (${meta.name.split(' ').at(-1)})`,
+      `https://github.com/cbassuarez/continuonet/tree/v${meta.releaseVersion}`,
+    ]);
+  };
   await page.goto(origin+base+score);
   await ready();
+  await checkRelease();
   const data=await page.evaluate(async () => {
     const {ask,configuration} = await import(document.querySelector('script[src*="script.js"]').src);
     const config=configuration({passes:1,seed:71102});
@@ -81,6 +90,7 @@ try {
   await page.setOfflineMode(true);
   await page.reload({waitUntil:'domcontentloaded'});
   await ready();
+  await checkRelease();
   await page.select('#preset','Passepied');
   const order = () => page.evaluate(async () => {
     const {configuration, piece} = await import(document.querySelector('script[src*="script.js"]').src);
