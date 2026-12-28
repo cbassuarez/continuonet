@@ -1,0 +1,63 @@
+/* Use the existing editor's grid, paper, type, and control sizes. */
+body.training-open #note, body.training-open #back { display: none !important; }
+body.training-open #scroll { flex: 1 1 0; }
+#training { border-top: 1px solid; margin-top: 6px; padding: 4px 0; }
+#training .tr-line, #training-tools, #tr-grades, #tr-comment {
+  display: flex; align-items: center; gap: 4px 16px; flex-wrap: wrap;
+}
+#training h2 { font-style: italic; }
+#training-tools { min-width: 0; margin-left: auto; }
+#training-tools select { max-width: min(22em, 60vw); }
+#training button:disabled { opacity: .5; }
+#training button:enabled:hover, #tr-live[aria-pressed=true] {
+  text-decoration: underline; text-underline-offset: 4px;
+}
+#training button:enabled, #training-score { color: var(--pen); }
+#tr-review { margin: 6px 0 2px; }
+#tr-live { min-width: 4.2em; }
+#tr-round { width: 7.1em; }
+#tr-target { width: 11em; }
+#tr-grades { gap: 3px; }
+#tr-grades button { padding: 0 .65em; }
+#tr-grades [data-grade="good"], #training-score [data-grade="good"] { color: #236344; }
+#tr-grades [data-grade="bad"] { color: var(--pen); }
+#tr-grades [data-grade=""] { color: var(--ink); }
+#tr-grades [data-grade="good"][aria-pressed="true"] { background: #236344; color: white; }
+#tr-grades [data-grade="bad"][aria-pressed="true"] { background: var(--pen); color: white; }
+#tr-comment { flex: 1 1 15em; gap: 6px; }
+#tr-note { min-width: 0; flex: 1; }
+#training p, #tr-invitation { color: #64564e; font-size: .94em; }
+#training p { margin: 6px 0; text-wrap: pretty; }
+#training kbd { color: var(--ink); font: inherit; }
+#training-score { display: block; touch-action: pan-y; user-select: none; pointer-events: all; }
+#training-score g { cursor: pointer; }
+#training-score rect { fill: currentColor; fill-opacity: 0; }
+#training-score line { stroke: currentColor; stroke-width: 2; opacity: 0; }
+#training-score text { font: bold 19px Georgia, serif; fill: currentColor; stroke: white; stroke-width: 4; paint-order: stroke; }
+#training-score [data-kind="ending"] text { font-size: 16px; }
+#training-score :is([data-grade="good"], [data-grade="bad"]) rect { fill-opacity: .09; }
+#training-score .tr-now rect { fill-opacity: .055; }
+#training-score :is(.tr-now, .tr-selected) line { opacity: 1; }
+#training-score .tr-selected:not(.tr-now) line { stroke-dasharray: 5 3; }
+@media (hover: hover) {
+  #training-score g:hover rect { fill-opacity: .15; }
+  #training-score g:hover line { opacity: 1; }
+}
+@media (max-width: 999px) {
+  #training .tr-line, #training-tools { gap: 4px 10px; }
+  #training-tools { margin-left: 0; }
+  #tr-comment { flex-basis: 100%; }
+}
+@media (max-width: 760px) {
+  #training h2 { font-size: 18px; }
+  #tr-target { flex: 1; min-width: 7.5em; }
+  #tr-live { min-width: auto; }
+  #tr-round { width: 6.7em; }
+  #tr-grades { flex: 1 1 100%; }
+  #tr-grades button { flex: 1; justify-content: center; }
+  #training p span { display: none; }
+}
+@media (max-height: 680px), (max-width: 760px) {
+  body.training-open { height: auto; min-height: 100dvh; }
+  body.training-open #scroll { flex: 1 0 clamp(180px, 32dvh, 300px); }
+}

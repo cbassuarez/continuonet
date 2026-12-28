@@ -1,0 +1,13 @@
+# A chord can answer a rolling hand
+
+When I settle into arpeggiando I want an occasional stroke of the whole hand, a lift and an answer. I can sweep through a chord and gather the return under one hand or turn my wrist back the other way. I might answer a first stroke two harmonies later. I want the ground and the original section to carry on through the gesture, including the next crossing. A steady succession of alternating triples on every bass would tire me too.
+
+## Look at the player first
+
+Count the gestures we already hear in the R161 development readings. Follow the actual attacks, the attacks within 60 ms, the initial block, the interior added keys and the trained spread. Distinguish moving up then down without repeating the top from playing the top again after a real lift. Count time between uprights, the shape of a run on either side, free space, location within its section, the amount of time occupied by identical circuits and the number of changes of hand. Separate the full waves from the other cantabile answers and the three-stroke R069. Use ordinary R153 development inputs. Preserve requests which fail to give an arpeggio. Leave the new R161 changes-of-length test, the post-training and practice examples, blind studies and private references alone.
+
+## Investigate one or two short answers
+
+Look for combinations of two or three adjacent skips sweeping through the register of a compact triad. At least six complete contacts in a stable local harmony are needed for an out-and-return stroke. Check both directions. The answer can include a dyad gathered at once as it comes back. Keep both edges in place, reserve the beginning and release, preserve every ongoing voice, all registered entry, group, motion and ending decisions, all previously accepted brushes and landings. Check the actual attack and finger reset times. Estimate the limits from the ordinary clock before involving the solver. Record which limits, including history, make an expressive attack impossible. Separate a continuous hand motion from a change of harmony or a by-product of the event clock. Keep a small number of related strokes over several harmonies. Do not decide on a fresh style for each bass note.
+
+Compare the ordinary free clock with these playing choices, including varieties that the present hand cannot take. Timing from R162 has small and uncertain transfer. Leave its forecast out of this study. The earlier brush study did not establish a rate of incidence in historical or recorded continuo. Preserve all measured source restrictions. A hand choice is an interpretation. Test any new choice on the ordinary reader and sampler in subsequent rounds.

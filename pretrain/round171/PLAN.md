@@ -1,0 +1,19 @@
+# After leaving a register, what will the hand do?
+
+```text
+At the break between two phrases I may keep the next chord near the old one, leave a little silence to reach the new octave, or change register on very few fingers. If I leave out a note, do I bring a third finger down just after the others, or let the two voices stand? I want to hear the first moment and the settling of the new hand separately. Does the way I have just played tell me anything about which gesture comes next?
+```
+
+The earlier [audit](../round166/README.md) found that over half of the player's distant thin grips filled out later. Test the corresponding measurement on the same credited local ACoRD source and the same alignment and work partitions as [R022](../round022/movement/README.md). That corpus provides bass and other key contacts. It gives neither finger assignment nor an instruction to change register at a clause. There are five previously examined works and seven musicians, each playing five takes per work. Nothing here constitutes fresh listener evidence.
+
+## Measurement before fitting
+
+Keep the original 120 ms postures and travel of at least five semitones in midpoint. Condition the primary comparison on those actual distant joins, leaving the original nearby decision untouched. A 45–250 ms clear space in the upper hand takes precedence as a breath. Among the remainder distinguish a full arrival at observation from a thin one. For a thin arrival look for a subsequent simultaneous grip of at least three distinct upper pitches within a 16-semitone span, held together for at least 35 ms. Stop 75 ms before the next bass anchor or 750 ms after arrival, whichever is earlier. Require a valid next anchor and at least 240 ms between anchors, at most four seconds, no break in the score. Use the same window requirement for the other decisions. Report thin cases that stay light separately from literal two-pitch support. Also count any fill without a minimum hold and one that survives 70 ms. An unsupported 120 ms snapshot alone cannot establish where all the fingers went.
+
+## Predictors and controls
+
+Use only the incoming score, the preceding hand and older observed transitions available at R022's decision point. No part of the unseen next bass time, breath, delayed voice or arrival grip enters those inputs. For a rival, expose whether an earlier thin hand filled out, delayed by two positions so the closing anchor has already occurred. Retain the ordered steps, including gaps where labels are unavailable. No user case, feedback, new recording, generated exercise, held listener example or independent post-training bank enters the fit.
+
+Use a constant distribution, the existing current-grip and recent R022 priors conditioned on travel with training-only fill rate, refits on score, incoming posture, the two previous moves and past delayed fills. Compare the latter to an older-state recurrence and 8-bit backward rounding at the same update and regularization budgets. Use permuted labels and a history exchange across performers as controls. Work 1–3 training, 4 update and penalty choice, work 5 held until the choices are frozen. Each player has equal mass, then each represented work and take within it, then each eligible join within a take. Report the number without exposure. Use log loss in nats, calibration by class, decisions changing after int8 weight storage, downbeats, annotated versus estimated anchors and performer reversals. Test the old strategy with its original hard-threshold measurement as a separate check. Provide gradient and causal prefix checks.
+
+This is an offline study. A proposed policy must transfer to actual alternative hands, preserve written intervals, ties, bass, exits, rhythm and physical checks, and beat simpler rivals before it could enter the shared reader. Preserve all failed comparisons. Do not ship a classifier on the strength of conditional observations.

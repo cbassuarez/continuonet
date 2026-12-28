@@ -1,0 +1,111 @@
+{
+ "accepted": {
+  "archive": "17930332b76222bc6fa1cf438285b03e1521faa91eb090478ff212122af8c747",
+  "bridge": 220,
+  "contacts": 14473,
+  "invalid": {
+   "error": "ValueError: unknown figure",
+   "note": 1
+  },
+  "ledgers": "daf360f565c91bad27809441b1039d5984ba546f5a77097205297b3e85f773b0",
+  "native": 185,
+  "parent": "bafd476796cacc2271b9540b4e5d3b2cd185413ad2664d59e2ea288ba94f56d3",
+  "responses": "1f317c82c3d35dd7311164eb8ac0c4031951327ffb95ffd807230c1d09e399eb"
+ },
+ "archive": "17930332b76222bc6fa1cf438285b03e1521faa91eb090478ff212122af8c747",
+ "browser": {
+  "cases": 8,
+  "contacts": 417,
+  "maxReplayMs": 2.4992499999987317,
+  "routes": 615,
+  "session": "d4211f637dfd7016b227a50c5b930703a73928c4f1d21ea56d5df7ae27cea1bd",
+  "witness": 47
+ },
+ "changedControls": [
+  "Am7-sicilienne-fixed",
+  "Am7-sicilienne-light",
+  "Am7-sicilienne-meter",
+  "Am7-sicilienne-zero"
+ ],
+ "failedDirection": {
+  "case": "stress-164",
+  "earlier": [
+   [
+    2,
+    3,
+    "cantizans",
+    2,
+    70,
+    71
+   ]
+  ],
+  "finalBass": 54,
+  "finalGrip": [
+   66,
+   70,
+   73
+  ],
+  "hold": [
+   6
+  ],
+  "later": [
+   [
+    2,
+    3,
+    "tenorizans",
+    2,
+    73,
+    71
+   ]
+  ]
+ },
+ "regression": {
+  "bad": 1,
+  "calls": 400,
+  "holds": 403,
+  "identical": 210,
+  "marks": 220,
+  "meters": {
+   "2/4": 381,
+   "3/4": 13,
+   "4/4": 5,
+   "6/8": 1
+  }
+ },
+ "streams": {
+  "answers": 12,
+  "audible": 25,
+  "changed": 12,
+  "contacts": 8142,
+  "fromUnique": 58,
+  "marks": 0,
+  "multiChanged": 2,
+  "multiple": 10,
+  "passes": 29,
+  "pitch": 11,
+  "stages": 116,
+  "toUnique": 70
+ },
+ "suspensions": {
+  "fixed": {
+   "contacts": 1480,
+   "displaced": 191,
+   "dyads": 34,
+   "holds": 44,
+   "initial": 280,
+   "preserved": 2,
+   "recovered": 9,
+   "refused": 1,
+   "requests": 12
+  },
+  "new": {
+   "contacts": 1998,
+   "dyads": 45,
+   "holds": 45,
+   "preserved": 10,
+   "recovered": 23,
+   "refused": 3,
+   "requests": 36
+  }
+ }
+}

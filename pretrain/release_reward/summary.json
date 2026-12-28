@@ -1,0 +1,803 @@
+{
+  "checkpoint": "87834deebbb4c594e68d986945915528cfd8982c3e327090bcd638accd15e560",
+  "bank_sha256": "e54994332e2b7892947b8803532b436fbc14c3a2a35e7a6157584832a602a215",
+  "order": [
+    "total",
+    "form",
+    "one",
+    "seq",
+    "pace"
+  ],
+  "no_op_exact": 72,
+  "overall": {
+    "requests": 72,
+    "joint": 72,
+    "stock_only": 0,
+    "zero_only": 0,
+    "both_refused": 0,
+    "stock": {
+      "keys": 7966,
+      "events": 1328,
+      "logged_id_mismatches": 1,
+      "reward": [
+        0.3985499090042002,
+        0.4680435950156604,
+        0.5154281514168052,
+        0.14095755346860958,
+        0.45987618958602045
+      ],
+      "logged_total": 0.3985946446987071,
+      "mean_effective": 6.2701027832282055,
+      "pooled_effective": 11.626027183179884
+    },
+    "zero": {
+      "keys": 7888,
+      "events": 1328,
+      "logged_id_mismatches": 1,
+      "reward": [
+        0.39963052280444844,
+        0.4709569967566949,
+        0.5195944427288794,
+        0.14193552105917784,
+        0.4587253735653634
+      ],
+      "logged_total": 0.3996833683213065,
+      "mean_effective": 6.3666495889793,
+      "pooled_effective": 11.66720355396325
+    },
+    "mean_delta": -0.0010806138002482507,
+    "changed": {
+      "midi": 49,
+      "notes": 49,
+      "actions": 49,
+      "pitches": 46,
+      "attacks": 46,
+      "releases": 48,
+      "pitchCounts": 26,
+      "clock": 47,
+      "fingers": 49,
+      "registration": 0,
+      "observed": 26,
+      "proposals": 52,
+      "bass": 0
+    },
+    "same_midi": 23,
+    "proposals_changed_same_midi": 4,
+    "exact_key_events_added": 1561,
+    "exact_key_events_removed": 1483,
+    "higher": 29,
+    "lower": 20,
+    "tied": 23
+  },
+  "mean_family_delta": -0.0010806138002482507,
+  "family_bootstrap95": [
+    -0.0043490606466222576,
+    0.0025005804261980223
+  ],
+  "effective_ratios": {
+    "pooled_effective": 0.9964707592018159,
+    "mean_effective": 0.9848355395719882
+  },
+  "families": {
+    "plunge": {
+      "requests": 6,
+      "joint": 6,
+      "stock_only": 0,
+      "zero_only": 0,
+      "both_refused": 0,
+      "stock": {
+        "keys": 557,
+        "events": 96,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.39930906990618514,
+          0.40864399540049284,
+          0.4735013640813068,
+          0.13213899125544049,
+          0.513489808924742
+        ],
+        "logged_total": 0.3993090699061851,
+        "mean_effective": 5.2625504661426294,
+        "pooled_effective": 9.02946678176943
+      },
+      "zero": {
+        "keys": 561,
+        "events": 96,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.4018598214300857,
+          0.40137221984298327,
+          0.4754008682272832,
+          0.1336397411452879,
+          0.5213737910793717
+        ],
+        "logged_total": 0.4018598214300857,
+        "mean_effective": 5.377511836370012,
+        "pooled_effective": 9.38303697158379
+      },
+      "mean_delta": -0.002550751523900561,
+      "changed": {
+        "midi": 4,
+        "notes": 4,
+        "actions": 4,
+        "pitches": 4,
+        "attacks": 4,
+        "releases": 4,
+        "pitchCounts": 4,
+        "clock": 4,
+        "fingers": 4,
+        "registration": 0,
+        "observed": 2,
+        "proposals": 4,
+        "bass": 0
+      },
+      "same_midi": 2,
+      "proposals_changed_same_midi": 0,
+      "exact_key_events_added": 92,
+      "exact_key_events_removed": 96,
+      "higher": 2,
+      "lower": 2,
+      "tied": 2
+    },
+    "embroider": {
+      "requests": 6,
+      "joint": 6,
+      "stock_only": 0,
+      "zero_only": 0,
+      "both_refused": 0,
+      "stock": {
+        "keys": 633,
+        "events": 112,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.3938539096345346,
+          0.4843956967795637,
+          0.5464375736049926,
+          0.14383111635401627,
+          0.4243959711696019
+        ],
+        "logged_total": 0.3938539096345346,
+        "mean_effective": 7.266815424607767,
+        "pooled_effective": 11.703159857310114
+      },
+      "zero": {
+        "keys": 638,
+        "events": 112,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.39393491473469505,
+          0.48857033956810353,
+          0.5378292157251608,
+          0.14841844425306347,
+          0.42417115111612813
+        ],
+        "logged_total": 0.39393491473469505,
+        "mean_effective": 6.817544265742368,
+        "pooled_effective": 11.116152399447428
+      },
+      "mean_delta": -8.100510016049538e-05,
+      "changed": {
+        "midi": 4,
+        "notes": 4,
+        "actions": 4,
+        "pitches": 3,
+        "attacks": 3,
+        "releases": 4,
+        "pitchCounts": 3,
+        "clock": 3,
+        "fingers": 4,
+        "registration": 0,
+        "observed": 3,
+        "proposals": 5,
+        "bass": 0
+      },
+      "same_midi": 2,
+      "proposals_changed_same_midi": 1,
+      "exact_key_events_added": 136,
+      "exact_key_events_removed": 141,
+      "higher": 2,
+      "lower": 2,
+      "tied": 2
+    },
+    "offset": {
+      "requests": 6,
+      "joint": 6,
+      "stock_only": 0,
+      "zero_only": 0,
+      "both_refused": 0,
+      "stock": {
+        "keys": 613,
+        "events": 96,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.4009539349041407,
+          0.3770513052301155,
+          0.485960979613228,
+          0.12332035475381388,
+          0.5309710806070735
+        ],
+        "logged_total": 0.4009539349041408,
+        "mean_effective": 5.630618358400442,
+        "pooled_effective": 9.035638208933992
+      },
+      "zero": {
+        "keys": 573,
+        "events": 96,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.41135592902008417,
+          0.4547891404364875,
+          0.5065153653414763,
+          0.1259200751055879,
+          0.5107358676308766
+        ],
+        "logged_total": 0.4113559290200841,
+        "mean_effective": 6.00680348315445,
+        "pooled_effective": 9.574394087147795
+      },
+      "mean_delta": -0.010401994115943372,
+      "changed": {
+        "midi": 4,
+        "notes": 4,
+        "actions": 4,
+        "pitches": 4,
+        "attacks": 4,
+        "releases": 4,
+        "pitchCounts": 2,
+        "clock": 4,
+        "fingers": 4,
+        "registration": 0,
+        "observed": 2,
+        "proposals": 4,
+        "bass": 0
+      },
+      "same_midi": 2,
+      "proposals_changed_same_midi": 0,
+      "exact_key_events_added": 191,
+      "exact_key_events_removed": 151,
+      "higher": 3,
+      "lower": 1,
+      "tied": 2
+    },
+    "crest": {
+      "requests": 6,
+      "joint": 6,
+      "stock_only": 0,
+      "zero_only": 0,
+      "both_refused": 0,
+      "stock": {
+        "keys": 670,
+        "events": 112,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.3875270630259397,
+          0.5545824546963299,
+          0.4912112625205311,
+          0.13975909105280937,
+          0.405568725898883
+        ],
+        "logged_total": 0.38752706302593964,
+        "mean_effective": 5.988286935900792,
+        "pooled_effective": 9.778223220337692
+      },
+      "zero": {
+        "keys": 670,
+        "events": 112,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.3874925014949151,
+          0.5543904461906376,
+          0.4912112625205311,
+          0.13975909105280937,
+          0.405568725898883
+        ],
+        "logged_total": 0.38749250149491504,
+        "mean_effective": 5.988286935900792,
+        "pooled_effective": 9.778223220337692
+      },
+      "mean_delta": 3.456153102461094e-05,
+      "changed": {
+        "midi": 3,
+        "notes": 3,
+        "actions": 3,
+        "pitches": 2,
+        "attacks": 2,
+        "releases": 3,
+        "pitchCounts": 0,
+        "clock": 3,
+        "fingers": 3,
+        "registration": 0,
+        "observed": 0,
+        "proposals": 5,
+        "bass": 0
+      },
+      "same_midi": 3,
+      "proposals_changed_same_midi": 2,
+      "exact_key_events_added": 46,
+      "exact_key_events_removed": 46,
+      "higher": 3,
+      "lower": 0,
+      "tied": 3
+    },
+    "retrace": {
+      "requests": 6,
+      "joint": 6,
+      "stock_only": 0,
+      "zero_only": 0,
+      "both_refused": 0,
+      "stock": {
+        "keys": 706,
+        "events": 112,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.41394204236117593,
+          0.5082897348116809,
+          0.5198601526893522,
+          0.14285303663020477,
+          0.47705065664787344
+        ],
+        "logged_total": 0.41394204236117593,
+        "mean_effective": 5.826678044377047,
+        "pooled_effective": 10.14727043367449
+      },
+      "zero": {
+        "keys": 691,
+        "events": 112,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.41439076499315225,
+          0.5267706320511428,
+          0.5172371886858776,
+          0.14020937457981275,
+          0.47262207305068243
+        ],
+        "logged_total": 0.41439076499315236,
+        "mean_effective": 6.06658243938849,
+        "pooled_effective": 9.731302060892537
+      },
+      "mean_delta": -0.0004487226319764189,
+      "changed": {
+        "midi": 5,
+        "notes": 5,
+        "actions": 5,
+        "pitches": 5,
+        "attacks": 5,
+        "releases": 5,
+        "pitchCounts": 2,
+        "clock": 5,
+        "fingers": 5,
+        "registration": 0,
+        "observed": 3,
+        "proposals": 5,
+        "bass": 0
+      },
+      "same_midi": 1,
+      "proposals_changed_same_midi": 0,
+      "exact_key_events_added": 263,
+      "exact_key_events_removed": 248,
+      "higher": 3,
+      "lower": 2,
+      "tied": 1
+    },
+    "pedestal": {
+      "requests": 6,
+      "joint": 6,
+      "stock_only": 0,
+      "zero_only": 0,
+      "both_refused": 0,
+      "stock": {
+        "keys": 666,
+        "events": 96,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.3630657486588232,
+          0.5171419477597253,
+          0.46579033568998623,
+          0.13276643201807262,
+          0.3773593872920464
+        ],
+        "logged_total": 0.3630657486588232,
+        "mean_effective": 5.659213198839451,
+        "pooled_effective": 9.308152363178447
+      },
+      "zero": {
+        "keys": 640,
+        "events": 96,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.34976289956271334,
+          0.4344319029416519,
+          0.4855260488286965,
+          0.13763974789726094,
+          0.36914516434848405
+        ],
+        "logged_total": 0.34976289956271334,
+        "mean_effective": 6.112137195163158,
+        "pooled_effective": 10.717883706768204
+      },
+      "mean_delta": 0.013302849096109848,
+      "changed": {
+        "midi": 5,
+        "notes": 5,
+        "actions": 5,
+        "pitches": 5,
+        "attacks": 5,
+        "releases": 5,
+        "pitchCounts": 4,
+        "clock": 5,
+        "fingers": 5,
+        "registration": 0,
+        "observed": 4,
+        "proposals": 5,
+        "bass": 0
+      },
+      "same_midi": 1,
+      "proposals_changed_same_midi": 0,
+      "exact_key_events_added": 189,
+      "exact_key_events_removed": 163,
+      "higher": 3,
+      "lower": 2,
+      "tied": 1
+    },
+    "slope": {
+      "requests": 6,
+      "joint": 6,
+      "stock_only": 0,
+      "zero_only": 0,
+      "both_refused": 0,
+      "stock": {
+        "keys": 743,
+        "events": 144,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.44067218590721874,
+          0.44811750935514905,
+          0.6237285029519523,
+          0.17598407582800243,
+          0.5025657030549512
+        ],
+        "logged_total": 0.4406721859072188,
+        "mean_effective": 8.883612155188896,
+        "pooled_effective": 13.379825019962116
+      },
+      "zero": {
+        "keys": 744,
+        "events": 144,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.4469164265255161,
+          0.4802114559092228,
+          0.6235416812293444,
+          0.1758023261244496,
+          0.5039272750491428
+        ],
+        "logged_total": 0.44691642652551605,
+        "mean_effective": 8.902382656001137,
+        "pooled_effective": 13.262326143937235
+      },
+      "mean_delta": -0.006244240618297296,
+      "changed": {
+        "midi": 4,
+        "notes": 4,
+        "actions": 4,
+        "pitches": 3,
+        "attacks": 3,
+        "releases": 4,
+        "pitchCounts": 2,
+        "clock": 3,
+        "fingers": 4,
+        "registration": 0,
+        "observed": 1,
+        "proposals": 4,
+        "bass": 0
+      },
+      "same_midi": 2,
+      "proposals_changed_same_midi": 1,
+      "exact_key_events_added": 84,
+      "exact_key_events_removed": 85,
+      "higher": 2,
+      "lower": 2,
+      "tied": 2
+    },
+    "delayed": {
+      "requests": 6,
+      "joint": 6,
+      "stock_only": 0,
+      "zero_only": 0,
+      "both_refused": 0,
+      "stock": {
+        "keys": 789,
+        "events": 112,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.3637776528356251,
+          0.3545896441723189,
+          0.45808426791392365,
+          0.13264974550578773,
+          0.45601516128657743
+        ],
+        "logged_total": 0.3637776528356251,
+        "mean_effective": 4.687139829629057,
+        "pooled_effective": 7.221474394379646
+      },
+      "zero": {
+        "keys": 789,
+        "events": 112,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.3632006799608469,
+          0.3546711230048185,
+          0.4552050563568221,
+          0.13245588085892332,
+          0.45601516128657743
+        ],
+        "logged_total": 0.3632006799608469,
+        "mean_effective": 4.687139829629057,
+        "pooled_effective": 7.102249071696683
+      },
+      "mean_delta": 0.000576972874778194,
+      "changed": {
+        "midi": 5,
+        "notes": 5,
+        "actions": 5,
+        "pitches": 5,
+        "attacks": 5,
+        "releases": 4,
+        "pitchCounts": 0,
+        "clock": 5,
+        "fingers": 5,
+        "registration": 0,
+        "observed": 1,
+        "proposals": 5,
+        "bass": 0
+      },
+      "same_midi": 1,
+      "proposals_changed_same_midi": 0,
+      "exact_key_events_added": 59,
+      "exact_key_events_removed": 59,
+      "higher": 2,
+      "lower": 3,
+      "tied": 1
+    },
+    "glide": {
+      "requests": 6,
+      "joint": 6,
+      "stock_only": 0,
+      "zero_only": 0,
+      "both_refused": 0,
+      "stock": {
+        "keys": 623,
+        "events": 112,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.39656717694263005,
+          0.4654571148661735,
+          0.5327807814448849,
+          0.1407659132101207,
+          0.44795096938465745
+        ],
+        "logged_total": 0.3965671769426301,
+        "mean_effective": 6.463849284083567,
+        "pooled_effective": 10.110417762951245
+      },
+      "zero": {
+        "keys": 611,
+        "events": 112,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.3925344849977404,
+          0.4488313758501557,
+          0.5422458269912456,
+          0.14290178360360986,
+          0.4396267999688635
+        ],
+        "logged_total": 0.39253448499774035,
+        "mean_effective": 6.655952805798338,
+        "pooled_effective": 10.429180885681284
+      },
+      "mean_delta": 0.004032691944889727,
+      "changed": {
+        "midi": 5,
+        "notes": 5,
+        "actions": 5,
+        "pitches": 5,
+        "attacks": 5,
+        "releases": 5,
+        "pitchCounts": 2,
+        "clock": 5,
+        "fingers": 5,
+        "registration": 0,
+        "observed": 2,
+        "proposals": 5,
+        "bass": 0
+      },
+      "same_midi": 1,
+      "proposals_changed_same_midi": 0,
+      "exact_key_events_added": 105,
+      "exact_key_events_removed": 93,
+      "higher": 5,
+      "lower": 0,
+      "tied": 1
+    },
+    "inward": {
+      "requests": 6,
+      "joint": 6,
+      "stock_only": 0,
+      "zero_only": 0,
+      "both_refused": 0,
+      "stock": {
+        "keys": 538,
+        "events": 96,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.4194736001217456,
+          0.5305907452864635,
+          0.5277621729126983,
+          0.128039191693767,
+          0.4856085975680078
+        ],
+        "logged_total": 0.41947360012174567,
+        "mean_effective": 6.3351737830174795,
+        "pooled_effective": 10.36082420050654
+      },
+      "zero": {
+        "keys": 546,
+        "events": 96,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.42502458308589763,
+          0.5585864879359609,
+          0.5257803355753378,
+          0.12762793927030633,
+          0.4880658136648502
+        ],
+        "logged_total": 0.4250245830858977,
+        "mean_effective": 6.3375681436351226,
+        "pooled_effective": 10.42451153406589
+      },
+      "mean_delta": -0.005550982964152028,
+      "changed": {
+        "midi": 3,
+        "notes": 3,
+        "actions": 3,
+        "pitches": 3,
+        "attacks": 3,
+        "releases": 3,
+        "pitchCounts": 1,
+        "clock": 3,
+        "fingers": 3,
+        "registration": 0,
+        "observed": 2,
+        "proposals": 3,
+        "bass": 0
+      },
+      "same_midi": 3,
+      "proposals_changed_same_midi": 0,
+      "exact_key_events_added": 44,
+      "exact_key_events_removed": 52,
+      "higher": 0,
+      "lower": 3,
+      "tied": 3
+    },
+    "circling": {
+      "requests": 6,
+      "joint": 6,
+      "stock_only": 0,
+      "zero_only": 0,
+      "both_refused": 0,
+      "stock": {
+        "keys": 689,
+        "events": 112,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.37534452035713844,
+          0.48172765037672544,
+          0.5468970685609172,
+          0.15087315255010006,
+          0.3750556879405766
+        ],
+        "logged_total": 0.3753445203571385,
+        "mean_effective": 6.8438914364513295,
+        "pooled_effective": 10.536796546539447
+      },
+      "zero": {
+        "keys": 695,
+        "events": 112,
+        "logged_id_mismatches": 0,
+        "reward": [
+          0.3834943118331182,
+          0.5176018434962859,
+          0.55311171702948,
+          0.1497289659404061,
+          0.3769927290047303
+        ],
+        "logged_total": 0.38349431183311816,
+        "mean_effective": 6.903114584989481,
+        "pooled_effective": 10.455570608866504
+      },
+      "mean_delta": -0.00814979147597969,
+      "changed": {
+        "midi": 1,
+        "notes": 1,
+        "actions": 1,
+        "pitches": 1,
+        "attacks": 1,
+        "releases": 1,
+        "pitchCounts": 1,
+        "clock": 1,
+        "fingers": 1,
+        "registration": 0,
+        "observed": 1,
+        "proposals": 1,
+        "bass": 0
+      },
+      "same_midi": 5,
+      "proposals_changed_same_midi": 0,
+      "exact_key_events_added": 55,
+      "exact_key_events_removed": 61,
+      "higher": 0,
+      "lower": 1,
+      "tied": 5
+    },
+    "answer": {
+      "requests": 6,
+      "joint": 6,
+      "stock_only": 0,
+      "zero_only": 0,
+      "both_refused": 0,
+      "stock": {
+        "keys": 739,
+        "events": 128,
+        "logged_id_mismatches": 1,
+        "reward": [
+          0.42811200339524574,
+          0.4859353414531855,
+          0.5131233550178873,
+          0.14850954077117987,
+          0.5224825252572559
+        ],
+        "logged_total": 0.428648831729328,
+        "mean_effective": 6.393404482100007,
+        "pooled_effective": 9.587049917885277
+      },
+      "zero": {
+        "keys": 730,
+        "events": 128,
+        "logged_id_mismatches": 1,
+        "reward": [
+          0.4255989560146172,
+          0.4312569938528892,
+          0.5215287462352971,
+          0.14912288287861655,
+          0.5364599306857725
+        ],
+        "logged_total": 0.4262331022169136,
+        "mean_effective": 6.544770891979188,
+        "pooled_effective": 9.897410333160693
+      },
+      "mean_delta": 0.0025130473806284728,
+      "changed": {
+        "midi": 6,
+        "notes": 6,
+        "actions": 6,
+        "pitches": 6,
+        "attacks": 6,
+        "releases": 6,
+        "pitchCounts": 5,
+        "clock": 6,
+        "fingers": 6,
+        "registration": 0,
+        "observed": 5,
+        "proposals": 6,
+        "bass": 0
+      },
+      "same_midi": 0,
+      "proposals_changed_same_midi": 0,
+      "exact_key_events_added": 297,
+      "exact_key_events_removed": 288,
+      "higher": 4,
+      "lower": 2,
+      "tied": 0
+    }
+  }
+}

@@ -1,0 +1,98 @@
+---
+license: other
+license_name: component-specific-terms
+license_link: LICENSE.md
+language:
+- en
+tags:
+- symbolic-music
+- figured-bass
+- music-generation
+- numpy
+- midi
+- reinforcement-learning
+---
+
+# ContinuoNet · R{ROUND}
+
+[Play in the browser](https://cbassuarez.com/labs/continuonet/) · [Download the reader and weights](./player.zip) · [Source credits](./SOURCES.md) · [Evaluation](./evaluation.json)
+
+ContinuoNet plays the keyboard part above a figured bass. Write a bass line, add figures where you want particular intervals, and choose a tempo and instrument. The player supplies an upper part, deciding when to strike or release each key, which fingers to use and how a gesture continues into the next harmony.
+
+Play the same line again with a different seed to hear another reading. A repeated bass gives the player a second kind of choice. It can keep something from the first statement, vary its response, or leave space. The performance record lets you follow these decisions down to individual key contacts.
+
+This research release by Seb Suarez runs locally on CPU in Python or in a browser worker. The model produces symbolic performance data. The web instrument supplies the harpsichord and organ sounds separately.
+
+## What changed in this version
+
+In D minor an unfigured F may call for F–A–C. Earlier readers could quietly replace that C with D, turning the harmony into a sixth chord. The player now checks for that substitution while respecting a written sixth. It can also make room for a prepared fourth by holding two upper keys through a change of bass, then stepping down to the third. Recent work on meter and ornament looks at the previous bar and whether a flourish would repeat the same block of attacks.
+
+## Try four bars
+
+Download `player.zip` and check its SHA-256 against [SHA256SUMS](./SHA256SUMS). This archive contains Python code and numeric weights. Review it before running. Use Python 3.14 and NumPy 2.4.2 in a clean environment with assertions enabled.
+
+```sh
+python -m pip install numpy==2.4.2
+python -m zipfile -e player.zip player
+cd player
+```
+
+Run the following in that directory.
+
+```python
+import hashlib
+import reader
+
+take = reader.chains(
+    text="C3*4 | F3*4 | G3*4 | C3*4",
+    key="C", meter="4/4", bpm=84, passes=1,
+    instrument="harpsichord", seed=71102,
+)
+midi = reader.verified24(take)
+performance = reader.performance(take)
+print(len(performance["contacts"]), hashlib.sha256(midi).hexdigest())
+```
+
+The four notes last four quarter notes each. For a first-inversion triad, try replacing `F3*4` with `F3:6*4`. Keep the seed fixed to compare readings. A call can raise `reader.NoReading` if the player cannot verify a performance.
+
+For this build the original example produced **{CONTACTS} contacts** and MIDI SHA-256 `{MIDI}`. [The example script](./example.py) also checks the archive digest. Browser code and Python call the same reader. Browser score editing, repeated sections, rests, registration and saved-take timing are handled by the lab adapter.
+
+## How the player learns
+
+A proposed gesture must fit the sounding keys, the other hand and the next move. Several learned components contribute to the proposal. Explicit checks can reject it and keep the earlier reading.
+
+- A conditional pitch model learned to choose the next grip from observed keyboard playing. Its original five-work split trained on three works, selected settings on a fourth and tested on the fifth. A performer can occur in more than one split.
+- A 32-unit gated recurrent network reads the history of issued gestures and produces 24 gesture scores. Four small learned corrections affect phrase, strand, gesture and touch choices. The historical REINFORCE trainer compared each of seven rollouts with the mean of the other six on the same score. The reward combined variation form, gesture frequency, gesture pairs at several distances and pacing. The deployed corrections use half the selected update.
+- A second recurrent model predicts rhythmic groupings and hand activity. Its training used 19,548 written pulses from 60 work groups and 7,991 performed pulses from three ACoRD works. Performed material had 35% of the training weight. Gradients spanned 24 pulses at a time, with state carried onward. The player can consult eight completed bars and the current prefix. The 8,320-parameter predictor stores signed eight-bit matrix values with floating-point scales and biases.
+
+The archive also contains indexed gestures, calibration data, hand solvers, and timing and voicing rules. A count of any one network describes only that component. The supplied code supports inference. Reproducing every historical fit requires the source datasets and research environment.
+
+## Size and precision
+
+The release stores the touch examples as numeric columns, preserving all 9,166 windows and 29,240 notes. The same example identifiers and source references are restored at load time. On R165, quantizing the four reinforcement adjustments to eight bits saved 7,560 bytes before loader overhead. Across 60 requests the MIDI stayed identical, but the timing measurements showed no clear speed gain. Those four matrices keep their original precision.
+
+## What was tested
+
+**Release checks.** {CHECKS}
+
+**Written harmony.** The R168 correction removed 29 unintended substitutions in 128 requests from eight new exercise families. The other 99 produced identical MIDI, as did all 96 separate written controls. A preserved interval can still be hard to hear.
+
+**Prepared fourths.** In 36 new requests on harpsichord and organ the R172 reader kept all 10 previously playable readings, recovered 23 of 26 refusals and still declined three. These exercises targeted one specific difficulty. The result is not an overall success rate.
+
+**Returning to a section.** In 60 R167 tests of an A–B–A form, the returning A could refer to the earlier A while still using the hand position at the end of B. Changing which section supplied that memory changed 33 final performances. Ten clocks changed as well. The comparison measures the effect of the history supplied to the reader. It cannot isolate a single remembered note.
+
+**Rhythm prediction.** On 4,102 pulses from the reserved performance work, the joint pulse predictor scored 1.842 nats of macro log loss. Resetting its memory gave 1.957. A performance-only specialist scored 1.782. Lower is better. This work had already been used in earlier project studies. These results measure prediction on that material, with no independent listener judgment.
+
+{POSTTRAIN}
+
+## Limits
+
+The performance corpus covers few works and players. Hand checks constrain a model of reach and contact. A player at a physical instrument may still choose a different fingering. Style and meter can have little audible effect on some inputs. Learned memory can change a forecast while leaving the final gesture identical. In 399 of 400 earlier checks the reader preserved the tested direction or held key. In the remaining B-minor example, correcting a chord changed an interior arrival on B4. The upper voice now descends from C-sharp instead of rising from A-sharp. The final half cadence is unchanged.
+
+The lab can retry a refused reading with a different seed. To reproduce a particular result, record the winning seed, score, settings and reader version or save the take. Timings in a shared browser replay are quantized to 5 ms. Independent runs on different numerical runtimes can disagree.
+
+## Sources and terms
+
+The [ACoRD dataset](https://hdl.handle.net/11234/1-5963) by Adam Štefunko, Suhit Chiruthapudi, Carlos Eduardo Cancino-Chacón and Jan Hajič jr. supplies aligned continuo performances. Its derived models and demonstrations retain CC BY-NC-SA 4.0. The separate piano-variation models derived from [TAVERN](https://github.com/jcdevaney/TAVERN) by Johanna Devaney, Claire Arthur, Nathaniel Condit-Schultz and Kirsten Nisula retain CC BY-SA 4.0.
+
+See [component terms](./LICENSE.md), [sources and modifications](./SOURCES.md), and the credit and edition ledgers in the archive. The archive includes no raw recordings, private exercise prompts, listener notes or feedback database.

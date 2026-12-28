@@ -1,4 +1,4 @@
-"""Pass verified hand history through the existing worker, only on local snapshots."""
+"""Pass verified hand history through the existing worker."""
 from textwrap import indent
 
 
@@ -83,6 +83,17 @@ function appendReading(mine, reading, options) {
       // add() immediately calls tick(). Disable its repeat shortcut before
       // returning, even if there is already a worker job in flight.
       performance.again = null;
+      // A worker can disappear without ever resolving. Never wait in
+      // silence beyond the last committed key or invent a repeated hand.
+      if (!performance.closed && performance.now >= performance.length) {
+        performance.closed = true;
+        later?.cancel();
+        later = null;
+        if (performance.finishJob) drop(performance.finishJob);
+        ending = '';
+        say('The next round was late. Press Play to try again.');
+        return;
+      }
       if (asked || ending || performance.closed) return;
       asked = true;
       const mine = performance;
@@ -116,9 +127,17 @@ function appendReading(mine, reading, options) {
       } finally { asked = false; }
     };
 ''')
-    change('config: configuration({ seed: fresh(), passes: 1 }) }, { first: true });',
-           '''config: { ...configuration({ seed: fresh(), passes: 1 }),
-      continuation: { after: mine.history, keep: null } } }, { first: true });''')
+    change('const result = await ask({ kind: \'realize\', config: configuration({ seed: fresh(), passes: 1 }) }, { first: true });',
+           """mine.finishJob = request({ kind: 'realize', config: { ...configuration({ seed: fresh(), passes: 1 }),
+      continuation: { after: mine.history, keep: null } } }, { first: true });
+    const result = await mine.finishJob.result;
+    mine.finishJob = null;
+    if (mine.closed || performance !== mine) return;""")
+    change('const playing = performance;', """const playing = performance;
+  if (playing?.finishJob) drop(playing.finishJob);""")
+    change('// A slow computer has the rest of a counted piece ready before it begins. An open-ended one can go round again while it waits.',
+           '// Give a slow counted continuation a head start without blocking playback indefinitely.')
+    change('await later.result;', 'await Promise.race([later.result, new Promise(done => setTimeout(done, 6000))]);')
     change('if (turn === turns) mine.end(result, count);',
            'if (turn === turns && performance === mine && !mine.closed) appendReading(mine, result, { count, rounds: 1, last: true });')
     change('if (!performance || ending) return;','if (!performance || ending || performance.closed) return;')

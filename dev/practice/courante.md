@@ -1,0 +1,9 @@
+# Courante in G minor
+
+This original figured bass gives the French courante its own place beside the Italian *Corrente*. The **Model** link points to [Élisabeth Jacquet de La Guerre’s first book of keyboard pieces, 1687](https://imslp.org/wiki/Pieces_de_clavecin%2C_1687_%28Jacquet_de_La_Guerre%2C_Elisabeth%29). It offers a period comparison. Both strains and all their figures were written for this exercise.
+
+Keep six even quarters under the changing accents. A French courante can group them in three pairs or two threes. [Diego Ruenes Rubiales discusses the relation to the steps](https://www.researchcatalogue.net/view/409098/530682/1). The [Indiana University Press study of the French clavecin school](https://publish.iupress.indiana.edu/read/jean-henry-d-anglebert-and-the-seventeenth-century-clavecin-school/section/0f7b8917-6869-468c-8cfb-234e91b6e90f) describes the different signatures Jacquet de La Guerre used for courantes. This exercise keeps 3/2 on the page throughout.
+
+Count the first downbeat after the one-quarter pickup as bar one. A climbs toward B flat major. B answers the dotted rise of A’s third bar with a descent in its fifth bar. In both strains, tap quarters **1, 3, 5** in bar six and **1, 4** in bar seven. The bass changes harmony on the fourth quarter. Listen for the seventh over F in A and the suspended fourth resolving to F sharp over D in B. The final octave moves up in A and down in B. Two notes take five quarters, leaving the sixth to the next pickup at each join.
+
+The exercise has two eight-bar strains, each heard twice. Run `CONTINUONET_ROUND=115 .venv/bin/python -IB dev/practice/courante_test.py` to check the written grouping, repeat memory, pickup alignment, 98 bass entries, viol stops and saved takes on two seeds for each instrument. These checks cover the scheduled performance. The strength of the perceived accents still needs listening.

@@ -1,0 +1,40 @@
+# How much bow is left?
+
+A sustained D on the open sixth string leaves the left hand free. The same pitch class on another string can require a stop, and a held double stop uses one length of hair even when both notes sound. [The scheduler](viol_gesture.py) turns these distinctions into attacks, release times, string identifiers, dynamic requests and changes of bow. The ordinary [string projection](string_player.py) calls it after selecting a playable grip and before committing notes to the player.
+
+## Physical references
+
+* The [Viola da Gamba Society of America’s playing guide, pp. 1–2](https://www.vdgsa.org/_files/ugd/d4b545_fba5a064eaad4df0b0ec9005c26cd76c.pdf) describes seven tied frets, the position of the finger behind the fret, gut and wound strings, a stronger push stroke with an underhand bow, and sparing use of short slurs and double stops. The [society’s comparison](https://www.vdgsa.org/about-the-viol-cello-vs-viol) illustrates the bow hold.
+* [Gamut’s bass viol chart](https://shop.gamutmusic.com/pages/tension-table-bass-viol) gives nominal tension at 68 cm and A415. The six-string example uses the medium gauges, plain or twisted gut above the two silver-wound bass strings. The entries in kg are interpreted as kg-force. [Gambe.de](https://www.gambe.de/bass-viols.html) also describes a 68 cm bass with seven gut frets.
+* [Nelly Poidevin’s bow catalogue](https://www.archets-poidevin.com/en/catalogue-archets/archets-pour-viole-de-gambe/) gives 60 cm of playable hair for the Gbb12 English bass viol bow. This is one plausible instrument setup. Other models differ.
+* [Pacifica’s account of John Dornenburg’s string-contact workshop, p. 5](https://pacificaviols.org/wp-content/uploads/2023/05/Gamba-News-16.7.pdf#page=5) describes shaping contact with the middle finger and relaxing it through a stroke. [Laboratory measurements of minimum bow force on cello strings](https://pubmed.ncbi.nlm.nih.gov/28863554/) motivate treating bow speed and contact force separately. They do not calibrate a viol player.
+
+## Decisions and assumptions
+
+**Stopping a gut string.** The [shared hand geometry](hands.py) places each tied fret at the mean interval in cents across all six strings under the keyboard temperament. This compromises between ideal pitch targets on different courses. For string length L, fret position x measured from the nut, assumed vertical deflection h and nominal tension T, the transverse force needed to seat an ideal taut string is estimated as
+
+    T × h × (1 / hypot(x, h) + 1 / hypot(L − x, h)).
+
+The assumed clearance rises from 0.45 mm at the nut by 5.5 mm over the scale. This simple geometric load in newtons omits extra tension from stretching, finger compliance and fret compression. An open string has no seating force. A new stopped contact takes an estimated 6 ms plus 7 ms per newton. The minimum gaps for an open note and a stopped note are 9 ms and 16 ms plus 5 ms per newton respectively, capped for brief events. This affects the scheduled note-off. Any recorded room tail remains the renderer’s responsibility.
+
+**Changing positions.** Only a single string or two adjacent strings inside the hand frame can sound. The plane of contact is represented by the course index, halfway between courses for a double stop. Allow 16 ms per course of tilt. The player can change bow angle while moving the fretting hand. It waits only for the slower action after crediting the elapsed gap. A position change uses an assumed transport speed of 1.65 m/s. The longer of frame movement plus seating and the shared hand’s estimate for reused fingers sets the minimum left-hand time. Opening a string alone does not move the player back to first position. A genuinely impossible deadline is refused.
+
+**Using the hair.** Integrate positive tangential speed times contact duration separately from the sign of travel. The coordinate grows along the push stroke. After a rest the player can recover toward a push at up to 0.9 m/s after 60 ms of preparation. At the end of the hair the player can rearticulate in the current direction if the opposite stroke would be too short. For a sustained note the model first slows the bow. If even its estimated minimum speed exhausts the hair, it divides the note into strokes with 25 ms turns, keeping the bass on all strokes. Both voices of a double stop consume the same travel.
+
+**Choosing the next sound.** The pressure field is a dimensionless control. Beat strength, stroke direction, contact count, a connected style and slurring affect it. The control and the available speed determine a request for a soft, medium or strong recording. The speed floors, drive coefficients, dynamic thresholds, crossing and recovery speeds, damping, phrasing and slur gates are design assumptions. No force plate, bow tracker or expert labels were available. An isolated sample’s duration cannot identify how much hair the player used.
+
+**Joining the notes.** In connected styles only, a weak step of at most three frets can continue the previous stroke on the same string, with at most three notes per group. Both neighboring events must be at most 650 ms and fresh hair must remain. A repeated pitch, a hand shift, a rest or a crossing asks for another attack. An offered upper-string division must fit in one stroke, including 55 ms for each surrounding contact and at least 55 ms of separation. If it fails, the original double stop remains. The cut carries the last shape, frame, direction, tangential speed, hair position, current grouping, preceding span and idle time in seconds. It does not store local wall-clock timestamps.
+
+The fourth field of each emitted note encodes twice the course number (1 through 6), plus one for the return direction, 16 times the requested layer (0, 1 or 2), 64 for a continuation within the same bow and 128 for an open string. The physically requested course and the provenance of the available recording are distinct.
+
+## Verification
+
+Run `.venv/bin/python -B pretrain/instrument_practice/viol_gesture_test.py` from the repository root. The tests compare open G with stopped G, exercise two-string grips, verify a long sustained double stop through reversals, reject an upper lift straddling a reversal, start within 0.05 mm of the hair end, continue across JSON transport boundaries, and check the emitted times and packed tags on a seeded sequence of 1,800 grips. Passing these checks establishes physical bookkeeping under the stated assumptions. A viol player still needs to evaluate the gestures.
+
+## Moving off a sustained note
+
+In [The Division-Viol, part III](https://www.musicologie.org/ancien/1987/1310130127.pdf#page=40), Christopher Simpson discusses keeping the air of a ground through a quick return or nearby movement. The practice player tests one conservative realization. It can leave a long bass, touch a major or minor third in the proposed harmony and come back on the same stroke. The intervening pitch class must also sound in the reader's keyboard proposal during the movement. No added chromatic or passing pitches are licensed by this rule.
+
+The last stroke must have enough time for all three pitches. The new finger seats before sounding and the returning finger takes its own preparation time. The model retains the course and bow travel, remains within the first four frets and accounts for the new stop in the position of the hand even if the returning bass is open. The hand cannot append another finger slur to that three-note stroke. A late bow change, a prior slur or insufficient time leaves the note plain. This differs from taking the upper contact off a double stop and restoring it while the bass continues.
+
+The [attack study](ATTACKS.md) and [third-return fit](THIRD_TIMING.md) rule out using the broad 3:1 frequency for these particular decisions in this checkpoint. Both use an even final quarter. A general-pair estimate in the return trace is diagnostic only. The reason for this conservative choice is narrow data support. No written dotted figure is edited.

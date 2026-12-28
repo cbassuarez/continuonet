@@ -1,0 +1,1583 @@
+{
+ "accepted": false,
+ "code": {
+  "opportunity.py": "28de93d7ee88a7f9ad3f35e0bb9bc8971e090a2237ae03440dadc35590f8bb0b",
+  "span_data.py": "afbf035d3df4f4ef39d0a8f07fbd964a126ed0697277bd58b70b13988c15f193",
+  "span_fit.py": "8d529366d3a56ae09892e2498c9cd829f61061c7f1a0850159ac54fc2b4e1600",
+  "span_plan.md": "15d57dc265d42767e711b1392481c88c025005ce11826d4a50f6323b573f3049"
+ },
+ "evidence": {
+  "all": {
+   "farther": 2,
+   "hosts": 2814,
+   "near": 78
+  },
+  "marked": {
+   "farther": 1,
+   "hosts": 536,
+   "near": 59
+  },
+  "unmarked": {
+   "farther": 1,
+   "hosts": 2278,
+   "near": 19
+  }
+ },
+ "evidence_by_source": {
+  "DeLuca1": {
+   "all": {
+    "farther": 0,
+    "hosts": 313,
+    "near": 13
+   },
+   "marked": {
+    "farther": 0,
+    "hosts": 81,
+    "near": 11
+   },
+   "unmarked": {
+    "farther": 0,
+    "hosts": 232,
+    "near": 2
+   }
+  },
+  "DeLuca2": {
+   "all": {
+    "farther": 0,
+    "hosts": 592,
+    "near": 11
+   },
+   "marked": {
+    "farther": 0,
+    "hosts": 128,
+    "near": 10
+   },
+   "unmarked": {
+    "farther": 0,
+    "hosts": 464,
+    "near": 1
+   }
+  },
+  "DeLuca3": {
+   "all": {
+    "farther": 1,
+    "hosts": 820,
+    "near": 17
+   },
+   "marked": {
+    "farther": 1,
+    "hosts": 180,
+    "near": 14
+   },
+   "unmarked": {
+    "farther": 0,
+    "hosts": 640,
+    "near": 3
+   }
+  },
+  "DeLuca4": {
+   "all": {
+    "farther": 1,
+    "hosts": 553,
+    "near": 10
+   },
+   "marked": {
+    "farther": 0,
+    "hosts": 103,
+    "near": 6
+   },
+   "unmarked": {
+    "farther": 1,
+    "hosts": 450,
+    "near": 4
+   }
+  },
+  "Schroeter": {
+   "all": {
+    "farther": 0,
+    "hosts": 100,
+    "near": 4
+   },
+   "marked": {
+    "farther": 0,
+    "hosts": 8,
+    "near": 2
+   },
+   "unmarked": {
+    "farther": 0,
+    "hosts": 92,
+    "near": 2
+   }
+  },
+  "Stith": {
+   "all": {
+    "farther": 0,
+    "hosts": 536,
+    "near": 27
+   },
+   "marked": {
+    "farther": 0,
+    "hosts": 44,
+    "near": 18
+   },
+   "unmarked": {
+    "farther": 0,
+    "hosts": 492,
+    "near": 9
+   }
+  }
+ },
+ "features": [
+  "intercept",
+  "downbeat",
+  "on_pulse",
+  "compound",
+  "air",
+  "sarabande",
+  "prelude",
+  "siciliene",
+  "log_quarters",
+  "log_planned_seconds"
+ ],
+ "grid": [
+  {
+   "estimates": {
+    "choice": 0.0038872,
+    "clock": 0.0073414,
+    "constant": 0.0045574,
+    "context": 0.005632,
+    "exposure": 0.0035622,
+    "joint": 0.0080064,
+    "no_context": 0.0034236,
+    "scratch": 0.0028536,
+    "shuffled": 0.0040117,
+    "written": 0.0050601
+   },
+   "planned": 0.3,
+   "quarters": 1
+  },
+  {
+   "estimates": {
+    "choice": 0.0053526,
+    "clock": 0.0057172,
+    "constant": 0.0045574,
+    "context": 0.005632,
+    "exposure": 0.0049051,
+    "joint": 0.0053002,
+    "no_context": 0.0047143,
+    "scratch": 0.0039294,
+    "shuffled": 0.005524,
+    "written": 0.0050601
+   },
+   "planned": 0.6,
+   "quarters": 1
+  },
+  {
+   "estimates": {
+    "choice": 0.0056169,
+    "clock": 0.0042859,
+    "constant": 0.0045574,
+    "context": 0.005632,
+    "exposure": 0.0051473,
+    "joint": 0.0032937,
+    "no_context": 0.0049471,
+    "scratch": 0.0041234,
+    "shuffled": 0.0057967,
+    "written": 0.0050601
+   },
+   "planned": 1.2,
+   "quarters": 1
+  },
+  {
+   "estimates": {
+    "choice": 0.0042944,
+    "clock": 0.0057172,
+    "constant": 0.0045574,
+    "context": 0.005632,
+    "exposure": 0.0049051,
+    "joint": 0.0032902,
+    "no_context": 0.0034734,
+    "scratch": 0.0038977,
+    "shuffled": 0.0045782,
+    "written": 0.0038159
+   },
+   "planned": 0.6,
+   "quarters": 0.5
+  },
+  {
+   "estimates": {
+    "choice": 0.0066697,
+    "clock": 0.0057172,
+    "constant": 0.0045574,
+    "context": 0.005632,
+    "exposure": 0.0049051,
+    "joint": 0.0085277,
+    "no_context": 0.0063955,
+    "scratch": 0.0039614,
+    "shuffled": 0.0066639,
+    "written": 0.0067072
+   },
+   "planned": 0.6,
+   "quarters": 2
+  }
+ ],
+ "held": {
+  "DeLuca1": {
+   "choice_expected": 1.074,
+   "loss": {
+    "choice": 0.2241529,
+    "clock": 0.2296307,
+    "constant": 0.2282854,
+    "context": 0.225188,
+    "exposure": 0.2240128,
+    "joint": 0.2363364,
+    "no_context": 0.2294212,
+    "scratch": 0.2365485,
+    "shuffled": 0.2250312,
+    "written": 0.2283684
+   },
+   "n": 313,
+   "positives": 13,
+   "rival": "exposure",
+   "wins": false
+  },
+  "DeLuca2": {
+   "choice_expected": 1.906,
+   "loss": {
+    "choice": 0.1031502,
+    "clock": 0.107513,
+    "constant": 0.1046535,
+    "context": 0.1053358,
+    "exposure": 0.1041547,
+    "joint": 0.104705,
+    "no_context": 0.1036717,
+    "scratch": 0.1081269,
+    "shuffled": 0.1046484,
+    "written": 0.1027734
+   },
+   "n": 592,
+   "positives": 11,
+   "rival": "written",
+   "wins": false
+  },
+  "DeLuca3": {
+   "choice_expected": 2.3,
+   "loss": {
+    "choice": 0.1153706,
+    "clock": 0.1176189,
+    "constant": 0.1162377,
+    "context": 0.1160954,
+    "exposure": 0.114282,
+    "joint": 0.1194042,
+    "no_context": 0.1166621,
+    "scratch": 0.1196463,
+    "shuffled": 0.1165305,
+    "written": 0.1170332
+   },
+   "n": 820,
+   "positives": 17,
+   "rival": "exposure",
+   "wins": false
+  },
+  "DeLuca4": {
+   "choice_expected": 1.462,
+   "loss": {
+    "choice": 0.1060206,
+    "clock": 0.1023401,
+    "constant": 0.1019716,
+    "context": 0.1026688,
+    "exposure": 0.1055321,
+    "joint": 0.1026438,
+    "no_context": 0.1091222,
+    "scratch": 0.106181,
+    "shuffled": 0.109376,
+    "written": 0.1024026
+   },
+   "n": 553,
+   "positives": 10,
+   "rival": "constant",
+   "wins": false
+  },
+  "MIDI4": {
+   "choice_expected": 6.262,
+   "loss": {
+    "choice": 0.011062,
+    "clock": 0.0113138,
+    "constant": 0.0114824,
+    "context": 0.0114459,
+    "exposure": 0.0115836,
+    "joint": 0.0106798,
+    "no_context": 0.0109837,
+    "scratch": 0.0117545,
+    "shuffled": 0.0110814,
+    "written": 0.0109204
+   },
+   "n": 1558,
+   "positives": 2,
+   "rival": "joint",
+   "wins": false
+  },
+  "MIDI5": {
+   "choice_expected": 8.964,
+   "loss": {
+    "choice": 0.0074067,
+    "clock": 0.0073101,
+    "constant": 0.0073202,
+    "context": 0.0075964,
+    "exposure": 0.0075227,
+    "joint": 0.0066836,
+    "no_context": 0.0071505,
+    "scratch": 0.0073134,
+    "shuffled": 0.0072636,
+    "written": 0.0071936
+   },
+   "n": 1957,
+   "positives": 1,
+   "rival": "joint",
+   "wins": false
+  },
+  "Schroeter": {
+   "choice_expected": 0.401,
+   "loss": {
+    "choice": 0.2118403,
+    "clock": 0.2236999,
+    "constant": 0.220025,
+    "context": 0.224399,
+    "exposure": 0.2213833,
+    "joint": 0.219241,
+    "no_context": 0.2380061,
+    "scratch": 0.2138019,
+    "shuffled": 0.2241859,
+    "written": 0.2131569
+   },
+   "n": 100,
+   "positives": 4,
+   "rival": "written",
+   "wins": true
+  },
+  "Stith": {
+   "choice_expected": 2.696,
+   "loss": {
+    "choice": 0.260878,
+    "clock": 0.277596,
+    "constant": 0.2758992,
+    "context": 0.2761169,
+    "exposure": 0.2764132,
+    "joint": 0.2731704,
+    "no_context": 0.2942031,
+    "scratch": 0.2724353,
+    "shuffled": 0.2720106,
+    "written": 0.2630576
+   },
+   "n": 536,
+   "positives": 27,
+   "rival": "written",
+   "wins": true
+  }
+ },
+ "inputs": {
+  "local/micro-data/scan-sources.json": "40159efe5a7ca3386e957ff8ab45576276612e2411d64e853bc277972798de70",
+  "local/rhythm/micro-05/performance/cells.jsonl": "f1c8b110225027a091f315f7f8b1d6b69f0de8f2bb3b4a79abab0c502368da03",
+  "local/rhythm/micro-05/score/rows.jsonl": "9ba3b0b051e939e5c7225137582ab90f05891cb0c59cb335f86cbfe26619aa8a",
+  "local/work/acord.zip": "4cb6efca4bb28b596aa97934e41084909b1fd7bb43e2caa0c11f1e9e04dbfe8c",
+  "local/work/aligned.json": "ba605458b160fabceb1692aaa047043f9b1a34dab3abdd76b483834e6a6a3c7f",
+  "player/corpus.py": "5b50d92d4b4f39f34fec3351490c07cb7409eff9e99eb52fceb85a04312799ec",
+  "player/legacy/score.py": "31dc359e9392627590831679d3b958e5d1407ba4b353311b52a1d8633fdd2647",
+  "pretrain/microrhythm/french.py": "d8036fac45a342972500c18baf65d4a5d8f822ded246cd9b14e06c3847844109",
+  "pretrain/microrhythm/ornament_scan.py": "b355702f8ef12eb539e8e5834420b8b928ea163d4dd47618635938a7549ba300",
+  "pretrain/round059/contacts/PLAN.md": "8e83db2803b247e0613f7a5a9d2219a9b5ef26afac4d69aaaa14434a255b5fc7",
+  "pretrain/round059/contacts/observations.py": "6837cfe4249e1f3c25fd5f5ba25bc210fa004419d9050c0945391c885502a0c3"
+ },
+ "marked_enrichment": true,
+ "marks": {
+  "movements": 39,
+  "notes": 6670,
+  "positive": 992
+ },
+ "midi_selection": {
+  "MIDI1": {
+   "all": 2716,
+   "no_arrival": 1416,
+   "retained": 1300
+  },
+  "MIDI2": {
+   "all": 3671,
+   "changing_harmony": 726,
+   "no_arrival": 1238,
+   "retained": 1707
+  },
+  "MIDI3": {
+   "all": 2647,
+   "no_arrival": 1240,
+   "retained": 1407
+  },
+  "MIDI4": {
+   "all": 2826,
+   "changing_harmony": 235,
+   "no_arrival": 1033,
+   "retained": 1558
+  },
+  "MIDI5": {
+   "all": 4262,
+   "changing_harmony": 409,
+   "no_arrival": 1896,
+   "retained": 1957
+  }
+ },
+ "models": {
+  "choice": {
+   "coef": [
+    -5.269286778474417,
+    0.2735460209500528,
+    -0.17988315074531436,
+    -0.0763390569319946,
+    -0.3312183810415558,
+    -0.33656208604645477,
+    0.6515466477357249,
+    0.22716801911029733,
+    0.22138634010942,
+    0.0
+   ],
+   "gate": true,
+   "pre": [
+    -1.5231105990976368,
+    0.6484929016026196,
+    0.8102273412310086,
+    -0.0763390569319946,
+    -0.3312183810415558,
+    -0.33656208604645477,
+    0.6515466477357249,
+    0.22716801911029733,
+    0.9355652856529185,
+    0.0
+   ]
+  },
+  "clock": {
+   "coef": [
+    -6.079734125810479,
+    0.364089384001571,
+    0.41537399394464825,
+    0.09744601973801319,
+    -0.24292022519201312,
+    0.19295924263934142,
+    0.18673082241537758,
+    0.18780570079236178,
+    0.0,
+    -0.3414985899944401
+   ],
+   "gate": false,
+   "pre": [
+    -2.7784575726318415,
+    0.7443040890348633,
+    1.4676609242705312,
+    0.09744601973801319,
+    -0.24292022519201312,
+    0.19295924263934142,
+    0.18673082241537758,
+    0.18780570079236178,
+    0.0,
+    0.0
+   ]
+  },
+  "constant": {
+   "coef": [
+    -5.386429766917911,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gate": false,
+   "pre": null
+  },
+  "context": {
+   "coef": [
+    -5.906080967578239,
+    0.336638174804618,
+    0.39580170430417017,
+    0.09744601973801319,
+    -0.24292022519201312,
+    0.19295924263934142,
+    0.18673082241537758,
+    0.18780570079236178,
+    0.0,
+    0.0
+   ],
+   "gate": false,
+   "pre": [
+    -2.7784575726318415,
+    0.7443040890348633,
+    1.4676609242705312,
+    0.09744601973801319,
+    -0.24292022519201312,
+    0.19295924263934142,
+    0.18673082241537758,
+    0.18780570079236178,
+    0.0,
+    0.0
+   ]
+  },
+  "exposure": {
+   "coef": [
+    -5.263406191010533,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gate": true,
+   "pre": null
+  },
+  "joint": {
+   "coef": [
+    -5.627157437880015,
+    0.3051354738909949,
+    -0.14649749846442656,
+    -0.0763390569319946,
+    -0.3312183810415558,
+    -0.33656208604645477,
+    0.6515466477357249,
+    0.22716801911029733,
+    0.4788156121423158,
+    -0.5634008922957189
+   ],
+   "gate": false,
+   "pre": [
+    -1.5231105990976368,
+    0.6484929016026196,
+    0.8102273412310086,
+    -0.0763390569319946,
+    -0.3312183810415558,
+    -0.33656208604645477,
+    0.6515466477357249,
+    0.22716801911029733,
+    0.9355652856529185,
+    0.0
+   ]
+  },
+  "no_context": {
+   "coef": [
+    -5.303279427367358,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3067672025583808,
+    0.0
+   ],
+   "gate": true,
+   "pre": [
+    -0.7709453418376772,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.1663759161276939,
+    0.0
+   ]
+  },
+  "scratch": {
+   "coef": [
+    -4.434687691769898,
+    0.036238321014382166,
+    -1.0877677290661318,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.008133197083942638,
+    0.0
+   ],
+   "gate": true,
+   "pre": null
+  },
+  "shuffled": {
+   "coef": [
+    -5.973770260706874,
+    0.3859225615418437,
+    0.4439253054033085,
+    -0.0763390569319946,
+    -0.3312183810415558,
+    -0.33656208604645477,
+    0.6515466477357249,
+    0.22716801911029733,
+    0.18880893725425302,
+    0.0
+   ],
+   "gate": true,
+   "pre": [
+    -1.5231105990976368,
+    0.6484929016026196,
+    0.8102273412310086,
+    -0.0763390569319946,
+    -0.3312183810415558,
+    -0.33656208604645477,
+    0.6515466477357249,
+    0.22716801911029733,
+    0.9355652856529185,
+    0.0
+   ]
+  },
+  "written": {
+   "coef": [
+    -5.392700675776222,
+    0.28157109918411066,
+    -0.17016984962797882,
+    -0.0763390569319946,
+    -0.3312183810415558,
+    -0.33656208604645477,
+    0.6515466477357249,
+    0.22716801911029733,
+    0.28345964909550286,
+    0.0
+   ],
+   "gate": false,
+   "pre": [
+    -1.5231105990976368,
+    0.6484929016026196,
+    0.8102273412310086,
+    -0.0763390569319946,
+    -0.3312183810415558,
+    -0.33656208604645477,
+    0.6515466477357249,
+    0.22716801911029733,
+    0.9355652856529185,
+    0.0
+   ]
+  }
+ },
+ "movements": {
+  "DeLuca1_c01n01_prelude": {
+   "choice_expected": 0.545,
+   "loss": {
+    "choice": 0.2697236,
+    "clock": 0.3027525,
+    "constant": 0.2973086,
+    "context": 0.2897687,
+    "exposure": 0.2908861,
+    "joint": 0.2994258,
+    "no_context": 0.299205,
+    "scratch": 0.3071317,
+    "shuffled": 0.2705465,
+    "written": 0.2765273
+   },
+   "n": 92,
+   "positives": 5,
+   "rival": "shuffled",
+   "wins": true
+  },
+  "DeLuca1_c01n02_allemande": {
+   "choice_expected": 0.236,
+   "loss": {
+    "choice": 0.2835093,
+    "clock": 0.275076,
+    "constant": 0.2712228,
+    "context": 0.2761475,
+    "exposure": 0.2681901,
+    "joint": 0.2887326,
+    "no_context": 0.2788178,
+    "scratch": 0.2830846,
+    "shuffled": 0.2858933,
+    "written": 0.287357
+   },
+   "n": 101,
+   "positives": 5,
+   "rival": "exposure",
+   "wins": false
+  },
+  "DeLuca1_c01n03_sarabande": {
+   "choice_expected": 0.108,
+   "loss": {
+    "choice": 0.2723685,
+    "clock": 0.2521062,
+    "constant": 0.2673205,
+    "context": 0.2478021,
+    "exposure": 0.2617919,
+    "joint": 0.2823075,
+    "no_context": 0.2630937,
+    "scratch": 0.2737305,
+    "shuffled": 0.2704382,
+    "written": 0.276726
+   },
+   "n": 41,
+   "positives": 2,
+   "rival": "context",
+   "wins": false
+  },
+  "DeLuca1_c01n04_gavotte": {
+   "choice_expected": 0.171,
+   "loss": {
+    "choice": 0.0747119,
+    "clock": 0.0795167,
+    "constant": 0.0773574,
+    "context": 0.0778096,
+    "exposure": 0.0744873,
+    "joint": 0.0766977,
+    "no_context": 0.0718882,
+    "scratch": 0.0800932,
+    "shuffled": 0.0753014,
+    "written": 0.0764243
+   },
+   "n": 74,
+   "positives": 1,
+   "rival": "no_context",
+   "wins": false
+  },
+  "DeLuca1_c01n05_gigue": {
+   "choice_expected": 0.015,
+   "loss": {
+    "choice": 0.0030098,
+    "clock": 0.0035826,
+    "constant": 0.0045678,
+    "context": 0.0032874,
+    "exposure": 0.0043516,
+    "joint": 0.002778,
+    "no_context": 0.0029635,
+    "scratch": 0.0084332,
+    "shuffled": 0.0018008,
+    "written": 0.0029144
+   },
+   "n": 5,
+   "positives": 0,
+   "rival": "shuffled",
+   "wins": false
+  },
+  "DeLuca2_c02n01_prelude": {
+   "choice_expected": 0.778,
+   "loss": {
+    "choice": 0.1746308,
+    "clock": 0.1914627,
+    "constant": 0.1919219,
+    "context": 0.1905542,
+    "exposure": 0.191289,
+    "joint": 0.1757992,
+    "no_context": 0.1931665,
+    "scratch": 0.1912163,
+    "shuffled": 0.1808768,
+    "written": 0.1751263
+   },
+   "n": 115,
+   "positives": 4,
+   "rival": "written",
+   "wins": true
+  },
+  "DeLuca2_c02n02_allemande_fuguee": {
+   "choice_expected": 0.279,
+   "loss": {
+    "choice": 0.0442916,
+    "clock": 0.0389813,
+    "constant": 0.0404774,
+    "context": 0.0400722,
+    "exposure": 0.0423941,
+    "joint": 0.0397671,
+    "no_context": 0.0437016,
+    "scratch": 0.0457669,
+    "shuffled": 0.0441243,
+    "written": 0.0417798
+   },
+   "n": 150,
+   "positives": 1,
+   "rival": "clock",
+   "wins": false
+  },
+  "DeLuca2_c02n03_air_tendre": {
+   "choice_expected": 0.209,
+   "loss": {
+    "choice": 0.2360951,
+    "clock": 0.2554226,
+    "constant": 0.2354148,
+    "context": 0.240199,
+    "exposure": 0.2301003,
+    "joint": 0.2565267,
+    "no_context": 0.222018,
+    "scratch": 0.2403211,
+    "shuffled": 0.2370347,
+    "written": 0.2387322
+   },
+   "n": 70,
+   "positives": 3,
+   "rival": "no_context",
+   "wins": false
+  },
+  "DeLuca2_c02n04_air_contrefugue": {
+   "choice_expected": 0.186,
+   "loss": {
+    "choice": 0.0536787,
+    "clock": 0.0472741,
+    "constant": 0.0476593,
+    "context": 0.0486941,
+    "exposure": 0.0490684,
+    "joint": 0.049533,
+    "no_context": 0.0508812,
+    "scratch": 0.0530905,
+    "shuffled": 0.0536522,
+    "written": 0.0515843
+   },
+   "n": 125,
+   "positives": 1,
+   "rival": "clock",
+   "wins": false
+  },
+  "DeLuca2_c02n05_echos": {
+   "choice_expected": 0.453,
+   "loss": {
+    "choice": 0.0841075,
+    "clock": 0.0908593,
+    "constant": 0.0861804,
+    "context": 0.0873752,
+    "exposure": 0.0838005,
+    "joint": 0.0882949,
+    "no_context": 0.0810822,
+    "scratch": 0.088617,
+    "shuffled": 0.0851016,
+    "written": 0.0854248
+   },
+   "n": 132,
+   "positives": 2,
+   "rival": "no_context",
+   "wins": false
+  },
+  "DeLuca3_c03n01_prelude": {
+   "choice_expected": 0.473,
+   "loss": {
+    "choice": 0.2282132,
+    "clock": 0.2413445,
+    "constant": 0.2439647,
+    "context": 0.2368142,
+    "exposure": 0.2422051,
+    "joint": 0.2433286,
+    "no_context": 0.2542139,
+    "scratch": 0.2560913,
+    "shuffled": 0.2278591,
+    "written": 0.231331
+   },
+   "n": 90,
+   "positives": 4,
+   "rival": "shuffled",
+   "wins": false
+  },
+  "DeLuca3_c03n02_allemande": {
+   "choice_expected": 0.259,
+   "loss": {
+    "choice": 0.1615117,
+    "clock": 0.1597185,
+    "constant": 0.1573744,
+    "context": 0.1595345,
+    "exposure": 0.1545349,
+    "joint": 0.1639178,
+    "no_context": 0.1581864,
+    "scratch": 0.1638304,
+    "shuffled": 0.1628835,
+    "written": 0.1638268
+   },
+   "n": 141,
+   "positives": 4,
+   "rival": "exposure",
+   "wins": false
+  },
+  "DeLuca3_c03n03_courante": {
+   "choice_expected": 0.298,
+   "loss": {
+    "choice": 0.1970376,
+    "clock": 0.203652,
+    "constant": 0.1946771,
+    "context": 0.2025227,
+    "exposure": 0.1934663,
+    "joint": 0.1974602,
+    "no_context": 0.1938151,
+    "scratch": 0.1921099,
+    "shuffled": 0.2063358,
+    "written": 0.1976544
+   },
+   "n": 85,
+   "positives": 3,
+   "rival": "scratch",
+   "wins": false
+  },
+  "DeLuca3_c03n04_sarabande_grave": {
+   "choice_expected": 0.114,
+   "loss": {
+    "choice": 0.1192497,
+    "clock": 0.1042966,
+    "constant": 0.114495,
+    "context": 0.1061313,
+    "exposure": 0.1138884,
+    "joint": 0.1168482,
+    "no_context": 0.1164332,
+    "scratch": 0.120168,
+    "shuffled": 0.1178704,
+    "written": 0.1194991
+   },
+   "n": 49,
+   "positives": 1,
+   "rival": "clock",
+   "wins": false
+  },
+  "DeLuca3_c03n05_gavotte": {
+   "choice_expected": 0.281,
+   "loss": {
+    "choice": 0.0520352,
+    "clock": 0.0562864,
+    "constant": 0.0544422,
+    "context": 0.0543422,
+    "exposure": 0.0519735,
+    "joint": 0.0550388,
+    "no_context": 0.0500307,
+    "scratch": 0.0567304,
+    "shuffled": 0.0521084,
+    "written": 0.0535877
+   },
+   "n": 108,
+   "positives": 1,
+   "rival": "no_context",
+   "wins": false
+  },
+  "DeLuca3_c03n08_chaconne_legere": {
+   "choice_expected": 0.875,
+   "loss": {
+    "choice": 0.066514,
+    "clock": 0.0683178,
+    "constant": 0.0666593,
+    "context": 0.0665901,
+    "exposure": 0.0647985,
+    "joint": 0.0704484,
+    "no_context": 0.0659844,
+    "scratch": 0.0680612,
+    "shuffled": 0.0666837,
+    "written": 0.068024
+   },
+   "n": 347,
+   "positives": 4,
+   "rival": "exposure",
+   "wins": false
+  },
+  "DeLuca4_c04n01_prelude": {
+   "choice_expected": 0.284,
+   "loss": {
+    "choice": 0.3251438,
+    "clock": 0.37004,
+    "constant": 0.3558567,
+    "context": 0.3514267,
+    "exposure": 0.3477714,
+    "joint": 0.365952,
+    "no_context": 0.3573573,
+    "scratch": 0.3666732,
+    "shuffled": 0.3282092,
+    "written": 0.3338063
+   },
+   "n": 46,
+   "positives": 3,
+   "rival": "shuffled",
+   "wins": true
+  },
+  "DeLuca4_c04n02_allemande": {
+   "choice_expected": 0.188,
+   "loss": {
+    "choice": 0.0815063,
+    "clock": 0.0706464,
+    "constant": 0.0694646,
+    "context": 0.0743107,
+    "exposure": 0.0771008,
+    "joint": 0.0716347,
+    "no_context": 0.0837114,
+    "scratch": 0.0698258,
+    "shuffled": 0.0884966,
+    "written": 0.0746082
+   },
+   "n": 83,
+   "positives": 1,
+   "rival": "constant",
+   "wins": false
+  },
+  "DeLuca4_c04n03_courante_francoise": {
+   "choice_expected": 0.271,
+   "loss": {
+    "choice": 0.070397,
+    "clock": 0.0711783,
+    "constant": 0.070256,
+    "context": 0.0705212,
+    "exposure": 0.0685533,
+    "joint": 0.0722206,
+    "no_context": 0.0685776,
+    "scratch": 0.0740945,
+    "shuffled": 0.0703996,
+    "written": 0.071684
+   },
+   "n": 82,
+   "positives": 1,
+   "rival": "exposure",
+   "wins": false
+  },
+  "DeLuca4_c04n04_courante_a_litalienne": {
+   "choice_expected": 0.377,
+   "loss": {
+    "choice": 0.0947578,
+    "clock": 0.0827369,
+    "constant": 0.0845643,
+    "context": 0.0864008,
+    "exposure": 0.0913655,
+    "joint": 0.083358,
+    "no_context": 0.0958133,
+    "scratch": 0.0862542,
+    "shuffled": 0.1005028,
+    "written": 0.088043
+   },
+   "n": 202,
+   "positives": 3,
+   "rival": "clock",
+   "wins": false
+  },
+  "DeLuca4_c04n06_rigaudon": {
+   "choice_expected": 0.3,
+   "loss": {
+    "choice": 0.0948615,
+    "clock": 0.08804,
+    "constant": 0.0900667,
+    "context": 0.088507,
+    "exposure": 0.0939039,
+    "joint": 0.0886219,
+    "no_context": 0.0947732,
+    "scratch": 0.098887,
+    "shuffled": 0.0947519,
+    "written": 0.0902482
+   },
+   "n": 126,
+   "positives": 2,
+   "rival": "clock",
+   "wins": false
+  },
+  "DeLuca4_c04n07_forlane": {
+   "choice_expected": 0.042,
+   "loss": {
+    "choice": 0.0029715,
+    "clock": 0.0047174,
+    "constant": 0.0045678,
+    "context": 0.0039191,
+    "exposure": 0.0038095,
+    "joint": 0.003983,
+    "no_context": 0.0027881,
+    "scratch": 0.0069086,
+    "shuffled": 0.0020723,
+    "written": 0.0033591
+   },
+   "n": 14,
+   "positives": 0,
+   "rival": "shuffled",
+   "wins": false
+  },
+  "Schroeter_05_cinquieme_prelude": {
+   "choice_expected": 0.401,
+   "loss": {
+    "choice": 0.2118403,
+    "clock": 0.2236999,
+    "constant": 0.220025,
+    "context": 0.224399,
+    "exposure": 0.2213833,
+    "joint": 0.219241,
+    "no_context": 0.2380061,
+    "scratch": 0.2138019,
+    "shuffled": 0.2241859,
+    "written": 0.2131569
+   },
+   "n": 100,
+   "positives": 4,
+   "rival": "written",
+   "wins": true
+  },
+  "Stith_01_premier_prelude": {
+   "choice_expected": 0.158,
+   "loss": {
+    "choice": 0.1956611,
+    "clock": 0.2159894,
+    "constant": 0.2290024,
+    "context": 0.2115567,
+    "exposure": 0.2241164,
+    "joint": 0.2057039,
+    "no_context": 0.2246424,
+    "scratch": 0.237378,
+    "shuffled": 0.1918709,
+    "written": 0.1995943
+   },
+   "n": 24,
+   "positives": 1,
+   "rival": "shuffled",
+   "wins": false
+  },
+  "Stith_02_second_prelude": {
+   "choice_expected": 0.179,
+   "loss": {
+    "choice": 0.6695879,
+    "clock": 0.738433,
+    "constant": 0.7526831,
+    "context": 0.7247692,
+    "exposure": 0.7380447,
+    "joint": 0.7105712,
+    "no_context": 0.756428,
+    "scratch": 0.7739771,
+    "shuffled": 0.6720025,
+    "written": 0.68493
+   },
+   "n": 36,
+   "positives": 5,
+   "rival": "shuffled",
+   "wins": true
+  },
+  "Stith_03_troisieme_prelude": {
+   "choice_expected": 0.438,
+   "loss": {
+    "choice": 0.0676559,
+    "clock": 0.0843602,
+    "constant": 0.0773574,
+    "context": 0.0800687,
+    "exposure": 0.0749707,
+    "joint": 0.0741214,
+    "no_context": 0.0723919,
+    "scratch": 0.067598,
+    "shuffled": 0.0750159,
+    "written": 0.0695485
+   },
+   "n": 74,
+   "positives": 1,
+   "rival": "scratch",
+   "wins": false
+  },
+  "Stith_04_quatrieme_prelude": {
+   "choice_expected": 0.246,
+   "loss": {
+    "choice": 0.004742,
+    "clock": 0.0044321,
+    "constant": 0.0045678,
+    "context": 0.003541,
+    "exposure": 0.0034318,
+    "joint": 0.0061661,
+    "no_context": 0.0021241,
+    "scratch": 0.0071721,
+    "shuffled": 0.0027639,
+    "written": 0.0056032
+   },
+   "n": 52,
+   "positives": 0,
+   "rival": "no_context",
+   "wins": false
+  },
+  "Stith_05_cinquieme_prelude": {
+   "choice_expected": 0.458,
+   "loss": {
+    "choice": 0.316318,
+    "clock": 0.3285027,
+    "constant": 0.3277536,
+    "context": 0.3314933,
+    "exposure": 0.3307169,
+    "joint": 0.3276542,
+    "no_context": 0.3602313,
+    "scratch": 0.3177786,
+    "shuffled": 0.3338838,
+    "written": 0.3182843
+   },
+   "n": 100,
+   "positives": 6,
+   "rival": "scratch",
+   "wins": true
+  },
+  "Stith_06_sixieme_prelude": {
+   "choice_expected": 0.75,
+   "loss": {
+    "choice": 0.1549044,
+    "clock": 0.1525031,
+    "constant": 0.1541909,
+    "context": 0.1549057,
+    "exposure": 0.1580993,
+    "joint": 0.1550837,
+    "no_context": 0.1711255,
+    "scratch": 0.1604095,
+    "shuffled": 0.1587979,
+    "written": 0.1530526
+   },
+   "n": 144,
+   "positives": 4,
+   "rival": "clock",
+   "wins": false
+  },
+  "Stith_07_septieme_prelude": {
+   "choice_expected": 0.466,
+   "loss": {
+    "choice": 0.4890418,
+    "clock": 0.5258519,
+    "constant": 0.5127216,
+    "context": 0.5213647,
+    "exposure": 0.5155171,
+    "joint": 0.5188565,
+    "no_context": 0.5560133,
+    "scratch": 0.4925759,
+    "shuffled": 0.5193445,
+    "written": 0.4928789
+   },
+   "n": 106,
+   "positives": 10,
+   "rival": "scratch",
+   "wins": true
+  }
+ },
+ "recording_selection": {
+  "DeLuca1_c01n01_prelude": {
+   "aligned": 129,
+   "eligible": 145,
+   "retained": 92,
+   "shift": -1,
+   "total": 162,
+   "uncertain_anchor": 30,
+   "uncertain_clock": 23
+  },
+  "DeLuca1_c01n02_allemande": {
+   "aligned": 139,
+   "eligible": 150,
+   "retained": 101,
+   "shift": -1,
+   "total": 161,
+   "uncertain_anchor": 32,
+   "uncertain_clock": 17
+  },
+  "DeLuca1_c01n03_sarabande": {
+   "aligned": 72,
+   "eligible": 82,
+   "retained": 41,
+   "shift": -1,
+   "total": 102,
+   "uncertain_anchor": 24,
+   "uncertain_clock": 17
+  },
+  "DeLuca1_c01n04_gavotte": {
+   "aligned": 92,
+   "eligible": 89,
+   "retained": 74,
+   "shift": -1,
+   "total": 96,
+   "uncertain_anchor": 8,
+   "uncertain_clock": 7
+  },
+  "DeLuca1_c01n05_gigue": {
+   "aligned": 15,
+   "eligible": 164,
+   "retained": 5,
+   "shift": -1,
+   "total": 181,
+   "uncertain_anchor": 156,
+   "uncertain_clock": 3
+  },
+  "DeLuca1_c01n06_menuet_en_trio": {
+   "aligned": 0,
+   "eligible": 39,
+   "shift": -2,
+   "total": 84,
+   "uncertain_anchor": 39
+  },
+  "DeLuca2_c02n01_prelude": {
+   "aligned": 140,
+   "eligible": 143,
+   "retained": 115,
+   "shift": -1,
+   "total": 148,
+   "uncertain_anchor": 13,
+   "uncertain_clock": 15
+  },
+  "DeLuca2_c02n02_allemande_fuguee": {
+   "aligned": 204,
+   "eligible": 232,
+   "retained": 150,
+   "shift": -1,
+   "total": 242,
+   "uncertain_anchor": 61,
+   "uncertain_clock": 21
+  },
+  "DeLuca2_c02n03_air_tendre": {
+   "aligned": 107,
+   "eligible": 109,
+   "retained": 70,
+   "shift": -1,
+   "total": 120,
+   "uncertain_anchor": 14,
+   "uncertain_clock": 25
+  },
+  "DeLuca2_c02n04_air_contrefugue": {
+   "aligned": 200,
+   "eligible": 324,
+   "retained": 125,
+   "shift": -1,
+   "total": 333,
+   "uncertain_anchor": 178,
+   "uncertain_clock": 21
+  },
+  "DeLuca2_c02n05_echos": {
+   "aligned": 224,
+   "eligible": 268,
+   "retained": 132,
+   "shift": -1,
+   "total": 296,
+   "uncertain_anchor": 81,
+   "uncertain_clock": 55
+  },
+  "DeLuca3_c03n01_prelude": {
+   "aligned": 144,
+   "eligible": 131,
+   "retained": 90,
+   "shift": -1,
+   "total": 153,
+   "uncertain_anchor": 13,
+   "uncertain_clock": 28
+  },
+  "DeLuca3_c03n02_allemande": {
+   "aligned": 181,
+   "eligible": 178,
+   "retained": 141,
+   "shift": -1,
+   "total": 193,
+   "uncertain_anchor": 17,
+   "uncertain_clock": 20
+  },
+  "DeLuca3_c03n03_courante": {
+   "aligned": 143,
+   "eligible": 130,
+   "retained": 85,
+   "shift": -1,
+   "total": 162,
+   "uncertain_anchor": 20,
+   "uncertain_clock": 25
+  },
+  "DeLuca3_c03n04_sarabande_grave": {
+   "aligned": 89,
+   "eligible": 77,
+   "retained": 49,
+   "shift": -1,
+   "total": 107,
+   "uncertain_anchor": 13,
+   "uncertain_clock": 15
+  },
+  "DeLuca3_c03n05_gavotte": {
+   "aligned": 133,
+   "eligible": 153,
+   "retained": 108,
+   "shift": -1,
+   "total": 157,
+   "uncertain_anchor": 32,
+   "uncertain_clock": 13
+  },
+  "DeLuca3_c03n08_chaconne_legere": {
+   "aligned": 438,
+   "eligible": 471,
+   "retained": 347,
+   "shift": -1,
+   "total": 493,
+   "uncertain_anchor": 86,
+   "uncertain_clock": 38
+  },
+  "DeLuca4_c04n01_prelude": {
+   "aligned": 82,
+   "eligible": 78,
+   "retained": 46,
+   "shift": -1,
+   "total": 98,
+   "uncertain_anchor": 11,
+   "uncertain_clock": 21
+  },
+  "DeLuca4_c04n02_allemande": {
+   "aligned": 117,
+   "eligible": 104,
+   "retained": 83,
+   "shift": -1,
+   "total": 122,
+   "uncertain_anchor": 8,
+   "uncertain_clock": 13
+  },
+  "DeLuca4_c04n03_courante_francoise": {
+   "aligned": 120,
+   "eligible": 112,
+   "retained": 82,
+   "shift": -1,
+   "total": 126,
+   "uncertain_anchor": 11,
+   "uncertain_clock": 19
+  },
+  "DeLuca4_c04n04_courante_a_litalienne": {
+   "aligned": 284,
+   "eligible": 383,
+   "retained": 202,
+   "shift": -1,
+   "total": 401,
+   "uncertain_anchor": 160,
+   "uncertain_clock": 21
+  },
+  "DeLuca4_c04n05_sarabande": {
+   "aligned": 0,
+   "eligible": 57,
+   "shift": -1,
+   "total": 69,
+   "uncertain_anchor": 57
+  },
+  "DeLuca4_c04n06_rigaudon": {
+   "aligned": 157,
+   "eligible": 166,
+   "retained": 126,
+   "shift": -1,
+   "total": 171,
+   "uncertain_anchor": 23,
+   "uncertain_clock": 17
+  },
+  "DeLuca4_c04n07_forlane": {
+   "aligned": 20,
+   "eligible": 264,
+   "retained": 14,
+   "shift": -1,
+   "total": 280,
+   "uncertain_anchor": 248,
+   "uncertain_clock": 2
+  },
+  "Schroeter_05_cinquieme_prelude": {
+   "aligned": 188,
+   "eligible": 132,
+   "retained": 100,
+   "shift": 0,
+   "total": 200,
+   "uncertain_anchor": 9,
+   "uncertain_clock": 23
+  },
+  "Stith_01_premier_prelude": {
+   "aligned": 60,
+   "eligible": 26,
+   "retained": 24,
+   "shift": -1,
+   "total": 64,
+   "uncertain_anchor": 2
+  },
+  "Stith_02_second_prelude": {
+   "aligned": 56,
+   "eligible": 87,
+   "retained": 36,
+   "shift": -1,
+   "total": 112,
+   "uncertain_anchor": 40,
+   "uncertain_clock": 11
+  },
+  "Stith_03_troisieme_prelude": {
+   "aligned": 104,
+   "eligible": 84,
+   "retained": 74,
+   "shift": -1,
+   "total": 106,
+   "uncertain_anchor": 3,
+   "uncertain_clock": 7
+  },
+  "Stith_04_quatrieme_prelude": {
+   "aligned": 65,
+   "eligible": 89,
+   "retained": 52,
+   "shift": -1,
+   "total": 109,
+   "uncertain_anchor": 35,
+   "uncertain_clock": 2
+  },
+  "Stith_05_cinquieme_prelude": {
+   "aligned": 189,
+   "eligible": 132,
+   "retained": 100,
+   "shift": -1,
+   "total": 200,
+   "uncertain_anchor": 10,
+   "uncertain_clock": 22
+  },
+  "Stith_06_sixieme_prelude": {
+   "aligned": 193,
+   "eligible": 160,
+   "retained": 144,
+   "shift": -1,
+   "total": 197,
+   "uncertain_anchor": 4,
+   "uncertain_clock": 12
+  },
+  "Stith_07_septieme_prelude": {
+   "aligned": 232,
+   "eligible": 158,
+   "retained": 106,
+   "shift": -1,
+   "total": 238,
+   "uncertain_anchor": 6,
+   "uncertain_clock": 46
+  }
+ },
+ "seed": 42017,
+ "training": {
+  "MIDI1": {
+   "choice_expected": 5.076,
+   "loss": {
+    "choice": 0.0656402,
+    "clock": 0.0690035,
+    "constant": 0.066719,
+    "context": 0.0692596,
+    "exposure": 0.0663613,
+    "joint": 0.0645922,
+    "no_context": 0.0662526,
+    "scratch": 0.0625857,
+    "shuffled": 0.0701201,
+    "written": 0.0657821
+   },
+   "n": 1300,
+   "positives": 15,
+   "rival": "scratch",
+   "wins": false
+  },
+  "MIDI2": {
+   "choice_expected": 10.575,
+   "loss": {
+    "choice": 0.0062155,
+    "clock": 0.0042201,
+    "constant": 0.0045678,
+    "context": 0.0049252,
+    "exposure": 0.0049846,
+    "joint": 0.0059514,
+    "no_context": 0.0066144,
+    "scratch": 0.0042086,
+    "shuffled": 0.0058994,
+    "written": 0.0061495
+   },
+   "n": 1707,
+   "positives": 0,
+   "rival": "scratch",
+   "wins": false
+  },
+  "MIDI3": {
+   "choice_expected": 5.022,
+   "loss": {
+    "choice": 0.0156281,
+    "clock": 0.0162427,
+    "constant": 0.0160528,
+    "context": 0.0161203,
+    "exposure": 0.0161072,
+    "joint": 0.0151689,
+    "no_context": 0.0155692,
+    "scratch": 0.015665,
+    "shuffled": 0.0156395,
+    "written": 0.0154337
+   },
+   "n": 1407,
+   "positives": 3,
+   "rival": "joint",
+   "wins": false
+  }
+ }
+}

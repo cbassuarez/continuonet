@@ -1,0 +1,9 @@
+# Remember the chord I just played
+
+```text
+I have just gathered the hand into a three-key chord and spread back out. The next moving voice may want company now, even if it would have been alone after nine single keys. Let my next eight groups reflect the chord that sounded. Keep the hand I have prepared for the next harmony and the brushes I chose earlier in the passage.
+```
+
+R164 delivered seven changed statements on the development bank. In two of those readings a previously unused draw would newly invite another key immediately following the stroke. Reject any such proposal before commitment, keeping the original draw attached to each original attack opportunity after the two members have joined their partner. Keep the grouping probabilities and record exactly what the new context predicted. Check the releases again using their original contacts and make the association to the earlier decision explicit. The first trial occasionally tried a different R069 gesture or lost an already accepted brush while rehearsing. Recover its exact submitted choice instead, including its bass clock, through the usual proof. Allow one additional place if a proposal displaces a finger before or after the return. No repeated auditions of the same answer.
+
+A passage has to exist first. Preserve the request for a single, isolated gesture. Keep the organ, zero, omitted positions and moving non-wave sections. For tested pairs require the same seed, silence, bass, coverage, tempo map, registrations, harmony, grouping at entrance, learned holds, crossing, prior memory, ending and every unchanged finger. Check that entry of the next bass hears the new lead and groups. Examine more material only after development, retaining reads with no opportunities, rejected trials and all unchanged controls.

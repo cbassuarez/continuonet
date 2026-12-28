@@ -1,0 +1,15 @@
+# Which part of the harpsichord can carry a figure?
+
+The same written third, fifth and octave need not keep speaking for the same length of time in different positions. In the previous [matched-room diagnostic](../../local/instrument_practice/portable/pedal167/README.md) all four active R167 settings had less time with all three chord tones present within 12 dB of the strongest one than the earlier practice performance. Both the pitches and the gestures differed. Do not attribute the result to either difference in isolation.
+
+## Position test fixed before the independent panel
+
+Use unmodified R167 as control and its own vocabulary, joint probability mask and physical checks to try a different opening position before the hand commits. Choose among three closed positions, with the lowest upper key a fifth, octave or tenth above the written bass. Each hand has all three roles in its original key and mode. Compare two alternatives to an unchanging grip. No selected repetitions, fitted weights or MIDI changes. Keep the opening bass, nominal values, clock, instrument, registration, seed, action and mode, left hand and departure fixed. Report how many alternatives survive, and how many also keep attack times and releases on each upper chord role. A different gesture is a confound even if the clock is unchanged. Refuse any change to the outgoing hand.
+
+Use 74040–74079, ten keys, at least two repetitions, four nominal durations, four positive amounts. Keep original requests distinct from the earlier first-inversion departures, use a measured half-bar before the dominant, and guard single-pass unmasked airs only. Separate the pitch counterfactual calculated from calibrated per-key energy from what can actually pass the physical reader. Inspect the first physically matched success by input order and disclose refusals. This local intervention is for diagnosis. No changes to the installed player, portable catalogue or shared weights. Exclude both previous performance panels, listener feedback, the five-D example, 531607 and the reported passacaille from fitting and selection.
+
+## Result on the frozen inputs
+
+None of the 160 requests yielded a safe position change. Eighty-seven had another shape and one another gesture. Of the 144 alternatives for the remaining 72 grips, 64 were refused and 80 disturbed the exit or bass. The latter comprised 74 changes crossing the boundary and changing the tail, three tail changes, two changing the left hand, carried keys and tail, and one carried-key change alone. No position change was adopted.
+
+The [separate level estimate](../../local/instrument_practice/position167/estimate/README.md) predicts 40.05 seconds of missing full balance across the four active settings of the five-D diagnostic. The room measurement is 39.925 seconds. Lowering two voices in that estimate recovers only 10.2 seconds overall and can make the third worse. At .5, the estimated weak third grows from 1.7 to 6.175 seconds. These are level estimates on the existing clock, not playable substitutions or a preference test.

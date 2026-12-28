@@ -1,0 +1,151 @@
+{
+  "fit": "pretrain",
+  "held": {
+    "adapted": {
+      "c11n01_majestueusement": 0.885476,
+      "c12n01_pointe": 0.950269,
+      "parnasse_03": 2.247321
+    },
+    "base": {
+      "c11n01_majestueusement": 1.300502,
+      "c12n01_pointe": 1.411652,
+      "parnasse_03": 1.892152
+    },
+    "mixed_base": {
+      "c11n01_majestueusement": 1.323227,
+      "c12n01_pointe": 1.429871,
+      "parnasse_03": 1.958372
+    },
+    "pretrain": {
+      "c11n01_majestueusement": 0.908004,
+      "c12n01_pointe": 0.890337,
+      "parnasse_03": 2.124418
+    },
+    "shuffled": {
+      "c11n01_majestueusement": 1.499433,
+      "c12n01_pointe": 1.313564,
+      "parnasse_03": 2.233065
+    },
+    "shuffled_pretrain": {
+      "c11n01_majestueusement": 1.181426,
+      "c12n01_pointe": 1.392407,
+      "parnasse_03": 2.097346
+    }
+  },
+  "loss": {
+    "adapted": 1.361022,
+    "base": 1.534769,
+    "mixed_base": 1.57049,
+    "pretrain": 1.307586,
+    "shuffled": 1.682021,
+    "shuffled_pretrain": 1.55706
+  },
+  "seed": 71111,
+  "sha256": "9a62fb24dc5faa1f13e88dc72f039b1b729c5bdf663b5804ca64245a81f7710b",
+  "sources": {
+    "corrette.json": "6d158e2324347d192c6ec613fc2facba8c307ef5d0fe5d15a2dd4054e5888102",
+    "fit_pedals.py": "0413fd854bc0474613d6b14f0bc68da77a3b1a1172b53a9e573cc464e5c239c4",
+    "heinichen.json": "034d253956a79ce0fcbd5a31d67c44c31d981594067fb70c3a5f178b9fe30537",
+    "pedal_data.py": "8e023358b71c2605827c2a1371a3894d92504e9d210ef3c7e8bd011426c52100",
+    "pedal_extra.py": "d22465d7d2e1eee8746b6570ca29b3bb0c6a70098514424ffc05cc088334d512"
+  },
+  "summary": {
+    "couperin": {
+      "changing": 10,
+      "destinations": {
+        "4": 5,
+        "53": 9,
+        "6": 6,
+        "64": 3,
+        "7": 4,
+        "9": 7
+      },
+      "episodes": 28,
+      "titles": [
+        "c05n02_allemande",
+        "c06n01_grave",
+        "c07n01_grave",
+        "c08n02_ritournele",
+        "c08n06_Loure",
+        "c09n03_graces",
+        "c10n01_gravement",
+        "c10n03_plainte"
+      ],
+      "transitions": 34
+    },
+    "held": {
+      "changing": 20,
+      "destinations": {
+        "4": 14,
+        "53": 13,
+        "6": 25,
+        "64": 9,
+        "65": 6,
+        "7": 10,
+        "9": 20
+      },
+      "episodes": 37,
+      "titles": [
+        "c11n01_majestueusement",
+        "c11n04_courante",
+        "c11n05_seconde_courante",
+        "c12n01_pointe",
+        "c13n01_unisson",
+        "c14n01_gravement",
+        "c14n02_allemande",
+        "parnasse_03",
+        "parnasse_07"
+      ],
+      "transitions": 97
+    },
+    "print": {
+      "changing": 3,
+      "destinations": {
+        "4": 7,
+        "53": 12,
+        "64": 13,
+        "65": 4,
+        "7": 5,
+        "9": 9
+      },
+      "episodes": 3,
+      "titles": [
+        "corrette",
+        "heinichen"
+      ],
+      "transitions": 50
+    },
+    "scarlatti": {
+      "changing": 6,
+      "destinations": {
+        "4": 9,
+        "53": 19,
+        "6": 6,
+        "64": 7,
+        "65": 2,
+        "7": 13,
+        "9": 12
+      },
+      "episodes": 13,
+      "titles": [
+        "K002",
+        "K005",
+        "K008",
+        "K009",
+        "K020",
+        "K021",
+        "K023"
+      ],
+      "transitions": 68
+    }
+  },
+  "train_self": {
+    "K005": 1.044301,
+    "K008": 1.295077,
+    "K009": 0.999108,
+    "K021": 1.632127,
+    "c08n02_ritournele": 1.104127,
+    "c08n06_Loure": 0.92282,
+    "c10n03_plainte": 1.457974
+  }
+}

@@ -152,13 +152,64 @@ def trial_ui(files):
     edit(files, 'staff.js', 'data-key="${m}"', 'data-hand="${hand ?? \'unknown\'}" data-key="${m}"')
 
 
-def snapshot(site, player, temp, native=False, fetch=False, whole=False):
+def score_transport(files, player, info, whole=True):
+    """Use identical request formation and streaming on loopback and the site."""
+    if whole:
+        # Give the reader the actual repetitions and finish together. Bound startup
+        # work by written bass positions. Larger and open-ended scores still stream.
+        marker = 'function stretch(length, { left = piece.passes || Infinity, opening = false } = {}) {'
+        edit(files, 'script.js', marker, marker + """
+  if (opening && Number.isSafeInteger(left) && left > 1 && left <= 8 &&
+      (left - 1) * body() + piece.notes.length <= 32) length = Infinity;""")
+        info['wholeScoreLimit'] = 32
+    if (player/'r029/join29.py').is_file():
+        from sequence import transport
+        transport(files,edit)
+        info['transportBridge']=sha(files['bridge.py'])
+    if (player/'r050/style50.py').is_file():
+        # Forward the editor's existing genre through the shared worker configuration.
+        edit(files, 'script.js', 'const { bpm, region, florid, timing, closing } = characterOf(of);',
+             'const { bpm, region, florid, timing, closing, genre } = characterOf(of);')
+        edit(files, 'script.js', 'instrument: of.instrument, bpm, timing, closing, school:',
+             'instrument: of.instrument, bpm, timing, closing, style: genre, school:')
+        info['styleInput']='characterOf.genre'
+        # write() folds a marked finish into a single pass. Preserve its boundary
+        # after figure conversion, with the same note and omission indices.
+        edit(files, 'script.js', 'else if (finish) config.finish = finish;', """else if (finish) config.finish = finish;
+  else if (of.finish && of.passes === 1 && of.notes.length > 1) {
+    const split = text.lastIndexOf(' ');
+    config.finish = text.slice(split + 1);
+    config.text = text.slice(0, split).replace(/ [|]$/, '');
+  }""")
+        info['singlePassFinish']=True
+
+
+# Original editor and licensed keyboard samples used by all research checkpoints.
+# A site deployment must not silently change historical listening servers.
+SITE_REFERENCE = 'c2603f072ae5e35807cb2b5ac4bce3f33c14dcbf'
+
+
+def reference_files(site):
+    data = subprocess.check_output(['git','-C',site,'archive','--format=zip',
+                                    SITE_REFERENCE + ':public/labs/continuonet'])
+    with zipfile.ZipFile(io.BytesIO(data)) as archive:
+        return {n:archive.read(n) for n in archive.namelist() if not n.endswith('/')}
+
+
+def editor(site):
     lab = site / 'public' / LAB.strip('/')
+    if (lab/'release.json').is_file():
+        return reference_files(site), SITE_REFERENCE
     files = read_tree(lab, [p.relative_to(lab).as_posix()
                             for pattern in ('*.js', 'index.html', 'preview.png', 'instrument.json',
                                             'bridge.py', 'player.zip', 'samples/*', 'margins/*')
                             for p in lab.glob(pattern) if p.is_file() and not p.name.startswith('.')])
-    info = dict(site=revision(site), ui=fingerprint(files), bridge=sha(files['bridge.py']),
+    return files, revision(site)
+
+
+def snapshot(site, player, temp, native=False, fetch=False, whole=False):
+    files, site_revision = editor(site)
+    info = dict(site=site_revision, ui=fingerprint(files), bridge=sha(files['bridge.py']),
                 release=sha(files['player.zip']), source=player.name, checkout=revision(player))
     del files['sw.js']
     adapter = None
@@ -219,34 +270,7 @@ const fresh = () => (piece.passes === 1 && fixedSeed) ||""")
     replace_function('async function shorten(query) {', """async function shorten(query) {
   return location.href.split('#')[0] + '#' + query;
 }""")
-    if whole:
-        # Give the reader the actual repetitions and finish together. Bound startup
-        # work by written bass positions. Larger and open-ended scores still stream.
-        marker = 'function stretch(length, { left = piece.passes || Infinity, opening = false } = {}) {'
-        edit(files, 'script.js', marker, marker + """
-  if (opening && Number.isSafeInteger(left) && left > 1 && left <= 8 &&
-      (left - 1) * body() + piece.notes.length <= 32) length = Infinity;""")
-        info['wholeScoreLimit'] = 32
-    if (player/'r029/join29.py').is_file():
-        from sequence import transport
-        transport(files,edit)
-        info['transportBridge']=sha(files['bridge.py'])
-    if (player/'r050/style50.py').is_file():
-        # Forward the editor's existing genre through the shared worker configuration.
-        edit(files, 'script.js', 'const { bpm, region, florid, timing, closing } = characterOf(of);',
-             'const { bpm, region, florid, timing, closing, genre } = characterOf(of);')
-        edit(files, 'script.js', 'instrument: of.instrument, bpm, timing, closing, school:',
-             'instrument: of.instrument, bpm, timing, closing, style: genre, school:')
-        info['styleInput']='characterOf.genre'
-        # write() folds a marked finish into a single pass. Preserve its boundary
-        # after figure conversion, with the same note and omission indices.
-        edit(files, 'script.js', 'else if (finish) config.finish = finish;', """else if (finish) config.finish = finish;
-  else if (of.finish && of.passes === 1 && of.notes.length > 1) {
-    const split = text.lastIndexOf(' ');
-    config.finish = text.slice(split + 1);
-    config.text = text.slice(0, split).replace(/ [|]$/, '');
-  }""")
-        info['singlePassFinish']=True
+    score_transport(files, player, info, whole)
     original['script.js'] = files['script.js']
     edit(original, 'script.js', "import { fixedSeed } from './checkpoint.js';",
          """const requestedSeed = Number(new URLSearchParams(location.search).get('seed'));

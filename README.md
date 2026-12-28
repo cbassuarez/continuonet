@@ -2,9 +2,15 @@
 
 A research player for figured bass. Give it a short sequence or a ground with repeats. It returns the realized notes, their attacks and releases, a tempo map and a possible fingering.
 
-The project is in development. The reproducible reference here is the R008 study of two-note grips. The right hand can keep a complete harmony with just two keys above the bass, omit an implicit fifth or admit a third key. Some inputs can still raise `reader.NoReading`. The audible style of repeated material and the treatment of key releases remain open questions.
+The [R173 pre-release](pretrain/round173/README.md) packages [R172](pretrain/round172/PLAN.md) for keyboard and browser playback. The same Python reader drives the harpsichord and organ. The lab adds [39 credited choices](dev/practice/PORTABLE.md), written repeats, pickups and saved performances. Some inputs still raise `reader.NoReading`.
 
-The [local research player](pretrain/round115/README.md) is R115. [Play locally](http://127.0.0.1:8832/labs/continuonet/) or [run the server](dev/README.md). The site's original UI and Python use one reader. A passaggio can move between harmonies and come to rest at an internal cadence. The reader can reserve the voice leading into the next clause and remember the last eight bars of pulse activity. The historical instructions below still reproduce R008.
+* [Reproduce the release](release/README.md) or open the [local review player](http://127.0.0.1:8862/labs/continuonet/) while it is running.
+* [Mark a performance locally](dev/training/README.md). Measure, transition and ending judgments stay separate and private.
+* [Read the ablation](pretrain/release_reward/README.md), [post-training results](pretrain/posttraining/R165-HANDOFF.md), [precision comparison](pretrain/release_precision/DECISION.md) and [speed checks](pretrain/release_speed/README.md).
+
+## Earlier studies
+
+The original instructions below reproduce R008. The listening links refer to historical local servers and require their archived checkpoints.
 
 * [Hear the pickup return in phase](http://127.0.0.1:8832/listen/source-r115-eighth). [R115](pretrain/round115/README.md) checks a pulse split across a repeat.
 * [Follow a line through six bass notes](http://127.0.0.1:8831/listen/source-r114-moving) or [hear it give way in E minor](local/round114/continuonet-r114-cadence-full.wav). [R112](pretrain/round112/README.md) tests recent activity and [R114](pretrain/round114/README.md) checks both hands.

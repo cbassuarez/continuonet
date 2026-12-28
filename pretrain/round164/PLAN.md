@@ -1,0 +1,9 @@
+# A ringing answer from the same triad
+
+```text
+I am carrying an arpeggio over a moving bass. For a moment I can take all three notes of my present grip, lift the hand clear, press them together and sweep away in the opposite direction. I can also make just two strokes, the second starting on the finger I have just lifted. I want to answer that gesture in a later harmony when the whole phrase will bear it. I still owe the ground each of its written attacks and I want to leave a hand ready for the cadence.
+```
+
+Try the [R163](../round163/README.md) two-stroke and block interpretations, first in the established wave. Let one local intention cover more than one bass. Select within an actual planned movement. Respect earlier brushes, heard history, opening, held keys, grouped contacts, voice samples, clock and close. Use the actual grip even if a different inversion would make this easier. Keep exactly six or nine upper strikes in the original elapsed interval, including at least 32 ms of simultaneous upper contact in each stroke, and let all three fingers come clear before the return. At least 55 ms must remain for reset. Keep the rhythm free, the previous history of the last eight attacks and the outgoing harmony. Leave the rest of this performance available intact after refusal.
+
+This is an explicit interpretation of the musical request. No learned prevalence, historical attribution or listener preference is claimed. Use the same native precommit candidate, released-finger and whole-performance tests. Demand exact continuity of bass, section, earlier obligations, grip voicings, entry and exit. Examine differences in later finger numbers and any loss by earlier timing, pitch or lower contact. Reconstruct the prior plan and independently check the executed gesture, the hands on either side, and the three complete releases. Withdrawing the proposal must recover the old player. Measure gains and refusals before going beyond development.

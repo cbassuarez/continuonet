@@ -1,0 +1,7 @@
+# Can the fourth figure speak its fifth?
+
+```text
+My bass moves down from C to F before B-flat. On F I expect the player to give me A and C. A turn may touch D, but have I left D sounding where C should settle? What survives from the bar before it? I want to hear what I have written on every return, even at the most florid setting.
+```
+
+I will start at the reported R165 D minor chaconne at 104, inégales, harpsichord and full ornaments, via the normal Play transport. This single reported example is a diagnostic only. No parameter, gesture or checkpoint will be fitted or selected on it. I will inspect the page request, written pitch classes, grip, lower schedule, inner voices, attack and release intervals, newly attacked and held sixths, fifth support and the notation independently. A picture showing a sixth does not prove the keys sounded it and a legal point sample can miss a long unresolved D. I will compare unmarked bass with explicit 5/3, explicit sixths, passing ornaments and written changes of figure, including earlier contacts and continuations. When a repair is indicated I will try it on the ordinary inference path before commitment, preserving the existing proof and measuring the actual return across multiple keys on new original bass exercises. Do not count seed variants as independent works. Keep the written sixth, supported dissonance, clear bass and intentional rests distinct. Listenability still needs the musician.

@@ -1,0 +1,52 @@
+# Preparing a ContinuoNet release
+
+The model download and the keyboard lab use the same sealed player. The browser adapter adds score entry, form, continuation, registration and saved playback. The [listening trainer](../dev/training/README.md) is a separate loopback application. Nothing in this directory creates a remote repository, uploads a file or edits the website.
+
+## Build
+
+Start at the research root with a Python 3.14 environment containing NumPy 2.4.2, Node, Chrome, the portfolio checkout next to this repository with its dependencies installed and the pinned research parent under `local/roundNNN/`. The build needs the original portfolio editor at `dev.serve.SITE_REFERENCE`. The reference and keyboard samples stay in their own repository. If the numerical runtime has never been cached, run the [local player](../dev/README.md) with `--fetch-runtime` once.
+
+Choose the verified parent and the next agreed round. Use an empty output directory for each evaluation and package. Set `PARENT` and `ROUND` to their three-digit numbers before running the commands.
+
+~~~sh
+set -eu
+py=.venv/bin/python
+base=local/round${PARENT:?}
+out=local/round${ROUND:?}
+source=$base/$( "$py" -c "import json; print(json.load(open('pretrain/round$PARENT/candidate.json'))['source'])" )
+"$py" -IB release/build.py --parent "$PARENT" --version "$ROUND" --compact --out "$out"
+player=$out/$( "$py" -c "import json; print(json.load(open('$out/candidate.json'))['source'])" )
+"$py" -IB release/compare.py --parent "$source" --player "$player" --out "$out/pairs" --seed 71102 --seed 71107
+"$py" -IB release/lab.py --player "$player" --out "$out/site"
+node release/test_lab.mjs "$out/site"
+"$py" -IB release/package.py --player "$player" --lab "$out/site" \
+    --comparison "$out/pairs/comparison.json" --study release/STUDY.md --out "$out/model"
+"$py" -IB "$out/model/example.py"
+node release/test_preview.mjs "$out/site" "$out/model"
+~~~
+
+The build verifies the parent ZIP against its archived ledger and candidate. It writes an inference package in a temporary directory, removes study entry points and private exercises, preserves the input validators and credits, and stores the touch bank as lossless columns. Verification compares full per-preset schedules, reader digests and replays across both instruments. A change to any comparison needs investigation. These tests do not measure preference.
+
+The manifest digest covers file names and content hashes before the manifest itself is added. The archive hash covers every byte of the finished ZIP. Save the new candidate, paired comparison and release notes for this round in the research tree. Keep the actual player, site staging tree and worker logs under `local/`.
+
+## Review
+
+~~~sh
+"$py" -IB release/preview.py --lab "$out/site" --model "$out/model" --port 8862
+~~~
+
+The [local player](http://127.0.0.1:8862/labs/continuonet/) links to a plain-text copy of the card. It uses the staged worker, bridge, samples and archive with a local Python runtime. The preview keeps Share links local and disables the service worker. The public build uses the site shortener and a versioned offline cache. Run the production keyboard and browser checks on the staged files, including the offline reload, before rollout.
+
+A pre-release may also be heard on the private trainer. Prepare a [partition](../dev/training/PREPARE.md) before listening. Keep UI test marks, previously exposed diagnostics, exports, recordings, alternate checkpoints and listener comments off the Hub and the site. Single-take votes are local evidence at the marked scope. Document any subsequently adopted change and rerun the build and verification against its new parent.
+
+## Publication order
+
+Review the final model card and player with the owner. With approval, use the reviewed model directory alone for the Hub release. Check every file against SHA256SUMS and confirm the anonymous download at the new commit. Then copy the changed assets identified by the site's release.json and that manifest into the portfolio, verify the site and publish. Compare the deployed ZIP with the Hub download. The old site builder targets an earlier reader and must not regenerate the release.
+
+## Evidence
+
+* [Touch-bank round trip and paired runtime tests](test_compact.py)
+* [Precision study](../pretrain/release_precision/DECISION.md) and [speed study](../pretrain/release_speed/README.md)
+* [Reinforcement ablation](../pretrain/release_reward/README.md) and [post-training comparison](../pretrain/posttraining/HANDOFF.md)
+* [Prepared fourths](../pretrain/release_preparation/README.md)
+* [Catalogue inputs and credit links](../dev/practice/PORTABLE.md)
