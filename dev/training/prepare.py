@@ -15,7 +15,7 @@ from uuid import UUID
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from store import heard, validate_lassos
+from store import compatible_session, heard, validate_lassos
 
 SPLITS = ('development', 'holdout')
 FILES = ('runs', 'labels', 'eligible', 'retractions')
@@ -320,7 +320,7 @@ def examples(data, plan, player, adapter, *, review=None):
             continue
         if min(datetime.fromisoformat(row['createdAt']), datetime.fromisoformat(vote['markedAt'])) < cutoff:
             continue
-        if run.get('session') != meta['session']:
+        if not compatible_session(run.get('session'), meta['session']):
             continue
         require(row['checkpoint'] == meta['checkpoint'] and row['model'] == meta['model']
                 and row['player'] == meta['source'] and run['adapter'] == meta['bridge'], 'Run identity mismatch')

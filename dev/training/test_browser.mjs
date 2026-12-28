@@ -113,6 +113,17 @@ try{
   remember(one,group,firstIndices,'bad','transition');
   assert.equal(one.marks[group].note,'Beat 4, no trill');
   await capture('picked');
+  // During playback, even repeated Undo must never fall through to score history.
+  const scoreURL=page.url();
+  const undo=async mod=>{
+    await page.keyboard.down(mod);await page.keyboard.press('z');await page.keyboard.up(mod);
+  };
+  await undo('Meta');await undo('Control');
+  assert.equal(await chosen(),'');
+  assert.deepEqual(await drawn(),[]);
+  assert.equal(page.url(),scoreURL);
+  assert.equal(await page.$eval('#play',p=>p.dataset.on),'true');
+  assert.deepEqual((await latest()).marks,one.marks);
   // Old and new rounds share a staff. Grab the old final bass, keep drawing
   // until the player replaces that very column, then release and rate it.
   await waitColumn(0,2);await wait(90);
@@ -144,6 +155,13 @@ try{
   assert.deepEqual(await drawn(),[]);
   await page.keyboard.press('n');
   assert.equal((await latest()).revision,completed.revision);
+  await path(box(now,2),false);await undo('Control');await page.mouse.up();
+  assert.deepEqual(await drawn(),[]);
+  assert.equal(await page.evaluate(()=>document.body.classList.contains('tr-drawing')),false);
+  await path(box(now,2));await page.click('#tr-undo');
+  assert.deepEqual(await drawn(),[]);
+  assert.equal(await chosen(),'');
+  assert.equal((await latest()).revision,completed.revision);
   await path(box(now,2),false);await page.keyboard.press('Escape');await page.mouse.up();
   assert.deepEqual(await drawn(),[]);
   await page.reload();await page.waitForSelector(ready);
@@ -154,6 +172,25 @@ try{
   await waitInk('upper',1);await wait(250);
   assert.deepEqual(await drawn(),firstIndices);
   assert.equal(await page.$eval('#tr-note',e=>e.value),'Beat 4, no trill');
+  const restoredURL=page.url();
+  await page.click('#tr-note');
+  await page.$eval('#tr-note',e=>e.setSelectionRange(e.value.length,e.value.length));
+  await page.keyboard.type('!');
+  assert.equal(await page.$eval('#tr-note',e=>e.value),'Beat 4, no trill!');
+  // Headless Chrome receives editing commands directly from its host.
+  await page.keyboard.down('Meta');
+  await page.keyboard.press('z',{commands:['Undo']});
+  await page.keyboard.up('Meta');
+  await saved();
+  assert.equal(await page.$eval('#tr-note',e=>e.value),'Beat 4, no trill');
+  assert.equal(await chosen(),group);
+  await page.click('#tr-undo');
+  assert.equal(await chosen(),'');
+  assert.equal(page.url(),restoredURL);
+  assert.deepEqual((await latest()).marks,completed.marks);
+  await page.select('#tr-target',group);
+  const afterTextUndo=(await latest()).revision;
+  console.log('Undo keeps playback, selection history, saved ratings and native text undo separate');
   await page.setViewport({width:390,height:844,hasTouch:true});await wait(460);await capture('mobile');
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   assert.deepEqual(await drawn(),firstIndices);
@@ -165,7 +202,7 @@ try{
   for(const p of loop)await page.touchscreen.touchMove(...p);
   await page.touchscreen.touchEnd();
   assert.deepEqual(await drawn(),[phoneBass.i]);
-  assert.equal((await latest()).revision,completed.revision);
+  assert.equal((await latest()).revision,afterTextUndo);
   await page.setViewport({width:1420,height:910,hasTouch:true});await wait(320);
   await page.click('#training-tools button');
   await page.waitForSelector('#play[data-on=true]');

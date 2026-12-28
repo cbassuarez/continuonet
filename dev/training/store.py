@@ -22,6 +22,19 @@ LIMIT = 8 * 1024 * 1024
 PREFIX = '/api/training/'
 
 
+# R175 before and after the Undo guard. Only training/ui.mjs differs.
+# Keep the source session on each take and keep the original plan sealed.
+R175_CONTROLS = (
+    'e93e1a1beff61acf65d13b895b8aa1201d151046384839818e6b621f9da5b3ca',
+    'a69a8379a37687e77b0bd9abac96ea169e16623612ad0fa6e10a67ce1bc77c50',
+)
+
+
+def compatible_session(actual, expected):
+    return isinstance(actual, str) and bool(actual) and (
+        actual == expected or (actual in R175_CONTROLS and expected in R175_CONTROLS))
+
+
 def encode(value):
     return json.dumps(value, separators=(',', ':'), allow_nan=False, sort_keys=True)
 
@@ -163,7 +176,7 @@ def save(directory, info, data):
     if info.get('lasso'):
         require(all(t['kind'] == 'lasso' for t in run['targets'] if t['id'] in marks),
                 'Draw a lasso before rating')
-        require(run.get('session') == info['session'], 'Different training session')
+        require(compatible_session(run.get('session'), info['session']), 'Different training session')
     if data.get('checkpoint') != (info.get('checkpoint') or info['model']):
         return 409, dict(ok=False, error='Checkpoint changed. Reload the player.')
     snapshot = encode(dict(run=run, marks=marks))
@@ -185,6 +198,8 @@ def save(directory, info, data):
             if rev >= data['revision']:
                 return 409, dict(ok=False, error='Conflicting revision', revision=rev)
             previous = json.loads(row['snapshot'])
+            if info.get('lasso') and previous['run'].get('session') != run['session']:
+                return 409, dict(ok=False, error='Take session changed', revision=rev)
             if (old['source'] != run['source'] or
                     previous['run'].get('heardUntil', 0) > run.get('heardUntil', 0)):
                 return 409, dict(ok=False, error='Playback history changed', revision=rev)

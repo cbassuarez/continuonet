@@ -21,6 +21,7 @@ export function mount() {
     <div class="tr-line">
       <h2>Listening notes</h2>
       <span id="tr-invitation">Press Play, then draw a loop around the notes you want to rate.</span>
+      <button id="tr-undo" type="button" hidden disabled title="Deselect this loop and keep saved feedback">Undo lasso</button>
       <button id="tr-edit" type="button" hidden>Edit bass</button>
       <div id="training-tools"></div>
     </div>
@@ -129,6 +130,7 @@ export function mount() {
       b.disabled=!selected || (!b.dataset.grade && !mark);
       if(b.dataset.grade)b.setAttribute('aria-pressed',String(mark?.rating===b.dataset.grade));
     }
+    el('undo').disabled=!selected && !drafting;
     note.disabled=!selected;
     if(note.value!==(mark?.note ?? '')) note.value=mark?.note ?? '';
     note.setAttribute('aria-label',selected?'Note for '+describe(selected):'Note for the circled group');
@@ -159,6 +161,20 @@ export function mount() {
     cached=null;
   }
   function cancel() { release(); if(open())choose(null); }
+  // Outside the bass editor, Undo never changes the piece or stops the player.
+  // Cancel only the active selection. Saved marks still belong to this take.
+  el('undo').onclick=cancel;
+  function undoLasso(e) {
+    if (!open()) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    cancel();
+  }
+  document.getElementById('undo').addEventListener('click',undoLasso,true);
+  const textEntry=e=>e.target.closest?.('textarea, [contenteditable], input:not([type=radio],[type=checkbox],[type=button])');
+  document.addEventListener('beforeinput',e=>{
+    if(e.inputType==='historyUndo' && !textEntry(e))undoLasso(e);
+  },true);
   function position(e) {
     const {x,y}=point(e.clientX,e.clientY,layer.getScreenCTM().inverse());
     return [x,y];
@@ -181,6 +197,7 @@ export function mount() {
     scroll.scrollTo({top:scroll.scrollTop,behavior:'instant'});
     const snapshot=heads();
     layer.setPointerCapture(e.pointerId);
+    el('undo').disabled=false;
     drafting={pointer:e.pointerId, heads:snapshot, path:[], ids:[], runId:view.runId};
     // Keep the ink fixed for this gesture while the audio and live score continue.
     const struck=document.getElementById('keys-struck');
@@ -241,7 +258,14 @@ export function mount() {
   note.oninput=()=>save({note:note.value});
   note.onkeydown=e=>{if(!e.isComposing && ['Enter','Escape'].includes(e.key))note.blur();};
   document.addEventListener('keydown',e=>{
-    if(!open() || e.isComposing || e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey ||
+    if (!open() || e.isComposing || e.defaultPrevented) return;
+    if ((e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase()==='z') {
+      // Native text undo belongs to the field, even when its undo stack is empty.
+      if (textEntry(e)) e.stopImmediatePropagation();
+      else undoLasso(e);
+      return;
+    }
+    if(e.ctrlKey || e.metaKey || e.altKey ||
        e.target.closest('input, select, textarea, [contenteditable]') || document.querySelector(':popover-open'))return;
     if(e.key==='Escape' && (selected || drafting)) {
       e.preventDefault();e.stopImmediatePropagation();cancel();return;
@@ -258,7 +282,7 @@ export function mount() {
     document.body.classList.toggle('training-open',active);
     el('invitation').hidden=exists;
     el('edit').hidden=!exists; el('edit').textContent=editing?'Rate this take':'Edit bass';
-    el('review').hidden=!active;
+    el('review').hidden=el('undo').hidden=!active;
     layer.toggleAttribute('hidden',!active || !view.image);
     if(!active)return;
     if(view.image)for(const k of ['viewBox','width','height']){

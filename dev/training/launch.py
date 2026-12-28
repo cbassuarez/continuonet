@@ -106,11 +106,13 @@ def preserve(directory, files, info):
             if saved == files[source]:
                 continue
             if source == 'checkpoint.json':
-                # Session fingerprints cover the served files. A git commit
-                # after launch can change just the descriptive checkout ID.
-                # Keep the collection-time manifest and the frozen plan valid.
+                # The UI and session hashes cover the original and served bytes.
+                # An unrelated commit in either checkout can change only its
+                # descriptive revision. Keep the collection-time manifest.
                 pinned = json.loads(saved)
-                if 'checkout' in pinned and pinned == dict(info, checkout=pinned['checkout']):
+                revisions = {k: pinned[k] for k in ('checkout', 'site')
+                             if k in pinned and k in info}
+                if revisions and pinned == dict(info, **revisions):
                     info.update(pinned)
                     files[source] = saved
                     continue

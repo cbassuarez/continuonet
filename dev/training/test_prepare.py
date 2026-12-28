@@ -101,6 +101,26 @@ def realize(data):
         sample['marks'][target['id']] = dict(rating=rating, note=note)
         return target
 
+    def test_r175_undo_preserves_plan_and_take_identity(self):
+        old, new = store.R175_CONTROLS
+        self.info.update(session=old, lasso=True)
+        (self.adapter/'checkpoint.json').write_bytes(p.encode(self.info))
+        self.plan = p.freeze(CATALOG, self.adapter, lasso=True)
+        first = self.make(seed=1, marks={})
+        self.lasso(first, [0])
+        self.info.update(session=new)
+        second = self.make(seed=2, marks={})
+        self.lasso(second, [2])
+        records, omitted = self.prepare(self.export(first, second))
+        self.assertEqual((len(records), omitted), (2, 0))
+        self.assertEqual({r['session'] for r in records}, {old, new})
+        first['revision'] += 1
+        first['run']['session'] = new
+        self.assertEqual(store.save(self.root, self.info, first)[0], 409)
+        first['run']['session'] = 'c'*64
+        with self.assertRaisesRegex(ValueError, 'Different training session'):
+            store.save(self.root, self.info, first)
+
     def test_exact_lassos_keep_gaps_and_do_not_duplicate_one_rating(self):
         plan = p.freeze(CATALOG, self.adapter, lasso=True)
         sample = self.make(marks={'r1-m4': dict(rating='bad')})
