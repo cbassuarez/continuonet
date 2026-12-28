@@ -35,7 +35,7 @@ def source_index(archive):
             'Unpack it to follow the original links in SOURCES.md.\n\n'+text).encode()
 
 
-def prepare(player, lab, comparison, out, posttrain):
+def prepare(player, lab, comparison, out, posttrain, video=None):
     archive = player.with_suffix('.zip')
     meta = json.loads((lab/'public/labs/continuonet/release.json').read_bytes())
     fingerprint = sha256(archive.read_bytes()).hexdigest()
@@ -77,6 +77,18 @@ def prepare(player, lab, comparison, out, posttrain):
         tests += 'Both readers declined ' + ', '.join(refusals) + '. '
     tests += 'These paired software tests measure packaging fidelity.'
     card = (HERE/'CARD.md').read_text()
+    demo = "[Hear four variations on Bach’s Passacaglia in C minor, BWV 582](https://github.com/cbassuarez/continuonet#continuonet). The project README links to the saved organ performance and shows how each variation opens."
+    demo_credits = ''
+    if video is not None:
+        # Only the public, reviewed screen recording belongs in this model folder.
+        require(meta['name']=='ContinuoNet R183', 'The video belongs to R183')
+        data = video.read_bytes()
+        require(sha256(data).hexdigest()=='a41e6e1d6a151bbd7001657b0b553629de9fc15c32056359531f5f813dd3aaef', 'Unverified screen recording')
+        texts['passacaglia-r183.mp4'] = data
+        demo, credit = (HERE/'PASSACAGLIA.md').read_text().strip().rsplit('\n\n',1)
+        demo = demo.replace('{HUB}',meta['model'])
+        demo_credits = credit+'\n\n'
+    card = card.replace('{DEMO}',demo).replace('{DEMO_CREDITS}',demo_credits)
     for mark,value in {'ROUND':meta['name'].split(' R')[1],'CHECKS':tests,'POSTTRAIN':posttrain,
                        'CONTACTS':str(example['contacts']),'MIDI':example['midi']}.items():
         require('{'+mark+'}' in card, 'Missing model card field')
@@ -113,5 +125,6 @@ if __name__=='__main__':
     cli=argparse.ArgumentParser(description=__doc__)
     for key in ('player','lab','comparison','out','study'):
         cli.add_argument('--'+key,type=Path,required=True)
+    cli.add_argument('--video',type=Path,help='Include the verified R183 Passacaglia recording')
     args=cli.parse_args()
-    prepare(args.player,args.lab,args.comparison,args.out,args.study.read_text().strip())
+    prepare(args.player,args.lab,args.comparison,args.out,args.study.read_text().strip(),args.video)

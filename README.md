@@ -1,6 +1,6 @@
 # ContinuoNet
 
-[Play in the browser](https://cbassuarez.com/labs/continuonet/) · [Run in Python](#run-in-python) · [Research](#research) · [Credits](#credits)
+[Play in the browser](https://cbassuarez.com/labs/continuonet/) · [Model card](https://huggingface.co/cbassuarez/ContinuoNet) · [Run in Python](#run-in-python) · [Research](#research) · [Credits](#credits)
 
 ContinuoNet plays figured bass on harpsichord and organ. You write the bass line and use figures to specify intervals above it. The player decides how the other voices move, when to ornament a note and how long each finger stays on its key.
 
@@ -25,7 +25,7 @@ The figure `4-3` asks for that resolution. In both examples, `*4` gives the G fo
 
 ## Run in Python
 
-Use **[ContinuoNet R183](pretrain/round183/README.md#download)** to reproduce the examples above. The model package is in review for Hugging Face. Its `player.zip` contains the Python reader and weights. You can run it on CPU without the training data.
+Download **[player.zip](https://huggingface.co/cbassuarez/ContinuoNet/resolve/42c3da81a892be3bf19865c6d61b45a4efe55848/player.zip?download=true)** from Hugging Face and [verify the R183 checksum](pretrain/round183/README.md#download). The archive contains the Python reader and weights. It runs on CPU without the training data.
 
 From the folder containing the ZIP, start a clean Python session.
 

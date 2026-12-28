@@ -19,11 +19,11 @@ tags:
 
 ContinuoNet plays the keyboard part above a figured bass. Write a bass line, add figures where you want particular intervals, and choose a tempo and instrument. The player supplies an upper part, deciding when to strike or release each key, which fingers to use and how a gesture continues into the next harmony.
 
+{DEMO}
+
 Play the same line again with a different seed to hear another reading. A repeated bass gives the player a second kind of choice. It can keep something from the first statement, vary its response, or leave space. The performance record lets you follow these decisions down to individual key contacts.
 
 This research release by Seb Suarez runs locally on CPU in Python or in a browser worker. The model produces symbolic performance data. The web instrument supplies the harpsichord and organ sounds separately.
-
-[Hear four variations on Bach’s Passacaglia in C minor, BWV 582](https://github.com/cbassuarez/continuonet#continuonet). The project README links to the saved organ performance and shows how each variation opens.
 
 ## What changed in this version
 
@@ -96,7 +96,7 @@ The lab can retry a refused reading with a different seed. To reproduce a partic
 
 ## Sources and terms
 
-The original ContinuoNet code is licensed under [Apache 2.0](./LICENSE-APACHE-2.0.txt). The weights and demonstration performances have separate terms. ContinuoNet claims no ownership of your music. Existing rights in any material you use or reproduce still apply.
+{DEMO_CREDITS}The original ContinuoNet code is licensed under [Apache 2.0](./LICENSE-APACHE-2.0.txt). The weights and demonstration performances have separate terms. ContinuoNet claims no ownership of your music. Existing rights in any material you use or reproduce still apply.
 
 The [ACoRD dataset](https://hdl.handle.net/11234/1-5963) by Adam Štefunko, Suhit Chiruthapudi, Carlos Eduardo Cancino-Chacón and Jan Hajič jr. supplies aligned continuo performances. Its derived models and demonstrations retain CC BY-NC-SA 4.0. The separate piano-variation models derived from [TAVERN](https://github.com/jcdevaney/TAVERN) by Johanna Devaney, Claire Arthur, Nathaniel Condit-Schultz and Kirsten Nisula retain CC BY-SA 4.0.
 
