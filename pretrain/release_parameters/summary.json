@@ -1,0 +1,62 @@
+{
+  "sha256": "83c36fb0ada0b8db32fcabeb294490c05c0130bd9c6615272fef6ae52bfca919",
+  "download_bytes": 2716899,
+  "unpacked_bytes": 11630312,
+  "members": 478,
+  "data_files": {
+    ".json": 115,
+    ".npz": 13,
+    ".bin": 1
+  },
+  "predictor_files": 67,
+  "total": {
+    "fitted": 30971,
+    "discarded": 1262,
+    "optional": 600,
+    "ordinary": 29109,
+    "signed8": 13128,
+    "binary32": 9062,
+    "binary64": 2267,
+    "decimal": 6514,
+    "table": 6230,
+    "calibration": 288
+  },
+  "groups": {
+    "Gesture, pitch and memory": {
+      "fitted": 11838,
+      "discarded": 84,
+      "optional": 0,
+      "ordinary": 11754,
+      "signed8": 0,
+      "binary32": 8982,
+      "binary64": 2087,
+      "decimal": 769,
+      "table": 1315,
+      "calibration": 70
+    },
+    "Voice and timing": {
+      "fitted": 4096,
+      "discarded": 658,
+      "optional": 105,
+      "ordinary": 3333,
+      "signed8": 0,
+      "binary32": 0,
+      "binary64": 0,
+      "decimal": 4096,
+      "table": 2727,
+      "calibration": 9
+    },
+    "Later predictors": {
+      "fitted": 15037,
+      "discarded": 520,
+      "optional": 495,
+      "ordinary": 14022,
+      "signed8": 13128,
+      "binary32": 80,
+      "binary64": 180,
+      "decimal": 1649,
+      "table": 2188,
+      "calibration": 209
+    }
+  }
+}

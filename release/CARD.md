@@ -69,11 +69,27 @@ A proposed gesture must fit the sounding keys, the other hand and the next move.
 - A 32-unit gated recurrent network reads the history of issued gestures and produces 24 gesture scores. Four small learned corrections affect phrase, strand, gesture and touch choices. The historical REINFORCE trainer compared each of seven rollouts with the mean of the other six on the same score. The reward combined variation form, gesture frequency, gesture pairs at several distances and pacing. The deployed corrections use half the selected update.
 - A second recurrent model predicts rhythmic groupings and hand activity. Its training used 19,548 written pulses from 60 work groups and 7,991 performed pulses from three ACoRD works. Performed material had 35% of the training weight. Gradients spanned 24 pulses at a time, with state carried onward. The player can consult eight completed bars and the current prefix. The 8,320-parameter predictor stores signed eight-bit matrix values with floating-point scales and biases.
 
-The archive also contains indexed gestures, calibration data, hand solvers, and timing and voicing rules. A count of any one network describes only that component. The supplied code supports inference. Reproducing every historical fit requires the source datasets and research environment.
+The archive also contains indexed gestures, calibration data, hand solvers, and timing and voicing rules. The supplied code supports inference. Reproducing every historical fit requires the source datasets and research environment.
 
 ## Size and precision
 
-The release stores the touch examples as numeric columns, preserving all 9,166 windows and 29,240 notes. The same example identifiers and source references are restored at load time. On R165, quantizing the four reinforcement adjustments to eight bits saved 7,560 bytes before loader overhead. Across 60 requests the MIDI stayed identical, but the timing measurements showed no clear speed gain. Those four matrices keep their original precision.
+R183 has **30,971 distinct fitted parameters**. The audit counts shared weights once and excludes reference copies, comparison models and fixed padding. The gesture history network has 8,856 parameters, the pulse network has 8,320 and the model that chooses fingerings for turns has 3,422. The other 10,373 cover pitch, voicing, timing, ornaments and memory.
+
+Ordinary playback can draw on **29,109** parameters across both keyboards and all styles. Each performance uses a subset. Optional Python controls use another 600. The remaining 1,262 belong to fitted outputs and coordinates that the reader discards.
+
+| Storage in `player.zip` | Parameters |
+| --- | ---: |
+| Signed 8-bit quantization codes | 13,128 |
+| Binary FP32 | 9,062 |
+| Binary FP64 | 2,267 |
+| Decimal values in JSON or Python | 6,514 |
+| **Total** | **30,971** |
+
+The reader rescales the 8-bit codes for floating-point inference. Decimal text alone does not reveal the training precision. For example, the pulse network stores 8,240 quantized weights and 80 FP32 biases. The four reinforcement adjustments retain all 1,177 coefficients in FP64.
+
+The **2.72 MB** download expands to **11.63 MB**. It includes the Python reader and 9,166 indexed examples containing 29,240 notes. The examples are separate from the parameter count. The browser runtime, instrument samples and demonstration video are separate downloads.
+
+[Reproduce the R183 audit](https://github.com/cbassuarez/continuonet/tree/main/pretrain/release_parameters) · [View the component inventory](https://github.com/cbassuarez/continuonet/blob/main/pretrain/release_parameters/inventory.csv)
 
 ## What was tested
 

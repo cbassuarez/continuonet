@@ -6,7 +6,7 @@
 
 ContinuoNet plays figured bass on harpsichord and organ. You write the bass line and use figures to specify intervals above it. The player decides how the other voices move, when to ornament a note and how long each finger stays on its key.
 
-[Run in Python](#run-in-python) · [Research](#research) · [Citation](#citation) · [Credits](#credits)
+[Run in Python](#run-in-python) · [Research](#research) · [Size and precision](#size-and-precision) · [Citation](#citation) · [Credits](#credits)
 
 <a href="https://huggingface.co/cbassuarez/ContinuoNet/resolve/v1.0.0/passacaglia-r183.mp4">
   <picture>
@@ -83,6 +83,22 @@ The [release checks](pretrain/round183/README.md#verification) compare the notes
 | [Did a smaller download change the music?](pretrain/round175/README.md) | The full and compact readers agreed on all 156 requests across 39 basses, two keyboards and two seeds. |
 
 [Build a release](release/README.md) · [Fingering](player/FINGERING.md) · [Ornament timing](player/TIMING15.md) · [Local listening tools](dev/training/README.md)
+
+## Size and precision
+
+R183 has **30,971 distinct fitted parameters**. The audit counts shared weights once and excludes reference copies, comparison models and fixed padding. The **2.72 MB** download expands to **11.63 MB**. It includes the Python reader and 9,166 indexed examples containing 29,240 notes. The examples are separate from the parameter count.
+
+Ordinary playback can draw on **29,109** parameters across both keyboards and all styles. Each performance uses a subset. Optional Python controls use another 600. The remaining 1,262 belong to fitted outputs and coordinates that the reader discards.
+
+| Storage in `player.zip` | Parameters |
+| --- | ---: |
+| Signed 8-bit quantization codes | 13,128 |
+| Binary FP32 | 9,062 |
+| Binary FP64 | 2,267 |
+| Decimal values in JSON or Python | 6,514 |
+| **Total** | **30,971** |
+
+The reader rescales the 8-bit codes for floating-point inference. Decimal text alone does not reveal the training precision. [Reproduce the audit](pretrain/release_parameters/README.md) or [inspect the counts by component](pretrain/release_parameters/inventory.csv).
 
 ## Citation
 
