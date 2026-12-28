@@ -75,11 +75,11 @@ The release stores the touch examples as numeric columns, preserving all 9,166 w
 
 **Release checks.** {CHECKS}
 
-**Written harmony.** The R168 correction removed 29 unintended substitutions in 128 requests from eight new exercise families. The other 99 produced identical MIDI, as did all 96 separate written controls. A preserved interval can still be hard to hear.
+**Written harmony.** In an isolated R168 test, correcting 29 unintended sixths in 128 requests left the other 99 MIDI files and all 96 written controls unchanged. We repeated the test on the combined R172 reader against R167. All 29 substitutions were still gone. The timing or notes changed in 34 of the 128 performances and in six of the 96 controls. The written intervals survived, but the upper hand still omitted the fifth over 16 of the 128 unfigured bass notes.
 
 **Prepared fourths.** In 36 new requests on harpsichord and organ the R172 reader kept all 10 previously playable readings, recovered 23 of 26 refusals and still declined three. These exercises targeted one specific difficulty. The result is not an overall success rate.
 
-**Returning to a section.** In 60 R167 tests of an A–B–A form, the returning A could refer to the earlier A while still using the hand position at the end of B. Changing which section supplied that memory changed 33 final performances. Ten clocks changed as well. The comparison measures the effect of the history supplied to the reader. It cannot isolate a single remembered note.
+**Returning to a section.** In 60 tests of an A–B–A form, R167 could recall the attacks in A while starting the return from the hand position at the end of B. Compared with R165, the returning A changed in 33 performances, including ten with timing changes. In a separate comparison within R167, withholding just the remembered attacks changed 32 of 60 returns.
 
 **Rhythm prediction.** On 4,102 pulses from the reserved performance work, the joint pulse predictor scored 1.842 nats of macro log loss. Resetting its memory gave 1.957. A performance-only specialist scored 1.782. Lower is better. This work had already been used in earlier project studies. These results measure prediction on that material, with no independent listener judgment.
 
@@ -87,7 +87,13 @@ The release stores the touch examples as numeric columns, preserving all 9,166 w
 
 ## Limits
 
-The performance corpus covers few works and players. Hand checks constrain a model of reach and contact. A player at a physical instrument may still choose a different fingering. Style and meter can have little audible effect on some inputs. Learned memory can change a forecast while leaving the final gesture identical. In 399 of 400 earlier checks the reader preserved the tested direction or held key. In the remaining B-minor example, correcting a chord changed an interior arrival on B4. The upper voice now descends from C-sharp instead of rising from A-sharp. The final half cadence is unchanged.
+The performance corpus covers few works and players. Hand checks constrain a model of reach and contact. A player at a physical instrument may still choose a different fingering. Style and meter can have little audible effect on some inputs. Learned memory can change a forecast while leaving the final gesture identical.
+
+Three changes in the R172 reader matter for listening.
+
+- The organ Siciliana at seed 71107 played on R167. The previous section promised D5 over the next F bass. R167 accepted the resulting sixth. R172 requires an F–A–C triad there and refuses that handoff.
+- In 399 of 400 earlier checks R172 preserved the tested direction or held key. In one B-minor example the upper voice reached an interior B4 by descending from C♯5 instead of rising from A♯4. The final half cadence kept its held key and arrival pitches. Timing can differ.
+- Four of 36 older comparisons changed across settings of one A-minor sicilienne. Over a C bass, the player replaced C–E–A with C–E–C. This removes the sixth but leaves the fifth missing.
 
 The lab can retry a refused reading with a different seed. To reproduce a particular result, record the winning seed, score, settings and reader version or save the take. Timings in a shared browser replay are quantized to 5 ms. Independent runs on different numerical runtimes can disagree.
 
@@ -95,4 +101,4 @@ The lab can retry a refused reading with a different seed. To reproduce a partic
 
 The [ACoRD dataset](https://hdl.handle.net/11234/1-5963) by Adam Štefunko, Suhit Chiruthapudi, Carlos Eduardo Cancino-Chacón and Jan Hajič jr. supplies aligned continuo performances. Its derived models and demonstrations retain CC BY-NC-SA 4.0. The separate piano-variation models derived from [TAVERN](https://github.com/jcdevaney/TAVERN) by Johanna Devaney, Claire Arthur, Nathaniel Condit-Schultz and Kirsten Nisula retain CC BY-SA 4.0.
 
-See [component terms](./LICENSE.md), [sources and modifications](./SOURCES.md), and the credit and edition ledgers in the archive. The archive includes no raw recordings, private exercise prompts, listener notes or feedback database.
+See [component terms](./LICENSE.md), [sources and modifications](./SOURCES.md) and the [dance editions](./dance-editions.json) used to study the preceding pulse and bar. The archive includes no raw recordings, private exercise prompts, listener notes or feedback database.

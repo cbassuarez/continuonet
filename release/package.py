@@ -88,7 +88,9 @@ def prepare(player, lab, comparison, out, posttrain):
         (out/name).write_bytes(raw)
     for name in ('example.py','LICENSE.md'):
         shutil.copyfile(HERE/name,out/name)
-    for name,src in [('score-credits.json','round074/credits.json'),('pulse-editions.json','round098/editions.json')]:
+    for name,src in [('score-credits.json','round074/credits.json'),
+                     ('pulse-editions.json','round098/editions.json'),
+                     ('dance-editions.json','round056/dance/editions.json')]:
         shutil.copyfile(ROOT/'pretrain'/src,out/name)
     shutil.copyfile(archive,out/'player.zip')
     evaluation = dict(name=meta['name'],archive=fingerprint,checkpoint=meta['checkpoint'],
