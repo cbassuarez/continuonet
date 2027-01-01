@@ -1,4 +1,4 @@
-"""Run with python -IB verify_rounds.py /path/to/player-1451f4af6467.
+"""Run with python -IB verify_rounds.py /path/to/player-02b7d57f2435.
 
 Works in memory. The optional second argument is the repository pretrain
 directory for reconciling the historical count independently.

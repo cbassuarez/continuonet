@@ -11,7 +11,7 @@ import sys
 from zipfile import ZipFile
 
 
-PIN = "83c36fb0ada0b8db32fcabeb294490c05c0130bd9c6615272fef6ae52bfca919"
+PIN = "34e0648f84da67b340328602cc2364629036ae890ae8fc84015ba07410394ab0"
 
 
 def check(root):

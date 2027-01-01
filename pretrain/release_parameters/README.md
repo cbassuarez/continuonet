@@ -1,8 +1,8 @@
-# ContinuoNet 1.0.0 · Parameter audit of R183
+# ContinuoNet 1.0.1 · Parameter audit of R183
 
 **R183 contains 30,971 distinct fitted parameters in the selected models.** The normal player uses models with 29,109 of those parameters across the two keyboards, styles, continuations and repeated passages. Optional reader controls account for 600 more. The remaining 1,262 belong to fitted outputs or coordinates that the player drops.
 
-[Component inventory](inventory.csv) · [Machine-readable totals](summary.json) · [Published R183 reader](https://huggingface.co/cbassuarez/ContinuoNet/resolve/ae5fa7f1c5afc6c01bff5bafe5c3ab9137eb84d3/player.zip)
+[Component inventory](inventory.csv) · [Machine-readable totals](summary.json) · [Published R183 reader](https://huggingface.co/cbassuarez/ContinuoNet/resolve/7df4f970ac937526037bf1037df9a93b34ed2b46/player.zip)
 
 ## What counts
 
@@ -31,7 +31,7 @@ The two largest networks have 8,856 parameters for gesture history and 8,320 for
 
 ## Storage and precision
 
-The 478-member reader is **2,716,899 bytes** compressed and **11,630,312 bytes** unpacked. It contains 67 files with selected parameters. The download also carries code, retrieval examples, credits, older alternatives and verification material. The separate browser runtime, instrument samples and demonstration video are outside these sizes.
+The 475-member reader is **2,692,228 bytes** compressed and **11,572,957 bytes** unpacked. It contains 67 files with selected parameters. The download also carries code, retrieval examples, credits, older alternatives and verification material. The separate browser runtime, instrument samples and demonstration video are outside these sizes.
 
 | Representation in the reader | Parameters |
 |---|---:|
@@ -51,7 +51,7 @@ Use Python 3.14 with NumPy 2.4.2. Run the audit from the directory containing th
 python -IB audit.py /path/to/player.zip
 ```
 
-The audit requires SHA-256 `83c36fb0ada0b8db32fcabeb294490c05c0130bd9c6615272fef6ae52bfca919`. It reads the fixed archive into a temporary directory, verifies coverage of 115 JSON, 13 NPZ and one binary data file, inspects embedded fits in source, and compares the recomputed inventory and totals byte for byte. It executes no code from the player. Pass `--out /path/to/results` to write the two reports separately.
+The audit requires SHA-256 `34e0648f84da67b340328602cc2364629036ae890ae8fc84015ba07410394ab0`. It reads the fixed archive into a temporary directory, verifies coverage of 115 JSON, 13 NPZ and one binary data file, inspects embedded fits in source, and compares the recomputed inventory and totals byte for byte. It executes no code from the player. Pass `--out /path/to/results` to write the two reports separately.
 
 [Base models](base.py), [voice and timing models](models.py) and [later predictors](rounds.py) identify the selected arrays and cite the code paths. Selection is an explicit source review of this release. A future model needs a fresh review. Opening a file or evaluating a diagnostic forecast alone does not establish use.
 

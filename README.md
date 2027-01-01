@@ -1,7 +1,7 @@
 # ContinuoNet
 
 [![Play in the browser](https://img.shields.io/badge/Play-in_the_browser-A42419?style=flat)](https://cbassuarez.com/labs/continuonet/)
-[![Hugging Face model, v1.0.0](https://img.shields.io/badge/Hugging_Face-v1.0.0-FFD21E?style=flat&logo=huggingface)](https://huggingface.co/cbassuarez/ContinuoNet)
+[![Hugging Face model, v1.0.1](https://img.shields.io/badge/Hugging_Face-v1.0.1-FFD21E?style=flat&logo=huggingface)](https://huggingface.co/cbassuarez/ContinuoNet)
 [![DOI 10.57967/hf/12854](https://img.shields.io/badge/DOI-10.57967%2Fhf%2F12854-266A91?style=flat&logo=doi&logoColor=white)](https://doi.org/10.57967/hf/12854)
 
 ContinuoNet plays figured bass on harpsichord and organ. You write the bass line and use figures to specify intervals above it. The player decides how the other voices move, when to ornament a note and how long each finger stays on its key.
@@ -41,16 +41,16 @@ The figure `4-3` asks for that resolution. In both examples, `*4` gives the G fo
 
 ## Run in Python
 
-Download **[ContinuoNet 1.0.0 (player.zip)](https://huggingface.co/cbassuarez/ContinuoNet/resolve/ae5fa7f1c5afc6c01bff5bafe5c3ab9137eb84d3/player.zip?download=true)** from Hugging Face and [verify the R183 checksum](pretrain/round183/README.md#download). The archive contains the Python reader and weights. It runs on CPU without the training data.
+Download **[ContinuoNet 1.0.1 (player.zip)](https://huggingface.co/cbassuarez/ContinuoNet/resolve/7df4f970ac937526037bf1037df9a93b34ed2b46/player.zip?download=true)** from Hugging Face and [verify the R183 checksum](pretrain/round183/README.md#download). The archive contains the Python reader and weights. It runs on CPU without the training data.
 
-From the folder containing the ZIP, start a clean Python session.
+Version 1.0.1 removes offline audio utilities and external training-script loaders. The [release notes](pretrain/round183/README.md#packaging-update) document what changed. Use a fresh directory so earlier files cannot linger.
 
 ```sh
 python3.14 -m venv .venv
 source .venv/bin/activate
 python -m pip install numpy==2.4.2
-python -m zipfile -e player.zip continuonet-r183
-cd continuonet-r183
+python -m zipfile -e player.zip continuonet-r183-1.0.1
+cd continuonet-r183-1.0.1
 python
 ```
 
@@ -86,7 +86,7 @@ The [release checks](pretrain/round183/README.md#verification) compare the notes
 
 ## Size and precision
 
-R183 has **30,971 distinct fitted parameters**. The audit counts shared weights once and excludes reference copies, comparison models and fixed padding. The **2.72 MB** download expands to **11.63 MB**. It includes the Python reader and 9,166 indexed examples containing 29,240 notes. The examples are separate from the parameter count.
+R183 has **30,971 distinct fitted parameters**. The audit counts shared weights once and excludes reference copies, comparison models and fixed padding. The **2.69 MB** download expands to **11.57 MB**. It includes the Python reader and 9,166 indexed examples containing 29,240 notes. The examples are separate from the parameter count.
 
 Ordinary playback can draw on **29,109** parameters across both keyboards and all styles. Each performance uses a subset. Optional Python controls use another 600. The remaining 1,262 belong to fitted outputs and coordinates that the reader discards.
 
@@ -104,7 +104,7 @@ The reader rescales the 8-bit codes for floating-point inference. Decimal text a
 
 Sebastian Suarez-Solis (2026). *ContinuoNet* (version 1.0.0, R183). Hugging Face. [https://doi.org/10.57967/hf/12854](https://doi.org/10.57967/hf/12854)
 
-The [model files](https://huggingface.co/cbassuarez/ContinuoNet/tree/v1.0.0) and [source code](https://github.com/cbassuarez/continuonet/tree/v1.0.0) share the tag `v1.0.0`. See [CITATION.cff](CITATION.cff) for the machine-readable citation.
+The DOI cites the original release. The [model files](https://huggingface.co/cbassuarez/ContinuoNet/tree/v1.0.0) and [source code](https://github.com/cbassuarez/continuonet/tree/v1.0.0) share the tag `v1.0.0`. See [CITATION.cff](CITATION.cff) for the machine-readable citation.
 
 ## Credits
 

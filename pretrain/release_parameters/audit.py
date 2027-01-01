@@ -13,7 +13,7 @@ from zipfile import ZipFile
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-SHA = '83c36fb0ada0b8db32fcabeb294490c05c0130bd9c6615272fef6ae52bfca919'
+SHA = '34e0648f84da67b340328602cc2364629036ae890ae8fc84015ba07410394ab0'
 GROUPS = {'base': 'Gesture, pitch and memory', 'models': 'Voice and timing', 'rounds': 'Later predictors'}
 FIELDS = ('group', 'path', 'component', 'fitted', 'discarded', 'optional', 'ordinary',
           'signed8', 'binary32', 'binary64', 'decimal', 'table', 'calibration', 'evidence')
@@ -90,7 +90,7 @@ def census(archive):
     with TemporaryDirectory() as out, ZipFile(BytesIO(raw)) as z:
         root = Path(out)
         names = set(z.namelist())
-        require(len(names) == len(z.infolist()) == 478, 'file names')
+        require(len(names) == len(z.infolist()) == 475, 'file names')
         require(all(not Path(n).is_absolute() and '..' not in Path(n).parts for n in names), 'member path')
         z.extractall(out)
         assets = {n for n in names if n.endswith(('.json','.bin','.npz'))}

@@ -49,7 +49,7 @@ def audit(root):
     root = Path(root)
     manifest_path = 'r183/manifest.json'
     doc = json.loads((root / manifest_path).read_bytes())
-    pin = "1451f4af646718c0e85b6285dea1b4ac533ead35d93c51784caf3b196cb63522"
+    pin = "02b7d57f2435d72e272d0abffaef0e56c3299ce1bb841749483c5ca4051a8461"
     digest = lambda data: hashlib.sha256(data).hexdigest()
     files = doc['files']
     _require(digest(json.dumps(files, sort_keys=True, allow_nan=False).encode()) == doc['sha256'] == pin

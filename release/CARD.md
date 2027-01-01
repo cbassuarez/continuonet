@@ -32,6 +32,10 @@ On harpsichord, a finger can stay down as the next two notes of a broken chord e
 
 The reader rehearses each change and checks the other keys, their releases and the route into the next figure. If a change fails those checks, the earlier reading stands. The release includes these general playing rules. Personal edits tied to a particular performance, their selection lists and the recordings used in listening studies stay private.
 
+## Packaging update
+
+Version 1.0.1 removes the offline FFmpeg tools, process pool and external training-script loaders from the Python package. The reader loads NumPy arrays with pickle disabled. R183’s weights and playing rules are unchanged. Extract this version into a fresh directory so files removed from the earlier package cannot linger.
+
 ## Try a suspension
 
 Download [player.zip](./player.zip) and check its SHA-256 against [SHA256SUMS](./SHA256SUMS). It contains executable Python code and numeric weights. Use Python 3.14 with assertions enabled.
@@ -40,8 +44,8 @@ Download [player.zip](./player.zip) and check its SHA-256 against [SHA256SUMS](.
 python3.14 -m venv .venv
 source .venv/bin/activate
 python -m pip install numpy==2.4.2
-python -m zipfile -e player.zip continuonet-r{ROUND}
-cd continuonet-r{ROUND}
+python -m zipfile -e player.zip continuonet-r{ROUND}-1.0.1
+cd continuonet-r{ROUND}-1.0.1
 python
 ```
 
@@ -87,7 +91,7 @@ Ordinary playback can draw on **29,109** parameters across both keyboards and al
 
 The reader rescales the 8-bit codes for floating-point inference. Decimal text alone does not reveal the training precision. For example, the pulse network stores 8,240 quantized weights and 80 FP32 biases. The four reinforcement adjustments retain all 1,177 coefficients in FP64.
 
-The **2.72 MB** download expands to **11.63 MB**. It includes the Python reader and 9,166 indexed examples containing 29,240 notes. The examples are separate from the parameter count. The browser runtime, instrument samples and demonstration video are separate downloads.
+The **2.69 MB** download expands to **11.57 MB**. It includes the Python reader and 9,166 indexed examples containing 29,240 notes. The examples are separate from the parameter count. The browser runtime, instrument samples and demonstration video are separate downloads.
 
 [Reproduce the R183 audit](https://github.com/cbassuarez/continuonet/tree/main/pretrain/release_parameters) · [View the component inventory](https://github.com/cbassuarez/continuonet/blob/main/pretrain/release_parameters/inventory.csv)
 

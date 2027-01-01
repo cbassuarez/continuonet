@@ -10,11 +10,39 @@ The release table in [versions.py](versions.py) ties each published version to t
 
 After checking the public files, tag the verified Hub commit and the corresponding GitHub commit. Keep download URLs pinned to the full Hub revision. For a model with a new DOI, check the revision at DataCite and update the citation. Never move an existing release tag.
 
-## R183
+## R183 packaging update
+
+[Version 1.0.1](../pretrain/round183/README.md#packaging-update) keeps the original weights and inference behavior. Start from the pinned 1.0.0 archive. The builder validates its digest before reading it. The comparison uses the original 1.0.0 receipts, so the old package need not be run. With the original four per-keyboard and per-seed JSON reports in `$out/pairs/player-1451f4af6467/`, run the following from the repository root.
+
+~~~sh
+set -eu
+py=.venv/bin/python
+out=local/r183-1.0.1
+parent=local/round183/player-1451f4af6467
+"$py" -IB release/patch183.py "$parent.zip" --out "$out"
+cmp "$out/candidate.json" pretrain/round183/candidate-1.0.1.json
+player=$out/player-02b7d57f2435
+"$py" -IB pretrain/round183/verify.py "$player.zip"
+"$py" -IB pretrain/release_parameters/audit.py "$player.zip"
+for instrument in harpsichord organ; do
+    for seed in 71102 71107; do
+        "$py" -IB release/compare.py --one "$player" "$instrument" "$seed" --out "$out/pairs/player-02b7d57f2435"
+    done
+done
+"$py" -IB -c 'import sys; from pathlib import Path; sys.path.insert(0,"release"); import compare; a,b,c=map(Path,sys.argv[1:]); compare.summarize(a,b,[71102,71107],c)' "$player" "$parent" "$out/pairs"
+cmp "$out/pairs/comparison.json" pretrain/round183/comparison-1.0.1.json
+"$py" -IB release/lab.py --player "$player" --out "$out/site"
+node release/test_lab.mjs "$out/site"
+"$py" -IB release/package.py --player "$player" --lab "$out/site" --comparison "$out/pairs/comparison.json" --study release/STUDY.md --out "$out/model" --video "${VIDEO:?path to the reviewed recording}"
+"$py" -IB "$out/model/example.py"
+node release/test_preview.mjs "$out/site" "$out/model"
+~~~
+
+## R183 original research build
 
 [R183](../pretrain/round183/README.md) builds the general reader from the compact R175 base and tracked articulation code. For this release, set `PARENT=182` and `ROUND=183`. Use the local R182 candidate to locate the research parent for the paired comparison. The R183 builder itself has no dependency on that private player. Keep the comparison parent and listening data out of the model folder.
 
-## Build
+## Original build procedure
 
 Start at the research root with a Python 3.14 environment containing NumPy 2.4.2, Node, Chrome, the portfolio checkout next to this repository with its dependencies installed and the pinned research parent under `local/roundNNN/`. The build needs the original portfolio editor at `dev.serve.SITE_REFERENCE`. The reference and keyboard samples stay in their own repository. If the numerical runtime has never been cached, run the [local player](../dev/README.md) with `--fetch-runtime` once.
 

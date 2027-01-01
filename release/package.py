@@ -73,7 +73,8 @@ def prepare(player, lab, comparison, out, posttrain, video=None):
     seeds = ', '.join(map(str,sorted({r['seed'] for r in rows})))
     played=sum(r['played'] for r in rows)
     refusals=[f"{name} on {r['instrument']} (seed {r['seed']})" for r in rows for name in r['refused']]
-    tests = (f'The packaged reader and its research parent agreed on all {n} requests covering 39 presets '
+    parent_name = 'R183 version 1.0.0' if version == '1.0.1' else 'its research parent'
+    tests = (f'The packaged reader and {parent_name} agreed on all {n} requests covering 39 presets '
              f'on both keyboards with seeds {seeds}. The {played} successful readings had identical scheduled '
              f'keys and timings ({keys:,} contacts), and all passed the 5 ms saved replay check. ')
     if refusals:

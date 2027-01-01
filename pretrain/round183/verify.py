@@ -40,8 +40,12 @@ for fig, count, digest in [
 
 
 def verify(archive):
-    spec = json.loads((HERE / 'candidate.json').read_bytes())
-    if sha256(archive.read_bytes()).hexdigest() != spec['after_sha256']:
+    digest = sha256(archive.read_bytes()).hexdigest()
+    for name in ('candidate-1.0.1.json', 'candidate.json'):
+        spec = json.loads((HERE / name).read_bytes())
+        if digest == spec['after_sha256']:
+            break
+    else:
         raise ValueError('Use the exact R183 player.zip')
     with zipfile.ZipFile(archive) as z, tempfile.TemporaryDirectory() as tmp:
         manifest = 'r183/manifest.json'

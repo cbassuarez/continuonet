@@ -1,6 +1,6 @@
-"""Written repeat signs and clock-based catch-up for the staged web editor."""
+"""Written repeats, playback clock and mobile listening for the staged editor."""
 from pathlib import Path
-from . import signs, tab
+from . import listening, phaeton, signs, tab
 
 HERE = Path(__file__).resolve().parent
 
@@ -125,3 +125,6 @@ $('repeats').addEventListener('beforetoggle', e => {
       #preset { width: 124px; }
     }
     @media (max-width: 1359px) { #length""")
+
+    listening.install(files, edit)
+    phaeton.install(files, edit)

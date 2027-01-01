@@ -3,6 +3,7 @@
 # Append new releases here. Existing versions always identify the same archive.
 RELEASES = {
     '1.0.0': ('ContinuoNet R183', '83c36fb0ada0b8db32fcabeb294490c05c0130bd9c6615272fef6ae52bfca919'),
+    '1.0.1': ('ContinuoNet R183', '34e0648f84da67b340328602cc2364629036ae890ae8fc84015ba07410394ab0'),
 }
 
 
